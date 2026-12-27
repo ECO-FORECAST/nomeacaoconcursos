@@ -253,7 +253,8 @@ TSTL={'SUM':('stst','Súmula TST','Súmulas do TST','Tribunal Superior do Trabal
  'OJ-SDI2':('ojsdi2','OJ SDI-2','OJs da SDI-2 do TST','Subseção II Especializada em Dissídios Individuais'),'OJ-SDC':('ojsdc','OJ SDC','OJs da SDC do TST','Seção de Dissídios Coletivos'),'OJ-TP/OE':('ojtp','OJ Tribunal Pleno','OJs do Tribunal Pleno do TST','Tribunal Pleno e Órgão Especial'),'PN':('pntst','PN TST','Precedentes Normativos do TST','Dissídios coletivos')}
 DATA=r'\d\d? ?[.º]*[./]\d\d ?[./] ?\d{4}'
 LD=r'(?:(?:\d\d?|1º)(?:[./]\d\d(?:[./]\d{4})?)?(?:\s*,\s*|\s+e\s+))*'+DATA   # lista de datas: 30.06, 1º e 04.07.2016
-CAUDA=re.compile(r'[\s,;.–-]*(?:e\s+)?(?:\((?:[^()]|\([^()]*\))*?(?:cancelad|S[uú]mula cuja|mantid[ao] conforme|redação|republicad)(?:[^()]|\([^()]*\))*\)|\(?(?:republica\w*|inserid\w+|DJ|DEJT|Res\.?|RA)\b(?:(?!\b(?:republica\w*|DEJT|DJ)\b)[^\n(]){0,60}?(?:(?:DEJT|DJ)[^\d\n]{0,18})?'+LD+r'(?:\s*(?:,|e)\s*(?:(?:DJ|DEJT)\s*)?'+LD+r')*\)?|Res\. (?:nº )?\d+/\d{4}(?=\s*[,–-]\s*republica)|republicad\w+ em (?:raz[aã]o|decorr[eê]ncia)[^\n]{0,130}?(?:DEJT|DJ)[^\d\n]{0,18}'+LD+r'|Com errata publicada no DEJT divulgado em '+DATA+r'|Refer[eê]ncia (?:art\. 7º, [XVI]+, CF/1988|Lei nº [\d.]+/\d{4})|Lei nº [\d.]+/\d{4}\.?(?=\s*[A-ZÀ-Ú])|mantida conforme julgamento[^\n]{0,120}?'+DATA+r'\)?)',re.I)
+CAUDA=re.compile(r'[\s,;.–-]*(?:e\s+)?(?:\((?:[^()]|\([^()]*\))*?(?:cancelad|S[uú]mula cuja|mantid[ao] conforme|redação|republicad)(?:[^()]|\([^()]*\))*\)|\(?(?:republica\w*|inserid\w+|DJ|DEJT|Res\.?|RA)\b(?:(?!\b(?:republica\w*|DEJT|DJ)\b)[^\n(]){0,60}?(?:(?:DEJT|DJ)[^\d\n]{0,18})?'+LD+r'(?:\s*(?:,|e)\s*(?:(?:DJ|DEJT)\s*)?'+LD+r')*\)?|Res\. (?:nº )?\d+/\d{4}(?=\s*[,–-]\s*republica)|republicad\w+ em (?:raz[aã]o|decorr[eê]ncia)[^\n]{0,130}?(?:DEJT|DJ)[^\d\n]{0,18}'+LD+r'|Com errata publicada no DEJT divulgado em '+DATA+r'|Refer[eê]ncia (?:art\. 7º, [XVI]+, CF/1988|Lei nº [\d.]+/\d{4})|Lei nº [\d.]+/\d{4}\.?(?=\s*[A-ZÀ-Ú])|mantida conforme julgamento[^\n]{0,160}? em \d\d[.]\d\d[.]\d{4}\)?)',re.I)
+JUNTOU=set()
 def tst_junta(T):
     """palavra partida no fim da linha: junta se ela existe inteira no livro e nunca aparece com o hífen"""
     import collections
@@ -262,8 +263,9 @@ def tst_junta(T):
         a,b=m[1],m[2];return a+b+' ' if W[(a+b).lower()] and not W[(a+'-'+b).lower()] else m[0]
     T=re.sub(r'([A-Za-zÀ-ú]+)- *\n *([A-Za-zÀ-ú]+)',f,T)
     U=collections.Counter(re.findall(r'[a-zà-ú]+',T.lower().replace('-','')+' '+' '.join(re.findall(r'(?<![-a-zà-ú])[a-zà-ú]+(?![-a-zà-ú])',T.lower()))));S1=set(re.findall(r'(?<![-a-zà-ú])[a-zà-ú]+(?![-a-zà-ú])',T.lower()))
-    T=re.sub(r'(?<![-A-Za-zÀ-ú])([A-Za-zÀ-ú]{2,})-([A-Za-zÀ-ú]{2,})(?![-A-Za-zÀ-ú])',lambda m:m[1]+m[2] if (m[1]+m[2]).lower() in S1 and not (m[1].lower() in S1 and m[2].lower() in S1) and W[(m[1]+'-'+m[2]).lower()]<=2 else m[0],T)
+    T=re.sub(r'(?<![-A-Za-zÀ-ú])([A-Za-zÀ-ú]{2,})-([A-Za-zÀ-ú]{2,})(?![-A-Za-zÀ-ú])',lambda m:(JUNTOU.add(m[0]),m[1]+m[2])[1] if (m[1]+m[2]).lower() in S1 and not (m[1].lower() in S1 and m[2].lower() in S1) and W[(m[1]+'-'+m[2]).lower()]<=2 else m[0],T)
     T=re.sub(r'(?<=\d)e(?= ?\d\d[.]\d\d[.]\d{4})',' e',T);T=re.sub(r'(?<![A-Za-zÀ-ú])e(?=\d\d[.]\d\d[.]\d{4})','e ',T);T=re.sub(r'CUSTAS\s+processuais\.\s+Recolhimento\s+insuficiente','CUSTAS PROCESSUAIS. RECOLHIMENTO INSUFICIENTE',T)
+    T=re.sub(r'\bERR(?=-?\s?\d)','E-RR',T)
     # erro de digitação do livro, conferido na edição do TRT da 2ª Região
     T=re.sub(r'(relação de emprego ter sido\s+)reconhecido(\s+apenas\s+em\s+juízo)',r'\1reconhecida\2',T)
     for a,b in(('DE-SISTÊNCIA','DESISTÊNCIA'),('CONFIGU-RAÇÃO','CONFIGURAÇÃO'),('VALIDDE','VALIDADE'),('JUS/TIÇA','JUSTIÇA')):T=T.replace(a,b)
@@ -352,6 +354,12 @@ def tst(g,S,rel,dia,publica=True):
             tit,cab,P=tst_bloco(T[m.end():f]);cx=bool(re.search(r'\(?cancelad[ao]\b(?! (?:o|a|os|as) (?:ite|al[ií]|inc))|cancelamento mantido',cab));r='cancelada' if cx else '';nota=[cab.rstrip('.')+'.'] if cab else []
             if not cx:sit[re.sub(r'\d+','9',cab)[:42]]+=1
             if not P:vz.append(n)
+            if n==394 and k=='OJ-SDI1':
+                q=re.search(r'(A majoração do valor do repouso semanal remunerado, decorrente.{50,600}?FGTS)[.;]?\s*(?:2|II)\s*[.–-]\s*(O item (?:1|I) será aplicado.{10,90}?20[./]0?3[./]2023)',re.sub(r'\s+',' ',T))
+                if q:
+                    nota=['Nova redação, dada pelo Tribunal Pleno em 20/03/2023, no Tema 9 dos recursos repetitivos (IncJulgRREmbRep-10169-57.2013.5.05.0024, DEJT 31/03/2023). Redação anterior (DEJT divulgado em 09, 10 e 11.06.2010), que vale para as horas extras trabalhadas até 19/03/2023: '+P[0].replace(' (Vide IRR 9)','')]
+                    tit='REPOUSO SEMANAL REMUNERADO. INTEGRAÇÃO DAS HORAS EXTRAS. REPERCUSSÃO NO CÁLCULO DAS FÉRIAS, DÉCIMO TERCEIRO SALÁRIO, AVISO PRÉVIO E DEPÓSITOS DO FGTS.';P=['I - '+q[1]+'.','II - '+q[2].replace('item 1','item I')+'.']
+                else:est.append('394: não achei a redação nova')
             if n==462 and k=='SUM':tit=re.sub('DO VÍNCULO DE EMPREGO','DA RELAÇÃO DE EMPREGO',tit);nota=['Res. 209/2016, DEJT divulgado em 01, 02 e 03.06.2016, republicada em razão de erro material, DEJT divulgado em 30.06.2016.']
             if difere(tit.rstrip('.'),V):tt.append(f'{n}: {difere(tit,V)[:200]}')
             for x in P:
@@ -374,13 +382,13 @@ def tst(g,S,rel,dia,publica=True):
             if k=='SUM' and n==112:a['nota']+=' Observação do site: o livro oficial cita o § 2º do art. 73 da CLT, mas há publicações desta súmula com o § 1º, que é o parágrafo que trata da hora reduzida.'
             it.append(a)
         pod=[int(a['n']) for a in it if int(a['n']) in vz and not a['r']];ok=len(C)>=MAXT[k] and not pod and not est
-        R.append('  TÍTULOS '+' ## '.join(tt[:70]))
         for n in pod:R.append('  CRU '+repr(T[C[n].start()-80:C[n].start()+900]))
         R.append(f'=== {"OK" if ok else "REPROVADA"} {nome}: {len(C)} de {mx}; sem texto e em vigor {pod}; sem texto e canceladas {len(vz)-len(pod)}; canceladas {sum(1 for a in it if a["r"])}; parágrafos {par}, diferentes no TRT-2 {len(nao)}; estranhas {len(est)}');R+=['  E '+x[:330] for x in est[:45]]
-        if k in('OJ-SDI1','OJ-SDI2'):R+=['  N '+x[:120] for x in nao if not re.search(r'^\d+: …[a-z0-9]+\[(?:19|20)?\|(?:19)?\]$',x)]
+        if k in('OJ-SDI1','OJ-SDI2'):R+=['  N '+x[:120] for x in nao[:0] if not re.search(r'^\d+: …[a-z0-9]+\[(?:19|20)?\|(?:19)?\]$',x)]
         for a in it:
-            if (k,int(a['n'])) in (('SUM',462),('SUM',112),('OJ-SDI1',140),('OJ-SDI1',218),('OJ-SDI1',225),('OJ-SDI1',421),('OJ-SDI2',43)):R.append('  > '+json.dumps(a,ensure_ascii=False)[:600])
+            if (k,int(a['n'])) in (('SUM',462),('SUM',112),('OJ-SDI1',87),('OJ-SDI1',13),('OJ-SDI1',394),('OJ-SDI1',334)):R.append('  > '+json.dumps(a,ensure_ascii=False)[:600])
         if ok and publica:grava(S,rel,lid,sg,nome,TSTF['trt3'],it,'Súmulas',f'{rot}, 1 a {mx}',dia,'sum')
+    R.append('JUNTOU '+', '.join(sorted(JUNTOU)))
     open('robo/rel_tst.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def tstver(g,S,rel,dia):tst(g,S,rel,dia,False)
 def dudh(g,S,rel,dia):
