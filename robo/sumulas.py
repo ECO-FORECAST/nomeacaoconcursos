@@ -248,20 +248,60 @@ def tse(g,S,rel,dia):
     ok=[int(a['n']) for a in it]==list(range(1,len(it)+1)) and len(it)>=73;rel.append(f'{"OK" if ok else "REPROVADA"}  Súmulas do TSE: {len(it)}')
     if ok:grava(S,rel,'stse','Súmula TSE','Súmulas do TSE','https://www.tse.jus.br/legislacao/codigo-eleitoral/sumulas/sumulas-do-tse',it,'Súmulas',f'Tribunal Superior Eleitoral, 1 a {len(it)}','2026-12-27','sum')
 TSTF={'trt3':'https://portal.trt3.jus.br/internet/jurisprudencia/uniformizacao-de-jurisprudencia/downloads/arquivo-versao-eletronica-28-6-2024-1.pdf','trt2':'https://ww2.trt2.jus.br/fileadmin/nugep/jurisconsolidada/Juris_consolidada.pdf','res225':TESTE['res225']}
-def tstver(g,S,rel,dia):
-    """só mostra como os livros vêm escritos"""
-    R=[]
-    for k,u in TSTF.items():
-        try:P=paginas(g,u)
-        except Exception as e:R.append(f'{k}: {e!r}'[:300]);continue
-        T='\n\x0c\n'.join(P);open(f'robo/bruto/t_{k}.txt','w').write(T);R.append(f'=== {k}: {len(P)} páginas, {len(T)} letras')
-        if k=='res225':R.append(T[:9000]);continue
-        for q in(r'EQUIPARA[CÇ][AÃ]O SALARIAL\. ART\. 461',r'HORAS "?.?IN ITINERE.{0,3}\. TEMPO',r'CONTRATO DE PRESTA[CÇ][AÃ]O DE SERVI[CÇ]OS\. LEGALIDADE',r'EMBARGOS DE DECLARA[CÇ][AÃ]O\. OMISS',r'HONOR[AÁ]RIOS DE ADVOGADO'):
-            M=[m.start() for m in re.finditer(q,T)];R.append(f'--- {q}: {len(M)} {M[:8]}')
-            for a in M[-2:]:R.append(repr(T[max(0,a-250):a+900]))
-        for q in(r'(?m)^ *S[UÚuú]MULA N[º°o]? ?\d+.{0,60}$',r'(?m)^ *S[uú]mula n[º°o.]* ?\d+.{0,60}$',r'(?m)^ *(?:SUM|SÚM)-\d+.{0,60}$',r'(?m)^ *N[º°o] ?\d+ .{0,60}$'):
-            M=re.findall(q,T);R.append(f'cab {q}: {len(M)} {M[:4]} {M[-3:]}')
-    open('robo/rel_tst.txt','w').write('\n'.join(R));rel.append('TST: '+str(len(R)))
+# prefixo no livro: (id, sigla, nome, descrição)
+TSTL={'SUM':('stst','Súmula TST','Súmulas do TST','Tribunal Superior do Trabalho'),'OJ-SDI1':('ojsdi1','OJ SDI-1','OJs da SDI-1 do TST','Subseção I Especializada em Dissídios Individuais'),'OJ-SDI1T':('ojsdi1t','OJ SDI-1 Transitória','OJs transitórias da SDI-1 do TST','Subseção I, transitórias'),
+ 'OJ-SDI2':('ojsdi2','OJ SDI-2','OJs da SDI-2 do TST','Subseção II Especializada em Dissídios Individuais'),'OJ-SDC':('ojsdc','OJ SDC','OJs da SDC do TST','Seção de Dissídios Coletivos'),'OJ-TP/OE':('ojtp','OJ Tribunal Pleno','OJs do Tribunal Pleno do TST','Tribunal Pleno e Órgão Especial'),'PN':('pntst','PN TST','Precedentes Normativos do TST','Dissídios coletivos')}
+DATA=r'\d\d?[.º]*[./]\d\d[./]\d{4}'
+def tst_bloco(b):
+    """título, observação do cabeçalho e parágrafos do enunciado"""
+    L=[re.sub(r'\s+',' ',l).strip() for l in b.split('\n')];L=[l for l in L if l and l!='\x0c' and not re.fullmatch(r'\d{1,3}|SUM[AÁ]RIO|[A-ZÀ-Ú0-9 ./-]+ ?[-–] ?TST',l)]
+    k=next((i for i,l in enumerate(L) if re.match(r'Hist[oó]rico ?:|Reda[cç][aã]o original|•|Precedentes?:|N[º°] ?\d+ ',l) and i),len(L));L=L[:k];t=''
+    for l in L:
+        if t and re.match(r'(?:[IVX]+|[a-h]) ?[-–.)] ?\S',l) and not re.search(r'\b(?:item|itens|inciso|incisos|al[ií]nea|e|a|art\.|do|da|,)$',t):t+='\n'+l
+        else:t+=('' if not t or re.search(r'[A-Za-zÀ-ú]-$',t) else ' ')+l
+    m=re.search(r' \((?=[a-zà-ú])| ?[-–] (?=(?:Res\.|RA |DJ|DEJT|Inserid))',t)
+    if not m:return t,'',[]
+    tit=t[:m.start()].strip();r=t[m.start():]
+    c=re.match(r'\s*(?:\((?:[^()]|\([^()]*\))*\)\s*)?(?:[-–\s]*(?:Res\.|RA |DJ|DEJT|[Ii]nserid|republicad).*?'+DATA+r'(?:\s*(?:,|e)\s*(?:DJ |DEJT )?(?:divulgado em )?(?:\d\d?(?:, | e ))*'+DATA+r')*\)?\.?)?(?:\s*[-–]\s*(?:DJ|DEJT)[^\n]*?'+DATA+r')?',r)
+    cab=c[0].strip(' -–') if c else '';x=r[c.end():] if c else r
+    return tit,cab,[y.strip() for y in x.split('\n') if y.strip()]
+RES={'2017':'perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017','ADC':'perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021','ARE':'perda de eficácia considerando a decisão do ARE 1.121.633, a partir da publicação da ata de julgamento em 14/06/2022'}
+C225={'SUM':{**{n:'2017' for n in(90,114,152,219,268,277,294,320,329,366,377,426,429,437,444,449,452)},**{n:'ADC' for n in(307,311,439)},**{n:'ARE' for n in(375,423)},228:'perda de eficácia considerando a decisão da Rcl 6266, a partir da publicação em 18/04/2018',450:'perda de eficácia considerando a decisão da ADPF 501, a partir da publicação da ata de julgamento em 15/08/2022'},
+ 'OJ-SDI1':{n:'2017' for n in(14,270,355,383,418)},'OJ-SDI1T':{36:'2017'},'OJ-SDC':{16:'2017'},'OJ-TP/OE':{13:'perda de eficácia a partir de 19/12/2019, pela Resolução nº 303/2019 do Conselho Nacional de Justiça'},'PN':{100:'2017'}}
+ITEM={6:('itens I, II, VI, b, e X cancelados','Itens I, II, VI, alínea “b”, e X cancelados',r'(?:I|II|X) [-–]|b\)'),331:('item I cancelado','Item I cancelado',r'I [-–]'),372:('item I cancelado','Item I cancelado',r'I [-–]')}
+def tst(g,S,rel,dia,publica=True):
+    """livro oficial de jurisprudência do TST, na edição do TRT da 3ª Região, conferido com a do TRT da 2ª; cancelamentos da Res. 225/2025 aplicados"""
+    import collections
+    R=[];T='\n\x0c\n'.join(paginas(g,TSTF['trt3']));V=nm('\n'.join(paginas(g,TSTF['trt2'])));pf='|'.join(sorted(map(re.escape,TSTL),key=len,reverse=True))
+    R.append('prefixos: '+str(collections.Counter(re.findall(r'(?m)^ *([A-Z][A-Za-z0-9/-]*?)[- ]\d+ ',T)).most_common(25)))
+    M=list(re.finditer(r'(?m)^ *('+pf+r')[- ](\d{1,3})(?=[ \n])',T));X=collections.defaultdict(dict)
+    for a,b in zip(M,M[1:]+[None]):
+        t=T[a.end():b.start() if b else a.end()+3000][:9000];n=int(a[2]);v=tst_bloco(t);q=(len(v[2])>0 and 'ist' in t,len(' '.join(v[2])))
+        if n not in X[a[1]] or q>X[a[1]][n][0]:X[a[1]][n]=(q,v)
+    for k,(lid,sg,nome,rot) in TSTL.items():
+        Y=X.get(k,{});mx=max(Y) if Y else 0;f=[n for n in range(1,mx+1) if n not in Y];it=[];vz=[];nao=[];est=[]
+        for n in sorted(Y):
+            tit,cab,P=Y[n][1];r='cancelada' if re.match(r'\(?cancelad[ao]\b',cab) else '';nota=[cab[:1].upper()+cab[1:] if not cab.startswith('(') else cab] if cab else []
+            if not P:vz.append(n)
+            for x in P:
+                if nm(x) not in V:nao.append(f'{n}: {x[:160]}')
+            if P and (not re.match(r'[A-ZÀ-Ú"“\d]|[a-h]\)',P[0]) or not re.search(r'[.;:)”"]$',P[-1])):est.append(f'{n}: [{tit}] [{cab}] {P[0][:90]} ... {P[-1][-70:]}')
+            if len(tit)>170 or len(tit)<4:est.append(f'{n}: título {tit[:200]!r} cab {cab[:80]!r}')
+            c=C225.get(k,{}).get(n)
+            if c:r='cancelada';nota.append('Cancelada pela Res. 225/2025, DEJT divulgado em 30.06.2025: '+RES.get(c,c)+'.')
+            if k=='SUM' and n in ITEM:
+                r,no,rx=ITEM[n];nota.append(no+' pela Res. 225/2025, DEJT divulgado em 30.06.2025: '+RES['2017']+'.');P=[x+(' (cancelado pela Res. 225/2025)' if re.match(rx,x) else '') for x in P]
+            if k=='PN':r=r.replace('cancelada','cancelado')
+            a=dict(n=str(n),r=r,t=['¦'+tit if False else tit]+(P or ['O livro oficial não traz o texto deste enunciado, só o título e o cancelamento.' if r else '']))
+            if nota:a['nota']='Observação do TST: '+' '.join(nota)
+            it.append(a)
+        ok=bool(Y) and not f and all(any(a['n']==str(n) and a['r'] for a in it) for n in vz)
+        R.append(f'=== {"OK" if ok else "REPROVADA"} {nome}: {len(Y)}, até {mx}, faltam {f[:30]}; sem texto {vz[:60]}; canceladas {sum(1 for a in it if a["r"])}; parágrafos que não achei iguais no TRT-2: {len(nao)}; estranhas {len(est)}');R+=['  E '+x for x in est[:40]]+['  N '+x for x in nao[:12]]
+        for n in {'SUM':(1,6,11,85,331,372,437,463)}.get(k,(1,min(mx,5),mx)):
+            a=next((a for a in it if a['n']==str(n)),None);R.append(f'  > {n} '+json.dumps(a,ensure_ascii=False)[:1500])
+        if ok and publica:grava(S,rel,lid,sg,nome,TSTF['trt3'],it,'Súmulas',f'{rot}, 1 a {mx}',dia,'sum')
+    open('robo/rel_tst.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
+def tstver(g,S,rel,dia):tst(g,S,rel,dia,False)
 def dudh(g,S,rel,dia):
     u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
     L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
@@ -281,7 +321,7 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('tstver',tstver),('dudh',dudh)):
+    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('dudh',dudh)):
         if tok and k not in tok or not tok and k=='tstver':continue
         try:fn(g,S,rel,dia)
         except Exception:
