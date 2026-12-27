@@ -1,0 +1,480 @@
+busca 3461: [['Lei nº 3461 de 2019 (ordinária)', '/arquivo/62254', 'Dispõe sobre o Estatuto dos Servidores da Polícia Civil do Estado do Tocantins.']]
+busca 2314: [['Lei nº 2314 de 2010 (ordinária)', '/arquivo/58970', 'Dispõe sobre o Quadro Próprio de Delegados de Polícia Civil do Estado do Tocantins, nos termos do §1º do art. 116 da Constituição do Estado.']]
+busca 4948: [['Lei nº 4948 de 2025 (ordinária)', '/arquivo/78762', 'Altera a Lei nº 1.545, de 30 de dezembro de 2004, a Lei nº 2.887, de 24 de junho de 2014, e a Lei 2.314 de 30 de março de 2010, e adota outras providências.']]
+busca 1818: [['Lei nº 1818 de 2007 (ordinária)', '/arquivo/67187', 'Dispõe sobre o Estatuto dos Servidores Públicos Civis do Estado do Tocantins.']]
+busca 1545: [['Lei nº 1545 de 2004 (ordinária)', '/arquivo/64945', 'Dispõe sobre o Plano de Cargos, Carreiras e Subsídios dos Policiais Civis e adota outras providências.']]
+busca 2808: [['Lei nº 2808 de 2013 (ordinária)', '/arquivo/58071', 'Altera as Leis 1.545, de 30 de dezembro de 2004, 1.654, de 6 de janeiro de 2006, e 2.314, de 30 de março de 2010, e adota outras providências.']]
+busca 1654: [['Lei nº 1654 de 2006 (ordinária)', '/arquivo/52716', 'Dispõe sobre o Estatuto dos Policiais Civis do Estado do Tocantins.']]
+cita "3.461": ['Lei nº 4948 de 2025 (ordinária)', '/arquivo/78762#search=3.461&phrase=true', 'Altera a Lei nº 1.545, de 30 de dezembro de 2004, a Lei nº 2.887, de 24 de junho de 2014, e a Lei 2.314 de 30 de março de 2010, e adota outras providências.']
+cita "3.461": ['Lei nº 4653 de 2025 (ordinária)', '/arquivo/74383#search=3.461&phrase=true', 'Altera a Lei nº 3.461, de 25 de abril de 2019, a Lei nº Lei nº 3.195, de 26 de abril de 2017, a Lei nº 1.650, de 29 de dezembro de 2005, e a Lei nº 1.545, de 30 de dezembro de 2004 e adota outras providências.']
+cita "3.461": ['Lei nº 3789 de 2021 (ordinária)', '/arquivo/54871#search=3.461&phrase=true', 'Altera o art. 104 da Lei 1.818, de 23 de agosto de 2007, que dispõe sobre o Estatuto dos Servidores Públicos do Estado do Tocantins, e o art. 76 da Lei 3.461, de 25 de abril de 2019, que dispõe sobre o Estatuto dos Servidores da Polícia Civil do Estado do Toca']
+cita "3.461": ['Lei nº 3608 de 2019 (ordinária)', '/arquivo/51356#search=3.461&phrase=true', 'Altera a Lei 3.421, de 8 de março de 2019, que dispõe sobre a organização da Administração Direta e Indireta do Poder Executivo Estadual, e adota outras providências, e a Lei 3.461, de 25 de abril de 2019.']
+cita "3.461": ['Lei nº 3461 de 2019 (ordinária)', '/arquivo/62254#search=3.461&phrase=true', 'Dispõe sobre o Estatuto dos Servidores da Polícia Civil do Estado do Tocantins.']
+cita "3.461": ['Lei nº 3371 de 2018 (ordinária)', '/arquivo/48056#search=3.461&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "3.461": ['Lei nº 3370 de 2018 (ordinária)', '/arquivo/48055#search=3.461&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "3.461": ['Lei nº 2890 de 2014 (ordinária)', '/arquivo/47443#search=3.461&phrase=true', 'Dispõe sobre o Plano de Cargos, Carreiras e Remuneração – PCCR do Quadro Técnico e de Apoio Administrativo da Secretaria da Fazenda, e adota outras providências.']
+cita "3.461": ['Lei nº 2881 de 2014 (ordinária)', '/arquivo/35439#search=3.461&phrase=true', 'Dispõe sobre a revisão geral anual na remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado.']
+cita "3.461": ['Lei nº 2807 de 2013 (ordinária)', '/arquivo/47442#search=3.461&phrase=true', 'Dispõe sobre o Plano de Cargos, Carreiras e Remuneração - PCCR do Quadro de Profissionais de Análise, Inspeção e Fiscalização Ambiental do Estado do Tocantins, e adota outras providências.']
+cita "3.461": ['Lei nº 2805 de 2013 (ordinária)', '/arquivo/47440#search=3.461&phrase=true', 'Dispõe sobre o Plano de Cargos, Carreiras e Remuneração - PCCR do Quadro de Profissionais de Defesa Agropecuária do Estado do Tocantins, e adota outras providências.']
+cita "3.461": ['Lei nº 2670 de 2012 (ordinária)', '/arquivo/50152#search=3.461&phrase=true', 'Dispõe sobre o Plano de Cargos, Carreiras e Remuneração - PCCR do Quadro da Saúde do Poder Executivo, e adota outras providências.']
+cita "3.461": ['Lei nº 2669 de 2012 (ordinária)', '/arquivo/58075#search=3.461&phrase=true', 'Dispõe sobre o Plano de Cargos, Carreiras e Remuneração – PCCR dos Servidores Públicos do Quadro Geral do Poder Executivo, e adota outras providências.']
+cita "3.461": ['Lei nº 2540 de 2011 (ordinária)', '/arquivo/32624#search=3.461&phrase=true', 'Dispõe sobre a revisão geral da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo e dos militares do Estado Tocantins, e adota outras providências. *Revogada pela Lei nº 2.708, de 25/04/2013.']
+cita "3.461": ['Lei nº 1654 de 2006 (ordinária)', '/arquivo/52716#search=3.461&phrase=true', 'Dispõe sobre o Estatuto dos Policiais Civis do Estado do Tocantins.']
+cita "3.461": ['Lei nº 1650 de 2005 (ordinária)', '/arquivo/48855#search=3.461&phrase=true', 'Dispõe sobre o Conselho Superior da Polícia Civil.']
+cita "3.461": ['Lei nº 1534 de 2004 (ordinária)', '/arquivo/31765#search=3.461&phrase=true', '*Dispõe sobre o Plano de Cargos, Carreiras e Remuneração – PCCR dos Servidores Públicos do Quadro-Geral do Poder Executivo, e adota outras providências. (NR) *Ementa com redação determinada pela Lei nº 2.094, de 09/07/2009. *(Revogada pela Lei 2.669, de 18/12/']
+cita "2.314, de 30 de março de 2010": ['Lei nº 5032 de 2026 (ordinária)', '/arquivo/80683#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneraçãodos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 4948 de 2025 (ordinária)', '/arquivo/78762#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera a Lei nº 1.545, de 30 de dezembro de 2004, a Lei nº 2.887, de 24 de junho de 2014, e a Lei 2.314 de 30 de março de 2010, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 4671 de 2025 (ordinária)', '/arquivo/75332#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3906 de 2022 (ordinária)', '/arquivo/58533#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera a Lei nº 1.545, de 30 de dezembro de 2004, a Lei nº 2.314, de 30 de março de 2010, a Lei nº 2.887, de 26 de junho de 2014, e adota outra providencia.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3466 de 2019 (ordinária)', '/arquivo/58073#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera a Lei 2.808, de 12 de dezembro de 2013, modificativa das Leis 1.545, de 30 de dezembro de 2004, 1.654, de 6 de janeiro de 2006, e 2.314, de 30 de março de 2010.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3371 de 2018 (ordinária)', '/arquivo/48056#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3370 de 2018 (ordinária)', '/arquivo/48055#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3174 de 2016 (ordinária)', '/arquivo/40973#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 3041 de 2015 (ordinária)', '/arquivo/40632#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre o regime especial de atividades de plantão e estabelece cumulação de responsabilidades administrativas para os integrantes da carreira jurídica de Delegado de Polícia Civil, e adota outras providências. (Regulamentada pelo Decreto nº 5.365, de 15/']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2985 de 2015 (ordinária)', '/arquivo/38053#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual na remuneração dos servidores públicos da Administração Direta e Indireta do Poder Executivo do Estado do Tocantins, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2882 de 2014 (ordinária)', '/arquivo/35499#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre a revisão geral anual da remuneração dos Delegados de Polícia Civil.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2853 de 2014 (ordinária)', '/arquivo/35500#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera a tabela de subsídios do cargo de Delegado de Polícia Civil e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2808 de 2013 (ordinária)', '/arquivo/58071#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera as Leis 1.545, de 30 de dezembro de 2004, 1.654, de 6 de janeiro de 2006, e 2.314, de 30 de março de 2010, e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2708 de 2013 (ordinária)', '/arquivo/32670#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Fixa data base, concede revisão geral anual remuneratória e adota outras providências.']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2454 de 2011 (ordinária)', '/arquivo/27751#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Altera o Anexo I da Lei 2.314, de 30 de março de 2010, que dispõe sobre o Quadro Próprio de Delegados de Polícia Civil do Estado do Tocantins, e o Anexo I da Lei 1.545, de 30 de dezembro de 2004, que dispõe sobre o Plano de Cargos, Carreiras e Subsídios dos Po']
+cita "2.314, de 30 de março de 2010": ['Lei nº 2314 de 2010 (ordinária)', '/arquivo/58970#search=2.314%2C%20de%2030%20de%20mar%C3%A7o%20de%202010&phrase=true', 'Dispõe sobre o Quadro Próprio de Delegados de Polícia Civil do Estado do Tocantins, nos termos do §1º do art. 116 da Constituição do Estado.']
+== to4948: 7372 letras, 6 páginas, 7 linhas de artigo
+LEI Nº 4.948, de 29 de dezembro de 2025
+Publicada no Suplemento II do Diário Oficial n° 6.970, de 30/12/2025.
+Altera a Lei nº 1.545, de 30 de dezembro de
+2004, a Lei nº 2.887, de 24 de junho de 2014,
+e a Lei 2.314 de 30 de março de 2010, e adota
+outras providências.
+O GOVERNADOR DO ESTADO DO TOCANTINS
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS
+decreta e eu sanciono a seguinte Lei:
+Art. 1º Fica criado a Classe de “Substituto” para os cargos descritos no artigo 2º,
+incisos I a V, da Lei 3.461 de 25 de abril de 2019.
+Art. 2º Ao Policial Civil investido no cargo entre 1º de janeiro de 2014 e a data de
+vigência desta Lei, aplicam-se os seguintes critérios:
+I – no procedimento de progressão:
+a) horizontal o interstício de dois anos de efetivo exercício na referência;
+b) vertical o interstício de três anos de efetivo exercício na classe;
+§1º Os interstícios mencionados no inciso I, serão contados individualmente a partir do
+último interstício completado;
+§2º Não se aplica reenquadramento às progressões já completadas ou concedidas,
+pretéritas a este Lei.
+Art. 3º Os anexos I e II da Lei 1.545 de 30 de dezembro de 2004, passam a vigorar,
+para os integrantes dos cargos descritos no artigo 2º, inciso II a IV, da Lei nº 3.461 de 25 de abril
+de 2019, conforme os anexos I e II desta Lei.
+Art. 4º Os anexos I e III da Lei 2.887 de 24 de junho de 2014, passam a vigorar, para
+os integrantes do cargo descritos no artigo 2º, inciso V, da Lei 3.461 de 25 de abril de 2019,
+conforme os anexos III e IV desta Lei.
+Art. 5º O anexo I e II da Lei 2.314 de 30 de março de 2010, passa a vigorar, para os
+integrantes do cargo descritos no artigo 2º, inciso I, da Lei 3.461 de 25 de abril de 2019, conforme
+o anexo V e VI desta Lei.
+Art. 6º As disposições desta Lei aplicam-se aos Policiais Civis aposentados e seus
+respectivos pensionistas, observado o disposto na Lei Complementar nº 150, de 20 de dezembro
+de 2023.
+
+Art. 7º Esta Lei entra em vigor na data de sua publicação, produzindo efeitos
+financeiros a partir de 3 de abril de 2026.
+Palácio Araguaia Governador José Wilson Siqueira Campos, em Palmas, aos 29 dias
+do mês de dezembro de 2025, 204º da Independência, 137º da República e 37° do Estado.
+WANDERLEI BARBOSA CASTRO
+Governador do Estado
+
+ANEXO I À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO I À LEI 1.545, DE 30 DE DEZEMBRO DE 2004.
+QUADRO PERMANENTE DA POLÍCIA CIVIL
+CARGO OFICIAL INVESTIGADOR DE POLÍCIA
+CLASSE Substituto, 1ª, 2ª, 3ª, Especial, Padrão I, II e III QUANTIDADE 1.903
+.........................................
+. ................................................................................................................
+................................................................................................................
+CARGO PAPILOSCOPISTA
+CLASSE Substituto, 1ª, 2ª, 3ª, Especial, Padrão I, II e III QUANTIDADE 191
+.........................................
+. ................................................................................................................
+................................................................................................................
+CARGO AGENTE DE NECROTOMIA
+CLASSE Substituto, 1ª, 2ª, 3ª, Especial, Padrão I, II e III QUANTIDADE 97
+.........................................
+. ................................................................................................................
+” (NR)
+
+ANEXO II À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO II À LEI 1.545, DE 30 DE DEZEMBRO DE 2004
+SUBSÍDIOS PARA O QUADRO PERMANENTE DA POLÍCIA CIVIL
+TABELA 1- OFICIAL INVESTIGADOR DE POLÍCIA, PAPILOSCOPISTA E AGENTE DE NECROTOMIA
+CLASSE REFERÊNCIA A B C D E F G H I J L
+SUBSTITUTO 7.620,76 8.001,80
+1ª 8.459,04 8.882,00 9.326,10 9.792,40 10.282,02 10.796,12 11.335,93 11.902,72 12.497,86 13.122,75 13.778,89
+2ª 9.304,95 9.770,20 10.258,71 10.771,64 11.310,22 11.875,73 12.469,52 13.093,00 13.747,65 14.435,03 15.156,78
+3ª 10.235,44 10.747,21 11.284,58 11.848,80 12.441,24 13.063,31 13.716,47 14.402,30 15.122,41 15.878,53 16.672,46
+CE 11.258,99 11.821,94 12.413,03 13.033,68 13.685,37 14.369,64 15.088,12 15.842,53 16.634,65 17.466,38 18.339,70
+TABELA 1-A - OFICIAL INVESTIGADOR DE POLÍCIA, PAPILOSCOPISTA E AGENTE DE NECROTOMIA
+CLASSE REFERÊNCIA A B C D E F G H I J L
+I 12.384,89 13.004,13 13.654,34 14.337,05 15.053,91 15.806,60 16.596,93 17.426,78 18.298,12 19.213,02 20.173,67
+II 13.623,37 14.304,54 15.019,77 15.770,76 16.559,30 17.387,26 18.256,62 19.169,46 20.127,93 21.134,32 22.191,04
+III 14.985,71 15.735,00 16.521,75 17.347,83 18.215,23 19.125,99 20.082,29 21.086,40 22.140,72 23.247,76 24.410,15
+ANEXO III À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO I À LEI Nº 2.887, DE 26 DE JUNHO DE 2014.
+TABELA DE ATRIBUIÇÕES COMUNS A TODOS OS PERITOS OFICIAIS DA POLÍCIA CIVIL DO ESTADO DO TOCANTINS
+CARGO PERITO OFICIAL
+CLASSE Substituto, 1ª, 2ª, 3ª, Especial, Padrão I, Padrão II e Padrão III Quantidade 309
+.......................... ................................................................................................................
+
+ANEXO IV À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO III À LEI Nº 2.887, DE 26 DE JUNHO DE 2014.
+SUBSÍDIOS DO QUADRO PRÓPRIO DE PERITOS OFICIAIS DA POLÍCIA CIVIL DO ESTADO TOCANTINS.
+TABELA 1 - PERITO OFICIAL (40 HORAS SEMANAIS)
+CLASSE REFERÊNCIA A B C D E F G H I J L
+SUBSTITUTO 17.030,49 17.882,01
+1ª 18.903,84 19.849,04 20.841,49 21.883,56 22.977,74 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37
+2ª 19.849,04 20.841,49 21.883,56 22.977,74 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99
+3ª 20.841,49 21.883,56 22.977,74 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99 33.948,59
+CE 21.883,56 22.977,74 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99 33.948,59 35.646,02
+TABELA 1-A - PERITO OFICIAL (40 HORAS SEMANAIS)
+CLASSE REFERÊNCIA A B C D E F G H I J L
+I 22.977,74 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99 33.948,59 35.646,02 37.428,32
+II 24.126,63 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99 33.948,59 35.646,02 37.428,32 39.299,73
+III 25.332,96 26.599,61 27.929,59 29.326,07 30.792,37 32.331,99 33.948,59 35.646,02 37.428,32 39.299,73 41.264,72
+“(NR)
+
+ANEXO V À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO I À LEI Nº 2.314, DE 30 DE MARÇO DE 2010.
+QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL DO ESTADO DO TOCANTINS
+CARGO DELEGADO DE POLÍCIA CIVIL
+CLASSE Substituto, 1ª, 2ª, 3ª, Especial QUANTIDA DE 244
+.......................... ................................................................................................................
+” (NR)
+ANEXO VI À LEI Nº 4.948, DE 29 DE DEZEMBRO DE 2025.
+“ANEXO II À LEI 2.314, DE 30 DE MARÇO DE 2010.
+SUBSÍDIOS PARA O QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL
+CLASSES REFERÊNCIAS A B C D E F G H I J L
+SUBSTITUTO 21.079,60 22.133,58
+1ª 23.398,36 24.568,27 25.796,69 27.086,52 28.440,85 29.862,89 31.356,03 32.923,84 34.570,03 36.298,53 38.113,46
+2ª 24.568,29 25.796,67 27.086,52 28.440,85 29.862,90 31.356,03 32.923,84 34.570,01 36.298,53 38.113,46 40.019,13
+3ª 25.861,35 27.154,39 28.512,13 29.937,73 31.434,61 33.006,33 34.656,66 36.389,50 38.208,99 40.119,44 42.125,41
+CE 27.222,48 28.583,58 30.012,78 31.513,42 33.089,09 34.743,52 36.480,70 38.304,74 40.220,00 42.231,00 44.342,56
+“ (NR)
+== to3461: 169809 letras, 65 páginas, 269 linhas de artigo
+--- começo
+LEI Nº 3.461 DE 25 DE ABRIL DE 2019. 
+Publicada no Diário Oficial nº 5.345 25/04/2019. 
+ 
+Dispõe sobre o Estatuto dos Servidores da Polícia Civil do 
+Estado do Tocantins. 
+ 
+O Governador do Estado do Tocantins 
+Faço saber que a Assembleia Legislativa do Estado do Tocantins decreta e eu sanciono a 
+seguinte Lei: 
+ 
+TÍTULO I 
+DISPOSIÇÕES PRELIMINARES 
+ 
+Art. 1º Esta Lei dispõe sobre o Estatuto dos Servidores da Polícia Civil do Estado do 
+Tocantins. 
+Art. 2º Para os efeitos desta Lei são servidores da Polícia Civil os seguintes ocupantes 
+dos cargos de provimento efetivo: 
+I  -  delegado de polícia; 
+II – oficial investigador de polícia; 
+*Inxiso II com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+III – agente de necrotomia; 
+*Inxiso III com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+IV – papiloscopista; 
+*Inxiso IV com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+V – perito oficial; 
+*Inxiso V com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+VI – os cargos da atividade de apoio administrativo policial. 
+*Inxiso VI com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+II  - agente de polícia; 
+*Extinto pela Lei nº 4.653, de 09/04/2025. 
+III - escrivão de polícia; 
+*Extinto pela Lei nº 4.653, de 09/04/2025. 
+IV  - agente de necrotomia; 
+V  - papiloscopista; 
+VI - perito oficial; 
+VII - os cargos da atividade de apoio administrativo policial. 
+Art. 3º O exercício de cargo de natureza policial civil é privativo dos servidores de que 
+tratam os incisos de I a VI do art. 2º desta Lei. 
+Parágrafo único. Os cargos da atividade de apoio administrativo no âmbito da Polícia 
+Civil são criados em Lei específica. 
+Art. 4º A hierarquia tem como base a ordenação da autoridade, nos diferentes níveis que 
+compõem a Polícia Civil, entendendo-se que a classe superior tem precedência hierárquica 
+
+sobre a classe inferior e, entre policiais da mesma categoria, o mais antigo precede o mais 
+moderno. 
+§1º A hierarquia da função prevalece sobre a hierarquia do cargo. 
+§2º Nos serviços policiais em que intervier o trabalho de equipe, os servidores 
+especializados, técnico-científico e administrativo ficam subordinados, eventualmente, à 
+autoridade policial competente. 
+§3º A hierarquia administrativa não interfere na autonomia funcional prevista em lei. 
+ 
+TÍTULO II 
+DO CONCURSO PÚBLICO, DO PROVIMENTO, DA VACÂNCIA, DA 
+REDISTRIBUIÇÃO E DA SUBSTITUIÇÃO 
+ 
+Art. 5º São requisitos básicos para investidura nos cargos da Polícia Civil: 
+I   - nacionalidade brasileira; 
+II  - gozo dos direitos políticos; 
+III - quitação com as obrigações militares e eleitorais; 
+IV  - nível de escolaridade exigido para o exercício do cargo; 
+V - idade mínima de dezoito anos de idade; 
+VI - ter procedimento irrepreensível e idoneidade moral inatacável, avaliados segundo 
+norma expedida pelo Secretário de Estado da Segurança Pública; 
+VII - aptidão física e mental, comprovada por junta médica oficial; 
+VIII - possuir temperamento adequado ao exercício da função, apurado em exame 
+psicotécnico; 
+IX - ter sido habilitado em concurso público de provas ou de provas e títulos. 
+Parágrafo único. Pelas atribuições do cargo, justifica-se a exigência de outros requisitos 
+que devem ser estabelecidos em Lei. 
+ 
+--- 42 linhas com nota
+19: *Inxiso II com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+21: *Inxiso III com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+23: *Inxiso IV com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+25: *Inxiso V com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+27: *Inxiso VI com redação determinada pela Lei nº 4.653, de 09/04/2025. 
+29: *Extinto pela Lei nº 4.653, de 09/04/2025. 
+31: *Extinto pela Lei nº 4.653, de 09/04/2025. 
+902: *Art. 76. É assegurado ao servidor efetivo estável o direito à licença para o desempenho 
+907: *Art. 76 com redação determinada pela Lei nº 3.789, de 14/06/2021. 
+908: *I - entidades com 100 a 500 associados, dois servidores; 
+909: *Inciso I acrescentado pela Lei nº 3.789, de 14/06/2021. 
+910: *II  - entidades com 501 a 3.000 associados, três servidores; 
+911: *Inciso II acrescentado pela Lei nº 3.789, de 14/06/2021. 
+912: *III - entidades com mais de 3.000 associados, quatro servidores. 
+913: *Inciso III acrescentado pela Lei nº 3.789, de 14/06/2021. 
+919: *§1º Somente podem ser licenciados servidores eleitos para cargos de direção ou 
+922: *§1º com redação determinada pela Lei nº 3.789, de 14/06/2021. 
+931: considerada a média dos valores recebidos nos últimos doze meses.(Revogado pela Lei nº 3.789, de 
+933: *§5º Não será concedida licença a servidor eleito para exercer mandato em associação de 
+935: *§5º acrescentado pela Lei nº 3.789, de 14/06/2021. 
+936: *§6o A remuneração ou subsídio do cargo efetivo e demais vantagens pecuniárias, ainda 
+938: *§6º acrescentado pela Lei nº 3.789, de 14/06/2021. 
+939: *I - a um servidor quando observados os limites do disposto no inciso I do art. 76 desta 
+941: *Inciso I acrescentado pela Lei nº 3.789, de 14/06/2021. 
+942: *II - a dois servidores quando a licença se der nos termos do disposto no inciso II do art. 
+944: *Inciso II acrescentado pela Lei nº 3.789, de 14/06/2021. 
+945: *III - a três servidores no caso de licença operada na forma do inciso III do art. 76 desta 
+947: *Inciso III acrescentado pela Lei nº 3.789, de 14/06/2021. 
+948: *§7º A licença aos demais dirigentes ocorre mediante manifestação favorável do 
+951: *§7º acrescentado pela Lei nº 3.789, de 14/06/2021. 
+952: *§8º O número de servidores públicos com direito a licença para cumprimento de 
+955: *§8º acrescentado pela Lei nº 3.789, de 14/06/2021. 
+956: *§9º Perante sindicatos e associações cuja regional conte com, no mínimo, quinhentos 
+960: *§9º acrescentado pela Lei nº 3.789, de 14/06/2021. 
+961: *§10. Para a aferição dos limites de que tratam os incisos de I a III do caput deste artigo, 
+966: *§10 acrescentado pela Lei nº 3.789, de 14/06/2021. 
+967: *§11. A remuneração ou subsídio do cargo efetivo e demais vantagens pecuniárias 
+972: *§11 acrescentado pela Lei nº 3.789, de 14/06/2021. 
+2795: *Art. 258. Caberá ao Chefe do Poder Executivo editar decretos e ao Secretário de 
+2797: *Art. 258 com redação determinada pela Lei nº 3.608, de 18/12/2019. 
+2801: *Art. 259. Compete à Corregedoria-Geral da Segurança Pública e à Delegacia-Geral da 
+2803: *Art. 259 com redação determinada pela Lei nº 3.608, de 18/12/2019. 
+--- fim
+Parágrafo único. Não se computa no prazo o dia inicial, prorrogando-se o vencimento que 
+incidir no sábado, domingo ou feriado, para o primeiro dia útil seguinte. 
+Art. 256. Ao servidor da Polícia Civil é vedado o exercício de suas atribuições sob a 
+direção imediata do cônjuge, companheiro ou parente até o terceiro grau.  
+Art. 257. A remuneração, a título de pró-labore, por aulas ministradas na Escola Superior 
+de Polícia, é fixada por ato do Chefe do Poder Executivo, e é atribuída pelo Secretário de Estado 
+da Segurança Pública a pessoa de reconhecida capacidade. 
+  
+
+ 
+TÍTULO VIII 
+DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS 
+*Art. 258. Caberá ao Chefe do Poder Executivo editar decretos e ao Secretário de 
+Segurança Pública expedir portarias e instruções normativas, necessários à execução desta Lei. 
+*Art. 258 com redação determinada pela Lei nº 3.608, de 18/12/2019. 
+ 
+Art. 258. Caberá ao Chefe do Poder Executivo editar regulamentos necessários à 
+execução desta Lei. 
+*Art. 259. Compete à Corregedoria-Geral da Segurança Pública e à Delegacia-Geral da 
+Polícia Civil expedir recomendações e atos normativos no âmbito de suas atribuições. 
+*Art. 259 com redação determinada pela Lei nº 3.608, de 18/12/2019. 
+Art. 259. Ao Corregedor-Geral de Polícia caberá expedir recomendações com a finalidade 
+de disciplinar a atuação dos policiais civis em benefício da melhoria do serviço policial civil e 
+de relevância pública, ou do respeito aos interesses, direitos e bens defendidos pela corporação. 
+Art. 260. Os atos normativos expedidos no âmbito da Secretaria de Segurança Pública 
+são compilados pela Corregedoria-Geral de Polícia, mantenedora de todo o seu acervo 
+normativo. 
+Art. 261. Aplicam-se subsidiariamente as disposições do Código Penal, Código de 
+Processo Penal e do Código de Processo Civil. 
+Art. 262. São revogados:  
+I   - a Lei 1.654, de 6 de janeiro de 2006;  
+II  - os incisos III e VII do art. 3º da Lei nº 1.650, de 29 de dezembro de 2005;  
+III - os incisos III e VII do art. 3º do Decreto 2.984, de 23 de março de 2007. 
+Art. 263. Esta Lei entra em vigor na data de sua publicação. 
+Palácio Araguaia, em Palmas, aos 25 dias do mês de abril de 2019, 198º da Independência, 
+131º da República e 31º do Estado. 
+ 
+ 
+MAURO CARLESSE 
+Governador do Estado 
+== stm110: RuntimeError("não é PDF: [200, 200] b'<html><head><title>Request Rejected</title></head><body>The '")
+== stm68: 207591 letras, 142 páginas, 242 linhas de artigo
+SÚMULA Nº 2 - Cancelada (DJ 1 Nº 77, de 24.04.95) 
+SÚMULA Nº 3 (Republicada no DJ 1 Nº 77, de 24.04.95) 
+“Não constituem excludentes de culpabilidade, nos crimes de deserção e 
+insubmissão, alegações de ordem particular ou familiar desacompanhadas de 
+provas.” (Aprovada – DJ1 de, 02.05.80, p. 3021) 
+Referências: 
+Apelação nº 41.226/BA (Sessão de 04.06.76) 
+Apelação nº 41.630/RJ (Sessão de 24.06.77) 
+Apelação nº 41.603/RJ (Sessão de 16.09.77) 
+Apelação nº 41.655/SP (Sessão de 28.09.77) 
+Apelação nº 41.821/RJ (Sessão de 15.03.78) 
+Apelação nº 41.809/RJ (Sessão de 05.04.78) 
+Apelação nº 42.095/RJ (Sessão de 20.09.78) 
+Apelação nº 41.491/RJ (Sessão de 22.09.78) 
+Apelação nº 42.118/RJ (Sessão de 16.10.78) 
+Apelação nº 41.610/RJ (Sessão de 17.10.78) 
+Apelação nº 41.639/SP (Sessão de 17.10.78) 
+Apelação nº 41.865/PE (Sessão de 08.11.78) 
+Apelação nº 42.340/PR (Sessão de 31.08.79) 
+Apelação nº 42.360/RJ (Sessão de 10.09.79) 
+Apelação nº 42.417/MT (Sessão de 18.09.79) 
+Apelação nº 42.422/RJ (Sessão de 18.09.79) 
+Apelação nº 42.379/PE (Sessão de 24.09.79) 
+Apelação nº 42.410/RJ (Sessão de 24.09.79) 
+Apelação nº 42.423/RJ (Sessão de 09.11.79) 
+Apelação nº 42.444/RJ (Sessão de 13.11.79) 
+Apelação nº 42.435/RJ (Sessão de 26.11.79) 
+                                                      
+∗ As referências das Súmulas foram revisadas e retificadas pela Secretaria Judiciária (SEJUD) e apro-
+vadas pela Comissão de Jurisprudência. 
+
+ 
+136 
+SÚMULA Nº 4 - Cancelada (DJ 1 Nº 77, de 24.04.95) 
+ 
+SÚMULA Nº 5 
+“A desclassificação de crime capitulado na denúncia pode ser opera- 
+da pelo Tribunal ou pelos Conselhos de Justiça, mesmo sem manifestação neste 
+sentido do Ministério Público Militar nas alegações finais, desde quando importe 
+em benefício para o réu e conste da matéria fática.” (DJ 1 Nº 77, de 24.04.95) 
+Referências: 
+Apelação nº 37.574/GB (Sessão de 19.12.69) 
+Apelação nº 40.070/CE (Sessão de 09.05.74) 
+Apelação nº 40.689/BA (Sessão de 15.10.75) 
+Apelação nº 41.009/RJ (Sessão de 07.05.76) 
+Apelação nº 41.231/BA (Sessão de 24.09.76) 
+Apelação nº 41.384/PA (Sessão de 07.12.76) 
+Apelação nº 41.162/MG (Sessão de 28.02.77) 
+Apelação nº 41.558/RS (Sessão de 11.10.77) 
+Apelação nº 41.566/BA (Sessão de 20.10.78) 
+Apelação nº 41.798/BA (Sessão de 24.08.79) 
+Apelação nº 43.097-0/DF (Sessão de 20.11.81) 
+Apelação nº 42.866-6/MG (Sessão de 25.11.81) 
+Apelação nº 43.098-9/RJ (Sessão de 17.03.82) 
+Apelação nº 43.725-8/PE (Sessão de 30.06.83) 
+Apelação nº 44.334-7/RJ (Sessão de 13.06.85) 
+Recurso Criminal nº 5.206/SP (Sessão de 07.11.78) 
+ 
+SÚMULA Nº 6 - Cancelada (DJ 1 Nº 77, de 24.04.95) 
+
+ 
+137 
+SÚMULA Nº 7 
+“O crime de insubmissão, capitulado no art. 183 do CPM, caracteriza- 
+se quando provado de maneira inconteste o conhecimento pelo conscrito da 
+data e local de sua apresentação para incorporação, através de documento hábil 
+constante dos autos. A confissão do indigitado insubmisso deverá ser considera-
+da no quadro do conjunto probatório.” (DJ 1 Nº 77, de 24.04.95) 
+ 
+SÚMULA Nº 8 
+“O desertor sem estabilidade e o insubmisso que, por apresentação vo-
+luntária ou em razão de captura, forem julgados em inspeção de saúde, para fins 
+de reinclusão ou incorporação, incapazes para o Serviço Militar, podem ser isen-
+tos do processo, após o pronunciamento do representante do Ministério Públi-
+co.” (DJ 1 Nº 77, de 24.04.95) 
+ 
+SÚMULA Nº 9 
+“A Lei nº 9.099, de 26.09.95, que dispõe sobre os Juízos Especiais Cí-
+veis e Criminais e dá outras providências, não se aplica à Justiça Militar da Uni-
+ão.” (DJ 1 Nº 249, de 24.12.96) 
+Referências: 
+Habeas Corpus nº 33.188-3/SP (Sessão de 06.08.96) 
+Habeas Corpus nº 33.196-4/MS (Sessão de 27.08.96) 
+Correição Parcial (FO) nº 1.504-6/CE (Sessão de 13.08.96) 
+Correição Parcial (FO) nº 1.506-2/CE (Sessão de 22.08.96) 
+Recurso Criminal (FO) nº 6.292-6/DF (Sessão de 13.08.96) 
+Recurso Criminal (FO) nº 6.299-3/SP (Sessão de 05.09.96) 
+Recurso Criminal (FO) nº 6.320-5/RS (Sessão de 17.09.96) 
+Art. 98, I, da CF/88  
+Art. 1º da Lei 9.099, de 26.09.95  
+ 
+SÚMULA Nº 10 - Cancelada (DJe Nº 103, de 13.06.18, p. 1, e BJM Nº 
+14, de 06.04.18, p. 394) 
+
+ 
+138 
+SÚMULA Nº 11 
+“O recolhimento à prisão, como condição para apelar (art. 527, do 
+CPPM), aplica-se ao Réu foragido e, tratando-se de revel, só é aplicável se a sen-
+tença houver negado o direito de apelar em liberdade.” (DJ 1 Nº 18, de 
+27.01.97) 
+Referências: 
+Apelação (FO) nº 47.021-2/PE (Sessão de 14.10.93) 
+Apelação (FO) nº 47.303-3/PR (Sessão de 01.02.95) 
+Apelação (FO) nº 47.407-2/BA (Sessão de 21.03.95) 
+Apelação (FO) nº 47.543-6/AM (Sessão de 10.10.95) 
+Apelação (FO) nº 47.538-9/CE (Sessão de 07.11.95) 
+Apelação (FO) nº 47.571-0/RJ (Sessão de 22.11.95) 
+Apelação (FO) nº 47.547-8/AM (Sessão de 14.12.95) 
+Apelação (FO) nº 47.614-8/RJ (Sessão de 18.12.95) 
+Arts. 446 e 529, § 1º, do CPPM  
+ 
+SÚMULA Nº 12 
+“A praça sem estabilidade não pode ser denunciada por deserção sem 
+ter readquirido o status de militar, condição de procedibilidade para a persecu-
+tio criminis, através da reinclusão. Para a praça estável, a condição de procedibi-
+lidade é a reversão ao serviço ativo.” (DJ 1 Nº 18, de 27.01.97) 
+Referências: 
+Habeas Corpus nº 32.966-8/PR (Sessão de 24.02.94) 
+Habeas Corpus nº 33.069-0/RJ (Sessão de 07.02.95) 
+Habeas Corpus nº 33.129-8/RJ (Sessão de 19.09.95) 
+Recurso Criminal (FE) nº 6.194-0/RJ (Sessão de 20.04.95) 
+Apelação (FE) nº 47.395-7/RJ (Sessão de 16.05.95) 
+Apelação (FE) nº 47.424-4/RJ (Sessão de 16.05.95) 
+Arts. 457 e 500, IV, do CPPM  
+
+ 
+139 
+SÚMULA Nº 13 
+“A declaração de extinção de punibilidade em IPI, IPD e IPM deve ser 
+objeto de Decisão, que, também, determinará o arquivamento dos autos.” (DJ 1 
+Nº 18, de 27.01.97) 
+Referências: 
+Recurso Criminal (FE) nº 6.302-0/RJ (Sessão de 29.08.96) 
+Recurso Criminal (FE) nº 6.303-9/RJ (Sessão de 04.09.96) 
+Recurso Criminal (FE) nº 6.317-9/RJ (Sessão de 24.09.96) 
+Art. 30, VII, da Lei nº 8.457/92  
+Art. 500, IV, do CPPM  
+ 
+SÚMULA Nº 14 
+ 
+“Tendo em vista a especialidade da legislação militar, a Lei nº 11.343, 
+de 23 de agosto de 2006, que instituiu o Sistema Nacional de Políticas Públicas 
+sobre Drogas, não se aplica à Justiça Militar da União.” (DJe Nº 149, de 
+02.09.14 e BJM Nº 40, de 22.08.14) 
+Referências: 
+Embargos nº 2007.01.050436-6/AM (Sessão de 06.09.2007) 
+Apelação nº 19-03.2007.7.02.0102/SP (Sessão de 11.02.2010) 
+Apelação nº 30-61.2009.7.02.0102/SP (Sessão de 06.10.2010) 
+Apelação nº 124-73.2008.7.11.0011/DF (Sessão de 11.11.2010) 
+Apelação nº 17-62.2009.7.02.0102/SP (Sessão de 10.02.2011) 
+Apelação nº 34-25.2010.7.03.0203/RS (Sessão de 16.02.2011) 
+Apelação nº 146-49.2010.7.05.0005/PR (Sessão de 25.08.2011) 
+Apelação nº 142-12.2010.7.05.0005/PR (Sessão de 08.09.2011) 
+Apelação nº 141-41.2010.7.11.0011/DF (Sessão de 15.09.2011) 
+Apelação nº 191-53.2010.7.05.0005/PR (Sessão de 15.09.2011) 
+Apelação nº 90-30.2010.7.11.0011/DF (Sessão de 19.09.2011) 
+
+ 
+140 
+Apelação nº 115-80.2010.7.03.0103/RS (Sessão de 26.09.2011) 
+Apelação nº 192-52.2010.7.11.00
+GO: 471485 letras 'Pesquisar legislação\nEnviar mensagem\n\nATOS RELACIONADOS\n\n▷ Mensagem de veto 55 / 2020\n\n▷ Constituição Estadual /1989\n\n▷ Lei Ordinária Nº 10.460/1988\n\n▷ Lei Ordinária Nº 13.266/1998\n\n▷ Lei Ordinária Nº 13.909/2001\n\n▷ Lei Ordinária Nº 15.163/2005\n\n▷ Lei Ordinária Nº 17.511/2011\n\n▷ Lei Ordinária Nº 19.574/2016\n\n▷ Lei Ordinária Nº 19.587/2017\n\n▷ Lei Ordinária Nº 19.909/2017\n\n▷ Lei Ordinária Nº 20.943/2020\n\n▷ Lei Ordinária Nº 21.631/2022\n\n▷ Lei Ordinária Nº 21.682/2022\n\n▷ Lei Ordinária Nº 21.845/2023'
+200 https://fonts.googleapis.com/css2?family=Anton&display=swap
+200 https://legisla.casacivil.go.gov.br/api/v1/pesquisa/legislacao_municipal
+200 https://legisla.casacivil.go.gov.br/api/v2/pesquisa/legislacoes/100979
