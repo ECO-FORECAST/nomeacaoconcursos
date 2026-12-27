@@ -153,14 +153,77 @@ def tocantins(g,S,rel,dia,publica=True):
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_estados.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 TOC='https://www.al.to.leg.br/arquivos/documento_68367.PDF'
+def notas2(l):
+    """observação da emenda em forma curta, com todas as emendas citadas"""
+    o=[]
+    for v,n,d in re.findall(r'(?i)(acrescentad|acrescid|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad)[^()]*?Emendas? (?:Constituciona(?:l|is)|à Constitui[cç][aã]o)\s*(?:n[.º°o]*\s*)?(\d+)(?:/\d{4})?(?:,?\s*de\s*(\d{1,2}/\d{1,2}/\d{4}))?',l):
+        k=v.lower();o.append(('Incluído' if k[:5] in('acres','inclu') else 'Revogado' if k[:3]=='rev' else 'Renumerado' if k[:3]=='ren' else 'Suprimido' if k[:3]=='sup' else 'Redação dada')+f' pela Emenda Constitucional nº {int(n)}'+(f', de {d}' if d else ''))
+    return '('+'; '.join(x if z==0 else x[0].lower()+x[1:] for z,x in enumerate(o))+')' if o else '('+l.strip('*() .')+')'
+NT2=re.compile(r'(?i)^\*?\s*\((?=[^()]*(?:acresc|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad))(?=.*(?:emenda|EC\b))')
+def sotexto(t):return re.sub(r'[^a-z0-9à-ú]','',re.sub(r'\([^()]*\)|\bNR\b','',t).lower().replace('º','').replace('°',''))
+def monta(P):
+    """parágrafos do PDF -> só o que vale. A redação nova vem primeiro; a antiga, repetida logo depois, sai com a sua observação"""
+    out=[];fora=[];esc=[None]*5;V={};pula=None;ult='dentro'
+    for l in P:
+        l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l)
+        if NT2.match(l) and not ROT.match(l):
+            if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+notas2(l)
+            else:fora.append((esc[0],l))
+            continue
+        t=l.lstrip('* ');m=ROT.match(l)
+        if CAB.match(t) or not m:
+            if pula is not None and not CAB.match(t) and not t.isupper():fora.append((esc[0],t));ult='fora';continue
+            pula=None;out.append(t);ult='dentro';continue
+        if m[2]:nv,ro=0,m[3].replace('.','')+(m[4] or '')
+        elif m[5] or m[8]:nv,ro=1,'§'+(m[6]+(m[7] or '') if m[5] else 'u')
+        elif m[9]:nv,ro=2,m[9]+(m[10] or '')
+        elif m[11]:nv,ro=3,m[11]
+        else:nv,ro=4,m[12]
+        if pula is not None and nv<=pula:pula=None
+        esc[nv]=ro;esc[nv+1:]=[None]*(4-nv);ch=tuple(esc)
+        if pula is not None:fora.append((esc[0],t));ult='fora';continue
+        if ch in V:pula=nv;fora.append((esc[0],t));ult='fora';continue
+        t=re.sub(r'\((?:Revogad|Suprimid)[^()]*(?:\([^()]*\)[^()]*)*\)\.?',lambda k:notas2(k[0]),t)
+        t=re.sub(r'^§ ?(\d+)[º°]?\.? ?(?=\S)',lambda k:'§ '+k[1]+('º' if int(k[1])<10 else '.')+' ',t);t=re.sub(r'^([IVXL]+(?:-[A-Z])?) ?[-–] ?(?=\S)',r'\1 - ',t)
+        t=re.sub(r'^Art\. ?(\d+)[º°]\. ',lambda k:'Art. '+k[1]+('º ' if int(k[1])<10 else '. '),t)
+        V[ch]=t;out.append(t);ult='dentro'
+    return out,fora
 def tocons(g,S,rel,dia,publica=False):
-    """Constituição do Tocantins: PDF da Assembleia, consolidado; a redação nova vem com asterisco e a antiga logo abaixo"""
-    import sumulas as Z
-    R=[];P=Z.paginas(g,TOC);T='\n'.join(f'@@{i+1}\n{t}' for i,t in enumerate(P));open('robo/bruto/tocons_raw.txt','w').write(T)
-    R.append(f'{len(P)} páginas, {len(T)} letras')
-    L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')]
-    R+=[f'{i}: {l[:120]}' for i,l in enumerate(L) if re.match(r'(?i)^\*?\s*(Art\. ?1 ?[ºo°.]|ATO DAS DISPOSI|PRE[ÂA]MBULO|T[IÍ]TULO|EMENDA CONSTITUCIONAL N|Miracema|Palmas,|Assembleia Legislativa do Estado do Tocantins, em)',l)]
-    open('robo/rel_tocons.txt','w').write('\n'.join(R));rel.append(f'Constituição do Tocantins: {len(P)} páginas lidas')
+    """Constituição do Tocantins: PDF da Assembleia, consolidado, com o texto de cada emenda no fim: serve de prova"""
+    import leis,sumulas as Z
+    R=[];T='\n'.join(Z.paginas(g,TOC));L=T.split('\n');lim=lambda l:re.sub(r'\s+',' ',l).strip()
+    a=[i for i,l in enumerate(L) if lim(l)=='TÍTULO I'][-1];b=next(i for i,l in enumerate(L) if i>a and re.match(r'\*?EMENDA CONSTITUCIONAL N',lim(l)));c=next(i for i in range(a,b) if re.match(r'(?i)^Ato das Disposi',lim(L[i])))
+    pre=' '.join(lim(l) for l in T[T.index('A Assembleia Estadual Constituinte'):].split('promulga sua primeira Constituição.')[0].split('\n'))+' promulga sua primeira Constituição.'
+    ultima=max(int(x) for x in re.findall(r'(?m)^\s*\*?EMENDA CONSTITUCIONAL N[º°.oO ]*\s*0?(\d+)',T))
+    R.append(f'última emenda no PDF: {ultima}');N=''
+    for lid,sg,nome,x,y in(('tocons','Constituição do Tocantins','Constituição do Estado do Tocantins',a,c),('toadct','ADCT do Tocantins','Disposições Transitórias da Constituição do Tocantins',c,b)):
+        if lid=='toadct':
+            f=next((i for i in range(x,y) if 'Miracema do Tocantins, 5 de outubro' in lim(L[i])),y)
+            R.append('  assinatura: '+' '.join(lim(l) for l in L[f-3:f+2]));y=f
+        while re.match(r'(?i)^T[IÍ]TULO XVI',lim(L[y-1])):y-=1
+        P=frases('\n'.join(L[x:y]));V,F=monta(P);N+=sotexto(' '.join(V))
+        open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
+        if lid=='tocons' and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
+        na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
+        R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, até {max(nu or {0})}, faltam {fal}, {pr[:6]} {q[:30]} {av}')
+        R+=[f'  fora {k}: {t[:170]}' for k,t in F]
+        R+=[f"  VER {z['n']}: {w[:140]}" for z in it or [] if 'n' in z and z['n']!='preambulo' for w in z['t'] if not ROT.match(w) or re.search(r'[a-zà-ú,] \*|\*$|§ ?\d+º? [a-z]{3}',w[4:]) and '*' in w]
+        if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,TOC,it,'Leis do Tocantins','1989' if lid=='tocons' else 'ADCT, 1989',dia,'norma',av)
+    # prova: o texto que cada emenda mandou escrever tem de estar no corpo, salvo se outra emenda mudou depois
+    E=re.split(r'(?m)^\s*\*?EMENDA CONSTITUCIONAL N[º°.oO ]*',"\n".join(L[b:]));R.append(f'=== prova: {len(E)-1} emendas')
+    for e in E[1:]:
+        n=int(re.match(r'\s*0*(\d+)',e)[1]);asp=0;art='';tot=ok=0;X=[]
+        for l in frases(re.sub(r'\n\s*(?=["“”]?\s*(?:Art\.|§|[IVXL]+ ?[-–]|[a-z]\)|Par[aá]grafo))','\n\n',e)):
+            t=l.strip(' *');q=re.match(r'^["“”\' ]*Art\. ?(\d+(?:-[A-Z])?)',t)
+            if q and re.match(r'^["“”]',t):art=q[1]
+            if t[:1] in '"“”':asp=1
+            if asp and ROT.match(t.lstrip('"“” ')) and not re.search(r'\.{6}',t):
+                k=sotexto(t.lstrip('"“” '));tot+=1
+                if k and k in N:ok+=1
+                else:X.append(f'   EC {n} art. {art}: {t[:150]}')
+            if re.search(r'["”]\s*(?:\(NR\))?[.;]?$',t):asp=0
+        R.append(f' EC {n}: {ok} de {tot} no corpo');R+=X
+    open('robo/rel_tocons.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def stm(g,S,rel,dia):
     """texto conferido em duas fontes do STM: repositório oficial (dspace.stm.jus.br) e Regimento de 2023; 'c' = cancelada"""
     import sumulas as Z
@@ -268,7 +331,7 @@ def le_goias(B):
         if k not in ok or a['c'][0] in artm and any(a['c'][1:]):continue
         o.append(ok[k] if ok[k] else a['x']+(' '+' '.join(dict.fromkeys(n for n in a['N'] if not n.startswith('(Revogad'))) if a['N'] else ''))
     return o,[s for s in susp if s[0][0] not in artm]
-GOCONF={'go20756','go16901','goce','goadct'}   # já conferidas; as outras só entram depois da conferência
+GOCONF={'go20756','go16901','goce','goadct','go8033'}   # já conferidas; as outras só entram depois da conferência
 def goias(g,S,rel,dia,publica=True):
     import leis,sumulas as Z
     R=[]
