@@ -131,3 +131,20 @@ def stm(g,S,rel,dia):
         if m:it.append(dict(n=m[1],r='cancelada' if m[2] else '',t=[m[3]],nota='Publicação: '+m[4]+'.'))
     ok=[int(a['n']) for a in it]==list(range(1,19));rel.append(f'{"OK" if ok else "REPROVADA"}  Súmulas do STM: {len(it)}')
     if ok:Z.grava(S,rel,'sstm','Súmula STM','Súmulas do STM','https://dspace.stm.jus.br/handle/123456789/247',it,'Súmulas','Superior Tribunal Militar, 1 a 18','2026-12-27','sum')
+def sonda(g,S,rel,dia):
+    import sumulas as Z
+    try:open('robo/rel_a.txt','w').write('\n'.join(Z.paginas(g,'https://www.al.to.leg.br/arquivo/35250')))
+    except Exception as e:open('robo/rel_a.txt','w').write(repr(e))
+    R=[]
+    for u in('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm','https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13712.htm','https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm'):
+        try:
+            g.goto(u,wait_until='domcontentloaded');t=g.evaluate("document.body.innerText");i=max([m.start() for m in re.finditer('Bras[ií]lia, ',t)] or [0]);j=t.find('ANEXO',i);R.append(f'##### {u} {len(t)} letras, assinatura {i}, anexo {j}, tabelas {g.evaluate("document.querySelectorAll(`table`).length")}\n'+(t[i:i+26000] if 'lcp123' in u else t[-7000:]))
+        except Exception as e:R.append(u+repr(e))
+    open('robo/rel_b.txt','w').write('\n'.join(R));R=[]
+    for n in(88625,103152):
+        try:
+            g.goto(f'https://legisla.casacivil.go.gov.br/pesquisa_legislacao/{n}',wait_until='domcontentloaded');g.wait_for_timeout(9000)
+            R.append(f'##### {n}\n'+g.evaluate("""()=>{const P=[...document.querySelectorAll('p')],H=e=>e.outerHTML.replace(/\\s+/g,' ').slice(0,900);const k=P.findIndex(p=>/^\\s*Art\\. ?1/.test(p.textContent));const q=P[k].parentElement;
+ const d=P.filter(p=>p.querySelector('del,s,strike')||/line-through/.test(p.innerHTML));return 'pai '+q.tagName+'.'+q.className+' avo '+q.parentElement.tagName+'.'+q.parentElement.className+' p='+P.length+' riscados='+d.length+'\\n'+[...P.slice(k,k+4),...d.slice(0,12),...P.slice(-6)].map(H).join('\\n')+'\\nTABELAS '+document.querySelectorAll('table').length+'\\n'+[...document.querySelectorAll('table')].slice(0,1).map(H).join('\\n')}"""))
+        except Exception as e:R.append(f'{n} {e!r}'[:300])
+    open('robo/rel_c.txt','w').write('\n'.join(R));rel.append('sonda')
