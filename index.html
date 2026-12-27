@@ -136,7 +136,7 @@ function jlist(){if(!J)return;const b=sem($('bj').value.trim()),t=$('ftrib').val
  const l=J.itens.filter(j=>(!t||j.trib===t)&&(!r||j.ramo===r)&&(!b||sem([j.tit,j.tese,j.proc,j.ramo,j.caso].join(' ')).includes(b)));
  $('jinfo').textContent=`${l.length} ${l.length===1?'julgado':'julgados'}. Conferido até o Informativo ${J.ultimo.STF} do STF e o ${J.ultimo.STJ} do STJ, em ${dt(J.atualizado)}.`;
  $('jl').innerHTML=l.map(jrow).join('')||'<h3>Nada encontrado</h3><p>Tente outra palavra ou limpe os filtros.</p>'}
-const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+const get=(u,n=2)=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{if(!n)throw e;return new Promise(k=>setTimeout(k,900)).then(()=>get(u,n-1))});
 const M={},lei=id=>V?.leis.find(l=>l.id===id);
 const tem=(l,n)=>{n=String(n).toUpperCase();return /^\d+$/.test(n)?l.fx.some(f=>+n>=f[0]&&+n<=f[1]):l.sx.some(x=>x.toUpperCase()===n)};
 const achar=v=>{const i=v.indexOf('-'),l=i>0&&lei(v.slice(0,i)),n=v.slice(i+1);return l&&tem(l,n)?[l,n]:null};
