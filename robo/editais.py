@@ -89,12 +89,20 @@ def estado(org, extra='', padrao=''):
             u = CID.get(' '.join(p[:n]))
             if u and len(u) == 1:
                 return next(iter(u))
+    m = re.search(r'\bdo para\b', t)
+    if m:
+        return 'PA'
     m = re.search(r'(?:estado|governo)(?: do estado)? d[eoa] (' + '|'.join(NOMES) + r')\b', t)
     if m:
         return NOMES[m[1]]
     for k, v in NOMES.items():
         if k != 'para' and re.search(r'\b' + k + r'\b', t):
             return v
+    m = re.search(r'(?:universidade|instituto|fundacao)\b.*? d[eoa] ([a-z\' -]+)$', t)
+    if m:
+        u = CID.get(m[1].strip())
+        if u and len(u) == 1:
+            return next(iter(u))
     m = re.search(r'[/(\-–]\s*(' + '|'.join(UFS) + r')\b', extra)
     return m[1] if m else padrao
 
@@ -200,7 +208,7 @@ def pdfs(d, base):
     out = []
     for a in d.select('a[href]'):
         h = urljoin(base, a['href'])
-        q = parse_qs(urlparse(h).query)
+        q = {} if 'arquivo.php' in h else parse_qs(urlparse(h).query)
         for v in q.values():                       # leitores que levam o PDF no endereço
             if re.search(r'\.pdf', v[0], re.I):
                 h = urljoin(base, unquote(v[0]))
@@ -213,7 +221,7 @@ def pdfs(d, base):
 
 
 # As demais bancas deste sistema (Quadrix, Access, Objetiva, IGEDUC, Itame, Avança SP, Indepac, Consulpam, IBFC, IBAM...),
-# a Fundatec e a Idecan recusam robôs. O robô não insiste nem se disfarça: esses editais entram pela conferência manual
+# a Vunesp, o AOCP, a Consulplan, a Cesgranrio, a Fundatec e a Idecan recusam robôs. O robô não insiste nem se disfarça: esses editais entram pela conferência manual
 # ou pelo Diário Oficial da União.
 SELECAO = {'Cotec': 'https://www.cotec.fadenor.com.br', 'FURB': 'https://concursos.furb.br'}
 
@@ -341,6 +349,8 @@ def igecs():
         s2 = re.search(r'até R\$ ?([\d.]+,\d\d)', t)
         u = urljoin(B, a['href'])
         out.append(item('IGECS', u, m[3], '', iso(m[1]), pdfs(pagina(u), u), 'nível superior ' + t, sal=s2[1] if s2 else '', tipo='s' if m[2].startswith('PROC') else ''))
+    if not out:
+        log.append('IGECS viu: ' + texto(d)[:200])
     return out
 
 
@@ -364,32 +374,27 @@ def ibgp():
         v = re.search(r'Vagas (\d+) (\d+)', t)
         p = pagina(u)
         out.append(item('IBGP', u, o[1], iso(m[1]), iso(m[2]), pdfs(p, u), t + ' ' + texto(p)[:5000], v[2] if v else '', tipo='s' if 'PROCESSO SELETIVO' in t.upper() and 'CONCURSO P' not in t.upper() else ''))
+    if not out:
+        log.append(f"IBGP viu: {len(d.select('a'))} links, {texto(d)[:200]}")
     return out
 
 
-def cesgranrio():
-    B, out, vis = 'https://www.cesgranrio.org.br', [], set()
-    for a in pagina(B + '/concursos/').select('a[href*="/concurso/"]'):
-        u = urljoin(B, a['href'])
-        if u in vis or not limpo(a.get_text()):
-            continue
-        vis.add(u)
-        p = pagina(u)
-        t = texto(p)
-        m = re.search(r'INSCRI[ÇC][ÕO]ES (\d\d/\d\d(?:/\d{4})?) a (\d\d/\d\d/\d{4})', t, re.I)
-        if not m:
-            continue
-        b = iso(m[2])
-        a1 = iso(m[1] if m[1].count('/') == 2 else m[1] + '/' + b[:4])
-        if a1 > b:
-            a1 = f'{int(a1[:4]) - 1}{a1[4:]}'
-        i = t.find('NÍVEL')
-        s2, v = re.search(r'SAL[ÁA]RIOS (?:At[ée] )?R\$ ?([\d.]+,\d\d)', t, re.I), re.search(r'VAGAS ([\d.]+)', t)
-        out.append(item('Cesgranrio', u, a.get_text(' '), a1, b, pdfs(p, u), t[max(0, i - 200):i + 400] if i >= 0 else t[:600], v[1].replace('.', '') if v else '', sal=s2[1] if s2 else ''))
+def diarios():
+    """Diários oficiais dos municípios (projeto aberto Querido Diário). Por enquanto só aponta pistas no relatório."""
+    out, B = [], 'https://api.queridodiario.ok.org.br/gazettes'
+    q = '"concurso público" + "edital de abertura" + "nível superior"'
+    r = S.get(B, params=dict(querystring=q, published_since=(AGORA.date() - dt.timedelta(days=12)).isoformat(), excerpt_size=1500, number_of_excerpts=2, size=100, sort_by='descending_date'), timeout=60)
+    r.raise_for_status()
+    j = r.json()
+    for g in j.get('gazettes', []):
+        t = limpo(re.sub(r'<[^>]+>', '', ' '.join(g.get('excerpts') or [])))
+        de, ate = periodo(t)
+        out.append(f"{g.get('territory_name')}/{g.get('state_code')} | {g.get('date')} | {de} a {ate} | {g.get('url')} | {t[:160]}")
+    log.append(f"Diários municipais: {j.get('total_gazettes')} achados")
     return out
 
 
-BANCAS = 'Cebraspe|FGV|Fundação Getulio Vargas|Fundação Carlos Chagas|Vunesp|Quadrix|AOCP|Avalia|Access|IBFC|IBADE|Idecan|Fundatec|Consulplan|Selecon|Cesgranrio|Consulpam|Legalle|Objetiva|Fundep|Cotec|Fadesp|Comperve|Funcern|Fepese|IESES|IDCAP|IGEDUC|UPENET|Verbena|Nosso Rumo|Cetrede|CEV/UECE'
+BANCAS = 'Cebraspe|FGV|Fundação Getulio Vargas|Fundação Carlos Chagas|Vunesp|Quadrix|AOCP|Avalia|Access|IBFC|IBADE|Idecan|Fundatec|Consulplan|Selecon|Cesgranrio|Consulpam|Legalle|Fundep|Cotec|Fadesp|Comperve|Funcern|Fepese|IESES|IDCAP|IGEDUC|UPENET|Verbena|Nosso Rumo|Cetrede|CEV/UECE'
 
 
 def dou(lidos):
@@ -431,10 +436,10 @@ def dou(lidos):
             return None
         hp = [x.strip() for x in c[1].split('/') if x.strip()]
         org = next((x for x in hp if re.search(r'universidade|instituto federal|conselho|prefeitura|c[âa]mara m|tribunal|defensoria|centro federal|col[ée]gio|funda[cç][ãa]o|minist[ée]rio p[úu]blico|empresa|companhia|ag[êe]ncia', x, re.I) and not x.lower().startswith('entidades')), hp[1] if len(hp) > 1 else (hp[0] if hp else ''))
-        b = re.search(r'\b(' + BANCAS + r')\b', t, re.I)
+        b = re.search(r'\b(' + BANCAS + '|' + BANCAS.upper() + r')\b', t)
         s2 = [float(x.replace('.', '').replace(',', '.')) for x in re.findall(r'R\$ ?(\d{1,2}\.\d{3},\d\d)', t)]
         k = acha_cargos(re.split(r'(?<=[.;:]) | (?=[A-ZÀ-Ú][a-zà-ú]+ )', t)[:4000])
-        x = item({'Fundação Getulio Vargas': 'FGV', 'Fundação Carlos Chagas': 'FCC'}.get(b[1], b[1]) if b else 'Própria', u, org, de, ate, [], t[:3000], uf=estado(org, '', 'BR'), tipo='')
+        x = item({'fundação getulio vargas': 'FGV', 'fundação carlos chagas': 'FCC', 'fgv': 'FGV', 'aocp': 'Instituto AOCP', 'access': 'Instituto Access', 'avalia': 'Instituto Avalia', 'vunesp': 'Vunesp', 'quadrix': 'Quadrix', 'cebraspe': 'Cebraspe', 'ibfc': 'IBFC'}.get(b[1].lower(), b[1]) if b else 'Própria', u, org, de, ate, [], t[:3000], uf=estado(org, '', 'BR'), tipo='')
         x['ed'], x['dou'] = u, 1
         x['cargos'] = 'Professor' if re.search(r'magist[ée]rio superior|cargo de professor|professor (adjunto|assistente|titular|efetivo|do magist)|\bEBTT\b', t, re.I) else ''
         return x
@@ -552,9 +557,16 @@ def ident(org, uf, banca, vistos):
 PEQ = {'de', 'da', 'do', 'das', 'dos', 'e', 'em', 'para', 'a', 'o', 'no', 'na'}
 
 
+NOMES_FIXOS = {'FURB - PSPS': 'FURB (Universidade Regional de Blumenau)', 'Tribunal Regional do Trabalho da': None}
+
+
 def nome(o):
+    for k, v in NOMES_FIXOS.items():
+        if v and o.startswith(k):
+            return v
     o = re.sub(r'(?i)^\s*(concurso p[úu]blico|processo seletivo( simplificado)?|sele[cç][ãa]o p[úu]blica( simplificada)?|processo de sele[cç][ãa]o)\b[\s:–\-]*(edital)?[\sn.ºo°]*[\d/.\-]*\s*[-–]?\s*', '', limpo(o))
     o = re.sub(r'(?i)\s*[-–]?\s*(concurso p[úu]blico|processo seletivo|concurso e processo|edital n|sele[cç][ãa]o p[úu]blica|destinad|para o provimento).*$', '', o)
+    o = re.sub(r'(?i)^(e )?\d{1,3}(/\d{4})?( e \d+/\d{4})? ', '', o)
     o = re.sub(r'(?i)prefeitura (municipal|do munic[ií]pio) d', 'Prefeitura d', o)
     o = re.sub(r'(?i)^(munic[ií]pio) d', 'Prefeitura d', o)
     o = re.sub(r'(?i)c[âa]mara municipal d', 'Câmara d', o)
@@ -586,7 +598,7 @@ def main():
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
-    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('IGECS', igecs), ('IBGP', ibgp), ('Cesgranrio', cesgranrio), ('Diário Oficial da União', lambda: dou(lidos))]
+    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('IGECS', igecs), ('IBGP', ibgp), ('Diário Oficial da União', lambda: dou(lidos))]
     with cf.ThreadPoolExecutor(8) as ex:
         fs = {ex.submit(f): b for b, f in T}
         for f in cf.as_completed(fs):
@@ -599,11 +611,15 @@ def main():
             except Exception as e:
                 log.append(f'{b}: FALHOU {str(e)[:140]}')
     try:
-        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Vunesp', lista='https://www.vunesp.com.br/'), dict(banca='Instituto AOCP', lista='https://www.institutoaocp.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$'), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$'), dict(banca='Consulplan', lista='https://institutoconsulplan.org.br/Concursos', corta=('Inscrições abertas / Novos', 'Em andamento'), rx=r'institutoconsulplan\.org\.br/[\w-]*20\d\d$')]
+        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$')]
         brutos += navegador(N)
     except Exception as e:
         log.append(f'Navegador: FALHOU {str(e)[:200]}')
 
+    try:
+        pistas = diarios()
+    except Exception as e:
+        pistas = [f'FALHOU {str(e)[:200]}']
     novos, susp, fora, vistos = [], [], [], set()
     U = {}
     for x in brutos:
@@ -623,6 +639,8 @@ def main():
             org = {'AGSUS': 'AgSUS'}.get(org, org)
             uf = uf or estado(org) or ('BR' if FED.search(sem(org)) else '')
         r = U.get(x['ed']) or {}
+        if r.get('erro'):
+            x['ed'] = ''
         uf = uf or estado(org, x['corpo'][:900])
         de, ate = x['de'] or r.get('de', ''), x['ate'] or r.get('ate', '')
         esf = esfera(org)
@@ -633,12 +651,14 @@ def main():
         if parou:
             susp.append(dict(uf=uf, org=limp, banca=x['banca'], pag=x['pag'], obs='Suspenso, segundo a banca'))
             continue
-        why = 'fora do escopo' if FORA.search(sem(x['org'])) else 'sem prazo' if not ate else 'encerrado' if ate < HOJE else 'sem estado' if not uf else 'sem nível superior confirmado' if not (a or r.get('sup') or SUP.search(x['corpo'])) else ''
+        why = 'fora do escopo' if FORA.search(sem(x['org'])) else 'sem prazo' if not ate else 'encerrado' if ate < HOJE else 'sem estado' if not uf else 'sem nível superior confirmado' if not (a or x.get('dou') or r.get('sup') or SUP.search(x['corpo'])) else ''
         if why:
             fora.append(f"{x['banca']} | {limp or x['org'][:60]} | {why} | {x['pag']}")
             continue
         c = r.get('cargos') or {}
         lista = [n for n, _ in CARGOS if n in c]
+        if len(cg) < 5:
+            cg = ''
         if not cg and lista:
             cg = lista[0] + (', ' + ', '.join(n[0].lower() + n[1:] for n in lista[1:4]) if len(lista) > 1 else '') + (' e outros' if len(lista) > 4 else '')
         if x.get('dou') and any(igual(dict(esf=esf, uf=uf, org=limp, de=de, ate=ate), y) for y in novos + list(antes.values()) if chave(y) != k):
@@ -655,6 +675,16 @@ def main():
     for k, a in antes.items():                      # o que nenhuma banca devolveu hoje fica até vencer
         if k not in vistos and a.get('ate', '') >= HOJE:
             novos.append(a)
+    unicos = {}
+    for x in novos:
+        q = (x['uf'], re.sub(r'[^a-z0-9]', '', sem(x['org'])), x['ate'], '' if x['esf'] == 'mun' else sem(x.get('cargos', ''))[:14])
+        y = unicos.get(q)
+        if y and (chave(x) == chave(y) or x['banca'] != y['banca'] or not (x.get('ed') and y.get('ed'))):
+            m, o = (x, y) if x.get('ed') and not y.get('ed') else (y, x)
+            unicos[q] = {**o, **{a1: v for a1, v in m.items() if v}, 'desde': min(x.get('desde') or '0', y.get('desde') or '0').replace('0', '') if '0' in (x.get('desde') or '0', y.get('desde') or '0') else min(x['desde'], y['desde'])}
+        else:
+            unicos[q if not y else (*q, chave(x))] = x
+    novos = [{a1: v for a1, v in x.items() if v not in ('', None)} for x in unicos.values()]
     ids = set()
     for x in novos:
         x['id'] = ident(x['org'], x['uf'], x['banca'], ids)
@@ -669,7 +699,7 @@ def main():
     SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
     CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u == '_dou' or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
-    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
+    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Pistas nos diários municipais', *pistas, '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
 
 
