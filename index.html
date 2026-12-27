@@ -328,7 +328,7 @@ $('zerar').onclick=()=>{if(!zok){zok=true;$('zerar').textContent='Confirmar: apa
 $('verc').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.vis=b.id==='vnao'?'sem':'';if(S.vis!=='sem')for(const k in rasc){if(base[k])N[k]=JSON.parse(base[k]);else delete N[k];delete rasc[k]}edita='';sel=[];alvoM=null;barra();save();all();jan=null};
 addEventListener('hashchange',()=>{if(!location.hash.startsWith('#v-'))scrollTo(0,0);route()});
 all();
-$('eb').oninput=$('ear').onchange=$('esi').onchange=$('eti').onchange=()=>drawEd(location.hash.startsWith('#e-')?location.hash.slice(3):'');get('editais.json').then(x=>{x.itens=x.itens.filter(i=>!(i.banca==='MB Gestão Pública'&&!/ver\/120$/.test(i.pag))&&!/^(E CURSOS|PÚBLICOS)$/.test(i.org));E=x},()=>{E=0}).then(()=>{if(!$('v-editais').hidden)route()});
+$('eb').oninput=$('ear').onchange=$('esi').onchange=$('eti').onchange=()=>drawEd(location.hash.startsWith('#e-')?location.hash.slice(3):'');get('editais.json').then(x=>{E=x},()=>{E=0}).then(()=>{if(!$('v-editais').hidden)route()});
 Promise.allSettled([get('juris.json'),get('leis.json')]).then(([a,b])=>{
  if(a.status==='fulfilled'){J=a.value;J.itens.sort((x,y)=>y.div<x.div?-1:y.div>x.div?1:0);$('framo').innerHTML='<option value="">Todas as matérias</option>'+[...new Set(J.itens.map(j=>j.ramo))].sort().map(r=>`<option>${esc(r)}</option>`).join('')}
  if(b.status==='fulfilled'){V=b.value;V.grupos=V.grupos.map(g=>({nome:g.nome,itens:g.itens.filter(i=>i[3]&&V.leis.some(l=>l.id===i[3]))})).filter(g=>g.itens.length);$('atalhos').innerHTML=V.leis.slice(0,3).map(l=>`<a class="alt" href="#v-${esc(l.id)}">${esc(l.nome)}</a>`).join('')}
