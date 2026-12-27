@@ -270,7 +270,7 @@ def tst_bloco(b):
     for l in b.split('\n'):
         l=re.sub(r'\s+',' ',l).strip()
         if not l:nr=False;continue
-        if l=='\x0c' or re.fullmatch(r'\d{1,3}|SUM[AÁ]RIO|(?:S[UÚ]MULAS|ORIENTA[CÇ][OÕ]ES|PRECEDENTES)[A-ZÀ-Ú0-9 ./-]*[-– ]TST',l):continue
+        if l=='\x0c' or re.fullmatch(r'\d{1,3}|SUM[AÁ]RIO|TST|TRT3|S[UÚ]MULAS ?[-–]? ?TST|(?:ORIENTA[CÇ][OÕ]ES JURIS|PRECEDENTES NORMATIVOS)[A-ZÀ-Ú0-9 ./–-]*',l):continue
         if l[0]=='•':nr=True;continue           # remissão do TRT, não é do TST
         if L and re.match(r'Hist[oó]rico\b|Reda[cç][aã]o original|Precedentes?:|N[º°] ?\d+ ',l):break
         if nr and not re.match(ITR,l):continue
@@ -291,21 +291,25 @@ def tst_bloco(b):
     x=[y.strip() for y in r[z:].split('\n') if y.strip(' .–-')]
     if x:x[0]=re.sub(r'^[.,;–-]\s+','',x[0]);x[0]=x[0][:1].upper()+x[0][1:]
     return tit,r[:z].strip(' -–\n').replace('\n',' '),x
-def corrente(M,mx):
-    """o livro repete os números nos índices; o corpo é a única sequência 1, 2, 3... com texto entre um e outro"""
+def corrente(M,mx,T):
+    """o livro repete os números nos índices; o corpo é a única sequência 1, 2, 3... com texto entre um e outro. Devolve a sequência e os buracos"""
     P={}
     for m in M:P.setdefault(int(m[2]),[]).append(m)
     best=None
-    for s in P.get(1,[]):
-        C=[s]
+    for s in P.get(1,[])+P.get(2,[])[:0]:
+        C={1:s};u=s;fal=[]
         for n in range(2,mx+1):
-            q=next((m for m in P.get(n,[]) if m.start()>C[-1].start()),None)
-            if not q:break
-            C.append(q)
-        if len(C)==mx:
-            v=C[-1].start()-s.start()
-            if v/mx>220 and (best is None or v<best[0]):best=(v,C)
-    return best[1] if best else []
+            q=next((m for m in P.get(n,[]) if m.start()>u.start()),None)
+            if not q or q.start()-u.start()>16000:fal.append(n);continue
+            C[n]=u=q
+        v=(u.start()-s.start())/max(1,len(C))
+        if v>220 and (best is None or (len(fal),v)<best[0]):best=((len(fal),v),C,fal)
+    if not best:return {},[]
+    C=best[1];ks=sorted(C)
+    for a,b in zip(ks[::-1][1:],ks[::-1]):    # se o mesmo número aparece duas vezes antes do seguinte, vale o último com título
+        w=[m for m in P[a] if C[a].start()<m.start()<C[b].start() and re.match(r' [A-ZÀ-Ú"“]{3,}[A-ZÀ-Ú ."“”/-]{4,}',T[m.end():m.end()+40])]
+        if w:C[a]=w[-1]
+    return C,best[2]
 def difere(x,V):
     """acha o parágrafo na outra edição e mostra só as letras diferentes"""
     import difflib
@@ -327,13 +331,15 @@ def tst(g,S,rel,dia,publica=True):
     import collections
     R=[];T=tst_junta('\n\x0c\n'.join(paginas(g,TSTF['trt3'])));V=nm('\n'.join(paginas(g,TSTF['trt2'])))
     for k,(lid,sg,nome,rot) in TSTL.items():
-        M=list(re.finditer(r'(?m)^ *('+re.escape(k)+r')[- ](\d{1,3})(?=[ \n])',T));mx=max([int(m[2]) for m in M if int(m[2])<=MAXT[k]+15] or [0]);C=corrente(M,mx)
-        if not C:mx=MAXT[k];C=corrente(M,mx)
-        it=[];vz=[];nao=[];est=[];sit=collections.Counter();par=0
-        for n,m in enumerate(C,1):
-            if n<len(C):f=C[n].start()
+        M=list(re.finditer(r'(?m)^[ •]*('+re.escape(k)+r') ?[-– ] ?(\d{1,3})(?!\d|, [IVX])',T));mx=MAXT[k];C,fal=corrente(M,mx,T)
+        it=[];vz=[];nao=[];est=[];sit=collections.Counter();par=0;ks=sorted(C)
+        for n in fal:
+            u=max([x for x in ks if x<n] or [0]);z=C[u] if u else None;w=[x.start() for x in re.finditer(r'(?<![\d-])'+str(n)+r'(?!\d)',T[z.start():z.start()+16000])][:3] if z else [];est.append(f'BURACO {n}: '+' // '.join(repr(T[z.start()+x-30:z.start()+x+90]) for x in w))
+        for g_,n in enumerate(ks):
+            m=C[n]
+            if g_+1<len(ks):f=C[ks[g_+1]].start()
             else:
-                q=re.compile(r'(?m)^ *(?:SUM|OJ-[A-Z0-9/]+|PN|TJP)[- ]\d+ |^ *[ÍI]NDICE').search(T,m.end());f=q.start() if q else m.end()+3000
+                q=re.compile(r'(?m)^\W*(?:(?:SUM|OJ-[A-Z0-9/]+|PN|TJP)[- ]\d+ |[ÍI]NDICE|ORIENTA[CÇ][OÕ]ES JURIS|PRECEDENTES NORMATIVOS|TEMAS DE I)').search(T,m.end());f=q.start() if q else m.end()+3000
             tit,cab,P=tst_bloco(T[m.end():f]);cx=bool(re.search(r'\(?cancelad[ao]\b(?! (?:o|a|os|as) (?:ite|al[ií]|inc))|cancelamento mantido',cab));r='cancelada' if cx else '';nota=[cab.rstrip('.')+'.'] if cab else []
             if not cx:sit[re.sub(r'\d+','9',cab)[:42]]+=1
             if not P:vz.append(n)
@@ -355,12 +361,12 @@ def tst(g,S,rel,dia,publica=True):
             a=dict(n=str(n),r=r,t=[tit]+(P or (['O livro oficial do TST traz só o título deste enunciado, sem o texto, porque ele foi cancelado.'] if r else [])))
             if nota:a['nota']='Observação do TST: '+' '.join(nota)
             it.append(a)
-        pod=[n for n in vz if not it[n-1]['r']];ok=len(C)>=MAXT[k] and not pod and not est
+        pod=[int(a['n']) for a in it if int(a['n']) in vz and not a['r']];ok=len(C)>=MAXT[k] and not pod and not est
         R.append(f'=== {"OK" if ok else "REPROVADA"} {nome}: {len(C)} de {mx}; sem texto e em vigor {pod}; sem texto e canceladas {len(vz)-len(pod)}; canceladas {sum(1 for a in it if a["r"])}; parágrafos {par}, diferentes no TRT-2 {len(nao)}; estranhas {len(est)}');R+=['  E '+x[:330] for x in est[:45]]
         if k=='SUM':R+=['  N '+x for x in nao[:130]]+['  situação das não canceladas: '+str(sit.most_common(60))]
         else:R+=['  N '+x for x in nao[:8]]+['  situação das não canceladas: '+str(sit.most_common(14))]
-        for n in {'SUM':(43,228,372,418,463)}.get(k,(min(mx,2),mx)):
-            if n<=len(it):R.append(f'  > {n} '+json.dumps(it[n-1],ensure_ascii=False)[:1100])
+        for a in it:
+            if int(a['n']) in {'SUM':(43,372,418,463),'PN':(1,2,120),'OJ-SDC':(5,6,38),'OJ-TP/OE':(7,10,11,12,13),'OJ-SDI1T':(26,79)}.get(k,(2,mx)):R.append('  > '+json.dumps(a,ensure_ascii=False)[:900])
         if ok and publica:grava(S,rel,lid,sg,nome,'https://www.tst.jus.br/jurisprudencia/livro-de-sumulas-ojs-e-pns',it,'Súmulas',f'{rot}, 1 a {mx}',dia,'sum')
     open('robo/rel_tst.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def tstver(g,S,rel,dia):tst(g,S,rel,dia,False)
