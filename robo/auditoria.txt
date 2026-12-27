@@ -1,5 +1,5 @@
-520 leis no site, 0 sem texto []
-Constituição 2; Códigos 14; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 1; Leis especiais: penal e processo penal 66; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 74; Leis especiais: civil, empresarial e processo 95; Leis especiais: trabalho e previdência 40; Polícias e segurança pública 25; Leis especiais: tributário 31; Criança, grupos protegidos e direitos humanos 37; Leis especiais: ambiental, agrário, saúde e educação 51; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 27
+521 leis no site, 0 sem texto []
+Constituição 2; Códigos 14; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 2; Leis especiais: penal e processo penal 66; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 74; Leis especiais: civil, empresarial e processo 95; Leis especiais: trabalho e previdência 40; Polícias e segurança pública 25; Leis especiais: tributário 31; Criança, grupos protegidos e direitos humanos 37; Leis especiais: ambiental, agrário, saúde e educação 51; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 27
 
 com | Código Comercial | Código Comercial | 457 art. | começa no 457, faltam [] | não consta/riscado ['543', '702'] | aviso: A Parte Primeira (arts. 1º a 456) foi revogada pelo Código Civil de 2002. Nos arts. 797 a 913, sobre quebras, o Planalto remete ao Decreto-lei 7.661/1945.
 comtu | Código Comercial, Título Único | Código Comercial: Título Único | 30 art. | aviso: Parte processual, de 1850. O Planalto remete ao Decreto-lei 1.608/1939 e à Lei 5.869/1973.
@@ -7,82 +7,31 @@ cpc | CPC | Código de Processo Civil | 1074 art. | não consta/riscado ['809']
 cp | CP | Código Penal | 434 art. | rubrica longa ['218-B', '266', '306']
 cpp | CPP | Código de Processo Penal | 853 art. | termina aberto ['632', '633', '634', '635', '636']
 ctb | CTB | Código de Trânsito Brasileiro | 391 art. | aviso: O Anexo II, sobre sinalização, é tratado em resoluções do Contran e não está aqui.
+l8069 | Lei 8.069 | Estatuto da Criança e do Adolescente | 329 art. | termina aberto ['233']
 l10257 | Lei 10.257 | Estatuto da Cidade | 62 art. | não consta/riscado ['53']
+lc123 | LC 123 | Estatuto da Microempresa | 134 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 l8137 | Lei 8.137 | Crimes contra a Ordem Tributária | 23 art. | não consta/riscado ['18']
 l13964 | Lei 13.964 | Pacote Anticrime | 20 art. | não consta/riscado ['4']
-d5948 | Decreto 5.948 | Política contra o Tráfico de Pessoas | 8 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d7724 | Decreto 7.724 | Regulamento da Lei de Acesso à Informação | 80 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
+l15190 | Lei 15.190 | Licenciamento Ambiental | 67 art. | termina aberto ['25']
 l8745 | Lei 8.745 | Contratação Temporária | 19 art. | não consta/riscado ['15']
-l9986 | Lei 9.986 | Pessoal das Agências Reguladoras | 41 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 d9203 | Decreto 9.203 | Governança Pública | 32 art. | não consta/riscado ['9']
 d8945 | Decreto 8.945 | Regulamento da Lei das Estatais | 79 art. | não consta/riscado ['75']
-d3100 | Decreto 3.100 | Regulamento das OSCIP | 36 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-d7845 | Decreto 7.845 | Informação Classificada | 60 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 l6015 | Lei 6.015 | Registros Públicos | 321 art. | não consta/riscado ['70-A']
 l5478 | Lei 5.478 | Ação de Alimentos | 29 art. | não consta/riscado ['19']
 l13465 | Lei 13.465 | Regularização Fundiária | 111 art. | aviso: Trechos vetados e depois promulgados pelo Congresso, que o Planalto traz no fim da página: (art. 3) I - o limite de crédito será de até R$ 140.000,00 (cento e quarenta mil reais) por beneficiário, podendo abranger até 100% (cem por cento) do valor dos itens objeto do financiamento, na forma do regulamento; (art. 3) IV - os valores limites estabelecidos nos incisos I e III deste artigo serão atualizados anualmente na mesma proporção da inflação apurada pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) da Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) ou índice que venha a substituí-lo.”
-l14597 | Lei 14.597 | Lei Geral do Esporte | 220 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
+d2044 | Decreto 2.044 | Letra de Câmbio e Nota Promissória | 57 art. | não consta/riscado ['30']
 l14382 | Lei 14.382 | Registros Públicos Eletrônicos | 21 art. | não consta/riscado ['11']
-l11076 | Lei 11.076 | Títulos do Agronegócio | 63 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 dl167 | Decreto-lei 167 | Crédito Rural | 84 art. | não consta/riscado ['10', '39']
 dl413 | Decreto-lei 413 | Crédito Industrial | 66 art. | não consta/riscado ['10']
 l14195 | Lei 14.195 | Ambiente de Negócios | 58 art. | não consta/riscado ['43']
-l13097 | Lei 13.097 | Concentração de Atos na Matrícula | 169 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-d9936 | Decreto 9.936 | Regulamento do Cadastro Positivo | 23 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l8036 | Lei 8.036 | FGTS | 49 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
+l11977 | Lei 11.977 | Minha Casa, Minha Vida | 106 art. | termina aberto ['12']
+d57663 | Decreto 57.663 | Lei Uniforme de Genebra | 78 art. | aviso: Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.
 l12815 | Lei 12.815 | Portos | 81 art. | não consta/riscado ['72']
-d3048 | Decreto 3.048 | Regulamento da Previdência Social | 470 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d6214 | Decreto 6.214 | Regulamento do BPC | 60 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d88777 | Decreto 88.777 | Regulamento das Polícias Militares | 48 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
 l4878 | Lei 4.878 | Policiais Federais e Civis do DF | 74 art. | não consta/riscado ['55']
-l9654 | Lei 9.654 | Carreira da Polícia Rodoviária Federal | 14 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 l13712 | Lei 13.712 | Indenização ao Policial Rodoviário Federal | 6 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l14967 | Lei 14.967 | Segurança Privada | 72 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l9883 | Lei 9.883 | ABIN e Sistema de Inteligência | 16 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-lc214 | LC 214 | Reforma Tributária: IBS, CBS e Imposto Seletivo | 580 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 l4729 | Lei 4.729 | Sonegação Fiscal | 12 art. | não consta/riscado ['2']
-l10833 | Lei 10.833 | Cofins Não Cumulativa | 95 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l10336 | Lei 10.336 | Cide-Combustíveis | 19 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
 l10684 | Lei 10.684 | Parcelamento Especial | 29 art. | não consta/riscado ['20', '21']
 l11941 | Lei 11.941 | Parcelamento de Débitos Federais | 80 art. | não consta/riscado ['74']
 dl1455 | Decreto-lei 1.455 | Bagagem e Perdimento | 49 art. | não consta/riscado ['13']
-d6306 | Decreto 6.306 | Regulamento do IOF | 75 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l13445 | Lei 13.445 | Migração | 125 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-d6040 | Decreto 6.040 | Povos e Comunidades Tradicionais | 6 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-l6938 | Lei 6.938 | Política Nacional do Meio Ambiente | 40 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l11350 | Lei 11.350 | Agentes Comunitários de Saúde | 32 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l13005 | Lei 13.005 | Plano Nacional de Educação (2014) | 14 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l15388 | Lei 15.388 | Plano Nacional de Educação (2026) | 37 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l11892 | Lei 11.892 | Institutos Federais | 23 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l11416 | Lei 11.416 | Servidores do Judiciário da União | 33 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l11697 | Lei 11.697 | Justiça do Distrito Federal | 92 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l10480 | Lei 10.480 | Quadro da AGU | 24 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l14687 | Lei 14.687 | Cargos no CNJ | 5 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-d678 | Decreto 678 | Pacto de São José da Costa Rica | 82 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d592 | Decreto 592 | Pacto dos Direitos Civis e Políticos | 53 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d591 | Decreto 591 | Pacto dos Direitos Econômicos, Sociais e Culturais | 31 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d40 | Decreto 40 | Convenção contra a Tortura (ONU) | 33 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d98386 | Decreto 98.386 | Convenção Interamericana contra a Tortura | 24 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d4377 | Decreto 4.377 | Discriminação contra a Mulher (CEDAW) | 30 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d1973 | Decreto 1.973 | Convenção de Belém do Pará | 25 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d10932 | Decreto 10.932 | Convenção Interamericana contra o Racismo | 22 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d6949 | Decreto 6.949 | Direitos das Pessoas com Deficiência | 50 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto. O preâmbulo está no Planalto.
-d99710 | Decreto 99.710 | Convenção sobre os Direitos da Criança | 54 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d3413 | Decreto 3.413 | Sequestro Internacional de Crianças | 45 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d3321 | Decreto 3.321 | Protocolo de São Salvador | 22 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d8767 | Decreto 8.767 | Desaparecimento Forçado | 45 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d4388 | Decreto 4.388 | Estatuto de Roma | 128 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d7030 | Decreto 7.030 | Convenção de Viena sobre Tratados | 85 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d5015 | Decreto 5.015 | Crime Organizado Transnacional (Palermo) | 41 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d5017 | Decreto 5.017 | Protocolo contra o Tráfico de Pessoas | 20 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d5687 | Decreto 5.687 | Convenção contra a Corrupção (Mérida) | 71 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d154 | Decreto 154 | Tráfico de Drogas (Viena, 1988) | 34 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d11491 | Decreto 11.491 | Crime Cibernético (Budapeste) | 48 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d8660 | Decreto 8.660 | Apostila da Haia | 15 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-d2044 | Decreto 2.044 | Letra de Câmbio e Nota Promissória | 57 art. | não consta/riscado ['30']
-d3956 | Decreto 3.956 | Convenção da Guatemala: Pessoas com Deficiência | 14 art. | aviso: Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.
-l8069 | Lei 8.069 | Estatuto da Criança e do Adolescente | 329 art. | termina aberto ['233']
-lc123 | LC 123 | Estatuto da Microempresa | 134 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l15190 | Lei 15.190 | Licenciamento Ambiental | 67 art. | termina aberto ['25'] | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
-l11977 | Lei 11.977 | Minha Casa, Minha Vida | 106 art. | termina aberto ['12']
 d3298 | Decreto 3.298 | Política da Pessoa com Deficiência | 60 art. | termina aberto ['59']
+sstf | Súmula STF | Súmulas do STF | 736 art. | aviso: O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.

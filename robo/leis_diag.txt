@@ -1,19 +1,5 @@
 ANEXO Lei Complementar 123/2006: 60 letras ANEXO VII / (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-ANEXO COM ARTIGO Lei 15.190/2025: "Art. 3º ................................................................................. / "Art. 4º ................................................................................. / "Art. 8º.................................................................................. / "Art. 9º.................................................................................. / "Art. 10. A autoridade ambiental competente assegurará procedimentos simplificados e prior / ANEXO / ¦Tipologia¦Distância (Km)¦¦ / ¦¦*Bioma Amazônia¦Demais Regiões¦ / ¦Implantação de Ferrovias¦8 km¦3 km¦ / ¦Duplicação de Ferrovias fora da faixa de domínio¦3 km¦2 km¦ / ¦Implantação de Dutos¦8 km¦5 km¦
-## Decreto 592/1992: ['sem assinatura no fim']
-  234: a) as assinaturas, ratificações e adesões recebidas em conformidade com o artigo 48;
-  235: b) a data de entrada em vigor do Pacto, nos termos do artigo 49, e a data em entrada em vigor de quaisquer emendas, nos termos do artigo 51.
-  236: ARTIGO 53
-  237: 1. O presente Pacto, cujos textos em chinês, espanhol, francês, inglês e russo são igualmente autênticos, será depositado nos arquivos da Organização 
-  238: 2. O Secretário-Geral da Organização das Nações Unidas encaminhará cópias autênticas do presente Pacto a todos os Estados mencionados no artigo 48.
-  239: Em fé do quê, os abaixo-assinados, devidamente autorizados por seus respectivos Governos, assinaram o presente Pacto, aberto à assinatura em Nova York
-## Decreto 6.949/2009: ['sem assinatura no fim']
-  403: Qualquer Estado Parte poderá denunciar o presente Protocolo mediante notificação por escrito ao Secretário-Geral das Nações Unidas. A denúncia tornar-
-  404: ʘArtigo 17
-  405: O texto do presente Protocolo será colocado à disposição em formatos acessíveis.
-  406: ʘArtigo 18
-  407: Os textos em árabe, chinês, espanhol, francês, inglês e russo e do presente Protocolo serão igualmente autênticos.
-  408: EM FÉ DO QUE os plenipotenciários abaixo assinados, devidamente autorizados para tanto por seus respectivos governos, firmaram o presente Protocolo.
+ANEXO Lei 13.712/2018: 130 letras ANEXO / Valor da Indenização / ¦Período trabalhado durante o repouso remunerado¦Valor devido¦ / ¦Seis horas¦R$ 420,00¦ / ¦Doze horas¦R$ 900,00¦
 ## : ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada a Constituição, exped / § 1º A primeira eleição para Presidente da República após a promulgaçã']
 ## : ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada a Constituição, exped / § 1º A primeira eleição para Presidente da República após a promulgaçã']
 ## : ['sem assinatura no fim']
@@ -120,7 +106,7 @@ ANEXO COM ARTIGO Lei 15.190/2025: "Art. 3º ....................................
   267: Transferência de condenados
   268: Art. 68. O condenado pela Justiça Militar de uma região, distrito ou zona pode cumprir pena em estabelecimento de outra região, distrito ou zona.
   269: CAPÍTULO II
-## : ['sem assinatura no fim', '2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
+## : ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
   428: DO INÍCIO DA PRESCRIÇÃO
   429: (Redação dada pelo Decreto-lei nº 1.535, de 13.4.1977
   430: Art. 149 - A prescrição do direito de reclamar a concessão das férias ou o pagamento da respectiva remuneração é contada do término do prazo mencionad
@@ -139,13 +125,7 @@ ANEXO COM ARTIGO Lei 15.190/2025: "Art. 3º ....................................
   448: Art. 153 - As infrações ao disposto neste Capítulo serão punidas com multas de valor igual a 160 BTN por empregado em situação irregular. (Redação dad
   449: Parágrafo único - Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, 
   450: CAPÍTULO V
-  3544: 10º Atuários
-  3545: 11º contábilistas
-  3546: 12º Professores (privados)
-  3547: 13º Escritores
-  3548: 14º Autores teatrais
-  3549: 15º Compositores artísticos, musicais e plásticos
-## : ['sem assinatura no fim', '2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
+## : ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
   428: DO INÍCIO DA PRESCRIÇÃO
   429: (Redação dada pelo Decreto-lei nº 1.535, de 13.4.1977
   430: Art. 149 - A prescrição do direito de reclamar a concessão das férias ou o pagamento da respectiva remuneração é contada do término do prazo mencionad
@@ -164,9 +144,3 @@ ANEXO COM ARTIGO Lei 15.190/2025: "Art. 3º ....................................
   448: Art. 153 - As infrações ao disposto neste Capítulo serão punidas com multas de valor igual a 160 BTN por empregado em situação irregular. (Redação dad
   449: Parágrafo único - Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, 
   450: CAPÍTULO V
-  3544: 10º Atuários
-  3545: 11º contábilistas
-  3546: 12º Professores (privados)
-  3547: 13º Escritores
-  3548: 14º Autores teatrais
-  3549: 15º Compositores artísticos, musicais e plásticos
