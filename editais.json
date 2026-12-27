@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-27",
- "hora": "01:06",
+ "hora": "01:15",
  "itens": [
   {
    "esf": "mun",
@@ -201,7 +201,7 @@
    "pag": "https://concursos.ufopa.edu.br/",
    "ed": "https://concursos.ufopa.edu.br/concursos/publicacoes/5/download/",
    "tipo": "s",
-   "id": "pa-ufopa-2"
+   "id": "pa-ufopa"
   },
   {
    "esf": "fed",
@@ -590,14 +590,14 @@
    "esf": "mun",
    "uf": "GO",
    "org": "Prefeitura de São Francisco de Goiás",
+   "cargos": "Auditor fiscal, analista, professor, médico e outros",
    "de": "2026-12-07",
    "ate": "2027-01-07",
    "banca": "Versátil",
    "pag": "https://portal.versatilsolucoesadm.com.br/edital/ver/52",
+   "ed": "https://versatilsolucoesadm.com.br/arquivo.php?file=edital/1/52/023fb6e4735c5af98ea901be02563760.pdf",
    "tipo": "c",
-   "id": "go-prefeitura-de-sao-francisco-de-goias",
-   "cargos": "Auditor fiscal, analista, professor, médico e outros",
-   "ed": "https://versatilsolucoesadm.com.br/arquivo.php?file=edital/1/52/023fb6e4735c5af98ea901be02563760.pdf"
+   "id": "go-prefeitura-de-sao-francisco-de-goias"
   },
   {
    "esf": "mun",
@@ -685,8 +685,8 @@
    "pag": "https://portal.imperioconcursos.com.br/edital/ver/182",
    "ed": "https://imperioconcursos.com.br/arquivo.php?file=edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf",
    "tipo": "c",
-   "desde": "2026-12-27",
    "jur": 1,
+   "desde": "2026-12-27",
    "id": "ms-prefeitura-de-tacuru"
   },
   {
@@ -699,7 +699,7 @@
    "pag": "https://concursos.ufopa.edu.br/",
    "ed": "https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/",
    "tipo": "c",
-   "id": "pa-ufopa"
+   "id": "pa-ufopa-2"
   },
   {
    "esf": "est",
@@ -851,8 +851,8 @@
    "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2586",
    "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf",
    "tipo": "c",
-   "desde": "2026-12-27",
    "jur": 1,
+   "desde": "2026-12-27",
    "id": "pr-consorcio-intermunicipal-multifinalitario-vale-do-piquiri-cimvap"
   },
   {
@@ -1162,6 +1162,20 @@
    "pag": "https://indepac.selecao.net.br/informacoes/133/",
    "tipo": "c",
    "id": "sp-instituto-de-previdencia-de-viradouro"
+  },
+  {
+   "esf": "fed",
+   "uf": "BR",
+   "org": "Universidade Federal de Santa Maria",
+   "cargos": "Professor",
+   "de": "2026-12-24",
+   "ate": "2027-01-22",
+   "banca": "Própria",
+   "pag": "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292",
+   "ed": "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "br-universidade-federal-de-santa-maria"
   },
   {
    "esf": "fed",
