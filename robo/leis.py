@@ -11,10 +11,10 @@ for(const n of N){const p=n.parentElement;if(!p||/^(SCRIPT|STYLE)$/.test(p.tagNa
 const a=N.find(n=>/^\\s*ANEXO/.test(n.data));
 if(a)for(const t of [...document.querySelectorAll('table')].filter(t=>!t.querySelector('table')&&(a.parentElement.compareDocumentPosition(t)&4||t.contains(a)))){const R=[...t.rows];if(R.length<2||Math.max(...R.map(r=>r.cells.length))<2)continue;
 const G=R.map(()=>[]);R.forEach((r,i)=>{let j=0;for(const c of r.cells){while(G[i][j]!=null)j++;const x=(c.innerText||'').replace(/\\s+/g,' ').trim();for(let k=0;k<Math.min(c.rowSpan||1,R.length-i);k++)for(let m=0;m<Math.min(c.colSpan||1,30);m++)G[i+k][j+m]=k||m?'':x;j+=c.colSpan||1}});
-if(G.some(g=>g.some(x=>x&&/^\\W*Art\\.? ?\\d/.test(x))))continue;
+if(G.some(g=>g.some(x=>x&&x.length>120&&/^\\W*Art\\.? ?\\d/.test(x))))continue;
 const cols=[...Array(Math.max(...G.map(g=>g.length))).keys()].filter(j=>G.some(g=>g[j]));const d=document.createElement('pre');d.textContent=G.filter(g=>g.some(x=>x)).map(g=>cols.length<2?g[cols[0]]:'¦'+cols.map(j=>g[j]||'').join('¦')+'¦').join('\\n');t.replaceWith(d)}
 return document.body.innerText}'''
-SIG=re.compile(r'^\W*(Bras[ií]lia|Rio de Janeiro|Pal[aá]cio|Senado Federal|C[aâ]mara dos Deputados|Congresso Nacional|Belo Horizonte|Rio)\b.{0,110}(\d{4}|Independ|Rep[uú]blica)|^\W*[A-ZÀ-Ú][a-zà-ú]+(?: [A-Za-zÀ-ú]+){0,3}, (?:em )?\d{1,2}[ºo°]? de [a-zç]+ de \d{4}\b',re.I)
+SIG=re.compile(r'^\W*(Sala das Sess[oõ]es|Bras[ií]lia|Rio de Janeiro|Pal[aá]cio|Senado Federal|C[aâ]mara dos Deputados|Congresso Nacional|Belo Horizonte|Rio)\b.{0,110}(\d{4}|Independ|Rep[uú]blica)|^\W*[A-ZÀ-Ú][a-zà-ú]+(?: [A-Za-zÀ-ú]+){0,3}, (?:em )?\d{1,2}[ºo°]? de [a-zç]+ de \d{4}\b',re.I)
 nm=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode())
 def era(y):return next((f'_ato{a}-{b}/{y}' for a,b in((2004,2006),(2007,2010),(2011,2014),(2015,2018),(2019,2022),(2023,2026)) if a<=y<=b),None)
 def urls(t,n,y):
@@ -147,6 +147,8 @@ FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direit
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
      'Decreto-lei 1.455/1976':[(r'(?m)^(\W*Art 14\. A Secretaria)',r'Art. 13 (Não consta na página do Planalto)\n\1')]}
 ANX={'Decreto 1.171/1994','Decreto 8.793/2016'}
+# diferenças já conferidas à mão: a página do Planalto não traz o número ou repete a nota
+FICA={'com':('518','732'),'comtu':('30',),'cpp':('194','611'),'cpm':('65',),'cppm':('457','459'),'clt':('922',)}
 ALIAS={'l10826':'desarm','l9507':'hd','l8009':'bf','l15378':'pac'}   # leis que já estavam no site com outro nome interno
 C='https://www2.camara.leg.br/legin/fed/decret/'
 # endereços oficiais fora do padrão
@@ -228,13 +230,18 @@ def processa(txt,rub=False,nome='',lid=''):
         elif f:pr.append(f'promulgado que não está no texto: {len(f)}: '+' / '.join(l[:70] for _,l in f[:3]))
     # anexos: tudo o que vem depois da assinatura, a partir da palavra ANEXO
     k=next((i for i,l in enumerate(resto) if re.match(r'^\W*ANEXO',l) or nome in ANX and re.match(r'^\W*(1\.? INTRODU|POL[IÍ]TICA NACIONAL DE INTELIG)',l)),None)
-    if k is not None and not na(resto[k:]):
+    if k is None:
+        z=max((i for i,l in enumerate(resto[:40]) if re.match(r'^\W*Este texto não substitui',l)),default=None);z2=next((i for i,l in enumerate(resto) if re.match(r'^\W*(Lista de servi|TABELA|QUADRO|AP[EÊ]NDICE)',l,re.I)),None)
+        if z is not None and len(nm(' '.join(resto[z+1:])))>200 and not na(resto[z+1:]):k=z+1
+        elif z2 is not None:k=z2
+    ruim=lambda l:AR.match(l) and l[:1]!='(' and l[:1]!='¦'
+    if k is not None and not any(ruim(l) for l in resto[k:]):
         A=[limpa(l) for l in resto[k:] if not re.match(r'^\W*(Este texto não substitui|\*|Download)',l)];f=next((i for i,l in enumerate(A) if re.search(r'partes vetadas|que promulg|mantid[ao]s? pelo Congresso',l)),None);A=A[:f]
         c=' '.join(re.sub(r'\W*ANEXO[\sIVXLC\d\-–A-Z.º]*(?=\(|$|\s)','',l) for l in A)
         if len(nm(so(c)))<60 and re.search('Revogad',c) or not c:pass
-        elif len(nm(so(c)))<120 or len(c)>250000:av='Os anexos desta norma não estão aqui. Consulte no Planalto.'
+        elif len(nm(so(c)))<120 or len(c)>250000:av='Os anexos desta norma não estão aqui. Consulte no Planalto.';DIAG.append(f'ANEXO {nome}: {len(c)} letras '+' / '.join(x[:90] for x in A[:8]))
         else:EX.append(('anexo','Anexos' if sum(bool(re.match(r'^\W*ANEXO',l)) for l in A)>1 else 'Anexo',A))
-    elif k is not None:av='Os anexos desta norma não estão aqui. Consulte no Planalto.'
+    elif k is not None:av='Os anexos desta norma não estão aqui. Consulte no Planalto.';DIAG.append(f'ANEXO COM ARTIGO {nome}: '+' / '.join(x[:90] for x in [l for l in resto[k:] if ruim(l)][:5]+resto[k:k+6]))
     if pr:diag(nome,G,it,pr,txt)
     if it is None:return None,pr,[],av
     out=[]
@@ -381,9 +388,24 @@ def main():
                 D={x['n']:x for x in it or [] if 'n' in x};c={n:nm(''.join(x['t'])) for n,x in D.items()};df=[n for n in a if a[n]!=c.get(n) and n[0].isdigit()];nv=[n for n in c if n not in a and n[0].isdigit()]
                 if M is None or len(df)+len(nv)<len(M[0])+len(M[1]):M=(df,nv,len(c),pr,D)
             rel.append(f'PROVA {lid}: {len(a)} artigos no site, {M[2]} relidos, diferentes {len(M[0])} {M[0][:25]}, só no Planalto {M[1][:25]} {[x[:160] for x in M[3][:3]]}')
-            for n in M[0][:14]:
-                x=' / '.join(Bs[n]['t']);y=' / '.join(M[4][n]['t']) if n in M[4] else '(não há)';k=next((i for i,(u,v) in enumerate(zip(x,y)) if u.lower()!=v.lower()),min(len(x),len(y)))
+            muda=[n for n in M[0]+M[1] if n not in FICA.get(lid,()) and n in M[4] and M[4][n]['t'] and len(nm(' '.join(M[4][n]['t'])))>4 and not re.search('[ʘʙ⟦⟧\ufffd]',' '.join(M[4][n]['t']))]
+            for n in [n for n in M[0]+M[1] if n not in FICA.get(lid,())][:14]:
+                x=' / '.join(Bs[n]['t']) if n in Bs else '(não havia)';y=' / '.join(M[4][n]['t']) if n in M[4] else '(não há)';k=next((i for i,(u,v) in enumerate(zip(x,y)) if u.lower()!=v.lower()),min(len(x),len(y)))
                 rel.append(f'    {n} site: …{x[max(0,k-40):k+130]}\n    {n} plan: …{y[max(0,k-40):k+130]}')
+            if muda and len(muda)<=40 and M[2]>=.98*len([n for n in a if n[0].isdigit()]):
+                J=json.load(open(f'lei-{lid}.json'));I=J['itens']
+                for n in muda:
+                    v=next((x for x in I if x.get('n')==n),None)
+                    if v:v['t']=M[4][n]['t']
+                    else:
+                        z=max((i for i,x in enumerate(I) if x.get('n','x')[0].isdigit() and key(x['n'])<key(n)),default=-1);I.insert(z+1,dict(n=n,r=M[4][n].get('r',''),t=M[4][n]['t']))
+                json.dump(J,open(f'lei-{lid}.json','w'),ensure_ascii=False,separators=(',',':'))
+                w=ficha(lid,f['sigla'],f['nome'],f['url'],I,'',dia);f.update(n=w['n'],fx=w['fx'],sx=w['sx']);rel.append(f'    ATUALIZADA {lid}: {muda}')
+            if lid=='clt' and '922' in M[4] and not any(x.get('n')=='anexo' for x in json.load(open('lei-clt.json'))['itens']):
+                T9=M[4]['922']['t'];z=next((i for i,x in enumerate(T9) if x.startswith('ANEXO')),None)
+                if z:J=json.load(open('lei-clt.json'));J['itens'].append(dict(n='anexo',r='Anexo',t=['#ANEXO']+T9[z+1:]));json.dump(J,open('lei-clt.json','w'),ensure_ascii=False,separators=(',',':'))
+        if not so_id or 'prova' in so_id:
+            if not any('não abriu' in r for r in rel if r.startswith('PROVA')):S['conferido']=dia
         b.close()
     auditoria(S)
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))

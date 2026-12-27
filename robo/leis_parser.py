@@ -18,7 +18,7 @@ def prep(txt):
     txt=re.sub(r'\b(?=[IVXl]*l)(?=[IVXl]*[IVX])[IVXl]{2,5}\b',lambda m:m[0].replace('l','I'),txt)
     txt=re.sub(r'(?m)^\s*P A R T E +G E R A L','PARTE GERAL',txt);txt=re.sub(r'(?m)^\s*P A R T E +E S P E C I A L','PARTE ESPECIAL',txt)
     txt=re.sub(r'(?m)^(\s*Art\. ?\d+[º°o]?)([A-Z])\. ',r'\1-\2. ',txt)
-    txt=re.sub(r'\bIhe(s?)\b',r'lhe\1',txt);txt=re.sub(r'(?m)^arágrafo','Parágrafo',txt)
+    txt=re.sub(r'\bIhe(s?)\b',r'lhe\1',txt);txt=re.sub(r'(?m)^(\s*)arágrafo',r'\1Parágrafo',txt)
     L=[]
     for l in txt.split('\n'):
         l=l.strip()
@@ -155,6 +155,7 @@ def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):
             if k>ult and k[0]-ult[0]<=gap+(500 if ult==(0,) else 0) and n not in extra.get('cita',[]):
                 if k[0]-ult[0]>1 and ult!=(0,):log(nome,'salto',ult[0],'→',n)
                 r='';ant=[x for x in descarrega(0) if re.search(r'[A-Za-zÀ-ú]{3}',so(x))]
+                if ant and it and 'n' in it[-1] and not rubricas and so(it[-1]['t'][-1]).endswith(':'):it[-1]['t']+=[limpa(x) for x in ant];ant=[]   # lista sem marcador do artigo anterior
                 cab=[]
                 while ant and re.search(r'[A-ZÀ-Ú]{4}',so(ant[0])) and not re.search(r'[a-zà-ú]{2}',so(ant[0])):cab.append(limpa(so(ant.pop(0)).strip(' .”“')))
                 if cab:it.append(dict(h=5,t=' '.join(cab)))
