@@ -1,212 +1,40 @@
-  ? ('39', '§3', None, None, None)
-         v='.' s='II - nos crimes de responsabilidade, após a instrução do processo pela Assembleia' ['- Redação original']
-         v='§ 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, ce' s='' []
-      >> v='.' s='§ 3º O Governador não estará sujeito à prisão por infrações penais comuns, enquanto não so' ['- Declarado Inconstitucional pela ADIN no 1012.3. Mérito julgado procedente. D.J. de 24-11-1995.', '- Redação original']
-         v='.' s='§ 4º O Governador, na vigência de seu mandato, não pode ser responsabilizado por atos estr' ['- Declarado Inconstitucional pela ADIN nº 1012.3. Mérito julgado procedente. D.J. de 24-11-1995.', '- Redação original']
-         v='SEÇÃO IV' s='' []
-  ? ('39', '§4', None, None, None)
-         v='§ 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, ce' s='' []
-         v='.' s='§ 3º O Governador não estará sujeito à prisão por infrações penais comuns, enquanto não so' ['- Declarado Inconstitucional pela ADIN no 1012.3. Mérito julgado procedente. D.J. de 24-11-1995.', '- Redação original']
-      >> v='.' s='§ 4º O Governador, na vigência de seu mandato, não pode ser responsabilizado por atos estr' ['- Declarado Inconstitucional pela ADIN nº 1012.3. Mérito julgado procedente. D.J. de 24-11-1995.', '- Redação original']
-         v='SEÇÃO IV' s='' []
-         v='DOS SECRETÁRIOS DE ESTADO' s='' []
-  ? ('48', '§5', None, None, None)
-         v='§ 4º O juiz titular residirá na respectiva comarca, salvo autorização do Tribunal.' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='' s='§ 4º O magistrado residirá na respectiva comarca.' ['- Redação original']
-      >> v='' s='§ 5º As comarcas de terceira entrância deverão funcionar em dois expedientes, tanto nas fu' []
-         v='Art. 49. O ingresso na carreira, cujo cargo inicial é o de juiz de direito substituto, dep' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='' s='Art. 49. O ingresso na carreira, cujo cargo inicial é o de Juiz Substituto, dependerá de a' ['- Redação original']
-  ? ('51', None, 'II', None, None)
-         v='Art. 51. A promoção dos integrantes da carreira dar-se-á, de entrância a entrância, altern' s='' []
-         v='I - é obrigatória a promoção de Juiz que figure, por três vezes consecutivas ou cinco alte' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-      >> v='' s='II - a promoção por merecimento pressupõe cumprir o interstício de dois anos de exercício ' ['- Redação original']
-         v='' s='III - a lista de merecimento será formada pelos três juízes mais votados em sessão plenári' ['- Revogado pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010, art. 5º, VII.']
-         v='' s='IV - as comarcas vagas serão providas no prazo de trinta dias no caso de promoção ou remoç' ['- Revogado pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010, art. 5º, VII.']
-  ? ('57', '§1', None, None, None)
-         v='Art. 57. A Justiça Militar é constituída, em primeiro grau, pelos juízes de direito e pelo' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='' s='Art. 57. A Justiça Militar é constituída, em primeiro grau, pelos Conselhos de Justiça Mil' ['- Redação original']
-      >> v='' s='§ 1º Os Conselhos de Justiça Militar compõem-se de cinco Juízes Auditores, sendo dois dele' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='' s='§ 2º Os Juízes Auditores dos Conselhos de Justiça Militar, de carreira militar, serão indi' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='' s='§ 3º Haverá, no mínimo, três Conselhos de Justiça Militar na Capital e pelo menos um nas c' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-  ? ('57', '§2', None, None, None)
-         v='' s='Art. 57. A Justiça Militar é constituída, em primeiro grau, pelos Conselhos de Justiça Mil' ['- Redação original']
-         v='' s='§ 1º Os Conselhos de Justiça Militar compõem-se de cinco Juízes Auditores, sendo dois dele' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-      >> v='' s='§ 2º Os Juízes Auditores dos Conselhos de Justiça Militar, de carreira militar, serão indi' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='' s='§ 3º Haverá, no mínimo, três Conselhos de Justiça Militar na Capital e pelo menos um nas c' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='§ 4º O Juiz Auditor goza dos mesmos direitos e vantagens e se submete às mesmas restrições' s='' []
-  ? ('57', '§3', None, None, None)
-         v='' s='§ 1º Os Conselhos de Justiça Militar compõem-se de cinco Juízes Auditores, sendo dois dele' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='' s='§ 2º Os Juízes Auditores dos Conselhos de Justiça Militar, de carreira militar, serão indi' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-      >> v='' s='§ 3º Haverá, no mínimo, três Conselhos de Justiça Militar na Capital e pelo menos um nas c' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='§ 4º O Juiz Auditor goza dos mesmos direitos e vantagens e se submete às mesmas restrições' s='' []
-         v='' s='Art. 58. Aos Conselhos de Justiça Militar competem processar e julgar policiais militares ' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-  ? ('58', None, None, None, None)
-         v='' s='§ 3º Haverá, no mínimo, três Conselhos de Justiça Militar na Capital e pelo menos um nas c' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='§ 4º O Juiz Auditor goza dos mesmos direitos e vantagens e se submete às mesmas restrições' s='' []
-      >> v='' s='Art. 58. Aos Conselhos de Justiça Militar competem processar e julgar policiais militares ' ['- Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008.', '- Redação original']
-         v='Art. 58-A. Compete à Justiça Militar estadual processar e julgar os militares do Estado, n' s='' ['- Acrescido pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010, art. 3º.']
-         v='Parágrafo único. Compete aos juízes de direito do juízo militar processar e julgar, singul' s='' ['- Acrescido pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010, art. 3º.']
-  ? ('75', '§2', None, None, None)
-         v='§ 1º Ocorrendo a vacância nos dois últimos anos do período de governo, a eleição para ambo' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='§ 1º Ocorrendo a vacância no terceiro ano do período de governo, a eleição para ambos os c' s='' ['- Redação original']
-      >> v='' s='§ 2º Ocorrendo a vacância no último ano do período de governo, serão, sucessivamente, cham' ['- Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, ADIN nº 3.549-5, D.O.U. de 20-11-2007.']
-         v='§ 3º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.' s='' ['- Acrescido pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='Art. 76. Perderá o mandato o Prefeito que assumir outro cargo ou função na administração p' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-  ? ('80', '§u', None, None, None)
-         v='' s='§ 1º Os Conselheiros do Tribunal de Contas dos Municípios serão escolhidos:' ['- Redação dada pela Emenda Constitucional nº 21, de 4-11-1997, D.O. de 6-11-1997.']
-         v='' s='§ 1º Os Conselheiros do Tribunal de Contas dos Municípios serão escolhidos:' ['- Revogado pela Emenda Constitucional nº 19, de 10-9-1997, D.O. de 18-9-1997, art. 2º.', '- Redação dada pela Emenda Constitucional nº 8, de 17-8-1994, D.A. de 19-8-1994.']
-      >> v='' s='Parágrafo único. Ao Tribunal de Contas dos Municípios, além de outras outorgadas por lei, ' ['- Redação original']
-         v='I - mais de trinta e cinco e menos de sessenta e cinco anos de idade;' s='' ['- Redação dada pela Emenda Constitucional nº 23, de 9-12-1998, D.O. de 18-12-1998.']
-         v='' s='I - quatro pela Assembleia Legislativa;' ['- Redação dada pela Emenda Constitucional nº 21, de 4-11-1997, D.O. de 6-11-1997.']
-  ? ('92-A', None, None, None, None)
-         v='§ 12. É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40' s='' ['- Acrescido pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='§ 13. Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso X' s='' ['- Acrescido pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-      >> v='' s='Art. 92-A. A representação judicial, a consultoria e o assessoramento jurídicos das autarq' ['- Dispositivo declarado inconstitucional pela ADI/5215 (8620189-94.2015.1.00.0000).', '- Acrescido pela Emenda Constitucional nº 50, de 11-12-2014, D.O. de 22-12-2014.']
-         v='Art. 93 . Ao servidor da administração direta e indireta, de qualquer dos Poderes do Estad' s='' ['- Redação dada pela Emenda Constitucional nº 46, de 9-9-2010, D.O. de 7-12-2010.']
-         v='' s='Art. 93. Ao servidor da administração direta, autárquica e fundacional, ou indireta, de qu' ['- Redação original']
-  ? ('adct 40', '§u', None, None, None)
-         v='§ 1º Sem prejuízo ao disposto no caput deste artigo, o Estado de Goiás deverá adotar, a pa' s='' ['- Renumerado para § 1º pela Emenda Constitucional nº 88, de 16-12-2025, D.O. Supl de 17-12-2025.']
-         v='§ 2º Lei complementar estadual regulamentará o MFS referido no caput deste artigo.' s='' ['- Acrescido pela Emenda Constitucional nº 88, de 16-12-2025, D.O. Supl de 17-12-2025.']
-      >> v='' s='Parágrafo único. Sem prejuízo do disposto no caput, o Estado de Goiás deverá adotar as med' ['- Redação dada pela Emenda Constitucional nº 78, de 6-12-2023, S.D.O. de 7-12-2023.']
-         v='' s='Parágrafo único. Sem prejuízo no disposto no caput, para os exercícios de 2021, 2022 e 202' ['- Redação dada pela Emenda Constitucional nº .']
-         v='.' s='Parágrafo único. Para o exercício de 2021, o Estado de Goiás deverá adotar as medidas nece' ['- Acrescido pela Emenda Constitucional nº.']
-ADCT na linha 1950 de 2249: ['Art. 181-B . Nos termos do art. 249 da Constituição da República Federativa do Brasil, com o objetivo de assegurar recursos para o pagamento de proventos de aposentadoria e pensões concedidas aos respectivos servidores e seus dependentes, em adição aos recursos dos respectivos tesouros, o Estado e os Municípios poderão constituir fundos integrados pelos recursos provenientes de contribuições e por bens, direitos e ativos de qualquer natureza, mediante lei que disporá sobre a natureza e a administração desses fundos. (Incluído pela Emenda Constitucional nº 66, de 17-12-2020)', 'Parágrafo único. Após a constituição dos fundos a que se refere o caput deste artigo, fica vedada a sua extinção sem a autorização do órgão fiscalizador federal competente, sob pena de responsabilização do agente público que der causa. (Incluído pela Emenda Constitucional nº 66, de 17-12-2020)', 'ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS', 'Art. 1º O Governador do Estado, o Presidente do Tribunal de Justiça do Estado e os Deputados Estaduais prestarão compromisso de manter, defender e cumprir esta Constituição, no ato e na data de sua promulgação.', 'Art. 2º (Revogado pela Emenda Constitucional nº 8, de 17-8-1994)']
-=== OK Constituição de Goiás: 203 partes, vai até 181, faltam [], [] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '51 III', '57 §4', '68 §7', '75 §3', '124 V'] ; riscado sem substituto: 12
+  ? 48.§5: § 5º As comarcas de terceira entrância deverão funcionar em dois expedientes, tanto nas funções judicantes qua
+  ? 51.II: II - a promoção por merecimento pressupõe cumprir o interstício de dois anos de exercício na respectiva entrân
+ADCT na linha 1960 de 2261: ['Art. 181-B . Nos termos do art. 249 da Constituição da República Federativa do Brasil, com o objetivo de assegurar recursos para o pagamento de proventos de aposentadoria e pensões concedidas aos respectivos servidores e seus dependentes, em adição aos recursos dos respectivos tesouros, o Estado e os Municípios poderão constituir fundos integrados pelos recursos provenientes de contribuições e por bens, direitos e ativos de qualquer natureza, mediante lei que disporá sobre a natureza e a administração desses fundos. (Incluído pela Emenda Constitucional nº 66, de 17-12-2020)', 'Parágrafo único. Após a constituição dos fundos a que se refere o caput deste artigo, fica vedada a sua extinção sem a autorização do órgão fiscalizador federal competente, sob pena de responsabilização do agente público que der causa. (Incluído pela Emenda Constitucional nº 66, de 17-12-2020)', 'ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS', 'Art. 1º O Governador do Estado, o Presidente do Tribunal de Justiça do Estado e os Deputados Estaduais prestarão compromisso de manter, defender e cumprir esta Constituição, no ato e na data de sua promulgação.', 'Art. 2º (Revogado pela Emenda Constitucional nº 8, de 17-8-1994)']
+=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '68 §7', '124 V', '124 IV', '157 VI', '159 II'] ; riscado sem substituto: 2
+  > 39 [] Art. 39. Admitida a acusação contra o Governador, por dois terços da Assembleia Legislativa, será ele submetido a julgamento, pelo Superior Tribunal de Justiça nas infrações penais comuns e pela Assembleia Legislativa por crimes de responsabilidade. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 1º O Governador ficará suspenso de suas funções: | I - nas infrações penais comuns, se recebida, pelo Superior Tribunal de Justiça, a denúncia ou queixa-crime; | II - nos crimes de responsabilidade, após a instauração do processo pela Assembleia. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Governador, sem prejuízo do regular prosseguimento do processo. | § 3º (Declarado Inconstitucional pela ADIN no 1012.3. Mérito julgado procedente. D.J. de 24-11-1995) | § 4º (Declarado Inconstitucional pela ADIN nº 1012.3. Mérito julgado procedente. D.J. de 24-11-1995)
+  > 48 [] Art. 48. Os Juízes de Direito, integrando a magistratura de carreira, exercem a jurisdição comum de primeiro grau nas comarcas e juízos, nos termos da lei de organização e divisão judiciárias. | § 1º (Revogado pela Emenda Constitucional nº 46, de 9-9-2010) | § 2º Na organização judiciária do Estado, não se admitirá o funcionamento de varas cujas competências se fixem por razões de capacidade econômica das partes. | § 3º Durante o período não coberto pelo expediente forense haverá desembargador de plantão no Tribunal de Justiça, e juiz, em todas as comarcas, inclusive em finais de semana e feriados, com competência plena para todas as causas cíveis e criminais que demandem atendimento de urgência. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 4º O juiz titular residirá na respectiva comarca, salvo autorização do Tribunal. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 5º (sem texto em vigor: riscado na página oficial do Estado)
+  > 51 [] Art. 51. A promoção dos integrantes da carreira dar-se-á, de entrância a entrância, alternadamente, por antiguidade e merecimento, observando-se os seguintes critérios: | I - é obrigatória a promoção de Juiz que figure, por três vezes consecutivas ou cinco alternadas, em lista de merecimento; II a promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e integrar o juiz a primeira quinta parte da lista de antiguidade desta, salvo se não houver com tais requisitos, quem aceite o lugar vago; (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | II - (sem texto em vigor: riscado na página oficial do Estado) | III - (Revogado pela Emenda Constitucional nº 46, de 9-9-2010) | IV - (Revogado pela Emenda Constitucional nº 46, de 9-9-2010) | V - aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade e presteza no exercício da jurisdição e pela frequência e aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento; (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | VI - na apuração da antiguidade, o Tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação; (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | VII - não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-
+  > 57 [] Art. 57. A Justiça Militar é constituída, em primeiro grau, pelos juízes de direito e pelos Conselhos de Justiça Militar e, em segundo, pelo Tribunal de Justiça competente. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 1º (Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008) | § 2º (Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008) | § 3º (Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008) | § 4º O Juiz Auditor goza dos mesmos direitos e vantagens e se submete às mesmas restrições cominadas aos juízes de direito.
+  > 58 [] Art. 58. (Declarada Inconstitucionalidade pela ADIN nº 471-9, D.O.U. de 12-9-2008)
+  > 75 [] Art. 75. Vagando os cargos de Prefeito e Vice-Prefeito, far-se-á a eleição noventa dias depois de aberta a última vaga. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 1º Ocorrendo a vacância nos dois últimos anos do período de governo, a eleição para ambos os cargos será feita trinta dias depois de aberta a última vaga, pela Câmara Municipal, na forma da lei. (Redação dada pela Emenda Constitucional nº 46, de 9-9-2010) | § 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, ADIN nº 3.549-5, D.O.U. de 20-11-2007) | § 3º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores. (Incluído pela Emenda Constitucional nº 46, de 9-9-2010)
+  > 92-A [] Art. 92-A (Dispositivo declarado inconstitucional pela ADI/5215 (8620189-94.2015.1.00.0000))
   fim: II - os representantes dos contribuintes serão nomeados por indicações das Feder / III - serão nomeados conselheiros suplentes, em número de seis para cada represe / Parágrafo único. O contribuinte ou responsável por obrigação fiscal tem capacida / Art. 181-A . A lei disciplinará o uso de meio eletrônico nas prestações de conta / Art. 181-B . Nos termos do art. 249 da Constituição da República Federativa do B / Parágrafo único. Após a constituição dos fundos a que se refere o caput deste ar
-  adct 'Art. 43 . Será responsabilizado, na forma da lei, o ordenador de despesa que der causa ao descumprim' s='' ['- Revogado pela Emenda Constitucional nº 66, de 17-12-2020, D.O. de 22-12-2020, art. 3º.', '- Acrescido pela Emenda Constitucional nº 54, de 2-6-2017, S.D.O. de 2-6-2017.']
-  adct 'Art. 44. Aplicam-se, no exercício seguinte ao descumprimento do limite previsto no art. 41, as segui' s='' ['- Redação dada pela Emenda Constitucional nº 66, de 17-12-2020. D.O. 22-12-2020.']
-  adct 'Art. 44 . No caso do art. 43, aplicam-se, no exercício seguinte ao descumprimento do limite ali prev' s='' ['- Acrescido pela Emenda Constitucional nº 54, de 2-6-2017, S.D.O. de 2-6-2017.']
-  adct 'Art. 45. A partir do exercício financeiro de 2018, as aplicações mínimas de recursos pelo Estado:' s='' ['- Revogado pela Emenda Constitucional nº , art. 3º.', '- Redação dada pela Emenda Constitucional nº 55, de 12-9-2017, D.O. de 21-9-2017, art. 2º.']
-  adct 'Art. 45. A partir do exercício financeiro de 2017, as aplicações mínimas de recursos pelo Estado:' s='' ['- Acrescido pela Emenda Constitucional nº 54, de 2-6-2017, S.D.O. de 2-6-2017.']
-  adct '' s='Art. 46. Além da limitação prevista no art. 41, o NRF ainda consiste na adoção, no âmbito do Poder E' ['- Revogado pela Emenda Constitucional nº 88, de 16-12-2025, D.O. Supl de 17-12-2025, art. 2º, II.', '- Redação dada pela Emenda Constitucional nº 69, de 30-6-2021, D.O. de 2-7-2021.']
-  adct '' s='Art. 46-B. Na vigência do RRF, as promoções, progressões e preenchimento de vacâncias serão permitid' ['- Revogado pela Emenda Constitucional nº 88, de 16-12-2025, D.O. Supl de 17-12-2025 , art. 2º, II.', '- Acrescido pela Emenda Constitucional nº 69, de 30-6-2021, D.O. de 2-7-2021..']
-  adct 'Art. 47. Na execução orçamentária do exercício de 2019, a obrigatoriedade de que trata o § 10 do art' s='' ['- Acrescido pela Emenda Constitucional nº 62, de 29-10-2019, D.O. de 5-11-2019']
-  adct 'Art. 48. É assegurada a execução dos convênios municipais bem como das emendas impositivas de que tr' s='' ['- Acrescido pela Emenda Constitucional nº 67, de 28-12-2020, D.O. de 30-12-2020..']
-=== REPROVADA ADCT de Goiás: 48 partes, vai até 48, faltam [45], ['faltam artigos [45]'] [] ; riscado sem substituto: 12
+=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 2
+  > 1 [] Art. 1º O Governador do Estado, o Presidente do Tribunal de Justiça do Estado e os Deputados Estaduais prestarão compromisso de manter, defender e cumprir esta Constituição, no ato e na data de sua promulgação.
+  > 40 [] Art. 40. Fica instituído, a partir do exercício de 2026, o Marco Fiscal da Sustentabilidade - MFS, ao qual se sujeitam o Poder Executivo, o Poder Legislativo, o Poder Judiciário, o Tribunal de Contas do Estado de Goiás - TCE-GO, o Tribunal de Contas dos Municípios do Estado de Goiás - TCM, o Ministério Público do Estado de Goiás - MPGO, a Defensoria Pública do Estado de Goiás - DPEGO, as respectivas administrações diretas, os fundos, as autarquias, as fundações e as empresas estatais dependentes, nos termos dos arts. 41 a 44 deste Ato das Disposições Constitucionais Transitórias - ADCT. (Redação dada pela Emenda Constitucional nº 88, de 16-12-2025) | § 1º Sem prejuízo ao disposto no caput deste artigo, o Estado de Goiás deverá adotar, a partir de 2026, as medidas necessárias para cumprir a limitação de crescimento da despesa primária estabelecida na Lei Complementar federal nº 212, de 13 de janeiro de 2025, e em suas alterações, observados também os atos normativos complementares editados pela União. (Renumerado pela Emenda Constitucional nº 88, de 16-12-2025) | § 2º Lei complementar estadual regulamentará o MFS referido no caput deste artigo. (Incluído pela Emenda Constitucional nº 88, de 16-12-2025)
+  > 45 [Revogado] Art. 45. (Revogado)
+  > 46 [Revogado] Art. 46. (Revogado pela Emenda Constitucional nº 88, de 16-12-2025)
   fim: Da Comunicação Social (art. 169) / CAPÍTULO VI / Da Família, da Criança e do Adolescente, do Idoso e do Deficiente Portador de De / TÍTULO VII / DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS (arts. 175 a 181) ATO DAS DISPOSIÇÕES CON / Este texto não substitui o publicado no D.O de 05/10/1989
-  ? ('202', None, 'LI', None, None)
-         v='L - exercer advocacia administrativa, patrocinando interesse legítimo, direta ou indiretam' s='' []
-         v='penalidade: suspensão de 61 (sessenta e um) a 90 (noventa) dias;' s='' []
-      >> v='' s='LI - praticar, culposamente, ato definido em Lei como de improbidade administrativa:' []
-         v='' s='penalidade: suspensão de 61 (sessenta e um) a 90 (noventa) dias;' ['- Revogado pela Lei nº 24.414, de 3-7-2026, art. 5º, II.']
-         v='LII - discriminar, no recinto da repartição ou no exercício do cargo, qualquer pessoa em v' s='' []
-=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 LII', '202 com 17037 letras'] ; riscado sem substituto: 1
+  ? 202.LI: LI - praticar, culposamente, ato definido em Lei como de improbidade administrativa:
+=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 com 17100 letras'] ; riscado sem substituto: 1
   fim: Art. 297. Esta Lei entra em vigor após decorridos 180 (cento e oitenta) dias apó / Parágrafo único. Durante o período referido no caput, os Poderes e órgãos abrang / PALÁCIO DO GOVERNO DO ESTADO DE GOIÁS, em Goiânia, 28 de janeiro de 2020, 132º d / RONALDO RAMOS CAIADO / Governador do Estado / Este texto não substitui o publicado no D.O de 29/01/2020
-  ? ('54', '§u', None, None, None)
-         v='d) Papiloscopista Policial da 3ª Classe.' s='' ['- Acrescido pela Lei nº 18.753, de 29-12-2014.']
-         v='§ 1º Os cargos de Delegado de Polícia Substituto, Escrivão de Polícia de 3ª Classe, Agente' s='Parágrafo único.' ['- Constituído §1º pela Lei nº 24.401, de 29-6-2026.']
-      >> v='' s='Parágrafo único. Os cargos de Delegado de Polícia Substituto, Escrivão de Polícia Substitu' ['- Redação dada pela Lei nº 19.275, de 28-04-2016.']
-         v='' s='Parágrafo único. Os cargos de Delegado de Polícia Substituto, Escrivão de Polícia da 3ª Cl' ['- Redação dada pela Lei nº 18.753, de 29-12-2014.']
-         v='' s='Parágrafo único. Os cargos de Delegado de Polícia Substituto, Escrivão de Polícia da 3ª Cl' ['- Redação dada pela Lei nº 17.691, de 04-07-2012.']
-=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 1
+=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 0
   fim: ¦ ¦ ¦I¦ ¦ ¦ ¦ / ¦ ¦1ª CLASSE¦-¦158¦158¦158¦ / ¦ ¦2ª CLASSE¦-¦110¦110¦110¦ / ¦ ¦SUBSTITUTO¦-¦145¦114¦83¦ / ¦TOTAIS¦ ¦ ¦536¦536¦536¦ / Este texto não substitui o publicado no D.O de 29/01/2010
-  ? ('11', '§u', None, None, None)
-         v='VII - não tenha exercido atividades prejudiciais ou perigosas à Segurança Nacional.\n - Acr' s='' []
-         v='§ 1º O candidato realizará o curso de formação a que se refere o inciso VI na condição de ' s='' []
-      >> v='' s='Parágrafo único. O disposto neste artigo e no anterior aplica-se, também, aos candidatos a' []
-         v='§ 2º O ingresso no Quadro de Oficiais da Polícia Militar - QOPM far-se-á no Posto de 2º (s' s='' []
-         v='- Redação dada pela Lei nº 20.131, de 14-06-2018. \n - Declarado Inconstitucional pela ADI ' s='§ 3º Não se aplica o limite máximo de idade a que se refere o inciso V do caput deste arti' []
-  ? ('49', '§1', None, None, None)
-         v='n) tratamento de saúde por conta integral do IPASGO, nas enfermidades contraídas em serviç' s='' []
-         v='Parágrafo único. A percepção da remuneração ou melhoria da mesma, de que trata o item II d' s='' ['- Vide Lei no 8.225, de 25-4-1977, art.92.', '- Vide Lei no 11.866, de 28-12-1992, art. 68.']
-      >> v='' s='§ 1º A percepção da remuneração ou melhoria da mesma, de que trata o item II deste artigo,' []
-         v='a) o Oficial PM que contar mais de trinta (30) anos de serviço, após ingressar na inativid' s='' []
-         v='' s='a) VETADA;' []
-  ? ('87', '§2', None, None, None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='§ 1º No caso do Policial-Militar haver realizado qualquer curso ou estágio de duração supe' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 16.' s='§ 2º Não será concedida transferência para a reserva remunerada, a pedido, ao policial mil' []
-      >> v='' s='§ 2º Não será concedida transferência para reserva remunerada, a pedido, ao Policial-Milit' []
-         v='' s='I - estiver respondendo a inquérito ou processo em qualquer jurisdição; e' []
-         v='' s='II - estiver cumprindo pena de qualquer natureza.' []
-  ? ('87', '§2', 'I', None, None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 16.' s='§ 2º Não será concedida transferência para a reserva remunerada, a pedido, ao policial mil' []
-         v='' s='§ 2º Não será concedida transferência para reserva remunerada, a pedido, ao Policial-Milit' []
-      >> v='' s='I - estiver respondendo a inquérito ou processo em qualquer jurisdição; e' []
-         v='' s='II - estiver cumprindo pena de qualquer natureza.' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='Art. 90 A transferência "ex-officio" para a reserva remunerada dar-se-á sempre que o polic' []
-  ? ('87', '§2', 'II', None, None)
-         v='' s='§ 2º Não será concedida transferência para reserva remunerada, a pedido, ao Policial-Milit' []
-         v='' s='I - estiver respondendo a inquérito ou processo em qualquer jurisdição; e' []
-      >> v='' s='II - estiver cumprindo pena de qualquer natureza.' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='Art. 90 A transferência "ex-officio" para a reserva remunerada dar-se-á sempre que o polic' []
-         v='- Redação dada pela Lei nº 15.730, de 04-07-2006.' s='Art. 90 A transferência “ex-officio” para a reserva remunerada dar-se-á sempre que o polic' []
-  ? ('90', None, None, None, None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='Art. 90 A transferência "ex-officio" para a reserva remunerada dar-se-á sempre que o polic' []
-         v='- Redação dada pela Lei nº 15.730, de 04-07-2006.' s='Art. 90 A transferência “ex-officio” para a reserva remunerada dar-se-á sempre que o polic' []
-      >> v='' s='Art. 90. A transferência "ex officio" para reserva remunerada verificar-se-á sempre que o ' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='I - atingir a idade de 62 (sessenta e dois) anos;' []
-         v='- Redação dada pela Lei nº 17.370, 14-07-2011.' s='I - atingir 30 (trinta) anos de efetivo serviço na Polícia Militar do Estado de Goiás;' []
-  ? ('90', None, 'I', None, None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='I - atingir a idade de 62 (sessenta e dois) anos;' []
-         v='- Redação dada pela Lei nº 17.370, 14-07-2011.' s='I - atingir 30 (trinta) anos de efetivo serviço na Polícia Militar do Estado de Goiás;' []
-      >> v='' s='I - atingir as seguintes idades limites:' []
-         v='' s='a) no Quadro de Oficiais PM (QOPM) e Quadro de Oficiais Bombeiros (QOBM):' []
-         v='' s='' []
-  ? ('90', None, 'I', 'a', None)
-         v='- Redação dada pela Lei nº 17.370, 14-07-2011.' s='I - atingir 30 (trinta) anos de efetivo serviço na Polícia Militar do Estado de Goiás;' []
-         v='' s='I - atingir as seguintes idades limites:' []
-      >> v='' s='a) no Quadro de Oficiais PM (QOPM) e Quadro de Oficiais Bombeiros (QOBM):' []
-         v='' s='' []
-         v='' s='b) Quadro de Oficiais de Saúde (QOS), Quadro de Oficiais Especialistas (QOE) e Quadro de O' []
-  ? ('90', None, 'I', 'b', None)
-         v='' s='a) no Quadro de Oficiais PM (QOPM) e Quadro de Oficiais Bombeiros (QOBM):' []
-         v='' s='' []
-      >> v='' s='b) Quadro de Oficiais de Saúde (QOS), Quadro de Oficiais Especialistas (QOE) e Quadro de O' []
-         v='' s='' []
-         v='' s='c) para as Praças:' []
-  ? ('90', None, 'I', 'c', None)
-         v='' s='b) Quadro de Oficiais de Saúde (QOS), Quadro de Oficiais Especialistas (QOE) e Quadro de O' []
-         v='' s='' []
-      >> v='' s='c) para as Praças:' []
-         v='' s='' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 18.' s='II - completar, cumulativamente, 06 (seis) anos no último posto da carreira e 30 (trinta) ' []
-  ? ('90', None, 'II', None, None)
-         v='- Redação dada pela Lei nº 13.559, de 22-11-99, DO. de 8-12-99.' s='II - completar 30 (trinta) anos de efetivo serviço.' []
-         v='- Redação dada pela Lei nº 9.270, de 29-9-82, DO. de 7-10-1982.' s='II - se Oficial Superior, ultrapassar oito (8) anos no Posto de Coronel PM, desde que cont' []
-      >> v='' s='II - ultrapassar o Oficial oito (8) anos de permanência no último posto previsto na hierar' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='III - for o Oficial considerado não habilitado para o acesso, em caráter definitivo, no mo' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='IV - ultrapassar dois (2) anos, contínuos ou não, em licença para tratar de interesse part' []
-  ? ('92', '§2', 'I', None, None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='Art. 94. A reforma de que trata o artigo anterior será aplicada ao Policial-Militar que:' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 16.' s='I – atingir a idade limite de 65 (sessenta e cinco) anos;' []
-      >> v='' s='I - atingir as seguintes idades-limites de permanência na reserva remunerada:' []
-         v='' s='a) para Oficial Superior, 64 anos;' []
-         v='' s='b) para Capitão e Oficial Subalterno, 60 anos; e' []
-  ? ('92', '§2', 'I', 'a', None)
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I. \n - Redação dada pela Lei nº 16.' s='I – atingir a idade limite de 65 (sessenta e cinco) anos;' []
-         v='' s='I - atingir as seguintes idades-limites de permanência na reserva remunerada:' []
-      >> v='' s='a) para Oficial Superior, 64 anos;' []
-         v='' s='b) para Capitão e Oficial Subalterno, 60 anos; e' []
-         v='' s='c) para Praças, 56 anos.' []
-  ? ('92', '§2', 'I', 'b', None)
-         v='' s='I - atingir as seguintes idades-limites de permanência na reserva remunerada:' []
-         v='' s='a) para Oficial Superior, 64 anos;' []
-      >> v='' s='b) para Capitão e Oficial Subalterno, 60 anos; e' []
-         v='' s='c) para Praças, 56 anos.' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='II - for julgado incapaz definitivamente para o serviço ativo da Polícia Militar;' []
-  ? ('92', '§2', 'I', 'c', None)
-         v='' s='a) para Oficial Superior, 64 anos;' []
-         v='' s='b) para Capitão e Oficial Subalterno, 60 anos; e' []
-      >> v='' s='c) para Praças, 56 anos.' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='II - for julgado incapaz definitivamente para o serviço ativo da Polícia Militar;' []
-         v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='III - estiver agregado por mais de dois (2) anos, por ter sido julgado incapaz temporariam' []
-  ? ('129', None, None, None, None)
-         v='- Revogado pela Lei nº 20.131, de 14-06-2018, art. 2º. \n - Acrescido pela Lei nº 9.967, de' s='§ 3º O casamento da Polícia-Militar da ativa somente poderá ocorrer após 2 (dois) anos de ' []
-         v='- Revogado pela Lei nº 20.131, de 14-06-2018, art. 2º. \n - Redação dada pela Lei nº 9.967,' s='Art. 129. Os Alunos-Oficiais PM e demais Praças que contraírem matrimônio em desacordo com' []
-      >> v='' s='Art. 129. O Aluno Oficial PM e demais praças que contraírem matrimônio em desacordo com o ' []
-         v='CAPÍTULO V\n \n Das Recompensas e das Dispensas do Serviço' s='' []
-         v='Art. 130. As recompensas constituem reconhecimento dos bons serviços prestados pelos Polic' s='' ['- Vide Lei no 2.552, de 25-8-59, DO. de 23-12-59.']
-  8033 Art. 1º O presente Estatuto regula a situação, as obrigações, os deveres, direitos e prerrogativas dos Policiais Militares do Estado de Goiás.
-  8033 Art. 2º A Polícia Militar é uma instituição permanente e regular, destinada à manutenção da ordem pública do Estado, sendo considerada força auxiliar reserva do
-  8033 Art. 3º Os integrantes da Polícia Militar do Estado de Goiás, em razão da destinação constitucional da Corporação e em decorrência das leis vigentes, constituem
-  8033 Art. 4º O serviço Policial-Militar consiste no exercício de atividades inerentes à Polícia Militar e compreende todos os encargos previstos na legislação especí
-  8033 Art. 5º A carreira Policial-Militar é caracterizada por atividade continuada e inteiramente devotada às finalidades da Polícia Militar, denominada atividade Pol
-  8033 Art. 7º São equivalentes as expressões na ativa, da ativa, em serviço ativo, em serviço na ativa, em serviço, em atividade ou em atividade Policial-Militar, con
-  8033 Art. 8º A condição jurídica dos Policiais-Militares é definida pelos dispositivos constitucionais que lhes forem aplicáveis, por este Estatuto e pela legislação
-  8033 Art. 9º O disposto neste Estatuto aplica-se, no que couber:
-  8033 Art. 10. O ingresso na Polícia Militar é facultado a todos os brasileiros, sem distinção de raça, sexo ou crença religiosa, mediante inclusão, matrícula ou nome
-  8033 Art. 11. Para ingresso no Quadro de Oficiais da Polícia Militar - QOPM - do Estado de Goiás exigir-se-á que o candidato:
-  8033 Art. 12. A hierarquia e a disciplina são a base institucional da Polícia Militar. A autoridade e a responsabilidade crescem com o grau hierárquico.
-  8033 Art. 13. Círculos hierárquicos são âmbitos de convivência entre os Policiais-Militares da mesma categoria e tem a finalidade de desenvolver o espírito de camara
-=== REPROVADA Lei 8.033/1975 (GO): 137 partes, vai até 139, faltam [6, 99, 100], ['faltam artigos [6, 99, 100]'] ['49 §2', '65 §4', '121 §2', '1 rubricas (4: - Declarada Inconstitucional - ADI nº 5415721-44)'] ; riscado sem substituto: 16
+  ? 3.§1.II.a: riscada mais nova que a viva: a) reserva remunerada, quando pertencem à reserva da Corporação e percebem remun
+  ? 3.§2: riscada mais nova que a viva: § 2º Os Policiais-Militares na reserva remunerada e reformados são denominados "
+  ? 49.§1: § 1º A percepção da remuneração ou melhoria da mesma, de que trata o item II deste artigo, obedecerá ao seguin
+  8033 v='§ 6º O Posto de Coronel será estruturado nos Níveis I e II, mantida a mesma hierarquia funcional.\n - Acrescido pela Lei ' s='' []
+  8033 v='§ 6º A concessão da licença especial é regulada pelo Comandante-Geral da Polícia Militar, de acordo com o interesse do s' s='' []
+  8033 v='§ 6º A agregação do Policial-Militar, a que se refere a alínea "o" do item III do § 1º e contada a partir da data do reg' s='' []
+  8033 v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='Art. 99. O Policial-Militar da ativa, julgado incapaz definitivamente por um dos motivos constantes do item V do artigo ' []
+  8033 v='- Revogado pela Lei nº 20.946, de 30-12-2020, art. 83, I.' s='Art. 100. O Policial-Militar reformado por incapacidade definitiva que for julgado apto em inspeção de saúde por Junta S' []
+=== OK Lei 8.033/1975 (GO): 140 partes, vai até 139, faltam [], [] ['40 §2'] ; riscado sem substituto: 3
+  > 1 [] Art. 1º O presente Estatuto regula a situação, as obrigações, os deveres, direitos e prerrogativas dos Policiais Militares do Estado de Goiás.
+  > 2 [] Art. 2º A Polícia Militar é uma instituição permanente e regular, destinada à manutenção da ordem pública do Estado, sendo considerada força auxiliar reserva do Exército. A sua subordinação ao Secretário da Segurança Pública é estritamente operacional, nos termos do artigo 4º do Decreto-Lei Federal nº 667, de 2 de julho de 1969, e do Regulamento para as Polícias Militares e Corpos de Bombeiros Militares (R-200), aprovado pelo Decreto Federal nº 66.862, de 8 de julho de 1970.
+  > 11 [] Art. 11. Para ingresso no Quadro de Oficiais da Polícia Militar - QOPM - do Estado de Goiás exigir-se-á que o candidato: (Redação dada pela Lei nº 14.851, de 22-07-2004) | I - tenha sido previamente aprovado em concurso público de provas ou de provas e títulos, ao qual somente poderão inscrever-se bacharéis em Direito, conforme dispuser o edital; (Incluído pela Lei nº 14.851, de 22-07-2004) | II - seja considerado habilitado em exames de capacidade física e de avaliação psicológica, ambos de caráter eliminatório; (Incluído pela Lei nº 14.851, de 22-07-2004) | III - tenha comportamento irrepreensível e conduta ilibada, comprovados através de investigação social, conforme definido no edital do concurso; (Incluído pela Lei nº 14.851, de 22-07-2004) | IV - goze de saúde física e mental, comprovada por Junta Médica Oficial; (Incluído pela Lei nº 14.851, de 22-07-2004) | V – tenha idade não superior a 32 (trinta e dois) anos completados até o último dia previsto para a inscrição no respectivo concurso público; (Redação dada pela Lei nº 20.131, de 14-06-2018) | VI – logre aprovação e classificação em curso de formação de oficiais ministrado pelo Comando da Academia Policial Militar ou por órgão ou entidade pública conveniada ou contratada, com duração mínima de 2 (dois) anos; (Redação dada pela Lei nº 20.131, de 14-06-2018) | VII - não tenha exercido atividades prejudiciais ou perigosas à Segurança Nacional. (Incluído pela Lei nº 14.851, de 22-07-2004) | § 1º O candidato realizará o
+  > 30 [] Art. 30. Os deveres Policiais-Militares emanam de vínculos racionais e morais que ligam o Policial-Militar à comunidade estadual e à sua segurança, e compreendem, essencialmente: | I - a dedicação integral ao serviço Policial-Militar e a fidelidade à instituição a que pertence, mesmo com o sacrifício da própria vida; | II - o culto aos símbolos nacionais; | III - a probidade e a lealdade em todas as circunstâncias; | IV - a disciplina e o respeito à hierarquia; | V - o rigoroso cumprimento das obrigações e ordens; e | VI - a obrigação de tratar o subordinado dignamente e com urbanidade. | Parágrafo único. A dedicação integral a que ser refere o item I deste artigo sujeita o Policial-Militar à jornada mínima de 40 (quarenta) horas semanais de trabalho. (Incluído pela Lei nº 10.623)
+  > 90 [Revogado] Art. 90 (Revogado pela Lei nº 20.946, de 30-12-2020)
+  > 99 [Revogado] Art. 99. (Revogado pela Lei nº 20.946, de 30-12-2020)
+  > 129 [Revogado] Art. 129. (Revogado pela Lei nº 20.131, de 14-06-2018)
   fim: Art. 139. Esta lei entrará em vigor no dia 1º de janeiro de 1976, revogados o De / PALÁCIO DO GOVERNO DO ESTADO DE GOIÁS, em Goiânia, 2 de dezembro de 1975, 1987º  / IRAPUAN COSTA JÚNIOR / Danilo Darcy de Sá da Cunha Mello / (D.O. de 18-12-1975) / Este texto não substitui o publicado no D.O. de 18-12-1975.
