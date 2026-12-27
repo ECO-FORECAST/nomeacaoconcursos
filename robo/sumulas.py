@@ -393,6 +393,43 @@ def tst(g,S,rel,dia,publica=True):
     R.append('JUNTOU '+', '.join(sorted(JUNTOU)))
     open('robo/rel_tst.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def tstver(g,S,rel,dia):tst(g,S,rel,dia,False)
+AL='https://www.al.to.leg.br'
+def al_busca(g,num='',texto=''):
+    from urllib.parse import quote
+    out=[]
+    for pg in range(1,6):
+        g.goto(f'{AL}/legislacaoEstadual?documento.texto={quote(texto)}&documento.numero={num}&documento.ano=&documento.dataInicio=&documento.dataFinal=&documento.tipo=&documento.ordem=recentes&pagPaginaAtual={pg}',wait_until='domcontentloaded',timeout=60000)
+        r=g.evaluate("()=>[...document.querySelectorAll('article')].map(a=>[a.querySelector('h2')?.innerText||'',a.querySelector('h2 a')?.getAttribute('href')||'',(a.querySelectorAll('p')[1]?.innerText||'').slice(0,260)])")
+        n=[x for x in r if x[1] not in [y[1] for y in out]];out+=n
+        if len(n)<20:break
+    return out
+def estudo(g,S,rel,dia):
+    """só leitura: mostra como vêm as fontes das leis estaduais e do STM"""
+    R=[];os.makedirs('robo/bruto',exist_ok=True)
+    def guarda(k,u,amostra=0):
+        try:
+            T='\n\x0c\n'.join(paginas(g,u));open(f'robo/bruto/{k}.txt','w').write(T);R.append(f'== {k}: {len(T)} letras, {T.count(chr(12))+1} páginas, {len(re.findall(r"(?m)^ *[*]?Art[.] ?[0-9]+",T))} linhas de artigo');
+            if amostra:R.append(T[:amostra])
+            return T
+        except Exception as e:R.append(f'== {k}: {e!r}'[:300]);return ''
+    try:
+        for n in('3461','2314','4948','1818','1545','2808','1654'):R.append(f'busca {n}: {al_busca(g,n)[:4]}')
+        for t in('"3.461"','"2.314, de 30 de março de 2010"'):
+            for x in al_busca(g,texto=t):R.append(f'cita {t}: {x}')
+        x=al_busca(g,'4948')
+        if x:guarda('to4948',AL+x[0][1],9000)
+    except Exception as e:R.append('AL: '+repr(e)[:300])
+    T=guarda('to3461',AL+'/arquivo/62254')
+    if T:
+        L=T.split('\n');R.append('--- começo');R+=L[:70];k=[i for i,l in enumerate(L) if '*' in l or re.search('Revogad|redação|acrescentad',l)];R.append(f'--- {len(k)} linhas com nota');R+=[f'{i}: {L[i][:170]}' for i in k[:90]];R.append('--- fim');R+=L[-40:]
+    for u in('https://www2.stm.jus.br/sislegis/index.php/ctrl_publico_pdf/visualizar/27427-RISTM-000000_12-02-2020_STM_0.pdf','https://www.aasp.org.br/wp-content/uploads/2024/01/Regimento-STM.pdf'):
+        T=guarda('stm'+str(len(u)),u);M=[m.start() for m in re.finditer(r'S[UÚ]MULA N',T)]
+        if M:R.append(T[M[-17] if len(M)>17 else M[0]:][:7000])
+    try:
+        X=[];g.on('response',lambda r:X.append(f'{r.status} {r.url[:200]}') if 'api' in r.url or 'json' in (r.headers.get('content-type') or '') else None)
+        g.goto('https://legisla.casacivil.go.gov.br/pesquisa_legislacao/100979/lei-20756',wait_until='domcontentloaded',timeout=60000);time.sleep(9);t=g.evaluate('()=>document.body.innerText');R.append(f'GO: {len(t)} letras {t[:500]!r}');R+=X[:20]
+    except Exception as e:R.append('GO: '+repr(e)[:300])
+    open('robo/rel_estudo.txt','w').write('\n'.join(R));rel.append(f'estudo: {len(R)}')
 def dudh(g,S,rel,dia):
     u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
     L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
@@ -412,8 +449,8 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('dudh',dudh)):
-        if tok and k not in tok or not tok and k=='tstver':continue
+    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('estudo',estudo),('dudh',dudh)):
+        if tok and k not in tok or not tok and k in('tstver','estudo'):continue
         try:fn(g,S,rel,dia)
         except Exception:
             import traceback;rel.append(k+': '+traceback.format_exc()[-500:])
