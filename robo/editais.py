@@ -418,12 +418,12 @@ def dou(lidos):
 def igual(a, b):
     """O mesmo concurso achado na banca e no Diário Oficial."""
     diario = 'in.gov.br' in a.get('pag', '') and 'in.gov.br' in b.get('pag', '')
-    g = {'universidade', 'federal', 'instituto', 'conselho', 'regional', 'estado', 'prefeitura', 'municipal', 'camara', 'fundacao', 'tribunal', 'secretaria', 'professor', 'nacional', 'ciencia', 'educacao', 'tecnologia', 'brasil'}
+    g = {'universidade', 'federal', 'instituto', 'conselho', 'regional', 'estado', 'prefeitura', 'municipal', 'camara', 'fundacao', 'tribunal', 'secretaria', 'professor', 'nacional', 'ciencia', 'educacao', 'tecnologia', 'brasil', 'santa', 'santo', 'grande', 'norte', 'oeste', 'leste'}
     w = lambda x: {p for p in re.findall(r'[a-z]{4,}', sem(x['org'])) if p not in g}
     mesmo = a['uf'] == b['uf'] or 'BR' in (a['uf'], b['uf'])
     if diario:
         return bool(w(a) & w(b)) and a['ate'] == b['ate']
-    return mesmo and (bool(w(a) & w(b)) or a['ate'] == b['ate'] and a['esf'] == b['esf'] == 'fed')
+    return mesmo and a['esf'] == b['esf'] and (bool(w(a) & w(b)) or a['ate'] == b['ate'] and a['esf'] == b['esf'] == 'fed')
 
 
 def navegador(fontes):
