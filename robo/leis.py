@@ -337,7 +337,7 @@ def main():
                     break
                 if not txt:falhas+=1;rel.append(f'NÃO ABRIU  {num} {nome}: {st}');continue
                 K[lid]=u0
-                try:it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num,lid=lid)
+                try:it,pr,q,av=processa(txt,rub=lid in('dl3688','desarm'),nome=num,lid=lid)
                 except Exception as e:
                     import traceback;it,pr,q,av=None,['erro no robô: '+traceback.format_exc()[-400:].replace('\n',' ')],[],''
                 if lid=='d57663' and it:av='Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.'
@@ -371,7 +371,7 @@ def main():
             T=g.evaluate(JS)
             if lid=='adct':T=T[next((m.start() for m in re.finditer(r'(?i)ATO DAS DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS TRANSIT',T) if re.search(r'Art\. ?1',T[m.start():m.start()+400])),0):]
             if lid=='comtu':T=T[T.upper().rfind('TÍTULO ÚNICO'):]
-            M=None;B={x['n']:x for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x}
+            M=None;Bs={x['n']:x for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x}
             for rb in(False,True):
                 try:
                     if lid=='com':
@@ -382,7 +382,7 @@ def main():
                 if M is None or len(df)+len(nv)<len(M[0])+len(M[1]):M=(df,nv,len(c),pr,D)
             rel.append(f'PROVA {lid}: {len(a)} artigos no site, {M[2]} relidos, diferentes {len(M[0])} {M[0][:25]}, só no Planalto {M[1][:25]} {[x[:160] for x in M[3][:3]]}')
             for n in M[0][:14]:
-                x=' / '.join(B[n]['t']);y=' / '.join(M[4][n]['t']) if n in M[4] else '(não há)';k=next((i for i,(u,v) in enumerate(zip(x,y)) if u.lower()!=v.lower()),min(len(x),len(y)))
+                x=' / '.join(Bs[n]['t']);y=' / '.join(M[4][n]['t']) if n in M[4] else '(não há)';k=next((i for i,(u,v) in enumerate(zip(x,y)) if u.lower()!=v.lower()),min(len(x),len(y)))
                 rel.append(f'    {n} site: …{x[max(0,k-40):k+130]}\n    {n} plan: …{y[max(0,k-40):k+130]}')
         b.close()
     auditoria(S)

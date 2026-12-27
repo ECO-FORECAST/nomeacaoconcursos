@@ -60,7 +60,7 @@ def stf(g,base,rel,limite):
     return {n:C.get(n) for n in L}
 def main(g,S,rel,tok):
     if 'bruto' in tok:bruto(g,rel)
-    if not tok or 'sum' in tok:
+    if not tok or 'sum' in tok or 'sumteste' in tok:
         for base in(26,30):
-            try:stf(g,base,rel,900)
+            try:stf(g,base,rel,6 if 'sumteste' in tok else 900)
             except Exception as e:rel.append(f'STF {base}: {e!r}'[:300])
