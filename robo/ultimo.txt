@@ -1,52 +1,47 @@
-Rodou em 27/12/2026 00:30
-101 editais, 12 novos, 43 com link direto
+Rodou em 27/12/2026 00:39
+103 editais, 14 novos, 61 com link direto
 
 == Bancas
-Avança SP: FALHOU 403 Client Error: Forbidden for url: https://www.avancasp.org.br/index/abertos/
 Cebraspe: 9 páginas
-Consulpam: FALHOU 403 Client Error: Forbidden for url: https://consulpam.selecao.net.br/index/abertos/
-Consulplan: 0 páginas
+Cesgranrio: FALHOU 403 Client Error: Forbidden for url: https://www.cesgranrio.org.br/concursos/
+Consulplan: 0 páginas | a página mostrou: institutoconsulplan.org.br Executando verificação de segurança Este site utiliza um serviço de segurança para proteção contra bots maliciosos. Esta página é exi
 Cotec: 4
+DOU: 25 dias, 245 editais abertos para leitura
+Diário Oficial da União: 16
 FCC: 11
 FGV: 7
 FURB: 6
-Fundatec: FALHOU 403 Client Error: Forbidden for url: https://www.fundatec.org.br/portal/concursos/concursos_abertos.php
-IBADE: FALHOU 404 Client Error: Not Found for url: https://portal.ibade.selecao.site/index/abertos/
-IBAM: FALHOU 403 Client Error: Forbidden for url: https://www.ibamsp-concursos.org.br/index/abertos/
-IBFC: FALHOU 403 Client Error: Forbidden for url: https://ibfc.selecao.net.br/index/abertos/
-ICDS: FALHOU 403 Client Error: Forbidden for url: https://icdssolucoes.selecao.net.br/index/abertos/
-IDCAP: FALHOU 403 Client Error: Forbidden for url: https://www.idcap.org.br/index/abertos/
-IGEDUC: FALHOU 403 Client Error: Forbidden for url: https://igeduc.selecao.net.br/index/abertos/
-INEP Brasil: FALHOU 403 Client Error: Forbidden for url: https://inepbrasil.selecao.net.br/index/abertos/
+IBGP: 0
+IGECS: 0
 Império: 3
-Inbraedem: FALHOU 404 Client Error: Not Found for url: https://concursosinbraedem.org.br/index/abertos/
-Indepac: FALHOU 403 Client Error: Forbidden for url: https://indepac.selecao.net.br/index/abertos/
-Instituto AOCP: 0 páginas
-Instituto Access: FALHOU 403 Client Error: Forbidden for url: https://concursos.access.org.br/index/abertos/
+Instituto AOCP: 0 páginas | a página mostrou: www.institutoaocp.org.br Executando verificação de segurança Este site utiliza um serviço de segurança para proteção contra bots maliciosos. Esta página é exibi
 Instituto Avalia: 2 páginas
-Instituto Ibest: FALHOU 403 Client Error: Forbidden for url: https://www.institutoibest.org.br/index/abertos/
-Itame: FALHOU 403 Client Error: Forbidden for url: https://itame.selecao.net.br/index/abertos/
 Legalle: 12
-Objetiva: FALHOU 403 Client Error: Forbidden for url: https://concursos.objetivas.com.br/index/abertos/
-Quadrix: FALHOU 403 Client Error: Forbidden for url: https://quadrix.org.br/index/abertos/
 Versátil: 1
-Vunesp: 0 páginas
+Vunesp: 0 páginas | a página mostrou: Access Denied You don't have permission to access "http://www.vunesp.com.br/" on this server. Reference #18.3adbda17.1798342916.22ea3650 https://errors.edgesuit
 
 == Novos
-SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-14 a 2026-12-27 | SEM PDF
-SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-08 a 2026-12-27 | SEM PDF
-SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-08 a 2026-12-27 | SEM PDF
-RS est | às 00:00 Até: 29/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-11-27 a 2026-12-29 | SEM PDF
-MT est | às 10:00 Até: 29/12/2026 às 23:59 Inscrições Abertas |  | Império | 2026-12-21 a 2026-12-29 | SEM PDF
-SC est | às 00:00 Até: 06/01/2027 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-18 a 2027-01-06 | SEM PDF
-GO est | às 00:00 Até: 07/01/2027 às 23:59 Inscrições Abertas |  | Versátil | 2026-12-07 a 2027-01-07 | SEM PDF
-MT est | às 09:30 Até: 07/01/2027 às 23:59 Inscrições Abertas |  | Império | 2026-12-22 a 2027-01-07 | SEM PDF
-DF est | AGSUS_26_SNF | Médico | Cebraspe | 2026-12-30 a 2027-01-08 | https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf
-MS est | às 08:00 Até: 10/01/2027 às 23:59 Inscrições Abertas |  | Império | 2026-12-08 a 2027-01-10 | SEM PDF
+SC mun | Prefeitura de Bocaina do Sul |  | Legalle | 2026-12-08 a 2026-12-27 | https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf
+SC mun | Prefeitura de Correia Pinto |  | Legalle | 2026-12-08 a 2026-12-27 | https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2573/5ec37a9543900219070573aadc40152c.pdf
+RS mun | Fundação Municipal de Saúde de São Leopoldo |  | Legalle | 2026-11-27 a 2026-12-29 | https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2578/c91846196426e192f6edd22a4eadcf1f.pdf
+MT mun | Prefeitura de Guarantã do Norte |  | Império | 2026-12-21 a 2026-12-29 | https://portal.imperioconcursos.com.br/edital/ver/edital/1/183/42962b7e199287483589653c9a63a5eb.pdf
+SC mun | e 02/2026 Município de Sombrio |  | Legalle | 2026-12-18 a 2027-01-06 | https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2588/7efddf66c07a1891eaf5e9880c0f37fa.pdf
+GO mun | Prefeitura de São Francisco de Goiás |  | Versátil | 2026-12-07 a 2027-01-07 | https://portal.versatilsolucoesadm.com.br/edital/ver/edital/1/52/023fb6e4735c5af98ea901be02563760.pdf
+MT mun | Prefeitura de São José dos Quatro Marcos |  | Império | 2026-12-22 a 2027-01-07 | https://portal.imperioconcursos.com.br/edital/ver/edital/1/186/a090ffdb395cdc2ead2475fc78e73d6e.pdf
+BR fed | AgSUS | Snf | Cebraspe | 2026-12-30 a 2027-01-08 | https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf
+MS mun | Prefeitura de Tacuru |  | Império | 2026-12-08 a 2027-01-10 | https://portal.imperioconcursos.com.br/edital/ver/edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf
 SC est | FURB - PSPS |  | FURB | 2026-12-23 a 2027-01-11 | https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf
-PR est | às 00:00 Até: 14/01/2027 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-16 a 2027-01-14 | SEM PDF
+PR mun | Consórcio Intermunicipal Multifinalitário Vale do Piquiri (CIMVAP) |  | Legalle | 2026-12-16 a 2027-01-14 | https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf
+BR fed | Universidade Federal do Sul e Sudeste do Pará | Professor | Própria | 2027-01-28 a 2027-02-05 | https://www.in.gov.br/web/dou/-/edital-n-19-de-30-de-novembro-de-2026-748199372
+BR fed | Universidade Federal de Uberlândia | Professor | Própria | 2027-02-11 a 2027-02-18 | https://www.in.gov.br/web/dou/-/edital-progep-n-221/2026-751172033
+BR fed | Universidade Federal do Sul e Sudeste do Pará |  | Própria | 2027-02-24 a 2027-03-03 | https://www.in.gov.br/web/dou/-/edital-n-20-de-18-de-dezembro-de-2026-751935052
 
 == Ficaram de fora
+ACCESS | Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-10-gabreitori-de-8-de-dezembro-de-2026-749417269
+AOCP | Instituto Federal de Educação, Ciência e Tecnologia Fluminense | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-52-ifflu-de-10-de-dezembro-de-2026-750478030
+AOCP | Instituto Federal de Educação, Ciência e Tecnologia Fluminense | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-53-ifflu-de-10-de-dezembro-de-2026-750505110
+AOCP | Instituto Federal de Educação, Ciência e Tecnologia de Goiás | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-de-abertura-do-concurso-publico-n-2-de-2-de-dezembro-de-2026-748185884
+Cebraspe | Agência Nacional de Proteção de Dados | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-1-anpd-de-18-de-dezembro-de-2026-751854017
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
 FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
 FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
@@ -55,5 +50,24 @@ FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conheci
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
 FURB | FURB - PSPS | sem nível superior confirmado | https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
+Objetiva | Secretaria Especial da Receita Federal do Brasil | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-1-de-17-de-dezembro-de-2026-751082352
+Própria | Universidade Federal do Delta do Parnaíba | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-n-29-de-3-de-dezembro-de-2026-748706238
+objetiva | Universidade Federal de Uberlândia | sem nível superior confirmado | https://www.in.gov.br/web/dou/-/edital-progep-n-206/2026-750636227
 
 == PDFs com erro
+https://portal.versatilsolucoesadm.com.br/edital/ver/edital/1/52/023fb6e4735c5af98ea901be02563760.pdf 404 Client Error: Not Found for url: https://portal.versatilsolucoesadm.com.br/edital/ver/edital/1/52/023fb6e4735c5af98e
+https://portal.imperioconcursos.com.br/edital/ver/edital/1/186/a090ffdb395cdc2ead2475fc78e73d6e.pdf 404 Client Error: Not Found for url: https://portal.imperioconcursos.com.br/edital/ver/edital/1/186/a090ffdb395cdc2ead24
+https://portal.imperioconcursos.com.br/edital/ver/edital/1/183/42962b7e199287483589653c9a63a5eb.pdf 404 Client Error: Not Found for url: https://portal.imperioconcursos.com.br/edital/ver/edital/1/183/42962b7e199287483589
+https://portal.imperioconcursos.com.br/edital/ver/edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf 404 Client Error: Not Found for url: https://portal.imperioconcursos.com.br/edital/ver/edital/1/182/cc4454e7efdd59622441
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2590/baba06d6f3dba3e86083ce008fe512de.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2590/baba06d6f3d
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2589/70c6624a2a7cd186f8f1641dcb27eb26.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2589/70c6624a2a7
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2588/7efddf66c07a1891eaf5e9880c0f37fa.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2588/7efddf66c07
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2587/0880da96a8c
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2586/413c56a6879
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2585/7a48e1f7464894ad385b797eb741f969.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2585/7a48e1f7464
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2584/06d65f454e576f8e0f0f92c39babda9f.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2584/06d65f454e5
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2582/564ebbca741
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2581/f0f1117e2950067cf2cd39545b048208.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2581/f0f1117e295
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2580/c607b8200801326bed14727b4b601764.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2580/c607b820080
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2578/c91846196426e192f6edd22a4eadcf1f.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2578/c9184619642
+https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2573/5ec37a9543900219070573aadc40152c.pdf 404 Client Error: Not Found for url: https://portal.editais.legalleconcursos.com.br/edital/ver/edital/1/2573/5ec37a95439
