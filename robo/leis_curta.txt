@@ -1,71 +1,87 @@
-2026-12-27: 10 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-27: 12 aprovadas, 2 reprovadas, 0 não abriram
 
-BRUTO stj: 176735 letras
-BRUTO tst: RuntimeError("não é PDF: [202, 202] b''")
-BRUTO ced: 53607 letras
-BRUTO rgoab: 163259 letras
-BRUTO tse: 403 244 letras
-BRUTO stm: 200 123 letras
-STF 26: lista com falha 403 0 []
-STF 30: lista com falha 403 0 []
+REPROVADA  Decreto 592/1992 Pacto dos Direitos Civis e Políticos [53 art.] https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm
+    sem assinatura no fim
+REPROVADA  Decreto 6.949/2009 Direitos das Pessoas com Deficiência [50 art.] https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm
+    sem assinatura no fim
+AMOSTRA tjsp: 400840 letras
+   · 'Súmula 1 \n \nÉ VEDADA A EXPULSÃO DE ESTRANGEIRO CASADO COM BRASILEIRA, OU QUE TENHA \nFILHO BRASILEIRO, DEPENDENTE DA ECONOMIA PATERNA.  \n \nFonte de Publicação  \nSúmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento \nInterno. Edi'
+   · 'Súmula 60 \n \nNÃO PODE O ESTRANGEIRO TRAZER AUTOMÓVEL QUANDO NÃO COMPROVADA A \nTRANSFERÊNCIA DEFINITIVA DE SUA RESIDÊNCIA PARA O BRASIL.  \n \nFonte de Publicação \nSúmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento \nInterno. Ed'
+   · 'Súmula 63 \n \nÉ INDISPENSÁVEL, PARA TRAZIDA DE AUTOMÓVEL, A PROVA DO LICENCIAMENTO HÁ \nMAIS DE SEIS MESES NO PAÍS DE ORIGEM.  \n \nFonte de Publicação \nSúmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao Regimento \nInterno. Edição: Impren'
+   · 'Súmula 331 \n \nÉ LEGÍTIMA A INCIDÊNCIA DO IMPOSTO DE TRANSMISSÃO "CAUSA MORTIS" NO \nINVENTÁRIO POR MORTE PRESUMIDA.  \n \nFonte de Publicação \n \n \n \nSupremo Tribunal Federal \n \n134/297 \nSúmula da Jurisprudência Predominante do Supremo Tribunal Federal - Anexo ao '
+   · 'Súmula 463 \n \nPARA EFEITO DE INDENIZAÇÃO E ESTABILIDADE, CONTA-SE O TEMPO EM QUE O \nEMPREGADO ESTEVE AFASTADO, EM SERVIÇO MILITAR OBRIGATÓRIO, MESMO \nANTERIORMENTE À LEI 4072, DE 1º/6/1962.  \n \n \n \nSupremo Tribunal Federal \n \n187/297 \n \nFonte de Publicação \nDJ'
+   · 'Súmula 736 \n \nCOMPETE À JUSTIÇA DO TRABALHO JULGAR AS AÇÕES QUE TENHAM COMO CAUSA \nDE PEDIR O DESCUMPRIMENTO DE NORMAS TRABALHISTAS RELATIVAS À \nSEGURANÇA, HIGIENE E SAÚDE DOS TRABALHADORES.  \n \nFonte de Publicação \nDJ de 9/12/2003, p. 2; DJ de 10/12/2003, p. '
+AMOSTRA mprj: RuntimeError('não é PDF: ["ConnectionError(MaxRetryError(\'HTTPSConnectionPool(host=\\\\\'h-internet.mprj.mp.br\\\\", "Error(\'APIRequestContext.get: getaddrinfo ENOTFOUND h-internet.mpr
+AMOSTRA trt2: 1059595 letras
+   · 'item I da Súmula nº 463 do TST, Res. 219/2017, DJ 28.06.2017 )\nAtendidos os requisitos da Lei nº 5.584/70 (art. 14, § 2º), para a concessão da assistência judiciária, basta a simples afirmação do declarante \nou de seu advogado, na petição inicial, para conside'
+AMOSTRA trt3: 1440896 letras
+   · 'do item II da Súmula n. 60 do TST. \n \n• OJ-Turmas  14, 23, 24 e TJP 21 TRT3 \n• SÚMs. 60, 444 e OJ-SDI1-388 TST \n \n30.MULTA DO ART. 475-J DO CPC. APLICABILIDADE AO PROCESSO TRABALHISTA. (CANCELADA - RA 162/2015, \nIUJ n. 0010367-73.2014.5.03.0167-IUJ, DEJT/TRT3/'
+   · 'os efeitos. (ex-Súmula nº 60 - RA 105/1974, DJ 24.10.1974) \nII - Cumprida integralmente a jornada no período noturno e prorrogada esta, devido é também \no adicional quanto às horas prorrogadas. Exegese do art. 73, § 5º, da CLT. (ex-OJ nº 6 da \nSBDI-1 - inserid'
+   · 'Revista pela Súmula nº 331 - Res. 23/1993, DJ 21.12.1993 e 04.01.1994 \nRedação original - Res. 4/1986, DJ 30.09.1986, 01 e 02.10.1986 \n \nSUM-257 VIGILANTE (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003 \nO vigilante, contratado diretamente por banco ou por i'
+   · 'redação conferida à Súmula nº 60) - DJ 20.04.2005 \nCumprida integralmente a jornada no período noturno e prorrogada esta, devido é também o adicional quanto às horas \nprorrogadas. Exegese do art. 73, § 5º, da CLT. \nHistórico: \nRedação original - Inserida em 25'
+    situação: 61 cancelada, 68 cancelada, 91 cancelada, 94 cancelada, 142 cancelada, 152 cancelada, 157 cancelada, 174 cancelada, 183 cancelada, 203 alterada, 212 cancelada, 217 cancelada, 222 cancelada, 230 cancelada, 256 cancelada, 263 cancelada, 276 cancelada, 309 alterada, 321 cancelada, 323 alterada, 343 cancelada, 348 cancelada, 357 revogada, 366 cancelada, 408 cancelada, 418 cancelada, 421 cancelada, 469 cancelada, 470 cancelada, 497 cancelada, 512 cancelada, 528 cancelada, 545 alterada, 603 cancelada, 630 alterada
+    676: Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter prisão em flagrante em prisão preventiva. | (TERCEIRA SEÇÃO, julgado em 11/12/2024, DJe de 17/12/2024)
+    630: (SÚMULA ALTERADA) | VEJA MAIS A incidência da atenuante da confissão espontânea no crime de tráfico ilícito de entorpecentes quando o acusado admitir a posse ou a propriedade para uso próprio, negando a prática do tráfico de drogas, deve ocorrer em proporção inferior à que seria devida no caso de confissão plena. | (TERCEIRA SEÇÃO, julgado em 10/9/2025, DJEN de 2/12/2025) | SÚMULA REVISADA: | A Terceira Seção, na ses
+    545: (SÚMULA ALTERADA) | VEJA MAIS A confissão do autor possibilita a atenuação da pena prevista no art. 65, III, d, do Código Penal, independentemente de ser utilizada na formação do convencimento do julgador. | (TERCEIRA SEÇÃO, julgado em 10/9/2025, DJEN de 2/12/2025) | SÚMULA REVISADA: | A Terceira Seção, na sessão ordinária de 10/09/2025, ao julgar o REsp 2.001.973/RS (tema repetitivo 1194), deliberou pela REVISÃO do 
+    470: (SÚMULA CANCELADA) | VEJA MAIS O Ministério Público não tem legitimidade para pleitear, em ação civil pública, a indenização decorrente do DPVAT em benefício do segurado. (SÚMULA 470, SEGUNDA SEÇÃO, julgado em 24/11/2010, DJe 06/12/2010) SÚMULA CANCELADA: A Segunda Seção, na sessão de 27/05/2015, ao julgar o REsp 858.056/GO, determinou o CANCELAMENTO da Súmula 470 do STJ (DJe 15/06/2015).
+    366: (SÚMULA CANCELADA) | VEJA MAIS Compete à Justiça estadual processar e julgar ação indenizatória proposta por viúva e filhos de empregado falecido em acidente de trabalho. (SÚMULA 366, CORTE ESPECIAL, julgado em 19/11/2008, DJe 26/11/2008) SÚMULA CANCELADA: A Corte Especial, na sessão de 16/09/2009, ao julgar o CC 101.977/SP, determinou o CANCELAMENTO da Súmula 366 do STJ (DJe 22/09/2009).
+    348: (SÚMULA CANCELADA) | VEJA MAIS Compete ao Superior Tribunal de Justiça decidir os conflitos de competência entre juizado especial federal e juízo federal, ainda que da mesma seção judiciária. (SÚMULA 348, CORTE ESPECIAL, julgado em 04/06/2008, DJe 09/06/2008) SÚMULA CANCELADA: A Corte Especial, na sessão de 17/03/2010, ao julgar o CC 107.635/PR, determinou o CANCELAMENTO da Súmula 348 do STJ (DJe 23/03/2010).
+    174: (SÚMULA CANCELADA) | VEJA MAIS No crime de roubo, a intimidação feita com arma de brinquedo autoriza o aumento da pena. (SÚMULA 174, TERCEIRA SEÇÃO, julgado em 23/10/1996, DJ 31/10/1996, p. 42124) SÚMULA CANCELADA: A Terceira Seção, na sessão de 24/10/2002, ao julgar o REsp 213.054/SP, determinou o CANCELAMENTO da Súmula 174 do STJ (DJ 11/11/2002, p. 148).
+    152: (SÚMULA CANCELADA) | VEJA MAIS Na venda pelo segurador, de bens salvados de sinistros, incide o ICMS. (SÚMULA 152, PRIMEIRA SEÇÃO, DJ 14/03/1996, p. 7115, REPDJ 29/03/1996, p. 9543) SÚMULA CANCELADA: A Primeira Seção, na sessão de 13/06/2007, ao julgar a a Questão de Ordem nos REsp 73.552/RJ, determinou o CANCELAMENTO da Súmula 152 do STJ (DJ 25/06/2007, p. 413).
+    91: (SÚMULA CANCELADA) | VEJA MAIS Compete à Justiça Federal processar e julgar os crimes praticados contra a fauna. (SÚMULA 91, TERCEIRA SEÇÃO, julgado em 21/10/1993, DJ 26/10/1993, p. 22629) SÚMULA CANCELADA: A Terceira Seção, na sessão de 08/11/2000, determinou o CANCELAMENTO da Súmula 91 do STJ (DJ 23/11/2000, p. 101).
+    1: O foro do domicílio ou da residência do alimentando é o competente para a ação de investigação de paternidade, quando cumulada com a de alimentos. (SÚMULA 1, SEGUNDA SEÇÃO, julgado em 25/04/1990, DJ 02/05/1990, p. 3619)
 PROVA cf: 283 artigos no site, 284 relidos, diferentes 0 [], só no Planalto [] ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada']
 PROVA adct: 151 artigos no site, 152 relidos, diferentes 0 [], só no Planalto [] ['sinal estranho em preambulo']
-PROVA cc: 2092 artigos no site, 2092 relidos, diferentes 0 [], só no Planalto [] []
+PROVA cc: 2092 artigos no site, 2093 relidos, diferentes 0 [], só no Planalto [] []
 PROVA com: 457 artigos no site, 456 relidos, diferentes 2 ['518', '732'], só no Planalto [] []
-    518 site: …Art. 518. (Texto riscado na página do Planalto)
-    518 plan: …(não há)
-    732 site: …Art. 732. (Revogado pela Lei nº 7.542, de 26.9.1986)
-    732 plan: …Art. 732 (Riscado no texto do Planalto)
 PROVA comtu: 30 artigos no site, 30 relidos, diferentes 1 ['30'], só no Planalto [] ['sem assinatura no fim']
-    30 site: …enquanto não forem novamente empregados.
-    30 plan: …enquanto não forem novamente empregados. / Mandamos portanto a todas as Autoridades, a quem o conhecimento, e execução da referida Lei pertencer, que a cumpram, e façam c
 PROVA cpc: 1074 artigos no site, 1074 relidos, diferentes 0 [], só no Planalto [] []
 PROVA cp: 434 artigos no site, 434 relidos, diferentes 0 [], só no Planalto [] ['6 linhas de fora: Homicídio contra menor de 14 (quatorze) anos (Incluído pela  / Invasão de dispositivo informático (Incluído pela Lei nº 12. / Ação penal (Incl']
 PROVA cpp: 853 artigos no site, 851 relidos, diferentes 2 ['194', '611'], só no Planalto [] ['faltam artigos [194, 611]']
-    194 site: …Art. 194. (Revogado pela Lei nº 10.792, de 1º.12.2003)
-    194 plan: …(não há)
-    611 site: …Art. 611. (Revogado pelo Decreto-Lei nº 552, de 25.4.1969)
-    611 plan: …(não há)
 PROVA cpm: 411 artigos no site, 410 relidos, diferentes 1 ['65'], só no Planalto [] ['faltam artigos [65]']
-    65 site: …Art. 65 (Revogado pela Lei nº 14.688, de 2023)
-    65 plan: …(não há)
 PROVA cppm: 719 artigos no site, 719 relidos, diferentes 3 ['457', '459', '470'], só no Planalto [] []
-    457 site: …, que será assinada por todos os juízes. (Revogado pela Lei nº 8.236, de 20.9.1991) (Revogado pela Lei nº 8.236, de 20.9.1991) (Revogado pela Lei nº 8.236, de 20.9.1991) 
-    457 plan: …, que será assinada por todos os juízes.
-    459 site: …Art. 459. (Revogado pela Lei nº 8.236, de 20.9.1991)
-    459 plan: …Art. 459 (Revogado pela Lei nº 8.236, de 20.9.1991) (Revogado pela Lei nº 8.236, de 20.9.1991)
     470 site: …rendum do Superior Tribunal Militar / § (Revogado pela Lei nº 8.457,4.9.1992)
     470 plan: …rendum do Superior Tribunal Militar / § 2º (Revogado pela Lei nº 8.457,4.9.1992)
+    ATUALIZADA cppm: ['470']
 PROVA ctn: 245 artigos no site, 245 relidos, diferentes 0 [], só no Planalto [] []
 PROVA contrib: 58 artigos no site, 58 relidos, diferentes 0 [], só no Planalto [] []
-PROVA ce: 389 artigos no site, 389 relidos, diferentes 5 ['51', '148', '151', '153', '167'], só no Planalto [] []
+PROVA ce: 389 artigos no site, 389 relidos, diferentes 4 ['51', '148', '151', '167'], só no Planalto [] []
     51 site: …51 (Revogado pela Lei nº 7.914, de 1989)
     51 plan: …51 (Revogado pela Lei nº 7.914, de 1989) / § 1º (Revogado pela Lei nº 7.914, de 1989) / § 2º (Revogado pela Lei nº 7.914, de 1989) / § 3º (Revogado pela Lei nº 7.914, de 
     148 site: …Revogado pela Lei nº 4.961, de 4.5.1966)
     148 plan: …Revogado pela Lei nº 4.961, de 4.5.1966) / § 5º (Revogado pela Lei nº 4.961, de 4.5.1966)
     151 site: …gado pela Lei nº 7.914, de 7.12.1989) / § 1º (Revogado pela Lei nº 4.961, de 4.5.1966)
     151 plan: …gado pela Lei nº 7.914, de 7.12.1989) / I - (Revogado pela Lei nº 7.914, de 7.12.1989) / II - (Revogado pela Lei nº 7.914, de 7.12.1989) / III - (Revogado pela Lei nº 7.9
-    153 site: …os, para que sejam admitidos a votar. / Parágrafo único. A votação continuará na ordem numérica das senhas e o título será devolvido ao eleitor, logo que tenha votado.
-    153 plan: …os, para que sejam admitidos a votar. / arágrafo único. A votação continuará na ordem numérica das senhas e o título será devolvido ao eleitor, logo que tenha votado.
     167 site: …Revogado pela Lei nº 4.961, de 4.5.1966)
     167 plan: …Revogado pela Lei nº 4.961, de 4.5.1966) / IV - (Revogado pela Lei nº 4.961, de 4.5.1966)
+    ATUALIZADA ce: ['51', '148', '151', '167']
 PROVA cdc: 130 artigos no site, 130 relidos, diferentes 0 [], só no Planalto [] []
 PROVA ctb: 392 artigos no site, 392 relidos, diferentes 0 [], só no Planalto [] []
 PROVA cfl: 91 artigos no site, 91 relidos, diferentes 0 [], só no Planalto [] []
 PROVA clt: 1028 artigos no site, 1028 relidos, diferentes 1 ['922'], só no Planalto [] ['sem assinatura no fim', '2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
-    922 site: …pelo Decreto-lei nº 6.353, de 20.3.1944)
-    922 plan: …pelo Decreto-lei nº 6.353, de 20.3.1944) / ANEXO / Quadro a que se refere o art. 577 da Consolidação das Leis do Trabalho / ¦CONFEDERAÇÃO NACIONAL DA INDÚSTRIA¦CONFEDERAÇ
+RETIRADA  ced
+RETIRADA  rgoab
 
 == APROVADAS ==
+OK  Lei 8.069/1990 Estatuto da Criança e do Adolescente [329 art., até o 267]
+    ver: 263 §4; 263 §7; 263 §3
+OK  Lei 6.880/1980 Estatuto dos Militares [166 art., até o 160] +anexo(2640)
 OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] AVISO: Os anexos desta norma não estão aqui. Consulte no Planalto.
     ver: 18 com 26506 letras
-OK  Lei 10.826/2003 Estatuto do Desarmamento [41 art., até o 37] AVISO: Os anexos desta norma não estão aqui. Consulte no Planalto.
-OK  Lei 15.378/2026 Estatuto dos Direitos do Paciente [25 art., até o 25]
-OK  Decreto-lei 58/1937 Venda de Terrenos em Prestações [26 art., até o 26] +dt(1322)
-    ver: 1 rubricas (22: Disposições gerais)
-OK  Lei 9.507/1997 Habeas Data [23 art., até o 23]
-OK  Lei 8.009/1990 Bem de Família [8 art., até o 8]
-OK  Decreto 8.793/2016 Política Nacional de Inteligência [4 art., até o 4] +anexo(30639)
-OK  Lei Complementar 116/2003 ISS [12 art., até o 10]
-OK  Decreto 65.810/1969 Convenção contra a Discriminação Racial [25 art., até o 25]
-OK  Decreto 4.410/2002 Convenção Interamericana contra a Corrupção [28 art., até o 28] +preambulo(2367) +decreto(658)
+OK  Lei 10.826/2003 Estatuto do Desarmamento [41 art., até o 37] +anexo(998)
+OK  Lei 4.320/1964 Direito Financeiro [116 art., até o 115]
+    ver: 108 II; 1 rubricas (16: I) Das Subvenções Sociais)
+OK  Lei 15.190/2025 Licenciamento Ambiental [67 art., até o 67] AVISO: Os anexos desta norma não estão aqui. Consulte no Planalto.
+    ver: 61 §3
+OK  Lei 9.637/1998 Organizações Sociais [26 art., até o 25] +anexo(928)
+OK  Lei 11.977/2009 Minha Casa, Minha Vida [106 art., até o 83]
+OK  Lei Complementar 116/2003 ISS [12 art., até o 10] +anexo(27703)
+OK  Decreto 3.298/1999 Política da Pessoa com Deficiência [60 art., até o 60]
+    ver: 51 III
+OK  Lei 11.105/2005 Biossegurança [42 art., até o 42]
+    ver: 1 rubricas (38: Médio)
+OK  Decreto 19.841/1945 Carta das Nações Unidas [111 art., até o 111] +anexo2(29261) +decreto(282)
+    ver: 10 rubricas (10: Funções e atribuições | 18: Votação | 20: Processo)
+OK  Código de Ética e Disciplina da OAB [86 partes, até ['decreto']] notas 35, sem lugar [] [] [] 
+OK  Regulamento Geral do Estatuto da Advocacia [182 partes, até ['158']] notas 458, sem lugar [247, 267, 299, 300, 301, 302, 303, 440] [] ['104 §2'] 
+OK  Súmulas do STJ: 676, até a 676, faltam [], estranhas 0 []
