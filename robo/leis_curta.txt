@@ -1,5 +1,6 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
+TST: 29
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -19,4 +20,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Súmulas do TSE: 73
+
