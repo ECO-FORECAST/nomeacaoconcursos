@@ -165,7 +165,7 @@ def monta(P,DT={}):
     """parágrafos do PDF -> só o que vale. A redação nova vem primeiro; a antiga, repetida logo depois, sai com a sua observação"""
     out=[];fora=[];esc=[None]*5;V={};pula=None;ult='dentro'
     for l in P:
-        l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l);l=re.sub(r'\*{2,}','*',l);l=re.sub(r'^(\*?)([a-z]) ?\)\s*',r'\1\2) ',l)
+        l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l);l=re.sub(r'\*{2,}','*',l);l=re.sub(r'^(\*?[IVXL]+) ?[-–] ?(?=\(Rev)',r'\1 - ',l);l=re.sub(r'\s*["”]\s*\(NR\)\s*$','',l);l=re.sub(r'^(\*?)([a-z]) ?\)\s*',r'\1\2) ',l)
         if re.match(r'^\*[a-zà-ú](?!\))',l) and out and ult=='dentro':out[-1]+=' '+l;continue
         if re.match(r'^\*?(?:Inciso [IVXL]+|§ ?\d+[º°]?|Al[ií]nea .{1,4}) (?:acrescentad|acrescid|inclu[ií]d|com reda)[^()]{0,30}Emenda Constitucional n[^()]{0,40}$',l):l='('+l.lstrip('*')+')'
         if re.match(r'^\*?\(.*(?:\bADIN?\b|inconstitucion|liminar)',l) and not ROT.match(l):
@@ -199,7 +199,7 @@ def monta(P,DT={}):
     # a data de cada emenda vem do cabeçalho dela no próprio PDF
     out=[re.sub(r'(Emenda Constitucional nº )(\d+), de \d{1,2}/\d{1,2}/\d{4}',lambda k:k[1]+k[2]+', de '+DT.get(int(k[2]),k[0].split(', de ')[1]),x) for x in out]
     return out,fora
-CORTO=[('razãode ','razão de '),('empregospúblicos','empregos públicos'),('concederaposentadoria','conceder aposentadoria'),('PoderExecutivo','Poder Executivo'),
+CORTO=[('entreoutras','entre outras'),('razãode ','razão de '),('empregospúblicos','empregos públicos'),('concederaposentadoria','conceder aposentadoria'),('PoderExecutivo','Poder Executivo'),
     ('com profissões regulamentadas; privativos de médico;','com profissões regulamentadas;'),   # sobra da redação antiga; ver a Emenda 24
     ('superior a cento e vinte dias. (Redação dada pela Emenda Constitucional nº 57','superior a cento e vinte dias. (Redação dada pela Emenda Constitucional nº 58')]   # o PDF cita a 57, mas foi a 58
 def tocons(g,S,rel,dia,publica=True):
@@ -216,7 +216,7 @@ def tocons(g,S,rel,dia,publica=True):
             f=next((i for i in range(x,y) if 'Miracema do Tocantins, 5 de outubro' in lim(L[i])),y)
             R.append('  assinatura: '+' '.join(lim(l) for l in L[f-3:f+2]));y=f
         while re.match(r'(?i)^T[IÍ]TULO XVI',lim(L[y-1])):y-=1
-        P=frases('\n'.join(L[x:y]));BR=[] if lid=='tocons' else BR;BR+=P;V,F=monta(P,DT);V=[__import__('functools').reduce(lambda t,c:t.replace(*c),CORTO,l) for l in V];N+=sotexto(' '.join(V))
+        P=frases(re.sub(r'(?m)^(\s*\*?[a-z]) \) ?(?=\w)',r'\1) ','\n'.join(L[x:y])));BR=[] if lid=='tocons' else BR;BR+=P;V,F=monta(P,DT);V=[__import__('functools').reduce(lambda t,c:t.replace(*c),CORTO,l) for l in V];N+=sotexto(' '.join(V))
         open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
         if lid=='tocons' and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
         na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
@@ -247,6 +247,14 @@ def tocons(g,S,rel,dia,publica=True):
     for e in E[1:]:
         if int(re.match(r'\s*0*(\d+)',e)[1]) in(31,56,57,58,61):B.append('EMENDA '+re.sub(r'\s+',' ',e)[:1800])
     open('robo/rel_tocons2.txt','w').write('\n'.join(B))
+    import glob
+    W=lambda f:re.findall(r'[A-Za-zÀ-ú]+',' '.join(' '.join(z.get('t') or []) for z in json.load(open(f))['itens']).lower());meus=['tocons','toadct','to3461','to2314','to4948','to1818','goce','goadct','go20756','go16901','go8033'];VO=set()
+    for f in glob.glob('lei-*.json'):
+        if f[4:-5] not in meus:VO|=set(W(f))
+    for m in meus:
+        try:R.append(f'  estranhas {m}: '+' '.join(sorted(set(w for w in W(f'lei-{m}.json') if w not in VO))))
+        except Exception as x:R.append(f'{m} {x}')
+    open('robo/rel_palavras.txt','w').write('\n'.join(x for x in R if 'estranhas' in x))
     open('robo/rel_tocons.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def stm(g,S,rel,dia):
     """texto conferido em duas fontes do STM: repositório oficial (dspace.stm.jus.br) e Regimento de 2023; 'c' = cancelada"""
