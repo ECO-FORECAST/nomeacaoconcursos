@@ -1,7 +1,7 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
 === OK Súmulas do TST: 463 de 463; sem texto e em vigor []; sem texto e canceladas 0; canceladas 165; parágrafos 632, diferentes no TRT-2 31; estranhas 0
-=== OK OJs da SDI-1 do TST: 421 de 421; sem texto e em vigor []; sem texto e canceladas 64; canceladas 224; parágrafos 380, diferentes no TRT-2 73; estranhas 0
+=== REPROVADA OJs da SDI-1 do TST: 421 de 421; sem texto e em vigor []; sem texto e canceladas 64; canceladas 224; parágrafos 380, diferentes no TRT-2 73; estranhas 1
 === OK OJs transitórias da SDI-1 do TST: 79 de 79; sem texto e em vigor []; sem texto e canceladas 1; canceladas 4; parágrafos 79, diferentes no TRT-2 10; estranhas 0
 === OK OJs da SDI-2 do TST: 158 de 158; sem texto e em vigor []; sem texto e canceladas 2; canceladas 76; parágrafos 170, diferentes no TRT-2 16; estranhas 0
 === OK OJs da SDC do TST: 38 de 38; sem texto e em vigor []; sem texto e canceladas 2; canceladas 11; parágrafos 36, diferentes no TRT-2 2; estranhas 0
