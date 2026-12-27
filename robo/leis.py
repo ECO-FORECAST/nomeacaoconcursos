@@ -141,7 +141,35 @@ FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direit
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
      'Decreto-lei 1.455/1976':[(r'(?m)^(\W*Art 14\. A Secretaria)',r'Art. 13 (Não consta na página do Planalto)\n\1')]}
 ANX={'Decreto 1.171/1994','Decreto 8.793/2016'}
-def processa(txt,rub=False,nome=''):
+ALIAS={'l10826':'desarm'}   # leis que já estavam no site com outro nome interno
+C='https://www2.camara.leg.br/legin/fed/decret/'
+# endereços oficiais fora do padrão
+U0={'d2044':B+'decreto/historicos/dpl/DPL2044-1908.htm','dl58':B+'decreto-lei/1937-1946/Del058.htm','d65810':B+'decreto/1950-1969/D65810.html','d30822':B+'Atos/decretos/1952/D30822.html','d4410':B+'decreto/2002/D4410.htm','d3956':B+'decreto/2001/D3956.htm','d8793':B+'_ato2015-2018/2016/decreto/D8793.htm',
+    'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf'}
+TRAT={'d65810','d30822','d4410','d3956','d50215'}
+def arab(txt):
+    """tratados numerados em romanos: Artigo XIV vira Artigo 14, para a leitura e a conferência"""
+    return re.sub(r'(?m)^(\W*(?:ARTIGO|Artigo))\s+([IVXLC]+)\b(?=\W*$|\s*[-–.])',lambda m:m[1]+' '+str(rom(m[2])),txt)
+def pdf(u):
+    """a Lei Uniforme só está inteira, em texto, na página do Banco Central"""
+    try:import pypdf,requests
+    except ImportError:
+        subprocess.run([sys.executable,'-m','pip','install','-q','pypdf','requests'],check=True);import pypdf,requests
+    import io
+    q=requests.get(u,timeout=90);q.raise_for_status()
+    T='\n'.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(q.content)).pages);open('robo/pdf_bruto.txt','w').write(T)
+    L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l and not re.match(r'^(Banco Central do Brasil|BANCO CENTRAL DO BRASIL|ESTA VERS|ORIGINAL PUBLICADO|\d+$)',l)]
+    i=next(i for i,l in enumerate(L) if re.match(r'^\W*Art\w*\.? ?1\s?[º°o.]',l));k=i
+    while k>0 and i-k<8 and not re.match(r'^\W*(CAP[IÍ]TULO I\b|T[IÍ]TULO I\b)',L[k]):k-=1
+    out=[]
+    ini=re.compile(r'^(Art\w*\.? ?\d|CAP[IÍ]TULO|T[IÍ]TULO|Se[cç][aã]o [IVX]+|SE[CÇ][AÃ]O|\d{1,2}\s*[-–.)º°]|[a-z]\)|[IVX]+\s*[-–.])')
+    for l in L[k:]:
+        ant=out[-1] if out else ''
+        if out and not ini.match(l) and not (re.match(r'^(CAP|T[IÍ]T|Se[cç]|SE[CÇ])',ant) and len(ant)<22) and not (re.search(r'[.;:]$',ant)):out[-1]=ant+(' ' if not ant.endswith('-') else '')+l
+        else:out.append(l)
+    return 'DECRETO Nº 57.663, DE 24 DE JANEIRO DE 1966\n'+'\n'.join(out)
+def processa(txt,rub=False,nome='',lid=''):
+    if lid in TRAT:txt=arab(txt)
     for a,b in FIX.get(nome,[]):txt=re.sub(a,b,txt)
     L0=prep(txt);L=L0;av='';pr=[]
     def corta(L):
@@ -155,7 +183,7 @@ def processa(txt,rub=False,nome=''):
     resto=L[s:] if s else []
     na=lambda X:sum(bool(AR.match(l)) and l[:1]!='(' for l in X)
     apr=s and re.search(r'(aprovad|institu|promulgad|executad)[\s\S]{0,400}(anex|apens)',' '.join(L[p:s][:12]),re.I)
-    if s and (na(resto)>=8 and na(L[p:s])<=8 or apr and na(resto)>=3) and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
+    if s and (na(resto)>=8 and na(L[p:s])<=8 or (apr or lid in TRAT) and na(resto)>=3) and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
         # decreto curto que aprova um regulamento ou promulga um tratado: o texto útil é o anexo
         k=next(i for i,l in enumerate(resto) if AR.match(l));i=next((i for i,l in enumerate(resto) if re.match(r'^\W*(ANEXO|REGULAMENTO|CONVEN|PACTO|PROTOCOLO|ESTATUTO|TRATADO|ACORDO)',l,re.I)),0)
         L=resto[min(i,k):];av='Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.'
@@ -167,7 +195,9 @@ def processa(txt,rub=False,nome=''):
         s=next((i for i in range(u+1,len(L)) if re.fullmatch(r"[A-ZÀ-Ú][A-ZÀ-Ú.'\- ]{7,48}",L[i]) and not HD.match(L[i]) and L[i-1].endswith('.')),None)
     if s is None:
         s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
-        if not av:pr.append('sem assinatura no fim')
+        if not av and lid not in TRAT and lid!='d57663':pr.append('sem assinatura no fim')
+    if lid in TRAT:   # assinaturas dos países no fim do tratado
+        s=next((i for i in range(p+1,s) if re.match(r'^\W*(Pel[oa]s? [A-ZÀ-Ú].{0,70}:?|EM F[EÉ] DO QUE|Em f[eé] do que|EM TESTEMUNHO|Em testemunho)',L[i]) and not re.search(r'[.;]$',L[i][:60])),s)
     # estatuto anexado depois de um tratado: a contagem recomeça do art. 1
     c=[i for i in range(p+1,s) if (m:=AR.match(L[i])) and int(m[1].replace('.',''))==1 and not m[2]]
     if c and na(L[p:c[0]])>50 and any(re.match(r'^\W*(ESTATUTO|ANEXO|PROTOCOLO|REGULAMENTO)',x,re.I) for x in L[c[0]-10:c[0]]):
@@ -193,7 +223,7 @@ def processa(txt,rub=False,nome=''):
         x=a['t'] if 'h' in a else ' '.join(a['t'])
         if re.search('[ʘʙ⟦⟧\ufffd]',x):pr.append('sinal estranho em '+a.get('n',x[:30]))
     if nome in ANX and s:
-        k=next((i for i,l in enumerate(L[s:]) if re.match(r'^\W*ANEXO',l)),None);A=[]
+        k=next((i for i,l in enumerate(L[s:]) if re.match(r'^\W*(ANEXO|POL[IÍ]TICA NACIONAL DE INTELIG)',l)),None);A=[]
         for l in L[s+(k or 0):] if k is not None else []:
             if re.match(r'^\W*(Este texto não substitui|\*)',l):break
             A.append(limpa(l))
@@ -215,7 +245,9 @@ def main():
     from playwright.sync_api import sync_playwright
     Q=json.load(open('robo/leis_lista.json'));K=json.load(open('robo/leis_urls.json')) if os.path.exists('robo/leis_urls.json') else {}
     S=json.load(open('leis.json'));dia=(datetime.datetime.utcnow()-datetime.timedelta(hours=3)).strftime('%Y-%m-%d');rel=[];ok=0;falhas=0
-    so_id=set(filter(None,os.environ.get('SO','').split(',')))
+    # rodada curta: robo/so.txt lista só o que deve ser relido (e 'prova'); o arquivo é apagado depois de usado
+    so_id=set(filter(None,re.split(r'[,\s]+',os.environ.get('SO','') or (open('robo/so.txt').read() if os.path.exists('robo/so.txt') else ''))));curta=bool(so_id)
+    if os.path.exists('robo/so.txt'):os.remove('robo/so.txt')
     with sync_playwright() as p:
         b=p.chromium.launch(channel='chrome');g=b.new_context(locale='pt-BR').new_page();g.set_default_timeout(45000)
         g.route('**/*',lambda r:r.abort() if r.request.resource_type in('image','media','font') else r.continue_())
@@ -229,12 +261,16 @@ def main():
             return er
         for gr,L in Q.items():
             for cod,nome in L:
-                t,n,y=cod[0],int(cod[1:].split('/')[0]),int(cod.split('/')[1]);lid={'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[t]+str(n)
+                t,n,y=cod[0],int(cod[1:].split('/')[0]),int(cod.split('/')[1]);lid={'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[t]+str(n);lid=ALIAS.get(lid,lid)
                 if so_id and lid not in so_id:continue
                 d=f'{n:,}'.replace(',','.');sg={'L':'Lei','C':'Lei Complementar','I':'Decreto-lei','D':'Decreto','M':'Medida Provisória'}[t]
                 num=f'{sg} {d}/{y}';ja=next((i for G in S['grupos'] for i in G['itens'] if i[1]==num),None)
                 if ja and ja[3] and ja[3]!=lid:rel.append(f'JÁ TEM  {num}');continue
-                cand=([K[lid]] if lid in K else [])+([ja[2]] if ja else [])+[B+u for u in urls(t,n,y)];txt=u0=None;st=[]
+                cand=([U0[lid]] if lid in U0 else [])+([K[lid]] if lid in K else [])+([ja[2]] if ja else [])+[B+u for u in urls(t,n,y)];txt=u0=None;st=[]
+                if lid=='d57663':
+                    try:txt,u0=pdf(U0[lid]),U0[lid]
+                    except Exception as e:st.append(repr(e)[:120])
+                    cand=[]
                 for u in dict.fromkeys(cand):
                     s=abre(u);st.append(s)
                     if s!=200:continue
@@ -248,7 +284,7 @@ def main():
                             if certo(x,n,y):txt,u0=x,cb.split('#')[0]
                     break
                 if not txt:falhas+=1;rel.append(f'NÃO ABRIU  {num} {nome}: {st}');continue
-                K[lid]=u0;it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num)
+                K[lid]=u0;it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num,lid=lid)
                 na=sum('n' in a for a in it) if it else 0
                 if pr and re.search('norma revogada|promulgado que',' '.join(pr)):
                     S['leis']=[x for x in S['leis'] if x['id']!=lid]
@@ -269,16 +305,23 @@ def main():
                         G['itens'].append([nome,num,u0,lid])
                     rel.append(f'OK  {num} {nome} [{na} art., até o {[a["n"] for a in it if "n" in a][-1]}]'+(' ANEXO' if av else '')+(('\n    ver: '+'; '.join(q[:8])) if q else ''))
                 print(rel[-1],flush=True)
-        # prova: refaz leis já conferidas e compara
-        for lid in('ctn','cdc','contrib','cfl','ctb','cpc'):
-            f=next(x for x in S['leis'] if x['id']==lid)
-            if so_id or abre(f['url'])!=200:rel.append(f'PROVA {lid}: não abriu');continue
-            it,pr,q,av=processa(g.evaluate(JS));a={x['n']:nm(''.join(x['t'])) for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x};c={x['n']:nm(''.join(x['t'])) for x in it or [] if 'n' in x}
-            df=[n for n in a if a[n]!=c.get(n) and n!='anexo'];rel.append(f'PROVA {lid}: {len(a)} artigos guardados, {len(c)} relidos, diferentes {df[:12]} {pr[:3]}')
+        # prova: refaz todas as leis montadas antes do robô e compara, artigo por artigo
+        for f in [x for x in S['leis'] if not x.get('conf')]:
+            lid=f['id'];a={x['n']:nm(''.join(x['t'])) for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x}
+            if so_id and 'prova' not in so_id or abre(f['url'])!=200:rel.append(f'PROVA {lid}: não abriu');continue
+            T=g.evaluate(JS)
+            if lid in('adct','comtu'):T=T[T.upper().rfind('ATO DAS DISPOSI' if lid=='adct' else 'TÍTULO ÚNICO'):]
+            M=None
+            for rb in(False,True):
+                try:it,pr,q,av=processa(T,rub=rb)
+                except Exception as e:it,pr=None,[repr(e)[:90]]
+                c={x['n']:nm(''.join(x['t'])) for x in it or [] if 'n' in x};df=[n for n in a if a[n]!=c.get(n) and n!='anexo'];nv=[n for n in c if n not in a]
+                if M is None or len(df)<len(M[0]):M=(df,nv,len(c),pr)
+            rel.append(f'PROVA {lid}: {len(a)} artigos no site, {M[2]} relidos, diferentes {len(M[0])} {M[0][:25]}, só no Planalto {M[1][:25]} {[x[:160] for x in M[3][:3]]}')
         b.close()
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
     # sai do site a lei que saiu da lista
-    ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L}
+    ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L};ids={ALIAS.get(x,x) for x in ids}
     for x in [x['id'] for x in S['leis'] if x.get('conf') and x['id'] not in ids]:
         S['leis']=[l for l in S['leis'] if l['id']!=x]
         for G in S['grupos']:G['itens']=[i for i in G['itens'] if i[3]!=x]
@@ -286,7 +329,7 @@ def main():
         rel.append(f'RETIRADA  {x}')
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
-    subprocess.run(['git','add','-A','--','lei-*.json'])  # inclui as leis retiradas
+    subprocess.run(['git','add','-A','--','lei-*.json','robo'])  # inclui as leis retiradas
     o=[r for r in rel if not r.startswith('OK')]
-    open('robo/leis_ultimo.txt','w').write(f'{dia}: {ok} aprovadas, {sum(r.startswith("REPROVADA") for r in rel)} reprovadas, {falhas} não abriram\n\n'+'\n'.join(o)+'\n\n== APROVADAS ==\n'+'\n'.join(r for r in rel if r.startswith('OK'))+'\n')
+    open('robo/leis_curta.txt' if curta else 'robo/leis_ultimo.txt','w').write(f'{dia}: {ok} aprovadas, {sum(r.startswith("REPROVADA") for r in rel)} reprovadas, {falhas} não abriram\n\n'+'\n'.join(o)+'\n\n== APROVADAS ==\n'+'\n'.join(r for r in rel if r.startswith('OK'))+'\n')
 if __name__=='__main__':main()
