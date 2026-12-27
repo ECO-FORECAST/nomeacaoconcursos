@@ -1,12 +1,12 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== REPROVADA Súmulas do TST: 0 de 463; sem texto e em vigor []; sem texto e canceladas 0; canceladas 0; parágrafos 0, diferentes no TRT-2 0; estranhas 0
-=== REPROVADA OJs da SDI-1 do TST: 0 de 421; sem texto e em vigor []; sem texto e canceladas 0; canceladas 0; parágrafos 0, diferentes no TRT-2 0; estranhas 0
+=== REPROVADA Súmulas do TST: 463 de 463; sem texto e em vigor []; sem texto e canceladas 0; canceladas 165; parágrafos 633, diferentes no TRT-2 34; estranhas 4
+=== REPROVADA OJs da SDI-1 do TST: 421 de 421; sem texto e em vigor []; sem texto e canceladas 64; canceladas 224; parágrafos 377, diferentes no TRT-2 74; estranhas 9
 === REPROVADA OJs transitórias da SDI-1 do TST: 79 de 79; sem texto e em vigor []; sem texto e canceladas 1; canceladas 4; parágrafos 79, diferentes no TRT-2 11; estranhas 2
-=== REPROVADA OJs da SDI-2 do TST: 0 de 158; sem texto e em vigor []; sem texto e canceladas 0; canceladas 0; parágrafos 0, diferentes no TRT-2 0; estranhas 0
-=== REPROVADA OJs da SDC do TST: 38 de 38; sem texto e em vigor []; sem texto e canceladas 2; canceladas 11; parágrafos 36, diferentes no TRT-2 3; estranhas 3
-=== REPROVADA OJs do Tribunal Pleno do TST: 13 de 13; sem texto e em vigor [12]; sem texto e canceladas 1; canceladas 2; parágrafos 14, diferentes no TRT-2 5; estranhas 7
-=== REPROVADA Precedentes Normativos do TST: 120 de 120; sem texto e em vigor []; sem texto e canceladas 0; canceladas 46; parágrafos 120, diferentes no TRT-2 10; estranhas 2
+=== REPROVADA OJs da SDI-2 do TST: 158 de 158; sem texto e em vigor [43]; sem texto e canceladas 2; canceladas 75; parágrafos 166, diferentes no TRT-2 17; estranhas 5
+=== OK OJs da SDC do TST: 38 de 38; sem texto e em vigor []; sem texto e canceladas 2; canceladas 11; parágrafos 36, diferentes no TRT-2 2; estranhas 0
+=== REPROVADA OJs do Tribunal Pleno do TST: 13 de 13; sem texto e em vigor []; sem texto e canceladas 0; canceladas 1; parágrafos 16, diferentes no TRT-2 4; estranhas 3
+=== OK Precedentes Normativos do TST: 120 de 120; sem texto e em vigor []; sem texto e canceladas 0; canceladas 46; parágrafos 120, diferentes no TRT-2 9; estranhas 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
