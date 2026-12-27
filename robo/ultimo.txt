@@ -1,5 +1,5 @@
-Rodou em 27/12/2026 14:28
-148 editais, 0 novos, 100 com link direto
+Rodou em 27/12/2026 14:39
+149 editais, 0 novos, 101 com link direto
 
 == Bancas
 CEPASF: 2
@@ -10,7 +10,10 @@ Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
 Diários municipais: 4
-Diários municipais: 9 edições com concurso, 1 para ler
+Diários municipais: 4 edições com concurso, 0 para ler
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
@@ -36,7 +39,6 @@ Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 12
 MB Gestão Pública: 1
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
-Pistas: FALHOU 403 Client Error: Forbidden for url: https://noticiasconcursos.com.br/calendario/
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados

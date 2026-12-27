@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-27",
- "hora": "14:28",
+ "hora": "14:39",
  "itens": [
   {
    "esf": "mun",
@@ -1673,6 +1673,21 @@
    "pag": "https://www.avancasp.org.br/informacoes/305/",
    "tipo": "c",
    "id": "sp-prefeitura-de-sao-miguel-arcanjo"
+  },
+  {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Paraguaçu",
+   "de": "2026-12-28",
+   "ate": "2027-01-27",
+   "banca": "IBDO",
+   "pag": "https://concursos.ibdoprojetos.org.br/informacoes/109",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/5b3399b4-0cd2-4655-8670-48752addab56.pdf",
+   "tipo": "c",
+   "cargos": "Médico, enfermeiro, farmacêutico, nutricionista e outros",
+   "cr": 1,
+   "desde": "2026-12-27",
+   "id": "mg-prefeitura-de-paraguacu"
   },
   {
    "esf": "mun",
