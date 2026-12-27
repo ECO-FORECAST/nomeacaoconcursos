@@ -183,13 +183,18 @@ def rotulo(l,esc):
     elif m[11]:nv,ro=3,m[11]
     else:nv,ro=4,m[12]
     return nv,ro,m[0].strip()
+MESES='janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
+def dtn(x):
+    m=re.search(r'(\d{1,2})[ºo°]?\s*-\s*(\d{1,2})\s*-\s*(\d{4})',x)
+    return int(m[3])*10000+int(m[2])*100+int(m[1]) if m else 0
 def le_goias(B):
-    """blocos da página -> linhas vigentes; devolve também o que foi riscado sem texto novo nem revogação expressa"""
-    L=[];mortos=[];esc=[None]*5;vivos=set();sec=['']
-    def sobe(t):
+    """blocos da página -> linhas vigentes. A página às vezes esquece de riscar a redação antiga: entre as versões do mesmo
+    dispositivo vale a de data mais nova nas observações; devolve também os casos sem explicação"""
+    I=[];esc=[None]*5;sec=['']
+    def cam(t):
         if re.match(r'(?i)^ATO DAS DISPOSI',t):sec[0]='adct ';esc[:]=[None]*5
         nv,ro,lb=rotulo(t,esc)
-        if nv is None:return None,None
+        if nv is None:return None,''
         esc[nv]=sec[0]+ro if nv==0 else ro
         for z in range(nv+1,5):esc[z]=None
         return tuple(esc),lb
@@ -197,33 +202,47 @@ def le_goias(B):
         if 'tab' in b:
             R=b['tab']
             if not any(c[0] for r in R for c in r):continue
-            if len(R)==1 and len([c for c in R[0] if c[0]])==1:L.append(('l',next(c[0] for c in R[0] if c[0]),None));continue
+            if len(R)==1 and len([c for c in R[0] if c[0]])==1:I.append(dict(x=next(c[0] for c in R[0] if c[0]),c=None,viva=1,N=[]));continue
             for r in R:
-                if any(c[0] for c in r):L.append(('t','¦'+'¦'.join(c[0].replace('¦','/') or ' ' for c in r)+'¦',None))
+                if any(c[0] for c in r):I.append(dict(x='¦'+'¦'.join(c[0].replace('¦','/') or ' ' for c in r)+'¦',c=None,viva=1,N=[]))
             continue
         N=[x for x in map(ngo,b['n']) if x];v=[x.strip() for x in b['v'].split('\n') if re.search(r'\w',x)];s=[x.strip() for x in b['s'].split('\n') if re.search(r'\w',x)]
-        if v:
-            v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
-            for i,x in enumerate(v):
-                c,_=sobe(x)
-                if c:vivos.add(c)
-                L.append(('l',x+(' '+' '.join(dict.fromkeys(N)) if i==len(v)-1 and N else ''),c))
-        elif s:
-            for i,x in enumerate(s):
-                c,lb=sobe(x);R=next((y for y in N if 'Revogad' in y or 'inconstit' in y.lower()),None)
-                if c:L.append(('x',f'{lb} {R}' if R else x[:140],c));mortos.append((c,bool(R),x[:140]))
-        elif N and L and L[-1][0]=='l':
-            a=L[-1];L[-1]=('l',a[1]+' '+' '.join(y for y in dict.fromkeys(N) if y not in a[1]),a[2])
-    revart={c[0] for t,x,c in L if t=='x' and c and not any(c[1:]) and 'Revogad' in x and c not in vivos};o=[];susp=[];ja=set()
-    for t,x,c in L:
-        if t!='x':o.append(x);continue
-        if c in vivos or c in ja:continue
-        if c[0] in revart and any(c[1:]):continue
-        # dispositivo riscado cujo pai também foi riscado e reescrito: some junto com a redação antiga
-        ja.add(c)
-        if '(Revogado' in x or 'inconstit' in x.lower():o.append(x)
-        else:susp.append((c,x))
-    return o,susp
+        v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
+        if len(v)==1 and s:
+            m=ROT.match(v[0])
+            if m and not re.search(r'\w',v[0][m.end():]):s=[v[0]+' '+s[0]]+s[1:];v=[]
+        rev=[x for x in b['n'] if re.search(r'(?i)revogad|suprimid',x)];dv=max([dtn(x) for x in b['n'] if not re.search(r'(?i)revogad|suprimid',x) and re.search(r'(?i)reda[cç][aã]o (dada|conf)|acresc|inclu|constitu|renumer|nova reda',x)] or [0]);dr=max([dtn(x) or 1 for x in rev] or [0])
+        if not v and not s:
+            if N and I and I[-1]['viva'] and I[-1]['x'][:1]!='¦':I[-1]['N']+=[y for y in N if y not in I[-1]['N']]
+            continue
+        L=v or s
+        for k,x in enumerate(L):
+            c,lb=cam(x);I.append(dict(x=x,c=c,lb=lb,viva=bool(v),N=N if k==len(L)-1 else [],dv=dv,dr=dr,rv=next((y for y in N if y.startswith('(Revogad')),'')))
+    G={}
+    for k,a in enumerate(I):
+        if a['c']:G.setdefault(a['c'],[]).append(k)
+    ok={};susp=[];mortos=set()
+    for c,K in G.items():
+        vv=[k for k in K if I[k]['viva']];dr=max(I[k]['dr'] for k in K);w=max(vv,key=lambda k:(I[k]['dv'],-k)) if vv else None
+        # revogado depois da última redação viva
+        if dr and (w is None or I[w]['dr'] or I[w]['dv']<dr and dr>1 and (I[w]['dv'] or len(K)>1)):
+            r=next((k for k in K if I[k]['rv']),None);mortos.add(c)
+            if r is not None:ok[r]=f"{I[r]['lb']} {I[r]['rv']}"
+            continue
+        if w is None:
+            susp.append((c,I[K[0]]['x'][:140]));continue
+        novas=[k for k in K if not I[k]['viva'] and I[k]['dv']>I[w]['dv']]
+        if novas:susp.append((c,'riscada mais nova que a viva: '+I[novas[0]]['x'][:100]+' || '+I[w]['x'][:60]))
+        if len(vv)>1 and sum(I[k]['dv']==I[w]['dv'] for k in vv)>1:susp.append((c,'duas vivas da mesma data: '+' || '.join(I[k]['x'][:70] for k in vv)))
+        ok[w]=None
+    artm={c[0] for c in mortos if not any(c[1:])};o=[]
+    for k,a in enumerate(I):
+        if not a['c']:
+            if a['viva']:o.append(a['x']+(' '+' '.join(dict.fromkeys(a['N'])) if a['N'] else ''))
+            continue
+        if k not in ok or a['c'][0] in artm and any(a['c'][1:]):continue
+        o.append(ok[k] if ok[k] else a['x']+(' '+' '.join(dict.fromkeys(n for n in a['N'] if not n.startswith('(Revogad'))) if a['N'] else ''))
+    return o,[s for s in susp if s[0][0] not in artm]
 def goias(g,S,rel,dia,publica=True):
     import leis,sumulas as Z
     R=[]
@@ -234,16 +253,11 @@ def goias(g,S,rel,dia,publica=True):
                 g.wait_for_timeout(1500);k=g.evaluate("document.querySelectorAll('.folha p').length")
                 if k>20 and k==n:break
                 n=k
-            B=g.evaluate(JSGO);V,susp=le_goias(B);json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
+            B=g.evaluate(JSGO);B=[dict(b,v=re.sub(r'; (?=VI cria[cç][aã]o, incorpora)',';\n',b['v'])) if 'v' in b else b for b in B];V,susp=le_goias(B);json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
             i=next((i for i,l in enumerate(V) if re.match(r'^Art\. ?1[ºo°.]',l)),0)
             partes=[(lid,sg,nome,V,rot)]
             if len(B)<30:R.append('HTML '+g.evaluate("(document.querySelector('.folha')||document.body).outerHTML.replace(/\\s+/g,' ')")[:5000])
-            alvo={x[0][0] for x in susp}|({'20','37','60','71','80','83'} if lid=='goce' else set());at=None
-            for b in B:
-                if 'tab' in b:continue
-                m=re.match(r'^Art\. ?(\d+(?:-[A-Z])?)',b['v'] or b['s'])
-                if m:at=m[1]
-                if at in {re.sub('^adct ','',z) for z in alvo}:R.append(f"  B {at} v={b['v'][:110]!r} s={b['s'][:110]!r} n={[y[:130] for y in b['n']]}")
+            R+=[f"  html ficha {len(B)} blocos"]
             if lid=='goce':
                 k=next((j for j in range(i+50,len(V)) if re.match(r'(?i)^ATO DAS DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS TRANSIT',V[j])),None);R.append(f'ADCT na linha {k} de {len(V)}: {V[k-2:k+3] if k else None}')
                 if k:V[k+1]=re.sub(r'^Art\. 11º O Governador','Art. 1º O Governador',V[k+1])
@@ -253,15 +267,32 @@ def goias(g,S,rel,dia,publica=True):
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
                 R+=[f'  ? {".".join(str(x) for x in c if x)}: {x}' for c,x in susp[:60]]
                 for a in it or []:
-                    if a.get('n') in {'goce':('4','37','121'),'goadct':('1','2'),'go16901':('21','32','38','88','anexo'),'go20756':('1','30','74'),'go8033':('1','2','30')}.get(lid,()):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:2500 if a['n']!='anexo' else 5000])
+                    if a.get('n') in {'goce':('10','20','37','60','71','80'),'goadct':('1','2'),'go16901':('54','anexo'),'go20756':(),'go8033':('1','2','30')}.get(lid,()):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:3800])
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
                 if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_goias.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
-def sonda(g,S,rel,dia):
-    R=[];g.goto('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm',wait_until='domcontentloaded');t=g.evaluate("document.body.innerText")
-    for m in list(re.finditer(r'Anexos? XVIII a XXII|Anexo XXIII desta|Anexos I a V da Lei Complementar nº 123',t))[:6]:R.append(repr(t[max(0,m.start()-500):m.start()+900]))
-    i=t.rfind('entra em vigor na data de sua publica');R.append(repr(t[i-200:i+2500]));R.append(t[898296:902000])
-    g.goto('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp155.htm',wait_until='domcontentloaded');t=g.evaluate("document.body.innerText");i=t.find('ANEXO I DA LEI COMPLEMENTAR');R.append(t[i:i+9000])
-    open('robo/rel_b.txt','w').write('\n'.join(R));rel.append('sonda')
+def simples(g,S,rel,dia,publica=True):
+    """anexos do Simples Nacional: os da LC 155/2016 valem até 31/12/2026 e os da LC 214/2025 (arts. 519, 520 e 544, III) a partir de 1º/1/2027"""
+    import leis
+    def pega(u,ini,fim):
+        g.goto(u,wait_until='domcontentloaded');t=re.sub(r'⟦[^⟧]*⟧','',g.evaluate(leis.JS)).replace('\xa0',' ');a=re.search(ini,t).start();z=re.search(fim,t[a:]);L=[]
+        for l in t[a:a+z.start() if z else len(t)].split('\n'):
+            l=re.sub(r'\s+',' ',l).strip();l=re.sub(r'\s*(Produção de efeitos?\s*)+$','',l)
+            if not re.search(r'\w',l) or re.match(r'(?i)^(Este texto não|\(?Vigência\)?$)',l):continue
+            l=re.sub(r'(?<=\d)[ao](?= Faixa|-[A-Z]\b)','ª',l)
+            L.append(l if l[0]=='¦' or re.search(r'[.;:]$',l) or len(l)>150 else '#'+l)
+        return L
+    A=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp155.htm',r'(?m)^\W*ANEXO I DA LEI COMPLEMENTAR',r'(?m)^\W*Presidência da República');B=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm',r'(?m)^\W*ANEXO XVIII\b',r'(?m)^\W*(ANEXO XXIV\b|\*\s*$|Este texto não)')
+    T=['#ANEXOS EM VIGOR ATÉ 31 DE DEZEMBRO DE 2026','Redação dada pela Lei Complementar nº 155, de 2016.']+A+['#ANEXOS EM VIGOR A PARTIR DE 1º DE JANEIRO DE 2027','Redação dada pelos arts. 519 e 520 da Lei Complementar nº 214, de 2025 (Anexos XVIII a XXIII daquela lei), com efeitos a partir de 1º de janeiro de 2027, conforme o art. 544, III.']+B
+    na=[len([l for l in X if re.match(r'^#?\W*ANEXO\b',l)]) for X in(A,B)];tb=[sum(l[0]=='¦' for l in X) for X in(A,B)];ok=na[0]==5 and na[1]>=12 and tb[0]>=60 and tb[1]>200
+    rel.append(f'{"OK" if ok else "REPROVADA"}  Anexos da LC 123: anexos {na}, linhas de tabela {tb}');open('robo/rel_simples.txt','w').write(rel[-1]+'\n'+'\n'.join(T))
+    if ok and publica:
+        J=json.load(open('lei-lc123.json'));J['itens']=[a for a in J['itens'] if a.get('n')!='anexo']+[dict(n='anexo',r='Anexos',t=T)];json.dump(J,open('lei-lc123.json','w'),ensure_ascii=False,separators=(',',':'))
+        for f in S['leis']:
+            if f['id']=='lc123':
+                if 'anexo' not in f['sx']:f['sx'].append('anexo')
+                for k,v in list(f.items()):
+                    if isinstance(v,str) and 'anexos desta norma ainda não' in v:f[k]=v.replace('Os anexos desta norma ainda não estão aqui.','').strip()
+                if not f.get('aviso',1):del f['aviso']
