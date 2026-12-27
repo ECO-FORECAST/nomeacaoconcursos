@@ -3,6 +3,7 @@ import re,os,json,time
 ROT=re.compile(r'^(\*)?\s*(?:(Art)\.?\s*(\d[\d.]*)\s*[ºo°]?\s*(-[A-Z]+)?(?=[\s.º°–-])|(§)\s*(\d+)\s*[ºo°]?(-[A-Z])?|(Par[aá]grafo [uú]nico)|([IVXL]+)(-[A-Z])?\s*[-–.](?=\s)|([a-z]{1,2})\)|(\d{1,2})[.)]\s)')
 NOTA=re.compile(r'^\*\s*(?:\(?\s*)(?:(?:In[a-z]{2,4}os?|Arts?|Artigos?|§+|Par[aá]grafos?|Al[ií]neas?|Ite(?:m|ns)|N[uú]meros?|Caput|Ementa|T[ií]tulos?|Cap[ií]tulos?|Se[cç](?:[aã]o|ões)|Subse[cç][aã]o|Anexos?|Tabelas?)\b[^;]{0,45}?\s*)?(?P<a>com (?:nova )?reda[cç][aã]o|reda[cç][aã]o|acrescentad|acrescid|inclu[ií]d|Extint|extint|Revogad|revogad|renumerad|suprimid|Vide|Publicad|Republicad|Regulament|alterad|Obs)',re.I)
 LEI=re.compile(r'(Lei Complementar|Emenda Constitucional|Lei|Medida Provis[oó]ria|Decreto|EC|LC)\s*(?:Estadual\s*)?(?:n[º°.o]*\s*)?([\d.]+)(?:/\d+)?,?\s*(?:de\s*)?(\d{1,2}[º°]?[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}[º°]? de [a-zç]+ de \d{4})?',re.I)
+ASS=re.compile(r'(?i)^pal[aá]cio |governador|assembleia legislativa, em')
 CAB=re.compile(r'^(T[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|Se[cç][aã]o|SUBSE[CÇ][AÃ]O|Subse[cç][aã]o|LIVRO|Pal[aá]cio \w+.{0,60}(?:Palmas|Goi[aâ]nia)|PAL[AÁ]CIO|DISPOSI[CÇ][OÕ]ES|ATO DAS DISPOSI)\b')
 def frases(T):
     """refaz os parágrafos que o PDF quebrou em linhas"""
@@ -11,7 +12,7 @@ def frases(T):
         l=re.sub(r'\s+',' ',l).strip()
         if not l:vaz=True;continue
         if re.fullmatch(r'[-– ]*(?:P[aá]g(?:ina)?\.? ?)?\d{1,3}(?: ?(?:/|de) ?\d{1,3})?[-– ]*',l):continue
-        if re.match(r'^[“"]?ANEXO\b',l) and any(re.match(r'^Pal[aá]cio|^PAL[AÁ]CIO',x) for x in out[-40:] or ['']) or anexo and re.match(r'^[“"]?ANEXO\b',l):anexo=True
+        if re.match(r'^[*“"]?ANEXO\b',l) and any(ASS.search(x) for x in out[-9:]):anexo=True
         if anexo:out.append(l);vaz=False;continue
         a=out[-1] if out else '';fim=bool(re.search(r'([.;:”"]|\(NR\)|\))$|[;,] (?:e|ou)$',a))
         m=ROT.match(l);n=NOTA.match(l)
@@ -29,7 +30,7 @@ def vigente(P):
     """tira a redação antiga que vem repetida depois da nova; devolve o texto e a lista do que saiu"""
     out=[];fora=[];art=None;arts=set();esc=None;vis=set();velho=None;ult=None;anexo=False
     for l in P:
-        if re.match(r'^[“"]?ANEXO\b',l) and any(re.match(r'^Pal[aá]cio|^PAL[AÁ]CIO',x) for x in out[-12:]):anexo=True
+        if re.match(r'^[*“"]?ANEXO\b',l) and any(ASS.search(x) for x in out[-9:]):anexo=True
         if anexo:out.append(l);continue
         if NOTA.match(l):
             if ult=='fora':
@@ -49,20 +50,35 @@ def vigente(P):
         else:nv,ro=4,m[12]
         if nv==0:
             ja=ro in arts
-            if not ja or est and ro==art:
+            if not ja:
                 if ro!=art:vis=set();esc=[None]*5
                 arts.add(ro);art=ro;velho=None;esc=[ro]+[None]*4;vis.add((ro,));out.append(t);ult='dentro'
             else:velho=0;fora.append((ro,t));ult='fora';esc=[ro]+[None]*4
             continue
         if art is None:out.append(t);ult='dentro';continue
         ch=tuple(esc[:nv])+(ro,)
-        if est and velho is not None and nv<=velho+9:velho=None
+        if est and velho is not None and ch not in vis and (nv<=1 or velho>=1 and nv<=velho+1 and False):velho=None
         if velho is not None and nv>velho and not est:fora.append((art,t));ult='fora';continue
-        if ch in vis and not est:velho=nv-1 if nv>1 else 1;fora.append((art,t));ult='fora';esc[nv]=ro;continue
+        if ch in vis:velho=nv-1 if nv>1 else 1;fora.append((art,t));ult='fora';esc[nv]=ro;continue
         if velho is not None and nv<=velho:velho=None
         for z in range(nv,5):esc[z]=None
         esc[nv]=ro;vis.add(ch);out.append(t);ult='dentro'
     return out,fora
+def anexos(L,R):
+    """o anexo novo vem antes do antigo: fica o primeiro de cada número"""
+    B=[];nome=None
+    for l in L:
+        m=re.match(r'^[*“"]?ANEXO\s+([IVXL]+(?:-[A-Z])?|[UÚ]NICO)?',l)
+        if NOTA.match(l):
+            if B:B[-1][1].append(nota(l))
+            continue
+        if m and not (B and len(B[-1][1])<3 and not NOTA.match(l) and '“' in l):B.append((m[1] or '',[l.lstrip('*')]))
+        elif B:B[-1][1].append(l)
+    vis=set();o=[]
+    for n,x in B:
+        if n in vis and len({k for k,_ in B})>0 and not any('“' in y for y in x[:2]):R.append(f'  anexo {n} antigo, fora: {x[:3]} ({len(x)} linhas)');continue
+        vis.add(n);o+=x
+    return tabela(o)
 def tabela(L):
     """linhas de valores dos anexos viram tabela"""
     D=r'\d{1,3}(?:\.\d{3})*,\d{2}';o=[]
@@ -81,7 +97,7 @@ def tocantins(g,S,rel,dia,publica=True):
     R=[]
     for lid,sg,nome,u,mx in TO:
         try:
-            T='\n\x0c\n'.join(Z.paginas(g,u));P=frases(T);V,F=vigente(P);k=next((i for i,l in enumerate(V) if re.match(r'^[“"]?ANEXO\b',l) and i>5 and any(re.match(r'^Pal[aá]cio|^PAL',x) for x in V[max(0,i-12):i])),len(V));V=V[:k]+tabela(V[k:])
+            T='\n\x0c\n'.join(Z.paginas(g,u));P=frases(T);V,F=vigente(P);k=next((i for i,l in enumerate(V) if re.match(r'^[*“"]?ANEXO\b',l) and i>5 and any(ASS.search(x) for x in V[max(0,i-9):i])),len(V));V=V[:k]+anexos(V[k:],R)
             open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);na=[a['n'] for a in it or [] if 'n' in a]
             brutos={x.replace('.','') for x in re.findall(r'(?m)^ *\*?Art\. ?(\d[\d.]*)',T)};fal=sorted({int(x) for x in brutos if x}-{int(n) for n in na if n.isdigit()})
             R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, último art. {[n for n in na if n[0].isdigit()][-1:]}, no PDF e não na lei {fal[:20]}, {pr[:6]} {q[:8]} {av}; tirei {len(F)} trechos de redação antiga')
@@ -89,20 +105,26 @@ def tocantins(g,S,rel,dia,publica=True):
             R+=['  nota: '+x[-210:] for x in V if re.search(r'\((Redação dada|Incluído|Revogado|Extinto|Renumerado)',x)][:25]
             for a in it or []:
                 if a.get('n') in {'to3461':('2','76','258','anexo'),'to1818':('104',)}.get(lid,('1','2','3','4','5','6','7','8','anexo')):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:2300 if a['n']!='anexo' else 3500])
+            for q0 in {'to3461':('dar- ?\n? ?se-á de ofício','XV ?[-–]'),'to2314':('atribuir merecimento','(?m)^ *[*]?ANEXO')}.get(lid,()):
+                for m in list(re.finditer(q0,T))[:2 if 'ANEXO' not in q0 else 1]:R.append('  CRU '+repr(T[max(0,m.start()-500):m.start()+(700 if 'ANEXO' not in q0 else 9000)]))
             if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis do Tocantins',sg.replace(' (TO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_estados.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 STM_U='https://www.aasp.org.br/wp-content/uploads/2024/01/Regimento-STM.pdf'
+DS={1:('33252',3),2:('43676',3),3:('43679',3),4:('43680',3),5:('43681',3),6:('50093',3),7:('50444',3),8:('50445',3),9:('50446',3),10:('50447',3),11:('50466',4),12:('50467',3),13:('50468',3),14:('50469',3),15:('50470',3),16:('58634',1),18:('170331',1)}
 def stm(g,S,rel,dia,publica=True):
-    """súmulas do STM: edição oficial do Regimento Interno (2023). As canceladas não têm texto nessa edição; busca na edição de 2010"""
+    """súmulas do STM: edição oficial de 2023 e, para as canceladas, o repositório do próprio tribunal"""
     import sumulas as Z
     R=[];X={}
-    for k,u in(('2023',STM_U),('2010','https://www.migalhas.com.br/arquivo_artigo/art20100727-01.pdf')):
-        try:T='\n'.join(Z.paginas(g,u))
-        except Exception as e:R.append(f'{k}: {e!r}'[:200]);continue
-        M=[m for m in re.finditer(r'(?m)^ *S[UÚ]MULA N[º°o.]* ?(\d+)',T)];X[k]={}
-        for a,b in zip(M,M[1:]+[None]):
-            c=re.sub(r'(?<=[a-zà-ú])-\s*\n\s*(?=[a-zà-ú])','-\n',T[a.end():b.start() if b else a.end()+2500]);X[k][int(a[1])]=c
-        R.append(f'{k}: súmulas {sorted(X[k])}');R+=[f'  {n}: {re.sub(chr(10)," / ",x)[:420]}' for n,x in sorted(X[k].items())]
-    open('robo/rel_stm.txt','w').write('\n'.join(R));rel.append('STM: '+R[0][:200])
+    def limpo(c):
+        c=re.sub(r'(?<=[a-zà-ú])-\s*\n\s*(?=[a-zà-ú])','\x01',c);c=re.sub(r'\s+',' ',c.replace('\x0c',' '));return c
+    T='\n'.join(Z.paginas(g,STM_U));M=[m for m in re.finditer(r'(?m)^ *S[UÚ]MULA N[º°o.]* ?(\d+)',T)]
+    for a,b in zip(M,M[1:]+[None]):X[int(a[1])]=limpo(T[a.end():b.start() if b else a.end()+900])
+    for n,(h,q) in DS.items():
+        nome=f'S%c3%bamula%20n%c2%b0%20{n}'+('%20-%20cancelada_Dje' if n==10 else '')+'.pdf'
+        try:R.append(f'D {n}: '+limpo('\n'.join(Z.paginas(g,f'https://dspace.stm.jus.br/bitstream/handle/123456789/{h}/{nome}?sequence={q}&isAllowed=y')))[:1300])
+        except Exception as e:R.append(f'D {n}: {e!r}'[:160])
+        time.sleep(1)
+    R+=[f'L {n}: {x[:700]}' for n,x in sorted(X.items())]
+    open('robo/rel_stm.txt','w').write('\n'.join(R));rel.append('STM: '+str(len(X)))
