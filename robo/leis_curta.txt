@@ -1,9 +1,8 @@
-2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-27: 0 aprovadas, 1 reprovadas, 0 não abriram
 
-=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XV', '96 XX', '96 XXII', '96 XXV', '96 XXIX', '99 XV', '99 XVII', '99 XX'] ; tirei 10 trechos de redação antiga
-=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
-=== OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
-=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['6 II', '14 III', '95 II', '117 III', '134 XXVI', '157 XIV', '165 III'] ; tirei 106 trechos de redação antiga
+REPROVADA  Lei 12.382/2011 Salário mínimo e representação fiscal nos crimes tributários [0 art.] https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm
+    não achei o art. 1º
+sonda
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -23,4 +22,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Súmulas do STM: 18
+
