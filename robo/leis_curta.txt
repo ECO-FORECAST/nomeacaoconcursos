@@ -1,8 +1,25 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Tocantins: 174 partes, até 162, faltam [], [] ['7 XV', '26 IV', '58 XVI'] 
-=== OK ADCT do Tocantins: 26 partes, até 26, faltam [], [] [] 
-=== prova: 61 emendas
+##### SP0 200 página https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/compilacao-constituicao-0-05.10.1989.html | 2037 linhas, 282562 letras
+##### MG0 erro Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.almg.gov.br/legislacao-mineira/texto/CON/1 | 0 linhas, 0 letras
+##### RJ0 200 página http://alerjln1.alerj.rj.gov.br/constest.nsf/PageConsEst?OpenPage | 18 linhas, 291 letras
+##### RJ1 404 recusado | 0 linhas, 0 letras
+##### SC0 504 recusado | 0 linhas, 0 letras
+##### PR0 200 página https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=9779&codTipoAto=10&tipoVisualizacao=compilado | 1920 linhas, 297126 letras
+##### RS0 erro Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticke | 0 linhas, 0 letras
+##### RS1 erro Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://ww3.al.rs.gov.br/dal/Legisla%C3%A7%C3%A3oEstad | 0 linhas, 0 letras
+##### BA0 200 página https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989 | 2056 linhas, 298882 letras
+=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['124 V', '124 IV'] ; riscado sem substituto: 1
+=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 1
+=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 com 17100 letras'] ; riscado sem substituto: 1
+=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 0
+=== OK Lei 8.033/1975 (GO): 140 partes, vai até 139, faltam [], [] ['40 §2', '49 §2'] ; riscado sem substituto: 2
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
