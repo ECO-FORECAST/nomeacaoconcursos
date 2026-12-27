@@ -261,7 +261,9 @@ def tst_junta(T):
     def f(m):
         a,b=m[1],m[2];return a+b+' ' if W[(a+b).lower()] and not W[(a+'-'+b).lower()] else m[0]
     T=re.sub(r'([A-Za-zÀ-ú]+)- *\n *([A-Za-zÀ-ú]+)',f,T)
-    T=re.sub(r'(?<=\d)e(?= ?\d\d[.]\d\d[.]\d{4})',' e',T);T=re.sub(r'(?<= )e(?=\d\d[.]\d\d[.]\d{4})','e ',T);T=T.replace('CUSTAS processuais. Recolhimento insuficiente. DESERÇÃO','CUSTAS PROCESSUAIS. RECOLHIMENTO INSUFICIENTE. DESERÇÃO')
+    U=collections.Counter(re.findall(r'[a-zà-ú]+',T.lower().replace('-','')+' '+' '.join(re.findall(r'(?<![-a-zà-ú])[a-zà-ú]+(?![-a-zà-ú])',T.lower()))));S1=set(re.findall(r'(?<![-a-zà-ú])[a-zà-ú]+(?![-a-zà-ú])',T.lower()))
+    T=re.sub(r'(?<![-A-Za-zÀ-ú])([A-Za-zÀ-ú]{2,})-([A-Za-zÀ-ú]{2,})(?![-A-Za-zÀ-ú])',lambda m:m[1]+m[2] if (m[1]+m[2]).lower() in S1 and not (m[1].lower() in S1 and m[2].lower() in S1) and W[(m[1]+'-'+m[2]).lower()]<=2 else m[0],T)
+    T=re.sub(r'(?<=\d)e(?= ?\d\d[.]\d\d[.]\d{4})',' e',T);T=re.sub(r'(?<![A-Za-zÀ-ú])e(?=\d\d[.]\d\d[.]\d{4})','e ',T);T=re.sub(r'CUSTAS\s+processuais\.\s+Recolhimento\s+insuficiente','CUSTAS PROCESSUAIS. RECOLHIMENTO INSUFICIENTE',T)
     # erro de digitação do livro, conferido na edição do TRT da 2ª Região
     T=re.sub(r'(relação de emprego ter sido\s+)reconhecido(\s+apenas\s+em\s+juízo)',r'\1reconhecida\2',T)
     for a,b in(('DE-SISTÊNCIA','DESISTÊNCIA'),('CONFIGU-RAÇÃO','CONFIGURAÇÃO'),('VALIDDE','VALIDADE'),('JUS/TIÇA','JUSTIÇA')):T=T.replace(a,b)
@@ -275,7 +277,7 @@ def tst_bloco(b):
         if not l:nr=False;continue
         if l=='\x0c' or re.fullmatch(r'\d{1,3}|SUM[AÁ]RIO|TST|TRT3|OJs D[OA] [A-ZÀ-Ú0-9 ./–-]*TST|S[UÚ]MULAS ?[-–]? ?TST|(?:ORIENTA[CÇ][OÕ]ES JURIS|PRECEDENTES NORMATIVOS)[A-ZÀ-Ú0-9 ./–-]*',l):continue
         if l[0]=='•':nr=True;continue           # remissão do TRT, não é do TST
-        if L and re.match(r'Hist[oó]rico\b|Reda[cç][aã]o original|Precedentes?:|N[º°] ?\d+ ',l):break
+        if L and re.match(r'Hist[oó]rico\b|Reda[cç][aã]o original|Precedentes?:',l):break
         if nr and not re.match(ITR,l):continue
         nr=False;L.append(l)
     t='';px=1;RO=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI']
@@ -339,7 +341,7 @@ def tst(g,S,rel,dia,publica=True):
     R=[];T=tst_junta('\n\x0c\n'.join(paginas(g,TSTF['trt3'])));V=nm('\n'.join(paginas(g,TSTF['trt2'])))
     for k,(lid,sg,nome,rot) in TSTL.items():
         M=list(re.finditer(r'(?m)^[ •]*('+re.escape(k)+r') ?[-– ] ?(\d{1,3})(?!\d|, [IVX])',T));mx=MAXT[k];C,fal=corrente(M,mx,T)
-        it=[];vz=[];nao=[];est=[];sit=collections.Counter();par=0;ks=sorted(C)
+        it=[];tt=[];vz=[];nao=[];est=[];sit=collections.Counter();par=0;ks=sorted(C)
         for n in fal:
             u=max([x for x in ks if x<n] or [0]);z=C[u] if u else None;w=[x.start() for x in re.finditer(r'(?<![\d-])'+str(n)+r'(?!\d)',T[z.start():z.start()+16000])][:3] if z else [];est.append(f'BURACO {n}: '+' // '.join(repr(T[z.start()+x-30:z.start()+x+90]) for x in w))
         for g_,n in enumerate(ks):
@@ -350,6 +352,8 @@ def tst(g,S,rel,dia,publica=True):
             tit,cab,P=tst_bloco(T[m.end():f]);cx=bool(re.search(r'\(?cancelad[ao]\b(?! (?:o|a|os|as) (?:ite|al[ií]|inc))|cancelamento mantido',cab));r='cancelada' if cx else '';nota=[cab.rstrip('.')+'.'] if cab else []
             if not cx:sit[re.sub(r'\d+','9',cab)[:42]]+=1
             if not P:vz.append(n)
+            if n==462 and k=='SUM':tit=re.sub('DO VÍNCULO DE EMPREGO','DA RELAÇÃO DE EMPREGO',tit);nota=['Res. 209/2016, DEJT divulgado em 01, 02 e 03.06.2016, republicada em razão de erro material, DEJT divulgado em 30.06.2016.']
+            if difere(tit.rstrip('.'),V):tt.append(f'{n}: {difere(tit,V)[:200]}')
             for x in P:
                 d=difere(x,V);par+=1
                 if d:nao.append(f'{n}: {d[:230]}')
@@ -367,14 +371,15 @@ def tst(g,S,rel,dia,publica=True):
             if k=='PN':r=r.replace('cancelada','cancelado')
             a=dict(n=str(n),r=r,t=[tit]+(P or (['No livro oficial do TST, este enunciado aparece só com o título, sem outro texto.'] if r else [])))
             if nota:a['nota']='Observação do TST: '+' '.join(nota)
+            if k=='SUM' and n==112:a['nota']+=' Observação do site: o livro oficial cita o § 2º do art. 73 da CLT, mas há publicações desta súmula com o § 1º, que é o parágrafo que trata da hora reduzida.'
             it.append(a)
         pod=[int(a['n']) for a in it if int(a['n']) in vz and not a['r']];ok=len(C)>=MAXT[k] and not pod and not est
+        R.append('  TÍTULOS '+' ## '.join(tt[:70]))
         for n in pod:R.append('  CRU '+repr(T[C[n].start()-80:C[n].start()+900]))
         R.append(f'=== {"OK" if ok else "REPROVADA"} {nome}: {len(C)} de {mx}; sem texto e em vigor {pod}; sem texto e canceladas {len(vz)-len(pod)}; canceladas {sum(1 for a in it if a["r"])}; parágrafos {par}, diferentes no TRT-2 {len(nao)}; estranhas {len(est)}');R+=['  E '+x[:330] for x in est[:45]]
-        if k=='SUM':R+=['  N '+x for x in nao[:130]]+['  situação das não canceladas: '+str(sit.most_common(60))]
-        else:R+=['  N '+x for x in nao[:8]]+['  situação das não canceladas: '+str(sit.most_common(14))]
+        if k in('OJ-SDI1','OJ-SDI2'):R+=['  N '+x[:120] for x in nao if not re.search(r'^\d+: …[a-z0-9]+\[(?:19|20)?\|(?:19)?\]$',x)]
         for a in it:
-            if int(a['n']) in {'SUM':(95,422,462,463),'PN':(1,2,120),'OJ-SDC':(5,6,38),'OJ-TP/OE':(7,10,11,12,13),'OJ-SDI1T':(79,),'OJ-SDI1':(1,3,22,88,115,140,218,224,225,351),'OJ-SDI2':(43,95,138,158)}.get(k,(2,mx)):R.append('  > '+json.dumps(a,ensure_ascii=False)[:900])
+            if (k,int(a['n'])) in (('SUM',462),('SUM',112),('OJ-SDI1',140),('OJ-SDI1',218),('OJ-SDI1',225),('OJ-SDI1',421),('OJ-SDI2',43)):R.append('  > '+json.dumps(a,ensure_ascii=False)[:600])
         if ok and publica:grava(S,rel,lid,sg,nome,TSTF['trt3'],it,'Súmulas',f'{rot}, 1 a {mx}',dia,'sum')
     open('robo/rel_tst.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def tstver(g,S,rel,dia):tst(g,S,rel,dia,False)
