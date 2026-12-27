@@ -242,9 +242,10 @@ def processa(txt,rub=False,nome='',lid=''):
         A=[limpa(l) for l in resto[k:] if not re.match(r'^\W*(Este texto não substitui|\*|Download)',l)];f=next((i for i,l in enumerate(A) if re.search(r'partes vetadas|que promulg|mantid[ao]s? pelo Congresso',l)),None);A=A[:f]
         c=' '.join(re.sub(r'\W*ANEXO[\sIVXLC\d\-–A-Z.º]*(?=\(|$|\s)','',l) for l in A)
         if len(nm(so(c)))<60 and re.search('Revogad',c) or not c:pass
-        elif len(nm(so(c)))<120 or len(c)>250000:av='Os anexos desta norma não estão aqui. Consulte no Planalto.';DIAG.append(f'ANEXO {nome}: {len(c)} letras '+' / '.join(x[:90] for x in A[:8]))
+        elif len(nm(so(c)))<120 or len(c)>250000:av='Os anexos desta norma ainda não estão aqui.';DIAG.append(f'ANEXO {nome}: {len(c)} letras '+' / '.join(x[:90] for x in A[:8]))
         else:EX.append(('anexo','Anexos' if sum(bool(re.match(r'^\W*ANEXO',l)) for l in A)>1 else 'Anexo',A))
-    elif k is not None:av='Os anexos desta norma não estão aqui. Consulte no Planalto.';DIAG.append(f'ANEXO COM ARTIGO {nome}: '+' / '.join(x[:90] for x in [l for l in resto[k:] if ruim(l)][:5]+resto[k:k+6]))
+    elif k is not None:av='Os anexos desta norma ainda não estão aqui.';DIAG.append(f'ANEXO COM ARTIGO {nome}: '+' / '.join(x[:90] for x in [l for l in resto[k:] if ruim(l)][:5]+resto[k:k+6]))
+    if 'demais' not in av and 'anexos desta' in av:DIAG.append(f'FIM {nome}: '+' / '.join(l[:70] for l in resto[-45:]))
     if pr:diag(nome,G,it,pr,txt)
     if it is None:return None,pr,[],av
     out=[]
@@ -392,6 +393,7 @@ def main():
                 if M is None or len(df)+len(nv)<len(M[0])+len(M[1]):M=(df,nv,len(c),pr,D)
             rel.append(f'PROVA {lid}: {len(a)} artigos no site, {M[2]} relidos, diferentes {len(M[0])} {M[0][:25]}, só no Planalto {M[1][:25]} {[x[:160] for x in M[3][:3]]}')
             muda=[n for n in M[0]+M[1] if n not in FICA.get(lid,()) and n in M[4] and M[4][n]['t'] and len(nm(' '.join(M[4][n]['t'])))>4 and not re.search('[ʘʙ⟦⟧\ufffd]',' '.join(M[4][n]['t']))]
+            muda+=[n for n in a if n not in muda and n in M[4] and re.search(r'(?<![.;:,)”"]) \((Regulamento|Vigência)\)',' '.join(Bs[n]['t'])) and M[4][n]['t']!=Bs[n]['t']]   # parênteses postos por engano no meio da frase
             for n in [n for n in M[0]+M[1] if n not in FICA.get(lid,())][:14]:
                 x=' / '.join(Bs[n]['t']) if n in Bs else '(não havia)';y=' / '.join(M[4][n]['t']) if n in M[4] else '(não há)';k=next((i for i,(u,v) in enumerate(zip(x,y)) if u.lower()!=v.lower()),min(len(x),len(y)))
                 rel.append(f'    {n} site: …{x[max(0,k-40):k+130]}\n    {n} plan: …{y[max(0,k-40):k+130]}')

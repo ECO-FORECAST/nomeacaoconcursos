@@ -102,7 +102,8 @@ def rev(l):
     m=re.search(r'\(?(Revogad[oa]s?[^()]*)\)?\s*$',NOTA.sub(lambda k:k[0],l)) or re.search(r'\((Revogad[^()]*)\)?',l)
     return re.sub(r'^Revogad\w+',"Revogado",m[1]).strip() if m else 'Revogado'
 def limpa(s):
-    s=re.sub(r'\s+(\(?)(Vig[eê]ncia|Regulamento)(\)?)(?=\s|$)(?! encerrada)',lambda m:' ('+m[2]+')',s)
+    # nota solta do Planalto (Vigência, Regulamento): só no fim da linha ou antes de outra nota; no meio da frase a palavra é da lei
+    s=re.sub(r'(?<=[.;:,)”"])\s+(\(?)(Vig[eê]ncia|Regulamento)(\)?)(?=\s*(?:$|\(|Vig[eê]ncia\b|Regulamento\b|Produ[cç][aã]o de))(?! encerrada)',lambda m:' ('+m[2]+')',s)
     s=re.sub(r'\s+([,.;:])(?=\s|$)',r'\1',s);s=re.sub(r'(?<=[a-zà-ú;.:])(\((?:Reda|Inclu|Revog|Vide))',r' \1',s)
     return re.sub(r'\s+',' ',s).strip()
 def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):

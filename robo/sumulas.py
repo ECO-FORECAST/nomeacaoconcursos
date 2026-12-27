@@ -19,7 +19,8 @@ def baixa(g,u):
     if b[:4]!=b'%PDF':raise RuntimeError(f'não é PDF: {er} {b[:60]!r}')
     baixa.b=b
     return '\n'.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(b)).pages)
-AMOSTRA={'tjsp':'https://www.tjsp.jus.br/Download/SecaoDireitoPublico/pdf/SumulasEnunciados/SumulasSTFEnunciados_1_a_736.pdf','mprj':'https://h-internet.mprj.mp.br/documents/20184/1330165/Sumulas_Vinculantes_STF_-_2_Edicao.pdf','trt2':'https://ww2.trt2.jus.br/fileadmin/nugep/jurisconsolidada/Juris_consolidada.pdf','trt3':'https://portal.trt3.jus.br/internet/jurisprudencia/uniformizacao-de-jurisprudencia/downloads/arquivo-versao-eletronica-28-6-2024-1.pdf'}
+AMOSTRA={'tjsp':'https://www.tjsp.jus.br/Download/SecaoDireitoPublico/pdf/SumulasEnunciados/SumulasSTFEnunciados_1_a_736.pdf'}
+TESTE={'res225':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/251919/2025_res0225.pdf?sequence=1&isAllowed=y','tjba':'https://tjba.jus.br/juizadosespeciais/wp-content/uploads/2025/10/precedentes_vinculantes_STF_STJ_TST.pdf','sv_a':'https://juris.damasio.com.br/sumulas/stf-vinculante','sv_b':'https://modeloinicial.com.br/lei/129813/sumulas-vinculantes-stf','sv_c':'https://www.legjur.com/sumula/stf-vinculante','tst_b':'https://modeloinicial.com.br/lei/129815/sumulas-tst','tse_b':'https://modeloinicial.com.br/lei/130532/sumulas-tse','stm':'https://www.stm.jus.br/jurisprudencia/sumulas','dudh':'https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos'}
 FN=r'(?:Alterad|Ver |Vide|Inserid|Inclu[ií]d|Em vigor|Revogad|Regulament|Publicad|Acrescid|Suprimid|Reda[cç]|Disp|Cf|Resolu|Provimento|Renumerad|O |A |Nova|Decis|S[uú]mula|Mantid|Texto|Conforme|Transform|Atual|NR|Lei|Declarad|Suspens|Interpreta|Consulta|Norma|No |Na |Sobre|Aprovad|Convertid|Restabelec)'
 def notas(pags,cab):
     """tira cabeçalho, número da página e notas de rodapé; a nota volta para o lugar em que é chamada"""
@@ -112,6 +113,7 @@ def stj(g,S,rel,dia):
         a=next((a for a in it if a['n']==str(n)),None);rel.append(f'    {n}: '+' | '.join(a['t'])[:420] if a else f'    {n} -')
     if not f and len(pr)<6:grava(S,rel,'sstj','Súmula STJ','Súmulas do STJ','https://scon.stj.jus.br/SCON/sumstj/',it,'Súmulas','Superior Tribunal de Justiça',dia,'sum')
 SIT={3:'superada',4:'cancelada',152:'revogada',274:'revogada',301:'cancelada',359:'alterada',388:'revogada',394:'cancelada',563:'cancelada',584:'cancelada',599:'cancelada',619:'revogada'}   # lista do STF conferida em 27/12/2026
+BAIXA=set('lei leis penal civil comercial eleitoral tributário militar processo economia polícia administração decreto decretos regulamento regimento sentença juiz tribunal tribunais juízo réu autor acórdão recurso ação imposto taxa contribuição município'.split())-{'município','juizado'}
 SIG=set('icm icms ipi iof itbi iss isqn clt cpc inps iapi iapc iapb iapetc inss fgts cofap sesi sesc senai senac dner dnocs cacex bndes stf stj tst tfr df cf oab ibc rffsa pis cpmf ir ii coap sumoc petrobrás cnj trt'.split())
 PAL=re.compile(r"[A-Za-zÀ-ÿ]+(?:-[A-Za-zÀ-ÿ]+)*|\d[\d.,/ºª-]*|[^\sA-Za-zÀ-ÿ\d]+")
 def caixa():
@@ -142,78 +144,41 @@ def minusculas(t,U,D,duv):
                 if c!=l and U[l][c]/sum(U[l].values())<.75 and U[l][l]:c=l
                 if sum(U[l].values())<2:duv.add(c)
             else:c=l;duv.add(w)
+            if c!=l and l in BAIXA and not ((l in('penal','civil','comercial','eleitoral','tributário','militar') and re.search(r'Código (de Processo )?$',r) or l=='processo' and r.endswith('Código de '))):c=l
+            if l=='processo' and r.endswith('Código de '):c='Processo'
+            if l in('penal','civil','comercial','eleitoral','tributário','militar') and re.search(r'Código (de Processo )?$',r):c=l[0].upper()+l[1:]
             if l in SIG or re.fullmatch(r'[IVX]{2,}',w):c=w
             if l in('lei','decreto','decreto-lei') and i+1<len(P) and P[i+1][0].isdigit():c=l[0].upper()+l[1:]
             if ini:c=c[0].upper()+c[1:]
             r+=c;ini=False;ant=l
         else:
-            r+=w;ini=w[-1]=='.' and not w[0].isdigit() and ant not in('art','arts','n','nº','p','dec','inc','d','l') or ini and not w[0].isdigit()
+            r+=w;ini=w[-1]=='.' and (w[0].isdigit() or ant not in('art','arts','n','nº','p','dec','inc','d','l')) or ini and not w[0].isdigit()
             if w!=',':ant=''
     return r+t[pos:]
 def sstf(g,S,rel,dia):
-    L=[re.sub(r'\s+',' ',l).strip() for t in paginas(g,AMOSTRA['tjsp']) for l in t.split('\n')];X={};c=None
+    L=[re.sub(r'\s+',' ',l).strip() for t in paginas(g,AMOSTRA['tjsp']) for l in t.split('\n')];X={};OB={};c=None
     for l in L:
         m=re.fullmatch(r'S[uú]mula (\d{1,3})(?: ?\(.*\))?',l)
         if m and int(m[1])==len(X)+1:c=X.setdefault(int(m[1]),[]);continue
-        if re.match(r'(Fonte de Publica|Refer[eê]ncia Legis|Precedente|Observa|Data de)',l):c=None
+        if re.match(r'Observa',l) and X:c=OB.setdefault(len(X),[]);continue
+        if re.match(r'(Fonte de Publica|Refer[eê]ncia Legis|Legisla|Precedente|Data de|Indexa|Veja|Acórd|S[uú]mula \d)',l):c=None
         if c is not None and l and l!='Supremo Tribunal Federal' and not re.fullmatch(r'\d{1,3}/\d{3}',l):c.append(l)
     f=[n for n in range(1,737) if len(' '.join(X.get(n,[])))<25];U,D=caixa();duv=set();it=[]
     for n in sorted(X):
-        t=' '.join(X[n]);t=re.sub(r'(?<=[A-ZÀ-Ú])- (?=(SE|LHE|LO|LA|LOS|LAS|LHES|Á|ÃO|O|A)\b)','-',t);it.append(dict(n=str(n),r=SIT.get(n,''),t=[minusculas(t,U,D,duv) if sum(x.isupper() for x in t)>.6*sum(x.isalpha() for x in t) else t]))
+        t=re.sub(r'(?i) ?\((vide observa[cç][aã]o|cancelada|revogada|alterada|superada)\)','',' '.join(X[n]));t=re.sub(r'(?<=[A-ZÀ-Ú])- (?=(SE|LHE|LO|LA|LOS|LAS|LHES|Á|ÃO|O|A)\b)','-',t);it.append(dict(n=str(n),r=SIT.get(n,''),t=[minusculas(t,U,D,duv) if sum(x.isupper() for x in t)>.6*sum(x.isalpha() for x in t) else t]))
+    import collections
+    M=collections.Counter(w for a in it for w in re.findall(r'(?<=[a-zà-ú,] )[A-ZÀ-Ú][\wÀ-ÿ-]+',a['t'][0]));rel.append('    maiúsculas no meio: '+' '.join(f'{w}{c}' for w,c in M.most_common()));rel.append('    observações: '+' | '.join(f'{n}: '+' '.join(x)[:230] for n,x in OB.items() if n in SIT or 'bserva' in ' '.join(X[n]).lower()))
     rel.append(f'{"OK" if len(X)==736 and not f else "REPROVADA"}  Súmulas do STF: {len(X)}, curtas ou vazias {f[:15]}');rel.append('    palavras sem apoio nas leis: '+' '.join(sorted(duv))[:6000])
     for n in(1,4,14,18,145,231,266,279,346,359,394,473,523,619,621,690,711,718,736):
         a=next((a for a in it if a['n']==str(n)),None);rel.append(f'    {n}: '+' | '.join(a['t'])[:400] if a else f'    {n} -')
     if len(X)==736 and not f:grava(S,rel,'sstf','Súmula STF','Súmulas do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30',it,'Súmulas','Supremo Tribunal Federal, 1 a 736',dia,'sum',av='O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.')
 def amostra(g,rel):
-    os.makedirs('robo/bruto',exist_ok=True)
-    for k,u in AMOSTRA.items():
-        if k in('tjsp','mprj'):continue
+    for k,u in TESTE.items():
         try:
-            t=baixa(g,u);open(f'robo/bruto/{k}.txt','w').write(t);rel.append(f'AMOSTRA {k}: {len(t)} letras')
-            rel.append('   início '+repr(t[:300]))
-            for q in(r'(?i)vinculante n?[ºo.° ]*(?:1|11|63|62|60)\b',r'(?m)^\W*(?:SUM-|S[UÚ]M\S* |N[ºo°.]* ?)?(?:331|463|1|90|228|450)\b[ .\-–][^\n]{5,}\n',r'(?i)atualizad[ao] (?:at[eé]|em)'):
-                M=list(re.finditer(q,t));rel.append(f'   {q[:25]}: {len(M)}');rel.extend('   · '+repr(t[max(0,m.start()-60):m.start()+300]) for m in M[:7])
-        except Exception as e:rel.append(f'AMOSTRA {k}: {e!r}'[:200])
-def bruto(g,rel):
-    os.makedirs('robo/bruto',exist_ok=True)
-    for k,u in PDF.items():
-        try:t=baixa(g,u);open(f'robo/bruto/{k}.txt','w').write(t);rel.append(f'BRUTO {k}: {len(t)} letras')
-        except Exception as e:rel.append(f'BRUTO {k}: {e!r}'[:300])
-    for k,u in HTM.items():
-        try:
-            r=g.goto(u,wait_until='domcontentloaded');time.sleep(3);t=g.evaluate('()=>document.body.innerText');open(f'robo/bruto/{k}.txt','w').write(t);rel.append(f'BRUTO {k}: {r.status} {len(t)} letras')
-        except Exception as e:rel.append(f'BRUTO {k}: {e!r}'[:300])
-B='https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base='
-FIM=re.compile(r'^\s*(Precedentes? |Jurisprud[eê]ncia |Teses? |Observa[cç]|Data de|Aprova[cç]|Reda[cç][aã]o|Legisla[cç]|Para informa|Mapa do Site|Fonte)',re.I)
-def stf(g,base,rel,limite):
-    """lista de súmulas e situação de cada uma; o texto fica guardado e é relido aos poucos"""
-    c=f'robo/stf_{base}.json';C=json.load(open(c)) if os.path.exists(c) else {}
-    r=g.goto(B+str(base),wait_until='domcontentloaded');time.sleep(1)
-    I=g.evaluate('''()=>[...document.querySelectorAll('a[href*="sumula="]')].map(a=>[a.textContent.replace(/\\s+/g,' ').trim(),a.href])''');L={}
-    for t,u in I:
-        m=re.match(r'S[uú]mula (?:Vinculante )?(\d+)\s*(?:\((.+)\))?$',t)
-        if m:L[m[1]]=(u,(m[2] or '').strip())
-    N=[int(n) for n in L];f=[n for n in range(1,max(N,default=0)+1) if n not in N]
-    if not N or f:rel.append(f'STF {base}: lista com falha {r.status} {len(N)} {f[:10]}');return None
-    ordem=sorted(L,key=lambda n:(n in C and C[n]['s']==L[n][1],C.get(n,{}).get('d',''),int(n)));er=0
-    for n in ordem[:limite]:
-        try:
-            g.goto(L[n][0],wait_until='domcontentloaded');T=[x.strip() for x in g.evaluate('()=>document.body.innerText').split('\n') if x.strip()]
-            i=next(i for i,x in enumerate(T) if re.match(r'S[uú]mula (Vinculante )?'+n+r'\b',x));t=[]
-            for x in T[i+1:]:
-                if FIM.match(x):break
-                t.append(re.sub(r'\s+',' ',x))
-            if t and t[0].startswith('(') and len(t[0])<40:t=t[1:]
-            if len(' '.join(t))<20:raise ValueError('curto '+str(T[i:i+4])[:150])
-            d=next((x for x in T if x.startswith('Data de publicação do enunciado')),'')
-            C[n]=dict(t=t,s=L[n][1],p=re.sub(r'\s+',' ',d),d=time.strftime('%Y-%m-%d'))
-        except Exception as e:
-            er+=1;rel.append(f'STF {base} súmula {n}: {e!r}'[:200])
-            if er>8:break
-        time.sleep(.6)
-    json.dump(C,open(c,'w'),ensure_ascii=False,separators=(',',':'))
-    rel.append(f'STF {base}: {len(L)} na lista, {len(C)} com texto, situações: '+', '.join(f'{n} {s[1]}' for n,s in L.items() if s[1])[:600])
-    return {n:C.get(n) for n in L}
+            if '.pdf' in u:t=baixa(g,u)
+            else:s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(2);t=g.evaluate('()=>document.body.innerText');rel.append(f'TESTE {k}: resposta {s}')
+            open(f'robo/bruto/{k}.txt','w').write(t);N=sorted({int(x) for x in re.findall(r'(?i)s[uú]mula (?:vinculante )?(?:n[ºo.° ]*)?(\d{1,3})\b',t)});rel.append(f'TESTE {k}: {len(t)} letras, súmulas citadas {len(N)} {N[:3]}..{N[-3:]}');m=re.search(r'(?i)s[uú]mula (?:vinculante )?(?:n[ºo.° ]*)?(?:11|13)\b',t);rel.append('   '+repr(t[(m.start() if m else 0):(m.start() if m else 0)+700]))
+        except Exception as e:rel.append(f'TESTE {k}: {e!r}'[:200])
 def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
