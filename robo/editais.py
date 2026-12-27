@@ -100,9 +100,11 @@ def estado(org, extra='', padrao=''):
             return v
     m = re.search(r'(?:universidade|instituto|fundacao)\b.*? d[eoa] ([a-z\' -]+)$', t)
     if m:
-        u = CID.get(m[1].strip())
-        if u and len(u) == 1:
-            return next(iter(u))
+        p = m[1].split()
+        for n in range(len(p)):
+            u = CID.get(' '.join(p[n:]))
+            if u and len(u) == 1:
+                return next(iter(u))
     m = re.search(r'[/(\-–]\s*(' + '|'.join(UFS) + r')\b', extra)
     return m[1] if m else padrao
 
@@ -145,7 +147,8 @@ def acha_cargos(linhas):
 
 MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 DATA = re.compile(r'(\d{1,2})(?:[/.](\d{1,2})(?:[/.](20\d\d|\d\d)(?!\d))?|º? de (' + '|'.join(MES) + r')(?: de (20\d\d))?)', re.I)
-ANCORA = re.compile(r'per[ií]odo (?:de|para|das?) (?:solicita[cç][ãa]o d[ea] )?inscri[cç](?:[ãa]o|[õo]es)|\binscri[cç](?:[ãa]o|[õo]es)\b[^.;]{0,170}?(?:ser[ãa]o|ser[áa]|estar[ãa]o|estar[áa]|ficar[ãa]o|poder[ãa]o|dever[ãa]o|dever[áa]|ocorrer[ãa]o|far-se-[ãa]o)[^.;]{0,60}?(?:realizada|efetuada|aberta|feita|recebida|solicitada|ocorrer|efetivada)?', re.I)
+ANCORA = re.compile(r'per[ií]odo (?:de|para|das?) (?:solicita[cç][ãa]o d[ea] )?inscri[cç](?:[ãa]o|[õo]es)|\binscri[cç](?:[ãa]o|[õo]es)\b[^.;]{0,170}?(?:ser[ãa]o|ser[áa]|estar[ãa]o|estar[áa]|ficar[ãa]o|poder[ãa]o|dever[ãa]o|dever[áa]|devem ser|deve ser|ocorrer[ãa]o|far-se-[ãa]o)[^.;]{0,60}?(?:realizada|efetuada|aberta|feita|recebida|solicitada|ocorrer|efetivada)?|per[ií]odo e hor[áa]rio[^:]{0,70}:', re.I)
+SO_FIM = re.compile(r'(?:admitida a inscri[cç][ãa]o|inscri[cç][ãa]o (?:ser[áa] )?(?:admitida|realizada|efetuada)) exclusivamente (?:via|pela) internet.{0,150}?at[ée] ', re.I)
 OUTRA = re.compile(r'isen[cç]|recurso|indefer|deferi|homolog|pagamento|pagar|boleto|cotas?\b|defici[êe]n|impugna|laudo|condi[cç][ãa]o especial|reserva|resultado|cancel|altera[cç]', re.I)
 
 
@@ -153,11 +156,14 @@ def periodo(t):
     """Prazo de inscrição. Só devolve quando o edital diz uma coisa só; na dúvida, devolve vazio."""
     t, achados = re.sub(r'\s+', ' ', t), []
     for m in ANCORA.finditer(t):
+        antes = t[max(0, m.start() - 500):m.start()]
+        if re.search(r'\bnovo $', antes) or t[m.start():m.start() + 18].lower().startswith(('período e hor', 'periodo e hor')) and 'inscri' not in antes.lower():
+            continue
         w = t[m.end():m.end() + 260]
         ds = [d for d in DATA.finditer(w) if (d[2] and 1 <= int(d[2]) <= 12 or d[4]) and 1 <= int(d[1]) <= 31]
         if len(ds) < 2 or ds[1].start() - ds[0].end() > 90 or ds[0].start() > 190:
             continue
-        if OUTRA.search(t[m.start():m.end()] + w[:ds[1].start()]) or not re.search(r'\ba\b|at[ée]|\be\b|às|[-–]', w[ds[0].end():ds[1].start()], re.I):
+        if OUTRA.search(t[m.start():m.end()] + w[:ds[1].start()]) or not re.search(r'\ba\b|at[ée]|\be\b|às|[-–]|t[ée]rmino', w[ds[0].end():ds[1].start()], re.I):
             continue
         def mes(d):
             return int(d[2]) if d[2] else MES.index(d[4].lower()) + 1
@@ -173,6 +179,14 @@ def periodo(t):
             continue
         if 3 <= (b - a).days < 150:
             achados.append((a.isoformat(), b.isoformat()))
+    if not achados:                                  # editais que só dizem o último dia
+        for m in SO_FIM.finditer(t):
+            d = DATA.search(t[m.end():m.end() + 60])
+            if d and (d[3] or d[5]):
+                try:
+                    achados.append(('', dt.date(int(d[3] or d[5]), int(d[2]) if d[2] else MES.index(d[4].lower()) + 1, int(d[1])).isoformat()))
+                except ValueError:
+                    pass
     fins = {b for _, b in achados}
     return achados[0] if len(fins) == 1 else ('', '')
 
@@ -630,14 +644,14 @@ def main():
         if not n.get('jur') and (JUR & set(lista) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad', sem(n['cargos'] + ' ' + n['org']))):
             n['jur'] = 1
         novos.append({q: v for q, v in n.items() if v not in ('', 0, None)})
-    for k, a in antes.items():                      # o que nenhuma banca devolveu hoje fica até vencer
-        if k not in vistos and a.get('ate', '') >= HOJE:
+    for a in velho['itens']:                        # o que nenhuma banca devolveu hoje fica até vencer
+        if chave(a) not in vistos and a.get('ate', '') >= HOJE:
             novos.append(a)
     unicos = {}
     for x in novos:
-        q = (x['uf'], re.sub(r'[^a-z0-9]', '', sem(x['org'])), x['ate'], '' if x['esf'] == 'mun' else sem(x.get('cargos', ''))[:14])
+        q = (x['uf'], re.sub(r'[^a-z0-9]', '', sem(x['org'])), x['ate'], x.get('tipo', 'c'), '' if x['esf'] == 'mun' else sem(x.get('cargos', ''))[:14])
         y = unicos.get(q)
-        if y and (chave(x) == chave(y) or x['banca'] != y['banca'] or not (x.get('ed') and y.get('ed'))):
+        if y and (chave(x) == chave(y) and x['org'] == y['org'] or x['banca'] != y['banca'] or not (x.get('ed') and y.get('ed'))):
             m, o = (x, y) if x.get('ed') and not y.get('ed') else (y, x)
             unicos[q] = {**o, **{a1: v for a1, v in m.items() if v}, 'desde': min(x.get('desde') or '0', y.get('desde') or '0').replace('0', '') if '0' in (x.get('desde') or '0', y.get('desde') or '0') else min(x['desde'], y['desde'])}
         else:
