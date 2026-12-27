@@ -1,31 +1,5 @@
-## Decreto-lei 58/1937: ['artigo dentro do art. 26: Art. 1º Os proprietários de terras e terrenos lote']
-  95: a) pelo depósito e inscrição, a taxa fixa de 100$000, além das custas que forem devidas pelos demais atos;
-  96: b) pela averbação, a de 5$000 por via de compromisso de venda ou de financiamento;
-  97: c) pelo cancelamento de averbação, a de 5$000.
-  98: Art. 26. Todos os requerimentos e documentos atinentes ao registro se juntarão aos autos respectivos, independentemente do despacho judicial.
-  99: Disposições transitórias
-  100: Art. 1º Os proprietários de terras e terrenos loteados em curso de venda deverão, dentro de três meses, proceder ao depósito e registo, nos têrmos des
-  101: Parágrafo único. Efetuada a inscrição da propriedade loteada, os compromissários apresentarão as suas cadernetas ou contratos para serem averbados, ai
-  102: Art. 2º As penhoras, arrestos e sequestros de imóveis, para os efeitos da apreciação da fraude de alienações posteriores, serão inscritos obrigatòriam
-  103: Art. 3º A mudança de numeração, a construção, a reconstrução, a demolição, a adjudicação, o desmembramento, a alteração do nome por casamento ou desqu
-## Decreto 65.810/1969: ['art. 16 vazio']
-## Decreto 4.410/2002: ['citação duvidosa: Artigo 2']
 ## : ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada a Constituição, exped / § 1º A primeira eleição para Presidente da República após a promulgaçã']
 ## : ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada a Constituição, exped / § 1º A primeira eleição para Presidente da República após a promulgaçã']
-## : ['sem assinatura no fim']
-  1354: Sellada na Chancellaria do Imperio em o 1º de Julho de 1850.
-  1355: Josino do Nascimento Silva
-  1356: Publicada na Secretaria d'Estado dos Negocios da Justiça em o 1º de Julho de 1850.
-  1357: Josino do Nascimento Silva
-  1358: Registrada a folhas 8 do Livro 1º das Leis e Resoluções. Secretaria d'Estado dos Negocios da Justiça 1º de Julho de 1850.
-  1359: Manoel Antonio Ferreira da Silva.
-## : ['sem assinatura no fim']
-  1354: Sellada na Chancellaria do Imperio em o 1º de Julho de 1850.
-  1355: Josino do Nascimento Silva
-  1356: Publicada na Secretaria d'Estado dos Negocios da Justiça em o 1º de Julho de 1850.
-  1357: Josino do Nascimento Silva
-  1358: Registrada a folhas 8 do Livro 1º das Leis e Resoluções. Secretaria d'Estado dos Negocios da Justiça 1º de Julho de 1850.
-  1359: Manoel Antonio Ferreira da Silva.
 ## : ['sem assinatura no fim']
   65: Sellada na Chancellaria do Imperio em o 1º de Julho de 1850.
   66: Josino do Nascimento Silva
@@ -33,7 +7,7 @@
   68: Josino do Nascimento Silva
   69: Registrada a folhas 8 do Livro 1º das Leis e Resoluções. Secretaria d'Estado dos Negocios da Justiça 1º de Julho de 1850.
   70: Manoel Antonio Ferreira da Silva.
-## : ['sem assinatura no fim']
+## : ['sem assinatura no fim', 'rubrica longa no art. 2: Nas Províncias onda não houver Tribunal do Comércio, as suas', 'rubrica longa no art. 3: Os tribunais das Províncias serão compostos de um Presidente', 'rubrica longa no art. 5: Na primeira renovação recairá a exclusão nos menos votados; ', 'rubrica longa no art. 8: A primeira nomeação do oficial maior, escriturários e mais e', 'rubrica longa no art. 15: Na primeira eleição, não havendo, pelo menos, vinte comercia']
   65: Sellada na Chancellaria do Imperio em o 1º de Julho de 1850.
   66: Josino do Nascimento Silva
   67: Publicada na Secretaria d'Estado dos Negocios da Justiça em o 1º de Julho de 1850.
@@ -130,7 +104,7 @@
   267: Transferência de condenados
   268: Art. 68. O condenado pela Justiça Militar de uma região, distrito ou zona pode cumprir pena em estabelecimento de outra região, distrito ou zona.
   269: CAPÍTULO II
-## : ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
+## : ['sem assinatura no fim', '2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
   428: DO INÍCIO DA PRESCRIÇÃO
   429: (Redação dada pelo Decreto-lei nº 1.535, de 13.4.1977
   430: Art. 149 - A prescrição do direito de reclamar a concessão das férias ou o pagamento da respectiva remuneração é contada do término do prazo mencionad
@@ -149,7 +123,13 @@
   448: Art. 153 - As infrações ao disposto neste Capítulo serão punidas com multas de valor igual a 160 BTN por empregado em situação irregular. (Redação dad
   449: Parágrafo único - Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, 
   450: CAPÍTULO V
-## : ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
+  3544: 10º Atuários
+  3545: 11º contábilistas
+  3546: 12º Professores (privados)
+  3547: 13º Escritores
+  3548: 14º Autores teatrais
+  3549: 15º Compositores artísticos, musicais e plásticos
+## : ['sem assinatura no fim', '2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
   428: DO INÍCIO DA PRESCRIÇÃO
   429: (Redação dada pelo Decreto-lei nº 1.535, de 13.4.1977
   430: Art. 149 - A prescrição do direito de reclamar a concessão das férias ou o pagamento da respectiva remuneração é contada do término do prazo mencionad
@@ -168,3 +148,9 @@
   448: Art. 153 - As infrações ao disposto neste Capítulo serão punidas com multas de valor igual a 160 BTN por empregado em situação irregular. (Redação dad
   449: Parágrafo único - Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, 
   450: CAPÍTULO V
+  3544: 10º Atuários
+  3545: 11º contábilistas
+  3546: 12º Professores (privados)
+  3547: 13º Escritores
+  3548: 14º Autores teatrais
+  3549: 15º Compositores artísticos, musicais e plásticos
