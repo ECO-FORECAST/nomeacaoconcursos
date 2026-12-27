@@ -161,18 +161,21 @@ def notas2(l):
     return '('+'; '.join(x if z==0 else x[0].lower()+x[1:] for z,x in enumerate(o))+')' if o else '('+l.strip('*() .')+')'
 NT2=re.compile(r'(?i)^\*?\s*\((?=[^()]*(?:acresc|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad))(?=.*(?:emenda|EC\b))')
 def sotexto(t):return re.sub(r'[^a-z0-9à-ú]','',re.sub(r'\([^()]*\)|\bNR\b','',t).lower().replace('º','').replace('°',''))
-def monta(P):
+def monta(P,DT={}):
     """parágrafos do PDF -> só o que vale. A redação nova vem primeiro; a antiga, repetida logo depois, sai com a sua observação"""
     out=[];fora=[];esc=[None]*5;V={};pula=None;ult='dentro'
     for l in P:
-        l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l)
+        l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l);l=re.sub(r'\*{2,}','*',l);l=re.sub(r'^(\*?)([a-z]) ?\)\s*',r'\1\2) ',l)
+        if re.match(r'^\*[a-zà-ú](?!\))',l) and out and ult=='dentro':out[-1]+=' '+l;continue
         if re.match(r'^\*?(?:Inciso [IVXL]+|§ ?\d+[º°]?|Al[ií]nea .{1,4}) (?:acrescentad|acrescid|inclu[ií]d|com reda)[^()]{0,30}Emenda Constitucional n[^()]{0,40}$',l):l='('+l.lstrip('*')+')'
         if re.match(r'^\*?\(.*(?:\bADIN?\b|inconstitucion|liminar)',l) and not ROT.match(l):
-            if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+l.lstrip('*')
+            if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+re.sub(r'^\*?\(\*?','(*' if 'xpress' in l and '*' in out[-1] else '(',l)
             else:fora.append((esc[0],l))
             continue
         if NT2.match(l) and not ROT.match(l):
-            if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+notas2(l)
+            if ult=='dentro' and out:
+                k=ROT.match(out[-1]);nt=('('+l.strip('*() .')+')') if '§§' in l else notas2(l)
+                out[-1]=k[0].strip()+' '+nt if k and re.search('(?i)revogad',l) and not re.search('(?i)reda[cç]|acresc|restaur',l) else out[-1].rstrip()+' '+nt
             else:fora.append((esc[0],l))
             continue
         t=l.lstrip('* ');m=ROT.match(l)
@@ -184,34 +187,43 @@ def monta(P):
         elif m[9]:nv,ro=2,m[9]+(m[10] or '')
         elif m[11]:nv,ro=3,m[11]
         else:nv,ro=4,m[12]
-        if pula is not None and nv<=pula:pula=None
+        if pula is not None and (nv<=pula or pula==0):pula=None   # caput antigo repetido não leva os parágrafos junto
         esc[nv]=ro;esc[nv+1:]=[None]*(4-nv);ch=tuple(esc)
         if pula is not None:fora.append((esc[0],t));ult='fora';continue
         if ch in V:pula=nv;fora.append((esc[0],t));ult='fora';continue
         t=re.sub(r'\((?:Revogad|Suprimid)[^()]*(?:\([^()]*\)[^()]*)*\)\.?',lambda k:notas2(k[0]),t)
         t=re.sub(r'^§ ?(\d+)[º°]?\.? ?(?=\S)',lambda k:'§ '+k[1]+('º' if int(k[1])<10 else '.')+' ',t);t=re.sub(r'^([IVXL]+(?:-[A-Z])?) ?[-–] ?(?=\S)',r'\1 - ',t)
         t=re.sub(r'^Art\. ?(\d+)[º°]\. ',lambda k:'Art. '+k[1]+('º ' if int(k[1])<10 else '. '),t)
+        t=re.sub(r'\((?!Revog|Supr)(?:Caput|Inciso|Al[ií]nea|Art\.|§ ?\d|\d+º)[^()§]*Emendas? Constituciona[^()]*\)\.?$',lambda k:notas2(k[0]),t)
         V[ch]=t;out.append(t);ult='dentro'
+    # a data de cada emenda vem do cabeçalho dela no próprio PDF
+    out=[re.sub(r'(Emenda Constitucional nº )(\d+), de \d{1,2}/\d{1,2}/\d{4}',lambda k:k[1]+k[2]+', de '+DT.get(int(k[2]),k[0].split(', de ')[1]),x) for x in out]
     return out,fora
-def tocons(g,S,rel,dia,publica=False):
+CORTO=[('razãode ','razão de '),('empregospúblicos','empregos públicos'),('concederaposentadoria','conceder aposentadoria'),('PoderExecutivo','Poder Executivo'),
+    ('com profissões regulamentadas; privativos de médico;','com profissões regulamentadas;'),   # sobra da redação antiga; ver a Emenda 24
+    ('superior a cento e vinte dias. (Redação dada pela Emenda Constitucional nº 57','superior a cento e vinte dias. (Redação dada pela Emenda Constitucional nº 58')]   # o PDF cita a 57, mas foi a 58
+def tocons(g,S,rel,dia,publica=True):
     """Constituição do Tocantins: PDF da Assembleia, consolidado, com o texto de cada emenda no fim: serve de prova"""
     import leis,sumulas as Z
     R=[];T='\n'.join(Z.paginas(g,TOC));L=T.split('\n');lim=lambda l:re.sub(r'\s+',' ',l).strip()
     a=[i for i,l in enumerate(L) if lim(l)=='TÍTULO I'][-1];b=next(i for i,l in enumerate(L) if i>a and re.match(r'\*?EMENDA CONSTITUCIONAL N',lim(l)));c=next(i for i in range(a,b) if re.match(r'(?i)^Ato das Disposi',lim(L[i])))
     pre=' '.join(lim(l) for l in T[T.index('A Assembleia Estadual Constituinte'):].split('promulga sua primeira Constituição.')[0].split('\n'))+' promulga sua primeira Constituição.'
     ultima=max(int(x) for x in re.findall(r'(?m)^\s*\*?EMENDA CONSTITUCIONAL N[º°.oO ]*\s*0?(\d+)',T))
-    R.append(f'última emenda no PDF: {ultima}');N=''
+    DT={int(n):f'{int(d):02d}/{MESES.index(m.lower())+1:02d}/{a4}' for n,d,m,a4 in re.findall(r'(?im)^\s*\*?EMENDA CONSTITUCIONAL N[º°.oO ]*\s*0?(\d+),? (?:de )?(\d{1,2}) DE ([A-ZÇ]+) (?:DE )?(\d{4})',T) if m.lower() in MESES}
+    R.append(f'última emenda no PDF: {ultima}; datas {len(DT)}: {DT}');N=''
     for lid,sg,nome,x,y in(('tocons','Constituição do Tocantins','Constituição do Estado do Tocantins',a,c),('toadct','ADCT do Tocantins','Disposições Transitórias da Constituição do Tocantins',c,b)):
         if lid=='toadct':
             f=next((i for i in range(x,y) if 'Miracema do Tocantins, 5 de outubro' in lim(L[i])),y)
             R.append('  assinatura: '+' '.join(lim(l) for l in L[f-3:f+2]));y=f
         while re.match(r'(?i)^T[IÍ]TULO XVI',lim(L[y-1])):y-=1
-        P=frases('\n'.join(L[x:y]));BR=[] if lid=='tocons' else BR;BR+=P;V,F=monta(P);N+=sotexto(' '.join(V))
+        P=frases('\n'.join(L[x:y]));BR=[] if lid=='tocons' else BR;BR+=P;V,F=monta(P,DT);V=[__import__('functools').reduce(lambda t,c:t.replace(*c),CORTO,l) for l in V];N+=sotexto(' '.join(V))
         open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
         if lid=='tocons' and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
         na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
         R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, até {max(nu or {0})}, faltam {fal}, {pr[:6]} {q[:30]} {av}')
         R+=[f'  fora {k}: {t[:170]}' for k,t in F]
+        tx=' '.join(' '.join(z['t']) for z in it or []);R.append('  palavras: '+str(sorted({w for w in re.findall(r'[A-Za-zÀ-ú]+',tx) if len(w)>17 or re.search('[a-zà-ú][A-ZÀ-Ú]',w)})))
+        R+=[f"  > {z['n']}: "+' | '.join(z['t'])[:2600] for z in it or [] if z.get('n') in(('9','15','24','35','41','56','114','116','117') if lid=='tocons' else ('3','19','20'))]
         R+=[f"  VER {z['n']}: {w[:140]}" for z in it or [] if 'n' in z and z['n']!='preambulo' for w in z['t'] if not ROT.match(w) or re.search(r'[a-zà-ú,] \*|\*$|§ ?\d+º? [a-z]{3}',w[4:]) and '*' in w]
         if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,TOC,it,'Leis do Tocantins','1989' if lid=='tocons' else 'ADCT, 1989',dia,'norma',av)
     # prova: o texto que cada emenda mandou escrever tem de estar no corpo, salvo se outra emenda mudou depois
@@ -302,7 +314,7 @@ def le_goias(B):
         vv=re.sub(r'(?<=[:;]) (?=[IVXL]+ (?!d[aeo]s? |e |deste|desta|ou )[a-zà-ú])','\n',b['v']);vv=re.sub(r'(?<=:) (?=I de [a-zà-ú])','\n',vv);vv=re.sub(r'(?m)^([IVXL]+) (?=[a-zà-ú])',r'\1 - ',vv);vv=re.sub(r'(?m)^[ºª.\s]+$','',vv)
         b=dict(b,v=vv)
         N=[x for x in map(ngo,b['n']) if x];v=[x.strip() for x in b['v'].split('\n') if re.search(r'\w',x)];s=[x.strip() for x in b['s'].split('\n') if re.search(r'\w',x)]
-        v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
+        v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*(?:Vide\b|Identificad|(?:Lei|Decreto) n[º°.]))',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
         if len(v)==1 and s:
             m=ROT.match(v[0])
             if m and not re.search(r'\w',v[0][m.end():]):s=[v[0]+' '+s[0]]+s[1:];v=[]
