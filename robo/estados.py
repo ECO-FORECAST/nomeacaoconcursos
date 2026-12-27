@@ -214,7 +214,7 @@ def le_goias(B):
         nt=[x.strip() for x in b['v'].split('\n') if re.match(r'^\s*[-–]\s*(Acresc|Reda[cç]|Revog|Inclu[ií]|Vide\b|Declarad|Promulg|Suprimid|Constitu[ií]d|Renumerad|Nova reda)',x)]
         if nt:b=dict(b,n=b['n']+nt,v='\n'.join(x for x in b['v'].split('\n') if x.strip() not in nt))
         # inciso novo sem travessão, às vezes colado no fim da linha anterior ("; VI regime jurídico")
-        vv=re.sub(r'(?<=[:;]) (?=[IVXL]+ (?!d[aeo]s? |e |deste|desta|ou )[a-zà-ú])','\n',b['v']);vv=re.sub(r'(?m)^([IVXL]+) (?=[a-zà-ú])',r'\1 - ',vv);vv=re.sub(r'(?m)^[ºª.\s]+$','',vv)
+        vv=re.sub(r'(?<=[:;]) (?=[IVXL]+ (?!d[aeo]s? |e |deste|desta|ou )[a-zà-ú])','\n',b['v']);vv=re.sub(r'(?<=:) (?=I de [a-zà-ú])','\n',vv);vv=re.sub(r'(?m)^([IVXL]+) (?=[a-zà-ú])',r'\1 - ',vv);vv=re.sub(r'(?m)^[ºª.\s]+$','',vv)
         b=dict(b,v=vv)
         N=[x for x in map(ngo,b['n']) if x];v=[x.strip() for x in b['v'].split('\n') if re.search(r'\w',x)];s=[x.strip() for x in b['s'].split('\n') if re.search(r'\w',x)]
         v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
