@@ -1,10 +1,7 @@
-Rodou em 27/12/2026 12:57
-221 editais, 107 novos, 173 com link direto
+Rodou em 27/12/2026 13:10
+137 editais, 4 novos, 89 com link direto
 
 == Bancas
-ABCP: FALHOU 403 Client Error: Forbidden for url: https://abcp.selecao.net.br/index/abertos/
-Ameosc: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: AMEOSC – Associação dos Municípios do Extremo Oeste de Santa Catarina Skip to content Início Associação Galeria de Presidentes Institucional
-Aplicativa: FALHOU 403 Client Error: Forbidden for url: https://aplicativa.selecao.net.br/index/abertos/
 CEPASF: 2
 CMM: 4
 Cebraspe: 9 páginas
@@ -12,281 +9,112 @@ Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 0
+Diários municipais: 0 edições com concurso, 0 para ler
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 7
-FUNATEC: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Portal do Candidato - FUNATEC Portal do candidato CPF: Senha: ENTRAR Problemas com login? Esqueci a senha Não sou cadastrado Página inicial 
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
 FURB: 6
 Facet: 1
 Fadesp: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação de Amparo e Desenvolvimento da Pesquisa 2026 - FADESP FADESP - Fundação de Amparo e Desenvolvimento da Pesquisa Acessar o conteúdo 
 Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 0 aproveitados
-Fundação La Salle: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação La Salle E-mail corporativo Rede La Salle Fale Conosco Trabalhe Conosco Informe de Rendimentos 2025 Fundação La Salle Institucional
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 3
 GL Consultoria: 11
-IADES: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Redirecionando... Redirecionando para a pï¿½gina de inscriï¿½ï¿½o do IADES... Se nï¿½o for redirecionado automaticamente, clique aqui .
 IBDO: 0
 ICAP: 2
-IDIB: 19 endereços, 11 lidos, 1 aproveitados
 IESES: 1 endereços, 1 lidos, 0 aproveitados
-INQC: FALHOU 404 Client Error: Not Found for url: https://concursos.inqc.org.br/index/abertos/
-IPELL: FALHOU 403 Client Error: Forbidden for url: https://ipell.selecao.net.br/index/abertos/
 Império: 3
-Inbraedem: FALHOU 403 Client Error: Forbidden for url: https://inbraedem.selecao.net.br/index/abertos/
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
-Instituto Access: FALHOU 403 Client Error: Forbidden for url: https://access.selecao.net.br/index/abertos/
-Instituto Aplicativa: FALHOU 403 Client Error: Forbidden for url: https://institutoaplicativa.selecao.net.br/index/abertos/
 Instituto Avalia: 2 páginas
 Instituto DOM: 7
-Instituto Mais: 46 endereços, 35 lidos, 18 aproveitados
-Instituto Seleção: FALHOU 403 Client Error: Forbidden for url: https://institutoselecao.selecao.net.br/index/abertos/
+Instituto Mais: 46 endereços, 35 lidos, 17 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
-JCM: FALHOU 403 Client Error: Forbidden for url: https://concursosjcm.com.br/index/abertos/
 Legalle: 12
-MB Gestão Pública: 117
+MB Gestão Pública: 1
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
-Nosso Rumo: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Nosso Rumo | Início Minha Área Inscreva-se Início Certames em Andamento Próximos Certames Certames Finalizados Tabela de Cargos Instituciona
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados
-Selecon: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Concursos - INSTITUTO SELECON Ir para o conteúdo Home A Instituição Concursos Comercial Fale conosco Home A Instituição Concursos Comercial 
-Selecon: FALHOU 403 Client Error: Forbidden for url: https://selecon-mt.selecao.net.br/index/abertos/
-Unioeste: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Navegador incompátivel com o sistema Prezado candidato, informamos que esse navegador não tem suporte para o nosso sistema. Desta forma, ind
-Univali: FALHOU 403 Client Error: Forbidden for url: https://univali.selecao.net.br/index/abertos/
-Verbena/UFG: 21 endereços, 21 lidos, 3 aproveitados
 Versátil: 1
-Vicente Nelson: FALHOU 403 Client Error: Forbidden for url: https://institutovicentenelson.com.br/index/abertos/
-W2 Consultores: FALHOU 403 Client Error: Forbidden for url: https://w2consultores.com.br/index/abertos/
-página Ameosc: 0
-página CPCon/UEPB: FALHOU HTTPSConnectionPool(host='cpcon.uepb.edu.br', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(hos
 página Comperve: 0
-página Consesp: FALHOU 403 Client Error: Forbidden for url: https://www.consesp.com.br/
-página Consulplan: FALHOU 403 Client Error: Forbidden for url: https://www.institutoconsulplan.org.br/
-página Educa: FALHOU HTTPSConnectionPool(host='educaassessoria.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnecti
 página FAPERP: 9
-página FUNATEC: 0
 página FUNVAPI: 7
 página Fadesp: 0
-página Fafipa: FALHOU 403 Client Error: Forbidden for url: https://concursos.fundacaofafipa.org.br/
 página Fepese: 0
 página Funcern: 0
-página Fundação La Salle: 0
 página Fundep: 0
-página IADES: 0
-página IDHTEC: FALHOU HTTPSConnectionPool(host='idhtec.org.br', port=443): Max retries exceeded with url: /novo/contests (Caused by SSLError(SSLCertVerificationEr
-página IDIB: 1
 página IESES: 0
 página Instituto AOCP: 0
-página Instituto Mais: 18
+página Instituto Mais: 17
 página Instituto Unicampo: 0
 página MS Concursos: 0
-página Nosso Rumo: 0
 página RBO: 0
-página Selecon: 0
-página Unesc: FALHOU HTTPSConnectionPool(host='concursos.unesc.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(
-página Unioeste: 0
-página Universidade Patativa do Assaré: FALHOU 403 Client Error: Forbidden for url: https://universidadepatativa.com.br/site/
-página Verbena/UFG: 3
 
 == Novos
-SP mun | Prefeitura de Colina | Médico | CMM | 2026-12-16 a 2026-12-27 | https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf
-MG est | Agevap - Filial Gov. Valadares(agedoce) | Analista | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/75/fd9f28489c0576cfbc7af90e7e0b9be5.pdf
-MG mun | Câmara dE ARAPUÁ | Controlador interno | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/52/2087bfe3fe7b075216d387fb87be5a2b.pdf
-MG mun | Câmara de Campanário | Médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/99/fd1d50845ccb713038c4fa5ec80498b0.pdf
-MG mun | Câmara de Delfim Moreira | Procurador, advogado, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/17/93f4624cc2a44e2401e78d5d5dce4d72.pdf
-MG mun | Câmara de Elói Mendes | Procurador, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/3/9b8dd579e135b76b516d88389544fbfc.pdf
-MG mun | Câmara de Elói Mendes | Advogado, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/2/3093500d19f4dd7f54caff1e8b8f29c7.pdf
-MG mun | Câmara de Mesquita Mg | Procurador, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/33/4fc0a1170f72305782ad92ce26760e5e.pdf
-MG mun | Câmara de Monte Belo | Procurador, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/15/5d3c035673322ee4603dae2907861481.pdf
-MG mun | Câmara de Nova Módica |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/120/50d876d0804ea1ca096b1f4506798e07.pdf
-MG mun | Câmara de Paraguaçu Mg | Procurador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/20/1dbd568083ce50258be90ac1a5f755f7.pdf
-MG mun | Câmara de Santa Rita do Sapucaí | Analista, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/65/926924efbef9bd36e37f9658cce1633d.pdf
-MG mun | Câmara de Vermelho Novo | Procurador, contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/35/b6b200d643e4e234b65ee30b976dc7e5.pdf
-MG mun | Câmara de Vermelho Novo | Procurador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/34/9f184ab071727df040f8c442aaa1bee8.pdf
-MG mun | Instituto Municipal de Previdência dos Servidores Públicos de Mantena | Procurador, advogado | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/54/5413f19d3d30defe06aba3f965596f2a.pdf
-SP mun | Prefeitura Muncicipal de São João das Duas Pontes | Professor, enfermeiro | Fênix | 2026-12-22 a 2026-12-28 | https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf
-MG mun | Prefeitura dE ALVARENGA MG | Procurador, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/6/e32a4f1f398494c451ab75a7860c54a2.pdf
-MG mun | Prefeitura dE ALVARENGA MG | Médico, enfermeiro, dentista, fonoaudiólogo e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/5/8fff03977c84f66ceb17160dacbc1ce9.pdf
-MG mun | Prefeitura dE BAEPENDI | Médico, enfermeiro, dentista, farmacêutico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/53/e58df4e0b9799467b88642fea5a3e1ed.pdf
-MG mun | Prefeitura dE BELO ORIENTE MG |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/101/8cc01bb712b9e161f3c2b5ebdb97576b.pdf
-MG mun | Prefeitura dE CONGONHAL | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/47/dfee7df6541837dbbc7e6409fe865014.pdf
-MG mun | Prefeitura dE GONZAGA |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/71/57480cca4409bd44f5c4b9d3f50971bc.pdf
-MG mun | Prefeitura dE GONZAGA |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/44/6373086924149d6d8089be045e626ad1.pdf
-MG mun | Prefeitura dE GUANHÃES MG | Procurador, professor, pedagogo, médico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/10/bce89fca3cbcac60a7417b15d8998df5.pdf
-MG mun | Prefeitura dE HELIODORA | Professor, médico, enfermeiro | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/63/a3541fbb79ce333465d22f36a01bb780.pdf
-MG mun | Prefeitura dE JAGUARAÇU MG | Procurador, médico, farmacêutico, fonoaudiólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/31/5f7779f759c0c106ebdba849bd1f9b81.pdf
-MG mun | Prefeitura dE JAGUARAÇU MG | Médico, enfermeiro, dentista, fisioterapeuta e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/30/085b4932c0fc937ce94e832d4cb43186.pdf
-MG mun | Prefeitura dE LAMBARI - CNPJ 17.877.200/0001-20 | Professor, médico, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/70/53e79d68c0fd224ce52dccb9a75ec788.pdf
-MG mun | Prefeitura dE NOVA UNIÃO MG | Auditor fiscal, professor, pedagogo, médico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/18/96c54061737da7b9b2602cf8433cda5f.pdf
-SP mun | Prefeitura dE OURO VERDE | Contador, professor, fonoaudiólogo, psicólogo | GL Consultoria | 2026-12-16 a 2026-12-28 | https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf
-MG mun | Prefeitura dE PADRE PARAÍSO | Analista, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/61/6c34448fad027109b26b4818a0b53247.pdf
-MG mun | Prefeitura dE PRADOS MG | Pedagogo, médico, dentista | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/27/ecc3a972b74af69791ddee4fcde670a8.pdf
-MG mun | Prefeitura dE PRADOS MG | Fisioterapeuta | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/28/1d4af2473d6765a27ae4d2a3800c16d4.pdf
-MG mun | Prefeitura dE PRADOS MG | Procurador, professor, médico, psicólogo e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/25/c710c064b90860f97343b8eeb841c5ed.pdf
-MG mun | Prefeitura dE PRADOS MG | Fisioterapeuta, fonoaudiólogo, nutricionista, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/26/187c9946b862cd85f71a03e87a8f6974.pdf
-MG mun | Prefeitura dE RAUL SOARES | Professor | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/19/34aa1682f0748245a450550013dcdcce.pdf
-SP mun | Prefeitura dE UNIÃO PAULISTA | Professor, médico, psicólogo | Fênix | 2026-12-05 a 2026-12-28 | https://fenix.selecao.site/arquivo.php?file=edital/1/135/d7e79fc519edd89460221302fb843444.pdf
-MG mun | Prefeitura de Antônio Dias - Prefeitura | Médico, enfermeiro, dentista, farmacêutico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/4/c1a3294a77594430a3f482237152eb01.pdf
-MG mun | Prefeitura de Carmo do Rio Claro |  | GL Consultoria | 2026-12-15 a 2026-12-28 | https://glconsultoria.com.br/arquivo.php?file=edital/1/359/b45d44273727247357b2c2e9d4706d36.pdf
-MG mun | Prefeitura de Central de Minas - Prefeitura | Auditor fiscal, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/74/15f341e78d13ec355b6812b3bcb8a989.pdf
-MG mun | Prefeitura de Conceição do Rio Verde - Prefeitura | Médico, enfermeiro, assistente social | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/81/82cc34c546e4eb0458994f638f10ce83.pdf
-MG mun | Prefeitura de Conceição do Rio Verde - Prefeitura | Médico, enfermeiro, assistente social | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/83/52f6037f69fff050d41fce64247fde57.pdf
-MG mun | Prefeitura de Cristais - Prefeitura | Médico, psicólogo, assistente social | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/79/c4e7e2b8fa4458109d033980500bb304.pdf
-MG mun | Prefeitura de Cuparaque - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/108/5eac4d00ff2a05b72099feb557140561.pdf
-MG mun | Prefeitura de Cuparaque - Prefeitura | Auditor fiscal, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/57/3245daf2fe9e4f1113969d7d2b09b1a4.pdf
-MG mun | Prefeitura de Córrego Novo - Prefeitura | Procurador, auditor fiscal, contador, analista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/73/f49b5fe1b8dbc71f773a6911b42a1a1c.pdf
-MG mun | Prefeitura de Divino das Laranjeiras - Prefeitura | Professor, médico, enfermeiro, farmacêutico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/92/0c39cbde8b23813e89cb1f7769d4875d.pdf
-MG mun | Prefeitura de Espírito Santo do Dourado - Prefeitura | Auditor fiscal, professor, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/90/95cdd521d8109c810b40e313495afc5d.pdf
-MG mun | Prefeitura de Espírito Santo do Dourado - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/62/85e14e439f6a1868dee0ac62cf7785ae.pdf
-MG mun | Prefeitura de Estiva - Prefeitura | Advogado, auditor fiscal, contador, professor e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/87/eee3c3aacb517d5a1d3a577bf0df088a.pdf
-MG mun | Prefeitura de Estiva - Prefeitura | Professor, médico, enfermeiro, fonoaudiólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/42/40a40d6e8b7fcfcae8d0e8de7c5cf19b.pdf
-MG mun | Prefeitura de Estiva - Prefeitura | Auditor fiscal, controlador interno, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/41/92126f5c2b7a14263292237dd6696207.pdf
-MG mun | Prefeitura de Goiabeira - Prefeitura | Professor, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/107/780c3a6466bf208bfe8150af2aa48647.pdf
-MG mun | Prefeitura de Jaguaraçu - Prefeitura |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/117/63d0ba4e9b77985a1b786fd0fceee7a5.pdf
-MG mun | Prefeitura de Jaguaraçu - Prefeitura |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/98/a7f227a274468478aacadcc4541c2ba7.pdf
-MG mun | Prefeitura de Mathias Lobato - Prefeitura Municipal | Médico, fonoaudiólogo, psicólogo, assistente social | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/14/ccdb8ea94812409ecf6204a84805079f.pdf
-MG mun | Prefeitura de Mathias Lobato - Prefeitura Municipal | Procurador, professor, médico, farmacêutico e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/13/400de4e49e4f1924355c5e7850a8c222.pdf
-MG mun | Prefeitura de Natércia - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/78/a59c853190dff89d579897179e54e934.pdf
-MG mun | Prefeitura de Oratórios - Prefeitura Municipal | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/12/25d10a69766e7bfcc0a9948d3ef8acd9.pdf
-MG mun | Prefeitura de Papagaios -prefeitura |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/119/1db1516356a7caf286338994ed2f6e01.pdf
-MG mun | Prefeitura de Papagaios -prefeitura |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/91/67dbe7e60596bd9b5ab413eb1b1b7539.pdf
-MG mun | Prefeitura de Papagaios -prefeitura | Professor, médico, enfermeiro, fisioterapeuta e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/58/c20b81eb5ffba2ab4331922ef5f43297.pdf
-MG mun | Prefeitura de Pingo D`água - Prefeitura | Advogado, auditor fiscal, contador, professor e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/77/72ac8ae91727c1f93555bb76c3b06614.pdf
-MG mun | Prefeitura de Pingo D`água - Prefeitura | Professor | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/68/8298ba697c97bbf26ce9730fe702cb83.pdf
-MG mun | Prefeitura de Santana do Garambéu | Médico, enfermeiro | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/40/b6d390254d77615104ed7761e6f82ef4.pdf
-MG mun | Prefeitura de Santana do Garambéu | Professor, médico, enfermeiro, fisioterapeuta e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/39/ea17b3777a519404847c1bdccd00de51.pdf
-MG mun | Prefeitura de Santo Antônio do Grama - Prefeitura | Professor, enfermeiro, fisioterapeuta, fonoaudiólogo e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/97/9fe43cd389540660bc72462a0f7eb362.pdf
-MG mun | Prefeitura de Santo Antônio do Grama - Prefeitura | Enfermeiro, nutricionista, psicólogo, assistente social | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/9/5d8c448710c8d157477767a0e7cbbc1c.pdf
-MG mun | Prefeitura de Santo Antônio do Grama - Prefeitura | Procurador, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/8/539473f46270c93d00e0241349d8dc9e.pdf
-MG mun | Prefeitura de Senador José Bento | Procurador, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/37/54dc5deb41957f6ac1f4d7cfb2f36d8f.pdf
-MG mun | Prefeitura de Senador José Bento | Dentista, fisioterapeuta, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/38/1974afe1d229e30aa8d2ac20faa91669.pdf
-MG mun | Prefeitura de São José da Safira | Enfermeiro, dentista, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/11/0e31453b85591d2424e03487e0a8f37a.pdf
-MG mun | Prefeitura de São José do Divino | Professor, médico, enfermeiro, farmacêutico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/48/7827d881b991d67e205570f445555990.pdf
-MG mun | Prefeitura de São José do Divino | Médico, enfermeiro, dentista, fonoaudiólogo e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/49/124abcb3b27e1dfe9b71ad9ef347c9db.pdf
-MG mun | Prefeitura de São José do Goiabal | Procurador, professor, médico, enfermeiro e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/21/d207c5b755ebacc0c6acbfdfd39719f2.pdf
-MG mun | Prefeitura de São José do Goiabal | Médico, enfermeiro, farmacêutico, fisioterapeuta e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/22/eb6ed1fb133f6e068bce50a38f38ee1b.pdf
-MG mun | Prefeitura de São João Evangelista - Prefeitura |  | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/118/5e90341ef171d4d73d3b1ab4cd6847c8.pdf
-MG mun | Prefeitura de São João da Mata - Prefeitura | Auditor fiscal, professor, nutricionista, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/109/52726ca97ed9b51012d9a00e98403f36.pdf
-MG mun | Prefeitura de São João do Manteninha - Prefeitura | Professor, fonoaudiólogo, nutricionista | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/106/c947f5a8e4129e251747ceb13792670f.pdf
-MG mun | Prefeitura de São João do Manteninha - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/104/ac71373d33f6800f1ca9ea63b68eebe5.pdf
-MG mun | Prefeitura de São João do Manteninha - Prefeitura | Professor, médico, farmacêutico, psicólogo | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/56/cdf9da8352d84fb5da0cad19dc20983c.pdf
-MG mun | Prefeitura de São Sebastião da Bela Vista - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/86/059850f7c7846b622f3edb8c54ab0df7.pdf
-MG mun | Prefeitura de São Sebastião da Bela Vista - Prefeitura | Professor, médico, enfermeiro, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/60/6e4b736d9f1bed39b97e4d7f15d9e229.pdf
-MG mun | Prefeitura de Vermelho Novo Mg | Procurador, professor, médico, dentista e outros | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/23/e60446d46b8ed54f54736548f6a002c9.pdf
-MG mun | Prefeitura de Vermelho Novo Mg | Enfermeiro, nutricionista | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/24/36139f988de7224257a4df71abdbf3d2.pdf
-TO mun | PÚBLICOS |  | ICAP | 2026-11-30 a 2026-12-28 | https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf
-ES mun | Saae de Baixo Guandu | Contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/103/39cb724bf04e7676def325b7f96ea589.pdf
-MG mun | Saae de Conselheiro Pena | Contador, médico | MB Gestão Pública | 2026-11-30 a 2026-12-28 | https://mbgestaopublica.com.br/arquivo.php?file=edital/1/89/ce839c4c48d913de49877300354a71a3.pdf
-SP mun | Prefeitura dE PARAÍSO | Analista, professor, médico, enfermeiro e outros | GL Consultoria | 2026-12-15 a 2026-12-29 | https://glconsultoria.com.br/arquivo.php?file=edital/1/358/eba09cb39794f8a2a0f0dd2f53533bac.pdf
-SP mun | Prefeitura dE PIACATU/sp | Dentista, fisioterapeuta, fonoaudiólogo, nutricionista e outros | GL Consultoria | 2026-12-02 a 2026-12-29 | https://glconsultoria.com.br/arquivo.php?file=edital/1/352/de56f3be1d9b2a1bd8170cddd26dce76.pdf
-SP mun | Prefeitura dE CAPELA DO ALTO | Professor, farmacêutico, engenheiro | GL Consultoria | 2026-12-16 a 2026-12-30 | https://glconsultoria.com.br/arquivo.php?file=edital/1/360/2515326e6fc11f6a1d93cf299686f6b5.pdf
-SP mun | Prefeitura de Herculândia | Professor, médico | CMM | 2026-12-21 a 2026-12-30 | https://cmmconcursos.com.br/arquivo.php?file=edital/1/352/f021b6de6f03fedb12cb4a03a36a2d2a.pdf
-SC mun | E CURSOS |  | Instituto DOM | 2026-11-30 a 2026-12-31 | https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf
-MG mun | E CURSOS | Contador | Instituto DOM | 2026-12-01 a 2027-01-04 | https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf
-SP mun | Prefeitura dE PIRANGI |  | GL Consultoria | 2026-12-07 a 2027-01-04 | https://glconsultoria.com.br/arquivo.php?file=edital/1/353/4fa8300f3f2cf53b45f02942063d9af7.pdf
-SP mun | Prefeitura de Campina do Monte Alegre | Professor, médico | CMM | 2026-12-24 a 2027-01-04 | https://cmmconcursos.com.br/arquivo.php?file=edital/1/353/81ac32814d8e05ff0e3005d4f2d2b525.pdf
-SP mun | E CURSOS | Professor | Instituto DOM | 2026-12-16 a 2027-01-05 | https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf
-SC mun | E CURSOS |  | Instituto DOM | 2026-12-07 a 2027-01-06 | https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf
-SC mun | E CURSOS |  | Instituto DOM | 2026-10-26 a 2027-01-08 | https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf
-PE mun | Prefeitura dE JUREMA | Advogado, professor, médico, enfermeiro e outros | Facet | 2026-12-07 a 2027-01-08 | https://anexos-r2.selecao.net.br/uploads/781/concursos/57/anexos/9bc03fb7-a364-4a8a-9b13-40edf27f8747.pdf
-SP mun | Prefeitura de Terra Roxa | Professor, médico | CEPASF | 2026-12-10 a 2027-01-10 | https://cepasf.com.br/arquivo.php?file=edital/1/26/39b50c36736477a9830dc9d4c002d7f9.pdf
-SP mun | Prefeitura dE SÃO FRANCISCO | Médico, fonoaudiólogo, engenheiro | GL Consultoria | 2026-12-21 a 2027-01-12 | https://glconsultoria.com.br/arquivo.php?file=edital/1/362/bfc2a11e3dae884f65acfc795436f660.pdf
-SP mun | Prefeitura dE PENÁPOLIS | Contador, administrador, professor, médico e outros | GL Consultoria | 2026-12-17 a 2027-01-13 | https://glconsultoria.com.br/arquivo.php?file=edital/1/355/83b2fc66b1bc241684b9fb63b60efe59.pdf
-SP mun | CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista | Médico | GL Consultoria | 2026-12-14 a 2027-01-14 | https://glconsultoria.com.br/arquivo.php?file=edital/1/356/145d5fd73896d829bb7998d4a424a868.pdf
-SP mun | Prefeitura de Vitória Brasil | Procurador, médico, enfermeiro, dentista e outros | CEPASF | 2026-12-24 a 2027-01-14 | https://cepasf.com.br/arquivo.php?file=edital/1/27/b611b62a5a1dfd71e1f5e99e0e295b85.pdf
-SP mun | Prfeitura Municipal de Nipoa | Professor, enfermeiro, dentista | Fênix | 2026-12-19 a 2027-01-17 | https://fenix.selecao.site/arquivo.php?file=edital/1/137/a773a3d71ded3054702b3d1d956b9cfa.pdf
-MA mun | PÚBLICOS | Professor, médico | ICAP | 2026-12-23 a 2027-01-23 | https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf
+SP mun | Prefeitura de Cedral |  | FAPERP | 2026-12-04 a 2027-01-03 | https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_PS_02-2026_ACE_ACS_versao_final.pdf
+SP mun | Prefeitura de Cedral | Fonoaudiólogo, nutricionista | FAPERP | 2026-12-04 a 2027-01-03 | https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf
+SP mun | Prefeitura de Itapira/sp | Professor, médico, enfermeiro, nutricionista e outros | Instituto Mais | 2026-12-09 a 2027-01-07 | https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D
+SP mun | Universidade Municipal de São Caetano do Sul – Uscs | Professor, pedagogo, médico | Instituto Mais | 2026-12-10 a 2027-01-07 | https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D
 
 == Em prova
-GO mun | Prefeitura de Valparaíso de Goiás | Médico | Verbena/UFG | 2027-01-05 a 2027-02-05 | https://institutoverbena.ufg.br/n/206884-concurso-de-valparaiso-de-goias-tem-novo-cronograma-para-o-cargo-de-advogado | https://sistemas.institutoverbena.ufg.br/2026/vestibular-ufg/sistema/arquivos/editais/VESTIBULAR_UFG_2027_EDITAL_.pdf
-SP mun | Prefeitura de Itapira/sp Estado de São Paulo | Professor, médico, enfermeiro, nutricionista e outros | Instituto Mais | 2026-12-09 a 2027-01-07 | https://imais.org.br/concursos/detalhesconcurso/87 | https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D
-SP mun | Universidade Municipal de São Caetano do Sul – Uscs Estado de São Paulo | Professor, pedagogo, médico | Instituto Mais | 2026-12-10 a 2027-01-07 | https://imais.org.br/concursos/detalhesconcurso/84 | https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D
 
 == Para conferir (não foram para o site por este dado)
-FAPERP | Prefeitura de Cedral | sem estado | https://portalfaperp.com.br/site/2026/11/27/concurso-publico-01-2026-prefeitura-municipal-de-cedral/
-FAPERP | Prefeitura de Cedral | sem estado | https://portalfaperp.com.br/site/2026/11/27/processo-seletivo-02-2026-prefeitura-municipal-de-cedral/
-FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
-FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
-FUNVAPI | Câmara de Pendências | sem prazo | https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/
-FUNVAPI | Prefeitura dE NATUBA | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
-IDIB | Prefeitura Acaraú CE publicado com 436 vagas! | sem prazo | https://www.estrategiaconcursos.com.br/blog/concurso-prefeitura-aracau-ce/
+FGV | Ministério Público do | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
+FUNVAPI | Câmara de Afonso Bezerra-rn Edital de | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
+FUNVAPI | Câmara de Pendências – RN Edital de | sem prazo | https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/
+FUNVAPI | Prefeitura de Natuba-pb – Fundação Vale do Piauí | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
+ICAP | PÚBLICOS | nome do órgão não ficou claro | https://concursos.icap-to.com.br/informacoes/207/
+ICAP | PÚBLICOS | nome do órgão não ficou claro | https://concursos.icap-to.com.br/informacoes/212/
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
-Instituto DOM | E CURSOS | sem prazo | https://institutodom.com/informacoes/123/
-Instituto DOM | E CURSOS | sem prazo | https://institutodom.com/informacoes/129/
-Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - CP 01/2026 COMUNICADO DE DIVULGAÇÃO DO | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10644
-Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - PS 01/2026 HOMOLOGAÇÃO DO RESULTADO FI | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10647
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/103/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/120/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/123/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/124/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/129/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/137/
+Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/96/
+Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - Cp 01/2026 Comunicado de Divulgação do | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10644
+Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - Ps 01/2026 Homologação do Resultado Fi | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10647
 Instituto Mais | Prefeitura de Diadema / SP - 45º C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10642
-Instituto Mais | Prefeitura de Diadema Estado de São Paulo Homologação do Resultado Final | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10641
-Instituto Mais | Prefeitura de Francisco Morato - CP 03/2025 - Guarda Civil Municipal CONVOCAÇÃO | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10593
-Instituto Mais | Prefeitura de Francisco Morato - CP 04/2025 - Procurador Jurídico HOMOLOGAÇÃO DO RESULTADO FINAL | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10595
+Instituto Mais | Prefeitura de Diadema | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10641
+Instituto Mais | Prefeitura de Francisco Morato - Cp 03/2025 - Guarda Civil Municipal Convocação | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10593
+Instituto Mais | Prefeitura de Francisco Morato - Cp 04/2025 - Procurador Jurídico Homologação do Resultado Final | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10595
 Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/471
 Instituto Mais | Prefeitura de Itapeva | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10637
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10633
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
-Instituto Mais | Prefeitura de São Sebastião Estado de São Paulo | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10645
-Verbena/UFG | Prefeitura de Carmo do Rio Verde | sem prazo | https://institutoverbena.ufg.br/n/206814-concurso-de-carmo-do-rio-verde-chegou-a-hora-de-conferir-seu-local-de-prova
-Verbena/UFG | Prefeitura de Minaçu, referente ao Cronograma A, foi divulgado pelo Instituto Verbena/UFG | sem prazo | https://institutoverbena.ufg.br/n/207128-concurso-de-minacu-divulgado-resultado-final-para-cargos-de-nivel-superior-do-cronograma-a
 
 == Ficaram de fora
 CMM | Prefeitura de Anhumas | sem nível superior confirmado | https://portal.cmmconcursos.com.br/edital/ver/350
-FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
-FAPERP | Prefeitura dE SANTA FÉ DO SUL | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
+FAPERP | Câmara de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC – Faperp | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC – Faperp | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Fundação Municipal de Educação e Cultura – Faperp | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
+FAPERP | Prefeitura de Cedral – Faperp | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
+FAPERP | Prefeitura de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
+FAPERP | Prefeitura de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
-FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
-FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
-FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
+FCC | Defensoria Pública do | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
+FCC | Defensoria Pública do | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
+FGV | Agência de Águas do | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
-FUNVAPI | Câmara de Alto do Rodrigues | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
-FUNVAPI | Prefeitura dE CARAUBAS | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/
+FUNVAPI | Câmara de Alto do Rodrigues-rn – Fundação Vale do Piauí | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
+FUNVAPI | Prefeitura de Caraubas-rn Edital do | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/
 FURB | FURB (Universidade Regional de Blumenau) | sem nível superior confirmado | https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026
 GL Consultoria | Câmara de Carmo da Cachoeira | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/336
-GL Consultoria | Prefeitura dE TOCOS DO MOJI | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
-Instituto Mais | Prefeitura de Itapira/sp Estado de São Paulo | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
+GL Consultoria | Prefeitura de Tocos do Moji | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
+Instituto Mais | Prefeitura de Itapira/sp | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
 Instituto Mais | Prefeitura de Santana de Parnaíba | fora do escopo | https://www.institutomais.org.br/Concursos/Detalhe/10674
 Instituto Mais | Prefeitura de Santana de Parnaíba | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10673
 Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10670
-Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs Estado de São Paulo | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/89
-MB Gestão Pública | Câmara de Andradas | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/16
-MB Gestão Pública | Câmara de Elói Mendes | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/102
-MB Gestão Pública | Câmara de Heliodora | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/69
-MB Gestão Pública | Câmara de São José do Divino | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/112
-MB Gestão Pública | Câmara de São Tomás de Aquino Mg | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/29
-MB Gestão Pública | Prefeitura dE FLORESTAL | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/36
-MB Gestão Pública | Prefeitura dE GONZAGA | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/43
-MB Gestão Pública | Prefeitura dE HELIODORA | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/64
-MB Gestão Pública | Prefeitura dE ITABIRINHA | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/50
-MB Gestão Pública | Prefeitura dE ITUETA | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/59
-MB Gestão Pública | Prefeitura dE JAGUARAÇU MG | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/32
-MB Gestão Pública | Prefeitura de Abre Campo - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/84
-MB Gestão Pública | Prefeitura de Amparo do Serra - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/115
-MB Gestão Pública | Prefeitura de Amparo do Serra - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/116
-MB Gestão Pública | Prefeitura de Antônio Dias - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/85
-MB Gestão Pública | Prefeitura de Central de Minas - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/113
-MB Gestão Pública | Prefeitura de Central de Minas | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/46
-MB Gestão Pública | Prefeitura de Conceição do Rio Verde - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/82
-MB Gestão Pública | Prefeitura de Jaguaraçu - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/80
-MB Gestão Pública | Prefeitura de Naque - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/105
-MB Gestão Pública | Prefeitura de Natércia - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/100
-MB Gestão Pública | Prefeitura de Orizânia - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/72
-MB Gestão Pública | Prefeitura de Periquito - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/94
-MB Gestão Pública | Prefeitura de Santa Rita do Ituêto | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/51
-MB Gestão Pública | Prefeitura de Santo Antônio do Grama - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/110
-MB Gestão Pública | Prefeitura de São Félix de Minas - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/96
-MB Gestão Pública | Prefeitura de São João do Manteninha - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/114
-MB Gestão Pública | Prefeitura de São João do Manteninha - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/55
-MB Gestão Pública | Prefeitura de São Sebastião da Bela Vista - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/76
-MB Gestão Pública | Prefeitura de São Sebastião da Bela Vista - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/95
-MB Gestão Pública | Prefeitura de Tiros - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/93
-MB Gestão Pública | Prefeitura de Ubaporanga - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/111
-MB Gestão Pública | Prefeitura de Ubaporanga - Prefeitura | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/88
-MB Gestão Pública | Saae de Elói Mendes | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/45
-MB Gestão Pública | Saae de Raul Soares Mg | sem nível superior confirmado | https://portal.mbgestaopublica.com.br/edital/ver/7
+Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/89
 
 == PDFs com erro
