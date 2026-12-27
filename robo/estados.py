@@ -166,6 +166,11 @@ def monta(P):
     out=[];fora=[];esc=[None]*5;V={};pula=None;ult='dentro'
     for l in P:
         l=re.sub(r'(?<=\d)o(?=[-,\s]|$)','º',l)
+        if re.match(r'^\*?(?:Inciso [IVXL]+|§ ?\d+[º°]?|Al[ií]nea .{1,4}) (?:acrescentad|acrescid|inclu[ií]d|com reda)[^()]{0,30}Emenda Constitucional n[^()]{0,40}$',l):l='('+l.lstrip('*')+')'
+        if re.match(r'^\*?\(.*(?:\bADIN?\b|inconstitucion|liminar)',l) and not ROT.match(l):
+            if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+l.lstrip('*')
+            else:fora.append((esc[0],l))
+            continue
         if NT2.match(l) and not ROT.match(l):
             if ult=='dentro' and out:out[-1]=out[-1].rstrip()+' '+notas2(l)
             else:fora.append((esc[0],l))
@@ -201,7 +206,7 @@ def tocons(g,S,rel,dia,publica=False):
             f=next((i for i in range(x,y) if 'Miracema do Tocantins, 5 de outubro' in lim(L[i])),y)
             R.append('  assinatura: '+' '.join(lim(l) for l in L[f-3:f+2]));y=f
         while re.match(r'(?i)^T[IÍ]TULO XVI',lim(L[y-1])):y-=1
-        P=frases('\n'.join(L[x:y]));V,F=monta(P);N+=sotexto(' '.join(V))
+        P=frases('\n'.join(L[x:y]));BR=[] if lid=='tocons' else BR;BR+=P;V,F=monta(P);N+=sotexto(' '.join(V))
         open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
         if lid=='tocons' and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
         na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
@@ -223,6 +228,13 @@ def tocons(g,S,rel,dia,publica=False):
                 else:X.append(f'   EC {n} art. {art}: {t[:150]}')
             if re.search(r'["”]\s*(?:\(NR\))?[.;]?$',t):asp=0
         R.append(f' EC {n}: {ok} de {tot} no corpo');R+=X
+    A='';B=[]
+    for l in BR:
+        m=re.match(r'^\*?Art\. ?(\d+(?:-[A-Z])?)',l);A=m[1] if m else A
+        if A in('15','16','24','33','41','56','57','81','81-A','116') or re.search(r'\*\*|ADI',l) or A in('19','35','40','44','48','125','26','3') and l[:1] in '*(':B.append(f'{A}| {l[:700]}')
+    for e in E[1:]:
+        if int(re.match(r'\s*0*(\d+)',e)[1]) in(31,56,57,58,61):B.append('EMENDA '+re.sub(r'\s+',' ',e)[:1800])
+    open('robo/rel_tocons2.txt','w').write('\n'.join(B))
     open('robo/rel_tocons.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
 def stm(g,S,rel,dia):
     """texto conferido em duas fontes do STM: repositório oficial (dspace.stm.jus.br) e Regimento de 2023; 'c' = cancelada"""
