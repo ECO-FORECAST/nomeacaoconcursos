@@ -1,200 +1,12 @@
-## Decreto-lei 3.688/1941: ['3 linhas de fora: Suspensão condicional da pena de prisão simples / Anúncio de meio abortivo ou anticoncepcional / Uso ilegítimo de uniforme ou distintivo']
-  33: Conversão da multa em prisão simples
-  34: Art. 9º A multa converte-se em prisão simples, de acordo com o que dispõe o Código Penal sobre a conversão de multa em detenção.
-  35: Parágrafo único. Se a multa é a única pena cominada, a conversão em prisão simples se faz entre os limites de quinze dias e três meses.
-  36: Limites das penas
-  37: Art. 10. A duração da pena de prisão simples não pode, em caso algum, ser superior a cinco anos, nem a importância das multas ultrapassar cinquenta co
-  38: Suspensão condicional da pena de prisão simples
-  39: Art. 11 (Riscado no texto do Planalto)
-  40: Art. 11. Desde que reunidas as condições legais, o juiz pode suspender por tempo não inferior a um ano nem superior a três, a execução da pena de pris
-  41: Penas acessórias
-## Lei 13.869/2019: ['promulgado que não está no texto: 4: “CAPÍTULO VI / DOS CRIMES E DAS PENAS / “CAPÍTULO VIII']
-## Lei 12.037/2009: ['artigo dentro do art. 7: Art. 7 (Riscado no texto do Planalto)']
-  34: § 1o As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais das pessoas, ex
-  35: § 2o Os dados constantes dos bancos de dados de perfis genéticos terão caráter sigiloso, respondendo civil, penal e administrativamente aquele que per
-  36: § 3o As informações obtidas a partir da coincidência de perfis genéticos deverão ser consignadas em laudo pericial firmado por perito oficial devidame
-  37: Art. 6 É vedado mencionar a identificação criminal do indiciado em atestados de antecedentes ou em informações não destinadas ao juízo criminal, antes
-  38: Art. 7 No caso de não oferecimento da denúncia, ou sua rejeição, ou absolvição, é facultado ao indiciado ou ao réu, após o arquivamento definitivo do 
-  39: Art. 7 (Riscado no texto do Planalto)
-  40: Art. 7º-A. A exclusão dos perfis genéticos dos bancos de dados ocorrerá: (Redação dada pela Lei nº 13.964, de 2019)
-  41: I - no caso de absolvição do acusado; ou (Incluído pela Lei nº 13.964, de 2019)
-  42: II - no caso de condenação do acusado, mediante requerimento, após decorridos 20 (vinte) anos do cumprimento da pena. (Incluído pela Lei nº 13.964, de
-## Decreto 11.615/2023: ['2 linhas de fora: Concessão de Certificado de Registro de Pessoa Física a atir / Concessão de Certificado de Registro de Pessoa Jurídica a en']
-  365: § 6º É proibida a prática de tiro recreativo com armas de fogo em entidades de tiro desportivo por pessoas não registradas como atiradores por meio de
-  366: § 7º As munições originais e recarregadas fornecidas pelas entidades de tiro desportivo serão para uso exclusivo nas dependências da agremiação em tre
-  367: § 8º As entidades de tiro desportivo poderão adquirir unidades de munição para armas de uso permitido para fornecimento aos seus membros, associados, 
-  368: § 9º O Comando do Exército poderá conceder às entidades de tiro desportivo, por ato motivado, autorização para aquisição de munições para armas de fog
-  369: § 10. A concessão do CR de que trata o caput ficará condicionada à observância ao disposto nos incisos IV a VII do caput do art. 15.
-  370: Concessão de Certificado de Registro de Pessoa Física a atirador desportivo
-  371: Art. 35 (Riscado no texto do Planalto)
-  372: Art. 35. Para a concessão de CR de pessoa física a atirador desportivo pelo órgão fiscalizador, o interessado deverá estar filiado a entidade de tiro 
-  373: I - oito treinamentos ou competições em clube de tiro, em eventos distintos, a cada doze meses, para o atirador de nível 1;
-  392: § 1º As munições corresponderão às armas apostiladas no CR do atirador desportivo.
-  393: § 2º No requerimento utilizado pelo atirador desportivo para informar que utiliza a arma da entidade de tiro ou de outro atirador desportivo, será reg
-  394: § 3º O Comando do Exército poderá autorizar, em caráter excepcional, a aquisição de até quatro armas de fogo de uso restrito e de até seis mil unidade
-  395: § 4º A autorização excepcional prevista no § 3º não se aplica às armas de que trata o inciso I do caput do art. 12.
-  396: § 5º Para os atiradores de nível 3, mediante comprovação de necessidade associada ao treinamento ou à participação em competições, o Comando do Exérci
-  397: Concessão de Certificado de Registro de Pessoa Jurídica a entidades de tiro desportivo
-  398: Art. 38 (Riscado no texto do Planalto)
-  399: Art. 38. Na concessão de CR às entidades de tiro desportivo e na fiscalização de suas atividades, o órgão fiscalizador observará os seguintes requisit
-  400: I - distância do interessado superior a um quilômetro em relação a estabelecimentos de ensino, públicos ou privados;
-## Lei 12.846/2013: ['artigo dentro do art. 16: Art. 16. A autoridade máxima de cada órgão ou enti', 'artigo dentro do art. 30: Art. 30. A aplicação das sanções previstas nesta L']
-  84: Art. 16 (Riscado no texto do Planalto)
-  85: (Vigência encerrada)
-  86: (Vigência encerrada)
-  87: (Vigência encerrada)
-  88: (Vigência encerrada)
-  89: Art. 16. A autoridade máxima de cada órgão ou entidade pública poderá celebrar acordo de leniência com as pessoas jurídicas responsáveis pela prática 
-  90: I - a identificação dos demais envolvidos na infração, quando couber; e
-  91: II - a obtenção célere de informações e documentos que comprovem o ilícito sob apuração.
-  92: § 1º O acordo de que trata o caput somente poderá ser celebrado se preenchidos, cumulativamente, os seguintes requisitos:
-  168: Art. 30 (Riscado no texto do Planalto)
-  169: Art. 30 (Riscado no texto do Planalto)
-  170: (Vigência encerrada)
-  171: (Vigência encerrada)
-  172: º (Vigência encerrada)
-  173: Art. 30. A aplicação das sanções previstas nesta Lei não afeta os processos de responsabilização e aplicação de penalidades decorrentes de:
-  174: I - ato de improbidade administrativa nos termos da Lei nº 8.429, de 2 de junho de 1992 ; e
-  175: II - atos ilícitos alcançados pela Lei nº 8.666, de 21 de junho de 1993, ou outras normas de licitações e contratos da administração pública, inclusiv
-  176: Art. 31. Esta Lei entra em vigor 180 (cento e oitenta) dias após a data de sua publicação.
+  trecho 15: '\nArt. 14.                (Revogada pela Lei nº 11.440, de 2006)\n'
   bruto 15: []
 ## Lei 8.745/1993: ['faltam artigos [15]']
   111: Art. 14. (Revogada pela Lei nº 11.440, de 2006)
   112: Art. 16. O tempo de serviço prestado em virtude de contratação nos termos desta Lei será contado para todos os efeitos.
   113: Art. 17. Esta Lei entra em vigor na data de sua publicação.
   114: Art. 18. Revogam-se as disposições em contrário, especialmente os arts. 232 a 235 da Lei nº 8.112, de 11 de dezembro de 1990.
-## Lei 12.682/2012: ['1 linhas de fora: Art. 2-A (Riscado no texto do Planalto)']
-  6: Dispõe sobre a elaboração e o arquivamento de documentos em meios eletromagnéticos.
-  7: A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
-  8: Art. 1º A digitalização, o armazenamento em meio eletrônico, óptico ou equivalente e a reprodução de documentos públicos e privados serão regulados pe
-  9: Parágrafo único. Entende-se por digitalização a conversão da fiel imagem de um documento para código digital.
-  10: Art. 2º (VETADO).
-  11: Art. 2-A (Riscado no texto do Planalto)
-  12: Art. 2º-A. Fica autorizado o armazenamento, em meio eletrônico, óptico ou equivalente, de documentos públicos ou privados, compostos por dados ou por 
-  13: § 1º Após a digitalização, constatada a integridade do documento digital nos termos estabelecidos no regulamento, o original poderá ser destruído, res
-  14: § 2º O documento digital e a sua reprodução, em qualquer meio, realizada de acordo com o disposto nesta Lei e na legislação específica, terão o mesmo 
-## Decreto 9.991/2019: ['2 linhas de fora: Realização de despesas / Reembolso de despesas realizadas por servidor']
-  106: II - planejar, organizar e executar a elaboração e a oferta de ações, a fim de atender às necessidades mais relevantes de desenvolvimento de competênc
-  107: Parágrafo único. As escolas de governo ofertarão, sempre que possível, vagas em sua grade de cursos para servidores que não pertençam ao quadro de pes
-  108: Art. 15. Caberá aos órgãos centrais dos sistemas estruturadores, de forma permanente:
-  109: I - definir e revisar a grade de competências essenciais dos respectivos sistemas; e
-  110: II - atuar, em conjunto com a Enap, para o desenvolvimento de programas de ações de desenvolvimento de competências essenciais dos sistemas estruturad
-  111: Realização de despesas
-  112: Art. 16 (Riscado no texto do Planalto)
-  113: Parágrafo único. (Revogado pelo Decreto nº 10.506, de 2020)
-  114: Art. 16. Despesas com ações de desenvolvimento de pessoas para a contratação, a prorrogação ou a substituição contratual, a inscrição, o pagamento da 
-## Lei 14.600/2023: ['23 linhas de fora: Art. 30-A. Constituem áreas de competência do Ministério do  / I – coordenação, articulação e proposição de políticas, de p / a) empreendedorismo; (Incluído pela Lei nº 14.816, de 2024) / b) microempresa e empresa de pequeno porte; (Incluído pela L']
-  441: VI - assistência financeira a famílias carentes para a escolarização de seus filhos ou dependentes.
-  442: Art. 30-A (Riscado no texto do Planalto)
-  443: Seção XIII-A
-  444: (Incluído pela Lei nº 14.816, de 2024)
-  445: Do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte
-  446: Art. 30-A. Constituem áreas de competência do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte: (Incluído pela Lei nº 14.
-  447: I – coordenação, articulação e proposição de políticas, de programas e de ações de apoio que tratem de: (Incluído pela Lei nº 14.816, de 2024)
-  448: a) empreendedorismo; (Incluído pela Lei nº 14.816, de 2024)
-  449: b) microempresa e empresa de pequeno porte; (Incluído pela Lei nº 14.816, de 2024)
-## Lei 12.965/2014: ['artigo dentro do art. 12: Art. 12. Sem prejuízo das demais sanções cíveis, c']
-  153: (Revogado pela Medida Provisória nº 1.068, de 2021) (Rejeitada)
-  154: (Revogado pela Medida Provisória nº 1.068, de 2021) (Rejeitada)
-  155: (Revogado pela Medida Provisória nº 1.068, de 2021) (Rejeitada)
-  156: (Revogado pela Medida Provisória nº 1.068, de 2021) (Rejeitada)
-  157: (Revogado pela Medida Provisória nº 1.068, de 2021) (Rejeitada)
-  158: Art. 12. Sem prejuízo das demais sanções cíveis, criminais ou administrativas, as infrações às normas previstas nos arts. 10 e 11 ficam sujeitas, conf
-  159: I - advertência, com indicação de prazo para adoção de medidas corretivas;
-  160: II - multa de até 10% (dez por cento) do faturamento do grupo econômico no Brasil no seu último exercício, excluídos os tributos, considerados a condi
-  161: III - suspensão temporária das atividades que envolvam os atos previstos no art. 11; ou
-## Lei 13.465/2017: ['promulgado que não está no texto: 2: I - o limite de crédito será de até R$ 140.000,00 (cento e quarenta mi / IV - os valores limites estabelecidos nos incisos I e III deste artigo']
-## Lei 9.494/1997: ['artigo dentro do art. 1-E: Art. 1 (Riscado no texto do Planalto)']
-  8: Art. 1o-A. Estão dispensadas de depósito prévio, para interposição de recurso, as pessoas jurídicas de direito público federais, estaduais, distritais
-  9: Art. 1o-B. O prazo a que se refere o caput dos arts. 730 do Código de Processo Civil, e 884 da Consolidação das Leis do Trabalho, aprovada pelo Decret
-  10: Art. 1o-C. Prescreverá em cinco anos o direito de obter indenização dos danos causados por agentes de pessoas jurídicas de direito público e de pessoa
-  11: Art. 1o-D. Não serão devidos honorários advocatícios pela Fazenda Pública nas execuções não embargadas. (Incluído pela Medida provisória nº 2.180-35, 
-  12: Art. 1o-E. São passíveis de revisão, pelo Presidente do Tribunal, de ofício ou a requerimento das partes, as contas elaboradas para aferir o valor dos
-  13: Art. 1 (Riscado no texto do Planalto)
-  14: Art. 1o-F. Nas condenações impostas à Fazenda Pública, independentemente de sua natureza e para fins de atualização monetária, remuneração do capital 
-  15: Art. 2º O art. 16 da Lei nº 7.347, de 24 de julho de 1985, passa a vigorar com a seguinte redação:
-  16: ʘ“Art. 16. A sentença civil fará coisa julgada erga omnes, nos limites da competência territorial do órgão prolator, exceto se o pedido for julgado im
-## Lei 14.597/2023: ['promulgado que não está no texto: 3: “Seção II / “Seção III / Do Fundo Nacional do Esporte']
-## Lei 14.010/2020: ['4 linhas de fora: Art. 6º As consequências decorrentes da pandemia do coronaví / Art. 7º Não se consideram fatos imprevisíveis, para os fins  / § 1º As regras sobre revisão contratual previstas na Lei nº  / § 2º Para os fins desta Lei, as normas de proteção ao consum', 'promulgado que não está no texto: 8: "CAPÍTULO IV / DA RESILIÇÃO, RESOLUÇÃO E REVISÃO DOS CONTRATOS / Art. 6º As consequências decorrentes da pandemia do coronavírus (Covid']
-  24: Parágrafo único. A manifestação dos participantes poderá ocorrer por qualquer meio eletrônico indicado pelo administrador, que assegure a identificaçã
-  25: Art. 6 (Riscado no texto do Planalto)
-  26: Art. 7 (Riscado no texto do Planalto)
-  27: CAPÍTULO IV
-  28: DA RESILIÇÃO, RESOLUÇÃO E REVISÃO DOS CONTRATOS
-  29: Art. 6º As consequências decorrentes da pandemia do coronavírus (Covid-19) nas execuções dos contratos, incluídas as previstas no art. 393 do Código C
-  30: Art. 7º Não se consideram fatos imprevisíveis, para os fins exclusivos dos arts. 317, 478, 479 e 480 do Código Civil, o aumento da inflação, a variaçã
-  31: § 1º As regras sobre revisão contratual previstas na Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e na Lei nº 8.245, de 1
-  32: § 2º Para os fins desta Lei, as normas de proteção ao consumidor não se aplicam às relações contratuais subordinadas ao Código Civil, incluindo aquela
-## Lei 6.024/1974: ['21 linhas de fora: Vigência encerrada / Vigência encerrada / Vigência encerrada / Vigência encerrada']
-  76: d) não fluência de juros, mesmo que estipulados, contra a massa, enquanto não integralmente pago o passivo;
-  77: e) interrupção da prescrição relativa a obrigações de responsabilidade da instituição;
-  78: f) não reclamação de correção monetária de quaisquer divisas passivas, nem de penas pecuniárias por infração de leis penais ou administrativas.
-  79: Art. 19 (Riscado no texto do Planalto)
-  80: Art. 19 (Riscado no texto do Planalto)
-  81: Vigência encerrada
-  82: Vigência encerrada
-  83: Vigência encerrada
-  84: Vigência encerrada
-  85: Vigência encerrada
-## Lei 8.929/1994: ['6 linhas de fora: Art. 3-A (Riscado no texto do Planalto) / Art. 3-B (Riscado no texto do Planalto) / Art. 3-C (Riscado no texto do Planalto) / Art. 3-D (Riscado no texto do Planalto)', 'artigo dentro do art. 4: Art. 4 (Riscado no texto do Planalto)']
-  38: I - na CPR e no documento à parte com a descrição dos bens vinculados em garantia, se houver, será admitida a utilização de assinatura eletrônica simp
-  39: II - no registro e na averbação de garantia real constituída por bens móveis e imóveis, será admitida a utilização de assinatura eletrônica avançada o
-  40: § 5º A CPR poderá ser aditada, ratificada e retificada por termo aditivo que a integre, datado e assinado pelo emitente, pelo garantidor e pelo credor
-  41: § 6º No caso da CPR com liquidação física, os procedimentos para definição da qualidade do produto obedecerão ao disposto em regulamento do Poder Exec
-  42: § 7º O Poder Executivo poderá regulamentar o disposto neste artigo. (Incluído pela Lei nº 13.986, de 2020).
-  43: Art. 3-A (Riscado no texto do Planalto)
-  44: Art. 3º-A. A CPR poderá ser emitida sob a forma cartular ou escritural. (Incluído pela Lei nº 13.986, de 2020).
-  45: § 1º A emissão na forma escritural, que poderá valer-se de processos eletrônicos ou digitais, será objeto de lançamento em sistema eletrônico de escri
-  46: § 2º A CPR emitida sob a forma cartular assumirá a forma escritural enquanto permanecer depositada em entidade autorizada pelo Banco Central do Brasil
-  68: Art. 3-D (Riscado no texto do Planalto)
-  69: Art. 3º-D. A CPR poderá ser negociada, desde que registrada ou depositada em entidade autorizada pelo Banco Central do Brasil a exercer a atividade de
-  70: Parágrafo único. A CPR será considerada ativo financeiro e a operação ficará isenta do imposto sobre operações de crédito, câmbio e seguro, ou relativ
-  71: Art. 3-E (Riscado no texto do Planalto)
-  72: Art. 3º-E As infrações às normas legais regulamentares que regem a atividade de escrituração eletrônica sujeitam a entidade responsável pelo sistema e
-  73: Art. 4 (Riscado no texto do Planalto)
-  74: Art. 4º A CPR é título líquido e certo, exigível pela quantidade e qualidade de produto ou pelo valor nela previsto, no caso de liquidação financeira.
-  75: Parágrafo único. A CPR admite prestação única ou parcelada, hipótese em que as condições e o cronograma de cumprimento das obrigações deverão estar pr
-  76: Art. 4 (Riscado no texto do Planalto)
-  77: Art. 4º-A. A emissão de CPR com liquidação financeira deverá observar as seguintes condições: (Redação da pela Lei nº 13.986, de 2020
-  78: I - que sejam explicitados, em seu corpo, a identificação do preço acordado entre as partes e adotado para obtenção do valor da CPR e, quando aplicáve
-  79: II - que os indicadores de preço de que trata o inciso anterior sejam apurados por instituições idôneas e de credibilidade junto às partes contratante
-## Decreto-lei 167/1967: ['artigo dentro do art. 10-D: Art. 10-A. A cédula de crédito rural poderá ser em']
-  33: § 2º Não constando do endôsso o valor pelo qual se transfere a cédula, prevalecerá o da soma declarada no título acrescido dos acessórios, na forma de
-  34: Art. 10-A (Riscado no texto do Planalto)
-  35: Art. 10-B (Riscado no texto do Planalto)
-  36: Art. 10-C (Riscado no texto do Planalto)
-  37: Art. 10-D (Riscado no texto do Planalto)
-  38: Art. 10-A. A cédula de crédito rural poderá ser emitida sob a forma escritural em sistema eletrônico de escrituração. (Incluído pela Lei nº 13.986, de
-  39: § 1º O sistema eletrônico de escrituração de que trata o caput deste artigo será mantido em entidade autorizada pelo Banco Central do Brasil a exercer
-  40: § 2º Compete ao Banco Central do Brasil: (Incluído pela Lei nº 13.986, de 2020).
-  41: I - estabelecer as condições para o exercício da atividade de escrituração de que trata o § 1º deste artigo; e (Incluído pela Lei nº 13.986, de 2020).
-## Lei 11.977/2009: ['94 linhas de fora: CAPÍTULO III / CAPÍTULO IV / DISPOSIÇÕES FINAIS / Art. 72. Nas ações judiciais de cobrança ou execução de cota']
-  326: Art. 44-A. Nos atos registrais relativos ao PMCMV, o prazo para qualificação do título e respectivo registro, averbação ou devolução com indicação das
-  327: § 1o Havendo exigências de qualquer ordem, elas deverão ser formuladas de uma só vez, por escrito, articuladamente, de forma clara e objetiva, em pape
-  328: § 2o Reingressando o título dentro da vigência da prenotação, e estando em ordem, o registro ou averbação será feito no prazo de 10 (dez) dias. (Inclu
-  329: § 3o Em caso de inobservância do disposto neste artigo, será aplicada multa, na forma do inciso II do caput do art. 32 da Lei no 8.935, de 18 de novem
-  330: Art. 45. Regulamento disporá sobre as condições e as etapas mínimas, bem como sobre os prazos máximos, a serem cumpridos pelos serviços de registros p
-  331: CAPÍTULO III
-  332: (Revogado pela Lei nº 13.465, de 2017)
-  333: CAPÍTULO IV
-  334: DISPOSIÇÕES FINAIS
-## Lei 8.212/1991: ['anexo com artigos']
-## Lei 605/1949: ['1 linhas de fora: Harmonização de multas trabalhistas constantes de legislaçõe', 'artigo dentro do art. 10: Art. 10 (Revogado pela Medida Provisória nº 905, d']
-  42: Art. 9 (Revogada pela Medida Provisória nº 955, de 2020)
-  43: Art. 9 (Revogado pela Medida Provisória nº 905, de 2019)
-  44: Art. 9º Nas atividades em que não for possível, em virtude das exigências técnicas das empresas, a suspensão do trabalho, nos dias feriados civis e re
-  45: Art. 10 (Revogada pela Medida Provisória nº 955, de 2020)
-  46: (Revogada pela Medida Provisória nº 955, de 2020) Vigência encerrada
-  47: Art. 10 (Revogado pela Medida Provisória nº 905, de 2019)
-  48: (Vigência encerrada)
-  49: Art. 10. Na verificação das exigências técnicas a que se referem os artigos anteriores, ter-se-ão em vista as de ordem econômica, permanentes ou ocasi
-  50: Parágrafo único. O Poder Executivo, em decreto especial ou no regulamento que expedir par fiel execução desta lei, definirá as mesmas exigências e esp
-  51: Art. 11 (Riscado no texto do Planalto)
-  52: Art. 11 (Revogado pela Lei nº 9.093, de 12.09.95)
-  53: Harmonização de multas trabalhistas constantes de legislações esparsas
-  54: Art. 12 (Riscado no texto do Planalto)
-  55: Art. 12 (Riscado no texto do Planalto)
-  56: Art. 12 (Revogada pela Medida Provisória nº 955, de 2020)
+## Lei 8.212/1991: ['anexo com artigos: d) 3(três) representantes membros dos conselhos setoriais, s / 2 Artigo alterado pela Medida Provisória nº 1.663-12, de 27. / Art. 17. Para pagamento dos encargos previdenciários da Uniã / 3 Artigo alterado pela Medida Provisória nº 1.663-12, de 27. / Art. 19. O Tesouro Nacional repassará mensalmente recursos r']
+  trecho 55: '\nArt. 54. (Revogado pela Lei nº 15.047, de 2024)\n'
   bruto 55: []
 ## Lei 4.878/1965: ['faltam artigos [55]']
   134: Art. 54. (Revogado pela Lei nº 15.047, de 2024)
@@ -206,52 +18,15 @@
   140: Art. 59. (Revogado pela Lei nº 15.047, de 2024)
   141: Art. 60. (Revogado pela Lei nº 15.047, de 2024)
   142: CAPÍTULO XIII
-## Decreto 9.489/2018: ['12 linhas de fora: Art. 33. Fica instituído o Programa Nacional de Qualidade de / § 1º O Programa Pró-Vida: (Incluído pelo Decreto nº 11.107,  / I - atenderá aos objetivos de elaboração, de implementação,  / II - estimulará a integração, a colaboração e a articulação ']
-  211: Seção V
-  212: (Redação dada pelo Decreto nº 11.107, de 2022)
-  213: Do Programa Nacional de Qualidade de Vida para Profissionais de Segurança Pública
-  214: Subseção I
-  215: Do escopo
-  216: Art. 33. Fica instituído o Programa Nacional de Qualidade de Vida para Profissionais de Segurança Pública - Programa Pró-Vida, conforme o disposto no 
-  217: § 1º O Programa Pró-Vida: (Incluído pelo Decreto nº 11.107, de 2022)
-  218: I - atenderá aos objetivos de elaboração, de implementação, de apoio, de monitoramento e de avaliação de iniciativas de saúde biopsicossocial, saúde o
-  219: II - estimulará a integração, a colaboração e a articulação das instituições de segurança pública e defesa social no âmbito dos eixos de que trata o §
-## Lei 9.883/1999: ['artigo dentro do art. 9: Art. 9 (Riscado no texto do Planalto)']
-  31: § 1o O regimento interno da ABIN disporá sobre a competência e o funcionamento de suas unidades, assim como as atribuições dos titulares e demais inte
-  32: § 2º A elaboração do regimento interno da ABIN será de responsabilidade de seu Diretor-Geral, que o submeterá à aprovação e edição pelo Ministro de Es
-  33: Art. 9o Os atos da ABIN, cuja publicidade possa comprometer o êxito de suas atividades sigilosas, deverão ser publicados em extrato.
-  34: § 1o Incluem-se entre os atos objeto deste artigo os referentes ao seu peculiar funcionamento, como às atribuições, à atuação e às especificações dos 
-  35: § 2o A obrigatoriedade de publicação dos atos em extrato independe de serem de caráter ostensivo ou sigiloso os recursos utilizados, em cada caso.
-  36: Art. 9 (Riscado no texto do Planalto)
-  37: Art. 9º-A Quaisquer informações ou documentos sobre as atividades e os assuntos de inteligência produzidos, em curso ou sob a custódia da ABIN somente
-  38: § 1º O fornecimento de documentos ou informações não abrangidos pelas hipóteses previstas no caput será regulado em ato próprio do Ministro de Estado 
-  39: § 2o A autoridade ou qualquer outra pessoa que tiver conhecimento ou acesso aos documentos ou informações referidos no caput deste artigo obriga-se a 
+  trecho 9: 'os arts. 1º a 7º desta Lei, aplicar-se-ão o Código Penal e o Código de Processo Penal.\n\n        A ⟦rt 9º O lançamento⟧ ⟦ex⟧ ⟦offício⟧ ⟦relativo às declarações de rendimentos, além dos casos já especificados em lei, far-se-á arbitrando os rendimentos, com base na renda presumida, através da utilização dos sinais exteriores de riqueza que evidenciem a renda auferida ou consumida pelo contribuinte.⟧             (Revogado pela Lei nº 8.021, de 1990)\n\n        ⟦Parágrafo único. O servidor, que de má fé, ou sem suficientes elementos de comprovação, promover lançamento de impôsto indevido, será passível de demissão, sem prejuízo da responsabilidade criminal.⟧ ⟦(Incluído pela Lei nº 4.862, de 1965)⟧\n'
   bruto 9: []
 ## Lei 4.729/1965: ['faltam artigos [9]']
   39: Art 8º Em tudo o mais em que couber e não contrariar os arts. 1º a 7º desta Lei, aplicar-se-ão o Código Penal e o Código de Processo Penal.
   40: Art 10. O Poder Executivo procederá às alterações do Regulamento do Impôsto de Renda decorrentes das modificações constantes desta Lei.
   41: Art 11. Esta Lei entrará em vigor 60 (sessenta) dias após sua publicação.
   42: Art 12. Revogam-se as disposições em contrário.
-## Lei 9.393/1996: ['anexo com artigos']
-## Lei 10.336/2001: ['artigo dentro do art. 8: Art. 8 (Riscado no texto do Planalto)']
-  86: Parágrafo único. No caso de comercialização, no mercado interno, a Cide devida será apurada mensalmente e será paga até o último dia útil da primeira 
-  87: Art. 7o Do valor da Cide incidente na comercialização, no mercado interno, dos produtos referidos no art. 5o poderá ser deduzido o valor da Cide:
-  88: I – pago na importação daqueles produtos;
-  89: II – incidente quando da aquisição daqueles produtos de outro contribuinte.
-  90: Parágrafo único. A dedução de que trata este artigo será efetuada pelo valor global da Cide pago nas importações realizadas no mês, considerado o conj
-  91: Art. 8 (Riscado no texto do Planalto)
-  92: Art. 8o O contribuinte poderá, ainda, deduzir o valor da Cide, pago na importação ou na comercialização, no mercado interno, dos valores da contribuiç
-  93: I – R$ 49,90 e R$ 230,10 por m³, no caso de gasolinas; (Redação dada pela Lei nº 10.636, de 2002)
-  94: II – R$ 30,30 e R$ 139,70 por m³, no caso de diesel; (Redação dada pela Lei nº 10.636, de 2002)
-  98: VI – R$ 14,50 e R$ 26,40 por t, no caso de óleos combustíveis com baixo teor de enxofre; (Redação dada pela Lei nº 10.636, de 2002)
-  99: VII – R$ 44,40 e R$ 205,60 por t, no caso de gás liqüefeito de petróleo, inclusive derivado de gás natural e de nafta; (Redação dada pela Lei nº 10.63
-  100: VIII – R$ 13,20 e R$ 24,00 por m³, no caso de álcool etílico combustível. (Incluído pela Lei nº 10.636, de 2002)
-  101: § 1o A dedução a que se refere este artigo aplica-se às contribuições relativas a um mesmo período de apuração ou posteriores.
-  102: § 2o As parcelas da Cide deduzidas na forma deste artigo serão contabilizadas, no âmbito do Tesouro Nacional, a crédito da contribuição para o PIS/Pas
-  103: Art. 8 (Riscado no texto do Planalto)
-  104: Art. 8o-A. O valor da Cide-Combustíveis pago pelo vendedor de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel poderá ser de
-  105: § 1o A pessoa jurídica importadora dos produtos de que trata o caput deste artigo não destinados à formulação de gasolina ou diesel poderá deduzir dos
-  106: § 2o Aplica-se o disposto neste artigo somente aos hidrocarbonetos líquidos utilizados como insumo pela pessoa jurídica adquirente. (Incluído pela Lei
+## Lei 9.393/1996: ['anexo com artigos: Este texto não substitui o publicado no DOU de 20.12.1996 / TABELA DE ALÍQUOTAS / (Art.11) / Área total do imóvel / (em hectares)']
+  trecho 13: '\nArt 12. .(Revogado pela Medida Provisória nº 2158-35, de 2001)\n'
   bruto 13: []
 ## Decreto-lei 1.455/1976: ['faltam artigos [13]']
   43: Art 12. .(Revogado pela Medida Provisória nº 2158-35, de 2001)
@@ -263,65 +38,19 @@
   49: § 3º Quando se tratar de aquisição de produtos nacionais, estes sairão do estabelecimento industrial ou equiparado com isenção de tributos.
   50: § 4º Atendidas as condições estabelecidas pelo Ministro da Fazenda, as lojas a que se refere este artigo poderão fornecer produtos destinados ao uso o
   51: Art. 15-A. Poderá ser autorizada a instalação de lojas francas para a venda de mercadoria nacional ou estrangeira contra pagamento em moeda nacional o
-## Lei 10.678/2003: ['artigo dentro do art. 4: Art. 4 (Riscado no texto do Planalto)']
-  6: Faço saber que o Presidente da República adotou a Medida Provisória nº 111, de 2003, que o Congresso Nacional aprovou, e eu, Eduardo Siqueira Campos, 
-  7: Art. 1o Fica criada, como órgão de assessoramento imediato ao Presidente da República, a Secretaria Especial de Políticas de Promoção da Igualdade Rac
-  8: Art. 2 (Revogado pela Lei nº 12.314, de 2010)
-  9: Art. 3o O CNPIR será presidido pelo titular da Secretaria Especial de Políticas de Promoção da Igualdade Racial, da Presidência da República, e terá a
-  10: Parágrafo único. A Secretaria Especial de Políticas de Promoção da Igualdade Racial, da Presidência da República, constituirá, no prazo de noventa dia
-  11: Art. 4 (Riscado no texto do Planalto)
-  12: Art. 4 (Riscado no texto do Planalto)
-  13: Art. 4º Fica criado, na Secretaria Especial de Políticas de Promoção da Igualdade Racial da Presidência da República, 1(um) cargo de Secretário-Adjunt
-  14: Parágrafo único. (Revogado pela Lei nº 11.693, de 2008)
-  15: Art. 4 (Riscado no texto do Planalto)
-## Lei 11.350/2006: ['3 linhas de fora: Art. 9-E (Riscado no texto do Planalto) / Art. 9-H (Riscado no texto do Planalto) / Art. 9-H (Riscado no texto do Planalto)', 'artigo dentro do art. 3: Art. 2º-A. Os Agentes Comunitários de Saúde e os A']
-  9: Parágrafo único. Esta Lei é denominada Lei Ruth Brilhante. (Incluído pela Lei nº 14.799, de 2023)
-  10: Art. 2º O exercício das atividades de Agente Comunitário de Saúde e de Agente de Combate às Endemias, nos termos desta Lei, dar-se-á exclusivamente no
-  11: § 1º É essencial e obrigatória a presença de Agentes Comunitários de Saúde na Estratégia Saúde da Família e de Agentes de Combate às Endemias na estru
-  12: § 2º Incumbe aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias desempenhar com zelo e presteza as atividades previstas nesta Lei.
-  13: Art. 3 (Riscado no texto do Planalto)
-  14: Art. 2º-A. Os Agentes Comunitários de Saúde e os Agentes de Combate às Endemias são considerados profissionais de saúde, com profissões regulamentadas
-  15: Art. 3º O Agente Comunitário de Saúde tem como atribuição o exercício de atividades de prevenção de doenças e de promoção da saúde, a partir dos refer
-  16: Parágrafo único. (Revogado). (Redação dada pela Lei nº 13.595, de 2018)
-  17: I - (revogado); (Redação dada pela Lei nº 13.595, de 2018)
-  141: II - valor mensal do incentivo por ente federativo. (Incluído pela Lei nº 12.994, de 2014)
-  142: § 2º Os parâmetros para concessão do incentivo considerarão, sempre que possível, as peculiaridades do Município. (Incluído pela Lei nº 12.994, de 201
-  143: § 3º (VETADO). (Incluído pela Lei nº 12.994, de 2014)
-  144: § 4º (VETADO). (Incluído pela Lei nº 12.994, de 2014)
-  145: § 5º (VETADO). (Incluído pela Lei nº 12.994, de 2014)
-  146: Art. 9-E (Riscado no texto do Planalto)
-  147: Art. 9º-E. Atendidas as disposições desta Lei e as respectivas normas regulamentadoras, os recursos de que tratam os arts. 9º-C e 9º-D serão repassado
-  148: Art. 9º-F. Para fins de apuração dos limites com pessoal de que trata a Lei Complementar nº 101, de 4 de maio de 2000, a assistência financeira comple
-  149: Art. 9º-G. Os planos de carreira dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias deverão obedecer às seguintes diretrizes: (Inc
-## Lei 11.892/2008: ['artigo dentro do art. 12: Art. 12 (Riscado no texto do Planalto)', 'artigo dentro do art. 13: Art. 13. Os campi serão dirigidos por Diretores-Ge']
-  116: (Vigência Encerrada)
-  117: (Vigência Encerrada)
-  118: (Vigência Encerrada)
-  119: (Vigência Encerrada)
-  120: (Vigência Encerrada)
-  121: Art. 12 (Riscado no texto do Planalto)
-  122: Art. 12. Os Reitores serão nomeados pelo Presidente da República, para mandato de 4 (quatro) anos, permitida uma recondução, escolhido(a) obrigatoriam
-  123: § 1o Poderão candidatar-se ao cargo de Reitor os docentes pertencentes ao Quadro de Pessoal Ativo Permanente de qualquer dos campi que integram o Inst
-  124: I - possuir o título de doutor; ou
-  129: (Vigência Encerrada)
-  130: (Vigência Encerrada)
-  131: (Vigência Encerrada)
-  132: (Vigência Encerrada)
-  133: (Vigência Encerrada)
-  134: Art. 13. Os campi serão dirigidos por Diretores-Gerais, nomeados pelo Reitor para mandato de 4 (quatro) anos, permitida uma recondução, após processo 
-  135: § 1º Poderão candidatar-se ao cargo de Diretor-Geral de campus os servidores ocupantes de cargo efetivo da carreira docente ou os servidores com forma
-  136: I - preencher os requisitos exigidos para a candidatura ao cargo de Reitor do Instituto Federal;
-  137: II - possuir o mínimo de 2 (dois) anos de exercício em cargo ou função de gestão na instituição; ou
-## Lei 11.416/2006: ['1 linhas de fora: Da Remuneração']
-  43: Do Desenvolvimento na Carreira
-  44: Art. 9º O desenvolvimento dos servidores nos cargos de provimento efetivo das Carreiras dos Quadros de Pessoal do Poder Judiciário dar-se-á mediante p
-  45: § 1º A progressão funcional é a movimentação do servidor de um padrão para o seguinte dentro de uma mesma classe, observado o interstício de um ano, s
-  46: § 2º A promoção é a movimentação do servidor do último padrão de uma classe para o primeiro padrão da classe seguinte, observado o interstício de um a
-  47: Art. 10. Caberá ao Supremo Tribunal Federal, ao Conselho Nacional de Justiça, aos Tribunais Superiores, ao Conselho da Justiça Federal, ao Conselho Su
-  48: Da Remuneração
-  49: Art. 11 (Riscado no texto do Planalto)
-  50: Art. 11. A remuneração dos cargos de provimento efetivo das Carreiras dos Quadros de Pessoal do Poder Judiciário é composta pelo Vencimento Básico do 
-  51: Parágrafo único. As vantagens pessoais nominalmente identificadas de caráter permanente, incorporadas aos vencimentos, aos proventos e às pensões dos 
+  trecho 30: ' (vinte e um por cento), a partir de 1º de dezembro de 2007;⟧        (Revogado pela Lei nº 14.523, de 2023)\n\n⟦V - 28% (vinte e oito por cento), a partir de 1º de julho de 2008;⟧      (Revogado pela Lei nº 14.523, de 2023)\n\n⟦VI - integralmente, a partir de 1º de dezembro de 2008.⟧       (Revogado pela Lei nº 14.523, de 2023)\n\n⟦§ 3º Até que seja integralizado o vencimento básico previsto no⟧ ⟦Anexo IX⟧ ⟦desta Lei⟧ ⟦,⟧ ⟦será facultado, excepcionalmente, aos servidores referidos no § 1º do art. 4º desta Lei optar pela percepção da Gratificação de Atividade Externa - GAE ou da Função Comissionada que exerçam, observado o disposto no art. 18 desta Lei.⟧      (Revogado pela Lei nº 14.523, de 2023)\n'
+  bruto 30: ['⟦Art. 30. A diferença entre o vencimento fixado por esta Lei e o decorrente da⟧ ⟦Lei nº 10.475, de 27 de junho de 2002,⟧ ⟦será implementada em parcelas sucessivas, não cumulativas, observada a seguint', '( Art. 30 da Lei nº 11.416, de 15 de dezembro de 2006 )']
+## Lei 11.416/2006: ['faltam artigos [30]']
+  119: Art. 29. As despesas resultantes da execução desta Lei correm à conta das dotações consignadas aos Órgãos do Poder Judiciário no Orçamento Geral da Un
+  120: I - (Revogado pela Lei nº 14.523, de 2023)
+  121: II - (Revogado pela Lei nº 14.523, de 2023)
+  122: III - (Revogado pela Lei nº 14.523, de 2023)
+  123: IV - (Revogado pela Lei nº 14.523, de 2023)
+  124: V - (Revogado pela Lei nº 14.523, de 2023)
+  125: VI - (Revogado pela Lei nº 14.523, de 2023)
+  126: § 1º (Revogado pela Lei nº 14.523, de 2023)
+  127: § 2º (Revogado pela Lei nº 14.523, de 2023)
+  trecho 22: 'dos relatórios e em informações recebidas dos Estados-Partes. Essas sugestões e recomendações de caráter geral serão incluídas no relatório do Comitê juntamente com as observações que os Estados-Partes tenham porventura formulado.\n\n        2. O Secretário-Geral transmitirá, para informação, os relatórios do Comitê à Comissão sobre a Condição da Mulher.\n\n        As Agências Especializadas terão direito a estar representadas no exame da aplicação das disposições desta Convenção que correspondam à esfera de suas atividades. O Comitê poderá convidar as Agências Especializadas a apresentar relatórios sobre a aplicação da Convenção nas áreas que correspondam à esfera de suas atividades.\n\nPARTE VI\n'
   bruto 22: []
 ## Decreto 4.377/2002: ['faltam artigos [22]']
   135: Artigo 21
@@ -333,25 +62,3 @@
   141: Nada do disposto nesta Convenção prejudicará qualquer disposição que seja mais propícia à obtenção da igualdade entre homens e mulheres e que seja con
   142: a) Na legislação de um Estado-Parte ou
   143: b) Em qualquer outra convenção, tratado ou acordo internacional vigente nesse Estado.
-## Decreto 19.841/1945: ['161 linhas de fora: ORGANIZAÇÃO DA CÔRTE / Artigo 2. a Côrte será composta de um corpo de juízes indepe / Artigo 3. 1. A Côrte será composta de quinze membros, não po / 2. A pessoa que possa ser considerada nacional de mais de. u', 'artigo dentro do art. 111: Artigo 1. A Côrte Internacional de Justiça, estabe']
-  266: 4. Os Estados signatários da presente Carta, que a ratificarem depois de sua entrada em vigor tornar-se-ão membros fundadores das Nações Unidas, na da
-  267: Artigo 111. A presente Carta, cujos textos em chinês, francês, russo, inglês, e espanhol fazem igualmente fé, ficará depositada nos arquivos do Govern
-  268: Em fé do que, os representantes dos Governos das Nações Unidas assinaram a presente Carta.
-  269: Feita na cidade de São Francisco, aos vinte e seis dias do mês de junho de mil novecentos e quarenta e cinco.
-  270: ESTATUTO DA CÔRTE INTERNACIONAL DE JUSTIÇA
-  271: Artigo 1. A Côrte Internacional de Justiça, estabelecida pela Carta das Nações Unidas como o principal órgão judiciário das Nações Unidas, será consti
-  272: CAPÍTULO I
-  273: ORGANIZAÇÃO DA CÔRTE
-  274: Artigo 2. a Côrte será composta de um corpo de juízes independentes, eleitos sem atenção à sua nacionalidade, entre pessoas que gozem de alta consider
-  275: Artigo 3. 1. A Côrte será composta de quinze membros, não podendo configurar entre êles dois nacionais do mesmo Estado.
-  276: 2. A pessoa que possa ser considerada nacional de mais de. um Estado será, para efeito de sua inclusão como membro da Côrte, considerada nacional do E
-## : ['21 linhas de fora: Art. 1-A (Riscado no texto do Planalto) / Art. 11-A. A Zona Costeira é patrimônio nacional, nos termos / § 1º Os apicuns e salgados podem ser utilizados em atividade / I - área total ocupada em cada Estado não superior a 10% (de']
-  8: Dispõe sobre a proteção da vegetação nativa; altera as Leis nºs 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de d
-  9: A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
-  10: CAPÍTULO I
-  11: DISPOSIÇÕES GERAIS
-  12: Art. 1º (VETADO).
-  13: Art. 1-A (Riscado no texto do Planalto)
-  14: Art. 1º-A. Esta Lei estabelece normas gerais sobre a proteção da vegetação, áreas de Preservação Permanente e as áreas de Reserva Legal; a exploração 
-  15: Parágrafo único. Tendo como objetivo o desenvolvimento sustentável, esta Lei atenderá aos seguintes princípios: (Incluído pela Lei nº 12.727, de 2012)
-  16: I - afirmação do compromisso soberano do Brasil com a preservação das suas florestas e demais formas de vegetação nativa, bem como da biodiversidade, 
