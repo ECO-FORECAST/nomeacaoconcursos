@@ -222,18 +222,23 @@ def cruza(F,ofi,lim,R,nome):
     return it
 def arruma(t):
     t=re.sub(r'(\d|\bn)\.º',r'\1º',t);t=re.sub(r'(?<=[ao] )constituição(?= estadual)','Constituição',t);return re.sub(r'(?<=[ao] )constituição(?=[ .,;])','Constituição',t)
+SVN={9:('cancelada','Observação do STF: A Súmula Vinculante 9 foi cancelada no julgamento conjunto da PSV 60 e da PSV 64 (DJe de 04/11/2025).'),30:('publicação suspensa',''),17:('','Observação do STF: Veja Constituição Federal de 1988, art. 100, § 1º (redação original) e art. 100, § 5º (redação dada pela Emenda Constitucional nº 62/2009).')}
 def sv(g,S,rel,dia):
-    R=[];F=fontes(g,R,SVC,CAB,63,FIMSV);X=cruza(F,SVF,63,R,'SV')
-    it=[dict(n=str(n),r='cancelada' if n==9 else '',t=[arruma(x)]) for n,x in sorted(X.items())]
-    f=[n for n in range(1,64) if n not in X];R.insert(0,f'{"OK" if not f else "REPROVADA"}  Súmulas Vinculantes: {len(it)} iguais em duas fontes, sem par {f}')
-    for a in it:R.append(f"SV {a['n']}: {a['t'][0]}")
-    open('robo/rel_sv.txt','w').write('\n'.join(R));rel.append(R[0])
-    if not f:grava(S,rel,'sv','Súmula Vinculante','Súmulas Vinculantes do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26',it,'Súmulas','Supremo Tribunal Federal, 1 a 63',dia,'sum')
-TSEC={'trepe':'https://www.tre-pe.jus.br/jurisprudencia/sumulas','tsepdf':'https://www.tse.jus.br/legislacao/arquivos/tse-sumulas-do-tse-em-pdf','tse24':'https://bibliotecadigital.tse.jus.br/bitstreams/1437f839-d5ec-4dac-9ccb-3338e44f5ceb/download'}
-def tse(g,S,rel,dia):
-    R=[];F=fontes(g,R,TSEC,r'S[uú]mula[ -]*TSE[ -]*n[.ºo° ]*(\d{1,2})(?!\d)(\s*\((?:cancelada|revogada)\))?(?: ?- ?Leia mais\S*)?',73,r'(?i)Refer[eê]ncia|_{5,}|Precedente|Leia mais|Publicad[ao] n');X=cruza(F,{},73,R,'TSE')
-    R.insert(0,f'TSE: {len(X)} iguais em duas fontes, sem par {[n for n in range(1,74) if n not in X]}')
-    open('robo/rel_tse.txt','w').write('\n'.join(R)[:30000]);rel.append(R[0])
+    """texto lido na base de jurisprudência do STF (sv_stf.txt); as cópias de fora só servem para achar erro meu e súmula nova"""
+    import difflib
+    X={int(l.split('|',1)[0]):l.split('|',1)[1].strip() for l in open('robo/sv_stf.txt') if '|' in l};R=[];F=fontes(g,R,{k:SVC[k] for k in('conjur','damasio','direitohd')},CAB,90,FIMSV);ig=0
+    for n,x in sorted(X.items()):
+        V=[(difflib.SequenceMatcher(None,nm(x),nm(y)).ratio(),k,y) for k,Y in F.items() for y in Y.get(n,[])]
+        if not V:R.append(f'SV {n}: sem outra cópia');continue
+        r,k,y=max(V)
+        if r==1:ig+=1;continue
+        a,b=x.split(),y.split();R.append(f'SV {n} ({k} {r:.3f}): '+'; '.join(f"STF[{' '.join(a[i:j])}] cópia[{' '.join(b[u:v])}]" for o,i,j,u,v in difflib.SequenceMatcher(None,a,b).get_opcodes() if o!='equal')[:600])
+    nova=sorted({n for Y in F.values() for n in Y if n>max(X)});R.insert(0,f'Vinculantes: {len(X)} do STF, {ig} idênticas a uma cópia; números acima de {max(X)} nas cópias: {nova}');open('robo/rel_sv.txt','w').write('\n'.join(R));rel.append(R[0])
+    it=[dict(n=str(n),r=SVN.get(n,('',''))[0],t=[x]) for n,x in sorted(X.items())]
+    for a in it:
+        o=SVN.get(int(a['n']),('',''))[1]
+        if o:a['nota']=o
+    if list(X)==list(range(1,max(X)+1)) and len(X)>=63:grava(S,rel,'sv','Súmula Vinculante','Súmulas Vinculantes do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26',it,'Súmulas',f'Supremo Tribunal Federal, 1 a {max(X)}',dia,'sum')
 def dudh(g,S,rel,dia):
     u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
     L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
@@ -253,7 +258,7 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('dudh',dudh)):
+    for k,fn in(('sv',sv),('dudh',dudh)):
         if tok and k not in tok:continue
         try:fn(g,S,rel,dia)
         except Exception:
