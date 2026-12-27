@@ -1,0 +1,59 @@
+Rodou em 27/12/2026 00:30
+101 editais, 12 novos, 43 com link direto
+
+== Bancas
+Avança SP: FALHOU 403 Client Error: Forbidden for url: https://www.avancasp.org.br/index/abertos/
+Cebraspe: 9 páginas
+Consulpam: FALHOU 403 Client Error: Forbidden for url: https://consulpam.selecao.net.br/index/abertos/
+Consulplan: 0 páginas
+Cotec: 4
+FCC: 11
+FGV: 7
+FURB: 6
+Fundatec: FALHOU 403 Client Error: Forbidden for url: https://www.fundatec.org.br/portal/concursos/concursos_abertos.php
+IBADE: FALHOU 404 Client Error: Not Found for url: https://portal.ibade.selecao.site/index/abertos/
+IBAM: FALHOU 403 Client Error: Forbidden for url: https://www.ibamsp-concursos.org.br/index/abertos/
+IBFC: FALHOU 403 Client Error: Forbidden for url: https://ibfc.selecao.net.br/index/abertos/
+ICDS: FALHOU 403 Client Error: Forbidden for url: https://icdssolucoes.selecao.net.br/index/abertos/
+IDCAP: FALHOU 403 Client Error: Forbidden for url: https://www.idcap.org.br/index/abertos/
+IGEDUC: FALHOU 403 Client Error: Forbidden for url: https://igeduc.selecao.net.br/index/abertos/
+INEP Brasil: FALHOU 403 Client Error: Forbidden for url: https://inepbrasil.selecao.net.br/index/abertos/
+Império: 3
+Inbraedem: FALHOU 404 Client Error: Not Found for url: https://concursosinbraedem.org.br/index/abertos/
+Indepac: FALHOU 403 Client Error: Forbidden for url: https://indepac.selecao.net.br/index/abertos/
+Instituto AOCP: 0 páginas
+Instituto Access: FALHOU 403 Client Error: Forbidden for url: https://concursos.access.org.br/index/abertos/
+Instituto Avalia: 2 páginas
+Instituto Ibest: FALHOU 403 Client Error: Forbidden for url: https://www.institutoibest.org.br/index/abertos/
+Itame: FALHOU 403 Client Error: Forbidden for url: https://itame.selecao.net.br/index/abertos/
+Legalle: 12
+Objetiva: FALHOU 403 Client Error: Forbidden for url: https://concursos.objetivas.com.br/index/abertos/
+Quadrix: FALHOU 403 Client Error: Forbidden for url: https://quadrix.org.br/index/abertos/
+Versátil: 1
+Vunesp: 0 páginas
+
+== Novos
+SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-14 a 2026-12-27 | SEM PDF
+SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-08 a 2026-12-27 | SEM PDF
+SC est | às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-08 a 2026-12-27 | SEM PDF
+RS est | às 00:00 Até: 29/12/2026 às 18:00 Inscrições Abertas |  | Legalle | 2026-11-27 a 2026-12-29 | SEM PDF
+MT est | às 10:00 Até: 29/12/2026 às 23:59 Inscrições Abertas |  | Império | 2026-12-21 a 2026-12-29 | SEM PDF
+SC est | às 00:00 Até: 06/01/2027 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-18 a 2027-01-06 | SEM PDF
+GO est | às 00:00 Até: 07/01/2027 às 23:59 Inscrições Abertas |  | Versátil | 2026-12-07 a 2027-01-07 | SEM PDF
+MT est | às 09:30 Até: 07/01/2027 às 23:59 Inscrições Abertas |  | Império | 2026-12-22 a 2027-01-07 | SEM PDF
+DF est | AGSUS_26_SNF | Médico | Cebraspe | 2026-12-30 a 2027-01-08 | https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf
+MS est | às 08:00 Até: 10/01/2027 às 23:59 Inscrições Abertas |  | Império | 2026-12-08 a 2027-01-10 | SEM PDF
+SC est | FURB - PSPS |  | FURB | 2026-12-23 a 2027-01-11 | https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf
+PR est | às 00:00 Até: 14/01/2027 às 18:00 Inscrições Abertas |  | Legalle | 2026-12-16 a 2027-01-14 | SEM PDF
+
+== Ficaram de fora
+FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
+FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
+FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
+FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
+FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
+FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
+FURB | FURB - PSPS | sem nível superior confirmado | https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026
+Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
+
+== PDFs com erro
