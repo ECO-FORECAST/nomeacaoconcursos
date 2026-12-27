@@ -152,6 +152,15 @@ def tocantins(g,S,rel,dia,publica=True):
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_estados.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
+TOC='https://www.al.to.leg.br/arquivos/documento_68367.PDF'
+def tocons(g,S,rel,dia,publica=False):
+    """Constituição do Tocantins: PDF da Assembleia, consolidado; a redação nova vem com asterisco e a antiga logo abaixo"""
+    import sumulas as Z
+    R=[];P=Z.paginas(g,TOC);T='\n'.join(f'@@{i+1}\n{t}' for i,t in enumerate(P));open('robo/bruto/tocons_raw.txt','w').write(T)
+    R.append(f'{len(P)} páginas, {len(T)} letras')
+    L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')]
+    R+=[f'{i}: {l[:120]}' for i,l in enumerate(L) if re.match(r'(?i)^\*?\s*(Art\. ?1 ?[ºo°.]|ATO DAS DISPOSI|PRE[ÂA]MBULO|T[IÍ]TULO|EMENDA CONSTITUCIONAL N|Miracema|Palmas,|Assembleia Legislativa do Estado do Tocantins, em)',l)]
+    open('robo/rel_tocons.txt','w').write('\n'.join(R));rel.append(f'Constituição do Tocantins: {len(P)} páginas lidas')
 def stm(g,S,rel,dia):
     """texto conferido em duas fontes do STM: repositório oficial (dspace.stm.jus.br) e Regimento de 2023; 'c' = cancelada"""
     import sumulas as Z
@@ -191,6 +200,7 @@ MESES='janeiro fevereiro março abril maio junho julho agosto setembro outubro n
 def dtn(x):
     m=re.search(r'(\d{1,2})[ºo°]?\s*-\s*(\d{1,2})\s*-\s*(\d{4})',x)
     return int(m[3])*10000+int(m[2])*100+int(m[1]) if m else 0
+FV=[]   # linhas sem risco na página que ficaram fora do site
 def le_goias(B):
     """blocos da página -> linhas vigentes. A página às vezes esquece de riscar a redação antiga: entre as versões do mesmo
     dispositivo vale a de data mais nova nas observações; devolve também os casos sem explicação"""
@@ -243,12 +253,14 @@ def le_goias(B):
             r=next((k for k in K if I[k]['inc']),None)
             if r is not None:ok[r]=f"{I[r]['lb']} {I[r]['inc']}";continue
             if c[1]=='§u' and any(g[:1]==c[:1] and g[1]=='§1' and any(I[k]['viva'] for k in G[g]) for g in G):continue   # virou § 1º
+            if c[1]=='§1' and any(g[:1]==c[:1] and g[1]=='§u' and any(I[k]['viva'] for k in G[g]) for g in G):continue   # virou parágrafo único
             susp.append((c,I[K[0]]['x'][:140]));ok[K[0]]=f"{I[K[0]]['lb']} (sem texto em vigor: riscado na página oficial do Estado)";continue
         novas=[k for k in K if not I[k]['viva'] and I[k]['dv']>I[w]['dv']]
         if novas:susp.append((c,'riscada mais nova que a viva: '+I[novas[0]]['x'][:100]+' || '+I[w]['x'][:60]))
         if len(vv)>1 and sum(I[k]['dv']==I[w]['dv'] for k in vv)>1:susp.append((c,'duas vivas da mesma data: '+' || '.join(I[k]['x'][:70] for k in vv)))
         ok[w]=None
     artm={c[0] for c in mortos if not any(c[1:])};o=[]
+    FV[:]=[('.'.join(str(z) for z in a['c'] if z),a['x'][:120],a['dv'],a['dr']) for k,a in enumerate(I) if a['c'] and a['viva'] and re.search(r'\w{3}',a['x'][len(a['lb']):]) and (ok.get(k,1) or a['c'][0] in artm and any(a['c'][1:]))]
     for k,a in enumerate(I):
         if not a['c']:
             if a['viva']:o.append(a['x']+(' '+' '.join(dict.fromkeys(a['N'])) if a['N'] else ''))
@@ -267,7 +279,7 @@ def goias(g,S,rel,dia,publica=True):
                 g.wait_for_timeout(1500);k=g.evaluate("document.querySelectorAll('.folha p,.layout-antigo p').length")
                 if k>20 and k==n:break
                 n=k
-            B=g.evaluate(JSGO);B=[dict(b,v=re.sub(r'^Art\. 11º(?= O Governador)','Art. 1º',re.sub(r'; (?=VI cria[cç][aã]o, incorpora)',';\n',b['v']))) if 'v' in b else b for b in B];V,susp=le_goias(B);json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
+            B=g.evaluate(JSGO);B=[dict(b,v=re.sub(r'^Art\. 11º(?= O Governador)','Art. 1º',re.sub(r'; (?=VI cria[cç][aã]o, incorpora)',';\n',b['v']))) if 'v' in b else b for b in B];V,susp=le_goias(B);R.append(f'### {lid}');R+=[f'  VIVA FORA {f}' for f in FV][:60];json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
             i=next((i for i,l in enumerate(V) if re.match(r'^Art\. ?1[ºo°.]',l)),0)
             partes=[(lid,sg,nome,V,rot)]
             if len(B)<30:R.append('HTML '+g.evaluate("(document.querySelector('.folha')||document.body).outerHTML.replace(/\\s+/g,' ')")[:5000])
@@ -280,7 +292,7 @@ def goias(g,S,rel,dia,publica=True):
                 T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
                 if lid=='go8033':R+=[f"  8033 v={b['v'][:120]!r} s={b['s'][:120]!r} {[n[:110] for n in b['n']]}" for b in B if 'v' in b and re.search(r'Art\.? ?(6|99|100)\b|^.{0,3}(6|99|100)[º. ]',b['v']+' '+b['s'])]
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
-                R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('59','61','65','69'),'goadct':('45',),'go8033':('1','2','11','30','90','99','129')}.get(lid,())]
+                R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('59','61','65','69'),'goadct':('45',),'go8033':('3','6','11','40','41','47','48','49','90','139')}.get(lid,())]
                 R+=[f"  VER {a['n']}: {x[:130]}" for a in it or [] if 'n' in a and a['n']!='anexo' for x in a['t'] if re.search(r'[:;] [IVXL]+ (?!d[aeo]s? |e |ou )[a-zà-ú]|^[ºª]',x) or not ROT.match(x) and len(x)<400 and lid!='go20756']
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
                 if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)

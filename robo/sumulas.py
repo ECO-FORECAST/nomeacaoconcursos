@@ -449,8 +449,8 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('estudo',estudo),('to',lambda *a:__import__('estados').tocantins(*a)),('stm',lambda *a:__import__('estados').stm(*a)),('simples',lambda *a:__import__('estados').simples(*a)),('simver',lambda g,S,rel,dia:__import__('estados').simples(g,S,rel,dia,False)),('go',lambda *a:__import__('estados').goias(*a)),('gover',lambda g,S,rel,dia:__import__('estados').goias(g,S,rel,dia,False)),('tover',lambda g,S,rel,dia:__import__('estados').tocantins(g,S,rel,dia,False)),('dudh',dudh)):
-        if tok and k not in tok or not tok and k in('tstver','estudo','tover','simver','gover'):continue
+    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('estudo',estudo),('to',lambda *a:__import__('estados').tocantins(*a)),('stm',lambda *a:__import__('estados').stm(*a)),('tocons',lambda *a:__import__('estados').tocons(*a)),('simples',lambda *a:__import__('estados').simples(*a)),('simver',lambda g,S,rel,dia:__import__('estados').simples(g,S,rel,dia,False)),('go',lambda *a:__import__('estados').goias(*a)),('gover',lambda g,S,rel,dia:__import__('estados').goias(g,S,rel,dia,False)),('tover',lambda g,S,rel,dia:__import__('estados').tocantins(g,S,rel,dia,False)),('dudh',dudh)):
+        if tok and k not in tok or not tok and k in('tocons','tstver','estudo','tover','simver','gover'):continue
         try:fn(g,S,rel,dia)
         except Exception:
             import traceback;rel.append(k+': '+traceback.format_exc()[-500:])
