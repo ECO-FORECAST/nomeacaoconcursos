@@ -247,12 +247,11 @@
 "edital-n-9-gabreitori-de-19-de-novembro-de-2026-745742838": "2026-12-27"
 },
 "https://www.concursosfcc.com.br/concursos/govba326/edital_de_abertura_de_inscricoes_analista_assistente_para_publicacao.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 33,
 "sup": 1,
 "cargos": {
-"Médico": 2,
 "Administrador": 1
 },
 "de": "2027-01-11",
@@ -268,18 +267,16 @@
 "ate": "2026-12-14"
 },
 "https://www.concursosfcc.com.br/concursos/dpepb126/edital_de_abertura_dpepb_16_09_2026.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 44,
 "sup": 1,
-"cargos": {
-"Médico": 1
-},
+"cargos": {},
 "de": "2026-09-28",
 "ate": "2026-11-13"
 },
 "https://www.concursosfcc.com.br/concursos/dpesp126/minuta_2081469_dpesp126_minuta_edital_x_concurso_final.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 99,
 "sup": 1,
@@ -288,7 +285,7 @@
 "ate": "2026-11-11"
 },
 "https://www.concursosfcc.com.br/concursos/seadm226/retificacao_-_concurso_1_assinado.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 24,
 "sup": 1,
@@ -300,33 +297,31 @@
 "ate": ""
 },
 "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 59,
 "sup": 1,
-"cargos": {
-"Médico": 4
-},
+"cargos": {},
 "de": "2026-11-30",
 "ate": "2027-01-04"
 },
 "https://www.concursosfcc.com.br/concursos/seadm126/versao_final_-_edital_2__-_aged_detran_iprev_sema_fase_01_12_2026_2.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 102,
 "sup": 1,
 "cargos": {
-"Médico": 3,
+"Médico": 1,
 "Engenheiro": 4,
 "Analista": 38,
-"Procurador": 1,
-"Veterinário": 1
+"Veterinário": 2,
+"Procurador": 1
 },
 "de": "2027-01-05",
 "ate": "2027-02-04"
 },
 "https://www.concursosfcc.com.br/concursos/pmsor126/pmsor126_edital_de_abertura_de_inscricoes_final_publicar.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 52,
 "sup": 1,
@@ -338,7 +333,7 @@
 "ate": "2027-02-12"
 },
 "https://www.concursosfcc.com.br/concursos/trt23126/trt23_edital_de_abertura_versao_fcc_15.12.2026_atualizado.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 62,
 "sup": 1,
@@ -349,7 +344,7 @@
 "ate": "2027-02-12"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/183/42962b7e199287483589653c9a63a5eb.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 17,
 "sup": 1,
@@ -360,7 +355,7 @@
 "ate": "2026-12-29"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/186/a090ffdb395cdc2ead2475fc78e73d6e.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 49,
 "sup": 1,
@@ -375,12 +370,11 @@
 "ate": "2027-01-04"
 },
 "https://versatilsolucoesadm.com.br/arquivo.php?file=edital/1/52/023fb6e4735c5af98ea901be02563760.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 93,
 "sup": 1,
 "cargos": {
-"Médico": 6,
 "Analista": 2,
 "Assistente social": 2,
 "Enfermeiro": 2,
@@ -388,6 +382,7 @@
 "Farmacêutico": 3,
 "Fisioterapeuta": 3,
 "Auditor fiscal": 2,
+"Médico": 2,
 "Nutricionista": 2,
 "Dentista": 1,
 "Professor": 1,
@@ -397,7 +392,7 @@
 "ate": "2027-01-07"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 27,
 "sup": 1,
@@ -406,18 +401,16 @@
 "ate": "2027-01-11"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/590/anexos/a515f11e-fb13-4ce0-890b-8d3ddd340e96.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 25,
 "sup": 0,
-"cargos": {
-"Médico": 1
-},
+"cargos": {},
 "de": "2026-12-05",
 "ate": "2027-01-04"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 43,
 "sup": 1,
@@ -439,21 +432,20 @@
 "ate": ""
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 53,
 "sup": 1,
 "cargos": {
 "Procurador": 5,
 "Analista": 8,
-"Contador": 4,
-"Médico": 1
+"Contador": 4
 },
 "de": "2026-11-30",
 "ate": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 57,
 "sup": 1,
@@ -465,7 +457,7 @@
 "ate": "2027-02-04"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 63,
 "sup": 1,
@@ -478,8 +470,8 @@
 "Auditor fiscal": 3,
 "Fisioterapeuta": 3,
 "Fonoaudiólogo": 3,
-"Médico": 5,
-"Veterinário": 1,
+"Médico": 2,
+"Veterinário": 2,
 "Nutricionista": 3,
 "Professor": 33,
 "Psicólogo": 3
@@ -488,19 +480,18 @@
 "ate": ""
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pefm_2027_retificado_02-25.11.2026.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 119,
 "sup": 1,
 "cargos": {
-"Professor": 1,
-"Médico": 3
+"Professor": 1
 },
 "de": "2026-11-26",
 "ate": "2027-02-15"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-n-33-2026-edital-de-abertura-retificado.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 72,
 "sup": 1,
@@ -509,19 +500,18 @@
 "ate": "2026-11-26"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 58,
 "sup": 1,
 "cargos": {
-"Médico": 2,
 "Analista": 1
 },
 "de": "2026-11-17",
 "ate": "2026-12-21"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2588/7efddf66c07a1891eaf5e9880c0f37fa.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 39,
 "sup": 1,
@@ -540,7 +530,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/7a48e1f7464894ad385b797eb741f969.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 27,
 "sup": 1,
@@ -551,7 +541,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 25,
 "sup": 1,
@@ -566,7 +556,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2589/70c6624a2a7cd186f8f1641dcb27eb26.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 41,
 "sup": 1,
@@ -577,7 +567,7 @@
 "Auditor fiscal": 2,
 "Engenheiro": 1,
 "Fonoaudiólogo": 1,
-"Médico": 5,
+"Médico": 2,
 "Professor": 2,
 "Farmacêutico": 1
 },
@@ -585,7 +575,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 64,
 "sup": 1,
@@ -604,7 +594,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2590/baba06d6f3dba3e86083ce008fe512de.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 58,
 "sup": 1,
@@ -623,7 +613,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2584/06d65f454e576f8e0f0f92c39babda9f.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 37,
 "sup": 1,
@@ -636,7 +626,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2581/f0f1117e2950067cf2cd39545b048208.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 47,
 "sup": 1,
@@ -652,20 +642,20 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2578/c91846196426e192f6edd22a4eadcf1f.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 26,
 "sup": 1,
 "cargos": {
 "Enfermeiro": 2,
 "Fonoaudiólogo": 1,
-"Médico": 5
+"Médico": 3
 },
 "de": "",
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2580/c607b8200801326bed14727b4b601764.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 50,
 "sup": 1,
@@ -679,7 +669,7 @@
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 49,
 "sup": 1,
@@ -687,7 +677,6 @@
 "Assistente social": 1,
 "Farmacêutico": 1,
 "Fisioterapeuta": 1,
-"Médico": 2,
 "Nutricionista": 1,
 "Professor": 15,
 "Psicólogo": 1
@@ -696,18 +685,16 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 43,
 "sup": 1,
-"cargos": {
-"Médico": 1
-},
+"cargos": {},
 "de": "",
 "ate": ""
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2573/5ec37a9543900219070573aadc40152c.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 45,
 "sup": 1,
@@ -718,7 +705,7 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 72,
 "sup": 1,
@@ -727,13 +714,12 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 77,
 "sup": 1,
 "cargos": {
 "Fonoaudiólogo": 1,
-"Médico": 1,
 "Psicólogo": 1,
 "Delegado de Polícia": 1
 },
@@ -741,25 +727,23 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 68,
 "sup": 1,
 "cargos": {
 "Fonoaudiólogo": 1,
-"Médico": 1,
 "Psicólogo": 1
 },
 "de": "",
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 103,
 "sup": 1,
 "cargos": {
-"Médico": 3,
 "Bibliotecário": 1,
 "Farmacêutico": 1
 },
@@ -767,7 +751,7 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 80,
 "sup": 1,
@@ -775,20 +759,18 @@
 "Perito": 30,
 "Veterinário": 2,
 "Fonoaudiólogo": 1,
-"Médico": 1,
 "Psicólogo": 1
 },
 "de": "",
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 74,
 "sup": 1,
 "cargos": {
 "Fisioterapeuta": 1,
-"Médico": 1,
 "Fonoaudiólogo": 1,
 "Defensor Público": 1
 },
@@ -796,12 +778,11 @@
 "ate": ""
 },
 "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 78,
 "sup": 1,
 "cargos": {
-"Médico": 2,
 "Fonoaudiólogo": 1,
 "Policial Penal": 1
 },
@@ -809,18 +790,16 @@
 "ate": ""
 },
 "https://arquivos-site.avalia.org.br/publicacoes/2de2e65e-63d9-4d91-af8c-24289aa7ae33.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 21,
 "sup": 1,
-"cargos": {
-"Médico": 4
-},
+"cargos": {},
 "de": "2026-11-18",
 "ate": "2027-01-25"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 32,
 "sup": 1,
@@ -829,7 +808,7 @@
 "ate": "2026-12-28"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 13,
 "sup": 1,
@@ -838,7 +817,7 @@
 "ate": ""
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/27/b611b62a5a1dfd71e1f5e99e0e295b85.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 43,
 "sup": 1,
@@ -847,40 +826,39 @@
 "Enfermeiro": 3,
 "Farmacêutico": 1,
 "Fisioterapeuta": 1,
-"Médico": 2,
+"Médico": 1,
 "Procurador": 2,
 "Fonoaudiólogo": 1,
+"Veterinário": 1,
 "Psicólogo": 1
 },
 "de": "2026-12-24",
 "ate": "2027-01-14"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 78,
 "sup": 1,
 "cargos": {
-"Professor": 5,
-"Médico": 1
+"Professor": 5
 },
 "de": "2026-12-23",
 "ate": "2027-01-23"
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/26/39b50c36736477a9830dc9d4c002d7f9.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 46,
 "sup": 1,
 "cargos": {
-"Professor": 3,
-"Médico": 1
+"Professor": 3
 },
 "de": "2026-12-10",
 "ate": "2027-01-10"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 14,
 "sup": 1,
@@ -889,7 +867,7 @@
 "ate": ""
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 15,
 "sup": 1,
@@ -898,7 +876,7 @@
 "ate": ""
 },
 "https://anexos-r2.selecao.net.br/uploads/781/concursos/57/anexos/9bc03fb7-a364-4a8a-9b13-40edf27f8747.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 65,
 "sup": 1,
@@ -907,7 +885,6 @@
 "Assistente social": 2,
 "Professor": 16,
 "Psicólogo": 2,
-"Médico": 3,
 "Enfermeiro": 1,
 "Farmacêutico": 1,
 "Fisioterapeuta": 2,
@@ -919,7 +896,7 @@
 "ate": "2027-01-08"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 19,
 "sup": 1,
@@ -931,20 +908,19 @@
 "ate": "2026-12-28"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/135/d7e79fc519edd89460221302fb843444.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 21,
 "sup": 1,
 "cargos": {
 "Professor": 3,
-"Psicólogo": 1,
-"Médico": 1
+"Psicólogo": 1
 },
 "de": "2026-12-05",
 "ate": "2026-12-28"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/137/a773a3d71ded3054702b3d1d956b9cfa.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 24,
 "sup": 1,
@@ -957,7 +933,7 @@
 "ate": "2027-01-17"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 23,
 "sup": 1,
@@ -968,7 +944,7 @@
 "ate": "2027-01-04"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 31,
 "sup": 1,
@@ -979,7 +955,7 @@
 "ate": "2027-01-05"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-PENDENCIAS.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 89,
 "sup": 1,
@@ -988,7 +964,7 @@
 "ate": ""
 },
 "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-REPUBLICADO.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 76,
 "sup": 1,
@@ -999,7 +975,7 @@
 "ate": ""
 },
 "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DO-PROCESSO-SELETIVO-02.2026-CARAUBAS.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 39,
 "sup": 0,
@@ -1010,7 +986,7 @@
 "ate": "2027-01-03"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/11/EDITAL-DE-CONCURSO-PUBLICO-ALTO-DO-RODRIGUES-RIO-GRANDE-DO-NORTE.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 68,
 "sup": 0,
@@ -1019,7 +995,7 @@
 "ate": "2026-12-13"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/11/EDITAL-DE-CONCURSO-PUBLICO-NATUBA-PARAIBA-1.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 126,
 "sup": 1,
@@ -1030,24 +1006,22 @@
 "ate": ""
 },
 "https://funvapi.com.br/wp-content/uploads/2026/10/EDITAL-02-GCM-AGUA-BRANCA-PB-REPUBLICADO.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 82,
 "sup": 1,
 "cargos": {
-"Médico": 3,
 "Psicólogo": 1
 },
 "de": "2026-10-15",
 "ate": "2026-11-15"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/10/EDITAL-DE-CONCURSO-PUBLICO-AGUA-BRANCA-PARAIBA-REPUBLICADO.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 75,
 "sup": 1,
 "cargos": {
-"Médico": 2,
 "Farmacêutico": 1,
 "Fisioterapeuta": 1,
 "Nutricionista": 1,
@@ -1059,7 +1033,7 @@
 "ate": ""
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_PS_02-2026_ACE_ACS_versao_final.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 17,
 "sup": 1,
@@ -1068,7 +1042,7 @@
 "ate": "2027-01-03"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 22,
 "sup": 1,
@@ -1080,7 +1054,7 @@
 "ate": "2027-01-03"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2025/10/EDITAL_NORMATIVO_CMSFS_VERSAO_FINAL_13-10-25_ret.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 37,
 "sup": 1,
@@ -1092,7 +1066,7 @@
 "ate": "2025-11-14"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2024/01/EDITAL_NORMATIVO_CP_01-2024_UNIFUNEC_DIVERSOS_CARGOS_VERSAO_FINAL.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 27,
 "sup": 1,
@@ -1104,19 +1078,18 @@
 "ate": "2024-02-15"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2025/10/EditalFunec012025.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 33,
 "sup": 1,
 "cargos": {
-"Professor": 35,
-"Médico": 6
+"Professor": 35
 },
 "de": "2025-10-15",
 "ate": "2025-11-06"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2024/01/EDITAL_NORMATIVO_CP_02-2024_UNIFUNEC_MOTORISTA_VERSAO_FINAL.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 16,
 "sup": 0,
@@ -1125,7 +1098,7 @@
 "ate": "2024-02-15"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2023/11/Edital_Normativo_Cedral_CP_01-2023_Versao_Final_16-11.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 33,
 "sup": 1,
@@ -1136,7 +1109,7 @@
 "ate": "2023-12-17"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2024/06/EDITAL_NORMATIVO_ACS-ACE_VERSAO_FINAL-1.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 20,
 "sup": 0,
@@ -1145,18 +1118,16 @@
 "ate": "2024-07-26"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 24,
 "sup": 1,
-"cargos": {
-"Médico": 3
-},
+"cargos": {},
 "de": "2026-12-16",
 "ate": "2026-12-27"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2024/04/EDITAL_NORMATIVO_VERSAO_FINAL_15-04-24.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 24,
 "sup": 0,
@@ -1165,42 +1136,38 @@
 "ate": "2024-05-15"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/350/ddac469cbfe05dc1a284e7fd2b70d839.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 22,
 "sup": 0,
-"cargos": {
-"Médico": 3
-},
+"cargos": {},
 "de": "2026-12-16",
 "ate": "2026-12-27"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/353/81ac32814d8e05ff0e3005d4f2d2b525.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 38,
 "sup": 1,
 "cargos": {
-"Professor": 14,
-"Médico": 2
+"Professor": 14
 },
 "de": "2026-12-24",
 "ate": "2027-01-04"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/352/f021b6de6f03fedb12cb4a03a36a2d2a.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 48,
 "sup": 1,
 "cargos": {
-"Professor": 3,
-"Médico": 3
+"Professor": 3
 },
 "de": "2026-12-21",
 "ate": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/359/b45d44273727247357b2c2e9d4706d36.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 30,
 "sup": 1,
@@ -1209,7 +1176,7 @@
 "ate": "2026-12-21"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/362/bfc2a11e3dae884f65acfc795436f660.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 53,
 "sup": 1,
@@ -1222,7 +1189,7 @@
 "ate": "2027-01-12"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/360/2515326e6fc11f6a1d93cf299686f6b5.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 49,
 "sup": 1,
@@ -1235,7 +1202,7 @@
 "ate": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/353/4fa8300f3f2cf53b45f02942063d9af7.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 8,
 "sup": 0,
@@ -1244,7 +1211,7 @@
 "ate": ""
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/358/eba09cb39794f8a2a0f0dd2f53533bac.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 113,
 "sup": 1,
@@ -1257,7 +1224,7 @@
 "Farmacêutico": 1,
 "Fisioterapeuta": 1,
 "Fonoaudiólogo": 1,
-"Médico": 3,
+"Médico": 1,
 "Psicólogo": 5,
 "Professor": 18
 },
@@ -1265,7 +1232,7 @@
 "ate": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 70,
 "sup": 1,
@@ -1279,29 +1246,25 @@
 "ate": "2026-12-28"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/356/145d5fd73896d829bb7998d4a424a868.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 35,
 "sup": 1,
-"cargos": {
-"Médico": 2
-},
+"cargos": {},
 "de": "2026-12-14",
 "ate": "2027-01-14"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/330/55043d46ee3f242f630ab6eae1ccb453.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 31,
 "sup": 0,
-"cargos": {
-"Médico": 1
-},
+"cargos": {},
 "de": "2026-11-30",
 "ate": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/336/135b19add57254e807804f4b01cff44e.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 34,
 "sup": 0,
@@ -1310,7 +1273,7 @@
 "ate": ""
 },
 "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/120/50d876d0804ea1ca096b1f4506798e07.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 20,
 "sup": 1,
@@ -1385,7 +1348,7 @@
 "ate": ""
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/355/83b2fc66b1bc241684b9fb63b60efe59.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 91,
 "sup": 1,
@@ -1398,7 +1361,7 @@
 "Farmacêutico": 1,
 "Fisioterapeuta": 1,
 "Fonoaudiólogo": 1,
-"Médico": 2,
+"Médico": 1,
 "Nutricionista": 1,
 "Professor": 7,
 "Administrador": 1
@@ -1416,7 +1379,7 @@
 "ate": ""
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/352/de56f3be1d9b2a1bd8170cddd26dce76.pdf": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 63,
 "sup": 1,
@@ -2873,13 +2836,11 @@
 "ate": ""
 },
 "https://imais2023.blob.core.windows.net/concursospv/88/c/PM_Itapira_CP_04-26_versão_final_15-12__para_divulgação.pdf?sv=2025-11-05&st=2026-12-16T11%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=yPjvPlzy2lc7qoe6o34WS3bW7MIo8YNKWT%2F1Mmtn4Os%3D": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 36,
 "sup": 0,
-"cargos": {
-"Médico": 1
-},
+"cargos": {},
 "de": "",
 "ate": ""
 },
@@ -2906,12 +2867,11 @@
 "ate": ""
 },
 "https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 43,
 "sup": 1,
 "cargos": {
-"Médico": 2,
 "Professor": 4,
 "Pedagogo": 1
 },
@@ -2919,7 +2879,7 @@
 "ate": "2027-01-07"
 },
 "https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D": {
-"v": 4,
+"v": 5,
 "em": "2026-12-27",
 "pag": 77,
 "sup": 1,
@@ -2928,19 +2888,37 @@
 "Biólogo": 4,
 "Enfermeiro": 5,
 "Engenheiro": 4,
-"Médico": 5,
 "Nutricionista": 3,
 "Professor": 3
 },
 "de": "",
 "ate": ""
 },
-"_qd": {
-"https://data.queridodiario.ok.org.br/3543907/2026-12-23/2111b8ae9c56e03f220a7d75859dd4d02006a4ac.pdf": {
+"https://anexos-r2.selecao.net.br/uploads/828/concursos/136/anexos/203db2b5-3f52-487f-ba0f-0e618e163989.pdf": {
+"v": 5,
+"em": "2026-12-27",
+"pag": 36,
+"sup": 1,
+"cargos": {
+"Professor": 2
+},
+"de": "",
+"ate": ""
+},
+"_qd5": {
+"https://data.queridodiario.ok.org.br/3509502/2026-12-24/3f747dbbf127416201362dc246abd302a3fb833e.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/2700000/2026-12-22/0e615591a8b38894476bf25570ab060452b6ef37.pdf": {
+"https://data.queridodiario.ok.org.br/3507506/2026-12-23/0ecec93cba52a0079451c5d741a385de1f6284b6.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2704302/2026-12-23/33c3e1a9a621fdc33773cd78c6ad2aa44f95f04a.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3118601/2026-12-22/7008563f0bbf7e153300e1d80eb05c9ace05a601.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -2952,27 +2930,31 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3541307/2026-12-18/fee57a9c3e6a230712d4cf43da6083cec8d60600.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2700000/2026-12-18/a41a1dad6d7b0ac051acad5e4df67f7e851e606b.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3557006/2026-12-18/b7f2859b165473c4f7f613970ef42255735e2d76.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/3556602/2026-12-18/820f210e2c8a12962603867eff0b142619576971.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/5002704/2026-12-18/288c4c35f1bcd76412e34a953992576fd01a5ebe.pdf": {
+"https://data.queridodiario.ok.org.br/2611101/2026-12-18/449ffa53d7476f8e0155c1fb420a9e706527ba56.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3511706/2026-12-18/bf58b8012ff7785805e13b3b79b7be4aa4b0866f.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4205407/2026-12-17/ed884b2ecaa02dfc1adb4f127bb50bce831548bb.pdf": {
+"https://data.queridodiario.ok.org.br/5005400/2026-12-18/f6712cc49bf8b2240615162643f43965090673d2.pdf": {
 "em": "2026-12-27",
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3502507/2026-12-16/825a908d9c895a131503314369b93b9162dfa4cd.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-12-16/36fd5fdb6513f4c6c86c9ebf70d24be400612698.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -2996,7 +2978,19 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3509502/2026-12-14/66a6dd5166b7de5f2594cda4f19add709431e5cf.pdf": {
+"https://data.queridodiario.ok.org.br/4104659/2026-12-15/d5a031f6fd51d38f887db9305f65cab9a12e5abf.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3507605/2026-12-15/a82db729c4db89ed13ec330b9576cf70e1ff1073.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2611101/2026-12-14/83ae0f047659dabfc26281d8432e94d520a8e701.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3545209/2026-12-14/ce193c9e27f0bbeb8379cca2ae2e21fa98828040.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3004,23 +2998,31 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3525904/2026-12-11/5938b68101829487afb6303af72aeda7f698f48b.pdf": {
+"https://data.queridodiario.ok.org.br/4317202/2026-12-11/e5a10ef74d301f42381b82a8ec39fc8e72679cfc.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3304557/2026-12-11/3e46aa95685165c32c6598d9bac26f7b45181d2c.pdf": {
+"https://data.queridodiario.ok.org.br/2700000/2026-12-11/04d2e5fab38ac2a6493f59243dd5e12ee5c1716e.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3118601/2026-12-09/92033d9abb0fc8e7003f87ad9b39e342fc56582b.pdf": {
+"https://data.queridodiario.ok.org.br/3507506/2026-12-11/33072af42dcd60e19f25f393efa7981ea8881c1c.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3525904/2026-12-08/80c1a91b9d451cb04e81736de42c3553737ac686.pdf": {
+"https://data.queridodiario.ok.org.br/3520004/2026-12-10/b5373aec358b5ee6afb940b03c4296da4ba92b0c.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/2906006/2026-12-08/cc3bde23ca6eaa566bb0912d8bf57b98b26373b6.pdf": {
+"https://data.queridodiario.ok.org.br/4322707/2026-12-09/ff5def7ac1707add18ffcbe7fa22b7bca8426e5b.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3551702/2026-12-09/b9136d2fd934174cbff7a6d3645f532cc70e9046.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3525904/2026-12-09/21a04d7813de89f892397ceae9b33ce5c93b1e30.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3032,7 +3034,7 @@
 "uf": "SP",
 "de": "2026-12-10",
 "ate": "2027-01-14",
-"banca": "VUNESP",
+"banca": "Vunesp",
 "cargos": "Professor",
 "trecho": "EDITAL DE ABERTURA DE INSCRIÇÕES O PREFEITO DO MUNICÍPIO DE RIO CLARO/SP, no uso de suas atribuições legais, mediante as condições estipuladas neste Edital, em ",
 "url": "https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf",
@@ -3040,11 +3042,39 @@
 }
 ]
 },
-"https://data.queridodiario.ok.org.br/3511706/2026-12-04/ffe2da2ed122a5500dd2f5879731a9a857c67392.pdf": {
+"https://data.queridodiario.ok.org.br/3556602/2026-12-07/25b10917cd48fb4f31fa08af76f20cb5fa343151.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/4119152/2026-12-04/6c330b31c36f40b610c983e646550b0f29cea2e5.pdf": {
+"https://data.queridodiario.ok.org.br/3548708/2026-12-04/55a70f45c17eed38d3b09093e3bef57bb7d6eeb5.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3555703/2026-12-04/82623dc9528bd4d81970269961646130269aace0.pdf": {
+"em": "2026-12-27",
+"a": [
+{
+"org": "Prefeitura de União Paulista",
+"uf": "SP",
+"de": "2026-12-05",
+"ate": "2026-12-28",
+"banca": "Ver no edital",
+"cargos": "Professor, psicólogo",
+"trecho": "EDITAL DE ABERTURA DE INSCRIÇÕES DO CONCURSO PÚBLICO Nº 01/2026 A PREFEITURA MUNICIPAL DE UNIÃO PAULISTA, Estado de São Paulo, na forma prevista no art. 37, inc",
+"url": "https://data.queridodiario.ok.org.br/3555703/2026-12-04/82623dc9528bd4d81970269961646130269aace0.pdf",
+"data": "2026-12-04"
+}
+]
+},
+"https://data.queridodiario.ok.org.br/3536505/2026-12-04/7d4c73ebf35370f0ac5c018f554fa946a4d879bc.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3522505/2026-12-04/1a315dbc4433b6b06b5a05e990cfe11ec9592634.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3511706/2026-12-04/ffe2da2ed122a5500dd2f5879731a9a857c67392.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3056,11 +3086,19 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/5002704/2026-12-02/c273578a0b48b767d1be28516cd554e23c7231f7.pdf": {
+"https://data.queridodiario.ok.org.br/3556602/2026-12-03/42a4c442f944e93b25c65541a4d766c28ca2485d.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/4126702/2026-12-02/3291590b9f703e4d5703e1559414635456449603.pdf": {
+"https://data.queridodiario.ok.org.br/3551702/2026-12-02/94346ebc5e42b6fa14ece6564e944bc43136cb86.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2801306/2026-12-02/8a31294f57af10cdca3aa0897b062a08516e6d03.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/5002704/2026-12-02/c273578a0b48b767d1be28516cd554e23c7231f7.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3080,11 +3118,19 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/1400100/2026-12-01/aa51a19912866af43aed4c9d142978c5f0e86e6f.pdf": {
+"https://data.queridodiario.ok.org.br/3534708/2026-12-01/df306493301a321b4e8782d1121ee9a78ccb9702.pdf": {
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3534708/2026-11-30/bf70b1a93149be5c7f0e1ac26ea036bb85d26c26.pdf": {
+"https://data.queridodiario.ok.org.br/3534401/2026-12-01/78044fc1e67305276bc99a8c227ad1c5a85a78bc.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2700000/2026-11-30/c113f2ec2a19bf3fac9ef5e3156241a7cec574d0.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/4320701/2026-11-30/305b2ae15d0e0fcc990d23f4c08d983312f155f7.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3124,19 +3170,19 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/4106902/2026-11-30/e28c376643c4294b70694a7c7599abb748c183f7.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3304151/2026-11-28/f992e7d3290fc6b24a23e1c6c842d55146c18561.pdf": {
-"em": "2026-12-27",
-"a": []
-},
 "https://data.queridodiario.ok.org.br/3519907/2026-11-27/0cb9e525b1330089f3d1faa6671ad5029ba61eef.pdf": {
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/4104303/2026-11-27/94e6ead18926fe1b22c247f64f18263a4bb521f2.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/2611101/2026-11-27/0b59678aebb1fbd0505b0c8e3eed264bf9ac6e11.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/4119152/2026-11-27/510c9cba87f730156bf83ab5ae738ea38c300fcc.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3148,267 +3194,11 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/3557006/2026-11-27/94f5a892ae2eed54c97a4b9aadca9b1f8374c093.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3501202/2026-11-25/2dc3ca814325aec6861ac12e49a0f7e2553bc1ca.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3301306/2026-11-25/ae117e8c69a320a0ee5bd737d51272fa3a31215e.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/5107602/2026-11-24/1626004a69bd77f25bc733f2d417892c32b00137.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3553500/2026-11-24/acc2cd12733d21e66f4e5e114cce507ba5e772da.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2807105/2026-11-24/cf6eb90670746cb007afe326aa97ec8f4d0d4a05.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/5005400/2026-11-23/f5c10077cd97cdf0b32390868db00c5a8c11a8f8.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3553658/2026-11-23/f66cda1da5334094c83b2a3ff2c2ee33a75f25c7.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-11-23/19cf63101777713044aa3df23b4112c3e6d9cc9d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3519907/2026-11-23/333fda3829002da7391ab1aa817dd4c3c8629ae2.pdf": {
-"em": "2026-12-27",
-"a": [
-{
-"org": "Prefeitura de Iepê",
-"uf": "SP",
-"de": "2026-11-23",
-"ate": "2026-12-20",
-"banca": "Ver no edital",
-"cargos": "Procurador, professor, médico, dentista e outros",
-"trecho": "EDITAL DE CONCURSO PÚBLICO 1 ................................................................................................... 1 EDITAL DE ABERTURA CONCURSO P",
-"url": "https://data.queridodiario.ok.org.br/3519907/2026-11-23/333fda3829002da7391ab1aa817dd4c3c8629ae2.pdf",
-"data": "2026-11-23"
-}
-]
-},
-"https://data.queridodiario.ok.org.br/5005400/2026-11-18/07856e4b67ffa3992477fd64b71a5cb5fb59db50.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4205407/2026-11-18/1288207503ac85de270c3c46d15d8bfa6a3736b4.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3500204/2026-11-18/8f69ba934c481474c9f960e9943cd3152db8185e.pdf": {
-"em": "2026-12-27",
-"a": [
-{
-"org": "Prefeitura de Adolfo",
-"uf": "SP",
-"de": "2026-11-30",
-"ate": "2026-12-21",
-"banca": "Ver no edital",
-"cargos": "Contador",
-"trecho": "EDITAL DE ABERTURA DAS INSCRIÇÕES A PREFEITURA MUNICIPAL DE ADOLFO, Estado de São Paulo, por intermédio do Prefeito Municipal, no uso das atribuições que lhe sã",
-"url": "https://data.queridodiario.ok.org.br/3500204/2026-11-18/8f69ba934c481474c9f960e9943cd3152db8185e.pdf",
-"data": "2026-11-18"
-}
-]
-},
-"https://data.queridodiario.ok.org.br/3118601/2026-11-17/5b1a3db75e3e6261c40b89dfaf01b8a6da0e87fb.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3136652/2026-11-16/f2ce1895177298426a7c58eb813987c1116d2279.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3531803/2026-11-16/5078d96e1b9311229c17fe2d1e30e2d921a36329.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3530706/2026-11-14/346097ee09f5435fd3ffd58e475f91ac1ecab7b5.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4106902/2026-11-13/3e71cccf25435ae304c015bcfc40b0021684e97f.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-11-13/8548e32c2dcc0212b7ec6485a5becc0821398322.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3528007/2026-11-12/df53ff4d50c34b2c417ca96a0e2bfbada86627fc.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4205407/2026-11-12/1c39735986f7fe4154892b1a11de620e6071c316.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3530201/2026-11-12/f103f68130db4b6a6579a039e3a2963ec13409d0.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-12-24/3f747dbbf127416201362dc246abd302a3fb833e.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3507506/2026-12-23/0ecec93cba52a0079451c5d741a385de1f6284b6.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2704302/2026-12-23/33c3e1a9a621fdc33773cd78c6ad2aa44f95f04a.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3118601/2026-12-22/7008563f0bbf7e153300e1d80eb05c9ace05a601.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3541307/2026-12-18/fee57a9c3e6a230712d4cf43da6083cec8d60600.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2700000/2026-12-18/a41a1dad6d7b0ac051acad5e4df67f7e851e606b.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3557006/2026-12-18/b7f2859b165473c4f7f613970ef42255735e2d76.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2611101/2026-12-18/449ffa53d7476f8e0155c1fb420a9e706527ba56.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/5005400/2026-12-18/f6712cc49bf8b2240615162643f43965090673d2.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4104659/2026-12-15/d5a031f6fd51d38f887db9305f65cab9a12e5abf.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3507605/2026-12-15/a82db729c4db89ed13ec330b9576cf70e1ff1073.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2611101/2026-12-14/83ae0f047659dabfc26281d8432e94d520a8e701.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3545209/2026-12-14/ce193c9e27f0bbeb8379cca2ae2e21fa98828040.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4317202/2026-12-11/e5a10ef74d301f42381b82a8ec39fc8e72679cfc.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2700000/2026-12-11/04d2e5fab38ac2a6493f59243dd5e12ee5c1716e.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3507506/2026-12-11/33072af42dcd60e19f25f393efa7981ea8881c1c.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3520004/2026-12-10/b5373aec358b5ee6afb940b03c4296da4ba92b0c.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4322707/2026-12-09/ff5def7ac1707add18ffcbe7fa22b7bca8426e5b.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3551702/2026-12-09/b9136d2fd934174cbff7a6d3645f532cc70e9046.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3525904/2026-12-09/21a04d7813de89f892397ceae9b33ce5c93b1e30.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3556602/2026-12-07/25b10917cd48fb4f31fa08af76f20cb5fa343151.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3548708/2026-12-04/55a70f45c17eed38d3b09093e3bef57bb7d6eeb5.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3555703/2026-12-04/82623dc9528bd4d81970269961646130269aace0.pdf": {
-"em": "2026-12-27",
-"a": [
-{
-"org": "Prefeitura de União Paulista",
-"uf": "SP",
-"de": "2026-12-05",
-"ate": "2026-12-28",
-"banca": "Ver no edital",
-"cargos": "Professor, médico, psicólogo",
-"trecho": "EDITAL DE ABERTURA DE INSCRIÇÕES DO CONCURSO PÚBLICO Nº 01/2026 A PREFEITURA MUNICIPAL DE UNIÃO PAULISTA, Estado de São Paulo, na forma prevista no art. 37, inc",
-"url": "https://data.queridodiario.ok.org.br/3555703/2026-12-04/82623dc9528bd4d81970269961646130269aace0.pdf",
-"data": "2026-12-04"
-}
-]
-},
-"https://data.queridodiario.ok.org.br/3536505/2026-12-04/7d4c73ebf35370f0ac5c018f554fa946a4d879bc.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3522505/2026-12-04/1a315dbc4433b6b06b5a05e990cfe11ec9592634.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3556602/2026-12-03/42a4c442f944e93b25c65541a4d766c28ca2485d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3551702/2026-12-02/94346ebc5e42b6fa14ece6564e944bc43136cb86.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2801306/2026-12-02/8a31294f57af10cdca3aa0897b062a08516e6d03.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534708/2026-12-01/df306493301a321b4e8782d1121ee9a78ccb9702.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-12-01/78044fc1e67305276bc99a8c227ad1c5a85a78bc.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/2700000/2026-11-30/c113f2ec2a19bf3fac9ef5e3156241a7cec574d0.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4320701/2026-11-30/305b2ae15d0e0fcc990d23f4c08d983312f155f7.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4104303/2026-11-27/94e6ead18926fe1b22c247f64f18263a4bb521f2.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4119152/2026-11-27/510c9cba87f730156bf83ab5ae738ea38c300fcc.pdf": {
-"em": "2026-12-27",
-"a": []
-},
 "https://data.queridodiario.ok.org.br/3534708/2026-11-27/36bab628e20204f8d5f622d6472c9540e342e62f.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3557006/2026-11-27/94f5a892ae2eed54c97a4b9aadca9b1f8374c093.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3432,6 +3222,10 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3553500/2026-11-24/acc2cd12733d21e66f4e5e114cce507ba5e772da.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/3118601/2026-11-24/b1b1ce384b715c628761d5e088c1777ef9163e72.pdf": {
 "em": "2026-12-27",
 "a": []
@@ -3439,6 +3233,26 @@
 "https://data.queridodiario.ok.org.br/2611101/2026-11-23/117507c0c66c27e35fd17daed90a53578261de7f.pdf": {
 "em": "2026-12-27",
 "a": []
+},
+"https://data.queridodiario.ok.org.br/3534401/2026-11-23/19cf63101777713044aa3df23b4112c3e6d9cc9d.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3519907/2026-11-23/333fda3829002da7391ab1aa817dd4c3c8629ae2.pdf": {
+"em": "2026-12-27",
+"a": [
+{
+"org": "Prefeitura de Iepê",
+"uf": "SP",
+"de": "2026-11-23",
+"ate": "2026-12-20",
+"banca": "Ver no edital",
+"cargos": "Procurador, professor, médico, dentista e outros",
+"trecho": "EDITAL DE CONCURSO PÚBLICO 1 ................................................................................................... 1 EDITAL DE ABERTURA CONCURSO P",
+"url": "https://data.queridodiario.ok.org.br/3519907/2026-11-23/333fda3829002da7391ab1aa817dd4c3c8629ae2.pdf",
+"data": "2026-11-23"
+}
+]
 },
 "https://data.queridodiario.ok.org.br/3509502/2026-11-23/ca2ae7bc0d92716bb18dc06d435d89164722af21.pdf": {
 "em": "2026-12-27",
@@ -3468,9 +3282,29 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/5005400/2026-11-18/07856e4b67ffa3992477fd64b71a5cb5fb59db50.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/3534401/2026-11-18/fdcad660da7925f55a604d5839e83fe3452a078d.pdf": {
 "em": "2026-12-27",
 "a": []
+},
+"https://data.queridodiario.ok.org.br/3500204/2026-11-18/8f69ba934c481474c9f960e9943cd3152db8185e.pdf": {
+"em": "2026-12-27",
+"a": [
+{
+"org": "Prefeitura de Adolfo",
+"uf": "SP",
+"de": "2026-11-30",
+"ate": "2026-12-21",
+"banca": "Ver no edital",
+"cargos": "Contador",
+"trecho": "EDITAL DE ABERTURA DAS INSCRIÇÕES A PREFEITURA MUNICIPAL DE ADOLFO, Estado de São Paulo, por intermédio do Prefeito Municipal, no uso das atribuições que lhe sã",
+"url": "https://data.queridodiario.ok.org.br/3500204/2026-11-18/8f69ba934c481474c9f960e9943cd3152db8185e.pdf",
+"data": "2026-11-18"
+}
+]
 },
 "https://data.queridodiario.ok.org.br/3536505/2026-11-18/644f81399ee81fc86addbdb6656a0a248b759f02.pdf": {
 "em": "2026-12-27",
@@ -3480,7 +3314,15 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3118601/2026-11-17/5b1a3db75e3e6261c40b89dfaf01b8a6da0e87fb.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/4104659/2026-11-16/03724c3d11ca093a533906042c918350a93d7444.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3136652/2026-11-16/f2ce1895177298426a7c58eb813987c1116d2279.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3500,7 +3342,27 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3531803/2026-11-16/5078d96e1b9311229c17fe2d1e30e2d921a36329.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3530706/2026-11-14/346097ee09f5435fd3ffd58e475f91ac1ecab7b5.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3509502/2026-11-13/8548e32c2dcc0212b7ec6485a5becc0821398322.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/2915601/2026-11-12/3ea706691d7299296018f17e8f5cbbabcd3b2f21.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/4205407/2026-11-12/1c39735986f7fe4154892b1a11de620e6071c316.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3530201/2026-11-12/f103f68130db4b6a6579a039e3a2963ec13409d0.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3517,6 +3379,10 @@
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3534708/2026-12-08/e7c55871f0761cbd568eedaf5c85b012f8104cd7.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3534708/2026-11-30/bf70b1a93149be5c7f0e1ac26ea036bb85d26c26.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3540,6 +3406,10 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3543907/2026-12-23/2111b8ae9c56e03f220a7d75859dd4d02006a4ac.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/3557105/2026-12-22/d16a5a24d5669152108ce887be0ef3a57da80e7e.pdf": {
 "em": "2026-12-27",
 "a": []
@@ -3549,6 +3419,10 @@
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3551702/2026-12-18/e165b8d78686b2c17e3e9b449f42abf97134aa48.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/5002704/2026-12-18/288c4c35f1bcd76412e34a953992576fd01a5ebe.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3604,6 +3478,10 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3509502/2026-12-16/36fd5fdb6513f4c6c86c9ebf70d24be400612698.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/4306403/2026-12-16/4126fa65f58fd9457f38a0bb341f23fcb6126ca4.pdf": {
 "em": "2026-12-27",
 "a": []
@@ -3641,6 +3519,10 @@
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3525904/2026-12-11/5938b68101829487afb6303af72aeda7f698f48b.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3696,7 +3578,15 @@
 "em": "2026-12-27",
 "a": []
 },
+"https://data.queridodiario.ok.org.br/3525904/2026-12-08/80c1a91b9d451cb04e81736de42c3553737ac686.pdf": {
+"em": "2026-12-27",
+"a": []
+},
 "https://data.queridodiario.ok.org.br/3554102/2026-12-08/b448be12885448e7a63415096e81ecd6309dd73e.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/2906006/2026-12-08/cc3bde23ca6eaa566bb0912d8bf57b98b26373b6.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3741,6 +3631,10 @@
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3516903/2026-12-04/9404d3205ac71900498e6f9d5c43aad393caa5e8.pdf": {
+"em": "2026-12-27",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/4119152/2026-12-04/6c330b31c36f40b610c983e646550b0f29cea2e5.pdf": {
 "em": "2026-12-27",
 "a": []
 },
@@ -3816,176 +3710,26 @@
 "em": "2026-12-27",
 "a": []
 },
-"https://data.queridodiario.ok.org.br/4104303/2026-11-27/0d50c85bc808dfa9c3e6a6f36a8a54e76c0f66cf.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3525904/2026-11-27/7ef03733963cf321145ed4b7eb7f45b25f6a0d26.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-11-27/ad1bf351f5c8dba9d444543cc4000194d2dbe051.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3530706/2026-11-26/4a433b845a1beaa5f04e25015c331f6cd18a71fb.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4109302/2026-11-26/3a8c547ff910fe98b41f36d1b975b52ed5559292.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3530201/2026-11-26/6ee3055d1a1d53d7649169466e1313eb91fb13f0.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-11-26/46735b804f0f884b09d3778f790fab2a83779f44.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3530201/2026-11-26/f56ebf9c760871c7a582ef95666875d52e306c15.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3511102/2026-11-25/896e1a8788c081273d0ed542e20be4946acf90ba.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-11-25/e786b1bea67a40919152e968916d717ba05bc7a1.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4109302/2026-11-25/421da30564f4a24c56e8c37bbbc63f357a614302.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-11-25/b955b53ca13bd743ee9b99f5b2224e090be84b87.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3536505/2026-11-24/58d3241064416adb5438b98274947d52437ae0e3.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3519907/2026-11-24/7af49e4cc3ef016230a039a53422c6b0582c6056.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3502101/2026-11-23/47dd9c2baa00d45ef56b3dfd433c375be7ade5ad.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3514809/2026-11-23/3926ae8011d9906fcb4e42be085458b014ea1b5d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4309209/2026-11-23/c916d7c63e541102c1e3002181f84503723ff94d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3303302/2026-11-19/80fa9f3215730739fa17bf981c4680544d340617.pdf": {
+"https://data.queridodiario.ok.org.br/2807105/2026-11-24/cf6eb90670746cb007afe326aa97ec8f4d0d4a05.pdf": {
 "em": "2026-12-27",
 "a": []
 },
 "https://data.queridodiario.ok.org.br/3536505/2026-11-19/7163cf76a25299365dd913314df83dd9531af98d.pdf": {
 "em": "2026-12-27",
 "a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-11-19/6152adf71fc0c74ca5cece8b6561e048b521b1d3.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4109302/2026-11-19/e76b83fdbf4d688016df16f3b81c4762259877d2.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3548500/2026-11-18/7f0237aea7de0d8025aaf91fdfd25c951085cb77.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3507605/2026-11-18/3dc6aa356af6a5964ee90735afe6d97e44b2c2d6.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3502101/2026-11-18/fa66587f60cdca894b8fc00ace2e50cf1f5c57a3.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3554102/2026-11-17/34e9ffa0c9fd5cfd97adcafdf8e012f8d1097f30.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-11-16/45e8c1c03c01510915e84bcf5eb01a942cfbb779.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4101507/2026-11-16/1bdf834e902b96e4b33d71d3b21569bdbf3421fe.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4113700/2026-11-16/89142ec9da466d1dbf61d4f8f4caae93de3037b0.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3502101/2026-11-16/09ae5f3fa24e68a858508d4d5fc69159f5324193.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4303004/2026-11-13/3bb39cc6d7700916609996166bae759f603a586e.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4113700/2026-11-13/3f8e0d687c4ae7c2a100b90ba6b6e21cdf22df3d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3548500/2026-11-13/78365a97421e9f986838d96f2630c4b17b4d632d.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3525904/2026-11-13/ffbaec99abe3b1b35a35e9a8b91f9ecc397252ea.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3522703/2026-11-13/2b964d75b7ca6e02c487bb282bcce9b4f687b422.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3509502/2026-11-12/30cbef18283eb83a356ed0a6522869ee7f7e9694.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3536505/2026-11-12/dd9657c2642235d78c9d218a6eaaecf3b278132a.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/4113700/2026-11-12/34d90e604eddcd4071ba59ea73ce204145644904.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3516903/2026-11-12/1afae473e038275c3d81a18a86a83241743d7ccb.pdf": {
-"em": "2026-12-27",
-"a": []
-},
-"https://data.queridodiario.ok.org.br/3534401/2026-11-12/2736794f1f2bc1e0035a6bbad4ee41d73da58b8c.pdf": {
-"em": "2026-12-27",
-"a": []
 }
 },
-"https://anexos-r2.selecao.net.br/uploads/828/concursos/136/anexos/203db2b5-3f52-487f-ba0f-0e618e163989.pdf": {
-"v": 4,
+"https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf": {
+"v": 5,
 "em": "2026-12-27",
-"pag": 36,
+"pag": 64,
 "sup": 1,
 "cargos": {
-"Professor": 2
+"Analista": 14,
+"Engenheiro": 2,
+"Advogado": 1
 },
-"de": "",
-"ate": ""
+"de": "2026-11-12",
+"ate": "2026-12-14"
 }
 }
