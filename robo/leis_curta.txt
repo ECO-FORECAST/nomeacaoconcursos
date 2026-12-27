@@ -1,7 +1,7 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '68 §7', '124 V', '124 IV', '157 VI', '159 II'] ; riscado sem substituto: 2
-=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 2
+=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['124 V', '124 IV'] ; riscado sem substituto: 1
+=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 1
 === OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 com 17100 letras'] ; riscado sem substituto: 1
 === OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 0
 === OK Lei 8.033/1975 (GO): 140 partes, vai até 139, faltam [], [] ['40 §2'] ; riscado sem substituto: 3
