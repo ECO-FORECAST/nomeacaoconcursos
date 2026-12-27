@@ -1,8 +1,15 @@
-2026-12-27: 0 aprovadas, 1 reprovadas, 0 não abriram
+2026-12-27: 2 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Lei 12.382/2011 Salário mínimo e representação fiscal nos crimes tributários [0 art.] https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm
-    não achei o art. 1º
 sonda
+=== REPROVADA Constituição de Goiás: 205 partes, vai até 181, faltam [], ['sem assinatura no fim', 'artigo dentro do art. 20: Art. 20. A iniciativa das leis complementares e or', 'artigo dentro do art. 60: Art. 60. A ação direta de inconstitucionalidade de', 'artigo dentro do art. 71: Art. 71. Os Vereadores são invioláveis, no exercíc', 'artigo dentro do art. 80: Art. 80. O Tribunal de Contas dos Municípios, inte', 'artigo dentro do art. 83: Art. 83. Lei complementar estabelecerá os critério'] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '51 III', '68 §7', '72 §3', '124 IV', '97 com 20455 letras'] ; riscado sem substituto: 19
+=== REPROVADA ADCT de Goiás: 0 partes, vai até 0, faltam [], ['não achei o art. 1º'] [] ; riscado sem substituto: 19
+=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 LII', '202 com 17037 letras'] ; riscado sem substituto: 1
+=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 1
+=== REPROVADA Lei 8.033/1975 (GO): 0 partes, vai até 0, faltam [], ['não achei o art. 1º'] [] ; riscado sem substituto: 0
+=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XV', '96 XX', '96 XXII', '96 XXV', '96 XXIX', '99 XV', '99 XVII', '99 XX'] ; tirei 10 trechos de redação antiga
+=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
+=== OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['6 II', '117 III', '157 XIV', '165 III'] ; tirei 58 trechos de redação antiga
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -22,4 +29,5 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-
+OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] +anexo(136)
+OK  Lei 12.382/2011 Salário mínimo e representação fiscal nos crimes tributários [8 art., até o 8]

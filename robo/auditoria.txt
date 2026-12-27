@@ -1,5 +1,5 @@
-535 leis no site, 0 sem texto []
-Constituição 2; Códigos 14; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 12; Leis do Tocantins 3; Leis especiais: penal e processo penal 66; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 74; Leis especiais: civil, empresarial e processo 95; Leis especiais: trabalho e previdência 40; Polícias e segurança pública 25; Leis especiais: tributário 31; Criança, grupos protegidos e direitos humanos 37; Leis especiais: ambiental, agrário, saúde e educação 51; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 28
+536 leis no site, 0 sem texto []
+Constituição 2; Códigos 14; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 12; Leis do Tocantins 3; Leis especiais: penal e processo penal 66; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 74; Leis especiais: civil, empresarial e processo 95; Leis especiais: trabalho e previdência 40; Polícias e segurança pública 25; Leis especiais: tributário 32; Criança, grupos protegidos e direitos humanos 37; Leis especiais: ambiental, agrário, saúde e educação 51; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 28
 
 com | Código Comercial | Código Comercial | 457 art. | começa no 457, faltam [] | não consta/riscado ['543', '702'] | aviso: A Parte Primeira (arts. 1º a 456) foi revogada pelo Código Civil de 2002. Nos arts. 797 a 913, sobre quebras, o Planalto remete ao Decreto-lei 7.661/1945.
 comtu | Código Comercial, Título Único | Código Comercial: Título Único | 30 art. | aviso: Parte processual, de 1850. O Planalto remete ao Decreto-lei 1.608/1939 e à Lei 5.869/1973.
@@ -28,7 +28,6 @@ l11977 | Lei 11.977 | Minha Casa, Minha Vida | 106 art. | termina aberto ['12']
 d57663 | Decreto 57.663 | Lei Uniforme de Genebra | 78 art. | aviso: Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.
 l12815 | Lei 12.815 | Portos | 81 art. | não consta/riscado ['72']
 l4878 | Lei 4.878 | Policiais Federais e Civis do DF | 74 art. | não consta/riscado ['55']
-l13712 | Lei 13.712 | Indenização ao Policial Rodoviário Federal | 6 art. | aviso: Os anexos desta norma ainda não estão aqui.
 l4729 | Lei 4.729 | Sonegação Fiscal | 12 art. | não consta/riscado ['2']
 l10684 | Lei 10.684 | Parcelamento Especial | 29 art. | não consta/riscado ['20', '21']
 l11941 | Lei 11.941 | Parcelamento de Débitos Federais | 80 art. | não consta/riscado ['74']
