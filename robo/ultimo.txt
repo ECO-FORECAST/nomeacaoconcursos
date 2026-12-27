@@ -1,11 +1,11 @@
-Rodou em 27/12/2026 01:15
-114 editais, 1 novos, 66 com link direto
+Rodou em 27/12/2026 06:48
+114 editais, 0 novos, 66 com link direto
 
 == Bancas
 Cebraspe: 9 páginas
 Cotec: 4
-DOU: 25 dias, 245 editais abertos para leitura
-Diário Oficial da União: 14
+DOU: 4 dias, 0 editais abertos para leitura
+Diário Oficial da União: 0
 FCC: 11
 FGV: 7
 FURB: 6
@@ -15,35 +15,9 @@ Legalle: 12
 Versátil: 1
 
 == Novos
-BR fed | Universidade Federal de Santa Maria | Professor | Própria | 2026-12-24 a 2027-01-22 | https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292
 
 == Para conferir (não foram para o site por este dado)
 FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
-Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-39-iphan-de-2-de-outubro-de-2026-747248586
-Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-40-iphan-de-26-de-novembro-de-2026-747326804
-Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-64-de-19-de-novembro-de-2026-745671064
-Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-65-de-19-de-novembro-de-2026-745682590
-Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-66-de-19-de-novembro-de-2026-745692740
-Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-67-de-19-de-novembro-de-2026-745760784
-Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-68-de-27-de-novembro-de-2026-747393823
-Ministério da Educação/Fundação Universidade Federal do Amapá | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-11-de-4-de-dezembro-de-2026-748708279
-Ministério da Educação/Universidade Federal do Oeste do Pará | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-cescon/ufopa-de-30-de-novembro-de-2026-747571402
-Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-340-de-3-de-dezembro-de-2026-748682563
-Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-341-de-3-de-dezembro-de-2026-748681454
-Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-373-de-17-de-dezembro-de-2026-751575529
-Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-374-de-17-de-dezembro-de-2026-751550505
-Ministério da Justiça/Agência Nacional de Proteção de Dados | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-anpd-de-18-de-dezembro-de-2026-751854017
-Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-12-ans-de-11-de-dezembro-de-2026-750416635
-Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-32/2026/gerh/dirad-diges/diges-746157547
-Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-33/2026/gerh/dirad-diges/diges-747864058
-Ministério da Saúde/Gabinete do Ministro | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-32-de-15-de-dezembro-de-2026-750287943
-Ministério das Comunicações/Telecomunicações Brasileiras S.A. | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-14-telebras-de-19-de-novembro-de-2026-745968331
-Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-14-aneel-de-11-de-dezembro-de-2026-749723705
-Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-13-de-11-de-dezembro-de-2026-750382136
-Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-34-de-23-de-novembro-de-2026-745921666
-Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-35-de-23-de-novembro-de-2026-745955389
-Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-37-de-26-de-novembro-de-2026-746947384
-Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-39-de-26-de-novembro-de-2026-747029758
 
 == Ficaram de fora
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
