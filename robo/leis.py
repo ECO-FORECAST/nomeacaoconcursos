@@ -140,6 +140,7 @@ FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direit
      'Lei 8.745/1993':[(r'(?m)^(\W*Art\. 16\. O tempo de serviço)',r'Art. 15 (Não consta na página do Planalto)\n\1')],
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
      'Decreto-lei 1.455/1976':[(r'(?m)^(\W*Art 14\. A Secretaria)',r'Art. 13 (Não consta na página do Planalto)\n\1')]}
+ANX={'Decreto 1.171/1994','Decreto 8.793/2016'}
 def processa(txt,rub=False,nome=''):
     for a,b in FIX.get(nome,[]):txt=re.sub(a,b,txt)
     L0=prep(txt);L=L0;av='';pr=[]
@@ -191,7 +192,15 @@ def processa(txt,rub=False,nome=''):
     for a in out:
         x=a['t'] if 'h' in a else ' '.join(a['t'])
         if re.search('[ʘʙ⟦⟧\ufffd]',x):pr.append('sinal estranho em '+a.get('n',x[:30]))
-    q=ordem(out)+[f"{a['n']} com {len(' '.join(a['t']))} letras" for a in out if 'n' in a and len(' '.join(a['t']))>16000];sr=[a['n']+': '+a['r'][:60] for a in out if a.get('r') and 'evogad' not in a['r']]
+    if nome in ANX and s:
+        k=next((i for i,l in enumerate(L[s:]) if re.match(r'^\W*ANEXO',l)),None);A=[]
+        for l in L[s+(k or 0):] if k is not None else []:
+            if re.match(r'^\W*(Este texto não substitui|\*)',l):break
+            A.append(limpa(l))
+        if len(' '.join(A))<1500:pr.append('anexo não encontrado')
+        else:
+            out.append(dict(n='anexo',r='Anexo',t=['#'+A[0]]+[('#'+x if len(x)<110 and not re.search(r'[.;:,]$',x) and not re.match(r'^([IVXL]+|[a-z]\)|\d)',x) else x) for x in A[1:]]));av=''
+    q=ordem([a for a in out if a.get('n')!='anexo'])+[f"{a['n']} com {len(' '.join(a['t']))} letras" for a in out if 'n' in a and len(' '.join(a['t']))>16000];sr=[a['n']+': '+a['r'][:60] for a in out if a.get('r') and 'evogad' not in a['r']]
     if sr and not rub:q.append(f'{len(sr)} rubricas ('+' | '.join(sr[:3])+')')
     return out,pr,q,av
 def ficha(lid,sigla,nome,url,it,av,dia):
@@ -201,7 +210,7 @@ def ficha(lid,sigla,nome,url,it,av,dia):
         else:fx.append([n,n])
     d=dict(id=lid,sigla=sigla,nome=nome,url=url)
     if av:d['aviso']=av
-    d.update(n=len(ns),fx=fx,sx=[n for n in ns if not n.isdigit()],conf=dia);return d
+    d.update(n=len([n for n in ns if n!='anexo']),fx=fx,sx=[n for n in ns if not n.isdigit()],conf=dia);return d
 def main():
     from playwright.sync_api import sync_playwright
     Q=json.load(open('robo/leis_lista.json'));K=json.load(open('robo/leis_urls.json')) if os.path.exists('robo/leis_urls.json') else {}
@@ -268,6 +277,13 @@ def main():
             df=[n for n in a if a[n]!=c.get(n) and n!='anexo'];rel.append(f'PROVA {lid}: {len(a)} artigos guardados, {len(c)} relidos, diferentes {df[:12]} {pr[:3]}')
         b.close()
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
+    # sai do site a lei que saiu da lista
+    ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L}
+    for x in [x['id'] for x in S['leis'] if x.get('conf') and x['id'] not in ids]:
+        S['leis']=[l for l in S['leis'] if l['id']!=x]
+        for G in S['grupos']:G['itens']=[i for i in G['itens'] if i[3]!=x]
+        if os.path.exists(f'lei-{x}.json'):os.remove(f'lei-{x}.json')
+        rel.append(f'RETIRADA  {x}')
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
     subprocess.run(['git','add','-A','--','lei-*.json'])  # inclui as leis retiradas
