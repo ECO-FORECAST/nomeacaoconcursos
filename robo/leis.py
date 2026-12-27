@@ -213,7 +213,7 @@ def processa(txt,rub=False,nome='',lid=''):
         s=next((i for i in range(u+1,len(L)) if re.fullmatch(r"[A-ZÀ-Ú][A-ZÀ-Ú.'\- ]{7,48}",L[i]) and not HD.match(L[i]) and L[i-1].endswith('.')),None)
     if s is None:
         s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
-        if not av and lid not in TRAT and lid!='d57663':pr.append('sem assinatura no fim')
+        if not av and not any(e[0]=='decreto' for e in EX) and lid not in TRAT and lid!='d57663':pr.append('sem assinatura no fim')
     if lid in TRAT:   # assinaturas dos países no fim do tratado
         s=next((i for i in range(p+1,s) if re.match(r'^\W*(Pel[oa]s? [A-ZÀ-Ú].{0,70}:?|EM F[EÉ] DO QUE|Em f[eé] do que|EM TESTEMUNHO|Em testemunho)',L[i]) and not re.search(r'[.;]$',L[i][:60])),s)
     # estatuto anexado depois de um tratado: a contagem recomeça do art. 1
@@ -235,6 +235,9 @@ def processa(txt,rub=False,nome='',lid=''):
         if z is not None and len(nm(' '.join(resto[z+1:])))>200 and not na(resto[z+1:]):k=z+1
         elif z2 is not None:k=z2
     ruim=lambda l:AR.match(l) and l[:1]!='(' and l[:1]!='¦'
+    if k is not None and any(ruim(l) for l in resto[k:]) and any(re.search(r'promulg',l,re.I) for l in resto):
+        # depois do anexo vêm os trechos vetados e promulgados, já tratados acima
+        x=next(i for i,l in enumerate(resto) if i>=k and (ruim(l) or re.match(r'^\W*(Atualiza[cç][aã]o|LEI N|O PRESIDENTE|O VICE|Partes? vetad|Fa[cç]o saber)',l)));resto=resto[:x]
     if k is not None and not any(ruim(l) for l in resto[k:]):
         A=[limpa(l) for l in resto[k:] if not re.match(r'^\W*(Este texto não substitui|\*|Download)',l)];f=next((i for i,l in enumerate(A) if re.search(r'partes vetadas|que promulg|mantid[ao]s? pelo Congresso',l)),None);A=A[:f]
         c=' '.join(re.sub(r'\W*ANEXO[\sIVXLC\d\-–A-Z.º]*(?=\(|$|\s)','',l) for l in A)
@@ -321,7 +324,7 @@ def main():
         for gr,L in Q.items():
             for cod,nome in L:
                 t,n,y=cod[0],int(cod[1:].split('/')[0]),int(cod.split('/')[1]);lid={'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[t]+str(n);lid=ALIAS.get(lid,lid)
-                if so_id and lid not in so_id:continue
+                if so_id and lid not in so_id and 'tudo' not in so_id:continue
                 d=f'{n:,}'.replace(',','.');sg={'L':'Lei','C':'Lei Complementar','I':'Decreto-lei','D':'Decreto','M':'Medida Provisória'}[t]
                 num=f'{sg} {d}/{y}';ja=next((i for G in S['grupos'] for i in G['itens'] if i[1]==num),None)
                 if ja and ja[3] and ja[3]!=lid:rel.append(f'JÁ TEM  {num}');continue
