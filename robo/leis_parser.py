@@ -48,7 +48,7 @@ def prep(txt):
             if L and re.fullmatch(r'\W*Vig[eê]ncia encerrada\W*(?:\W*Vig[eê]ncia encerrada\W*)*',x):L[-1]=L[-1].rstrip('ʙ')+' (Vigência encerrada)'+('ʙ' if L[-1].endswith('ʙ') else '');continue
             if len(x)>1 and re.search(r'\w',x) and not re.fullmatch(r'\W*A\W*',so(x) or 'x'):L.append(x)
     num=lambda l:(m:=AR.match(l)) and str(int(m[1].replace('.','')))+m[2].replace('–','-')
-    vivos=collections.Counter(num(l) for l in L if not l.endswith('ʙ') and AR.match(l) and l[:1] not in '“"‘');ult={num(l):i for i,l in enumerate(L) if l.endswith('ʙ')}
+    vivos=collections.Counter(num(l) for l in L if not l.endswith('ʙ') and AR.match(l) and l[:1] not in '“"‘(');ult={num(l):i for i,l in enumerate(L) if l.endswith('ʙ')}
     out=[]
     for i,l in enumerate(L):
         if l.endswith('ʙ'):

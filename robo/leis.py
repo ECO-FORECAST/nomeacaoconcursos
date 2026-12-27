@@ -98,8 +98,8 @@ def melhor(L,rub):
 def promulgadas(resto,it):
     """partes vetadas e depois promulgadas aparecem repetidas depois da assinatura: precisam já estar no texto da lei"""
     import difflib
-    i=next((i for i,l in enumerate(resto) if re.search(r'promulg',l,re.I)),None);j=next((i for i,l in enumerate(resto) if AR.match(l)),None)
-    if i is None or j is None or i>j:return[] if any(re.match(r'^\W*(ANEXO|Atualiza|\*)',l) for l in resto[:j]) else ['anexo com artigos: '+' / '.join(l[:60] for l in resto[max(0,(j or 0)-2):(j or 0)+3])]
+    i=next((i for i,l in enumerate(resto) if re.search(r'promulg',l,re.I)),None);j=next((i for i,l in enumerate(resto) if AR.match(l) and l[:1]!='('),None)
+    if i is None or j is None or i>j:return[] if any(re.match(r'^\W*(ANEXO|Atualiza|\*|\d+ Artigo alterado)',l) for l in resto[:j]) else ['anexo com artigos: '+' / '.join(l[:60] for l in resto[max(0,(j or 0)-2):(j or 0)+3])]
     dots=lambda x:re.sub(r'\.{4,}|\(NR\)|^[\W]+',' ',so(x));T=[(a['n'],t) for a in it if 'n' in a for t in a['t']];o=nm(''.join(so(t) for _,t in T));f=[];art=None
     rot=lambda x:(re.match(r'^\W*(§\s*\d+|Par[aá]grafo [uú]nico|[IVXL]+(?=\s*[-–])|[a-z]\))',x) or [None])[0]
     for l in resto[j:]:
@@ -135,7 +135,11 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Decreto 4.377/2002':[(r'(?m)^(As Agências Especializadas terão direito)',r'Artigo 22\n\1')]}
+FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
+     # número que não existe na página oficial: fica o aviso no lugar
+     'Lei 8.745/1993':[(r'(?m)^(\W*Art\. 16\. O tempo de serviço)',r'Art. 15 (Não consta na página do Planalto)\n\1')],
+     'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
+     'Decreto-lei 1.455/1976':[(r'(?m)^(\W*Art 14\. A Secretaria)',r'Art. 13 (Não consta na página do Planalto)\n\1')]}
 def processa(txt,rub=False,nome=''):
     for a,b in FIX.get(nome,[]):txt=re.sub(a,b,txt)
     L0=prep(txt);L=L0;av='';pr=[]
@@ -148,7 +152,7 @@ def processa(txt,rub=False,nome=''):
     rv=next((l for l in L[:p] if re.match(r'^\W*Revogad[oa]\W',l,re.I) and not re.search(r'Medida Provis|Vig[eê]ncia encerrada',l)),None)
     if rv:return None,['norma revogada: '+rv[:90]],[],''
     resto=L[s:] if s else []
-    na=lambda X:sum(bool(AR.match(l)) for l in X)
+    na=lambda X:sum(bool(AR.match(l)) and l[:1]!='(' for l in X)
     apr=s and re.search(r'(aprovad|institu|promulgad|executad)[\s\S]{0,400}(anex|apens)',' '.join(L[p:s][:12]),re.I)
     if s and (na(resto)>=8 and na(L[p:s])<=8 or apr and na(resto)>=3) and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
         # decreto curto que aprova um regulamento ou promulga um tratado: o texto útil é o anexo
