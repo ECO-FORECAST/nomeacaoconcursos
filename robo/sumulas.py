@@ -239,6 +239,14 @@ def sv(g,S,rel,dia):
         o=SVN.get(int(a['n']),('',''))[1]
         if o:a['nota']=o
     if list(X)==list(range(1,max(X)+1)) and len(X)>=63:grava(S,rel,'sv','Súmula Vinculante','Súmulas Vinculantes do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26',it,'Súmulas',f'Supremo Tribunal Federal, 1 a {max(X)}',dia,'sum')
+def tse(g,S,rel,dia):
+    """texto lido na página do TSE, que recusa o robô (tse.txt); 'c' depois do número = cancelada"""
+    it=[]
+    for l in open('robo/tse.txt'):
+        m=re.match(r'(\d+)(c?)\|(.+)',l.strip())
+        if m:it.append(dict(n=m[1],r='cancelada' if m[2] else '',t=[m[3]]))
+    ok=[int(a['n']) for a in it]==list(range(1,len(it)+1)) and len(it)>=73;rel.append(f'{"OK" if ok else "REPROVADA"}  Súmulas do TSE: {len(it)}')
+    if ok:grava(S,rel,'stse','Súmula TSE','Súmulas do TSE','https://www.tse.jus.br/legislacao/codigo-eleitoral/sumulas/sumulas-do-tse',it,'Súmulas',f'Tribunal Superior Eleitoral, 1 a {len(it)}','2026-12-27','sum')
 def dudh(g,S,rel,dia):
     u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
     L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
@@ -258,7 +266,7 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('dudh',dudh)):
+    for k,fn in(('sv',sv),('tse',tse),('dudh',dudh)):
         if tok and k not in tok:continue
         try:fn(g,S,rel,dia)
         except Exception:
