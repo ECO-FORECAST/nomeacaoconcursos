@@ -72,7 +72,7 @@ CID = {}
 
 def cidades():
     try:
-        for m in pega('https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado').json():
+        for m in pega('https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado', 5).json():
             CID.setdefault(sem(m['municipio-nome']), set()).add(m['UF-sigla'])
     except Exception as e:
         log.append(f'IBGE: {e}')
@@ -773,6 +773,7 @@ def main():
             org, uf, cg = cebraspe_nome(org.replace('_', ' '))
             org = {'AGSUS': 'AgSUS'}.get(org, org)
             uf = uf or estado(org) or ('BR' if FED.search(sem(org)) else '')
+        uf = uf or (a or {}).get('uf', '')              # já conferido antes: o estado não muda
         r = U.get(x['ed']) or {}
         if r.get('erro'):
             x['ed'] = ''
@@ -837,7 +838,8 @@ def main():
     for x in novos:
         x['id'] = ident(x['org'], x['uf'], x['banca'], ids)
     ks = {chave(x) for x in susp}
-    susp += [x for x in velho.get('suspensos', []) if chave(x) not in ks and chave(x) not in {chave(n) for n in novos}]
+    susp = [x for x in susp if len(x['org']) > 16 and not x['org'].endswith(' Mun')]
+    susp += [x for x in velho.get('suspensos', []) if not re.search(r' Mun$| dE ', x['org']) and chave(x) not in ks and chave(x) not in {chave(n) for n in novos}]
     for x in susp:
         x.update({q: v for q, v in next((y for y in velho.get('suspensos', []) if chave(y) == chave(x)), {}).items() if q in ('org', 'obs', 'uf')})
     if len(novos) < 0.5 * sum(1 for a in antes.values() if a.get('ate', '') >= HOJE):
