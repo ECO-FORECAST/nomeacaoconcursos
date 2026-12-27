@@ -21,7 +21,7 @@ log, duvida, prova = [], [], []
 EM_PROVA, APROVADAS, PADRAO = 1, {'Instituto Mais', 'FAPERP'}, {'Instituto Mais': 'SP', 'FAPERP': 'SP'}   # 1: o que vem das bancas de GERAIS só aparece no relatório, para conferência
 
 sem = lambda s: unicodedata.normalize('NFD', s or '').encode('ascii', 'ignore').decode().lower()
-limpo = lambda s: re.sub(r'\s+', ' ', s or '').strip()
+limpo = lambda s: re.sub(r'\s+', ' ', (s or '').replace('\x96', '–').replace('\x97', '—')).strip()
 
 
 def pega(u, n=2):
@@ -476,9 +476,10 @@ def diarios(lidos):
             fim = m.start() + 30000
             cam = re.search(r'c[âa]mara municipal', ini[:600], re.I) and not re.search(r'prefeit', ini[:600], re.I)
             b = re.search(r'\b(' + BANCAS + '|' + BANCAS.upper() + r')\b', seg[:15000])
+            bn = {'VUNESP': 'Vunesp', 'CEBRASPE': 'Cebraspe', 'FUNDAÇÃO CARLOS CHAGAS': 'FCC', 'FUNDAÇÃO GETULIO VARGAS': 'FGV'}.get(b[1].upper(), b[1]) if b else 'Ver no edital'
             c = acha_cargos(seg.split('\n'))
             nomes = [n for n, _ in CARGOS if n in c]
-            ach.append(dict(org=('Câmara de ' if cam else 'Prefeitura de ') + g['territory_name'], uf=g['state_code'], de=de, ate=ate, banca=b[1] if b else 'Ver no edital', cargos=nomes[0] + (', ' + ', '.join(n[0].lower() + n[1:] for n in nomes[1:4]) if len(nomes) > 1 else '') + (' e outros' if len(nomes) > 4 else '') if nomes else '', trecho=ini[:160], url=g['url'], data=g['date']))
+            ach.append(dict(org=('Câmara de ' if cam else 'Prefeitura de ') + g['territory_name'], uf=g['state_code'], de=de, ate=ate, banca=bn, cargos=nomes[0] + (', ' + ', '.join(n[0].lower() + n[1:] for n in nomes[1:4]) if len(nomes) > 1 else '') + (' e outros' if len(nomes) > 4 else '') if nomes else '', trecho=ini[:160], url=g['url'], data=g['date']))
         return g, ach
     with cf.ThreadPoolExecutor(6) as ex:
         for g, ach in ex.map(le, novos):
@@ -807,7 +808,7 @@ def main():
             n['desde'] = HOJE
         if not n.get('jur') and (JUR & set(lista) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad', sem(n['cargos'] + ' ' + n['org']))):
             n['jur'] = 1
-        if EM_PROVA and x.get('geral') and (x.get('qd') or x['banca'] not in APROVADAS) and not a:
+        if EM_PROVA and x.get('geral') and not x.get('qd') and x['banca'] not in APROVADAS and not a:
             prova.append(f"{uf} {esf} | {limp} | {cg} | {x['banca']} | {de} a {ate} | {x['pag']} | {x['ed'] or 'SEM PDF'}")
             continue
         novos.append({q: v for q, v in n.items() if v not in ('', 0, None)})
