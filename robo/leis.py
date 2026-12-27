@@ -99,7 +99,7 @@ def promulgadas(resto,it):
     """partes vetadas e depois promulgadas aparecem repetidas depois da assinatura: precisam já estar no texto da lei"""
     import difflib
     i=next((i for i,l in enumerate(resto) if re.search(r'promulg',l,re.I)),None);j=next((i for i,l in enumerate(resto) if AR.match(l)),None)
-    if i is None or j is None or i>j:return[] if any(re.match(r'^\W*(ANEXO|Atualiza)',l) for l in resto[:j]) else ['anexo com artigos']
+    if i is None or j is None or i>j:return[] if any(re.match(r'^\W*(ANEXO|Atualiza|\*)',l) for l in resto[:j]) else ['anexo com artigos: '+' / '.join(l[:60] for l in resto[max(0,(j or 0)-2):(j or 0)+3])]
     dots=lambda x:re.sub(r'\.{4,}|\(NR\)|^[\W]+',' ',so(x));T=[(a['n'],t) for a in it if 'n' in a for t in a['t']];o=nm(''.join(so(t) for _,t in T));f=[];art=None
     rot=lambda x:(re.match(r'^\W*(§\s*\d+|Par[aá]grafo [uú]nico|[IVXL]+(?=\s*[-–])|[a-z]\))',x) or [None])[0]
     for l in resto[j:]:
@@ -107,7 +107,7 @@ def promulgadas(resto,it):
         m=AR.match(l)
         if m:art=str(int(m[1].replace('.','')))+m[2].replace('–','-')
         x=nm(dots(l));y=nm(re.sub(AR,'',dots(l)))
-        if len(y)<6 or l.count('.')>len(y) or x in o or y in o or HD.match(l):continue
+        if len(y)<6 or l.count('.')>len(y) or x in o or y in o or HD.match(re.sub(r'^\W+','',l)) or not re.search(r'[.;:,”"]\W*(\(NR\))?$',so(l)) and len(l)<110:continue
         # linhas do mesmo artigo, desta lei ou da lei que ela altera
         C=[t for n,t in T if n==art];cit=False
         for _,t in T:
@@ -119,21 +119,25 @@ def promulgadas(resto,it):
         viv=[t for t in C if (AR.match(t.replace('ʘ','')) if q=='art' else rot(t) and nm(rot(t))==nm(q or '#'))]
         if any('VETADO' not in t.upper() and (len(nm(so(t)))>25 or 'evogad' in t) for t in viv):continue
         if not viv and C and re.search('Reda[cç][aã]o dada|Revogad',' '.join(C)):continue
-        f.append(l[:70])
-    return [f'promulgado que não está no texto: {len(f)}: '+' / '.join(f[:3])] if f else []
+        f.append((art,l))
+    return f
 def diag(nome,L,it,pr,txt):
     I=set()
     for m in re.findall(r'faltam artigos \[([\d, ]+)\]',' '.join(pr)):
         for n in m.split(', ')[:4]:
             k=[i for i,l in enumerate(L) if (x:=AR.match(l)) and x[1].replace('.','')==str(int(n)-1)]
             if k:I|=set(range(k[-1],k[-1]+9))
+            w=re.search(r'(?m)^\W*Art\w*\W{0,8}'+str(int(n)-1)+r'(?!\d)[\s\S]*?(?=^\W*Art\w*\W{0,8}'+str(int(n)+1)+r'(?!\d))',txt);DIAG.append(f'  trecho {n}: {re.sub(chr(160)," ",w[0])[-700:]!r}' if w else f'  trecho {n}: -')
             d=[x.strip()[:200] for x in txt.split('\n') if re.search(r'Arts?\W{0,8}'+n+r'(?!\d)',x)][:3];DIAG.append(f'  bruto {n}: {d}')
     for q in re.findall(r"(?:linhas de fora: |artigo dentro do art\. \S+: |citação duvidosa: |repetido )(.{12,40})",'\n'.join(pr)):
         k=[i for i,l in enumerate(L) if q.split(' / ')[0][:38] in l][:2]
         for i in k:I|=set(range(i-5,i+4))
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
+# falhas da própria página do Planalto, conferidas uma a uma
+FIX={'Decreto 4.377/2002':[(r'(?m)^(As Agências Especializadas terão direito)',r'Artigo 22\n\1')]}
 def processa(txt,rub=False,nome=''):
+    for a,b in FIX.get(nome,[]):txt=re.sub(a,b,txt)
     L0=prep(txt);L=L0;av='';pr=[]
     def corta(L):
         p=next((i for i,l in enumerate(L) if (m:=AR.match(l)) and int(m[1].replace('.',''))==1),None)
@@ -159,9 +163,17 @@ def processa(txt,rub=False,nome=''):
     if s is None:
         s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
         if not av:pr.append('sem assinatura no fim')
+    # estatuto anexado depois de um tratado: a contagem recomeça do art. 1
+    c=[i for i in range(p+1,s) if (m:=AR.match(L[i])) and int(m[1].replace('.',''))==1 and not m[2]]
+    if c and na(L[p:c[0]])>50 and any(re.match(r'^\W*(ESTATUTO|ANEXO|PROTOCOLO|REGULAMENTO)',x,re.I) for x in L[c[0]-10:c[0]]):
+        k=next(i for i in range(max(p,c[0]-10),c[0]) if re.match(r'^\W*(ESTATUTO|ANEXO|PROTOCOLO|REGULAMENTO)',L[i],re.I));av=(av+' ' if av else '')+f'O texto que vem depois ({limpa(L[k])[:80]}) está no Planalto.';s=k
     it,q1,amb,G=melhor(L[:s],rub);pr+=q1
-    if it and na(resto)>=1:pr+=promulgadas(resto,it)
-    if any(re.match(r'^\W*ANEXO',l) for l in resto):av=(av+' ' if av else '')+'Os demais anexos não estão aqui. Consulte no Planalto.' if av else 'Os anexos desta norma não estão aqui. Consulte no Planalto.'
+    if it and na(resto)>=1:
+        f=promulgadas(resto,it)
+        if f and isinstance(f[0],str):pr+=f
+        elif f and sum(len(l) for _,l in f)<4000:av=(av+' ' if av else '')+'Trechos vetados e depois promulgados pelo Congresso, que o Planalto traz no fim da página: '+' '.join(f'(art. {n}) {limpa(l)}' for n,l in f)
+        elif f:pr.append(f'promulgado que não está no texto: {len(f)}: '+' / '.join(l[:70] for _,l in f[:3]))
+    if any(re.match(r'^\W*ANEXO',l) for l in resto):av=av+(' Os demais' if 'texto anexo' in av else ' Os')+' anexos não estão aqui. Consulte no Planalto.' if av else 'Os anexos desta norma não estão aqui. Consulte no Planalto.'
     if pr:diag(nome,G,it,pr,txt)
     if it is None:return None,pr,[],av
     out=[]
@@ -172,7 +184,10 @@ def processa(txt,rub=False,nome=''):
             if not rub and a['r'] and 'evogad' not in a['r'] and (HD.match(a['r']) or re.match(r'^(Da|Do|Das|Dos|DA|DO|DAS|DOS) ',a['r'])):out.append(dict(h=6,t=a['r']));a['r']=''
         else:a['t']=a['t'].replace('ʘ','')
         out.append(a)
-    q=ordem(out);sr=[a['n']+': '+a['r'][:60] for a in out if a.get('r') and 'evogad' not in a['r']]
+    for a in out:
+        x=a['t'] if 'h' in a else ' '.join(a['t'])
+        if re.search('[ʘʙ⟦⟧\ufffd]',x):pr.append('sinal estranho em '+a.get('n',x[:30]))
+    q=ordem(out)+[f"{a['n']} com {len(' '.join(a['t']))} letras" for a in out if 'n' in a and len(' '.join(a['t']))>16000];sr=[a['n']+': '+a['r'][:60] for a in out if a.get('r') and 'evogad' not in a['r']]
     if sr and not rub:q.append(f'{len(sr)} rubricas ('+' | '.join(sr[:3])+')')
     return out,pr,q,av
 def ficha(lid,sigla,nome,url,it,av,dia):
