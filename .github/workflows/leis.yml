@@ -1,0 +1,26 @@
+name: Robo das leis
+on:
+  schedule:
+    - cron: '23 6 * * 6'
+  workflow_dispatch:
+  push:
+    paths: ['robo/leis.py', 'robo/leis_parser.py', 'robo/leis_lista.json']
+permissions:
+  contents: write
+concurrency: leis
+jobs:
+  leis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q playwright
+      - run: python robo/leis.py
+      - run: |
+          git config user.name robo-leis
+          git config user.email robo@users.noreply.github.com
+          git add leis.json lei-*.json robo
+          git diff --cached --quiet || (git commit -m "Leis atualizadas" && git pull --rebase && git push)
