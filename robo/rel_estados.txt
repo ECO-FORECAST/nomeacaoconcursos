@@ -13,7 +13,7 @@
   anexo II antigo, fora: ['ANEXO II À LEI Nº 2.314, DE 30 DE MARÇO DE 2010.', '*Anexo II Original', 'SUBSÍDIOS PARA O QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL – JORNADA DE 40 HORAS SEMANAIS:'] (10 linhas)
 === OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
 === OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
-=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['157 XIV'] ; tirei 60 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['157 XIV'] ; tirei 61 trechos de redação antiga
   fora art. 14: Art. 14. A posse é efetivada por meio de assinatura em termo específico.
   fora art. 14: § 1º A posse ocorre no prazo de 30 dias, contados da publicação do ato de nomeação, podendo ser prorrogado por
   fora art. 14: § 3º Caso o nomeado seja servidor público e se encontre impedido de tomar posse na conformidade do disposto no
@@ -53,6 +53,7 @@
   fora art. 29: III - anulação do concurso a que tenha se submetido para o cargo que passou a ocupar;
   fora art. 29: IV - desistência do servidor em permanecer ocupando o cargo no qual se encontre no estágio probatório;
   fora art. 29: Parágrafo único. Encontrando-se provido o cargo de origem, o servidor é aproveitado em outro, observado o disp
+  fora art. 41: Parágrafo único. As consignações facultativas, em favor de instituições credenciadas, só podem ser efetuadas m
   fora art. 49: § 2º A ajuda de custo é paga mediante comprovação da mudança de domicílio, das despesas realizadas com passage
   fora art. 50: Art. 50. É concedida ajuda de custo, nos termos desta Lei, àquele que, não sendo servidor do Estado, for nomea
   fora art. 73: Art. 73. Os servidores que trabalhem com habitualidade em locais insalubres ou em contato permanente com subst

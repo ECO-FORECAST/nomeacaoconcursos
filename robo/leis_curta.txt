@@ -1,10 +1,14 @@
-2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-27: 1 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição de Goiás: 203 partes, vai até 181, faltam [], [] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '51 III', '57 §4', '68 §7', '75 §3', '124 V'] ; riscado sem substituto: 13
-=== REPROVADA ADCT de Goiás: 47 partes, vai até 48, faltam [11, 45], ['faltam artigos [11, 45]'] [] ; riscado sem substituto: 13
+=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XIX', '96 XXV', '96 XXIX', '99 XXVII', '187 XXIV', '187 XXVI'] ; tirei 10 trechos de redação antiga
+=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
+=== OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['157 XIV'] ; tirei 61 trechos de redação antiga
+=== OK Constituição de Goiás: 203 partes, vai até 181, faltam [], [] ['4 III', '5 XV', '10 VII', '11 XXVII', '46 III', '51 III', '57 §4', '68 §7', '75 §3', '124 V'] ; riscado sem substituto: 12
+=== REPROVADA ADCT de Goiás: 48 partes, vai até 48, faltam [45], ['faltam artigos [45]'] [] ; riscado sem substituto: 12
 === OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 LII', '202 com 17037 letras'] ; riscado sem substituto: 1
 === OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 1
-=== REPROVADA Lei 8.033/1975 (GO): 0 partes, vai até 0, faltam [], ['não achei o art. 1º'] [] ; riscado sem substituto: 0
+=== REPROVADA Lei 8.033/1975 (GO): 137 partes, vai até 139, faltam [6, 99, 100], ['faltam artigos [6, 99, 100]'] ['49 §2', '65 §4', '121 §2', '1 rubricas (4: - Declarada Inconstitucional - ADI nº 5415721-44)'] ; riscado sem substituto: 16
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -24,4 +28,5 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Anexos da LC 123: anexos [5, 12], linhas de tabela [81, 352]
+OK  Lei 12.382/2011 Salário mínimo e representação fiscal nos crimes tributários [8 art., até o 8]
+OK  Anexos da LC 123: anexos [5, 12], linhas de tabela [79, 342]
