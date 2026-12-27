@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-27",
- "hora": "13:10",
+ "hora": "13:19",
  "itens": [
   {
    "esf": "mun",
@@ -120,6 +120,20 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-ouro-verde"
+  },
+  {
+   "esf": "mun",
+   "uf": "TO",
+   "org": "Prefeitura de Santa Fé do Araguaia",
+   "vagas": "2026",
+   "de": "2026-11-30",
+   "ate": "2026-12-28",
+   "banca": "ICAP",
+   "pag": "https://concursos.icap-to.com.br/informacoes/207/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "to-prefeitura-de-santa-fe-do-araguaia"
   },
   {
    "esf": "mun",
@@ -294,6 +308,19 @@
   },
   {
    "esf": "mun",
+   "uf": "SC",
+   "org": "Prefeitura de Ponte Serrada",
+   "de": "2026-11-30",
+   "ate": "2026-12-31",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/120/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf",
+   "tipo": "s",
+   "desde": "2026-12-27",
+   "id": "sc-prefeitura-de-ponte-serrada"
+  },
+  {
+   "esf": "mun",
    "uf": "RS",
    "org": "Prefeitura de Tapes",
    "cargos": "Contador, professor, psicólogo, assistente social",
@@ -393,6 +420,21 @@
    "pag": "https://www.avancasp.org.br/informacoes/296/",
    "tipo": "c",
    "id": "sp-camara-de-osasco"
+  },
+  {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Serranos",
+   "cargos": "Contador",
+   "vagas": "26",
+   "de": "2026-12-01",
+   "ate": "2027-01-04",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/96/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "mg-camara-de-serranos"
   },
   {
    "esf": "est",
@@ -631,6 +673,21 @@
   {
    "esf": "mun",
    "uf": "SP",
+   "org": "Prefeitura de Dracena",
+   "cargos": "Professor",
+   "vagas": "2026",
+   "de": "2026-12-16",
+   "ate": "2027-01-05",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/137/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf",
+   "tipo": "s",
+   "desde": "2026-12-27",
+   "id": "sp-prefeitura-de-dracena"
+  },
+  {
+   "esf": "mun",
+   "uf": "SP",
    "org": "Prefeitura de Pedra Bela",
    "de": "2026-12-21",
    "ate": "2027-01-05",
@@ -638,6 +695,20 @@
    "pag": "https://indepac.selecao.net.br/informacoes/132/",
    "tipo": "s",
    "id": "sp-prefeitura-de-pedra-bela"
+  },
+  {
+   "esf": "mun",
+   "uf": "SC",
+   "org": "Prefeitura de Galvão",
+   "vagas": "26",
+   "de": "2026-12-07",
+   "ate": "2027-01-06",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/124/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf",
+   "tipo": "s",
+   "desde": "2026-12-27",
+   "id": "sc-prefeitura-de-galvao"
   },
   {
    "esf": "mun",
@@ -732,7 +803,7 @@
   {
    "esf": "mun",
    "uf": "SP",
-   "org": "Prefeitura de Itapira/sp",
+   "org": "Prefeitura de Itapira",
    "cargos": "Professor, médico, enfermeiro, nutricionista e outros",
    "de": "2026-12-09",
    "ate": "2027-01-07",
@@ -741,7 +812,7 @@
    "ed": "https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D",
    "tipo": "c",
    "desde": "2026-12-27",
-   "id": "sp-prefeitura-de-itapira-sp"
+   "id": "sp-prefeitura-de-itapira"
   },
   {
    "esf": "mun",
@@ -857,6 +928,20 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "br-agsus"
+  },
+  {
+   "esf": "mun",
+   "uf": "SC",
+   "org": "Câmara de Matos Costa",
+   "vagas": "26",
+   "de": "2026-10-26",
+   "ate": "2027-01-08",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/103/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "sc-camara-de-matos-costa"
   },
   {
    "esf": "mun",
@@ -1499,6 +1584,21 @@
    "id": "br-universidade-federal-de-santa-maria"
   },
   {
+   "esf": "mun",
+   "uf": "MA",
+   "org": "Prefeitura de Sambaíba",
+   "cargos": "Professor, médico",
+   "vagas": "2026",
+   "de": "2026-12-23",
+   "ate": "2027-01-23",
+   "banca": "ICAP",
+   "pag": "https://concursos.icap-to.com.br/informacoes/212/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "ma-prefeitura-de-sambaiba"
+  },
+  {
    "esf": "fed",
    "uf": "BR",
    "org": "ANPD",
@@ -1576,6 +1676,21 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "mg-universidade-federal-de-uberlandia"
+  },
+  {
+   "esf": "mun",
+   "uf": "RN",
+   "org": "Câmara de Pendências",
+   "vagas": "11",
+   "sal": "3.500,00",
+   "de": "2026-12-28",
+   "ate": "2027-01-31",
+   "banca": "FUNVAPI",
+   "pag": "https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/",
+   "ed": "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-PENDENCIAS.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "rn-camara-de-pendencias"
   },
   {
    "esf": "est",

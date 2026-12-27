@@ -1,5 +1,5 @@
-Rodou em 27/12/2026 13:10
-137 editais, 4 novos, 89 com link direto
+Rodou em 27/12/2026 13:19
+145 editais, 7 novos, 97 com link direto
 
 == Bancas
 CEPASF: 2
@@ -9,13 +9,8 @@ Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 0
-Diários municipais: 0 edições com concurso, 0 para ler
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=
+Diários municipais: 236 edições com concurso, 236 para ler
+Diários municipais: 4
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 7
@@ -59,32 +54,29 @@ página MS Concursos: 0
 página RBO: 0
 
 == Novos
-SP mun | Prefeitura de Cedral |  | FAPERP | 2026-12-04 a 2027-01-03 | https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_PS_02-2026_ACE_ACS_versao_final.pdf
-SP mun | Prefeitura de Cedral | Fonoaudiólogo, nutricionista | FAPERP | 2026-12-04 a 2027-01-03 | https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf
-SP mun | Prefeitura de Itapira/sp | Professor, médico, enfermeiro, nutricionista e outros | Instituto Mais | 2026-12-09 a 2027-01-07 | https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D
-SP mun | Universidade Municipal de São Caetano do Sul – Uscs | Professor, pedagogo, médico | Instituto Mais | 2026-12-10 a 2027-01-07 | https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D
+TO mun | Prefeitura de Santa Fé do Araguaia |  | ICAP | 2026-11-30 a 2026-12-28 | https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf
+SC mun | Prefeitura de Ponte Serrada |  | Instituto DOM | 2026-11-30 a 2026-12-31 | https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf
+MG mun | Câmara de Serranos | Contador | Instituto DOM | 2026-12-01 a 2027-01-04 | https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf
+SP mun | Prefeitura de Dracena | Professor | Instituto DOM | 2026-12-16 a 2027-01-05 | https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf
+SC mun | Prefeitura de Galvão |  | Instituto DOM | 2026-12-07 a 2027-01-06 | https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf
+SC mun | Câmara de Matos Costa |  | Instituto DOM | 2026-10-26 a 2027-01-08 | https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf
+MA mun | Prefeitura de Sambaíba | Professor, médico | ICAP | 2026-12-23 a 2027-01-23 | https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf
 
 == Em prova
+SP mun | Prefeitura de Rio Claro | Professor | VUNESP | 2026-12-10 a 2027-01-14 | https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf | https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf
+SP mun | Prefeitura de Vera Cruz | Contador, professor, médico, farmacêutico e outros | Ver no edital | 2026-12-01 a 2027-01-03 | https://data.queridodiario.ok.org.br/3556602/2026-11-30/5344ce2785f642bd62702b09799da51d98ad96db.pdf | https://data.queridodiario.ok.org.br/3556602/2026-11-30/5344ce2785f642bd62702b09799da51d98ad96db.pdf
 
 == Para conferir (não foram para o site por este dado)
-FGV | Ministério Público do | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
-FUNVAPI | Câmara de Afonso Bezerra-rn Edital de | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
-FUNVAPI | Câmara de Pendências – RN Edital de | sem prazo | https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/
-FUNVAPI | Prefeitura de Natuba-pb – Fundação Vale do Piauí | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
-ICAP | PÚBLICOS | nome do órgão não ficou claro | https://concursos.icap-to.com.br/informacoes/207/
-ICAP | PÚBLICOS | nome do órgão não ficou claro | https://concursos.icap-to.com.br/informacoes/212/
+FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
+FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
+FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/103/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/120/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/123/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/124/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/129/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/137/
-Instituto DOM | E CURSOS | nome do órgão não ficou claro | https://institutodom.com/informacoes/96/
-Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - Cp 01/2026 Comunicado de Divulgação do | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10644
-Instituto Mais | Prefeitura da Estância Balneária de Ilhabela / SP - Ps 01/2026 Homologação do Resultado Fi | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10647
-Instituto Mais | Prefeitura de Diadema / SP - 45º C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10642
+Instituto DOM | CIMAM  Consórcio Intermunicipal Multifinalitário da AMNOROESTE | sem prazo | https://institutodom.com/informacoes/123/
+Instituto DOM | Prefeitura de Porto Real | sem prazo | https://institutodom.com/informacoes/129/
+Instituto Mais | Prefeitura da Estância Balneária de Ilhabela | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10644
+Instituto Mais | Prefeitura da Estância Balneária de Ilhabela | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10647
 Instituto Mais | Prefeitura de Diadema | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10641
+Instituto Mais | Prefeitura de Diadema | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10642
 Instituto Mais | Prefeitura de Francisco Morato - Cp 03/2025 - Guarda Civil Municipal Convocação | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10593
 Instituto Mais | Prefeitura de Francisco Morato - Cp 04/2025 - Procurador Jurídico Homologação do Resultado Final | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10595
 Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/471
@@ -94,24 +86,24 @@ Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomai
 
 == Ficaram de fora
 CMM | Prefeitura de Anhumas | sem nível superior confirmado | https://portal.cmmconcursos.com.br/edital/ver/350
-FAPERP | Câmara de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC – Faperp | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC – Faperp | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Fundação Municipal de Educação e Cultura – Faperp | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
-FAPERP | Prefeitura de Cedral – Faperp | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
-FAPERP | Prefeitura de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
-FAPERP | Prefeitura de Santa Fé do Sul – Faperp | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
+FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
+FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
+FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
+FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
-FCC | Defensoria Pública do | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
-FCC | Defensoria Pública do | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
-FGV | Agência de Águas do | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
+FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
+FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
+FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
-FUNVAPI | Câmara de Alto do Rodrigues-rn – Fundação Vale do Piauí | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
-FUNVAPI | Prefeitura de Caraubas-rn Edital do | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/
+FUNVAPI | Câmara de Alto do Rodrigues | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
+FUNVAPI | Prefeitura de Caraubas | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/
 FURB | FURB (Universidade Regional de Blumenau) | sem nível superior confirmado | https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026
 GL Consultoria | Câmara de Carmo da Cachoeira | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/336
-GL Consultoria | Prefeitura de Tocos do Moji | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
-Instituto Mais | Prefeitura de Itapira/sp | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
+GL Consultoria | Prefeitura de Tocos do Moji/mg | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
+Instituto Mais | Prefeitura de Itapira | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
 Instituto Mais | Prefeitura de Santana de Parnaíba | fora do escopo | https://www.institutomais.org.br/Concursos/Detalhe/10674
 Instituto Mais | Prefeitura de Santana de Parnaíba | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10673
 Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10670
