@@ -1,4 +1,4 @@
-Rodou em 27/12/2026 13:50
+Rodou em 27/12/2026 14:17
 148 editais, 0 novos, 100 com link direto
 
 == Bancas
@@ -9,12 +9,13 @@ Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 1 edições com concurso, 0 para ler
+Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 4
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+concurso+p%C3%BAb
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertura%22+%2B+%22
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 7
@@ -39,9 +40,12 @@ Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 12
 MB Gestão Pública: 1
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
+Notícias Concursos: 3 matérias com prazo aberto e nível superior
+Notícias Concursos: 5 links oficiais, 3 lidos, 2 sem leitura
+Pistas: 3
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 0
 página FAPERP: 9
@@ -60,6 +64,11 @@ página RBO: 0
 == Novos
 
 == Em prova
+MG mun | Prefeitura de Paraguaçu | Nutricionista | concursos.ibdoprojetos.org.br | 2026-12-28 a 2027-01-27 | https://concursos.ibdoprojetos.org.br/informacoes/109 | https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/5b3399b4-0cd2-4655-8670-48752addab56.pdf
+
+== Faltando (pista sem confirmação oficial)
+a banca recusa robô | Concursos públicos no Nordeste e Sudeste oferecem 142 vagas e salários superiores a R$ 20 mil; inscrições até janeiro | https://concursos.objetivas.com.br/informacoes/2595/
+só a página inicial | Concurso e processo seletivo em Serranos e Salto da Divisa (MG) oferecem vagas para os níveis médio e superior; inscrições começam nesta terça (1º) | https://portal.progestap.com.br/
 
 == Para conferir (não foram para o site por este dado)
 FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
@@ -78,6 +87,7 @@ Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutom
 Instituto Mais | Prefeitura de Itapeva | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10637
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10633
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
+funvapi.com.br | Câmara de Pendências | sem prazo | https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/?_gl=1*1uqs6u7*_gcl_au*MTQxNDQ3OTk1MS4xNzk3NTMyNTc0*_ga*NjU0NTQxNTM1LjE3ODk0Nzg3MTE.*_ga_QESFK63DFN*czE3OTgxMzU1MzUkbzE3JGcwJHQxNzk4MTM1NTM1JGo2MCRsMCRoMjA3NTYzODA0NQ..
 
 == Ficaram de fora
 CMM | Prefeitura de Anhumas | sem nível superior confirmado | https://portal.cmmconcursos.com.br/edital/ver/350
