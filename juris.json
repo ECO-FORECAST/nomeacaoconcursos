@@ -1,0 +1,569 @@
+{
+ "atualizado": "2026-12-26",
+ "ultimo": {
+  "STF": 1241,
+  "STJ": 914
+ },
+ "itens": [
+  {
+   "id": "stf-1241-adpf-881",
+   "trib": "STF",
+   "inf": 1241,
+   "div": "2026-12-17",
+   "proc": "ADPF 881/DF",
+   "rel": "Min. Dias Toffoli",
+   "org": "Plenário",
+   "vot": "unanimidade",
+   "julg": "2026-11-30",
+   "ramo": "Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Juiz e promotor podem responder por prevaricação",
+   "tese": "O art. 319 do Código Penal, que tipifica o delito de prevaricação, foi recepcionado pela Constituição de 1988 e aplica-se aos membros da magistratura e do Ministério Público, uma vez que a independência funcional e as prerrogativas institucionais não afastam a possibilidade de responsabilização penal quando presentes os elementos constitutivos do delito.",
+   "oficial": true,
+   "caso": "A associação nacional dos membros do Ministério Público, com a associação dos magistrados, queria impedir que promotores e juízes respondessem por prevaricação por atos ligados à interpretação da lei. O pedido foi julgado improcedente.",
+   "porque": [
+    "Em uma República, quem exerce poder presta contas. Não existe imunidade penal só por causa do cargo.",
+    "A independência funcional protege a decisão e a opinião jurídica, não a conduta ilícita.",
+    "O crime exige mais do que uma decisão discutível: é preciso dolo e a finalidade de satisfazer interesse ou sentimento pessoal. Divergir sobre a lei, os fatos ou as provas não é prevaricação."
+   ],
+   "doutrina": [
+    [
+     "Crime de hermenêutica",
+     "É a ideia de punir alguém pela interpretação que deu à lei. Ela é rejeitada, e a decisão mantém essa rejeição."
+    ],
+    [
+     "Elemento subjetivo especial",
+     "Além do dolo, o tipo pede um fim específico: satisfazer interesse ou sentimento pessoal. Sem esse fim, não há prevaricação."
+    ],
+    [
+     "Recepção",
+     "A norma anterior a 1988 continua valendo quando seu conteúdo é compatível com a Constituição atual."
+    ]
+   ],
+   "lei": [
+    [
+     "CP, art. 319",
+     "cp-319"
+    ],
+    [
+     "CF, art. 5º",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "Segundo o STF, a independência funcional impede que membro do Ministério Público responda por prevaricação em razão de ato de sua atividade-fim.",
+    false,
+    "A independência funcional não afasta a responsabilização quando estão presentes os elementos do crime."
+   ],
+   "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1241.htm",
+   "purl": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6256479",
+   "rev": false
+  },
+  {
+   "id": "stj-914-aresp-3361521",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "AREsp 3.361.521-GO",
+   "rel": "Min. Reynaldo Soares da Fonseca",
+   "org": "Quinta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-12-01",
+   "ramo": "Processo Penal",
+   "trilhas": [
+    "pol"
+   ],
+   "tit": "Sequestro de bens em crime tributário dispensa prova de urgência",
+   "tese": "O sequestro de bens previsto no Decreto-Lei n. 3.240/1941 não exige a demonstração concreta do periculum in mora e da insuficiência dos meios fiscais de cobrança do crédito tributário.",
+   "oficial": true,
+   "caso": "O tribunal estadual negou o sequestro porque não havia prova de que os bens seriam dissipados e porque a Fazenda poderia cobrar por execução fiscal. O STJ afastou essas duas exigências.",
+   "porque": [
+    "A lei especial traz seus próprios requisitos: indícios veementes da responsabilidade e indicação dos bens. Risco de dilapidação não está entre eles.",
+    "As esferas penal e tributária são independentes. A execução fiscal não elimina a cautelar penal.",
+    "A contemporaneidade é exigência da prisão preventiva e não se estende às medidas sobre o patrimônio."
+   ],
+   "doutrina": [
+    [
+     "Medidas assecuratórias",
+     "São cautelares sobre bens, e não sobre a liberdade. Garantem a perda do produto do crime e a reparação do dano."
+    ],
+    [
+     "Periculum in mora",
+     "É o perigo da demora. Em regra, toda cautelar o exige; aqui, a lei especial dispensa a demonstração concreta."
+    ],
+    [
+     "Especialidade",
+     "Quando há lei especial sobre o tema, ela prevalece sobre a regra geral do Código."
+    ]
+   ],
+   "lei": [
+    [
+     "Decreto-Lei 3.240/1941, arts. 2º e 3º",
+     ""
+    ],
+    [
+     "CPP, art. 312",
+     "cpp-312"
+    ]
+   ],
+   "cai": [
+    "O sequestro do Decreto-Lei 3.240/1941 depende da demonstração concreta de risco de dilapidação do patrimônio. Julgue conforme o STJ.",
+    false,
+    "Bastam indícios veementes da responsabilidade e a indicação dos bens."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "https://consulta-processo.web.stj.jus.br/resultados?cn=ARESP3361521",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2256187",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.256.187-SP",
+   "rel": "Min. Sebastião Reis Júnior",
+   "org": "Sexta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-10-29",
+   "ramo": "Processo Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Ouvir a confissão do próprio acusado não é testemunho de “ouvir dizer”",
+   "tese": "Não se equipara ao testemunho de \"ouvir dizer\" o depoimento prestado em juízo por testemunha que afirma ter ouvido diretamente dos próprios acusados a declaração de que seriam responsáveis pelas agressões.",
+   "oficial": true,
+   "caso": "Em um homicídio, a testemunha não viu a agressão. Ela chegou ao local, perguntou quem eram os autores, e os próprios acusados se apresentaram. A defesa dizia que a pronúncia se apoiava só em testemunho indireto.",
+   "porque": [
+    "A informação não veio de terceiro desconhecido nem de fonte não identificada: veio dos próprios acusados.",
+    "O que o STJ considera insuficiente para levar alguém a júri é a imputação baseada apenas em relatos de terceiros, sem identificação da fonte."
+   ],
+   "doutrina": [
+    [
+     "Testemunho indireto (hearsay)",
+     "A pessoa narra o que ouviu de outra, e não o que presenciou. O problema é não dar para testar a fonte original em contraditório."
+    ],
+    [
+     "Pronúncia",
+     "É a decisão que manda o réu ao Tribunal do Júri. Pede certeza da materialidade e indícios suficientes de autoria, e não certeza da culpa."
+    ],
+    [
+     "Distinção",
+     "O tribunal mantém o entendimento anterior, mas mostra que o caso concreto é diferente."
+    ]
+   ],
+   "lei": [
+    [
+     "CPP, art. 413",
+     "cpp-413"
+    ],
+    [
+     "CPP, art. 155",
+     "cpp-155"
+    ]
+   ],
+   "cai": [
+    "O depoimento de quem ouviu dos próprios acusados que eles cometeram a agressão não se confunde com testemunho de “ouvir dizer”.",
+    true,
+    "A fonte é identificada e direta: os próprios acusados."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "https://consulta-processo.web.stj.jus.br/resultados?cn=RESP2256187",
+   "rev": false
+  },
+  {
+   "id": "stj-914-ar-8003",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "AR 8.003-SC",
+   "rel": "Min. Daniela Teixeira",
+   "org": "Segunda Seção",
+   "vot": "maioria",
+   "julg": "2026-12-03",
+   "ramo": "Processo Civil",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Publicação sem o nome do advogado indicado permite rescindir a decisão",
+   "tese": "A ausência de publicação da decisão rescindenda em nome dos advogados expressamente indicados configura violação literal ao comando do art. 272, § 2º, do CPC, impondo a rescisão do comando transitado em julgado a fim de se oportunizar nova publicação.",
+   "oficial": true,
+   "caso": "A decisão foi publicada sem o nome dos advogados que a parte havia indicado e transitou em julgado. A parte usou a ação rescisória para desfazer o trânsito.",
+   "porque": [
+    "O CPC diz que os nomes dos advogados são indispensáveis na publicação, sob pena de nulidade.",
+    "Sem a intimação correta, a parte perde a chance de recorrer. Isso fere o contraditório e a ampla defesa.",
+    "O resultado prático é nova publicação, com os nomes certos."
+   ],
+   "doutrina": [
+    [
+     "Ação rescisória",
+     "É a ação que desfaz decisão já transitada em julgado, só nas hipóteses que a lei lista. Uma delas é a violação manifesta de norma jurídica."
+    ],
+    [
+     "Nulidade e prejuízo",
+     "Em regra, só se anula o ato que causou prejuízo. Aqui o prejuízo é claro: a parte ficou sem prazo para se defender."
+    ]
+   ],
+   "lei": [
+    [
+     "CPC, art. 272, § 2º",
+     "cpc-272"
+    ],
+    [
+     "CF, art. 5º, LV",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "Cabe rescindir a decisão transitada em julgado quando a publicação deixou de trazer o nome dos advogados expressamente indicados.",
+    true,
+    "Para a Segunda Seção, há violação literal do art. 272, § 2º, do CPC."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "https://consulta-processo.web.stj.jus.br/resultados?cn=AR8003",
+   "rev": false
+  },
+  {
+   "id": "stf-1240-adi-7717",
+   "trib": "STF",
+   "inf": 1240,
+   "div": "2026-12-10",
+   "proc": "ADI 7.717/DF",
+   "rel": "Min. Nunes Marques",
+   "org": "Plenário",
+   "vot": "maioria",
+   "julg": "2026-11-26",
+   "ramo": "Constitucional",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Porte de arma da guarda municipal pode depender de requisitos próprios",
+   "tese": "É constitucional – por não conter restrição arbitrária e por se mostrarem razoáveis e proporcionais as exigências legais de formação técnica, controle interno e fiscalização – a norma que condiciona o porte de arma de fogo dos integrantes das guardas municipais a requisitos específicos, não exigidos dos integrantes das Forças Armadas e das polícias (art. 6º, §§ 3º e 4º, da Lei nº 10.826/2003).",
+   "oficial": true,
+   "caso": "A ação questionava por que as guardas municipais precisam cumprir exigências que não se aplicam às Forças Armadas e às polícias. O STF julgou o pedido improcedente.",
+   "porque": [
+    "As exigências valem para toda a categoria. Não excluem parte das guardas, como fazia o critério de população, derrubado na ADI 5.538 e na ADC 38.",
+    "Formação, controle interno e fiscalização têm relação direta com o uso de arma de fogo.",
+    "Condicionar o porte não é proibir."
+   ],
+   "doutrina": [
+    [
+     "Isonomia",
+     "Tratar de forma diferente é permitido quando há uma razão objetiva ligada à finalidade da norma."
+    ],
+    [
+     "Proporcionalidade",
+     "Examina se a medida é adequada, necessária e equilibrada em relação ao direito restringido."
+    ],
+    [
+     "Segurança pública",
+     "O tema aparece junto com o art. 144 da Constituição, que teve o caput alterado em 2026. Leia o texto novo."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 10.826/2003, art. 6º, §§ 3º e 4º",
+     "desarm-6"
+    ],
+    [
+     "CF, art. 144",
+     "cf-144"
+    ]
+   ],
+   "cai": [
+    "É constitucional condicionar o porte de arma dos guardas municipais à formação em estabelecimento de ensino de atividade policial e à existência de controle interno.",
+    true,
+    "O STF considerou as exigências razoáveis e proporcionais."
+   ],
+   "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1240.htm",
+   "purl": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7038016",
+   "rev": false
+  },
+  {
+   "id": "stf-1240-tema-309",
+   "trib": "STF",
+   "inf": 1240,
+   "div": "2026-12-10",
+   "proc": "RE 656.558 ED/SP (Tema 309 RG)",
+   "rel": "Min. Dias Toffoli; redator Min. Alexandre de Moraes",
+   "org": "Plenário",
+   "vot": "maioria, neste ponto",
+   "julg": "2026-11-23",
+   "ramo": "Administrativo",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Improbidade culposa acabou, mas o dever de ressarcir continua",
+   "tese": "A declaração de inconstitucionalidade da modalidade culposa do ato de improbidade administrativa (Tema 309 RG) não afasta a obrigação de ressarcimento do dano ao erário, independentemente da data da condenação. Também não alcança as condenações por ato culposo transitadas em julgado até 25.10.2021, que conservam todos os seus efeitos, inclusive quanto à execução integral das sanções.",
+   "oficial": true,
+   "caso": "Depois de afastar a improbidade por culpa, o STF precisou dizer o que acontece com quem já havia sido condenado e com o prejuízo causado aos cofres públicos.",
+   "porque": [
+    "Ressarcir não é punição. É a consequência civil de repor o patrimônio público.",
+    "Sem dolo não há improbidade nem suas sanções, mas o dano causado por culpa ainda gera responsabilidade civil.",
+    "Condenações definitivas até 25/10/2021 ficam protegidas pela coisa julgada, no mesmo critério do Tema 1.199."
+   ],
+   "doutrina": [
+    [
+     "Sanção e reparação",
+     "A sanção pune o agente; a reparação recompõe o prejuízo. Uma pode cair e a outra permanecer."
+    ],
+    [
+     "Coisa julgada",
+     "Garante estabilidade à decisão definitiva, inclusive a força para executá-la."
+    ],
+    [
+     "Modulação de efeitos",
+     "É a escolha do momento a partir do qual a decisão do STF produz efeitos, por segurança jurídica."
+    ]
+   ],
+   "lei": [
+    [
+     "CF, art. 37, § 5º",
+     ""
+    ],
+    [
+     "CF, art. 5º, XXXVI",
+     "cf-5"
+    ],
+    [
+     "Lei 8.429/1992",
+     ""
+    ]
+   ],
+   "cai": [
+    "Afastada a improbidade culposa, o agente que causou dano ao erário por negligência fica livre também do dever de ressarcir.",
+    false,
+    "O ressarcimento tem natureza civil e não depende de dolo."
+   ],
+   "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1240.htm",
+   "purl": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4138258",
+   "rev": false
+  },
+  {
+   "id": "stf-1240-adi-6002",
+   "trib": "STF",
+   "inf": 1240,
+   "div": "2026-12-10",
+   "proc": "ADI 6.002/DF",
+   "rel": "Min. Cristiano Zanin",
+   "org": "Plenário",
+   "vot": "maioria",
+   "julg": "2026-11-25",
+   "ramo": "Trabalho",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Reclamação trabalhista: pedido precisa ter valor, mas cabe estimativa",
+   "tese": "É constitucional a exigência de que cada pedido formulado na reclamação trabalhista seja certo, determinado e acompanhado da indicação de seu valor, desde que se admita a apresentação de estimativa quando inviável a liquidação prévia e seja oportunizada a correção da petição inicial antes da extinção do processo sem resolução do mérito.",
+   "oficial": true,
+   "caso": "A ação atacava a regra da Reforma Trabalhista que exige pedido com valor, sob pena de extinção. O STF manteve a regra, com interpretação conforme à Constituição.",
+   "porque": [
+    "Exigir requisitos razoáveis não nega o acesso à Justiça: ajuda a defesa, a conciliação e a duração razoável do processo.",
+    "Quando não dá para calcular antes, vale a estimativa fundamentada, e ela não limita a condenação.",
+    "Fora desses casos, o valor indicado limita a condenação.",
+    "Antes de extinguir, o juiz deve dar prazo para emendar. A orientação vale para ações propostas a partir da publicação da ata."
+   ],
+   "doutrina": [
+    [
+     "Interpretação conforme",
+     "O tribunal mantém o texto da lei, mas fixa o único sentido compatível com a Constituição."
+    ],
+    [
+     "Congruência",
+     "O juiz decide nos limites do que foi pedido."
+    ],
+    [
+     "Primazia do mérito",
+     "Defeito que dá para corrigir deve ser corrigido, e não usado para encerrar o processo."
+    ]
+   ],
+   "lei": [
+    [
+     "CLT, art. 840",
+     "clt-840"
+    ],
+    [
+     "CPC, art. 321",
+     "cpc-321"
+    ],
+    [
+     "CPC, art. 324",
+     "cpc-324"
+    ],
+    [
+     "CF, art. 5º, XXXV",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "Antes de extinguir a reclamação trabalhista por falta de indicação do valor do pedido, deve ser dada oportunidade de emendar a inicial.",
+    true,
+    "O STF aplicou o art. 321 do CPC e exigiu a emenda antes da extinção."
+   ],
+   "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1240.htm",
+   "purl": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5537399",
+   "rev": false
+  },
+  {
+   "id": "stj-911-resp-2294353",
+   "trib": "STJ",
+   "inf": 911,
+   "div": "2026-11-24",
+   "proc": "REsp 2.294.353-PR",
+   "rel": "Min. Sebastião Reis Júnior",
+   "org": "Sexta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-10-22",
+   "ramo": "Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Furto privilegiado olha o valor da coisa, não o estrago",
+   "tese": "O “pequeno valor da coisa furtada” é o valor do bem subtraído. Os danos causados durante o crime, como o rompimento de obstáculo, não entram na conta.",
+   "oficial": false,
+   "caso": "O tribunal de origem negou o furto privilegiado porque somou o conserto do alarme e da janela ao valor do bem levado.",
+   "porque": [
+    "A lei fala em valor da coisa furtada, e não em prejuízo total.",
+    "Somar os danos ampliaria a norma contra o réu, o que a legalidade estrita não permite.",
+    "Os danos podem pesar na escolha do benefício, mas não afastam o privilégio."
+   ],
+   "doutrina": [
+    [
+     "Legalidade estrita",
+     "Norma penal não pode ser ampliada para prejudicar o réu."
+    ],
+    [
+     "Furto qualificado-privilegiado",
+     "A Súmula 511 do STJ admite o privilégio no furto qualificado quando o réu é primário, a coisa é de pequeno valor e a qualificadora é objetiva."
+    ]
+   ],
+   "lei": [
+    [
+     "CP, art. 155",
+     "cp-155"
+    ],
+    [
+     "CP, art. 1º",
+     "cp-1"
+    ]
+   ],
+   "cai": [
+    "Os danos causados para romper o obstáculo não integram o “pequeno valor da coisa furtada” do furto privilegiado.",
+    true,
+    "Conta apenas o valor da coisa subtraída."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "https://consulta-processo.web.stj.jus.br/resultados?cn=RESP2294353",
+   "rev": false
+  },
+  {
+   "id": "stj-909-hc-1092822",
+   "trib": "STJ",
+   "inf": 909,
+   "div": "2026-11-10",
+   "proc": "AgRg no HC 1.092.822-RS",
+   "rel": "Min. Rogerio Schietti",
+   "org": "Sexta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-08-26",
+   "ramo": "Penal",
+   "trilhas": [
+    "pol"
+   ],
+   "tit": "Arma apreendida com droga nem sempre aumenta a pena do tráfico",
+   "tese": "A causa de aumento da Lei de Drogas pelo uso de arma exige nexo entre a arma e o tráfico. Com esse nexo, o crime de arma é absorvido; sem ele, há dois crimes em concurso material.",
+   "oficial": false,
+   "caso": "A arma foi apreendida junto com drogas, mas ficou entendido que o réu a guardava para terceiro, sem ligação com o tráfico. As duas condenações foram mantidas.",
+   "porque": [
+    "Pela tese do Tema 1.259, encontrar arma e droga no mesmo lugar não basta para a majorante.",
+    "É preciso mostrar que a arma servia para garantir, proteger ou facilitar o tráfico."
+   ],
+   "doutrina": [
+    [
+     "Consunção",
+     "O crime-meio é absorvido pelo crime-fim quando faz parte do caminho para praticá-lo."
+    ],
+    [
+     "Concurso material",
+     "Condutas independentes geram crimes independentes, e as penas são somadas."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 11.343/2006, art. 40, IV",
+     ""
+    ],
+    [
+     "Lei 10.826/2003, art. 16",
+     ""
+    ]
+   ],
+   "cai": [
+    "A simples apreensão de arma no mesmo contexto da droga autoriza a majorante do art. 40, IV, da Lei 11.343/2006.",
+    false,
+    "Exige-se nexo finalístico entre a arma e o tráfico."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-909-hc-1056253",
+   "trib": "STJ",
+   "inf": 909,
+   "div": "2026-11-10",
+   "proc": "AgRg no HC 1.056.253-PE",
+   "rel": "Min. Rogerio Schietti",
+   "org": "Sexta Turma",
+   "vot": "maioria",
+   "julg": "2026-08-04",
+   "ramo": "Processo Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Reconhecimento de suspeito com cicatriz precisa evitar indução",
+   "tese": "Quando o suspeito tem marca que chama atenção, como cicatriz ou tatuagem, é possível cobrir essa parte do corpo em todos os apresentados, para não induzir quem reconhece.",
+   "oficial": false,
+   "caso": "A vítima descreveu uma cicatriz no rosto, e o réu era o único dos apresentados que a tinha. A condenação se apoiava só no reconhecimento fotográfico, feito sem seguir o CPP. O STJ concluiu pela absolvição.",
+   "porque": [
+    "Reconhecimento feito fora do art. 226 do CPP não sustenta condenação, nem quando repetido em juízo.",
+    "Não havia outra prova que confirmasse a autoria.",
+    "A memória é frágil, e a apresentação sugestiva aumenta o risco de erro."
+   ],
+   "doutrina": [
+    [
+     "Prova irrepetível",
+     "O primeiro reconhecimento contamina os seguintes, porque a memória passa a guardar o rosto mostrado."
+    ],
+    [
+     "Falsas memórias",
+     "A vítima pode errar com convicção sincera. Por isso, o procedimento importa tanto quanto a certeza dela."
+    ]
+   ],
+   "lei": [
+    [
+     "CPP, art. 226",
+     "cpp-226"
+    ],
+    [
+     "CPP, art. 157",
+     "cpp-157"
+    ]
+   ],
+   "cai": [
+    "O reconhecimento feito sem observar o art. 226 do CPP fica validado se a vítima o confirmar em juízo.",
+    false,
+    "A confirmação em juízo não conserta o reconhecimento viciado."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  }
+ ]
+}
