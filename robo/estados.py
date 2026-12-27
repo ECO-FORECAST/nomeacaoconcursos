@@ -210,6 +210,9 @@ def le_goias(B):
             for r in R:
                 if any(c[0] for c in r):I.append(dict(x='¦'+'¦'.join(c[0].replace('¦','/') or ' ' for c in r)+'¦',c=None,viva=1,N=[]))
             continue
+        # observação escrita como texto comum (páginas antigas)
+        nt=[x.strip() for x in b['v'].split('\n') if re.match(r'^\s*[-–]\s*(Acresc|Reda[cç]|Revog|Inclu[ií]|Vide\b|Declarad|Promulg|Suprimid|Constitu[ií]d|Renumerad|Nova reda)',x)]
+        if nt:b=dict(b,n=b['n']+nt,v='\n'.join(x for x in b['v'].split('\n') if x.strip() not in nt))
         N=[x for x in map(ngo,b['n']) if x];v=[x.strip() for x in b['v'].split('\n') if re.search(r'\w',x)];s=[x.strip() for x in b['s'].split('\n') if re.search(r'\w',x)]
         v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
         if len(v)==1 and s:
@@ -221,7 +224,7 @@ def le_goias(B):
             continue
         L=v or s
         for k,x in enumerate(L):
-            c,lb=cam(x);I.append(dict(x=x,c=c,lb=lb,viva=bool(v),N=N if k==len(L)-1 else [],dv=dv,dr=dr,rv=next((y for y in N if y.startswith('(Revogad')),'')))
+            c,lb=cam(x);I.append(dict(x=x,c=c,lb=lb,viva=bool(v),N=N if k==len(L)-1 else [],dv=dv,dr=dr,rv=next((y for y in N if y.startswith('(Revogad')),'(Revogado)' if any(re.search('(?i)revogad',y) for y in b['n']) else ''),inc=next((y for y in N if 'inconstit' in y.lower()),'')))
     G={}
     for k,a in enumerate(I):
         if a['c']:G.setdefault(a['c'],[]).append(k)
@@ -234,7 +237,10 @@ def le_goias(B):
             if r is not None:ok[r]=f"{I[r]['lb']} {I[r]['rv']}"
             continue
         if w is None:
-            susp.append((c,I[K[0]]['x'][:140]));continue
+            r=next((k for k in K if I[k]['inc']),None)
+            if r is not None:ok[r]=f"{I[r]['lb']} {I[r]['inc']}";continue
+            if c[1]=='§u' and any(g[:1]==c[:1] and g[1]=='§1' and any(I[k]['viva'] for k in G[g]) for g in G):continue   # virou § 1º
+            susp.append((c,I[K[0]]['x'][:140]));ok[K[0]]=f"{I[K[0]]['lb']} (sem texto em vigor: riscado na página oficial do Estado)";continue
         novas=[k for k in K if not I[k]['viva'] and I[k]['dv']>I[w]['dv']]
         if novas:susp.append((c,'riscada mais nova que a viva: '+I[novas[0]]['x'][:100]+' || '+I[w]['x'][:60]))
         if len(vv)>1 and sum(I[k]['dv']==I[w]['dv'] for k in vv)>1:susp.append((c,'duas vivas da mesma data: '+' || '.join(I[k]['x'][:70] for k in vv)))
@@ -247,7 +253,7 @@ def le_goias(B):
         if k not in ok or a['c'][0] in artm and any(a['c'][1:]):continue
         o.append(ok[k] if ok[k] else a['x']+(' '+' '.join(dict.fromkeys(n for n in a['N'] if not n.startswith('(Revogad'))) if a['N'] else ''))
     return o,[s for s in susp if s[0][0] not in artm]
-GOCONF={'go20756','go16901'}   # já conferidas; as outras só entram depois da conferência
+GOCONF={'go20756','go16901','goce','goadct'}   # já conferidas; as outras só entram depois da conferência
 def goias(g,S,rel,dia,publica=True):
     import leis,sumulas as Z
     R=[]
@@ -262,19 +268,16 @@ def goias(g,S,rel,dia,publica=True):
             i=next((i for i,l in enumerate(V) if re.match(r'^Art\. ?1[ºo°.]',l)),0)
             partes=[(lid,sg,nome,V,rot)]
             if len(B)<30:R.append('HTML '+g.evaluate("(document.querySelector('.folha')||document.body).outerHTML.replace(/\\s+/g,' ')")[:5000])
-            for c,x in susp:   # vizinhança do caso em dúvida, para conferir na mão
-                t=x.split(': ',1)[-1][:60];k=next((k for k,b in enumerate(B) if 'v' in b and (t in b['s'] or t in b['v'])),None)
-                R.append(f"  ? {c}")
-                if k is not None:R+=[f"      {'>>' if z==k else '  '} v={b.get('v','')[:90]!r} s={b.get('s','')[:90]!r} {[n[:150] for n in b.get('n',[])]}" for z,b in enumerate(B[max(0,k-2):k+3],max(0,k-2))]
+            R+=[f"  ? {'.'.join(str(z) for z in c if z)}: {x[:110]}" for c,x in susp]
             if lid=='goce':
                 k=next((j for j in range(i+50,len(V)) if re.match(r'(?i)^ATO DAS DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS TRANSIT',V[j])),None);R.append(f'ADCT na linha {k} de {len(V)}: {V[k-2:k+3] if k else None}')
                 if k:V[k+1]=re.sub(r'^Art\. 11º O Governador','Art. 1º O Governador',V[k+1])
                 if k:partes=[(lid,sg,nome,V[:k],rot),('goadct','ADCT de Goiás','Disposições Transitórias da Constituição de Goiás',V[k:],rot)]
             for lid,sg,nome,W,rot in partes:
                 T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
-                if lid=='goadct':R+=[f"  adct {b['v'][:100]!r} s={b['s'][:100]!r} {[n[:120] for n in b['n']]}" for b in B[-420:] if 'v' in b and re.match(r'Art\. ?4[3-9]',b['v'] or b['s'])]
-                if lid=='go8033':R+=['  8033 '+x[:160] for x in W if re.match(r'Art\. ?\d',x)][:12]
+                if lid=='go8033':R+=[f"  8033 v={b['v'][:120]!r} s={b['s'][:120]!r} {[n[:110] for n in b['n']]}" for b in B if 'v' in b and re.search(r'Art\.? ?(6|99|100)\b|^.{0,3}(6|99|100)[º. ]',b['v']+' '+b['s'])]
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
+                R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('39','48','51','57','58','75','92-A'),'goadct':('1','40','45','46'),'go8033':('1','2','11','30','90','99','129')}.get(lid,())]
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
                 if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
         except Exception:
