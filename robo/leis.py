@@ -336,7 +336,10 @@ def main():
                             if certo(x,n,y):txt,u0=x,cb.split('#')[0]
                     break
                 if not txt:falhas+=1;rel.append(f'NÃO ABRIU  {num} {nome}: {st}');continue
-                K[lid]=u0;it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num,lid=lid)
+                K[lid]=u0
+                try:it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num,lid=lid)
+                except Exception as e:
+                    import traceback;it,pr,q,av=None,['erro no robô: '+traceback.format_exc()[-400:].replace('\n',' ')],[],''
                 if lid=='d57663' and it:av='Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.'
                 na=sum(a.get('n','x')[0].isdigit() for a in it) if it else 0
                 if pr and re.search('norma revogada|promulgado que',' '.join(pr)):
@@ -396,4 +399,7 @@ def main():
     subprocess.run(['git','add','-A','--','lei-*.json','robo'])  # inclui as leis retiradas
     o=[r for r in rel if not r.startswith('OK')]
     open('robo/leis_curta.txt' if curta else 'robo/leis_ultimo.txt','w').write(f'{dia}: {ok} aprovadas, {sum(r.startswith("REPROVADA") for r in rel)} reprovadas, {falhas} não abriram\n\n'+'\n'.join(o)+'\n\n== APROVADAS ==\n'+'\n'.join(r for r in rel if r.startswith('OK'))+'\n')
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try:main()
+    except Exception:
+        import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
