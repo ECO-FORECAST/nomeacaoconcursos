@@ -274,7 +274,11 @@ def selecao(banca, host):
         t = texto(p)
         tit = limpo(' '.join(x.get_text(' ') for x in p.select('h1,h2')[:4]))
         tit = re.sub(r'^(/ )?Concursos( /)?', '', tit, flags=re.I).strip()
-        if not (ORGAO.search(tit) or FED.search(sem(tit))):
+        h = [limpo(x.get_text(' ')) for x in p.select('h1,h2')]
+        h = [x for x in h if re.search(r'/20\d\d', x) and (ORGAO.search(x) or FED.search(sem(x)))]
+        if h:
+            tit = h[0]
+        elif not (ORGAO.search(tit) or FED.search(sem(tit))):
             c = [limpo(x.get_text(' ')) for x in p.select('h1,h2,h3,h4,h5,strong')]
             c = [x for x in c if ORGAO.search(x) and 8 < len(x) < 170 and not re.search(r'^inscri|edital completo|política', x, re.I)]
             q = NOMEORG.search(t[:2500])
@@ -430,7 +434,7 @@ def geral(banca, lista, rx, lidos):
 
 def diarios(lidos):
     """Diários oficiais dos municípios, pela API aberta do Querido Diário (Open Knowledge Brasil)."""
-    API, feitos = 'https://api.queridodiario.ok.org.br/gazettes', lidos.setdefault('_qd', {})
+    API, feitos = 'https://api.queridodiario.org.br/gazettes', lidos.setdefault('_qd', {})
     desde = AGORA.date() - dt.timedelta(days=45 if not feitos else 8)
     G = {}
     for q in ('"concurso público" + "período de inscrição" + edital', '"concurso público" + "período de inscrições" + edital', '"edital de concurso público" + inscrições + "nível superior"', '"edital de abertura" + "concurso público" + inscrições', '"abertura de concurso público" + inscrições'):
@@ -672,8 +676,8 @@ def nome(o):
     o = re.sub(r'(?i)^(e )?\d{1,3}(/\d{4})?( e \d+/\d{4})? ', '', o)
     o = re.sub(r'(?i)^(prfeitura|perfeitura|prefeitura)\b', 'Prefeitura', o)
     o = re.sub(r'\bd([EAO]S?)\b', lambda m: 'd' + m[1].lower(), re.sub(r'(?i)\bmuncicipal\b', 'Municipal', o))
-    o = re.sub(r'(?i)\s*/\s*(sp|mg)$', '', o)
-    o = re.sub(r'(?i)\s*-?\s*\bcnpj\b.*$|\s+estado de s[ãa]o paulo\b.*$|\s*-\s*(prefeitura|c[âa]mara)( municipal)?\s*$', '', o)
+    o = re.sub(r'(?i)\s*-?\s*\bcnpj\b.*$|(?<!\bdo)(?<!\bda)(?<!\bno)(?<!\bpelo)\s+estado de s[ãa]o paulo\b.*$|\s*[-–]\s*(prefeitura|c[âa]mara)( municipal)?\s*$|\s*[–-]\s*faperp\s*$', '', o)
+    o = re.sub(r'(?i)\s*[/–-]\s*(rn|pb|pi|ce|sp|mg|pr)\b(?=$|\s*[-–]\s| edital).*$', '', o) if re.match(r'(?i)(prefeitura|c[âa]mara)', o) else o
     o = ' '.join((w.lower() if w.lower() in PEQ else w.capitalize()) if len(w) > 1 and w.isupper() and re.match(r'(?i)(prefeitura|c[âa]mara|munic|saae|samae)', o) and w not in ('SAAE', 'SAMAE') and w not in UFS else w for w in o.split())
     o = re.sub(r'(?i)prefeitura (municipal|do munic[ií]pio) d', 'Prefeitura d', o)
     o = re.sub(r'\s+(MG|SP|SC|PR|RS|RJ|ES|GO|TO|MT|MS|BA|PE|PB|RN|CE|MA|PI)$', '', o) if re.match(r'(?i)(prefeitura|c[âa]mara|saae)', o) else o
@@ -711,7 +715,7 @@ def main():
         if chave(x) not in tem and x.get('ate', '') >= HOJE:
             velho['itens'].append({**x, 'desde': x.get('desde') or HOJE})
     for x in velho['itens']:
-        x['org'] = nome(x['org']) if re.search(r' dE | - Prefeitura|[A-ZÀ-Ú]{6,}', x['org']) or x['org'].endswith((' Mg', '/sp')) else x['org']
+        x['org'] = nome(x['org']) if re.match(r'(?i)(prefeitura|c[âa]mara)', x['org']) and (re.search(r' dE | - Prefeitura|[A-ZÀ-Ú]{6,}', x['org']) or x['org'].endswith((' Mg', '/sp'))) else x['org']
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
