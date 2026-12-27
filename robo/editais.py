@@ -274,6 +274,14 @@ def selecao(banca, host):
             pass
     out = []
     for n, u in list(L.items())[:60]:
+        out.append(ficha(banca, u))
+        time.sleep(.3)
+    return out
+
+
+def ficha(banca, u):
+    out = []
+    if 1:
         p = pagina(u)
         t = texto(p)
         tit = limpo(' '.join(x.get_text(' ') for x in p.select('h1,h2')[:4]))
@@ -293,8 +301,7 @@ def selecao(banca, host):
         m = re.search(r'Inscri[cç][õo]es:? (?:de )?(\d\d/\d\d/\d{4})(?: \d\d:\d\d)? a (\d\d/\d\d/\d{4})', t)
         v = re.search(r'(\d[\d.]*) (?:QUANTIDADE DE )?vagas?\b', t, re.I)
         out.append(item(banca, u, tit, iso(m[1]) if m else '', iso(m[2]) if m else '', pdfs(p, u), t[:6000], v[1].replace('.', '') if v and not re.fullmatch(r'20[23]\d', v[1]) else ''))
-        time.sleep(.3)
-    return out
+    return out[0]
 
 
 GESTOR = {'Legalle': 'https://portal.editais.legalleconcursos.com.br', 'Império': 'https://portal.imperioconcursos.com.br', 'Versátil': 'https://portal.versatilsolucoesadm.com.br', 'CEPASF': 'https://portal.cepasf.com.br', 'CMM': 'https://portal.cmmconcursos.com.br', 'Fênix': 'https://portal.fenix.selecao.site', 'GL Consultoria': 'https://portal.glconsultoria.com.br', 'MB Gestão Pública': 'https://portal.mbgestaopublica.com.br', 'Progestap': 'https://portal.progestap.com.br', 'Prefeitura de São Félix do Araguaia': 'https://portal.saofelixdoaraguaia.selecao.site'}
@@ -497,6 +504,77 @@ def diarios(lidos):
                 continue
             vis.add(q)
             out.append({**item(a['banca'], u, a['org'], a['de'], a['ate'], [], a['trecho'], uf=a['uf'], cargos=a['cargos']), 'ed': u, 'dou': 1, 'qd': 1, 'geral': 1})
+    return out
+
+
+NOTICIA = 'https://noticiasconcursos.com.br/calendario/'
+IMPRENSA = re.compile(r'noticiasconcursos|facebook|instagram|whatsapp|wa\.me|twitter|//x\.com|youtube|linkedin|t\.me|telegram|google|threads|pinterest|planalto|gov\.br/(mec|gestao|anpd)|agenciabrasil|atlaspublico|cloudfront|apple\.com', re.I)
+
+
+RECUSA = re.compile(r'quadrix|access|objetivas|igeduc|itame|avancasp|indepac|consulpam|ibfc|ibam|idcap|ibest|fundatec|idecan|vunesp|institutoaocp|consulplan|cesgranrio|abcp|aplicativa|ipell|inbraedem|institutoselecao|concursosjcm|selecon-mt|univali|vicentenelson|w2consultores|consesp|fafipa|universidadepatativa', re.I)
+
+
+def pista(lidos):
+    """O calendário de notícias só avisa que o concurso existe. O que vai para o site é lido na página oficial."""
+    M = lidos.setdefault('_pista', {'dia': '', 'mat': {}, 'faltam': []})
+    if M['dia'] == HOJE:
+        return []
+    if not permite(NOTICIA):
+        log.append('Notícias Concursos: o site não autoriza')
+        return []
+    d, L = pagina(NOTICIA), {}
+    for e in d.select('.c'):
+        t, a = texto(e), e.find('a', href=True)
+        m = re.search(r'[ÚU]ltimo dia: ?(\d\d/\d\d/\d{4})', t)
+        if a and m and iso(m[1]) >= HOJE and 'superior' in t.lower():
+            b = re.search(r'Banca: (.{2,60}?)(?= (?:[A-Z]{2}\b)|$| ·)', t)
+            L.setdefault(urljoin(NOTICIA, a['href']).split('?')[0], (limpo(a.get_text(' '))[:150], b[1] if b else '', iso(m[1])))
+    log.append(f'Notícias Concursos: {len(L)} matérias com prazo aberto e nível superior')
+    if not L:
+        return []
+    of = {}
+    for u, (tit, b, ate) in L.items():
+        if u not in M['mat']:
+            try:
+                p = pagina(u)
+            except Exception:
+                continue
+            c = p.find('article') or p
+            M['mat'][u] = dict(em=HOJE, l=[[limpo(x.get_text(' '))[:80], x['href'].split('#')[0]] for x in c.select('a[href^="http"]') if not IMPRENSA.search(x['href'])][:12])
+            time.sleep(1.5)
+        for _, h in M['mat'][u]['l']:
+            of.setdefault(h, (tit, b))
+    out, falta = [], []
+    for h, (tit, b) in of.items():
+        host = urlparse(h).netloc.replace('www.', '')
+        if urlparse(h).path.strip('/') in ('', 'concursos', 'site', 'index.php', 'concurso') or re.search(r'\.pdf$', h, re.I):
+            falta.append(f'só a página inicial | {tit} | {h}')
+            continue
+        try:
+            if RECUSA.search(host) or M.setdefault('recusa', {}).get(host, '') > (AGORA.date() - dt.timedelta(days=30)).isoformat() or not permite(h):
+                raise PermissionError('robots')
+            if re.search(r'/informacoes/\d+', h):
+                x = ficha(host, h)
+            else:
+                p = pagina(h)
+                t = texto(p)
+                ts = [limpo(p.title.get_text()) if p.title else ''] + [limpo(z.get_text(' ')) for z in p.select('h1,h2,h3,h4')[:8]]
+                q = next((z for z in ts if ORGAO.search(z) and 8 < len(z) < 170), '')
+                m = NOMEORG.search(q)
+                de, ate = periodo(t)
+                if not ate:
+                    k = re.search(r'inscri[cç][õo]es:?[^\d]{0,60}(\d\d/\d\d/\d{4})[^\d]{1,25}(?:\d\d[:h]\d\d[^\d]{0,20})?(\d\d/\d\d/\d{4})', t, re.I)
+                    if k and not OUTRA.search(k[0]):
+                        de, ate = iso(k[1]), iso(k[2])
+                x = item(host, h, m[1] if m else q, de, ate, pdfs(p, h), t[:6000])
+            out.append({**x, 'geral': 1, 'pista': 1})
+        except Exception as e:
+            if '403' in str(e):                       # recusou: não insiste por 30 dias
+                M.setdefault('recusa', {})[host] = HOJE
+            falta.append(f'{"a banca recusa robô" if "403" in str(e) or "robots" in str(e) else "página não abriu"} | {tit} | {h}')
+        time.sleep(.6)
+    M.update(dia=HOJE, faltam=sorted(set(falta)), mat={u: v for u, v in M['mat'].items() if u in L})
+    log.append(f'Notícias Concursos: {len(of)} links oficiais, {len(out)} lidos, {len(M["faltam"])} sem leitura')
     return out
 
 
@@ -728,7 +806,7 @@ def main():
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
-    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('Diário Oficial da União', lambda: dou(lidos)), ('Diários municipais', lambda: diarios(lidos))] + [('página ' + b, lambda b=b, l=l, x=x: geral(b, l, x, lidos)) for b, l, x in GERAIS]
+    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('Diário Oficial da União', lambda: dou(lidos)), ('Diários municipais', lambda: diarios(lidos)), ('Pistas', lambda: pista(lidos))] + [('página ' + b, lambda b=b, l=l, x=x: geral(b, l, x, lidos)) for b, l, x in GERAIS]
     with cf.ThreadPoolExecutor(12) as ex:
         fs = {ex.submit(f): b for b, f in T}
         for f in cf.as_completed(fs):
@@ -817,6 +895,8 @@ def main():
             n['desde'] = HOJE
         if not n.get('jur') and (JUR & set(lista) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad', sem(n['cargos'] + ' ' + n['org']))):
             n['jur'] = 1
+        if EM_PROVA and x.get('geral') and not x.get('qd') and any(y['uf'] == uf and sem(y['org']) == sem(limp) and y['ate'] == ate for y in list(antes.values()) + novos) and not a:
+            continue
         if EM_PROVA and x.get('geral') and not x.get('qd') and x['banca'] not in APROVADAS and not a:
             prova.append(f"{uf} {esf} | {limp} | {cg} | {x['banca']} | {de} a {ate} | {x['pag']} | {x['ed'] or 'SEM PDF'}")
             continue
@@ -849,9 +929,9 @@ def main():
     SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
     lidos.pop('_qd', 0)
     lidos['_qd5'] = {u: v for u, v in lidos.get('_qd5', {}).items() if v['em'] > (AGORA.date() - dt.timedelta(days=60)).isoformat()}
-    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
+    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5', '_pista') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
-    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
+    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Faltando (pista sem confirmação oficial)', *lidos.get('_pista', {}).get('faltam', []), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
 
 
