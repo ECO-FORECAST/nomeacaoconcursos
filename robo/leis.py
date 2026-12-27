@@ -9,7 +9,7 @@ JS='''()=>{const c=new Map(),risc=e=>{if(!e||e===document.body)return false;if(c
 const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),N=[];while(w.nextNode())N.push(w.currentNode);
 for(const n of N){const p=n.parentElement;if(!p||/^(SCRIPT|STYLE)$/.test(p.tagName))continue;if(n.data.trim()&&risc(p))n.data=' ⟦'+n.data.replace(/[⟦⟧]/g,'').replace(/\\s+/g,' ').trim()+'⟧ '}
 return document.body.innerText}'''
-SIG=re.compile(r'^\W*(Bras[ií]lia|Rio de Janeiro|Pal[aá]cio|Senado Federal|C[aâ]mara dos Deputados|Congresso Nacional|Belo Horizonte|Rio)\b.{0,110}(\d{4}|Independ|Rep[uú]blica)',re.I)
+SIG=re.compile(r'^\W*(Bras[ií]lia|Rio de Janeiro|Pal[aá]cio|Senado Federal|C[aâ]mara dos Deputados|Congresso Nacional|Belo Horizonte|Rio)\b.{0,110}(\d{4}|Independ|Rep[uú]blica)|^\W*[A-ZÀ-Ú][a-zà-ú]+(?: [A-Za-zÀ-ú]+){0,3}, (?:em )?\d{1,2}[ºo°]? de [a-zç]+ de \d{4}\b',re.I)
 nm=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode())
 def era(y):return next((f'_ato{a}-{b}/{y}' for a,b in((2004,2006),(2007,2010),(2011,2014),(2015,2018),(2019,2022),(2023,2026)) if a<=y<=b),None)
 def urls(t,n,y):
@@ -44,7 +44,7 @@ def confere(L,it):
     p=next(i for i,l in enumerate(L) if AR.match(l));tem=set(ns)
     o1=nm(''.join((a.get('r','')+''.join(a['t'])) if 'n' in a else a['t'] for a in it));o2=nm(''.join(so(a.get('r','')+' '+' '.join(a['t'])) if 'n' in a else so(a['t']) for a in it))
     fx=re.compile(r'^\W*Arts?\.?\s*[\d.]+[ºo.]*\s*(?:a|à|e)\s*(?:Art\.? ?)?[\d.]+[\s.]*\(?Revogad')
-    m=[l for l in L[p:] if not fx.match(l) and not re.match(r'^\W*Art\.? ?\d+[º°o]?\W*\(VETADO\)\W*$',l) and nm(so(l)) and nm(so(l)) not in o2 and nm(limpa(l)) not in o1]
+    m=[l for l in L[p:] if not fx.match(l) and not re.fullmatch(r'\W*(Par[aá]grafo [uú]nico|§\W*\d+\W*(-[A-Z])?|[IVXL]+|[a-z])?\W*(vetad[oa])?\W*',so(l),re.I) and not re.match(r'^\W*Art\.? ?\d+[º°o]?\W*\(VETADO\)\W*$',l) and nm(so(l)) and nm(so(l)) not in o2 and nm(limpa(l)) not in o1]
     if m:pr.append(f'{len(m)} linhas de fora: '+' / '.join(x[:60] for x in m[:4]))
     for a in it:
         if 'n' not in a:continue
@@ -97,13 +97,29 @@ def melhor(L,rub):
     return ok[0] if ok else (b if len(b[1])<len(a[1]) else a)
 def promulgadas(resto,it):
     """partes vetadas e depois promulgadas aparecem repetidas depois da assinatura: precisam já estar no texto da lei"""
+    import difflib
     i=next((i for i,l in enumerate(resto) if re.search(r'promulg',l,re.I)),None);j=next((i for i,l in enumerate(resto) if AR.match(l)),None)
-    if i is None or j is None or i>j:return['anexo com artigos']
-    o=nm(''.join(so(a.get('r','')+' '+' '.join(a['t'])) if 'n' in a else so(a['t']) for a in it));f=[]
+    if i is None or j is None or i>j:return[] if any(re.match(r'^\W*(ANEXO|Atualiza)',l) for l in resto[:j]) else ['anexo com artigos']
+    dots=lambda x:re.sub(r'\.{4,}|\(NR\)|^[\W]+',' ',so(x));T=[(a['n'],t) for a in it if 'n' in a for t in a['t']];o=nm(''.join(so(t) for _,t in T));f=[];art=None
+    rot=lambda x:(re.match(r'^\W*(§\s*\d+|Par[aá]grafo [uú]nico|[IVXL]+(?=\s*[-–])|[a-z]\))',x) or [None])[0]
     for l in resto[j:]:
         if SIG.match(l) or re.match(r'^\W*(Este texto|ANEXO)',l):break
-        x=nm(re.sub(r'\.{4,}|\(NR\)',' ',so(l)));y=nm(re.sub(AR,'',re.sub(r'\.{4,}|\(NR\)',' ',so(l))))
-        if y and x not in o and y not in o:f.append(l[:70])
+        m=AR.match(l)
+        if m:art=str(int(m[1].replace('.','')))+m[2].replace('–','-')
+        x=nm(dots(l));y=nm(re.sub(AR,'',dots(l)))
+        if len(y)<6 or l.count('.')>len(y) or x in o or y in o or HD.match(l):continue
+        # linhas do mesmo artigo, desta lei ou da lei que ela altera
+        C=[t for n,t in T if n==art];cit=False
+        for _,t in T:
+            k=AR.match(t.replace('ʘ',''))
+            if k:cit=(str(int(k[1].replace('.','')))+k[2].replace('–','-')==art)
+            if cit:C.append(t)
+        if any(difflib.SequenceMatcher(None,y,nm(so(t)),False).ratio()>.8 for t in C):continue
+        q=rot(l) if not m else 'art'
+        viv=[t for t in C if (AR.match(t.replace('ʘ','')) if q=='art' else rot(t) and nm(rot(t))==nm(q or '#'))]
+        if any('VETADO' not in t.upper() and (len(nm(so(t)))>25 or 'evogad' in t) for t in viv):continue
+        if not viv and C and re.search('Reda[cç][aã]o dada|Revogad',' '.join(C)):continue
+        f.append(l[:70])
     return [f'promulgado que não está no texto: {len(f)}: '+' / '.join(f[:3])] if f else []
 def diag(nome,L,it,pr,txt):
     I=set()
@@ -111,7 +127,7 @@ def diag(nome,L,it,pr,txt):
         for n in m.split(', ')[:4]:
             k=[i for i,l in enumerate(L) if (x:=AR.match(l)) and x[1].replace('.','')==str(int(n)-1)]
             if k:I|=set(range(k[-1],k[-1]+9))
-            d=[x.strip()[:200] for x in txt.split('\n') if re.search(r'Arts?\W{0,3}\s*'+n+r'\b',x)][:3];DIAG.append(f'  bruto {n}: {d}')
+            d=[x.strip()[:200] for x in txt.split('\n') if re.search(r'Arts?\W{0,8}'+n+r'(?!\d)',x)][:3];DIAG.append(f'  bruto {n}: {d}')
     for q in re.findall(r"(?:linhas de fora: |artigo dentro do art\. \S+: |citação duvidosa: |repetido )(.{12,40})",'\n'.join(pr)):
         k=[i for i,l in enumerate(L) if q.split(' / ')[0][:38] in l][:2]
         for i in k:I|=set(range(i-5,i+4))
@@ -125,17 +141,21 @@ def processa(txt,rub=False,nome=''):
         return p,next((i for i in range(p+1,len(L)) if SIG.match(L[i])),None)
     p,s=corta(L)
     if p is None:return None,['não achei o art. 1º'],[],''
-    rv=next((l for l in L[:p] if re.match(r'^\W*Revogad[oa]\W',l,re.I)),None)
+    rv=next((l for l in L[:p] if re.match(r'^\W*Revogad[oa]\W',l,re.I) and not re.search(r'Medida Provis|Vig[eê]ncia encerrada',l)),None)
     if rv:return None,['norma revogada: '+rv[:90]],[],''
     resto=L[s:] if s else []
     na=lambda X:sum(bool(AR.match(l)) for l in X)
-    if s and na(resto)>=8 and na(L[p:s])<=8 and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
+    apr=s and re.search(r'(aprovad|institu|promulgad|executad)[\s\S]{0,400}(anex|apens)',' '.join(L[p:s][:12]),re.I)
+    if s and (na(resto)>=8 and na(L[p:s])<=8 or apr and na(resto)>=3) and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
         # decreto curto que aprova um regulamento ou promulga um tratado: o texto útil é o anexo
         k=next(i for i,l in enumerate(resto) if AR.match(l));i=next((i for i,l in enumerate(resto) if re.match(r'^\W*(ANEXO|REGULAMENTO|CONVEN|PACTO|PROTOCOLO|ESTATUTO|TRATADO|ACORDO)',l,re.I)),0)
         L=resto[min(i,k):];av='Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.'
         p,s=corta(L)
         if p is None:return None,['anexo sem art. 1º'],[],''
         resto=L[s:] if s else []
+    if s is None:
+        u=max((i for i in range(p,len(L)) if AR.match(L[i])),default=p)
+        s=next((i for i in range(u+1,len(L)) if re.fullmatch(r"[A-ZÀ-Ú][A-ZÀ-Ú.'\- ]{7,48}",L[i]) and not HD.match(L[i]) and L[i-1].endswith('.')),None)
     if s is None:
         s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
         if not av:pr.append('sem assinatura no fim')
@@ -148,6 +168,7 @@ def processa(txt,rub=False,nome=''):
     for a in it:
         if 'n' in a:
             a['t']=[x.replace('ʘ','') for x in a['t']];a['r']=re.sub(r'^\(?(Vigência|Produção de efeitos?)\)?(?=\s|$)(?! encerrada)\s*','',a['r'].replace('ʘ','')).strip()
+            if len(a['r'])>150 and not nart(out):a['r']='';av=(av+' ' if av else '')+'O preâmbulo está no Planalto.'
             if not rub and a['r'] and 'evogad' not in a['r'] and (HD.match(a['r']) or re.match(r'^(Da|Do|Das|Dos|DA|DO|DAS|DOS) ',a['r'])):out.append(dict(h=6,t=a['r']));a['r']=''
         else:a['t']=a['t'].replace('ʘ','')
         out.append(a)

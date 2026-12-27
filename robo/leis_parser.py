@@ -1,19 +1,20 @@
 import re,json
 def key(n):
     p=n.split('-');return (int(p[0]),*[(len(x),x) for x in p[1:]])
-AR=re.compile(r'^\W{0,3}(?:Artigo|ARTIGO|ART|Art|Ar|At|art)s?\s*[.,]?\s*[.]?\s*(\d{1,2}\.\d{3}|\d+)\s?(?:[ºª°]|o(?=[\s.\-–]))?((?:[-–][A-Z]{1,2}(?![a-zà-ú]))*)')
+AR=re.compile(r'^\W{0,3}(?:Artigo|ARTIGO|ART|Art|Ar|At|art)s?\s*[.,]*\s*[.]?\s*(?:-\s*)?(\d{1,2}\.\d{3}|\d+)\s?(?:[ºª°]|o(?=[\s.\-–]))?((?:[-–][A-Z]{1,2}(?![a-zà-ú]))*)')
 HD=re.compile(r'^(PARTE|LIVRO|T[IÍ]TULO|SUBT[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|SUBSE[CÇ][AÃ]O|SUB-?SE[CÇ][AÃ]O|DISPOSI[CÇ][OÕ]ES FINAIS E TRANSIT[OÓ]RIAS|PRE[AÂ]MBULO)\b',re.I)
 NV={'PREAMBULO':1,'PARTE':1,'LIVRO':2,'TITULO':3,'DISPOSICOES':3,'SUBTITULO':4,'CAPITULO':5,'SECAO':6,'SUBSECAO':7,'SUB-SECAO':7}
-MK=re.compile(r'^(§|Par[aá]grafo [uú]nico|[IVXLCDMl]+\s*(?:-[A-Z]{1,2})?\s*[-–—.)]|[a-z]{1,2}(?:-[A-Z])?\s*\)|\d+\s?[ºª°]|\d+\s*[-.)–]|\d+§|Pena|PENA|\(|“|"|ʘ|\.|[IVXL]+ [a-zà-ú])')
-NOTA=re.compile(r'\((?:Reda[cç][aã]o|Inclu[ií]d|Revogad|Vide|Vig[eê]ncia|Renumerad|Regulamento|Produ[cç][aã]o|Acrescid|Acrescentad|Suprimid|Express[aã]o|Promulga|Partes? mantid|Transformad|Alterad|Declarad|Revigorad|Restabelecid|Mantid|Suspens|Execu[cç][aã]o)[^()]*(?:\([^()]*\)[^()]*)*\)',re.I)
+MK=re.compile(r'^(§|Par[aá]grafo [uú]nico|[IVXLCDMl]+\s*(?:-[A-Z]{1,2})?\s*[-–—.)]|[a-z]{1,2}(?:-[A-Z])?\s*\)|\d+\s?[ºª°]|\d+\s*[-.)–]|\d+§|Pena|PENA|\d[\d.,]*$|\(|“|"|ʘ|\.|[IVXL]+ [a-zà-ú])')
+NOTA=re.compile(r'\((?:Reda[cç][aã]o|Inclu[ií]d|Revogad|Vide|Vig[eê]ncia|Renumerad|Regulamento|Produ[cç][aã]o|Acrescid|Acrescentad|Suprimid|Express[aã]o|Promulga|Partes? mantid|Transformad|Alterad|Riscad|Extint|Declarad|Revigorad|Restabelecid|Mantid|Suspens|Execu[cç][aã]o)[^()]*(?:\([^()]*\)[^()]*)*\)',re.I)
 so=lambda s:NOTA.sub('',s).strip()
+sv=lambda s:re.sub(r'Vig[eê]ncia|Regulamento|Produção de efeitos?','',so(s))
 def sem(s):
     import unicodedata
     return ''.join(c for c in unicodedata.normalize('NFD',s) if unicodedata.category(c)!='Mn').upper()
 def prep(txt):
     import unicodedata
     txt=unicodedata.normalize('NFC',txt).replace('\u00ad','').replace('\u200b','')
-    txt=re.sub(r'(?m)^(\s*)S eção',r'\1Seção',txt);txt=re.sub(r'(?m)^(\s*Art\. ?\d) (\d\.)(?=\s)',r'\1\2',txt)
+    txt=re.sub(r'(?m)^(\s*)S eção',r'\1Seção',txt);txt=re.sub(r'(?m)^(\s*)rtigo (?=\d)',r'\1Artigo ',txt);txt=re.sub(r'(?m)^(\s*Art\. ?\d) (\d\.)(?=\s)',r'\1\2',txt)
     txt=re.sub(r'\b(?=[IVXl]*l)(?=[IVXl]*[IVX])[IVXl]{2,5}\b',lambda m:m[0].replace('l','I'),txt)
     txt=re.sub(r'(?m)^\s*P A R T E +G E R A L','PARTE GERAL',txt);txt=re.sub(r'(?m)^\s*P A R T E +E S P E C I A L','PARTE ESPECIAL',txt)
     txt=re.sub(r'(?m)^(\s*Art\. ?\d+[º°o]?)([A-Z])\. ',r'\1-\2. ',txt)
@@ -25,6 +26,12 @@ def prep(txt):
             v=re.sub(r'[⟦⟧]','',l);v=re.sub(r'\s+',' ',v).strip()
             fora=re.sub(r'⟦[^⟧]*⟧','',l).strip();fora=re.sub(r'\s+',' ',fora)
             sofora=re.sub(r'Vig[eê]ncia','',so(fora)).strip(' .;:§A')
+            ma=AR.match(v)
+            if ma and not AR.match(fora) and re.match(r'^\W*(?:⟦|Art[.\s]*⟦)',l.strip()):
+                # artigo riscado por inteiro: fica o número e o motivo
+                x=re.findall(r'\(?((?:Revogad|Extint|Declarad|Execu[cç][aã]o suspensa|Suspens)[^()⟦⟧]*)\)?',l)
+                q=v[:1] in '“"‘';z=f'Art. {ma[1]}{ma[2]} ('+(x[-1].strip() if x else 'Riscado no texto do Planalto')+')'
+                L.append('“'+z+'”' if q else z);continue
             if not re.search(r'\w',sofora) and 'Revogad' in fora:
                 rv=re.search(r'\(Revogad[^()]*\)',fora)[0]
                 m=AR.match(v)
@@ -44,7 +51,11 @@ AMB=[]
 def aspas(L,solta=False):
     # artigo de outra lei, citado entre aspas, não pode ser lido como artigo desta lei
     out=[];ab=False;ult=0
-    for l in L:
+    pos={}
+    for i,l in enumerate(L):
+        m=AR.match(l)
+        if m and not re.match(r'^\s*[“"‘\'´`]',l):pos.setdefault(int(m[1].replace('.','')),[]).append(i)
+    for i,l in enumerate(L):
         abre=bool(re.match(r'^\s*[“"‘\'´`]',l));m=AR.match(l)
         if abre:ab=True
         if m and ab and not abre:
@@ -52,11 +63,18 @@ def aspas(L,solta=False):
             if n==ult+1:
                 AMB.append(l[:80])
                 if solta:ab=False
-        if m and not ab and int(m[1].replace('.',''))<=ult+13:ult=int(m[1].replace('.',''))
         q=ab;c=l[1:] if abre else l
+        if m and not ab:
+            n=int(m[1].replace('.',''));vazio=not re.search(r'[a-zà-ú]{4}',so(l)[8:])
+            # número fora da vez, com o próximo artigo desta lei ainda por vir: é de outra lei
+            if n>ult+1 and any(j>i for j in pos.get(ult+1,[])) or n<ult and vazio:out.append('ʘ'+l);continue
+        if m and not ab and int(m[1].replace('.',''))<=ult+13:ult=int(m[1].replace('.',''))
         if ab and (re.search(r'[”"]\s*(?:\(NR\))?[\s.;,]*(?:\([^()]*\)[\s.]*)*$',c) or '(NR)' in c):ab=False
         out.append('ʘ'+l if q and (m or HD.match(l)) else l)
     return out
+def igual(t,l):
+    f=lambda x:re.sub(r'\W','',so(x).lower())
+    return len(t)==1 and f(t[0])==f(l)
 def rev(l):
     m=re.search(r'\(?(Revogad[oa]s?[^()]*)\)?\s*$',NOTA.sub(lambda k:k[0],l)) or re.search(r'\((Revogad[^()]*)\)?',l)
     return re.sub(r'^Revogad\w+',"Revogado",m[1]).strip() if m else 'Revogado'
@@ -92,8 +110,8 @@ def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):
             solto=[]
             h=limpa(so(l) or l)
             # nome do título nas linhas seguintes
-            while i<len(L) and not AR.match(L[i]) and not HD.match(L[i]) and (not MK.match(L[i]) or (L[i][0] in '(.' and not re.search(r'[A-Za-zÀ-ú]{3}',so(L[i])))):
-                if not re.search(r'[A-Za-zÀ-ú]{3}',so(L[i])) or L[i][0]=='(':i+=1;continue
+            while i<len(L) and not AR.match(L[i]) and not HD.match(L[i]) and (not MK.match(L[i]) or (L[i][0] in '(.' and not re.search(r'[A-Za-zÀ-ú]{3}',sv(L[i])))):
+                if not re.search(r'[A-Za-zÀ-ú]{3}',sv(L[i])) or L[i][0]=='(':i+=1;continue
                 prox=L[i]
                 j=i+1
                 while j<len(L) and L[j].startswith('(') and not so(L[j]):j+=1
@@ -110,7 +128,7 @@ def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):
                 a,b=[int(x.replace('.','')) for x in(r2[1],r2[2])]
                 for z in range(a,b+1):art(str(z),[f'Art. {z} ({rev(l)})'.replace('((','(')],'Revogado')
                 solto=[];continue
-            if it and 'n' in it[-1] and k==ult and not re.search(r'[a-zà-ú]{4}',so(' '.join(it[-1]['t'])[8:])):it.pop();ult=(0,)
+            if it and 'n' in it[-1] and k==ult and (not re.search(r'[a-zà-ú]{4}',re.sub(r'Par[aá]grafo [uú]nico|\(?[Vv]etad[oa]\)?|\(VETADO\)','',so(' '.join(it[-1]['t'])))[8:]) or igual(it[-1]['t'],l)):it.pop();ult=key(it[-1]['n']) if it and 'n' in it[-1] else (0,)
             if k>ult and k[0]-ult[0]<=gap+(500 if ult==(0,) else 0) and n not in extra.get('cita',[]):
                 if k[0]-ult[0]>1 and ult!=(0,):log(nome,'salto',ult[0],'→',n)
                 r='';ant=[x for x in descarrega(0) if re.search(r'[A-Za-zÀ-ú]{3}',so(x))]
