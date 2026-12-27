@@ -17,7 +17,7 @@ AGORA = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
 HOJE = AGORA.date().isoformat()
 S = requests.Session()
 S.headers.update({'User-Agent': 'Mozilla/5.0 (compatible; NomeacaoConcursos/1.0; leitura de editais publicos)', 'Accept-Language': 'pt-BR,pt;q=0.9'})
-log = []
+log, duvida = [], []
 
 sem = lambda s: unicodedata.normalize('NFD', s or '').encode('ascii', 'ignore').decode().lower()
 limpo = lambda s: re.sub(r'\s+', ' ', s or '').strip()
@@ -143,32 +143,44 @@ def acha_cargos(linhas):
     return vistos
 
 
+MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
+DATA = re.compile(r'(\d{1,2})(?:[/.](\d{1,2})(?:[/.](20\d\d|\d\d)(?!\d))?|º? de (' + '|'.join(MES) + r')(?: de (20\d\d))?)', re.I)
+ANCORA = re.compile(r'per[ií]odo (?:de|para|das?) (?:solicita[cç][ãa]o d[ea] )?inscri[cç](?:[ãa]o|[õo]es)|\binscri[cç](?:[ãa]o|[õo]es)\b[^.;]{0,170}?(?:ser[ãa]o|ser[áa]|estar[ãa]o|estar[áa]|ficar[ãa]o|poder[ãa]o|dever[ãa]o|dever[áa]|ocorrer[ãa]o|far-se-[ãa]o)[^.;]{0,60}?(?:realizada|efetuada|aberta|feita|recebida|solicitada|ocorrer|efetivada)?', re.I)
+OUTRA = re.compile(r'isen[cç]|recurso|indefer|deferi|homolog|pagamento|pagar|boleto|cotas?\b|defici[êe]n|impugna|laudo|condi[cç][ãa]o especial|reserva|resultado|cancel|altera[cç]', re.I)
+
+
 def periodo(t):
-    t = re.sub(r'\s+', ' ', t)
-    D = r'(\d{1,2}[/.]\d{1,2}[/.]\d{2,4})'
-    for rx in (r'inscri[cç][õo]es[^.]{0,260}?(?:de|do dia|das?|entre|período)[^.]{0,60}?' + D + r'[^.]{0,70}?(?:a|até|ate|às|e|-|–)[^.\d]{0,30}(?:\d{1,2}h\d{0,2}[^\d]{0,30})?' + D, r'inscri[cç][õo]es[^.]{0,200}?' + D + r'.{0,60}?' + D):
-        m = re.search(rx, t, re.I)
-        if m:
-            a, b = iso(m[1].replace('.', '/')), iso(m[2].replace('.', '/'))
-            if a and b and a <= b and (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days < 150:
-                return a, b
-    MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
-    m = re.search(r'inscri[cç][õo]es[^.]{0,260}?(\d{1,2})º? de (' + '|'.join(MES) + r')(?: de (\d{4}))?[^.]{0,80}?(\d{1,2})º? de (' + '|'.join(MES) + r') de (\d{4})', t, re.I)
-    if m:
+    """Prazo de inscrição. Só devolve quando o edital diz uma coisa só; na dúvida, devolve vazio."""
+    t, achados = re.sub(r'\s+', ' ', t), []
+    for m in ANCORA.finditer(t):
+        w = t[m.end():m.end() + 260]
+        ds = [d for d in DATA.finditer(w) if (d[2] and 1 <= int(d[2]) <= 12 or d[4]) and 1 <= int(d[1]) <= 31]
+        if len(ds) < 2 or ds[1].start() - ds[0].end() > 90 or ds[0].start() > 190:
+            continue
+        if OUTRA.search(t[m.start():m.end()] + w[:ds[1].start()]) or not re.search(r'\ba\b|at[ée]|\be\b|às|[-–]', w[ds[0].end():ds[1].start()], re.I):
+            continue
+        def mes(d):
+            return int(d[2]) if d[2] else MES.index(d[4].lower()) + 1
+        ano = ds[1][3] or ds[1][5]
+        if not ano:
+            continue
+        ano = int(ano) + (2000 if int(ano) < 100 else 0)
+        a0 = ds[0][3] or ds[0][5]
+        a0 = int(a0) + (2000 if int(a0) < 100 else 0) if a0 else (ano if mes(ds[0]) <= mes(ds[1]) else ano - 1)
         try:
-            b = dt.date(int(m[6]), MES.index(m[5].lower()) + 1, int(m[4]))
-            a = dt.date(int(m[3] or (b.year if MES.index(m[2].lower()) <= b.month - 1 else b.year - 1)), MES.index(m[2].lower()) + 1, int(m[1]))
-            if a <= b:
-                return a.isoformat(), b.isoformat()
+            a, b = dt.date(a0, mes(ds[0]), int(ds[0][1])), dt.date(ano, mes(ds[1]), int(ds[1][1]))
         except ValueError:
-            pass
-    return '', ''
+            continue
+        if 3 <= (b - a).days < 150:
+            achados.append((a.isoformat(), b.isoformat()))
+    fins = {b for _, b in achados}
+    return achados[0] if len(fins) == 1 else ('', '')
 
 
 def le_pdf(u, lidos):
-    if u in lidos and lidos[u].get('v') == 3:
+    if u in lidos and lidos[u].get('v') == 4:
         return lidos[u]
-    r = {'v': 3, 'em': HOJE}
+    r = {'v': 4, 'em': HOJE}
     try:
         b = pega(u).content
         if b[:4] != b'%PDF':
@@ -330,70 +342,6 @@ def fgv():
     return out
 
 
-def igecs():
-    B, out = 'https://www.igecs.org.br/', []
-    d = pagina(B)
-    for a in d.select('a[href]'):
-        if 'INFORMA' not in a.get_text().upper():
-            continue
-        c = a
-        while c is not None and not re.search(r'Edital', c.get_text(' ')):
-            c = c.parent
-        t = limpo(c.get_text(' ')) if c is not None else ''
-        while c is not None and 'Até' not in t and len(t) < 260 and c.parent is not None:
-            c = c.parent
-            t = limpo(c.get_text(' '))
-        m = re.search(r'Inscrições abertas Até (\d\d/\d\d/\d{4}) (CONCURSO PÚBLICO|PROCESSO SELETIVO) (.+?) (?:text_snippet )?Edital', t)
-        if not m or t.count('Edital 0') > 1 or 'Superior' not in t:
-            continue
-        s2 = re.search(r'até R\$ ?([\d.]+,\d\d)', t)
-        u = urljoin(B, a['href'])
-        out.append(item('IGECS', u, m[3], '', iso(m[1]), pdfs(pagina(u), u), 'nível superior ' + t, sal=s2[1] if s2 else '', tipo='s' if m[2].startswith('PROC') else ''))
-    if not out:
-        log.append('IGECS viu: ' + texto(d)[:200])
-    return out
-
-
-def ibgp():
-    B, out = 'https://novo.ibgpconcursos.com.br/', []
-    d = pagina(B)
-    vis = set()
-    for a in d.select('a[href*="concurso.jsp"]'):
-        u = urljoin(B, a['href'])
-        c = a
-        while c is not None and 'Período das Inscri' not in c.get_text(' '):
-            c = c.parent
-        t = limpo(c.get_text(' ')) if c is not None else ''
-        if u in vis or t.count('Período das Inscri') != 1:
-            continue
-        m = re.search(r'Inscrições: ?(\d\d/\d\d/\d\d).{0,16}?(\d\d/\d\d/\d\d)', t)
-        o = re.search(r'((?:MUNIC[IÍ]PIO|C[ÂA]MARA|PREFEITURA|INSTITUTO|CONS[ÓO]RCIO|SERVI[ÇC]O).{4,70}?/[A-Z]{2})', t)
-        if not m or not o or iso(m[2]) < HOJE:
-            continue
-        vis.add(u)
-        v = re.search(r'Vagas (\d+) (\d+)', t)
-        p = pagina(u)
-        out.append(item('IBGP', u, o[1], iso(m[1]), iso(m[2]), pdfs(p, u), t + ' ' + texto(p)[:5000], v[2] if v else '', tipo='s' if 'PROCESSO SELETIVO' in t.upper() and 'CONCURSO P' not in t.upper() else ''))
-    if not out:
-        log.append(f"IBGP viu: {len(d.select('a'))} links, {texto(d)[:200]}")
-    return out
-
-
-def diarios():
-    """Diários oficiais dos municípios (projeto aberto Querido Diário). Por enquanto só aponta pistas no relatório."""
-    out, B = [], 'https://api.queridodiario.ok.org.br/gazettes'
-    q = '"concurso público" + "edital de abertura" + "nível superior"'
-    r = S.get(B, params=dict(querystring=q, published_since=(AGORA.date() - dt.timedelta(days=12)).isoformat(), excerpt_size=1500, number_of_excerpts=2, size=100, sort_by='descending_date'), timeout=60)
-    r.raise_for_status()
-    j = r.json()
-    for g in j.get('gazettes', []):
-        t = limpo(re.sub(r'<[^>]+>', '', ' '.join(g.get('excerpts') or [])))
-        de, ate = periodo(t)
-        out.append(f"{g.get('territory_name')}/{g.get('state_code')} | {g.get('date')} | {de} a {ate} | {g.get('url')} | {t[:160]}")
-    log.append(f"Diários municipais: {j.get('total_gazettes')} achados")
-    return out
-
-
 BANCAS = 'Cebraspe|FGV|Fundação Getulio Vargas|Fundação Carlos Chagas|Vunesp|Quadrix|AOCP|Avalia|Access|IBFC|IBADE|Idecan|Fundatec|Consulplan|Selecon|Cesgranrio|Consulpam|Legalle|Fundep|Cotec|Fadesp|Comperve|Funcern|Fepese|IESES|IDCAP|IGEDUC|UPENET|Verbena|Nosso Rumo|Cetrede|CEV/UECE'
 
 
@@ -432,7 +380,12 @@ def dou(lidos):
         if not re.search(r'concurso p[úu]blico', ini, re.I) or not re.search(r'abertura|torna p[úu]blic[ao]|realiza[cç][ãa]o', ini, re.I) or re.search(r'retifica|homolog|resultado|convoca|prorrog|reabert', t[:350], re.I):
             return None
         de, ate = periodo(t)
-        if not ate or ate < HOJE or not SUP.search(t):
+        if re.search(r'aproveitamento|complementar ao edital|chamada p[úu]blica', t[:420], re.I) or not SUP.search(t):
+            return None
+        if not ate:
+            duvida.append(f"{c[1][:90]} | prazo não ficou claro | {u}")
+            return None
+        if ate < HOJE:
             return None
         hp = [x.strip() for x in c[1].split('/') if x.strip()]
         org = next((x for x in hp if re.search(r'universidade|instituto federal|conselho|prefeitura|c[âa]mara m|tribunal|defensoria|centro federal|col[ée]gio|funda[cç][ãa]o|minist[ée]rio p[úu]blico|empresa|companhia|ag[êe]ncia', x, re.I) and not x.lower().startswith('entidades')), hp[1] if len(hp) > 1 else (hp[0] if hp else ''))
@@ -450,11 +403,13 @@ def dou(lidos):
 
 def igual(a, b):
     """O mesmo concurso achado na banca e no Diário Oficial."""
-    if a['ate'] != b['ate'] and not (a.get('de') and a.get('de') == b.get('de')):
-        return False
+    diario = 'in.gov.br' in a.get('pag', '') and 'in.gov.br' in b.get('pag', '')
     g = {'universidade', 'federal', 'instituto', 'conselho', 'regional', 'estado', 'prefeitura', 'municipal', 'camara', 'fundacao', 'tribunal', 'secretaria', 'professor', 'nacional', 'ciencia', 'educacao', 'tecnologia', 'brasil'}
     w = lambda x: {p for p in re.findall(r'[a-z]{4,}', sem(x['org'])) if p not in g}
-    return bool(w(a) & w(b)) or a['uf'] == b['uf'] and a['esf'] == b['esf'] == 'fed'
+    mesmo = a['uf'] == b['uf'] or 'BR' in (a['uf'], b['uf'])
+    if diario:
+        return bool(w(a) & w(b)) and a['ate'] == b['ate']
+    return mesmo and (bool(w(a) & w(b)) or a['ate'] == b['ate'] and a['esf'] == b['esf'] == 'fed')
 
 
 def navegador(fontes):
@@ -598,7 +553,7 @@ def main():
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
-    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('IGECS', igecs), ('IBGP', ibgp), ('Diário Oficial da União', lambda: dou(lidos))]
+    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('Diário Oficial da União', lambda: dou(lidos))]
     with cf.ThreadPoolExecutor(8) as ex:
         fs = {ex.submit(f): b for b, f in T}
         for f in cf.as_completed(fs):
@@ -616,10 +571,6 @@ def main():
     except Exception as e:
         log.append(f'Navegador: FALHOU {str(e)[:200]}')
 
-    try:
-        pistas = diarios()
-    except Exception as e:
-        pistas = [f'FALHOU {str(e)[:200]}']
     novos, susp, fora, vistos = [], [], [], set()
     U = {}
     for x in brutos:
@@ -643,6 +594,13 @@ def main():
             x['ed'] = ''
         uf = uf or estado(org, x['corpo'][:900])
         de, ate = x['de'] or r.get('de', ''), x['ate'] or r.get('ate', '')
+        if a and not x['ate']:                       # prazo já conferido só muda se saiu outro edital com prazo maior
+            if ate and ate != a['ate'] and not (x['ed'] and x['ed'] != a.get('ed') and ate > a['ate']):
+                duvida.append(f"{a['org']} | no site: {a['ate']}, lido agora: {ate} | {x['pag']}")
+                ate = a['ate']
+            de, ate = a.get('de') or de, ate or a['ate']
+        if a and not x['ed'] and a.get('ed') and not r.get('erro'):
+            x['ed'] = a['ed']
         esf = esfera(org)
         uf = uf or ('BR' if esf == 'fed' else '')
         limp = nome(org)
@@ -653,7 +611,7 @@ def main():
             continue
         why = 'fora do escopo' if FORA.search(sem(x['org'])) else 'sem prazo' if not ate else 'encerrado' if ate < HOJE else 'sem estado' if not uf else 'sem nível superior confirmado' if not (a or x.get('dou') or r.get('sup') or SUP.search(x['corpo'])) else ''
         if why:
-            fora.append(f"{x['banca']} | {limp or x['org'][:60]} | {why} | {x['pag']}")
+            (duvida if why == 'sem prazo' and esf != 'mun' else fora).append(f"{x['banca']} | {limp or x['org'][:60]} | {why} | {x['pag']}")
             continue
         c = r.get('cargos') or {}
         lista = [n for n, _ in CARGOS if n in c]
@@ -661,7 +619,7 @@ def main():
             cg = ''
         if not cg and lista:
             cg = lista[0] + (', ' + ', '.join(n[0].lower() + n[1:] for n in lista[1:4]) if len(lista) > 1 else '') + (' e outros' if len(lista) > 4 else '')
-        if x.get('dou') and any(igual(dict(esf=esf, uf=uf, org=limp, de=de, ate=ate), y) for y in novos + list(antes.values()) if chave(y) != k):
+        if x.get('dou') and any(igual(dict(esf=esf, uf=uf, org=limp, de=de, ate=ate, pag=x['pag']), y) for y in novos + list(antes.values()) if chave(y) != k):
             continue
         n = dict(esf=esf, uf=uf, org=limp, cargos=cg, vagas=x['vagas'], sal=x['sal'], de=de, ate=ate, banca=x['banca'], pag=x['pag'], ed=x['ed'], tipo=x['tipo'] or 's' if x['tipo'] or SEL.search(sem(x['org'] + ' ' + x['corpo'][:260])) and 'concurso publico' not in sem(x['org']) else 'c')
         if a:                                       # já conferido antes: mantém nome e cargos, atualiza prazo e edital
@@ -699,7 +657,7 @@ def main():
     SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
     CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u == '_dou' or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
-    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Pistas nos diários municipais', *pistas, '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
+    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
 
 
