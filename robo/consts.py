@@ -3,11 +3,16 @@ import re,os,json
 JSC=r"""()=>{const O=[];let L='';const B=/^(P|DIV|H[1-6]|LI|TR|TABLE|UL|OL|SECTION|ARTICLE|BLOCKQUOTE|CENTER|DT|DD|PRE)$/;const fim=()=>{const t=L.replace(/[\s\u00a0]+/g,' ').trim();if(t)O.push(t);L=''};
 const w=(e,r)=>{for(const c of e.childNodes){if(c.nodeType===3){const t=c.data;if(!t.trim()){L+=' ';continue}L+=r?'⟦'+t+'⟧':t;continue}if(c.nodeType!==1)continue;const t=c.tagName;if(/^(SCRIPT|STYLE|NOSCRIPT|NAV|HEADER|FOOTER|BUTTON|SELECT|INPUT)$/.test(t))continue;const s=getComputedStyle(c);if(s.display==='none'||s.visibility==='hidden')continue;if(t==='BR'){fim();continue}
 const x=r||/^(S|DEL|STRIKE)$/.test(t)||/line-through/.test(s.textDecorationLine||s.textDecoration||'');if(t==='SUP'&&/^[oa]s?$/.test(c.textContent.trim())){L+='º';continue}const b=B.test(t)||/^(block|list-item|table|flex)/.test(s.display);if(b)fim();w(c,x);if(b)fim()}};w(document.body,false);fim();return O}"""
-UF={'MT':['https://storage.al.mt.gov.br/api/v1/download/default/1118053'],
+UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-federal'],'RO':['https://www.al.ro.leg.br/downloads/constituicao-do-estado-de-rondonia'],
+ 'SE':['https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'],'PE':['https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complemento=0&ano=1989&tipo=&url='],
+ 'RN':['http://www.al.rn.gov.br/documentos/Constituicao_Estadual_versao_final_2023.pdf'],'MS':['http://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument'],
+ 'PB':['http://www.al.pb.leg.br/wp-content/uploads/2023/11/Constituic%CC%A7a%CC%83o-Estadual-EC-54-completa.pdf'],'CE':['https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara'],
+ 'ES':['https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html'],'MA':['https://legislacao.al.ma.leg.br/ged/constituicao-estadual/detalhe.html'],'AM':['https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746'],
+'MT':['https://storage.al.mt.gov.br/api/v1/download/default/1118053'],
  'SP':['https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/compilacao-constituicao-0-05.10.1989.html'],
  'MG':['https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/atualizado'],
  'RJ':['http://alerjln1.alerj.rj.gov.br/constest.nsf/PageConsEst?OpenPage','https://www2.alerj.rj.gov.br/lotus_notes/default.asp?id=73'],
- 'SC':['https://leis.alesc.sc.gov.br/anexo-documento/101'],
+ 'SC':['http://leis.alesc.sc.gov.br/html/constituicao_estadual_1989.html','https://leis.alesc.sc.gov.br/anexo-documento/101'],
  'PR':['https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=9779&codTipoAto=10&tipoVisualizacao=compilado'],
  'RS':['https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359','https://ww3.al.rs.gov.br/dal/LegislaçãoEstadual/ConstituiçãoEstadual/tabid/3683/Default.aspx'],
  'BA':['https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989']}
@@ -15,7 +20,7 @@ def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
     try:
-        r=g.goto(u,wait_until='domcontentloaded',timeout=60000);st=r.status if r else 0;ct=(r.headers.get('content-type','') if r else '')
+        r=g.goto(u,wait_until='domcontentloaded',timeout=35000);st=r.status if r else 0;ct=(r.headers.get('content-type','') if r else '')
     except Exception as x:
         if 'ownload' not in str(x):return 'erro '+str(x)[:120],[]
         st,ct=200,'pdf'
@@ -38,15 +43,15 @@ def sonda(g,S,rel,dia,so=None):
                 if not L:continue
                 open(f'robo/bruto/c_{uf}{j}.txt','w').write(T)
                 E=sorted({int(x) for x in re.findall(r'(?i)(?:Emenda (?:Constitucional|à Constituição)[^\d\n]{0,25}|\bEC[^\d\n]{0,8})0*(\d{1,3})\b',T) if int(x)<200});R.append(f' emendas até {E[-3:]}; artigos {len(re.findall(r"(?m)^[⟦*“ ]*Art(?:igo|\.)? ?[0-9]",T))}; riscado {T.count("⟦")}')
-                R+=['   '+l[:150] for l in L[:14]]+['   ...']
-                R+=['   ~'+l[:230] for l in L if re.search(r'(?i)emenda',l)][30:44]
-                R+=['   = '+f'{i}: '+l[:110] for i,l in enumerate(L) if re.search(r'(?i)^\W*(ATO DAS DISPOSI|DISPOSI[CÇ][OÕ]ES (CONSTITUCIONAIS )?TRANSIT|Art(igo|\.)? ?1 ?[ºo°.]|PRE[AÂ]MBULO)',l)][:12]+['   fim '+l[:120] for l in L[-4:]]
+                R+=['   '+l[:150] for l in L[:7]]+['   ...']
+                R+=['   ~'+l[:170] for l in L if re.search(r'(?i)emenda',l)][30:37]
+                R+=['   = '+f'{i}: '+l[:110] for i,l in enumerate(L) if re.search(r'(?i)^\W*(ATO DAS DISPOSI|DISPOSI[CÇ][OÕ]ES (CONSTITUCIONAIS )?TRANSIT|Art(igo|\.)? ?1 ?[ºo°.]|PRE[AÂ]MBULO)',l)][:5]+['   fim '+l[:120] for l in L[-4:]]
             except Exception as x:R.append(f'##### {uf}{j} falhou {str(x)[:200]}')
     open('robo/rel_consts.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('#####')]
 # ---------- montagem comum
 NOMES={'SP':'São Paulo','PR':'Paraná','BA':'Bahia','MG':'Minas Gerais','RJ':'Rio de Janeiro','SC':'Santa Catarina','RS':'Rio Grande do Sul','MT':'Mato Grosso','MS':'Mato Grosso do Sul','ES':'Espírito Santo','PE':'Pernambuco','CE':'Ceará','PA':'Pará','PB':'Paraíba','PI':'Piauí','RN':'Rio Grande do Norte','RO':'Rondônia','RR':'Roraima','SE':'Sergipe','AC':'Acre','AL':'Alagoas','AP':'Amapá','AM':'Amazonas','MA':'Maranhão'}
 DE={'SP':'de','MG':'de','SC':'de','PE':'de','RO':'de','RR':'de','SE':'de','AL':'de','MT':'de','MS':'de','BA':'da','PB':'da'}
-RT=re.compile(r'^(?:(Art(?:igo|\.)?)\s*(\d[\d.]*)\s*[º°oª]?((?:-[A-Z]{1,2}\b)*)\s*\.?\s*|(§)\s*(\d+)\s*[º°oª]?((?:-[A-Z]\b)*)\s*\.?\s*|(Par[aá]grafo [uú]nico)|([IVXLC]+)((?:-[A-Z]\b)*)(?=\s*[-–.])|(\d{1,3})(?=\s*[-–.)]\s)|([a-z]{1,2})(?=\s?\)))\s*[.)]?\s*[-–—]*\s*')
+RT=re.compile(r'^(?:(Art(?:igo|\.)?)\s*(\d[\d.]*)(?:\s*[º°oª])?((?:-?[A-Z]{1,2}\b(?=\s*[-–.])|-[A-Z]{1,2}\b)*)\s*\.?\s*|(§)\s*(\d+)\s*[º°oª]?((?:-[A-Z]\b)*)\s*\.?\s*|(Par[aá]grafo [uú]nico)|([IVXLC]+)((?:-[A-Z]\b)*)(?=\s*[-–.])|(\d{1,3})(?=\s*[-–.)]\s)|([a-z]{1,2})(?=\s?\)))\s*[.)]?\s*[-–—]*\s*')
 CB=re.compile(r'(?i)^(T[IÍ]TULO|CAP[IÍ]TULO|(?:SUB)?SE[CÇ][AÃ]O|LIVRO)\s+([IVXLC]+|[UÚ]NIC[OA])\b')
 def lig(t):
     for a,b in(('ﬁ','fi'),('ﬂ','fl'),('ﬀ','ff'),('ﬃ','ffi'),('ﬄ','ffl')):t=t.replace(a,b)
@@ -57,7 +62,7 @@ def rot(l):
     if not m:return None
     r=l[m.end():]
     if m[1]:
-        n=m[2].replace('.','').strip();s=re.sub(r'\s','',m[3] or '');return 0,n+s,f"Art. {n}{'º' if int(n)<10 else ''}{s}{'' if int(n)<10 and not s else '.'} ",r
+        n=m[2].replace('.','').strip();s=re.sub(r'\s','',m[3] or '');s='-'+s if s and s[0]!='-' else s;return 0,n+s,f"Art. {n}{'º' if int(n)<10 else ''}{s}{'' if int(n)<10 and not s else '.'} ",r
     if m[4]:n=m[5];s=re.sub(r'\s','',m[6] or '');return 1,'§'+n+s,f"§ {n}{'º' if int(n)<10 else ''}{s}{'' if int(n)<10 and not s else '.'} ",r
     if m[7]:return 1,'§u','Parágrafo único. ',r
     if m[8]:return 2,m[8]+(m[9] or ''),f'{m[8]}{m[9] or ""} - ',r
@@ -119,12 +124,13 @@ def PR(L):
             P+=[('obs',n) for n in N];continue
         P.append(t);P+=[('obs',n) for n in N]
     PR.fora=fora
+    PR.ctx=[lig(x)[:200] for i,x in enumerate(L) if any(re.search(r'Art\. ?(103|104|209)\b|Aos terceiros de boa',L[j]) for j in range(max(0,i-2),min(len(L),i+3)))]
     b=next(i for i,l in enumerate(P) if isinstance(l,str) and l.startswith('ATO DAS DISPOSI'))
     c=next((i for i in range(b+5,len(P)) if isinstance(P[i],str) and re.search(r'(?i)5 de outubro de 1989\W*$|^Curitiba,|^topo$|^Anexos?\b',P[i])),len(P))
     PR.fim=[str(x)[:140] for x in P[c-3:c+4]]
     return P[2:b],P[b:c],P[1]
 PRONTOS={'SP':SP,'PR':PR}
-CONF=set()      # estados já conferidos: só esses vão para o site
+CONF={'SP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import leis,sumulas as Z
@@ -145,9 +151,10 @@ def consts(g,S,rel,dia,publica=True):
                 R+=[f"  SEM ROTULO {z['n']}: {w[:150]}" for z in it or [] if 'n' in z and z['n']!='preambulo' for w in z['t'] if not rot(w)][:40]
                 ns=[w for z in it or [] for w in z.get('t',[]) if re.search(r'\((?:Redação|Incluíd|Revogad|Renumer|Suprim)',w)];R.append(f'  notas {len(ns)}; exemplos: '+' ## '.join(w[-150:] for w in ns[5::max(1,len(ns)//5)][:5]))
                 R+=['  JUIZ '+w[-260:] for z in it or [] for w in z.get('t',[]) if re.search(r'(?i)\([^()]*inconstitu',w)][:12]
-                R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
+                R.append('  títulos: '+' / '.join(str(z.get('t') or z['h'])[:60] for z in it or [] if 'h' in z)[:900])
                 if publica and uf in CONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,no,UF[uf][0],it,'Constituições estaduais',nm if not lid.endswith('dt') else nm+', transitórias',dia,'norma',av)
             if hasattr(f,'fora'):R+=['  riscado: '+x for x in f.fora if not x.startswith('§') or 1][:200]
+            if hasattr(f,'ctx'):R+=['  CTX '+x for x in f.ctx][:40]
             if hasattr(f,'fim'):R.append('  fim: '+' / '.join(f.fim))
         except Exception:
             import traceback;R.append(uf+': '+traceback.format_exc()[-900:])
