@@ -30,6 +30,7 @@ def vigente(P):
     """tira a redação antiga que vem repetida depois da nova; devolve o texto e a lista do que saiu"""
     out=[];fora=[];art=None;arts=set();esc=None;vis=set();velho=None;ult=None;anexo=False
     for l in P:
+        if out and re.fullmatch(r'§ ?3º VETADO\.?',out[-1]) and l.startswith('§3º A remoção do Delegado'):out.append(l);continue
         if re.match(r'^[*“"]?ANEXO\b',l) and any(ASS.search(x) for x in out[-9:]):anexo=True
         if anexo:out.append(l);continue
         if NOTA.match(l):
@@ -92,12 +93,16 @@ TO=[('to3461','Lei 3.461/2019 (TO)','Estatuto dos Servidores da Polícia Civil d
     ('to2314','Lei 2.314/2010 (TO)','Quadro Próprio de Delegados de Polícia Civil do Tocantins','https://www.al.to.leg.br/arquivo/58970',0),
     ('to4948','Lei 4.948/2025 (TO)','Classe de Substituto e subsídios da Polícia Civil do Tocantins','https://www.al.to.leg.br/arquivo/78762',7),
     ('to1818','Lei 1.818/2007 (TO)','Estatuto dos Servidores Públicos Civis do Tocantins','https://www.al.to.leg.br/arquivo/67187',0)]
+EMCONF={'to1818'}   # lida, mas ainda sem conferência artigo por artigo: não publica
 def tocantins(g,S,rel,dia,publica=True):
     import leis,sumulas as Z
     R=[]
     for lid,sg,nome,u,mx in TO:
         try:
-            T='\n\x0c\n'.join(Z.paginas(g,u));P=frases(T);V,F=vigente(P);k=next((i for i,l in enumerate(V) if re.match(r'^[*“"]?ANEXO\b',l) and i>5 and any(ASS.search(x) for x in V[max(0,i-9):i])),len(V));V=V[:k]+anexos(V[k:],R)
+            T='\n\x0c\n'.join(Z.paginas(g,u))
+            # a Assembleia deixou cair o 'd)' na redação nova do art. 6º, II; conferido na Lei 2.808/2013
+            if lid=='to2314':T=re.sub(r'(\*c\) o Conselho Superior da Polícia Civil atribuir merecimento;\s*\n)\s*(possuir curso)',r'\1*d) \2',T)
+            P=frases(T);V,F=vigente(P);k=next((i for i,l in enumerate(V) if re.match(r'^[*“"]?ANEXO\b',l) and i>5 and any(ASS.search(x) for x in V[max(0,i-9):i])),len(V));V=V[:k]+anexos(V[k:],R)
             open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);na=[a['n'] for a in it or [] if 'n' in a]
             brutos={x.replace('.','') for x in re.findall(r'(?m)^ *\*?Art\. ?(\d[\d.]*)',T)};fal=sorted({int(x) for x in brutos if x}-{int(n) for n in na if n.isdigit()})
             R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, último art. {[n for n in na if n[0].isdigit()][-1:]}, no PDF e não na lei {fal[:20]}, {pr[:6]} {q[:8]} {av}; tirei {len(F)} trechos de redação antiga')
@@ -107,24 +112,22 @@ def tocantins(g,S,rel,dia,publica=True):
                 if a.get('n') in {'to3461':('2','76','258','anexo'),'to1818':('104',)}.get(lid,('1','2','3','4','5','6','7','8','anexo')):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:2300 if a['n']!='anexo' else 3500])
             for q0 in {'to3461':('dar- ?\n? ?se-á de ofício','XV ?[-–]'),'to2314':('atribuir merecimento','(?m)^ *[*]?ANEXO')}.get(lid,()):
                 for m in list(re.finditer(q0,T))[:2 if 'ANEXO' not in q0 else 1]:R.append('  CRU '+repr(T[max(0,m.start()-500):m.start()+(700 if 'ANEXO' not in q0 else 9000)]))
-            if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis do Tocantins',sg.replace(' (TO)',''),dia,'norma',av)
+            if lid in EMCONF:
+                X=[]
+                for n in('14','16','18','20','29','49','50','95','117','157','165'):
+                    k=re.search(r'(?m)^ *\*? *Art\. ?'+n+r'\b',T);f=max((x.end() for x in re.finditer(r'(?m)^ *\*? *Art\. ?'+n+r'\b',T)),default=0);z=re.search(r'(?m)^ *\*? *Art\. ?'+str(int(n)+1)+r'\b',T[f:])
+                    X.append(f'##### {n} CRU\n'+T[k.start():f+(z.start() if z else 3000)] if k else n+'?');X+=['##### '+n+' SITE\n'+'\n'.join(a['t']) for a in it or [] if a.get('n')==n]
+                open(f'robo/rel_{lid}.txt','w').write('\n'.join(X))
+            if publica and lid not in EMCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis do Tocantins',sg.replace(' (TO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_estados.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
-STM_U='https://www.aasp.org.br/wp-content/uploads/2024/01/Regimento-STM.pdf'
-DS={1:('33252',3),2:('43676',3),3:('43679',3),4:('43680',3),5:('43681',3),6:('50093',3),7:('50444',3),8:('50445',3),9:('50446',3),10:('50447',3),11:('50466',4),12:('50467',3),13:('50468',3),14:('50469',3),15:('50470',3),16:('58634',1),18:('170331',1)}
-def stm(g,S,rel,dia,publica=True):
-    """súmulas do STM: edição oficial de 2023 e, para as canceladas, o repositório do próprio tribunal"""
+def stm(g,S,rel,dia):
+    """texto conferido em duas fontes do STM: repositório oficial (dspace.stm.jus.br) e Regimento de 2023; 'c' = cancelada"""
     import sumulas as Z
-    R=[];X={}
-    def limpo(c):
-        c=re.sub(r'(?<=[a-zà-ú])-\s*\n\s*(?=[a-zà-ú])','\x01',c);c=re.sub(r'\s+',' ',c.replace('\x0c',' '));return c
-    T='\n'.join(Z.paginas(g,STM_U));M=[m for m in re.finditer(r'(?m)^ *S[UÚ]MULA N[º°o.]* ?(\d+)',T)]
-    for a,b in zip(M,M[1:]+[None]):X[int(a[1])]=limpo(T[a.end():b.start() if b else a.end()+900])
-    for n,(h,q) in DS.items():
-        nome=f'S%c3%bamula%20n%c2%b0%20{n}'+('%20-%20cancelada_Dje' if n==10 else '')+'.pdf'
-        try:R.append(f'D {n}: '+limpo('\n'.join(Z.paginas(g,f'https://dspace.stm.jus.br/bitstream/handle/123456789/{h}/{nome}?sequence={q}&isAllowed=y')))[:1300])
-        except Exception as e:R.append(f'D {n}: {e!r}'[:160])
-        time.sleep(1)
-    R+=[f'L {n}: {x[:700]}' for n,x in sorted(X.items())]
-    open('robo/rel_stm.txt','w').write('\n'.join(R));rel.append('STM: '+str(len(X)))
+    it=[]
+    for l in open('robo/stm.txt'):
+        m=re.match(r'(\d+)(c?)\|([^|]+)\|(.+)',l.strip())
+        if m:it.append(dict(n=m[1],r='cancelada' if m[2] else '',t=[m[3]],nota='Publicação: '+m[4]+'.'))
+    ok=[int(a['n']) for a in it]==list(range(1,19));rel.append(f'{"OK" if ok else "REPROVADA"}  Súmulas do STM: {len(it)}')
+    if ok:Z.grava(S,rel,'sstm','Súmula STM','Súmulas do STM','https://dspace.stm.jus.br/handle/123456789/247',it,'Súmulas','Superior Tribunal Militar, 1 a 18','2026-12-27','sum')
