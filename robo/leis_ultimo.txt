@@ -1,11 +1,9 @@
-2026-12-27: 487 aprovadas, 3 reprovadas, 4 não abriram
+2026-12-27: 487 aprovadas, 2 reprovadas, 4 não abriram
 
 NÃO ABRIU  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória: ['outra norma', 404, 404, 404, 404, 404]
 NÃO ABRIU  Decreto-lei 58/1937 Venda de Terrenos em Prestações: [404, 404, 404, 'outra norma']
 REPROVADA  Decreto 57.663/1966 Lei Uniforme de Genebra [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
     não achei o art. 1º
-REPROVADA  Decreto 8.793/2016 Política Nacional de Inteligência [4 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8793.htm
-    anexo não encontrado
 NÃO ABRIU  Decreto 65.810/1969 Convenção contra a Discriminação Racial: [404, 404, 404, 404, 404, 404, 300]
 NÃO ABRIU  Decreto 30.822/1952 Convenção contra o Genocídio: [404, 404, 404, 404, 404, 404, 404]
 REPROVADA  Decreto 50.215/1961 Estatuto dos Refugiados (ONU) [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d50215.htm
@@ -16,9 +14,7 @@ PROVA contrib: 58 artigos guardados, 58 relidos, diferentes [] []
 PROVA cfl: 91 artigos guardados, 91 relidos, diferentes [] []
 PROVA ctb: 392 artigos guardados, 391 relidos, diferentes [] []
 PROVA cpc: 1074 artigos guardados, 1074 relidos, diferentes [] []
-RETIRADA  d9847
-RETIRADA  d4410
-RETIRADA  d3956
+RETIRADA  d8793
 
 == APROVADAS ==
 OK  Lei 8.906/1994 Estatuto da Advocacia e da OAB [96 art., até o 87]
