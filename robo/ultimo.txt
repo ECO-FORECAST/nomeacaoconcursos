@@ -1,16 +1,19 @@
-Rodou em 27/12/2026 13:40
-146 editais, 0 novos, 98 com link direto
+Rodou em 27/12/2026 13:50
+148 editais, 0 novos, 100 com link direto
 
 == Bancas
 CEPASF: 2
 CMM: 4
 Cebraspe: 9 páginas
+Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 179 edições com concurso, 179 para ler
+Diários municipais: 1 edições com concurso, 0 para ler
 Diários municipais: 4
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertura%22+%2B+%22
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
@@ -21,10 +24,10 @@ Facet: 1
 Fadesp: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação de Amparo e Desenvolvimento da Pesquisa 2026 - FADESP FADESP - Fundação de Amparo e Desenvolvimento da Pesquisa Acessar o conteúdo 
 Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 0 aproveitados
+Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 3
 GL Consultoria: 11
 IBDO: 0
-IBGE: 403 Client Error: Forbidden for url: https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado
 ICAP: 2
 IESES: 1 endereços, 1 lidos, 0 aproveitados
 Império: 3
@@ -38,15 +41,15 @@ MB Gestão Pública: 1
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
+RBO: 5 endereços, 3 lidos, 0 aproveitados
 Versátil: 1
-página Comperve: FALHOU HTTPSConnectionPool(host='www.comperve.ufrn.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection
+página Comperve: 0
 página FAPERP: 9
 página FUNVAPI: 7
 página Fadesp: 0
 página Fepese: 0
 página Funcern: 0
-página Fundep: FALHOU HTTPSConnectionPool(host='www.gestaodeconcursos.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSCo
+página Fundep: 0
 página IESES: 0
 página Instituto AOCP: 0
 página Instituto Mais: 17
@@ -59,9 +62,7 @@ página RBO: 0
 == Em prova
 
 == Para conferir (não foram para o site por este dado)
-FCC | Prefeitura de Sorocaba | sem estado | https://www.concursosfcc.com.br/concursos/pmsor126/index.html
 FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
-FGV | Prefeitura de Parintins | sem estado | https://conhecimento.fgv.br/concursos/prefparintins
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647

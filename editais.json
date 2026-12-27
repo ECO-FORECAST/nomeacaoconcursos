@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-27",
- "hora": "13:40",
+ "hora": "13:50",
  "itens": [
   {
    "esf": "mun",
@@ -1572,6 +1572,21 @@
   },
   {
    "esf": "mun",
+   "uf": "AM",
+   "org": "Prefeitura de Parintins",
+   "cargos": "Professor, enfermeiro, assistente social, fiscal de tributos e outros",
+   "vagas": "301",
+   "de": "2026-12-21",
+   "ate": "2027-01-21",
+   "banca": "FGV",
+   "pag": "https://conhecimento.fgv.br/concursos/prefparintins",
+   "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf",
+   "tipo": "c",
+   "desde": "2026-12-26",
+   "id": "am-prefeitura-de-parintins"
+  },
+  {
+   "esf": "mun",
    "uf": "RO",
    "org": "Prefeitura e Câmara de Nova Mamoré",
    "vagas": "87",
@@ -1842,6 +1857,21 @@
    "id": "pr-prefeitura-de-sao-jose-dos-pinhais"
   },
   {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de Sorocaba",
+   "cargos": "Auditor fiscal, controlador interno, engenheiro, psicólogo e outros",
+   "sal": "9.842,77",
+   "de": "2027-01-06",
+   "ate": "2027-02-12",
+   "banca": "FCC",
+   "pag": "https://www.concursosfcc.com.br/concursos/pmsor126/index.html",
+   "ed": "https://www.concursosfcc.com.br/concursos/pmsor126/pmsor126_edital_de_abertura_de_inscricoes_final_publicar.pdf",
+   "tipo": "c",
+   "desde": "2026-12-26",
+   "id": "sp-prefeitura-de-sorocaba"
+  },
+  {
    "esf": "fed",
    "uf": "MT",
    "org": "TRT da 23ª Região",
@@ -1957,13 +1987,6 @@
    "banca": "FCC",
    "pag": "https://www.concursosfcc.com.br/concursos/seadm226/index.html",
    "obs": "Suspenso em 14/12/2026"
-  },
-  {
-   "uf": "PB",
-   "org": "Prefeitura Mun",
-   "banca": "FUNVAPI",
-   "pag": "https://funvapi.com.br/index.php/2026/10/02/guarda-civil-municipal-gcm-prefeitura-mun-de-agua-branca-pb/",
-   "obs": "Suspenso, segundo a banca"
   },
   {
    "uf": "PB",
