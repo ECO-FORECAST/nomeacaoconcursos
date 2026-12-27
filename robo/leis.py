@@ -1,5 +1,6 @@
 """Busca leis no Planalto, separa artigo por artigo e só publica a que passa em todas as conferências."""
-import json,re,os,sys,time,datetime,unicodedata,collections
+import json,re,os,sys,time,datetime,unicodedata,collections,subprocess
+sys.dont_write_bytecode=True
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..');sys.path.insert(0,'robo')
 import leis_parser as P
 from leis_parser import AR,HD,prep,limpa,so,ler,aspas,key
@@ -229,6 +230,7 @@ def main():
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
+    subprocess.run(['git','add','-A','--','lei-*.json'])  # inclui as leis retiradas
     o=[r for r in rel if not r.startswith('OK')]
     open('robo/leis_ultimo.txt','w').write(f'{dia}: {ok} aprovadas, {sum(r.startswith("REPROVADA") for r in rel)} reprovadas, {falhas} não abriram\n\n'+'\n'.join(o)+'\n\n== APROVADAS ==\n'+'\n'.join(r for r in rel if r.startswith('OK'))+'\n')
 if __name__=='__main__':main()
