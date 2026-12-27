@@ -1,25 +1,9 @@
-2026-12-27: 482 aprovadas, 10 reprovadas, 4 não abriram
+2026-12-27: 490 aprovadas, 2 reprovadas, 4 não abriram
 
-REPROVADA  Lei 8.745/1993 Contratação Temporária [18 art.] https://www.planalto.gov.br/ccivil_03/leis/L8745compilada.htm
-    faltam artigos [15]
 NÃO ABRIU  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória: ['outra norma', 404, 404, 404, 404, 404]
 NÃO ABRIU  Decreto-lei 58/1937 Venda de Terrenos em Prestações: [404, 404, 404, 'outra norma']
 REPROVADA  Decreto 57.663/1966 Lei Uniforme de Genebra [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
     não achei o art. 1º
-REPROVADA  Lei 8.212/1991 Custeio da Seguridade Social [115 art.] https://www.planalto.gov.br/ccivil_03/leis/L8212compilado.htm
-    anexo com artigos: d) 3(três) representantes membros dos conselhos setoriais, s / 2 Artigo alterado pela Medida Provisória nº 1.663-12, de 27. / Art. 17. Para pagamento dos encargos previdenciários da Uniã / 3 Artigo alterado pela Medida Provisória nº 1.663-12, de 27. / Art. 19. O Tesouro Nacional repassará mensalmente recursos r
-REPROVADA  Lei 4.878/1965 Policiais Federais e Civis do DF [73 art.] https://www.planalto.gov.br/ccivil_03/leis/L4878compilado.htm
-    faltam artigos [55]
-REPROVADA  Lei 4.729/1965 Sonegação Fiscal [11 art.] https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4729.htm
-    faltam artigos [9]
-REPROVADA  Lei 9.393/1996 ITR [25 art.] https://www.planalto.gov.br/ccivil_03/leis/l9393.htm
-    anexo com artigos: Este texto não substitui o publicado no DOU de 20.12.1996 / TABELA DE ALÍQUOTAS / (Art.11) / Área total do imóvel / (em hectares)
-REPROVADA  Decreto-lei 1.455/1976 Bagagem e Perdimento [48 art.] https://www.planalto.gov.br/ccivil_03/decreto-lei/Del1455compilado.htm
-    faltam artigos [13]
-REPROVADA  Lei 11.416/2006 Servidores do Judiciário da União [32 art.] https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11416.htm
-    faltam artigos [30]
-REPROVADA  Decreto 4.377/2002 Discriminação contra a Mulher (CEDAW) [29 art.] https://www.planalto.gov.br/ccivil_03/decreto/2002/d4377.htm
-    faltam artigos [22]
 NÃO ABRIU  Decreto 65.810/1969 Convenção contra a Discriminação Racial: [404, 404, 404, 404, 404, 404, 300]
 NÃO ABRIU  Decreto 30.822/1952 Convenção contra o Genocídio: [404, 404, 404, 404, 404, 404, 404]
 REPROVADA  Decreto 50.215/1961 Estatuto dos Refugiados (ONU) [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d50215.htm
@@ -183,6 +167,7 @@ OK  Decreto 11.462/2023 Registro de Preços [41 art., até o 41]
 OK  Lei 9.873/1999 Prescrição da Ação Punitiva Federal [10 art., até o 8]
 OK  Decreto 20.910/1932 Prescrição contra a Fazenda Pública [11 art., até o 11]
 OK  Decreto-lei 4.597/1942 Prescrição contra a Fazenda: complemento [5 art., até o 5]
+OK  Lei 8.745/1993 Contratação Temporária [19 art., até o 18]
 OK  Lei 9.962/2000 Emprego Público [5 art., até o 5]
 OK  Lei 9.986/2000 Pessoal das Agências Reguladoras [41 art., até o 39] ANEXO
     ver: 12 §3
@@ -341,6 +326,7 @@ OK  Lei 13.777/2018 Multipropriedade [3 art., até o 3]
     ver: 1 com 17417 letras
 OK  Lei 8.213/1991 Benefícios da Previdência Social [180 art., até o 156]
     ver: 71 §2; 1 rubricas (143: 180 meses)
+OK  Lei 8.212/1991 Custeio da Seguridade Social [115 art., até o 105]
 OK  Lei 7.783/1989 Direito de Greve [19 art., até o 19]
     ver: 10 XII
 OK  Lei 11.788/2008 Estágio [22 art., até o 22]
@@ -391,6 +377,7 @@ OK  Lei 14.735/2023 Lei Orgânica das Polícias Civis [50 art., até o 50]
 OK  Lei 14.751/2023 Lei Orgânica das Polícias e dos Bombeiros Militares [44 art., até o 44]
 OK  Decreto-lei 667/1969 Reorganização das Polícias Militares [40 art., até o 30]
 OK  Decreto 88.777/1983 Regulamento das Polícias Militares [48 art., até o 48] ANEXO
+OK  Lei 4.878/1965 Policiais Federais e Civis do DF [74 art., até o 74]
 OK  Decreto 59.310/1966 Regulamento dos Policiais Federais e Civis do DF [456 art., até o 456]
     ver: 163 §2; 258 §2
 OK  Lei 15.047/2024 Regime Disciplinar da PF e da PCDF [130 art., até o 130]
@@ -426,6 +413,7 @@ OK  Lei 8.397/1992 Medida Cautelar Fiscal [20 art., até o 20]
 OK  Decreto 70.235/1972 Processo Administrativo Fiscal [75 art., até o 68]
     ver: 25 §13
 OK  Lei 13.988/2020 Transação Tributária [38 art., até o 30]
+OK  Lei 4.729/1965 Sonegação Fiscal [12 art., até o 12]
 OK  Lei 9.430/1996 Legislação Tributária Federal [103 art., até o 88]
     ver: 38 rubricas (2: Pagamento por Estimativa | 4: Adicional do Imposto de Renda | 5: Imposto Correspondente a Período Trimestral)
 OK  Lei 10.522/2002 Cadin [68 art., até o 40]
@@ -435,6 +423,8 @@ OK  Lei 9.249/1995 IRPJ e CSLL [37 art., até o 36]
     ver: 21 §3; 2 rubricas (20: Base de cálculo da CSLL - Estimativa e Presumido | 21: Incorporação, Fusão e Cisão)
 OK  Lei 9.250/1995 Imposto de Renda da Pessoa Física [47 art., até o 42]
 OK  Lei 7.713/1988 Imposto de Renda: Isenções [60 art., até o 58]
+OK  Lei 9.393/1996 ITR [25 art., até o 24]
+    ver: 11 rubricas (2: Imunidade | 5: Responsável | 7: Entrega do DIAC Fora do Prazo)
 OK  Lei 9.718/1998 PIS e Cofins [20 art., até o 18]
 OK  Lei 10.637/2002 PIS Não Cumulativo [69 art., até o 68]
     ver: 2 X; 3 §12
@@ -449,6 +439,8 @@ OK  Lei 11.941/2009 Parcelamento de Débitos Federais [80 art., até o 80]
 OK  Decreto 7.574/2011 Processo Fiscal na Receita Federal [154 art., até o 149]
 OK  Decreto-lei 37/1966 Imposto de Importação [178 art., até o 178]
 OK  Decreto-lei 1.578/1977 Imposto de Exportação [11 art., até o 11]
+OK  Decreto-lei 1.455/1976 Bagagem e Perdimento [49 art., até o 42]
+    ver: 2 §3
 OK  Decreto-lei 288/1967 Zona Franca de Manaus [50 art., até o 50]
 OK  Decreto 6.306/2007 Regulamento do IOF [75 art., até o 68] ANEXO
     ver: 11 rubricas (43: Registro Contábil do Imposto | 45: Obrigações do Responsável | 46: Ouro - Documentário Fiscal)
@@ -552,6 +544,7 @@ OK  Lei Complementar 75/1993 Ministério Público da União [295 art., até o 29
 OK  Lei Complementar 80/1994 Defensoria Pública [163 art., até o 149]
     ver: 54 §2
 OK  Lei Complementar 73/1993 Advocacia-Geral da União [73 art., até o 73]
+OK  Lei 11.416/2006 Servidores do Judiciário da União [33 art., até o 33] ANEXO
 OK  Lei 11.697/2008 Justiça do Distrito Federal [92 art., até o 91] ANEXO
 OK  Lei 10.480/2002 Quadro da AGU [24 art., até o 19] ANEXO
 OK  Lei 14.687/2023 Cargos no CNJ [5 art., até o 5] ANEXO
@@ -570,6 +563,7 @@ OK  Decreto 592/1992 Pacto dos Direitos Civis e Políticos [53 art., até o 53] 
 OK  Decreto 591/1992 Pacto dos Direitos Econômicos, Sociais e Culturais [31 art., até o 31] ANEXO
 OK  Decreto 40/1991 Convenção contra a Tortura (ONU) [33 art., até o 33] ANEXO
 OK  Decreto 98.386/1989 Convenção Interamericana contra a Tortura [24 art., até o 24] ANEXO
+OK  Decreto 4.377/2002 Discriminação contra a Mulher (CEDAW) [30 art., até o 30] ANEXO
 OK  Decreto 1.973/1996 Convenção de Belém do Pará [25 art., até o 25] ANEXO
 OK  Decreto 10.932/2022 Convenção Interamericana contra o Racismo [22 art., até o 22] ANEXO
 OK  Decreto 6.949/2009 Direitos das Pessoas com Deficiência [50 art., até o 50] ANEXO
