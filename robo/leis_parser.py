@@ -4,7 +4,7 @@ def key(n):
 AR=re.compile(r'^\W{0,3}(?:Artigo|ARTIGO|ART|Art|Ar|At|art)s?\s*[.,]*\s*[.]?\s*(?:-\s*)?(\d{1,2}\.\d{3}|\d+)\s?(?:[ºª°]|o(?=[\s.\-–]))?((?:[-–][A-Z]{1,2}(?![a-zà-ú]))*)')
 HD=re.compile(r'^(PARTE|LIVRO|T[IÍ]TULO|SUBT[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|SUBSE[CÇ][AÃ]O|SUB-?SE[CÇ][AÃ]O|DISPOSI[CÇ][OÕ]ES FINAIS E TRANSIT[OÓ]RIAS|PRE[AÂ]MBULO)\b',re.I)
 NV={'PREAMBULO':1,'PARTE':1,'LIVRO':2,'TITULO':3,'DISPOSICOES':3,'SUBTITULO':4,'CAPITULO':5,'SECAO':6,'SUBSECAO':7,'SUB-SECAO':7}
-MK=re.compile(r'^(§|Par[aá]grafo [uú]nico|[IVXLCDMl]+\s*(?:-[A-Z]{1,2})?\s*[-–—.)]|[a-z]{1,2}(?:-[A-Z])?\s*\)|\d+\s?[ºª°]|\d+\s*[-.)–]|\d+§|Pena|PENA|\d[\d.,]*$|\(|“|"|ʘ|\.|[IVXL]+ [a-zà-ú])')
+MK=re.compile(r'^(§|Par[aá]grafo [uú]nico|[IVXLCDMl]+\s*(?:-[A-Z]{1,2})?\s*[-–—.)]|[a-z]{1,2}(?:-[A-Z])?\s*\)|\d+\s?[ºª°]|\d+\s*[-.)–]|\d+§|Pena|PENA|\d[\d.,]*$|\(|“|"|ʘ|¦|\.|[IVXL]+ [a-zà-ú])')
 NOTA=re.compile(r'\((?:Reda[cç][aã]o|Inclu[ií]d|Revogad|Vide|Vig[eê]ncia|Renumerad|Regulamento|Produ[cç][aã]o|Acrescid|Acrescentad|Suprimid|Express[aã]o|Promulga|Partes? mantid|Transformad|Alterad|Riscad|Extint|Declarad|Revigorad|Restabelecid|Mantid|Suspens|Execu[cç][aã]o)[^()]*(?:\([^()]*\)[^()]*)*\)',re.I)
 so=lambda s:NOTA.sub('',s).strip()
 sv=lambda s:re.sub(r'Vig[eê]ncia|Regulamento|Produção de efeitos?','',so(s))
@@ -160,8 +160,11 @@ def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):
                 if cab:it.append(dict(h=5,t=' '.join(cab)))
                 if ant and rubricas:
                     r=limpa(' '.join(so(x) for x in ant if so(x)))
-                elif ant and it and 'n' in it[-1] and re.search(r'[.;:]$',so(ant[-1])):it[-1]['t']+=[limpa(x) for x in ant]
-                elif ant:r=limpa(' '.join(so(x) for x in ant))
+                elif ant:
+                    # o que termina em ponto é parágrafo do artigo anterior; só o resto é rubrica do próximo
+                    z=max((i+1 for i,x in enumerate(ant) if re.search(r'[.;:]$',so(x))),default=0) if it and 'n' in it[-1] else 0
+                    if z:it[-1]['t']+=[limpa(x) for x in ant[:z]]
+                    r=limpa(' '.join(so(x) for x in ant[z:]))
                 art(n,[limpa(l)],r or ('' if rv=='Revogado' else rv));continue
         if not it or 'n' not in it[-1]:
             solto.append(l);continue
