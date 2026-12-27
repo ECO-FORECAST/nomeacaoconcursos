@@ -379,7 +379,7 @@ def fgv():
     return out
 
 
-ROBOTIZADAS = {'CEPASF', 'CMM', 'Fênix', 'GL Consultoria', 'MB Gestão Pública', 'ICAP', 'Facet', 'Instituto DOM', 'FAPERP', 'Instituto Mais', 'IBDO'}
+ROBOTIZADAS = {'CEPASF', 'CMM', 'Fênix', 'GL Consultoria', 'MB Gestão Pública', 'ICAP', 'Facet', 'Instituto DOM', 'FAPERP', 'Instituto Mais'}
 # Bancas com página própria: (nome, lista, endereço de cada concurso)
 GERAIS = [('FUNVAPI', 'https://funvapi.com.br/', r'/20(26|27)/\d\d/\d\d/'), ('FAPERP', 'https://portalfaperp.com.br/site/concursos/', r'/(concurso|processo|edital|informacoes)[^#]*\d'), ('Instituto Unicampo', 'https://institutounicampo.com.br/', r'/concurso/[^#]+'), ('MS Concursos', 'https://msconcursos.com.br/', r'/concurso/\d+/'), ('Instituto AOCP', 'https://www.institutoaocp.org.br/', r'/concursos/\d+'), ('Fadesp', 'https://portalfadesp.org.br/', r'concurso|seletivo'), ('Comperve', 'https://www.comperve.ufrn.br/', r'concurso|seletivo'), ('Funcern', 'https://funcern.br/concursos/', r'/concursos?/[^#]+'), ('Fepese', 'https://fepese.org.br/', r'fepese\.org\.br/?$|concurso|seletivo'), ('Fundep', 'https://www.gestaodeconcursos.com.br/', r'concurso'), ('IESES', 'https://www.ieses.org/', r'ieses\.org|concurso'), ('Instituto Mais', 'https://www.institutomais.org.br/', r'/Concursos?/'), ('RBO', 'https://www.rboconcursos.com.br/', r'concurso|informacoes')]
 ORGAO = re.compile(r'prefeitura|munic[ií]pi|c[âa]mara|universidade|instituto federal|cons[óo]rcio|autarquia|companhia|conselho|tribunal|defensoria|minist[ée]rio|secretaria|pol[ií]cia|procuradoria|servi[cç]o (aut[ôo]nomo|municipal)|previd[êe]ncia|funda[cç][ãa]o (municipal|estadual)|hospital|departamento|\bsaae\b|\bsamae\b', re.I)
@@ -514,7 +514,7 @@ IMPRENSA = re.compile(r'noticiasconcursos|facebook|instagram|whatsapp|wa\.me|twi
 RECUSA = re.compile(r'quadrix|access|objetivas|igeduc|itame|avancasp|indepac|consulpam|ibfc|ibam|idcap|ibest|fundatec|idecan|vunesp|institutoaocp|consulplan|cesgranrio|abcp|aplicativa|ipell|inbraedem|institutoselecao|concursosjcm|selecon-mt|univali|vicentenelson|w2consultores|consesp|fafipa|universidadepatativa', re.I)
 
 
-def pista(lidos):  # noqa
+def pista(lidos):  # DESLIGADA em 27/12/2026: o site de notícias recusou o robô (403)
     """O calendário de notícias só avisa que o concurso existe. O que vai para o site é lido na página oficial."""
     M = lidos.setdefault('_pista2', {'dia': '', 'mat': {}, 'faltam': []})
     if M['dia'] == HOJE:
@@ -808,7 +808,7 @@ def main():
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
-    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('Diário Oficial da União', lambda: dou(lidos)), ('Diários municipais', lambda: diarios(lidos)), ('Pistas', lambda: pista(lidos))] + [('página ' + b, lambda b=b, l=l, x=x: geral(b, l, x, lidos)) for b, l, x in GERAIS]
+    T = [(b, lambda b=b, h=h: selecao(b, h)) for b, h in SELECAO.items()] + [(b, lambda b=b, h=h: gestor(b, h)) for b, h in GESTOR.items()] + [('FCC', fcc), ('FGV', fgv), ('Diário Oficial da União', lambda: dou(lidos)), ('Diários municipais', lambda: diarios(lidos))] + [('página ' + b, lambda b=b, l=l, x=x: geral(b, l, x, lidos)) for b, l, x in GERAIS]
     with cf.ThreadPoolExecutor(12) as ex:
         fs = {ex.submit(f): b for b, f in T}
         for f in cf.as_completed(fs):
