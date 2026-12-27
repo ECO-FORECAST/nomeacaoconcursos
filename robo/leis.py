@@ -141,7 +141,7 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
+FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 12.382/2011':[(r'\bA\s+rt\.\s*1º','Art. 1º')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
      # número que não existe na página oficial: fica o aviso no lugar
      'Lei 8.745/1993':[(r'(?m)^(\W*Art\. 16\. O tempo de serviço)',r'Art. 15 (Não consta na página do Planalto)\n\1')],
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
@@ -242,7 +242,7 @@ def processa(txt,rub=False,nome='',lid=''):
         A=[limpa(l) for l in resto[k:] if not re.match(r'^\W*(Este texto não substitui|\*|Download)',l)];f=next((i for i,l in enumerate(A) if re.search(r'partes vetadas|que promulg|mantid[ao]s? pelo Congresso',l)),None);A=A[:f]
         c=' '.join(re.sub(r'\W*ANEXO[\sIVXLC\d\-–A-Z.º]*(?=\(|$|\s)','',l) for l in A)
         if len(nm(so(c)))<60 and re.search('Revogad',c) or not c:pass
-        elif len(nm(so(c)))<120 or len(c)>250000:av='Os anexos desta norma ainda não estão aqui.';DIAG.append(f'ANEXO {nome}: {len(c)} letras '+' / '.join(x[:90] for x in A[:8]))
+        elif len(nm(so(c)))<120 and 'R$' not in c or len(c)>250000:av='Os anexos desta norma ainda não estão aqui.';DIAG.append(f'ANEXO {nome}: {len(c)} letras '+' / '.join(x[:90] for x in A[:8]))
         else:EX.append(('anexo','Anexos' if sum(bool(re.match(r'^\W*ANEXO',l)) for l in A)>1 else 'Anexo',A))
     elif k is not None:av='Os anexos desta norma ainda não estão aqui.';DIAG.append(f'ANEXO COM ARTIGO {nome}: '+' / '.join(x[:90] for x in [l for l in resto[k:] if ruim(l)][:5]+resto[k:k+6]))
     if 'demais' not in av and 'anexos desta' in av:DIAG.append(f'FIM {nome}: '+' / '.join(l[:70] for l in resto[-45:]))
@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 27/12/2026: sonda de Goiás e anexos
+# rodada de 27/12/2026: Goiás, conferência 1
