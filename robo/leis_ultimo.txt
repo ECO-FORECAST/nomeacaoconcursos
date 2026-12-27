@@ -1,9 +1,11 @@
-2026-12-27: 490 aprovadas, 2 reprovadas, 4 não abriram
+2026-12-27: 487 aprovadas, 3 reprovadas, 4 não abriram
 
 NÃO ABRIU  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória: ['outra norma', 404, 404, 404, 404, 404]
 NÃO ABRIU  Decreto-lei 58/1937 Venda de Terrenos em Prestações: [404, 404, 404, 'outra norma']
 REPROVADA  Decreto 57.663/1966 Lei Uniforme de Genebra [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
     não achei o art. 1º
+REPROVADA  Decreto 8.793/2016 Política Nacional de Inteligência [4 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8793.htm
+    anexo não encontrado
 NÃO ABRIU  Decreto 65.810/1969 Convenção contra a Discriminação Racial: [404, 404, 404, 404, 404, 404, 300]
 NÃO ABRIU  Decreto 30.822/1952 Convenção contra o Genocídio: [404, 404, 404, 404, 404, 404, 404]
 REPROVADA  Decreto 50.215/1961 Estatuto dos Refugiados (ONU) [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d50215.htm
@@ -14,6 +16,9 @@ PROVA contrib: 58 artigos guardados, 58 relidos, diferentes [] []
 PROVA cfl: 91 artigos guardados, 91 relidos, diferentes [] []
 PROVA ctb: 392 artigos guardados, 391 relidos, diferentes [] []
 PROVA cpc: 1074 artigos guardados, 1074 relidos, diferentes [] []
+RETIRADA  d9847
+RETIRADA  d4410
+RETIRADA  d3956
 
 == APROVADAS ==
 OK  Lei 8.906/1994 Estatuto da Advocacia e da OAB [96 art., até o 87]
@@ -152,7 +157,8 @@ OK  Decreto-lei 25/1937 Tombamento [30 art., até o 30]
 OK  Lei 9.637/1998 Organizações Sociais [26 art., até o 25] ANEXO
 OK  Lei 9.790/1999 OSCIP [22 art., até o 20]
 OK  Lei 13.019/2014 Organizações da Sociedade Civil [100 art., até o 88]
-OK  Decreto 1.171/1994 Código de Ética do Servidor Federal [3 art., até o 3] ANEXO
+OK  Decreto 1.171/1994 Código de Ética do Servidor Federal [4 art., até o anexo]
+    ver: 1 rubricas (anexo: Anexo)
 OK  Lei 13.460/2017 Usuários de Serviços Públicos [26 art., até o 25]
 OK  Lei 14.129/2021 Governo Digital [55 art., até o 55]
 OK  Lei 12.813/2013 Conflito de Interesses [15 art., até o 15]
@@ -395,7 +401,6 @@ OK  Decreto 9.489/2018 Regulamento do SUSP [48 art., até o 43]
 OK  Lei 9.883/1999 ABIN e Sistema de Inteligência [16 art., até o 15] ANEXO
 OK  Decreto 11.693/2023 Organização do Sistema de Inteligência [22 art., até o 22]
     ver: 1 rubricas (20: Disposições finais)
-OK  Decreto 8.793/2016 Política Nacional de Inteligência [4 art., até o 4]
 OK  Lei 12.608/2012 Proteção e Defesa Civil [38 art., até o 31]
 OK  Decreto 8.282/2014 Promoção na Polícia Rodoviária Federal [15 art., até o 15]
 OK  Lei 12.855/2013 Indenização de Fronteira [6 art., até o 5]
@@ -580,8 +585,6 @@ OK  Decreto 5.017/2004 Protocolo contra o Tráfico de Pessoas [20 art., até o 2
     ver: 5 II; 8 III; 13 IV; 1 rubricas (1: I. Disposições Gerais)
 OK  Decreto 5.687/2006 Convenção contra a Corrupção (Mérida) [71 art., até o 71] ANEXO
     ver: 46 com 16752 letras; 1 rubricas (15: Penalização e aplicação da lei)
-OK  Decreto 4.410/2002 Convenção Interamericana contra a Corrupção [3 art., até o 3]
 OK  Decreto 154/1991 Tráfico de Drogas (Viena, 1988) [34 art., até o 34] ANEXO
 OK  Decreto 11.491/2023 Crime Cibernético (Budapeste) [48 art., até o 48] ANEXO
-OK  Decreto 3.956/2001 Convenção da Guatemala [3 art., até o 3]
 OK  Decreto 8.660/2016 Apostila da Haia [15 art., até o 15] ANEXO
