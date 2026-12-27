@@ -514,9 +514,9 @@ IMPRENSA = re.compile(r'noticiasconcursos|facebook|instagram|whatsapp|wa\.me|twi
 RECUSA = re.compile(r'quadrix|access|objetivas|igeduc|itame|avancasp|indepac|consulpam|ibfc|ibam|idcap|ibest|fundatec|idecan|vunesp|institutoaocp|consulplan|cesgranrio|abcp|aplicativa|ipell|inbraedem|institutoselecao|concursosjcm|selecon-mt|univali|vicentenelson|w2consultores|consesp|fafipa|universidadepatativa', re.I)
 
 
-def pista(lidos):
+def pista(lidos):  # noqa
     """O calendário de notícias só avisa que o concurso existe. O que vai para o site é lido na página oficial."""
-    M = lidos.setdefault('_pista', {'dia': '', 'mat': {}, 'faltam': []})
+    M = lidos.setdefault('_pista2', {'dia': '', 'mat': {}, 'faltam': []})
     if M['dia'] == HOJE:
         return []
     if not permite(NOTICIA):
@@ -526,10 +526,10 @@ def pista(lidos):
     for e in d.select('.c'):
         t, a = texto(e), e.find('a', href=True)
         m = re.search(r'[ÚU]ltimo dia: ?(\d\d/\d\d/\d{4})', t)
-        if a and m and iso(m[1]) >= HOJE and 'superior' in t.lower():
+        if a and m and iso(m[1]) >= HOJE:
             b = re.search(r'Banca: (.{2,60}?)(?= (?:[A-Z]{2}\b)|$| ·)', t)
             L.setdefault(urljoin(NOTICIA, a['href']).split('?')[0], (limpo(a.get_text(' '))[:150], b[1] if b else '', iso(m[1])))
-    log.append(f'Notícias Concursos: {len(L)} matérias com prazo aberto e nível superior')
+    log.append(f'Notícias Concursos: {len(L)} matérias com prazo aberto')
     if not L:
         return []
     of = {}
@@ -543,7 +543,7 @@ def pista(lidos):
             M['mat'][u] = dict(em=HOJE, l=[[limpo(x.get_text(' '))[:80], x['href'].split('#')[0]] for x in c.select('a[href^="http"]') if not IMPRENSA.search(x['href'])][:12])
             time.sleep(1.5)
         for _, h in M['mat'][u]['l']:
-            of.setdefault(h, (tit, b))
+            of.setdefault(re.sub(r'\?(_gl|utm_|fbclid|gclid).*$', '', h), (tit, b))
     out, falta = [], []
     for h, (tit, b) in of.items():
         host = urlparse(h).netloc.replace('www.', '')
@@ -555,6 +555,8 @@ def pista(lidos):
                 raise PermissionError('robots')
             if re.search(r'/informacoes/\d+', h):
                 x = ficha(host, h)
+                x['banca'] = next((k for k, v in {**SELECAO, **GESTOR}.items() if urlparse(v).netloc.replace('www.', '') == host), b if b and ',' not in b else host)
+                x['pista'] = 2
             else:
                 p = pagina(h)
                 t = texto(p)
@@ -567,7 +569,7 @@ def pista(lidos):
                     if k and not OUTRA.search(k[0]):
                         de, ate = iso(k[1]), iso(k[2])
                 x = item(host, h, m[1] if m else q, de, ate, pdfs(p, h), t[:6000])
-            out.append({**x, 'geral': 1, 'pista': 1})
+            out.append({**x, 'geral': 0 if x.get('pista') == 2 else 1, 'pista': 1})
         except Exception as e:
             if '403' in str(e):                       # recusou: não insiste por 30 dias
                 M.setdefault('recusa', {})[host] = HOJE
@@ -929,9 +931,9 @@ def main():
     SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
     lidos.pop('_qd', 0)
     lidos['_qd5'] = {u: v for u, v in lidos.get('_qd5', {}).items() if v['em'] > (AGORA.date() - dt.timedelta(days=60)).isoformat()}
-    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5', '_pista') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
+    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5', '_pista2') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
-    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Faltando (pista sem confirmação oficial)', *lidos.get('_pista', {}).get('faltam', []), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
+    (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Faltando (pista sem confirmação oficial)', *lidos.get('_pista2', {}).get('faltam', []), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
 
 
