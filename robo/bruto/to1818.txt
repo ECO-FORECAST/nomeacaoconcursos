@@ -17,7 +17,8 @@ III - de apoio, aquelas que se prestam à instrumentalização das demais funç�
 Art. 5º As funções de confiança destinam-se ao desempenho de tarefas de chefia e administração ou de elevado grau de responsabilidade, criadas e remuneradas por lei, para ocupação privativa de servidores efetivos ou estabilizados.
 TÍTULO II
 DO CONCURSO PÚBLICO, PROVIMENTO, VACÂNCIA, REMOÇÃO, REDISTRIBUIÇÃO E SUBSTITUIÇÃO
-Art. 6º São requisitos básicos para investidura em cargo público: I -a nacionalidade brasileira ou estrangeira, nos termos em que dispuser a legislação federal;
+Art. 6º São requisitos básicos para investidura em cargo público:
+I -a nacionalidade brasileira ou estrangeira, nos termos em que dispuser a legislação federal;
 II - o gozo dos direitos políticos;
 III - a quitação com as obrigações militares e eleitorais;
 IV - o nível de escolaridade exigido para o exercício do cargo;
@@ -118,7 +119,6 @@ c) que, independentemente de ter alcançado a média necessária para sua aprova
 §10. O servidor em estágio probatório pode:
 I - exercer qualquer cargo de provimento em comissão ou função de confiança; (Redação determinada pela Lei nº 2.871, de 3/06/2014).
 II - ser cedido a outro órgão ou entidade do Estado, dos Poderes da União, dos outros Estados, do Distrito Federal, dos Municípios, inclusive autarquias, fundações e empresas públicas, para exercer, exclusivamente, cargo de provimento em comissão. (Redação determinada pela Lei nº 2.871, de 3/06/2014).
-II -ser cedido para ter exercício em outro órgão ou entidade do Estado, dos Poderes da União, dos outros Estados, do Distrito Federal, dos Municípios, inclusive autarquias, fundações e empresas, para exercer, exclusivamente, cargo de provimento em comissão.
 §11. Ao servidor em estágio probatório somente pode ser: (Redação determinada pela Lei nº 2.871, de 03/06/2014).
 I - atribuída licença: (Acrescentado pela Lei nº 2.871, de 03/06/2014).
 a) para tratamento de saúde; (Acrescentada pela Lei nº 2.871, de 03/06/2014).
@@ -199,8 +199,8 @@ II – inabilitação em contrato de experiência referente a emprego público i
 III – reintegração conferida ao ocupante anterior do cargo;(Redação determinada pela Lei nº 2.871, de 03/06/2014).
 IV - anulação do concurso a que se tenha submetido para o cargo ou emprego público que passou a ocupar; (Redação determinada pela Lei nº 2.871, de 03/06/2014).
 V - qualquer forma de invalidação, administrativa ou judicial, do provimento do cargo que passou a ocupar, sujeito ou não a Estágio Probatório; (Acrescentado pela Lei nº 2.871, de 03/06/2014).
-VI - desistência de permanecer ocupando o cargo ou emprego público no qual se encontre em estágio probatório ou em contrato de experiência; (Acrescentado pela Lei nº 2.871, de 03/06/201
-VII - desistência do servidor em permanecer ocupando cargo não sujeito a estágio probatório, no período previsto no §17 do art. 20 desta Lei. (Acrescentado pela Lei nº 2.871, de 03/06/201
+VI - desistência de permanecer ocupando o cargo ou emprego público no qual se encontre em estágio probatório ou em contrato de experiência; (Acrescentado pela Lei nº 2.871, de 03/06/2014).
+VII - desistência do servidor em permanecer ocupando cargo não sujeito a estágio probatório, no período previsto no §17 do art. 20 desta Lei. (Acrescentado pela Lei nº 2.871, de 03/06/2014).
 Parágrafo único. Provido o cargo de origem, o reconduzido é aproveitado em outro, na conformidade dos arts. 30 e 31 desta Lei.(Redação determinada pela Lei nº 2.871, de 03/06/2014).
 Seção VI Do Aproveitamento
 Art. 30. Extinto o cargo ou declarada a sua desnecessidade, o servidor efetivo estável ou o estabilizado fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo cuja exigência de requisitos e atribuições sejam compatíveis com a sua formação profissional.
@@ -448,7 +448,7 @@ Art. 95. Mediante comprovação, atestada pela Junta Médica Oficial do Estado, 
 §2º A licença somente é deferida se a assistência direta do servidor for considerada indispensável pela Junta Médica Oficial do Estado e não puder ser prestada simultaneamente com o exercício do cargo ou mediante compensação de horário, a juízo do órgão ou da entidade de lotação do servidor.
 §3º A licença que trata o caput deste artigo é concedida:
 I - com remuneração integral, por até três meses;
-II - com dois terços da remuneração, quando exceder a três e não ultrapassar doze meses;(Redação determinada pela Lei nº 2.871, de 03/06/2014). II -com 2/3 da remuneração, quando exceder a três meses e não ultrapassar seis meses;(Redação determinada pela Lei nº 2.871, de 03/06/2014).
+II - com dois terços da remuneração, quando exceder a três e não ultrapassar doze meses;(Redação determinada pela Lei nº 2.871, de 03/06/2014).
 III - com metade da remuneração, quando exceder a doze meses. (Redação dada pela Lei nº 2.871, de 03/06/2014)
 §4º É considerada nova licença a concedida para acompanhar:
 I - outro membro da família, o qual não motivou a primeira concessão;
@@ -568,7 +568,9 @@ CAPÍTULO VII
 DO TEMPO DE SERVIÇO
 Art. 116. É contado para todos os efeitos o tempo de serviço público estadual, inclusive o prestado às Forças Armadas.
 Parágrafo único. A apuração do tempo de serviço é feita em dias, que são convertidos em anos, considerado o ano como de 365 dias.
-Art. 117. Além das ausências ao serviço previstas no art. 111 desta Lei, são considerados como de efetivo exercício: I -as férias; II -o exercício de cargo em comissão, em outro órgão ou entidade dos Poderes do Estado, da União, dos outros Estados, do Distrito Federal ou dos Municípios;
+Art. 117. Além das ausências ao serviço previstas no art. 111 desta Lei, são considerados como de efetivo exercício:
+I -as férias;
+II -o exercício de cargo em comissão, em outro órgão ou entidade dos Poderes do Estado, da União, dos outros Estados, do Distrito Federal ou dos Municípios;
 III - a licença:
 a) para tratamento da própria saúde;
 b) por motivo de doença em pessoa da família;
@@ -635,7 +637,8 @@ IX - manter conduta compatível com a moralidade administrativa;
 X - ser assíduo e pontual ao serviço;
 XI - tratar com urbanidade os demais servidores e o público em geral;
 XII - representar contra ilegalidade, omissão ou abuso de poder;
-XIII-apresentar-se ao serviço adequadamente vestido; XIV respeitar quaisquer servidores, especialmente os subordinados.
+XIII-apresentar-se ao serviço adequadamente vestido;
+XIV respeitar quaisquer servidores, especialmente os subordinados.
 Parágrafo único. A representação de que trata o inciso XII deste artigo é encaminhada a autoridade superior ao representado, cabendo a ela sua apreciação e a este ampla defesa.
 Seção II Das Proibições
 Art. 134. Ao servidor é proibido:
@@ -731,7 +734,8 @@ VIII- revelação de segredo do qual se apropriou em razão do cargo;
 IX - lesão aos cofres públicos e dilapidação do patrimônio estadual ou nacional;
 X - corrupção ativa ou passiva;
 XI - acumulação ilegal de cargos, empregos ou funções públicas;
-XII - valer-se do cargo para lograr proveito pessoal ou de terceiro, em detrimento da dignidade da função pública; XIII participar de gerência ou administração de empresa privada, de sociedade civil ou exercer o comércio, exceto na qualidade de acionista, quotista ou comanditário;
+XII - valer-se do cargo para lograr proveito pessoal ou de terceiro, em detrimento da dignidade da função pública;
+XIII participar de gerência ou administração de empresa privada, de sociedade civil ou exercer o comércio, exceto na qualidade de acionista, quotista ou comanditário;
 XIV- atuar, como procurador ou intermediário, junto a repartições públicas, salvo quando se tratar de benefícios previdenciários ou assistenciais de cônjuge ou companheiro e de parentes até o 2º grau;
 XV- receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;
 XVI- aceitar comissão, emprego ou pensão de estado estrangeiro;
@@ -742,7 +746,8 @@ XX- cometer a outro servidor atribuições estranhas ao cargo que ocupa, exceto 
 XXI- exercer quaisquer atividades que sejam incompatíveis com o exercício do cargo ou função e com o horário de trabalho;
 XXII- destruir, subtrair ou queimar documentos do serviço público;
 XXIII- auto-intitular-se oralmente ou por escrito como autoridade ou chefe de qualquer órgão ou entidade sem que o seja;
-XXIV- assédio moral no trabalho; XXV -incontinência de conduta.
+XXIV- assédio moral no trabalho;
+XXV -incontinência de conduta.
 §1º Considera-se assédio moral no trabalho a exposição de servidor à situação humilhante ou constrangedora, repetitivas e prolongadas vezes durante a jornada de trabalho e no exercício das funções, por agente, chefe ou supervisor hierárquico, que atinja a auto-estima ou a autodeterminação do subordinado, fazendo-o duvidar de si ou de sua competência, desestabilizando a relação da vítima com o seu ambiente de trabalho.
 §2º A incontinência de conduta está estritamente ligada ao abuso ou desvio da sexualidade de um servidor sobre outro ou qualquer vítima, que resultar em ofensa ao pudor, violência à liberdade sexual, pornografia, obscenidade, caracterizando perda de respeito e do bom conceito perante os colegas de trabalho e a sociedade.
 §3º Por provocação da parte ofendida, mediante denúncia ou de ofício, pela autoridade que tiver conhecimento da prática do assédio moral ou da incontinência de conduta no trabalho, é instaurada sindicância ou processo administrativo disciplinar, promovida sua imediata apuração, nos termo desta Lei.
@@ -772,8 +777,12 @@ Parágrafo único. Constatada a hipótese de que trata este artigo, a exoneraç�
 Art. 161. A demissão ou a destituição de cargo em comissão, previstas nos arts. 152 e 157 desta Lei, em Processo Administrativo Disciplinar, incompatibiliza o ex-servidor para nova investidura em cargo público estadual, de igual provimento, pelo prazo de 5 anos.
 Art. 162. Configura abandono de cargo a ausência intencional do servidor ao serviço, sem justificativa legal, superior a 30 dias consecutivos.
 Art. 163. Entende-se por inassiduidade habitual a falta ao serviço, sem causa justificada, por 60 dias, intercaladamente, durante o período de 12 meses.
-Art. 164. Na apuração de abandono de cargo ou inassiduidade habitual, é adotado o procedimento administrativo sumário, observando-se quanto à materialidade: I -na hipótese de abandono de cargo, a indicação precisa do período de ausência, sem justificativa legal do servidor ao serviço, superior a 30 dias consecutivos; II -no caso de inassiduidade habitual, a indicação dos dias de falta ao serviço sem causa justificada, por período igual ou superior a 60 dias intercaladamente, durante o período de 12 meses.
-Art. 165. A ação disciplinar prescreve: I -em 5 anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; II -em 2 anos, quanto à suspensão;
+Art. 164. Na apuração de abandono de cargo ou inassiduidade habitual, é adotado o procedimento administrativo sumário, observando-se quanto à materialidade:
+I -na hipótese de abandono de cargo, a indicação precisa do período de ausência, sem justificativa legal do servidor ao serviço, superior a 30 dias consecutivos;
+II -no caso de inassiduidade habitual, a indicação dos dias de falta ao serviço sem causa justificada, por período igual ou superior a 60 dias intercaladamente, durante o período de 12 meses.
+Art. 165. A ação disciplinar prescreve:
+I -em 5 anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão;
+II -em 2 anos, quanto à suspensão;
 III - em 180 dias, quanto à advertência.
 §1º O prazo de prescrição começa a correr da data da prática do ato, quando notório.
 §2º A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição até a decisão final, proferida por autoridade competente.

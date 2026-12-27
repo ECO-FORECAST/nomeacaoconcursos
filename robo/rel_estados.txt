@@ -1,4 +1,4 @@
-=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XV', '96 XX', '96 XXII', '96 XXV', '96 XXIX', '99 XV', '99 XVII', '99 XX'] ; tirei 10 trechos de redação antiga
+=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XIX', '96 XXV', '96 XXIX', '99 XXVII', '187 XXIV', '187 XXVI'] ; tirei 10 trechos de redação antiga
   > 26 [] Art. 26. Remoção é a realocação do servidor para outra unidade da Polícia Civil. | §1º Dá-se a remoção, nos seguintes casos: | I - de ofício, por conveniência da Administração Pública; | II - a requerimento, por motivo de saúde deste, do cônjuge, companheiro ou dependente que viva às suas expensas e conste de seu assentamento funcional, desde que comprovado pela Junta Médica Oficial do Estado. | III - a requerimento, no interesse do servidor e observada a conveniência da Administração Pública. | §2º Pode haver remoção por permuta, a critério da Secretaria da Segurança Pública, mediante pedido escrito dos interessados. | §3º VETADO. | §3º A remoção do Delegado de Polícia dar-se-á de ofício, por motivo de interesse público, mediante ato fundamentado de dois terços do Conselho Superior da Polícia Civil, ou a pedido, mediante concurso de remoção, onde deverão ser observados, alternadamente, os critérios de antiguidade e merecimento. | §4º A nomeação ou designação de servidor efetivo para cargo de provimento em comissão ou função de confiança, com exercício em outro órgão ou unidade que não o de sua lotação dentro do Poder Executivo, caracteriza a remoção de que trata o inciso I do §1º deste artigo.
   anexo I antigo, fora: ['ANEXO I À LEI Nº 2.314, DE 30 DE MARÇO DE 2010.', 'QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL DO ESTADO DO TOCANTINS', 'CARGO DELEGADO DE POLÍCIA CIVIL'] (35 linhas)
   anexo I antigo, fora: ['ANEXO I LEI Nº 2.454, DE 30 DE JUNHO DE 2011.', 'QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL DO ESTADO DO TOCANTINS:', 'CARGO FORMAÇÃO PARA INGRESSO INICIAL ATRIBUIÇÕES C CLASSE QUANT. TOTAL'] (18 linhas)
@@ -13,7 +13,7 @@
   anexo II antigo, fora: ['ANEXO II À LEI Nº 2.314, DE 30 DE MARÇO DE 2010.', '*Anexo II Original', 'SUBSÍDIOS PARA O QUADRO PRÓPRIO DE DELEGADO DE POLÍCIA CIVIL – JORNADA DE 40 HORAS SEMANAIS:'] (10 linhas)
 === OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
 === OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
-=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['6 II', '117 III', '157 XIV', '165 III'] ; tirei 58 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['157 XIV'] ; tirei 60 trechos de redação antiga
   fora art. 14: Art. 14. A posse é efetivada por meio de assinatura em termo específico.
   fora art. 14: § 1º A posse ocorre no prazo de 30 dias, contados da publicação do ato de nomeação, podendo ser prorrogado por
   fora art. 14: § 3º Caso o nomeado seja servidor público e se encontre impedido de tomar posse na conformidade do disposto no
@@ -27,6 +27,7 @@
   fora art. 16: § 2º A autoridade máxima do Órgão ou Entidade para onde for nomeado ou designado o servidor é incumbida de ate
   fora art. 18: Art. 18. A interesse da Administração Pública Estadual, o servidor removido, redistribuído, requisitado, cedid
   fora art. 20: I - exercer qualquer cargo de provimento em comissão ou função de chefia ou assessoramento no órgão ou entidad
+  fora art. 20: II -ser cedido para ter exercício em outro órgão ou entidade do Estado, dos Poderes da União, dos outros Estad
   fora art. 20: § 11. Ao servidor em estágio probatório somente podem ser concedidas as licenças previstas nos incisos de I a 
   fora art. 20: § 12 O estágio probatório permanece suspenso durante as licenças e afastamentos concedidos ao servidor, bem co
   fora art. 20: § 13 Suspendem a contagem do prazo do Estágio Probatório:
@@ -56,6 +57,7 @@
   fora art. 50: Art. 50. É concedida ajuda de custo, nos termos desta Lei, àquele que, não sendo servidor do Estado, for nomea
   fora art. 73: Art. 73. Os servidores que trabalhem com habitualidade em locais insalubres ou em contato permanente com subst
   fora art. 95: Art. 95. Mediante comprovação pela Junta Médica Oficial do Estado, pode ser concedida licença ao servidor efet
+  fora art. 95: II -com 2/3 da remuneração, quando exceder a três meses e não ultrapassar seis meses;(Redação determinada pela
   fora art. 95: III - com 1/3 da remuneração, quando exceder a seis meses e não ultrapassar 12 meses.
   fora art. 96: II - por parto prematuro, tendo início esse período a partir do dia imediato ao do parto;
   fora art. 103: Art. 103. A critério da Administração Pública, pode ser concedida ao servidor efetivo estável ou estabilizado 
