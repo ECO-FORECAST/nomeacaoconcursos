@@ -1,18 +1,14 @@
-Rodou em 27/12/2026 00:47
-102 editais, 17 novos, 64 com link direto
+Rodou em 27/12/2026 00:57
+98 editais, 12 novos, 63 com link direto
 
 == Bancas
 Cebraspe: 9 páginas
 Cotec: 4
 DOU: 25 dias, 245 editais abertos para leitura
-Diário Oficial da União: 16
+Diário Oficial da União: 8
 FCC: 11
 FGV: 7
 FURB: 6
-IBGP viu: 14 links, IBGP CONCURSOS CONCURSOS NOVOS CONCURSOS INSCRIÇÕES ABERTAS EM ANDAMENTO HOMOLOGADOS Área do Candidato CPF: Senha: Entrar ‹ › EM BREVE ABERTOS EM ANDAMENTO HOMOLOGADOS IBGP CONCURSOS contato@ibgp.org.
-IBGP: 0
-IGECS viu: Navegador incompátivel com o sistema Prezado candidato, informamos que esse navegador não tem suporte para o nosso sistema. Desta forma, indicamos a utilização do Mozilla Firefox , Google Chrome , Ope
-IGECS: 0
 Império: 3
 Instituto Avalia: 2 páginas
 Legalle: 12
@@ -30,25 +26,49 @@ MT mun | Prefeitura de São José dos Quatro Marcos | Professor, dentista, farma
 BR fed | AgSUS | Médico | Cebraspe | 2026-12-30 a 2027-01-08 | https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf
 MS mun | Prefeitura de Tacuru | Procurador, professor, enfermeiro, dentista e outros | Império | 2026-12-08 a 2027-01-10 | https://imperioconcursos.com.br/arquivo.php?file=edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf
 SC est | FURB (Universidade Regional de Blumenau) |  | FURB | 2026-12-23 a 2027-01-11 | https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf
-MG fed | Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais |  | Instituto Access | 2026-12-24 a 2027-01-12 | https://www.in.gov.br/web/dou/-/edital-n-10-gabreitori-de-8-de-dezembro-de-2026-749417269
 PR mun | Consórcio Intermunicipal Multifinalitário Vale do Piquiri (CIMVAP) | Advogado, contador, analista, médico e outros | Legalle | 2026-12-16 a 2027-01-14 | https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf
-GO fed | Instituto Federal de Educação, Ciência e Tecnologia de Goiás | Professor | Instituto AOCP | 2027-01-21 a 2027-01-22 | https://www.in.gov.br/web/dou/-/edital-de-abertura-do-concurso-publico-n-2-de-2-de-dezembro-de-2026-748185884
-PA fed | Universidade Federal do Sul e Sudeste do Pará | Professor | Própria | 2027-01-28 a 2027-02-05 | https://www.in.gov.br/web/dou/-/edital-n-19-de-30-de-novembro-de-2026-748199372
-MG fed | Universidade Federal de Uberlândia | Professor | Própria | 2027-02-11 a 2027-02-18 | https://www.in.gov.br/web/dou/-/edital-progep-n-221/2026-751172033
-PA fed | Universidade Federal do Sul e Sudeste do Pará |  | Própria | 2027-02-24 a 2027-03-03 | https://www.in.gov.br/web/dou/-/edital-n-20-de-18-de-dezembro-de-2026-751935052
 
-== Pistas nos diários municipais
-FALHOU HTTPSConnectionPool(host='api.queridodiario.ok.org.br', port=443): Max retries exceeded with url: /gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+%22edital+de+abertura%22+%2B+%22n%C3%ADvel+super
+== Para conferir (não foram para o site por este dado)
+Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE CONTAB | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-de-4-de-dezembro-de-2026-748519057
+Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Educaçã | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-de-1-de-dezembro-de-2026-747563415
+Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enferma | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-de-24-de-novembro-de-2026-746273609
+Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Regional de Enferm | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-de-24-de-novembro-de-2026-746205222
+FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
+Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-39-iphan-de-2-de-outubro-de-2026-747248586
+Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-40-iphan-de-26-de-novembro-de-2026-747326804
+Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-64-de-19-de-novembro-de-2026-745671064
+Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-65-de-19-de-novembro-de-2026-745682590
+Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-66-de-19-de-novembro-de-2026-745692740
+Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-67-de-19-de-novembro-de-2026-745760784
+Ministério da Educação/Fundação Universidade Federal de Viçosa/Secretaria de Órgãos Colegi | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-68-de-27-de-novembro-de-2026-747393823
+Ministério da Educação/Fundação Universidade Federal do Amapá | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-11-de-4-de-dezembro-de-2026-748708279
+Ministério da Educação/Universidade Federal de Santa Maria/Pró-Reitoria de Gestão de Pesso | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292
+Ministério da Educação/Universidade Federal de Uberlândia/Pró-Reitoria de Gestão de Pessoa | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-progep-n-206/2026-750636227
+Ministério da Educação/Universidade Federal do Oeste do Pará | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-cescon/ufopa-de-30-de-novembro-de-2026-747571402
+Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-340-de-3-de-dezembro-de-2026-748682563
+Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-341-de-3-de-dezembro-de-2026-748681454
+Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-373-de-17-de-dezembro-de-2026-751575529
+Ministério da Gestão e da Inovação em Serviços Públicos/Fundação Escola Nacional de Admini | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-enap-n-374-de-17-de-dezembro-de-2026-751550505
+Ministério da Justiça/Agência Nacional de Proteção de Dados | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-1-anpd-de-18-de-dezembro-de-2026-751854017
+Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-12-ans-de-11-de-dezembro-de-2026-750416635
+Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-32/2026/gerh/dirad-diges/diges-746157547
+Ministério da Saúde/Agência Nacional de Saúde Suplementar | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-33/2026/gerh/dirad-diges/diges-747864058
+Ministério da Saúde/Gabinete do Ministro | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-32-de-15-de-dezembro-de-2026-750287943
+Ministério das Comunicações/Telecomunicações Brasileiras S.A. | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-14-telebras-de-19-de-novembro-de-2026-745968331
+Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Diretoria Colegiada | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-14-aneel-de-11-de-dezembro-de-2026-749723705
+Ministério de Portos e Aeroportos/Agência Nacional de Transportes Aquaviários | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-13-de-11-de-dezembro-de-2026-750382136
+Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-34-de-23-de-novembro-de-2026-745921666
+Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-35-de-23-de-novembro-de-2026-745955389
+Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-37-de-26-de-novembro-de-2026-746947384
+Ministério do Trabalho e Emprego/Secretaria Executiva | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-39-de-26-de-novembro-de-2026-747029758
 
 == Ficaram de fora
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
 FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
 FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
 FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
-FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
 FURB | FURB (Universidade Regional de Blumenau) | sem nível superior confirmado | https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
-Instituto Avalia | Para uma experiência personalizada e aprimorada | sem prazo | https://www.avalia.org.br/concursos/650
 
 == PDFs com erro
