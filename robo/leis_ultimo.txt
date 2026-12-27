@@ -1,0 +1,395 @@
+2026-12-27: 240 aprovadas, 46 reprovadas, 6 não abriram
+
+REPROVADA  Lei 10.257/2001 Estatuto da Cidade [61 art.] https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm
+    faltam artigos [53]
+REPROVADA  Lei 6.001/1973 Estatuto do Índio [68 art.] https://www.planalto.gov.br/ccivil_03/leis/l6001.htm
+    sem assinatura no fim
+REPROVADA  Lei 8.072/1990 Crimes Hediondos [12 art.] https://www.planalto.gov.br/ccivil_03/leis/L8072compilada.htm
+    citação duvidosa: Art. 7º Ao art. 159 do Código Penal fica acrescido o seguinte parágrafo:
+    faltam artigos [7]
+REPROVADA  Lei 13.869/2019 Abuso de Autoridade [46 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13869compilado.htm
+    anexo com artigos (11)
+REPROVADA  Lei 13.964/2019 Pacote Anticrime [20 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm
+    anexo com artigos (13)
+REPROVADA  Decreto-lei 6.259/1944 Loterias e Jogo do Bicho [72 art.] https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del6259.htm
+    faltam artigos [13, 15]
+REPROVADA  Lei 9.504/1997 Lei das Eleições [151 art.] https://www.planalto.gov.br/ccivil_03/leis/L9504compilado.htm
+    citação duvidosa: Art. 104. O art. 44 da Lei nº 9.096, de 19 de setembro de 1995, passa a vigorar 
+    faltam artigos [104]
+REPROVADA  Lei 9.008/1995 Fundo de Direitos Difusos [7 art.] https://www.planalto.gov.br/ccivil_03/leis/l9008.htm
+    citação duvidosa: Art. 8º Ficam convalidados os atos praticados com base na Medida Provisória nº 8
+REPROVADA  Lei 14.133/2021 Licitações e Contratos [196 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
+    anexo com artigos (4)
+REPROVADA  Lei 8.112/1990 Servidores Públicos Federais [263 art.] https://www.planalto.gov.br/ccivil_03/leis/L8112compilado.htm
+    anexo com artigos (6)
+REPROVADA  Lei 4.320/1964 Direito Financeiro [69 art.] https://www.planalto.gov.br/ccivil_03/leis/L4320compilado.htm
+    anexo com artigos (14)
+    99 linhas de fora: TÍTULO VII / Artigo 71. Constitui fundo especial o produto de receitas es / Artigo 72. A aplicação das receitas orçamentárias vinculadas / Artigo 73. Salvo determinação em contrário da lei que o inst
+REPROVADA  Lei Complementar 227/2026 Comitê Gestor do IBS [182 art.] https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm
+    artigo dentro do art. 174: Art. 493-A. É instituída associação pública especi
+REPROVADA  Lei 15.190/2025 Licenciamento Ambiental [67 art.] https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm
+    anexo com artigos (19)
+    artigo dentro do art. 61: 'Art. 36. ........................................
+REPROVADA  Lei 14.129/2021 Governo Digital [55 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm
+    anexo com artigos (2)
+REPROVADA  Decreto-lei 200/1967 Organização da Administração Federal [215 art.] https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm
+    artigo dentro do art. 39: (Art. 54)
+REPROVADA  Lei 8.159/1991 Arquivos Públicos [27 art.] https://www.planalto.gov.br/ccivil_03/leis/l8159.htm
+    faltam artigos [23]
+REPROVADA  Decreto-lei 4.597/1942 Prescrição contra a Fazenda: complemento [4 art.] https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del4597.htm
+    faltam artigos [4]
+NÃO ABRIU  Lei 8.745/1993 Contratação Temporária: [404, 404, 404, 404, 404]
+REPROVADA  Lei 9.986/2000 Pessoal das Agências Reguladoras [39 art.] https://www.planalto.gov.br/ccivil_03/leis/l9986.htm
+    faltam artigos [20, 21]
+REPROVADA  Lei 9.636/1998 Bens Imóveis da União [81 art.] https://www.planalto.gov.br/ccivil_03/leis/L9636compilado.htm
+    artigo dentro do art. 16: Art. 16. Constatado, no processo de habilitação, q
+REPROVADA  Lei Complementar 200/2023 Regime Fiscal Sustentável [23 art.] https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm
+    anexo com artigos (2)
+REPROVADA  Lei 6.404/1976 Sociedades por Ações [128 art.] https://www.planalto.gov.br/ccivil_03/leis/L6404compilada.htm
+    citação duvidosa: Art. 125. Ressalvadas as exceções previstas em lei, a assembleia geral instalar-
+    610 linhas de fora: Art. 178. No balanço, as contas serão classificadas segundo  / § 1º No ativo, as contas serão dispostas em ordem decrescent / I – ativo circulante; e (Incluído pela Lei nº 11.941, de 200 / II – ativo não circulante, composto por ativo realizável a l
+    artigo dentro do art. 124: Art. 177. A escrituração da companhia será mantida
+REPROVADA  Lei 13.874/2019 Liberdade Econômica [16 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm
+    faltam artigos [14, 15, 16, 17, 18]
+    artigo dentro do art. 19-D: Art. 14. A Lei nº 8.934, de 18 de novembro de 1994
+REPROVADA  Lei 13.709/2018 Proteção de Dados (LGPD) [79 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm
+    faltam artigos [57]
+    artigo dentro do art. 56: Art. 5 7. (VETADO).
+REPROVADA  Lei 5.478/1968 Ação de Alimentos [21 art.] https://www.planalto.gov.br/ccivil_03/leis/l5478.htm
+    citação duvidosa: Art. 22. Constitui crime contra a administração da Justiça deixar o empregador o
+REPROVADA  Lei 13.465/2017 Regularização Fundiária [100 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm
+    anexo com artigos (5)
+    faltam artigos [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    63 linhas de fora: Art. 9º Ficam instituídas no território nacional normas gera / § 1º Os poderes públicos formularão e desenvolverão no espaç / § 2º A Reurb promovida mediante legitimação fundiária soment / Art. 10. Constituem objetivos da Reurb, a serem observados p
+    artigo dentro do art. 16: Art. 5º A Lei nº 13.340, de 28 de setembro de 2016
+REPROVADA  Lei 14.711/2023 Marco das Garantias [18 art.] https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14711.htm
+    anexo com artigos (3)
+    citação duvidosa: Art. 7º O art. 18 da Lei nº 6.766, de 19 de dezembro de 1979, passa a vigorar ac
+    faltam artigos [7]
+REPROVADA  Lei 14.597/2023 Lei Geral do Esporte [220 art.] https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14597.htm
+    anexo com artigos (24)
+NÃO ABRIU  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória: ['outra norma', 404, 404, 404]
+NÃO ABRIU  Lei 10.931/2004 Patrimônio de Afetação e Cédulas de Crédito: [404, 404]
+REPROVADA  Lei 14.193/2021 Sociedade Anônima do Futebol [37 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14193.htm
+    anexo com artigos (3)
+REPROVADA  Lei 14.382/2022 Registros Públicos Eletrônicos [21 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14382.htm
+    anexo com artigos (5)
+REPROVADA  Decreto 8.771/2016 Regulamento do Marco Civil da Internet [41 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8771.htm
+    2 linhas de fora: DA PROTEÇÃO AOS REGISTROS, AOS DADOS PESSOAIS, ÀS COMUNICAÇÕ / DA RESPONSABILIDADE DOS PROVEDORES DE APLICAÇÕES DE INTERNET
+REPROVADA  Lei 8.213/1991 Benefícios da Previdência Social [180 art.] https://www.planalto.gov.br/ccivil_03/leis/L8213compilado.htm
+    2 linhas de fora: 2005 / 2007
+    artigo dentro do art. 122: Art. 122. Se mais vantajoso, fica assegurado o dir
+REPROVADA  Lei 8.212/1991 Custeio da Seguridade Social [115 art.] https://www.planalto.gov.br/ccivil_03/leis/L8212compilado.htm
+    anexo com artigos (3)
+    1 linhas de fora: (Alterado pela Lei nº 8.398, de 7.1.92)
+NÃO ABRIU  Lei 8.036/1990 FGTS: [404, 404, 404, 404, 404]
+REPROVADA  Lei 12.815/2013 Portos [77 art.] https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12815.htm
+    faltam artigos [72, 73, 74, 75, 76, 77]
+    artigo dentro do art. 71: Art. 67 (Revogado pela Lei nº 14.301, de 2022)
+    artigo dentro do art. 78: Art. 72 (Revogado pela Lei nº 14.301, de 2022)
+REPROVADA  Decreto 3.048/1999 Regulamento da Previdência Social [3 art.] https://www.planalto.gov.br/ccivil_03/decreto/d3048compilado.htm
+    anexo com artigos (470)
+NÃO ABRIU  Lei 10.887/2004 Cálculo de Aposentadorias do Servidor: [404, 404]
+REPROVADA  Lei 14.751/2023 Lei Orgânica das Polícias e dos Bombeiros Militares [44 art.] https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14751.htm
+    anexo com artigos (7)
+REPROVADA  Decreto-lei 667/1969 Reorganização das Polícias Militares [39 art.] https://www.planalto.gov.br/ccivil_03/decreto-lei/del0667.htm
+    faltam artigos [16]
+REPROVADA  Decreto 88.777/1983 Regulamento das Polícias Militares [2 art.] https://www.planalto.gov.br/ccivil_03/decreto/D88777compilado.htm
+    anexo com artigos (48)
+REPROVADA  Lei 4.878/1965 Policiais Federais e Civis do DF [73 art.] https://www.planalto.gov.br/ccivil_03/leis/L4878compilado.htm
+    faltam artigos [55]
+REPROVADA  Lei Complementar 160/2017 Benefícios Fiscais de ICMS [11 art.] https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp160.htm
+    anexo com artigos (3)
+NÃO ABRIU  Decreto 70.235/1972 Processo Administrativo Fiscal: [404, 404, 404, 404, 404]
+REPROVADA  Lei 4.729/1965 Sonegação Fiscal [10 art.] https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4729.htm
+    faltam artigos [2, 9]
+REPROVADA  Lei 9.430/1996 Legislação Tributária Federal [4 art.] https://www.planalto.gov.br/ccivil_03/leis/L9430compilada.htm
+    citação duvidosa: Art. 5º O imposto de renda devido, apurado na forma do art. 1º, será pago em quo
+    373 linhas de fora: Capítulo IV / PROCEDIMENTOS DE FISCALIZAÇÃO / Suspensão da Imunidade e da Isenção / Art. 32. A suspensão da imunidade tributária, em virtude de 
+REPROVADA  Lei 14.701/2023 Terras Indígenas [33 art.] https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14701.htm
+    anexo com artigos (23)
+    artigo dentro do art. 31: 'Art. 2º .........................................
+    artigo dentro do art. 32: 'Art. 2º .........................................
+REPROVADA  Lei 6.938/1981 Política Nacional do Meio Ambiente [40 art.] https://www.planalto.gov.br/ccivil_03/leis/L6938compilada.htm
+    1 linhas de fora: Art 19 -(VETADO).
+REPROVADA  Lei 11.105/2005 Biossegurança [37 art.] https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11105.htm
+    citação duvidosa: Art. 38. (VETADO)
+REPROVADA  Lei 8.080/1990 Sistema Único de Saúde [89 art.] https://www.planalto.gov.br/ccivil_03/leis/l8080.htm
+    artigo dentro do art. 6: Art. 6ºA. As diferentes instâncias gestoras do Sis
+REPROVADA  Lei Complementar 35/1979 Magistratura Nacional (LOMAN) [146 art.] https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp35.htm
+    faltam artigos [115]
+PROVA ctn: 245 artigos guardados, 245 relidos, diferentes [] []
+PROVA cdc: 130 artigos guardados, 130 relidos, diferentes [] []
+PROVA contrib: 58 artigos guardados, 58 relidos, diferentes [] []
+PROVA cfl: 91 artigos guardados, 91 relidos, diferentes [] []
+PROVA ctb: 392 artigos guardados, 391 relidos, diferentes [] []
+PROVA cpc: 1074 artigos guardados, 1074 relidos, diferentes [] []
+
+== APROVADAS ==
+OK  Lei 8.906/1994 Estatuto da Advocacia e da OAB [96 art., até o 87]
+OK  Lei 8.069/1990 Estatuto da Criança e do Adolescente [329 art., até o 267]
+    ver: 263 §4; 263 §7; 263 §3; 2 rubricas (155: Vigência | 197-A: Vigência Da Habilitação de Pretendentes à Adoção)
+OK  Lei 15.211/2025 Estatuto Digital da Criança e do Adolescente [43 art., até o 41-A]
+OK  Lei 10.741/2003 Estatuto da Pessoa Idosa [118 art., até o 118]
+OK  Lei 13.146/2015 Estatuto da Pessoa com Deficiência [130 art., até o 127]
+    ver: 1 rubricas (116: Da Tutela, da Curatela e da Tomada de Decisão Apoiada”)
+OK  Lei 12.288/2010 Estatuto da Igualdade Racial [65 art., até o 65]
+OK  Lei 12.852/2013 Estatuto da Juventude [48 art., até o 48]
+OK  Lei 13.089/2015 Estatuto da Metrópole [27 art., até o 25]
+OK  Lei 4.504/1964 Estatuto da Terra [129 art., até o 128]
+    ver: 48 IV; 96 VIII; 2 rubricas (43: Do Zoneamento e dos Cadastros | 55: Da Colonização SEÇÃO I Da Colonização Oficial)
+OK  Lei 6.880/1980 Estatuto dos Militares [166 art., até o 160] ANEXO
+OK  Lei 13.022/2014 Estatuto das Guardas Municipais [23 art., até o 23]
+OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] ANEXO
+    ver: 1 rubricas (67-A: Produção de efeito)
+OK  Lei 13.303/2016 Estatuto das Empresas Públicas [98 art., até o 97]
+OK  Decreto-lei 3.688/1941 Contravenções Penais [72 art., até o 72]
+OK  Lei 7.210/1984 Execução Penal [219 art., até o 204]
+OK  Lei 11.343/2006 Lei de Drogas [100 art., até o 75]
+OK  Lei 11.340/2006 Lei Maria da Penha [57 art., até o 46]
+OK  Lei 15.358/2026 Marco Legal do Combate ao Crime Organizado [44 art., até o 44]
+    ver: 1 rubricas (3: Favorecimento ao domínio social estruturado)
+OK  Lei 12.850/2013 Organização Criminosa [36 art., até o 27]
+    ver: 2 rubricas (21-A: Obstrução de ações contra o crime organizado | 21-B: Conspiração para obstrução de ações contra o crime organizad)
+OK  Lei 9.455/1997 Tortura [4 art., até o 4]
+OK  Lei 7.716/1989 Racismo [27 art., até o 22]
+OK  Lei 9.613/1998 Lavagem de Dinheiro [29 art., até o 18]
+OK  Lei 9.296/1996 Interceptação Telefônica [14 art., até o 12]
+OK  Lei 7.960/1989 Prisão Temporária [7 art., até o 7]
+OK  Lei 12.037/2009 Identificação Criminal [13 art., até o 9]
+OK  Lei 12.830/2013 Investigação pelo Delegado [4 art., até o 4]
+OK  Lei 12.030/2009 Perícia Oficial Criminal [6 art., até o 6]
+OK  Lei 9.807/1999 Proteção a Vítimas e Testemunhas [22 art., até o 21]
+OK  Lei 13.260/2016 Antiterrorismo [20 art., até o 20]
+OK  Lei 9.605/1998 Crimes Ambientais [88 art., até o 82]
+OK  Lei 8.137/1990 Crimes contra a Ordem Tributária [23 art., até o 23]
+OK  Lei 8.176/1991 Crimes contra a Ordem Econômica [10 art., até o 6]
+OK  Lei 7.492/1986 Crimes contra o Sistema Financeiro [35 art., até o 35]
+OK  Lei 1.521/1951 Crimes contra a Economia Popular [34 art., até o 34]
+OK  Decreto-lei 201/1967 Responsabilidade de Prefeitos [9 art., até o 9]
+OK  Lei 13.344/2016 Tráfico de Pessoas [17 art., até o 17]
+OK  Lei 14.344/2022 Lei Henry Borel [34 art., até o 34]
+OK  Lei 2.889/1956 Genocídio [7 art., até o 7]
+OK  Decreto-lei 3.914/1941 Lei de Introdução ao Código Penal [27 art., até o 27]
+OK  Lei 12.984/2014 Discriminação de Pessoas com HIV [2 art., até o 2]
+OK  Lei 9.263/1996 Planejamento Familiar [25 art., até o 25]
+OK  Lei 15.384/2026 Vicaricídio [5 art., até o 5]
+OK  Lei 15.474/2026 Spray de Defesa Pessoal [11 art., até o 11]
+OK  Lei 14.541/2023 Delegacias da Mulher 24 Horas [6 art., até o 6]
+OK  Lei 14.188/2021 Sinal Vermelho contra a Violência Doméstica [6 art., até o 6]
+OK  Lei 14.232/2021 Dados sobre Violência contra a Mulher [8 art., até o 8]
+OK  Lei 13.974/2020 Coaf [15 art., até o 15]
+OK  Lei 8.038/1990 Processos no STJ e no STF [45 art., até o 43]
+OK  Lei 11.671/2008 Presídios Federais [14 art., até o 12]
+OK  Lei 12.694/2012 Julgamento Colegiado de Organizações Criminosas [11 art., até o 10]
+OK  Decreto-lei 3.240/1941 Sequestro de Bens [11 art., até o 10]
+OK  Lei 13.608/2018 Disque-Denúncia [9 art., até o 6]
+OK  Decreto 6.877/2009 Transferência para Presídio Federal [13 art., até o 13]
+OK  Decreto 9.847/2019 Regulamento de Armas (2019) [69 art., até o 61]
+OK  Decreto 11.615/2023 Regulamento de Armas (2023) [94 art., até o 84]
+    ver: 27 rubricas (2: Definições | 4: Competências | 7: Cadastramento no Sinarm)
+OK  Lei 14.069/2020 Cadastro de Condenados por Estupro [5 art., até o 4]
+OK  Lei 10.778/2003 Notificação da Violência contra a Mulher [8 art., até o 8]
+OK  Lei 12.845/2013 Atendimento a Vítimas de Violência Sexual [4 art., até o 4]
+OK  Lei 12.847/2013 Prevenção e Combate à Tortura [15 art., até o 15]
+OK  Lei 9.434/1997 Transplantes de Órgãos [29 art., até o 25]
+OK  Lei 11.976/2009 Declaração de Óbito [7 art., até o 7]
+OK  Decreto 7.950/2013 Banco de Perfis Genéticos [17 art., até o 11]
+OK  Decreto 10.711/2021 Banco de Perfis Balísticos [19 art., até o 19]
+OK  Lei 14.022/2020 Violência Doméstica na Pandemia [9 art., até o 9]
+OK  Lei 12.016/2009 Mandado de Segurança [29 art., até o 29]
+OK  Lei 4.717/1965 Ação Popular [22 art., até o 22]
+    ver: 7 II
+OK  Lei 9.868/1999 ADI e ADC [39 art., até o 31]
+OK  Lei 9.882/1999 ADPF [14 art., até o 14]
+OK  Lei 11.417/2006 Súmula Vinculante [11 art., até o 11]
+OK  Lei 1.079/1950 Crimes de Responsabilidade [87 art., até o 82]
+OK  Lei 9.096/1995 Partidos Políticos [84 art., até o 63]
+OK  Lei 13.300/2016 Mandado de Injunção [15 art., até o 15]
+OK  Lei 12.562/2011 Representação Interventiva [13 art., até o 13]
+OK  Lei 9.709/1998 Plebiscito, Referendo e Iniciativa Popular [15 art., até o 15]
+OK  Lei 1.579/1952 Comissões Parlamentares de Inquérito [9 art., até o 7]
+OK  Lei Complementar 95/1998 Elaboração das Leis [20 art., até o 19]
+OK  Lei Complementar 64/1990 Inelegibilidade [33 art., até o 28]
+OK  Lei 6.091/1974 Transporte de Eleitores [28 art., até o 28]
+    ver: 17 §3
+OK  Lei 8.429/1992 Improbidade Administrativa [35 art., até o 25]
+OK  Lei 9.784/1999 Processo Administrativo [80 art., até o 70]
+OK  Lei 12.527/2011 Acesso à Informação [49 art., até o 47]
+OK  Lei 12.846/2013 Lei Anticorrupção [31 art., até o 31]
+OK  Lei 8.987/1995 Concessões [52 art., até o 47]
+OK  Lei 11.079/2004 Parcerias Público-Privadas [32 art., até o 30]
+OK  Lei 13.675/2018 Sistema Único de Segurança Pública [56 art., até o 50]
+    ver: 1 rubricas (25: S eção III Das Metas para Acompanhamento e Avaliação das Pol)
+OK  Lei Complementar 101/2000 Responsabilidade Fiscal [83 art., até o 75]
+OK  Lei 11.107/2005 Consórcios Públicos [22 art., até o 21]
+OK  Decreto-lei 25/1937 Tombamento [30 art., até o 30]
+OK  Lei 9.637/1998 Organizações Sociais [26 art., até o 25] ANEXO
+OK  Lei 9.790/1999 OSCIP [22 art., até o 20]
+OK  Lei 13.019/2014 Organizações da Sociedade Civil [100 art., até o 88]
+OK  Decreto 1.171/1994 Código de Ética do Servidor Federal [3 art., até o 3] ANEXO
+OK  Lei 13.460/2017 Usuários de Serviços Públicos [26 art., até o 25]
+OK  Lei 12.813/2013 Conflito de Interesses [15 art., até o 15]
+OK  Decreto 7.724/2012 Regulamento da Lei de Acesso à Informação [80 art., até o 76] ANEXO
+OK  Lei 4.132/1962 Desapropriação por Interesse Social [6 art., até o 6]
+OK  Decreto-lei 3.365/1941 Desapropriação por Utilidade Pública [49 art., até o 43]
+OK  Decreto 11.462/2023 Registro de Preços [41 art., até o 41]
+    ver: 20 rubricas (2: Definições | 3: Adoção | 4: Indicação limitada a unidades de contratação)
+OK  Lei 9.873/1999 Prescrição da Ação Punitiva Federal [10 art., até o 8]
+OK  Decreto 20.910/1932 Prescrição contra a Fazenda Pública [11 art., até o 11]
+OK  Lei 9.962/2000 Emprego Público [5 art., até o 5]
+OK  Lei 13.848/2019 Agências Reguladoras [53 art., até o 53]
+OK  Decreto 7.203/2010 Nepotismo [9 art., até o 9]
+OK  Lei 13.726/2018 Desburocratização [10 art., até o 10]
+OK  Lei 12.232/2010 Licitação de Publicidade [24 art., até o 22]
+OK  Lei 12.682/2012 Digitalização de Documentos [9 art., até o 8]
+OK  Lei 10.180/2001 Orçamento e Controle Interno [41 art., até o 41]
+OK  Lei 8.443/1992 Lei Orgânica do TCU [113 art., até o 113]
+OK  Lei 10.028/2000 Crimes contra as Finanças Públicas [6 art., até o 6]
+OK  Lei 15.142/2025 Cotas em Concursos Públicos [14 art., até o 14]
+OK  Decreto-lei 4.657/1942 Introdução às Normas do Direito Brasileiro (LINDB) [30 art., até o 30]
+OK  Lei 8.245/1991 Lei do Inquilinato [91 art., até o 90]
+    ver: 85 II
+OK  Lei 6.015/1973 Registros Públicos [321 art., até o 299]
+OK  Lei 9.099/1995 Juizados Especiais [99 art., até o 97]
+OK  Lei 10.259/2001 Juizados Especiais Federais [27 art., até o 27]
+OK  Lei 12.153/2009 Juizados da Fazenda Pública [28 art., até o 28]
+OK  Lei 7.347/1985 Ação Civil Pública [23 art., até o 23]
+    ver: 1 III
+OK  Lei 6.830/1980 Execução Fiscal [42 art., até o 42]
+OK  Lei 9.307/1996 Arbitragem [47 art., até o 44]
+OK  Lei 11.101/2005 Falência e Recuperação Judicial [261 art., até o 201]
+    ver: 16 rubricas (69-A: Seção IV-A Do Financiamento do Devedor e do Grupo Devedor  | 69-G: Seção IV-B Da Consolidação Processual e da Consolidação Su | 167-F: Seção II Do Acesso à Jurisdição Brasileira)
+OK  Lei 9.279/1996 Propriedade Industrial [248 art., até o 244]
+OK  Lei 9.610/1998 Direitos Autorais [123 art., até o 115]
+OK  Lei 12.965/2014 Marco Civil da Internet [32 art., até o 32]
+OK  Lei 15.392/2026 Custódia de Animais de Estimação [8 art., até o 8]
+OK  Lei 15.252/2025 Usuários de Serviços Financeiros [18 art., até o 18]
+OK  Lei 9.278/1996 União Estável [11 art., até o 11]
+OK  Lei 12.318/2010 Alienação Parental [12 art., até o 11]
+OK  Lei 11.804/2008 Alimentos Gravídicos [12 art., até o 12]
+OK  Lei 8.560/1992 Investigação de Paternidade [11 art., até o 10]
+OK  Lei 6.515/1977 Divórcio [54 art., até o 54]
+    ver: 50 V; 50 VII; 50 VIII; 50 III
+OK  Lei 9.514/1997 Alienação Fiduciária de Imóveis [53 art., até o 42]
+OK  Decreto-lei 911/1969 Alienação Fiduciária de Bens Móveis [16 art., até o 9]
+OK  Lei 4.591/1964 Condomínios e Incorporações [86 art., até o 70]
+OK  Lei 6.766/1979 Parcelamento do Solo Urbano [66 art., até o 55]
+OK  Lei 13.188/2015 Direito de Resposta [14 art., até o 14]
+OK  Lei 15.040/2024 Contrato de Seguro [134 art., até o 134]
+OK  Lei 9.609/1998 Programas de Computador [16 art., até o 16]
+OK  Decreto 22.626/1933 Lei da Usura [19 art., até o 19]
+OK  Lei 8.437/1992 Cautelares contra o Poder Público [6 art., até o 6]
+OK  Lei 9.494/1997 Tutela contra a Fazenda Pública [12 art., até o 4]
+OK  Lei 11.419/2006 Processo Eletrônico [22 art., até o 22]
+OK  Lei 13.140/2015 Mediação [48 art., até o 48]
+    ver: 1 rubricas (30: S eção IV Da Confi dencialidade e suas Exceções)
+OK  Lei 1.060/1950 Assistência Judiciária [19 art., até o 19]
+OK  Lei 12.414/2011 Cadastro Positivo [20 art., até o 18]
+OK  Lei 7.357/1985 Cheque [71 art., até o 71]
+OK  Lei 5.474/1968 Duplicatas [28 art., até o 28]
+    ver: 15 II; 18 III
+OK  Lei 13.775/2018 Duplicata Eletrônica [13 art., até o 13]
+OK  Lei 8.934/1994 Registro de Empresas [71 art., até o 67]
+    ver: 4 VIII
+OK  Lei 12.529/2011 Defesa da Concorrência [130 art., até o 128]
+OK  Lei 6.385/1976 Mercado de Valores Mobiliários e CVM [44 art., até o 35]
+    ver: 2 rubricas (27-D: Uso Indevido de Informação Privilegiada | 27-E: Exercício Irregular de Cargo, Profissão, Atividade ou Função)
+OK  Lei 4.886/1965 Representantes Comerciais [49 art., até o 49]
+OK  Lei 5.764/1971 Cooperativas [119 art., até o 117]
+OK  Lei Complementar 182/2021 Marco das Startups [19 art., até o 19]
+OK  Lei 13.966/2019 Franquia [10 art., até o 10]
+OK  Lei 8.935/1994 Cartórios [58 art., até o 55]
+OK  Lei 9.492/1997 Protesto de Títulos [46 art., até o 43]
+OK  Lei 10.169/2000 Emolumentos [10 art., até o 10]
+OK  Lei 7.433/1985 Escrituras Públicas [5 art., até o 5]
+OK  Lei 14.063/2020 Assinaturas Eletrônicas [21 art., até o 20]
+OK  Lei 7.783/1989 Direito de Greve [19 art., até o 19]
+    ver: 10 XII
+OK  Lei 11.788/2008 Estágio [22 art., até o 22]
+OK  Lei 6.019/1974 Trabalho Temporário e Terceirização [30 art., até o 20]
+OK  Lei 7.418/1985 Vale-Transporte [12 art., até o 12]
+OK  Lei Complementar 150/2015 Trabalho Doméstico [48 art., até o 47]
+OK  Lei 9.029/1995 Discriminação no Trabalho [6 art., até o 6]
+OK  Lei 14.611/2023 Igualdade Salarial [7 art., até o 7]
+OK  Lei 14.457/2022 Emprega Mais Mulheres [35 art., até o 35]
+OK  Lei 12.506/2011 Aviso Prévio Proporcional [2 art., até o 2]
+OK  Lei 4.090/1962 13º Salário [4 art., até o 4]
+OK  Lei 4.749/1965 Pagamento do 13º Salário [8 art., até o 8]
+OK  Lei 605/1949 Repouso Semanal e Feriados [16 art., até o 16]
+    ver: 3 rubricas (8: Vigência encerrada | 9: Vigência encerrada | 12: Harmonização de multas trabalhistas constantes de legislaçõe)
+OK  Lei 5.584/1970 Processo do Trabalho e Assistência Sindical [20 art., até o 20]
+    ver: 1 rubricas (14: Da Assistência Judiciária)
+OK  Lei 8.742/1993 Assistência Social (LOAS) [71 art., até o 42]
+OK  Lei 9.717/1998 Regimes Próprios de Previdência [15 art., até o 11]
+OK  Lei Complementar 108/2001 Previdência Complementar Pública [32 art., até o 32]
+OK  Lei Complementar 109/2001 Previdência Complementar [79 art., até o 79]
+OK  Lei Complementar 142/2013 Aposentadoria da Pessoa com Deficiência [11 art., até o 11]
+OK  Lei 12.618/2012 Previdência Complementar do Servidor [33 art., até o 33]
+OK  Lei 14.735/2023 Lei Orgânica das Polícias Civis [50 art., até o 50]
+OK  Decreto 59.310/1966 Regulamento dos Policiais Federais e Civis do DF [456 art., até o 456]
+    ver: 163 §2; 258 §2
+OK  Lei 15.047/2024 Regime Disciplinar da PF e da PCDF [130 art., até o 130]
+OK  Lei 10.446/2002 Infrações Investigadas pela Polícia Federal [2 art., até o 2]
+OK  Lei 9.654/1998 Carreira da Polícia Rodoviária Federal [14 art., até o 13] ANEXO
+OK  Decreto 1.655/1995 Competência da Polícia Rodoviária Federal [2 art., até o 2]
+OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] ANEXO
+OK  Lei 10.357/2001 Controle de Produtos Químicos [23 art., até o 23]
+OK  Lei 13.060/2014 Instrumentos de Menor Potencial Ofensivo [8 art., até o 8]
+OK  Decreto 12.341/2024 Uso da Força [11 art., até o 11]
+OK  Lei 14.967/2024 Segurança Privada [72 art., até o 72] ANEXO
+OK  Lei 13.812/2019 Busca de Pessoas Desaparecidas [19 art., até o 19]
+OK  Lei 11.473/2007 Força Nacional e Cooperação Federativa [11 art., até o 11]
+OK  Decreto 9.489/2018 Regulamento do SUSP [48 art., até o 43]
+OK  Lei 9.883/1999 ABIN e Sistema de Inteligência [16 art., até o 15] ANEXO
+OK  Decreto 11.693/2023 Organização do Sistema de Inteligência [22 art., até o 22]
+    ver: 8 rubricas (4: Dos fundamentos | 5: Do funcionamento | 7: Das categorias de órgãos)
+OK  Decreto 8.793/2016 Política Nacional de Inteligência [4 art., até o 4]
+OK  Lei 12.608/2012 Proteção e Defesa Civil [38 art., até o 31]
+OK  Lei Complementar 214/2025 Reforma Tributária: IBS, CBS e Imposto Seletivo [580 art., até o 544] ANEXO
+OK  Lei Complementar 87/1996 ICMS (Lei Kandir) [40 art., até o 36]
+    ver: 13 §3
+OK  Lei Complementar 116/2003 ISS [12 art., até o 10]
+OK  Lei Complementar 24/1975 Convênios de ICMS [16 art., até o 16]
+OK  Lei Complementar 105/2001 Sigilo Bancário [13 art., até o 13]
+OK  Lei 8.397/1992 Medida Cautelar Fiscal [20 art., até o 20]
+OK  Lei 13.988/2020 Transação Tributária [38 art., até o 30]
+OK  Lei 10.522/2002 Cadin [68 art., até o 40]
+OK  Lei 12.594/2012 Sinase: Medidas Socioeducativas [90 art., até o 90]
+OK  Lei 13.431/2017 Escuta Protegida [29 art., até o 29]
+OK  Lei 13.257/2016 Primeira Infância [43 art., até o 43]
+OK  Lei 13.185/2015 Combate ao Bullying [8 art., até o 8]
+OK  Lei 14.811/2024 Violência nas Escolas [10 art., até o 10]
+OK  Lei 13.445/2017 Migração [125 art., até o 125] ANEXO
+OK  Lei 9.474/1997 Refugiados [49 art., até o 49]
+OK  Lei 10.098/2000 Acessibilidade [30 art., até o 27]
+OK  Lei 10.048/2000 Atendimento Prioritário [8 art., até o 8]
+OK  Lei 7.853/1989 Apoio às Pessoas com Deficiência [20 art., até o 20]
+OK  Lei 12.764/2012 Transtorno do Espectro Autista [9 art., até o 8]
+OK  Lei 10.436/2002 Libras [5 art., até o 5]
+OK  Lei 10.216/2001 Saúde Mental [13 art., até o 13]
+OK  Lei 8.842/1994 Política da Pessoa Idosa [22 art., até o 22]
+OK  Lei 12.986/2014 Conselho de Direitos Humanos [17 art., até o 17]
+OK  Lei 12.711/2012 Cotas no Ensino Federal [12 art., até o 9]
+OK  Lei 9.985/2000 Unidades de Conservação [62 art., até o 60]
+OK  Lei Complementar 140/2011 Competência Ambiental [22 art., até o 22]
+OK  Lei 9.433/1997 Recursos Hídricos [57 art., até o 57]
+OK  Lei 12.305/2010 Resíduos Sólidos [57 art., até o 57]
+OK  Lei 11.445/2007 Saneamento Básico [83 art., até o 60]
+OK  Lei 11.428/2006 Mata Atlântica [51 art., até o 51]
+OK  Lei 5.197/1967 Proteção à Fauna [38 art., até o 38]
+OK  Decreto 6.514/2008 Infrações Administrativas Ambientais [183 art., até o 154]
+OK  Lei 8.629/1993 Reforma Agrária [36 art., até o 28]
+OK  Lei Complementar 76/1993 Desapropriação para Reforma Agrária [25 art., até o 25]
+OK  Lei 8.142/1990 Participação na Gestão do SUS [7 art., até o 7]
+OK  Lei 9.656/1998 Planos de Saúde [58 art., até o 36]
+OK  Lei 9.394/1996 Diretrizes e Bases da Educação [121 art., até o 92]
+OK  Lei 14.113/2020 Fundeb [58 art., até o 54]
+OK  Lei 8.625/1993 Ministério Público dos Estados [84 art., até o 84]
+OK  Lei Complementar 75/1993 Ministério Público da União [295 art., até o 295]
+OK  Lei Complementar 80/1994 Defensoria Pública [163 art., até o 149]
+    ver: 54 §2
+OK  Lei Complementar 73/1993 Advocacia-Geral da União [73 art., até o 73]
+OK  Lei 11.416/2006 Servidores do Judiciário da União [33 art., até o 33] ANEXO
+    ver: 3 rubricas (7: Do Ingresso na Carreira | 9: Do Desenvolvimento na Carreira | 11: Da Remuneração)
+OK  Lei 11.697/2008 Justiça do Distrito Federal [92 art., até o 91] ANEXO
