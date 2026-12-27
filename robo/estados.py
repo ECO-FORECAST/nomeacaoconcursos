@@ -65,6 +65,7 @@ def vigente(P):
         for z in range(nv,5):esc[z]=None
         esc[nv]=ro;vis.add(ch);out.append(t);ult='dentro'
     return out,fora
+est2=lambda l:l[:1]=='*'
 def vigente2(P):
     """Lei 1.818: a nova vem com asterisco e a antiga logo abaixo, no mesmo lugar. Só sai o trecho repetido;
     os filhos da redação antiga saem quando a nova tem os seus ou deixou de abrir lista (conferido com a Lei 2.871/2014)"""
@@ -85,6 +86,8 @@ def vigente2(P):
         if pula is not None and (nv<=pula or pula==0 and nv==1):pula=None
         esc[nv]=ro;esc[nv+1:]=[None]*(4-nv);ch=tuple(esc)
         if pula is not None:fora.append((esc[0],t));ult='fora';continue
+        if ro=='§u' and not est2(l) and out and re.match(r'§ ?1[º°o]',out[-1]) and 'Redação determinada' in out[-1]:
+            fora.append((esc[0],t));ult='fora';pula=1;continue   # o parágrafo único virou § 1º
         if ch in V:
             novo=V[ch];filhos=any(k!=ch and k[:nv+1]==ch[:nv+1] and (nv or k[1] is None) for k in V)
             if filhos or lim(t)[-1:]==':' and lim(novo)[-1:]!=':':pula=nv
@@ -126,7 +129,7 @@ def tocantins(g,S,rel,dia,publica=True):
     for lid,sg,nome,u,mx in TO:
         try:
             T='\n\x0c\n'.join(Z.paginas(g,u))
-            if lid=='to1818':T=re.sub(r'(de 03/06/201)\s*(?=\n)',r'\g<1>4).',T)
+            if lid=='to1818':T=re.sub(r'(§ ?\d+) 167 ',r'\1º ',re.sub(r'(de 03/06/201)\s*(?=\n)',r'\g<1>4).',T))
             # a Assembleia deixou cair o 'd)' na redação nova do art. 6º, II; conferido na Lei 2.808/2013
             if lid=='to2314':T=re.sub(r'(\*c\) o Conselho Superior da Polícia Civil atribuir merecimento;\s*\n)\s*(possuir curso)',r'\1*d) \2',T)
             P=frases(T);V,F=(vigente2 if lid=='to1818' else vigente)(P);k=next((i for i,l in enumerate(V) if re.match(r'^[*“"]?ANEXO\b',l) and i>5 and any(ASS.search(x) for x in V[max(0,i-9):i])),len(V));V=V[:k]+anexos(V[k:],R)
@@ -144,6 +147,7 @@ def tocantins(g,S,rel,dia,publica=True):
                 for n in('6','14','18','20','29','50','95','103','104','134','165','216'):
                     X+=['##### '+n+' SITE\n'+'\n'.join(a['t']) for a in it or [] if a.get('n')==n]
                 open(f'robo/rel_{lid}.txt','w').write('\n'.join(X))
+            R+=[f"  PU e §1º juntos: art. {a['n']}" for a in it or [] if 'n' in a and any(re.match('Par[aá]grafo [uú]nico',x) for x in a['t']) and any(re.match('§ ?1[º°o ]',x) for x in a['t'])]+[f"  sinal estranho: art. {a['n']} {x[:60]}" for a in it or [] if 'n' in a for x in a['t'] if re.search(r'^§ ?\d+ \d|\ufffd|\(cid',x)]
             if publica and lid not in EMCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis do Tocantins',sg.replace(' (TO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
@@ -160,9 +164,9 @@ def stm(g,S,rel,dia):
 # ---------- Goiás: site Legisla Goiás, da Casa Civil. O texto antigo vem riscado e as observações vêm em <nota> e <vide>
 GO=[('goce','Constituição de Goiás','Constituição do Estado de Goiás',103152,'1989'),('go20756','Lei 20.756/2020 (GO)','Estatuto dos Servidores Públicos Civis de Goiás',100979,''),
     ('go16901','Lei 16.901/2010 (GO)','Lei Orgânica da Polícia Civil de Goiás',88625,''),('go8033','Lei 8.033/1975 (GO)','Estatuto dos Policiais Militares de Goiás',88165,'')]
-JSGO=r"""()=>{const f=document.querySelector('.folha')||document.body;const LT=e=>/^(S|DEL|STRIKE)$/.test(e.tagName)||/line-through/.test(e.style?.textDecoration||'')||/line-through/.test(e.style?.textDecorationLine||'');
-const txt=(e,o)=>{let v='',s='';const n=[];const d=(x,r)=>{for(const c of x.childNodes){if(c.nodeType===3){if(r)s+=c.data.replace(/\s+/g,' ');else v+=c.data.replace(/\s+/g,' ')}else if(c.nodeType===1){const t=c.tagName;if(t==='BR'){if(r)s+='\n';else v+='\n';continue}if(t==='NOTA'){n.push(c.textContent.replace(/\s+/g,' ').trim());continue}if(t==='VIDE'||t==='SCRIPT'||t==='STYLE')continue;if(t==='SUP'&&/^[oa]+$/.test(c.textContent.trim())){if(r)s+='º';else v+='º';continue}d(c,r||LT(c))}}};d(e,o);return{v:v.replace(/[ \u00a0]+/g,' ').trim(),s:s.replace(/[ \u00a0]+/g,' ').trim(),n}};
-const R=[];const w=(e,r)=>{for(const c of e.children){const t=c.tagName,x=r||LT(c);if(t==='TABLE'){if(c.hasAttribute('data-v-d4c78952')||/Legislações Relacionadas/.test(c.textContent))continue;const Q=[...c.rows],L=Q.map(()=>[]);Q.forEach((l,i)=>{let j=0;for(const k of l.cells){while(L[i][j])j++;const q=txt(k,x),z=[q.v.replace(/\n/g,' ').trim(),q.s?1:0];for(let a=0;a<Math.min(k.rowSpan||1,Q.length-i);a++)for(let m=0;m<Math.min(k.colSpan||1,30);m++)L[i+a][j+m]=a||m?['',0]:z;j+=k.colSpan||1}});for(const l of L)for(let j=0;j<l.length;j++)l[j]=l[j]||['',0];R.push({tab:L,sn:/^SCRIPT/.test(t)});continue}
+JSGO=r"""()=>{const f=document.querySelector('.folha')||document.querySelector('.layout-antigo')||document.body;const VD=e=>e.tagName==='FONT'&&/^(#008000|green)$/i.test(e.getAttribute('color')||'')||/color: ?(green|#008000|rgb\(0, ?128, ?0\))/i.test(e.getAttribute('style')||'');const LT=e=>/^(S|DEL|STRIKE)$/.test(e.tagName)||/line-through/.test(e.style?.textDecoration||'')||/line-through/.test(e.style?.textDecorationLine||'');
+const txt=(e,o)=>{let v='',s='';const n=[];const d=(x,r)=>{for(const c of x.childNodes){if(c.nodeType===3){if(r)s+=c.data.replace(/\s+/g,' ');else v+=c.data.replace(/\s+/g,' ')}else if(c.nodeType===1){const t=c.tagName;if(t==='BR'){if(r)s+='\n';else v+='\n';continue}if(t==='NOTA'||VD(c)){const z=c.textContent.replace(/\s+/g,' ').trim();if(z)n.push(z);continue}if(t==='VIDE'||t==='SCRIPT'||t==='STYLE')continue;if(t==='SUP'&&/^[oa]+$/.test(c.textContent.trim())){if(r)s+='º';else v+='º';continue}d(c,r||LT(c))}}};d(e,o);return{v:v.replace(/[ \u00a0]+/g,' ').trim(),s:s.replace(/[ \u00a0]+/g,' ').trim(),n}};
+const R=[];const w=(e,r)=>{for(const c of e.children){const t=c.tagName,x=r||LT(c);if(t==='TABLE'&&c.querySelectorAll('p').length>12&&c.rows.length<=3){for(const l of c.rows)for(const k of l.cells)w(k,x);continue}if(t==='TABLE'){if(c.hasAttribute('data-v-d4c78952')||/Legislações Relacionadas/.test(c.textContent))continue;const Q=[...c.rows],L=Q.map(()=>[]);Q.forEach((l,i)=>{let j=0;for(const k of l.cells){while(L[i][j])j++;const q=txt(k,x),z=[q.v.replace(/\n/g,' ').trim(),q.s?1:0];for(let a=0;a<Math.min(k.rowSpan||1,Q.length-i);a++)for(let m=0;m<Math.min(k.colSpan||1,30);m++)L[i+a][j+m]=a||m?['',0]:z;j+=k.colSpan||1}});for(const l of L)for(let j=0;j<l.length;j++)l[j]=l[j]||['',0];R.push({tab:L,sn:/^SCRIPT/.test(t)});continue}
 if(/^(P|H[1-6]|CENTER|LI)$/.test(t)&&!c.querySelector('table,p')){const q=txt(c,x);if(q.v||q.s||q.n.length)R.push(q);continue}if(t==='NOTA'){R.push({v:'',s:'',n:[c.textContent.replace(/\s+/g,' ').trim()]});continue}if(/^(VIDE|SCRIPT|STYLE)$/.test(t))continue;
 if([...c.children].some(k=>/^(P|DIV|TABLE|CENTER|H[1-6]|UL|OL|FONT|SPAN|NOTA)$/.test(k.tagName))&&c.querySelector('p,table,div'))w(c,x);else{const q=txt(c,x);if(q.v||q.s||q.n.length)R.push(q)}}};w(f,false);return R}"""
 NGO=re.compile(r'(?i)(Revogad|Reda[cç][aã]o dada|Reda[cç][aã]o conferida|Acrescid|Acrescentad|Inclu[ií]d|Constitu[ií]d|Renumerad|Transformad|Suprimid|Vetad|Promulgad|Nova reda[cç][aã]o)[ao]?s?[^()]*?(?:pel[ao]|por|d[ao])\s+(?:art[^,]{0,20},?\s*d[ao]\s+)?((?:Emenda Constitucional|Lei Complementar|Lei Delegada|Lei|Decreto|Medida Provis[oó]ria)[^,.]{0,30}?\d[\d.]*(?:, de \d{1,2}º?-\s?\d{1,2}-\s?\d{4})?)')
@@ -226,7 +230,7 @@ def le_goias(B):
         vv=[k for k in K if I[k]['viva']];dr=max(I[k]['dr'] for k in K);w=max(vv,key=lambda k:(I[k]['dv'],-k)) if vv else None
         # revogado depois da última redação viva
         if dr and (w is None or I[w]['dr'] or I[w]['dv']<dr and dr>1 and (I[w]['dv'] or len(K)>1)):
-            r=next((k for k in K if I[k]['rv']),None);mortos.add(c)
+            r=next((k for k in K if I[k]['rv'] and I[k]['dr']==dr),None);mortos.add(c)
             if r is not None:ok[r]=f"{I[r]['lb']} {I[r]['rv']}"
             continue
         if w is None:
@@ -243,6 +247,7 @@ def le_goias(B):
         if k not in ok or a['c'][0] in artm and any(a['c'][1:]):continue
         o.append(ok[k] if ok[k] else a['x']+(' '+' '.join(dict.fromkeys(n for n in a['N'] if not n.startswith('(Revogad'))) if a['N'] else ''))
     return o,[s for s in susp if s[0][0] not in artm]
+GOCONF={'go20756','go16901'}   # já conferidas; as outras só entram depois da conferência
 def goias(g,S,rel,dia,publica=True):
     import leis,sumulas as Z
     R=[]
@@ -250,26 +255,28 @@ def goias(g,S,rel,dia,publica=True):
         try:
             u=f'https://legisla.casacivil.go.gov.br/pesquisa_legislacao/{cod}';g.goto(u,wait_until='domcontentloaded');n=0
             for _ in range(20):
-                g.wait_for_timeout(1500);k=g.evaluate("document.querySelectorAll('.folha p').length")
+                g.wait_for_timeout(1500);k=g.evaluate("document.querySelectorAll('.folha p,.layout-antigo p').length")
                 if k>20 and k==n:break
                 n=k
-            B=g.evaluate(JSGO);B=[dict(b,v=re.sub(r'; (?=VI cria[cç][aã]o, incorpora)',';\n',b['v'])) if 'v' in b else b for b in B];V,susp=le_goias(B);json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
+            B=g.evaluate(JSGO);B=[dict(b,v=re.sub(r'^Art\. 11º(?= O Governador)','Art. 1º',re.sub(r'; (?=VI cria[cç][aã]o, incorpora)',';\n',b['v']))) if 'v' in b else b for b in B];V,susp=le_goias(B);json.dump(B,open(f'robo/bruto/{lid}.json','w'),ensure_ascii=False)
             i=next((i for i,l in enumerate(V) if re.match(r'^Art\. ?1[ºo°.]',l)),0)
             partes=[(lid,sg,nome,V,rot)]
             if len(B)<30:R.append('HTML '+g.evaluate("(document.querySelector('.folha')||document.body).outerHTML.replace(/\\s+/g,' ')")[:5000])
-            R+=[f"  html ficha {len(B)} blocos"]
+            for c,x in susp:   # vizinhança do caso em dúvida, para conferir na mão
+                t=x.split(': ',1)[-1][:60];k=next((k for k,b in enumerate(B) if 'v' in b and (t in b['s'] or t in b['v'])),None)
+                R.append(f"  ? {c}")
+                if k is not None:R+=[f"      {'>>' if z==k else '  '} v={b.get('v','')[:90]!r} s={b.get('s','')[:90]!r} {[n[:150] for n in b.get('n',[])]}" for z,b in enumerate(B[max(0,k-2):k+3],max(0,k-2))]
             if lid=='goce':
                 k=next((j for j in range(i+50,len(V)) if re.match(r'(?i)^ATO DAS DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS TRANSIT',V[j])),None);R.append(f'ADCT na linha {k} de {len(V)}: {V[k-2:k+3] if k else None}')
                 if k:V[k+1]=re.sub(r'^Art\. 11º O Governador','Art. 1º O Governador',V[k+1])
                 if k:partes=[(lid,sg,nome,V[:k],rot),('goadct','ADCT de Goiás','Disposições Transitórias da Constituição de Goiás',V[k:],rot)]
             for lid,sg,nome,W,rot in partes:
                 T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
+                if lid=='goadct':R+=[f"  adct {b['v'][:100]!r} s={b['s'][:100]!r} {[n[:120] for n in b['n']]}" for b in B[-420:] if 'v' in b and re.match(r'Art\. ?4[3-9]',b['v'] or b['s'])]
+                if lid=='go8033':R+=['  8033 '+x[:160] for x in W if re.match(r'Art\. ?\d',x)][:12]
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
-                R+=[f'  ? {".".join(str(x) for x in c if x)}: {x}' for c,x in susp[:60]]
-                for a in it or []:
-                    if a.get('n') in {'goce':('10','20','37','60','71','80'),'goadct':('1','2'),'go16901':('54','anexo'),'go20756':(),'go8033':('1','2','30')}.get(lid,()):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:3800])
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
-                if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
+                if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_goias.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
@@ -281,10 +288,17 @@ def simples(g,S,rel,dia,publica=True):
         for l in t[a:a+z.start() if z else len(t)].split('\n'):
             l=re.sub(r'\s+',' ',l).strip();l=re.sub(r'\s*(Produção de efeitos?\s*)+$','',l)
             if not re.search(r'\w',l) or re.match(r'(?i)^(Este texto não|\(?Vigência\)?$)',l):continue
-            l=re.sub(r'(?<=\d)[ao](?= Faixa|-[A-Z]\b)','ª',l)
+            l=re.sub(r'(?<=\d)a(?= [Ff]aixa)','ª',l);l=re.sub(r'(?<=§ \d)o(?=-[A-Z]\b)','º',l).replace('COMPLEMENTAR No ','COMPLEMENTAR Nº ').replace('comalíquota','com alíquota')
+            if l[0]=='¦' and len(l)>100 and not l.strip('¦').count('¦'):l=l.strip('¦')
             L.append(l if l[0]=='¦' or re.search(r'[.;:]$',l) or len(l)>150 else '#'+l)
-        return L
-    A=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp155.htm',r'(?m)^\W*ANEXO I DA LEI COMPLEMENTAR',r'(?m)^\W*Presidência da República');B=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm',r'(?m)^\W*ANEXO XVIII\b',r'(?m)^\W*(ANEXO XXIV\b|\*\s*$|Este texto não)')
+        o=[];i=0
+        while i<len(L):   # tira as colunas que ficam vazias na tabela inteira
+            j=i
+            while L[i][0]=='¦' and j<len(L) and L[j][0]=='¦' and L[j].count('¦')==L[i].count('¦'):j+=1
+            if j==i:o.append(L[i]);i+=1;continue
+            C=[x[1:-1].split('¦') for x in L[i:j]];c=[k for k in range(len(C[0])) if any(x[k].strip() for x in C)];o+=['¦'+'¦'.join(x[k].strip() or ' ' for k in c)+'¦' for x in C];i=j
+        return o
+    A=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp155.htm',r'(?m)^\W*ANEXO I DA LEI COMPLEMENTAR',r'(?m)^\W*Presidência da República');B=pega('https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm',r'(?m)^\W*ANEXO XVIII\b',r'(?m)^\W*(ANEXO XXIV\b|\*\s*$|Este texto não|Presidência da República)')
     T=['#ANEXOS EM VIGOR ATÉ 31 DE DEZEMBRO DE 2026','Redação dada pela Lei Complementar nº 155, de 2016.']+A+['#ANEXOS EM VIGOR A PARTIR DE 1º DE JANEIRO DE 2027','Redação dada pelos arts. 519 e 520 da Lei Complementar nº 214, de 2025 (Anexos XVIII a XXIII daquela lei), com efeitos a partir de 1º de janeiro de 2027, conforme o art. 544, III.']+B
     na=[len([l for l in X if re.match(r'^#?\W*ANEXO\b',l)]) for X in(A,B)];tb=[sum(l[0]=='¦' for l in X) for X in(A,B)];ok=na[0]==5 and na[1]>=12 and tb[0]>=60 and tb[1]>200
     rel.append(f'{"OK" if ok else "REPROVADA"}  Anexos da LC 123: anexos {na}, linhas de tabela {tb}');open('robo/rel_simples.txt','w').write(rel[-1]+'\n'+'\n'.join(T))
