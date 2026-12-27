@@ -1,0 +1,24 @@
+emendas citadas: [49, 50, 51, 52, 53, 54, 55, 103]
+=== OK Constituição de São Paulo: 308 partes, até 297, faltam [], [] []; letras 235249 -> 236221; repetidos 0
+  SEM ROTULO 23: 5 a 15 - declarados inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal; (Itens 5 a 15 declarados inconstitucional, em controle 
+  notas 300; exemplos: 1 - (Revogado pela Emenda Constitucional nº 12, de 28/06/2001) ##  artigo, no que couber, aqueles já disciplinados em Regimento Interno do Poder Legislativo. (Incluído pela Emenda Constitucional nº 27, de 15/06/2009) ## o ainda decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças. (Incluído pela Emenda Constitucional nº 21, de 14/02/2006) ## continuidade das condições que ensejaram a concessão da aposentadoria, na forma da lei; (Redação dada pela Emenda Constitucional nº 49, de 06/03/2020) ## 159 da Constituição Federal e na forma da lei a que se refere o inciso III do mesmo artigo. (Incluído pela Emenda Constitucional nº 21, de 14/02/2006)
+  JUIZ o pagamento de parcela indenizatória. (Redação dada pela Emenda Constitucional nº 21, de 14/02/2006) (Expressão "de valor superior ao subsídio mensal" declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 6.857)
+  JUIZ  com reclusão, atentatórios ao decoro parlamentar", anteriormente constante deste inciso e introduzida pela Emenda Constitucional nº 18, de 30/03/2004, declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 3200)
+  JUIZ ente do Tribunal de Justiça, respectivamente, do Poder Legislativo, do Poder Executivo e do Poder Judiciário", anteriormente constantes deste inciso, declaradas inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 6981)
+  JUIZ ortando crime de responsabilidade a ausência sem justificativa; (Inciso XIV com redação original restaurada. Emenda Constitucional nº 9, de 19/05/2000, declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 5289)
+  JUIZ al nos autos da ADI nº 5289. Emenda Constitucional nº 9, de 19/05/2000, e artigo 3º da Emenda Constitucional nº 24, de 23/01/2008, declarados inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 5289) (Vide ADI nº 4052)
+  JUIZ 1 - declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal; (Item 1 declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 7436)
+  JUIZ 5 a 15 - declarados inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal; (Itens 5 a 15 declarados inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 7436)
+  JUIZ 4 - (Item 4 declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, nos autos da ADI nº 4052)
+  JUIZ 6 - (Item 6 declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 4223)
+  JUIZ ria absoluta dos membros da Assembleia Legislativa. (Expressão "Ressalvados os projetos de iniciativa exclusiva", anteriormente constante deste artigo, declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 1546)
+  JUIZ § 1º (§ 1º declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 7137)
+  JUIZ em que, nesse prazo, houver interposição de ação direta de inconstitucionalidade contra a lei publicada", anteriormente constantes deste dispositivo, declaradas inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 4052)
+SP: Traceback (most recent call last):
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in consts
+    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in <genexpr>
+    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
+                                      ~~~~~~^^^^^
+TypeError: 'int' object is not subscriptable

@@ -1,25 +1,19 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-##### SP0 200 página https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/compilacao-constituicao-0-05.10.1989.html | 2037 linhas, 282562 letras
+##### MT0 falhou não é PDF: ['ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'storage.al.mt.gov.br\', p', "TimeoutError('APIRequestContext.get: Timeout 90000ms exceeded.\\nCall log:\\n  - →"] b''
 ##### MG0 erro Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://www.almg.gov.br/legislacao-mineira/texto/CON/1 | 0 linhas, 0 letras
-##### RJ0 200 página http://alerjln1.alerj.rj.gov.br/constest.nsf/PageConsEst?OpenPage | 18 linhas, 291 letras
-##### RJ1 404 recusado | 0 linhas, 0 letras
 ##### SC0 504 recusado | 0 linhas, 0 letras
-##### PR0 200 página https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=9779&codTipoAto=10&tipoVisualizacao=compilado | 1920 linhas, 297126 letras
 ##### RS0 erro Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticke | 0 linhas, 0 letras
 ##### RS1 erro Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://ww3.al.rs.gov.br/dal/Legisla%C3%A7%C3%A3oEstad | 0 linhas, 0 letras
-##### BA0 200 página https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989 | 2056 linhas, 298882 letras
-=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['124 V', '124 IV'] ; riscado sem substituto: 1
-=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 1
-=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 com 17100 letras'] ; riscado sem substituto: 1
-=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 0
-=== OK Lei 8.033/1975 (GO): 140 partes, vai até 139, faltam [], [] ['40 §2', '49 §2'] ; riscado sem substituto: 2
+=== OK Constituição de São Paulo: 308 partes, até 297, faltam [], [] []; letras 235249 -> 236221; repetidos 0
+=== REPROVADA Constituição do Paraná: 258 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados', 'artigo dentro do art. 48: Art. 48. A. Ao Corpo de Bombeiros Militar, força e', 'artigo dentro do art. 50: Art. 50. A. A Polícia Penal, dirigida por Policial', 'artigo dentro do art. 60: Art. 60. A. Os militares do Quadro de Oficiais Bom', 'artigo dentro do art. 111: Art. 111. A. Quando o Tribunal de Justiça apreciar'] ['13 XVII', '34 XXIII', '46 IV', '50 §1', '60 III', '93 III', '107 §2', '133 §1', '243 §1', '243 §1']; letras 247077 -> 248061; repetidos 32
+fontes: 26
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

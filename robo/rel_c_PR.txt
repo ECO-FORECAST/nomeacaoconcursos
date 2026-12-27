@@ -1,0 +1,48 @@
+emendas citadas: [55, 56, 57, 58, 59, 61, 62, 63]
+=== REPROVADA Constituição do Paraná: 258 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados', 'artigo dentro do art. 48: Art. 48. A. Ao Corpo de Bombeiros Militar, força e', 'artigo dentro do art. 50: Art. 50. A. A Polícia Penal, dirigida por Policial', 'artigo dentro do art. 60: Art. 60. A. Os militares do Quadro de Oficiais Bom', 'artigo dentro do art. 111: Art. 111. A. Quando o Tribunal de Justiça apreciar'] ['13 XVII', '34 XXIII', '46 IV', '50 §1', '60 III', '93 III', '107 §2', '133 §1', '243 §1', '243 §1']; letras 247077 -> 248061; repetidos 32
+  REP 40: Art. 40. É vedada a participação de servidores públicos no produto da arrecadação de tribu || Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive
+  REP 48: Art. 48. À Polícia Militar, força estadual, instituição permanente e regular, organizada c || Art. 48A. Ao Corpo de Bombeiros Militar, força estadual, instituição permanente e regular,
+  REP 50: Art. 50. A Polícia Científica, com estrutura própria, incumbida das perícias de criminalís || Art.50A. A Polícia Penal, dirigida por Policial Penal desde que atendidos os requisitos pr
+  REP 50.§1: § 1º A função policial científica fundamenta-se na hierarquia e disciplina. || § 1º A função policial penal fundamenta-se na hierarquia, estabelecida em níveis da carrei
+  REP 50.§2: § 2º O Conselho da Polícia Científica é órgão consultivo, normativo e deliberativo, para f || § 2º O ingresso no quadro de servidores do órgão da Polícia Penal será feito, exclusivamen
+  REP 50.§3: § 3º Os cargos da Polícia Científica serão providos mediante concurso público de provas e  || § 3º Os atuais cargos de Agente Penitenciário serão transformados em Policial Penal, nos t
+  REP 60: Art. 60. Não perderá o mandato o Deputado: || Art. 60A. Os militares do Quadro de Oficiais Bombeiro Militar e as Praças Bombeiros-Milita
+  REP 60: Art. 60A. Os militares do Quadro de Oficiais Bombeiro Militar e as Praças Bombeiros-Milita || Art. 60B. Os militares integrantes do Quadro Especial de Oficiais da Polícia Militar que a
+  REP 60: Art. 60B. Os militares integrantes do Quadro Especial de Oficiais da Polícia Militar que a || Art. 60C. Garante aos militares do corpo de bombeiros todos benefícios, auxílios e gratifi
+  REP 60.§u: Parágrafo único. Ocorrendo a vacância dos cargos referidos no caput, as vagas serão revert || Parágrafo único. Aos militares estaduais e aos seus pensionistas é assegurada a percepção 
+  REP 60: Art. 60C. Garante aos militares do corpo de bombeiros todos benefícios, auxílios e gratifi || Art. 60D. Na ausência de norma legal específica, aplica-se aos militares do corpo de bombe
+  REP 60.I: I - investido no cargo de Ministro de Estado, Governador de Território, Secretário de Esta || I - Lei nº 5.940, de 12 de maio de 1969 e suas alterações;
+  REP 60.II: II - licenciado pela Assembléia Legislativa por motivo de doença, ou para tratar, sem remu || II - Lei nº 5.944, de 23 de maio de 1969 e suas alterações;
+  REP 60.III: III - licenciado pela Assembleia Legislativa em razão de nascimento de filho ou adoção. || III - Lei nº 17.172, de 25 de maio de 2012 e suas alterações;
+  REP 111: Art. 111. São partes legítimas para propor a ação direta de inconstitucionalidade de lei o || Art. 111A. Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norm
+  REP 124: Art. 124. Compete à Procuradoria-Geral do Estado, além de outras atribuições que lhe forem || Art. 124A. No processo judicial que versar sobre ato praticado pelo Poder Legislativo ou p
+  REP 133: Art. 133. Leis de iniciativa do Poder Executivo estabelecerão: || Art. 133A. Deverá ser revertido ao Tesouro Estadual 80% (oitenta por centro) do superávit 
+  REP 133.§1: § 1º. A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as dire || § 1º Os valores a que se referem o caput deste artigo poderão ser destinados para a área a
+  REP 133.§2: § 2º. Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser inic || § 2º A reversão de superávit financeiro de que trata o caput deste artigo não se aplica a:
+  REP 133.§3: § 3º. A lei de diretrizes orçamentárias, de caráter anual, compreenderá: || § 3º Os fundos soberanos ou de natureza soberana não se submetem ao disposto neste artigo,
+  REP 133.§4: § 4º. Os Poderes Legislativo, Executivo e Judiciário publicarão, até trinta dias após o en || § 4º A execução do disposto neste artigo será regulamentada por ato do Poder Executivo, qu
+  REP 133.§5: § 5º. Os planos de programas estaduais, regionais e setoriais previstos nesta Constituição || § 5º Os recursos vinculados dos fundos estaduais e das autarquias deverão ser utilizados p
+  REP 133.§6: § 6º. A lei orçamentária anual compreenderá: || § 6º As deliberações dos conselhos vinculados aos fundos deverão ocorrer anualmente e não 
+  REP 133.§7: § 7º. Os orçamentos previstos no § 6º., I, II e III deste artigo, em que constarão, detalh || § 7º A reversão do superávit dos fundos destinados à execução de políticas públicas setori
+  REP 225: Art. 225. Ao adolescente carente, vinculado a programas sociais ou internado em estabeleci || Art. 225A. O Estado protegerá os direitos econômicos, sociais e culturais dos jovens, medi
+  REP 243: Art. 243. A consultoria jurídica e a representação judicial, no que couber, do Poder Legis || Art. 243A. O Poder Legislativo, representado pela sua Procuradoria, comporá a lide em açõe
+  REP 243: Art. 243A. O Poder Legislativo, representado pela sua Procuradoria, comporá a lide em açõe || Art. 243B. A consultoria jurídica, o assessoramento jurídico e a representação judicial, n
+  REP 243.§1: § 1º. Os procuradores da Assembléia Legislativa opinarão nos procedimentos administrativos || § 1º Os Consultores Jurídicos do Poder Judiciário poderão exercer, em caráter extraordinár
+  REP 243.§2: § 2º. A Procuradoria da Assembléia Legislativa será dirigida pelo Procurador-Geral, nomead || § 2º Consultores Jurídicos do Poder Judiciário, aplica-se, no que couber, o disposto nos §
+  REP 243: Art. 243B. A consultoria jurídica, o assessoramento jurídico e a representação judicial, n || Art. 243C. O assessoramento jurídico das atividades técnicas e administrativas e, por dete
+  REP 243.§1: § 1º Os Consultores Jurídicos do Poder Judiciário poderão exercer, em caráter extraordinár || § 1º Os servidores referidos no caput deste artigo podem exercer a representação judicial 
+  REP 243.§2: § 2º Consultores Jurídicos do Poder Judiciário, aplica-se, no que couber, o disposto nos § || § 2º Aos servidores designados nos termos do § 1º deste artigo, aplica-se o disposto no § 
+  SEM ROTULO 50: A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalid
+  SEM ROTULO 54: O Supremo Tribunal Federal conferiu interpretação conforme a Constituição Federal e estabeleceu que é permitida apenas uma reeleição ou recondução suc
+  SEM ROTULO 85: Declarar a inconstitucionalidade do art. 85, § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº
+  SEM ROTULO 207: O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF (vide ADI / 6898)
+  notas 499; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## viário, de florestas e de mananciais, além de outras formas e funções definidas em lei. (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## rcerão o cargo por quatro anos, podendo ser reeleitos para um único período subseqüente. (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000) ## I - recursos destinados às vinculações constitucionais; (Incluído pela Emenda Constitucional nº 58, de 10/12/2025)
+  JUIZ l do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do §3º do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
+PR: Traceback (most recent call last):
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in consts
+    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in <genexpr>
+    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
+                                      ~~~~~~^^^^^
+TypeError: 'int' object is not subscriptable
