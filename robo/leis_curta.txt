@@ -1,63 +1,52 @@
 2026-12-27: 500 aprovadas, 0 reprovadas, 0 não abriram
 
-AMOSTRA trt2: 1059595 letras
-   início '1\nSumário\nJurisConsolidada\nJurisprudência dos Tribunais Superiores e do Tribunal Regional do Trabalho da 2ª Região\nSúmulas \nTeses Jurídicas Prevalecentes\n Orientações Jurisprudenciais \nPrecedentes Normativos\nIRR - IRDR - IAC\n\nPODER JUDICIÁRIO\nJUSTIÇA DO TRABALHO\nTRIBUNAL REGIONAL DO TRABALHO DA 2ª R'
-   (?i)vinculante n?[ºo.° ]*: 0
-   (?m)^\W*(?:SUM-|S[UÚ]M\S*: 52
-   · 'ão\n · Prec. Norm.: 34\nSúmulas  .  TRT- 2\nB1\nSumário\nSUMÚLAS\n1. Execução trabalhista definitiva. Cumprimento da decisão. (RA OE nº 06/2002 - DJE 28/06/2002)\nO cumprimento da decisão se dará com o pagamento do valor incontroverso em 48 horas, restando assim pendente apenas o controvertido \nsaldo remanescente, que deverá ser garantido com a penhora.\n2. Comissão'
-   · 'o em dobro. (Res. TP nº 05/2016 - DOEletrônico \n31/05/2016)\n1. É invalida a escala 4X2, prevista em norma coletiva, quando excedidos os limites legais de 8 horas diárias e 44 semanais.\n2. Os feriados laborados na escala 4X2 devem ser remunerados em dobro, por ausência de compensação.\n59. Prestações periódicas. Condenação em parcelas vincendas. Contrato de Tr'
-   · '  TRT- 2\nTESES JURÍDICAS PREVALECENTES - Lei n° 13.015/2014\n1. Ausência da parte reclamada em audiência. Consequência processual. Confissão. (Res. TP nº 03/2015 - DOEletrônico 26/05/2015)\nA presença de advogado munido de procuração revela animus de defesa que afasta a revelia. A ausência da parte reclamada à audiência na \nqual deveria apresentar defesa resul'
-   · 'io\nPrecedentes Normativos  .  TRT- 2\nPRECEDENTES NORMATIVOS\n1.  Piso salarial (Publicado no DOEletrônico 29/10/2012)\nO piso salarial será corrigido no mesmo percentual do reajuste salarial.\n2. Admitidos após a data base (Publicado no DOEletrônico 29/10/2012)\nO reajuste salarial é aplicável aos admitidos após a data-base, ficando limitado ao valor do maior sa'
-   · 'lucros ou resultados (Publicado no DOEletrônico 29/10/2012)\n1. Empregados e empregadores terão o prazo de 60 (sessenta) dias para a implementação da medida que trata da participação dos traba-\nlhadores nos lucros ou resultados das empresas, sendo que para tal fim deverá ser formada em 15 (quinze) dias, uma comissão composta \npor 3 (três) empregados eleitos p'
-   · 'evar filho ao médico (Publicado no DOEletrônico 29/10/2012)\n1. Assegura-se o direito a ausência remunerada de 1 (um) dia por semestre ao empregado, para levar ao médico filho menor ou dependente \nprevidenciário de até 6 (seis) anos de idade, mediante comprovação no prazo de 48 (quarenta e oito) horas. \n2. Nos casos em que a assistência seja necessária por pr'
-   · 'T - 2\nINCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS - IRDR\n1- Incidente de Resolução de Demandas Repetitivas. Ação rescisória. Inconstitucionalidade do artigo 97 da Lei Orgânica do Município de Guarulhos. \nFixação de teses. (AR-1001791-83.2015.5.02.0000 - DeJT 21/03/2018)\n1. As decisões proferidas em reclamações trabalhistas que reconheceram direito à perce'
-   (?i)atualizad[ao] (?:at[e: 25
-   · 'al Regional do Trabalho da 2ª Região\nEdição Eletrônica 2017\nAtualizada até 6/12/2021\n\n3\nOrganização, indexação e supervisão:\nLeila Dantas Pereira - Secretaria de Gestão Jurisprudencial, Normativa e Documental\nProjeto Gráfico, editoração: \nMargarete Vitória Moura dos Santos\nPatricia Uva Vasconcellos Alves\nAtualização:\nSecretaria de Gestão Jurisprudencial, Nor'
-   · 'TIUJ-28000-95.2007.5.02.0062 - Res.189/2013, DJ 13/03/2013. Atualizada em decorrência do CPC de 2015 - Res. 208/2016, DEJT divulgado em 22.04.2016) \nNão cabem embargos para a Seção de Dissídios Individuais de decisão de Turma proferida em agravo, salvo:\na) da decisão que não conhece de agravo de instrumento ou de agravo pela ausência de pressupostos extrínse'
-   · '005. Inserido o item IV \n– Res. 174/2011, DeJT 27.05.2011. Aatualizada em decorrência do CPC de 2015 - Res. 208/2016, DEJT divulgado em 22.04.2016) \nI - A Lei nº 9.800, de 26.05.1999, é aplicável somente a recursos interpostos após o início de sua vigência. (ex-OJ nº 194 da SBDI-1, inserida em \n08.11.2000) \nII - A contagem do quinquidio para apresentação dos'
-   · 'sprudencial nº 81 da SDI-1 - Res. 129/2005, DJ \n20.04.2005. Atualizada em decorrência do CPC de 2015 – Res. 208/2016, DEJT divulgado em 22.04.2016) \nO art. 493 do CPC de 2015 (art. 462 do CPC de 1973), que admite a invocação de fato constitutivo, modificativo ou extintivo do direito, superve-\nniente à propositura da ação, é aplicável de ofício aos processos '
-   · 'rudencial nº 116 da SDI-II - Res. \n137/2005, DJ 22.08.2005. Atualizada em decorrência do CPC de 2015 - Res. 208/2016, DEJT divulgado em 22.04.2016)\nNão procede ação rescisória calcada em ofensa à coisa julgada perpetrada por decisão proferida em ação de cumprimento, em face de a \nsentença normativa, na qual se louvava, ter sido modificada em grau de recurso,'
-   · 'prudencial nº \n52 da SDI-II - Res. 137/2005, DJ 22.08.2005. Atualizada em decorrência do CPC de 2015 - Res. 208/2016, DEJT divulgado em 22.04.2016)\nExigindo o mandado de segurança prova documental pré-constituída, inaplicável o art. 321 do CPC de 2015 (art. 284 do CPC de 1973) quando \nverificada, na petição inicial do "mandamus", a ausência de documento indi'
-   · 'sprudencial nº 74 da SDI-II - Res. 137/2005, DJ 22.08.2005. Atualizada em decorrência do CPC de 2015 - Res. 208/2016, DEJT divulgado \nem 22, 25 e 26.04.2016)\nI – Cabem embargos de declaração da decisão monocrática do relator prevista no art. 932 do CPC de 2015 (art. 557 do CPC de 1973), se a \nparte pretende tão somente juízo integrativo retificador da decisã'
-AMOSTRA trt3: 1440896 letras
-   início ' \n \n \nSecretaria de Uniformização de Jurisprudência, Gerenciamento de \nPrecedentes e Ações Coletivas \nSEJPAC \n \n \n \n \n \n \n \nJURISPRUDÊNCIA CONSOLIDADA \nCOM NOTAS REMISSIVAS \n \n- TRT DA 3ª REGIÃO E TST - \nAtualizado em 28 de junho de 2024 \n \n \n \n \n \n \n \nCoordenado pela \nComissão de Uniformização de J'
-   (?i)vinculante n?[ºo.° ]*: 0
-   (?m)^\W*(?:SUM-|S[UÚ]M\S*: 52
-   · 'https://portal.trt3.jus.br/internet> \n      Inclui índice. \n \n       1. Brasil. Tribunal Regional do Trabalho (3. Região) – Jurisprudência. Brasil. Tribunal Superior do Trabalho – \nJurisprudência I. Brasil. Tribunal Regional do Trabalho (3. Região), Secretaria de Gerenciamento de Precedentes e Ações \nColetivas, IV. Título. \n \n                                '
-   · '\n                                    SÚMULAS TRT3 \nSUMÁRIO \n1 CORREÇÃO MONETÁRIA. ÍNDICE. PARCELAS SALARIAIS.  (CANCELADA - RA 89/2005, DJMG 11, 13 e \n17/08/2005). \nAplica-se o índice após o quinto (5º) dia útil do mês seguinte ao trabalhado. Inteligência da Orientação Jurisprudencial nº \n124 da Seção de Dissídios Individuais - Subseção I do E. Tribunal Supe'
-   · 'IAL. DECISÃO DO STJ. EFEITOS. (IUJ n. 10557-2014-041-03-00-\n1 - RA 105/2016, DEJT/TRT3/Cad. Jud. 19, 20 e 23/05/2016). \nDecisão proveniente do STJ em conflito de competência (alínea d do inciso I do art. 105 da \nConstituição Federal) entre o juízo trabalhista e o juízo da recuperação judicial tem efeito \nvinculativo tão somente no processo em que proferida, '
-   · '     ORIENTAÇÃOES JURISPRUDENCIAIS DA 1ª SDI TRT3 \nSUMÁRIO \n1.PREVENÇÃO. DISTRIBUIÇÃO POR DEPENDÊNCIA.  (REVISADA pela CUJ, \nDEJT/TRT3/Cad. Jud. 1º, 4 e 5/07/2016). \nPara os fins do inciso II do art. 286 do CPC de 2015 (inciso II do art. 253 do CPC de 1973), \nconsidera-se prevento o juízo onde se processou a desistência da ação, o arquivamento ou \na extinção'
-   · '     ORIENTAÇÃOES JURISPRUDENCIAIS DA 2ª SDI TRT3 \nSUMÁRIO \n1. NOTIFICAÇÃO POSTAL. PROVA DO NÃO RECEBIMENTO.  (EDITADA pela CUJ, DJMG \n4, 5 e 8/05/2007). \nEm face da presunção referida na Súmula n. 16/TST, cabe ao destinatário comprovar o não \nrecebimento da notificação postal, ainda que tenha sido remetida sem comprovação do \nSEED. \n• SÚM. 16 TST \n \n2. AÇÃO'
-   · '       ORIENTAÇÃOES JURISPRUDENCIAIS DAS TURMAS \n \nSUMÁRIO \n1. APOSENTADORIA POR INVALIDEZ. SUSPENSÃO DO CONTRATO DE TRABALHO. \nPRESCRIÇÃO BIENAL E QUINQUENAL. (REVISADA pela CUJ, DEJT/TRT3/Cad. Jud. 7, 8 e \n9/10/2009). \nA aposentadoria por invalidez, causa de suspensão do contrato de trabalho, impede a \naplicação da prescrição bienal, não obstando, entretan'
-   · 'elo Tribunal Pleno. DJMG 15, 16 e 17/12/2005 - RA 163/2005 \n1. APOSENTADORIA POR INVALIDEZ. SUSPENSÃO DO CONTRATO DE TRABALHO. PRESCRIÇÃO BIENAL.  \nA aposentadoria por invalidez é causa de suspensão do contrato de trabalho e impede a aplicação da prescrição bienal \nextintiva prevista no art. 7º, XXIX, da Constituição da República. \n \n• SÚM. 160 e OJ-SDI1-375'
-   (?i)atualizad[ao] (?:at[e: 35
-   · 'LIDADA \nCOM NOTAS REMISSIVAS \n \n- TRT DA 3ª REGIÃO E TST - \nAtualizado em 28 de junho de 2024 \n \n \n \n \n \n \n \nCoordenado pela \nComissão de Uniformização de Jurisprudência \n \n \nElaborado por \nSEJPAC  \n \n \n \n \n \n \n \n \n \nBelo Horizonte \n2024\n\n \n2 \n \n \n \n \n \n \nLISTA DE ABREVIATURAS E SIGLAS  \n \nTRIBUNAL REGIONAL DO TRABALHO DA 3ª REGIÃO  \nCUJ  Comissão de Uniform'
-   · 'ordenado pela Comissão de Uniformização \nde Jurisprudência. Atualizado até 28 de junho de 2024. Belo Horizonte: Tribunal Regional do Trabalho da 3ª Região, \nSecretaria de Uniformização de Jurisprudência, Gerenciamento de Precedentes e Ações Coletivas, 2024. \n420 p. \n \n      Modo de acesso: <https://portal.trt3.jus.br/internet> \n      Inclui índice. \n \n      '
-   · ' àquele qualquer direito a indenização \n \nSUM-74 CONFISSÃO (atualizada em decorrência do CPC de 2015) - Res. 208/2016, DEJT \ndivulgado em 22, 25 e 26.04.2016 \nI - Aplica-se a confissão à parte que, expressamente intimada com aquela cominação, não \ncomparecer à audiência em prosseguimento, na qual deveria depor. (ex-Súmula nº 74 - RA \n69/1978, DJ 26.09.1978) '
-   · '\n• Tema 15 IRR TST \n \nSUM-192 AÇÃO RESCISÓRIA. COMPETÊNCIA (atualizada em decorrência do CPC \nde 2015) - Res. 212/2016, DEJT divulgado em 20, 21 e 22.09.2016 \nI - Se não houver o conhecimento de recurso de revista ou de embargos, a competência para \njulgar ação que vise a rescindir a decisão de mérito é do Tribunal Regional do Trabalho, \nressalvado o dispost'
-   · ' INICIAL. INDEFERIMENTO. INSTRUÇÃO OBRIGATÓRIA \nDEFICIENTE (atualizada em decorrência do CPC de 2015) - Res. 208/2016, DEJT \ndivulgado em 22, 25 e 26.04.2016 \nSalvo nas hipóteses do art. 330 do CPC de 2015 (art. 295 do CPC de 1973), o indeferimento \nda petição inicial, por encontrar-se desacompanhada de documento indispensável à \npropositura da ação ou não p'
-   · '04, 05 e 06.06.1997 \n \nSUM-353 EMBARGOS. AGRAVO. CABIMENTO (atualizada em decorrência do CPC \nde 2015) - Res. 208/2016, DEJT divulgado em 22, 25 e 26.04.2016  \nNão cabem embargos para a Seção de Dissídios Individuais de decisão de Turma proferida \nem agravo, salvo: \na) da decisão que não conhece de agravo de instrumento ou de agravo pela ausência de \npressup'
-   · '03.1999) \n \nSUM-387 RECURSO. FAC-SÍMILE. LEI Nº 9.800/1999 (atualizada em decorrência do \nCPC de 2015) - Res. 208/2016, DEJT divulgado em 22, 25 e 26.04.2016 \nI - A Lei nº 9.800, de 26.05.1999, é aplicável somente a recursos interpostos após o início de \nsua vigência. (ex-OJ nº 194 da SBDI-1 - inserida em 08.11.2000) \nII - A contagem do quinquídio para apres'
+TESTE res225: 8260 letras, súmulas citadas 27 [6, 90, 114]..[449, 450, 452]
+   ' \nFonte: Diário Eletrônico da Justiça do Trabalho: caderno administrativo [do] Tribunal Superior do Trabalho, \nBrasília, DF, n. 4253, p. 2-3, 30 jun. 2025. \n \nTRIBUNAL SUPERIOR DO TRABALHO \nSECRETARIA-GERAL JUDICIÁRIA \n \n \nRESOLUÇÃO Nº 225, DE 30 DE JUNHO DE 2025. \n \n \nCancela as Súmulas nos 6, itens I, II, \nVI, alínea “b”, e item X, 90, 114, 152, \n219, 228, 268, 277, 294, 307, 311, \n320, 329, 331, item I, 366, 372, item \nI, 375, 377, 423, 426, 429, 437, 439, \n444, 449, 450, 452; a Orientação \nJurisprudencial nº 13 do Tribunal \nPleno/Órgão Especial; as \nOrientações Jurisprudenciais nos \n14, 270, 355, 383 e 418 da Subseção \nI Especializada em Dissídios \nIndividuais; a Orientação \nJurisprudenc'
+TESTE tjba: 443277 letras, súmulas citadas 34 [12, 33, 70]..[556, 632, 691]
+   ' \n \n \nAtualizado em: 31/10/2025                                                                                           1 \nAPRESENTAÇÃO \n  \nO Código de Processo Civil de 2015 consagrou, em seu art. 926, um princípio fundamental para \na segurança jurídica no ordenamento brasileiro: "[o]s tribunais devem uniformizar sua \njurisprudência e mantê-la estável, íntegra e coerente". Esta disposição normativa representa \numa evolução significativa no tratamento dos precedentes judiciais no sistema jurídico pátrio, \nconsolidando uma tendência já observada na prática forense e na doutrina processualista \ncontemporânea. \n \nEm complemento a este preceito basilar, o art. 927 do mesmo diploma legal estabe'
+TESTE sv_a: resposta 200
+TESTE sv_a: 6196 letras, súmulas citadas 31 [3, 4, 5]..[61, 62, 63]
+   'Súmula Vinculante 11\nSúmula Vinculante 13\nSúmula Vinculante 33\nSúmula Vinculante 59\nSúmula Vinculante 58\nSúmula Vinculante 19\nSúmula Vinculante 23\nSúmula Vinculante 37\nSúmula Vinculante 52\nSúmula Vinculante 4\nSúmula Vinculante 57\nSúmula Vinculante 6\nSTF-VINCULANTE\nSúmula 57\n\nA imunidade tributária constante do art. 150, VI, d, da CF/88 aplica-se à importação e comercialização, no mercado interno, do livro eletrônico (e-book) e dos suportes exclusivamente utilizados para fixá-los, como leitores de livros eletrônicos (e-readers), ainda que possuam funcionalidades acessórias.\n\n15/04/2020\nSTF-VINCULANTE\nSúmula 56\n\nA falta de estabelecimento penal adequado não autoriza a manutenção do\xa0condenado e'
+TESTE sv_b: resposta 403
+TESTE sv_b: 19 letras, súmulas citadas 0 []..[]
+   '403 Forbidden\nnginx'
+TESTE sv_c: resposta 403
+TESTE sv_c: 0 letras, súmulas citadas 0 []..[]
+   ''
+TESTE tst_b: resposta 403
+TESTE tst_b: 19 letras, súmulas citadas 0 []..[]
+   '403 Forbidden\nnginx'
+TESTE tse_b: resposta 403
+TESTE tse_b: 19 letras, súmulas citadas 0 []..[]
+   '403 Forbidden\nnginx'
+TESTE stm: resposta 200
+TESTE stm: 123 letras, súmulas citadas 0 []..[]
+   'The requested URL was rejected. Please consult with your administrator.\n\nYour support ID is: 5875400207433980221\n\n[Go Back]'
+TESTE dudh: resposta 200
+TESTE dudh: 13648 letras, súmulas citadas 0 []..[]
+   'Sobre a política de cookies em UNICEF.org\n\nUsamos cookies para melhorar sua experiência, analisar performance do site, e entregar conteúdo personalizado e anúncios. Você pode aceitar todos os cookies, rejeitar os cookies não essenciais, ou personalizar suas preferências. Para mais informações, acesse Cookie Policy & Privacy Policy.\n\nAceitar tudo\nRejeitar tudo\nPersonalizar\nPular para conteúdo principal\nACREDITE! VOCÊ TEM O PODER DA MUDANÇA.\nDOE AGORA\nClick to close the emergency alert banner.\nUNICEF Global\nBrasil\nConheça o UNICEF\nImprensa\nDados\nDoe agora\nO que fazemos\nUNICEF em ação\nBiblioteca\nFaça parte\nPágina\nDeclaração Universal dos Direitos Humanos\n\nAdotada e proclamada pela Assembleia Ge'
     sobras ced: []
     sobras rgoab: ['ro de 2000 (DJ, 1.2000, S.1', 'Justiça, Seção I do dia 1.94', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 1997 (DJ, 2.1997, S.1', 'ento Geral (DJ, 1.1998, S.1', 'ento Geral (DJ, 1.1998, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'solução 0 (DOU, 1.2012, S.1']
+    maiúsculas no meio: Federal80 Lei69 Justiça38 Constituição37 Trabalho36 Supremo30 Código22 Estado18 União16 Decreto15 Decreto-lei14 Social13 Civil13 Processo13 Público12 Ministério11 Poder10 III10 Estados10 Presidente9 Nacional9 Constitucional9 Superior7 República7 Brasil7 Estadual7 Fazenda7 Município6 Penal6 Ministro5 Judiciário5 Turma5 Executivo4 Instituto4 Municípios4 Emenda4 II4 Distrito4 Pública4 Provisória4 Plenário4 Comum4 Complementar4 Constitucionais4 Transitórias4 Júri4 São3 Paulo3 Magistratura3 Paraná3 Brasileiro3 Pernambuco3 Minas3 Gerais3 IV3 Guanabara3 Capital3 Pleno3 Conselho3 Aduaneira3 Orgânica3 VI3 ICMS3 Deputados2 Congresso2 Tesouro2 Procurador2 Quadro2 Legislativo2 Prefeito2 Consolidação2 Banco2 Previdência2 Alçada2 Industrializados2 Estado-Membro2 ICM2 Produtos2 Procurador-Geral2 Recursal2 FINSOCIAL2 IPTU2 Juizados2 Especiais2 Estaduais1 Coletorias1 País1 Ministros1 Seguro1 Espírito1 Santo1 Estatística1 Bahia1 Viação1 Falências1 Natal1 Juntas1 Carteira1 Turmas1 Municipal1 Federação1 Convenção1 Forças1 Armadas1 Câmara1 Senado1 Deputado1 Senador1 Regional1 Santa1 Catarina1 Decretos-leis1 Presidentes1 Promotor1 Caixa1 Econômica1 Alegre1 Marinha1 Mercante1 Tributário1 IBC1 Serviços1 Comissões1 Fundo1 Territorial1 Rural1 Juizado1 Especial1 Cível1 XI1 Assembléia1 Legislativa1 XXXVI1 Cofins1 PIS1 XIV1 XXX1 Varas1 Criminais1 Contravenções1 BTN1
+    observações: 2: - Verifica-se na leitura do acórdão do HC 47663 (DJ de 27/11/1970), do Plenário, que a aplicação da Súmula 2 está obstada pelo art. 95, § 1º, do Decreto-Lei 941/1969. Em decisão monocrática exarada na Ext 890 (DJ de 29/8/2003), o  | 3: O Tribunal Pleno declarou superada a Súmula 3 no julgamento do RE 456679. | 4: A Súmula 4 foi cancelada no julgamento do Inq 104 (RTJ 99/477). | 5: - Verifica-se na leitura da ementa do acórdão da ADI 1381 MC (RTJ 187/97), do Supremo Tribunal Federal, em Sessão Plenária, a insubsistência da Súmula 5, motivada pela superveniente promulgação da Constituição Federal de 1988. - V | 14: - No julgamento do RE 74355 (RTJ 70/147), em sessão plenária, foi proposta a revisão da | 58: A Súmula 58 foi superada com a vigência da Lei 5540/1968 e do Decreto-Lei 464/1969. | 74: - Verifica-se na leitura da ementa do acórdão do RE 69781 (RTJ 56/462), do Tribunal Pleno, que "não mais vigora a Súmula 74". - Veja Súmula 73 e Súmula 583. | 118: - Verifica-se na leitura do acórdão do RE 70138 (RTJ 55/590), da Primeira Turma, que a | 130: - Veja Súmula 131 e Súmula 308. - No julgamento do RE 69234 (DJ de 5/3/1971) foi proposta, pelo Senhor Ministro Aliomar Baleeiro, em sessão plenária, a revisão da Súmula 130 e da Súmula 131. - Lei 3244/1957, art. 66. - Decreto Leg | 131: - Veja Súmula 130 e Súmula 308. - No julgamento do RE 69234 (DJ de 5/3/1971) foi proposta, pelo Senhor Ministro Aliomar Baleeiro, em sessão plenária, a revisão da Súmula 130 e da Súmula 131. - Lei 3244/1957, art. 66. - Decreto Leg | 152: A Súmula 152 foi revogada pela Súmula 494. | 163: Verifica-se na leitura do acórdão do RE 109156 (DJ de 7/8/1987), da Segunda Turma, que a primeira parte da Súmula 163 está superada com a vigência da Lei 4414/1964. | 228: - No julgamento do RE 84334 (RTJ 78/638), em sessão plenária, o Senhor Ministro Relator entendeu que, em face do Código de Processo Civil de 1973, é provisória a execução de sentença enquanto pende o julgamento do recurso extraord | 235: - No julgamento do CC 7204 o Tribunal, em sessão plenária, definiu a competência da justiça trabalhista, a partir da Emenda Constitucional nº. 45/2004, para julgamento das ações de indenização por danos morais e patrimoniais decor | 255: No julgamento do RE 74244 embargos (DJ de 12/1/1974), em sessão plenária, o Senhor Ministro Relator não conheceu do recurso e propôs o cancelamento da Súmula 255, tendo em vista a promulgação da Lei 4414/1964. Sobre o cancelamento | 274: - A Súmula 274 foi revogada pela Súmula 549. - Lei do Estado de Pernambuco 2617/1956, art. 786, art. 790. | 297: - No julgamento do RHC 56049 (RTJ 87/47), em sessão plenária, considerando a vigência da Emenda Constitucional 7/1977, foi acolhida a proposta de reformulação da Súmula 297, encaminhando-se a decisão à Comissão de Revisão da Súmul | 301: A Súmula 301 foi cancelada pelo Tribunal Pleno no julgamento do RHC 49038 (RTJ 61/619). | 321: Verifica-se na leitura da ementa do acórdão da Rp 1428 (RTJ 128/565) que o Tribunal Pleno considerou revogada a Súmula 321. | 345: - Verifica-se na leitura do acórdão do RE 74803 (RTJ 80/525), da Primeira Turma, que não mais prevalece a Súmula 345. Nesse sentido veja RE 47934 embargos (DJ de 30/5/1969), RE 48540 (RTJ 54/349), e RE 52441 embargos (RTJ 53/295), | 359: No julgamento dos RE 72509 embargos (RTJ 64/408) o Tribunal Pleno, resolvendo questão de ordem, alterou a Súmula 359 "RESSALVADA A REVISÃO PREVISTA EM LEI, OS PROVENTOS DA INATIVIDADE REGULAM-SE PELA LEI VIGENTE AO TEMPO EM QUE O  | 370: - Verifica-se na leitura do acórdão do RE 65137 (RTJ 51/511), da Segunda Turma, que a | 388: A Súmula 388 foi revogada pelo Tribunal Pleno no julgamento do HC 53777 (RTJ 83/735). | 394: - Na sessão plenária de 25/8/1999 a Súmula 394 foi cancelada, com efeito "ex nunc", nos seguintes julgamentos: Inq 687 QO (RTJ 179/912), AP 315 QO (RTJ 180/11), AP 319 QO (DJ de 31/10/2001), Inq 656 QO (DJ de 31/10/2001), Inq 881  | 398: - Verifica-se na leitura do acórdão do Inq 2245 QO-QO (DJE-139/2007 e DJ de 09/11/2007), do Tribunal Pleno, que, após a edição da Emenda Constitucional nº 1/1969 seguida da Constituição Federal de 1988, deixou de subsistir a Súmul | 418: Verifica-se no acórdão do RE 111954 (RTJ 126/330), cujo julgamento ocorreu em sessão plenária realizada em 1º/6/1988, que a Súmula 418 perdeu a validade em face dos arts. 18, § 3º e 21, § 2º, II da Constituição Federal de 1967 (re | 424: - No acórdão do RE 104469 (RTJ 113/1377), da Primeira Turma, verifica-se que a Súmula 424 não é aplicável às hipóteses previstas no art. 267, § 3 º do Código de Processo Civil de 1973. - Código de Processo Civil de 1973, arts. 267 | 427: - No julgamento do RE 66447 (DJ de 20/2/1970), em sessão plenária, o Senhor Ministro Relator conheceu do recurso para cancelar a Súmula 427. - Veja Súmula 426. | 448: No julgamento do HC 50417 (RTJ 68/604), o Tribunal Pleno, por maioria de votos, resolvendo questão de ordem, decidiu pela revisão preliminar da redação da Súmula 448. | 467: - Decreto-Lei 72/1966. - Decreto 77077/1976, arts. 128 a 162. | 506: Na leitura do acórdão da SS 1945 AgR-AgR-AgR-QO (RTJ 186/112), do Tribunal Pleno, especialmente na ementa, verifica-se que a Súmula 506 foi considerada revogada. | 552: No julgamento do RE 91742 (RTJ 93/911) a Primeira Turma, conhecendo e dando provimento ao recurso, entendeu que a Súmula 552 está superada com o advento da Lei 6367/1976. Nesse sentido veja RE 87160 (RTJ 98/1107). | 555: - No julgamento do CJ 6155 (RTJ 90/20), em sessão plenária, o Senhor Ministro Relator propôs revisão da Súmula 555. Da leitura do acórdão referente ao CJ 6195 (RTJ 94/1034), proferido em sessão plenária, verifica-se que, em face d | 563: Decreto-Lei 858/1969. | 568: A Súmula 568 está superada, considerando que a Constituição Federal de 1988, em seu art. 5º, LVIII, determina que o civilmente identificado não será submetido à identificação criminal, salvo nas hipóteses previstas em lei. Nesse s | 585: No julgamento do RE 101066 (DJ de 19/10/1965) o Tribunal Pleno, por unanimidade, não conheceu do recurso, entendendo inaplicável a Súmula 585 após a vigência do Decreto-Lei 1418/1975. Nesse sentido veja RE 104225 (DJ de 22/11/1985 | 599: A Súmula 599 foi cancelada pelo Tribunal Pleno nos seguintes julgamentos: RE 283240 AgR- ED-EDv-AgR (DJE-047/2008), RE 285093 AgR-ED-EDv-AgR (DJE-055/2008) e RE 356069 AgR-EDv-AgR (DJE-055/2008). | 619: No julgamento do HC 92566 (DJe nº 104/2009), o Tribunal Federal revogou expressamente a | 672: Conforme republicação da Súmula 672, onde se lê: "... PELAS LEIS 8662/1993 E 8627/1993 ..." leia-se: "... PELAS LEIS 8622/1993 E 8627/1993 ...". | 690: - Embora na publicação da Súmula 690 conste como precedente o HC 79570, trata-se do HC 79570 QO (DJ de 1º/8/2003). - Verifica-se na leitura do acórdão do HC 86834 (DJ de 9/3/2007), do Tribunal Pleno, que não mais prevalece a Súmul | 698: - No julgamento do HC 82959 (DJ de 1º/9/2006) o Plenário do Tribunal declarou, "incidenter tantum", a inconstitucionalidade do § 1º do artigo 2º da Lei 8072/1990. Nova inteligência do princípio da individualização da pena em evolu | 726: No julgamento da ADI 3772 (DJe nº 59/2009), o Supremo Tribunal Federal, em Sessão Plenária, por maioria, decidiu que as funções de direção, coordenação e assessoramento pedagógico integram a carreira do magistério, desde que exerc
     palavras sem apoio nas leis: ADMÍSSIVEL ADULTERINO AFRMM AGUARDENTE ALALC ALDEAMENTOS AMADORES AMIANTO AMÁSIO ARGENTINA ARGÜÍDO CATEDRÁTICO CHILE CIBRAZEM COBAL COBRAM COLLOR COMERCIALIDADE COMPELIR-SE CONCEDE-SE CONCUBINA CONGRESSISTA CREDIÁRIOS Calcula-se Coletorias CÁTEDRA CÁUSTICA DEMONSTRÁ-LA DERROGOU DESAPROPRIANTE DESCARACTERIZAM DESCONTÁVEIS DESEMBARCADO DESPACHE DESRESPEITADO DESTINASSE DISSENTINDO EQUIPAROU ESCUDA ESPANHA FINSOCIAL FIXOU GRANEL HABILITA-SE HIDRATADA HORISTA IAPETC IAPFESP IAPM IBC IMPEACHMENT INCABÍVEIS INCLUIR-SE-Á INDUSTRIÁRIOS INFRACONSTITUCIONAIS INFRINGE INQUILINATO INTERINA INVERNISTA INVOCÁVEL IRRETROATIVIDADE ISENTÁ-LOS ITBI JAZIDA JURE LATROCÍNIO LEGITIMA LEGITIMOU-SE LEVAM-SE LIMITAVA LOCADORA MAJORARAM MANDAREM MORE NEGA-SE OBLÍQUA ONERA ORIGINAM PARAFISCAL PATRÃO PEDREIRA PERMISSIVOS PETROBRAS PLEITEADOS PORTUGAL PRACISTA PRESSUPONHA PROPÔ-LA PROTEGE QUO RECLAMA RECUPEROU REDUZIU REFORMATÓRIA RELAXAMENTO REPELIDOS RESCISÓRIO RESUMA RETIROU REUNIU REVOGARAM REVOGOU SALVAGUARDADOS SALÁRIO-PRODUÇÃO SALÁRIO-PRÊMIO SATISFAZEM SERVISSE SEVERO SINCERIDADE SODA SOMA-SE SOMAR SUBLOCAR SUCUMBIDO SUPRIMIDAS TARDIAMENTE TARIFADA TIJOLOS TOMA-SE TRANSFORMA-SE TRANSLÚCIDO TRAZIDO TRIGÉSIMAS UNICIDADE URP UXORIO VIDEOCASSETE VIRGEM VISAVA WHISKY acolhe ajustar-se-á alfandegária alterou anuênio benigna calcular-se-á calçamento cambiária cambiário coercitivo cominatória concubinato concubinos confederativa constava contrariam denega desfeita distingue eirado expurgo fazendário fotográficos fundou indefere inerte inseticidas investir-se lacustres lavor lege legislador malte modificou músico nega orquestra possibilitam premeditação reeditada renovatória repertório resgatável restaurante retomante revogá-los subida substitutivos suprindo sursis tolerante tornou-se transcreva típico varanda veda ventilada ágios
-    1: É vedada a expulsão de estrangeiro casado com brasileira, ou que tenha filho brasileiro, dependente da Economia paterna.
-    4: Não perde a imunidade parlamentar o congressista nomeado Ministro de Estado (cancelada).
-    14: Não é admissível, por ato administrativo, restringir, em razão da idade, inscrição em concurso para cargo público (Vide observação).
+    1: É vedada a expulsão de estrangeiro casado com brasileira, ou que tenha filho brasileiro, dependente da economia paterna.
+    4: Não perde a imunidade parlamentar o congressista nomeado Ministro de Estado.
+    14: Não é admissível, por ato administrativo, restringir, em razão da idade, inscrição em concurso para cargo público.
     18: Pela falta residual, não compreendida na absolvição pelo juízo criminal, é admissível a punição administrativa do servidor público.
-    145: Não há crime, quando a preparação do flagrante pela Polícia torna impossível a sua consumação.
+    145: Não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação.
     231: O revel, em processo cível, pode produzir provas, desde que compareça em tempo oportuno.
-    266: Não cabe mandado de segurança contra Lei em tese.
+    266: Não cabe mandado de segurança contra lei em tese.
     279: Para simples reexame de prova não cabe recurso extraordinário.
     346: A administração pública pode declarar a nulidade dos seus próprios atos.
-    359: Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela Lei vigente ao tempo em que o militar, ou o servidor civil, reuniu os requisitos necessários (alterada).
-    394: Cometido o crime durante o exercício funcional, prevalece a competência especial por prerrogativa de função, ainda que o inquérito ou a ação penal sejam iniciados após a cessação daquele exercício (cancelada).
+    359: Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela lei vigente ao tempo em que o militar, ou o servidor civil, reuniu os requisitos necessários.
+    394: Cometido o crime durante o exercício funcional, prevalece a competência especial por prerrogativa de função, ainda que o inquérito ou a ação penal sejam iniciados após a cessação daquele exercício.
     473: A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.
-    523: No processo Penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o anulará se houver prova de prejuízo para o réu.
-    619: A prisão do depositário judicial pode ser decretada no próprio processo em que se constituiu o encargo, independentemente da propositura de ação de depósito (revogada).
+    523: No processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o anulará se houver prova de prejuízo para o réu.
+    619: A prisão do depositário judicial pode ser decretada no próprio processo em que se constituiu o encargo, independentemente da propositura de ação de depósito.
     621: Não enseja embargos de terceiro à penhora a promessa de compra e venda não inscrita no registro de imóveis.
-    690: Compete originariamente ao Supremo Tribunal Federal o julgamento de "habeas corpus" contra decisão de Turma Recursal de Juizados Especiais Criminais (Vide observação).
-    711: A Lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.
+    690: Compete originariamente ao Supremo tribunal Federal o julgamento de "habeas corpus" contra decisão de Turma Recursal de Juizados Especiais Criminais.
+    711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.
     718: A opinião do julgador sobre a gravidade em abstrato do crime não constitui motivação idônea para a imposição de regime mais severo do que o permitido segundo a pena aplicada.
     736: Compete à Justiça do Trabalho julgar as ações que tenham como causa de pedir o descumprimento de normas trabalhistas relativas à segurança, higiene e saúde dos trabalhadores.
     situação: 61 cancelada, 68 cancelada, 91 cancelada, 94 cancelada, 142 cancelada, 152 cancelada, 157 cancelada, 174 cancelada, 183 cancelada, 203 alterada, 212 cancelada, 217 cancelada, 222 cancelada, 230 cancelada, 256 cancelada, 263 cancelada, 276 cancelada, 309 alterada, 321 cancelada, 323 alterada, 343 cancelada, 348 cancelada, 357 revogada, 366 cancelada, 408 cancelada, 418 cancelada, 421 cancelada, 469 cancelada, 470 cancelada, 497 cancelada, 512 cancelada, 528 cancelada, 545 alterada, 603 cancelada, 630 alterada
@@ -76,18 +65,23 @@ PROVA adct: 151 artigos no site, 152 relidos, diferentes 0 [], só no Planalto [
 PROVA cc: 2092 artigos no site, 2093 relidos, diferentes 0 [], só no Planalto [] []
 PROVA com: 457 artigos no site, 456 relidos, diferentes 2 ['518', '732'], só no Planalto [] []
 PROVA comtu: 30 artigos no site, 30 relidos, diferentes 1 ['30'], só no Planalto [] ['sem assinatura no fim']
+    ATUALIZADA comtu: ['27']
 PROVA cpc: 1074 artigos no site, 1074 relidos, diferentes 0 [], só no Planalto [] []
-PROVA cp: 434 artigos no site, 434 relidos, diferentes 0 [], só no Planalto [] ['6 linhas de fora: Homicídio contra menor de 14 (quatorze) anos (Incluído pela  / Invasão de dispositivo informático (Incluído pela Lei nº 12. / Ação penal (Incl']
+PROVA cp: 434 artigos no site, 434 relidos, diferentes 0 [], só no Planalto [] ['2 linhas de fora: Homicídio contra menor de 14 (quatorze) anos (Incluído pela  / Falsificação de cartão (Incluído pela Lei nº 12.737, de 2012']
+    ATUALIZADA cp: ['232-A']
 PROVA cpp: 853 artigos no site, 851 relidos, diferentes 2 ['194', '611'], só no Planalto [] ['faltam artigos [194, 611]']
 PROVA cpm: 411 artigos no site, 410 relidos, diferentes 1 ['65'], só no Planalto [] ['faltam artigos [65]']
 PROVA cppm: 719 artigos no site, 719 relidos, diferentes 2 ['457', '459'], só no Planalto [] []
 PROVA ctn: 245 artigos no site, 245 relidos, diferentes 0 [], só no Planalto [] []
 PROVA contrib: 58 artigos no site, 58 relidos, diferentes 0 [], só no Planalto [] []
+    ATUALIZADA contrib: ['37']
 PROVA ce: 389 artigos no site, 389 relidos, diferentes 0 [], só no Planalto [] []
 PROVA cdc: 130 artigos no site, 130 relidos, diferentes 0 [], só no Planalto [] []
 PROVA ctb: 392 artigos no site, 392 relidos, diferentes 0 [], só no Planalto [] []
+    ATUALIZADA ctb: ['319']
 PROVA cfl: 91 artigos no site, 91 relidos, diferentes 0 [], só no Planalto [] []
 PROVA clt: 1028 artigos no site, 1028 relidos, diferentes 1 ['922'], só no Planalto [] ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
+    ATUALIZADA clt: ['627-A']
 
 == APROVADAS ==
 OK  Lei 8.906/1994 Estatuto da Advocacia e da OAB [96 art., até o 87]
@@ -105,7 +99,7 @@ OK  Lei 4.504/1964 Estatuto da Terra [129 art., até o 128]
 OK  Lei 6.001/1973 Estatuto do Índio [68 art., até o 68]
 OK  Lei 6.880/1980 Estatuto dos Militares [166 art., até o 160] +anexo(2640)
 OK  Lei 13.022/2014 Estatuto das Guardas Municipais [23 art., até o 23]
-OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] AVISO: Os anexos desta norma não estão aqui. Consulte no Planalto.
+OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] AVISO: Os anexos desta norma ainda não estão aqui.
     ver: 18 com 26506 letras
 OK  Lei 13.303/2016 Estatuto das Empresas Públicas [98 art., até o 97]
 OK  Lei 10.826/2003 Estatuto do Desarmamento [41 art., até o 37] +anexo(998)
@@ -181,7 +175,7 @@ OK  Lei 12.737/2012 Crimes Informáticos [4 art., até o 4]
 OK  Lei 12.403/2011 Medidas Cautelares e Fiança [4 art., até o 4]
 OK  Lei 13.491/2017 Competência da Justiça Militar [3 art., até o 3]
 OK  Lei 14.365/2022 Prerrogativas da Advocacia [5 art., até o 5]
-    ver: 2 com 20802 letras
+    ver: 2 com 20800 letras
 OK  Lei 12.016/2009 Mandado de Segurança [29 art., até o 29]
 OK  Lei 4.717/1965 Ação Popular [22 art., até o 22]
     ver: 7 II
@@ -416,7 +410,7 @@ OK  Lei 11.788/2008 Estágio [22 art., até o 22]
 OK  Lei 6.019/1974 Trabalho Temporário e Terceirização [30 art., até o 20]
 OK  Lei 7.418/1985 Vale-Transporte [12 art., até o 12]
 OK  Lei 8.036/1990 FGTS [49 art., até o 32] +anexo(376)
-    ver: 20 com 16086 letras
+    ver: 20 com 16084 letras
 OK  Lei Complementar 150/2015 Trabalho Doméstico [48 art., até o 47]
 OK  Lei 9.029/1995 Discriminação no Trabalho [6 art., até o 6]
 OK  Lei 14.611/2023 Igualdade Salarial [7 art., até o 7]
@@ -429,8 +423,8 @@ OK  Lei 605/1949 Repouso Semanal e Feriados [16 art., até o 16]
 OK  Lei 5.584/1970 Processo do Trabalho e Assistência Sindical [20 art., até o 20]
 OK  Lei 12.815/2013 Portos [81 art., até o 76]
 OK  Lei 8.742/1993 Assistência Social (LOAS) [71 art., até o 42]
-OK  Decreto 3.048/1999 Regulamento da Previdência Social [470 art., até o 382] +decreto(2049)
-    ver: 22 §9; 94 §3; 101 §3; 201 §15; 9 com 33334 letras; 216 com 22299 letras
+OK  Decreto 3.048/1999 Regulamento da Previdência Social [470 art., até o 382] +decreto(2047)
+    ver: 22 §9; 94 §3; 101 §3; 201 §15; 9 com 33332 letras; 216 com 22299 letras
 OK  Lei 9.717/1998 Regimes Próprios de Previdência [15 art., até o 11]
 OK  Lei Complementar 108/2001 Previdência Complementar Pública [32 art., até o 32]
 OK  Lei Complementar 109/2001 Previdência Complementar [79 art., até o 79]
@@ -446,7 +440,7 @@ OK  Lei 14.442/2022 Auxílio-Alimentação e Teletrabalho [8 art., até o 8]
 OK  Lei 7.701/1988 Turmas dos Tribunais do Trabalho [16 art., até o 16]
 OK  Decreto-lei 779/1969 Fazenda Pública na Justiça do Trabalho [3 art., até o 3]
 OK  Decreto 10.854/2021 Regulamento Trabalhista [197 art., até o 188]
-OK  Decreto 6.214/2007 Regulamento do BPC [60 art., até o 50] +decreto(405)
+OK  Decreto 6.214/2007 Regulamento do BPC [60 art., até o 50] +decreto(403)
     ver: 4 IV; 4 III; 4 VI; 48 III
 OK  Lei 9.796/1999 Compensação entre Regimes [12 art., até o 10]
 OK  Lei Complementar 187/2021 Entidades Beneficentes [48 art., até o 48]
@@ -459,7 +453,7 @@ OK  Lei 8.059/1990 Pensão dos Ex-Combatentes [25 art., até o 25]
 OK  Lei 14.735/2023 Lei Orgânica das Polícias Civis [50 art., até o 50]
 OK  Lei 14.751/2023 Lei Orgânica das Polícias e dos Bombeiros Militares [44 art., até o 44]
 OK  Decreto-lei 667/1969 Reorganização das Polícias Militares [40 art., até o 30]
-OK  Decreto 88.777/1983 Regulamento das Polícias Militares [48 art., até o 48] +decreto(324)
+OK  Decreto 88.777/1983 Regulamento das Polícias Militares [48 art., até o 48] +decreto(322)
 OK  Lei 4.878/1965 Policiais Federais e Civis do DF [74 art., até o 74]
 OK  Decreto 59.310/1966 Regulamento dos Policiais Federais e Civis do DF [456 art., até o 456]
     ver: 163 §2; 258 §2
@@ -467,7 +461,7 @@ OK  Lei 15.047/2024 Regime Disciplinar da PF e da PCDF [130 art., até o 130]
 OK  Lei 10.446/2002 Infrações Investigadas pela Polícia Federal [2 art., até o 2]
 OK  Lei 9.654/1998 Carreira da Polícia Rodoviária Federal [14 art., até o 13] +anexo(1667)
 OK  Decreto 1.655/1995 Competência da Polícia Rodoviária Federal [2 art., até o 2]
-OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] AVISO: Os anexos desta norma não estão aqui. Consulte no Planalto.
+OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] AVISO: Os anexos desta norma ainda não estão aqui.
 OK  Lei 10.357/2001 Controle de Produtos Químicos [23 art., até o 23]
 OK  Lei 13.060/2014 Instrumentos de Menor Potencial Ofensivo [8 art., até o 8]
 OK  Decreto 12.341/2024 Uso da Força [11 art., até o 11]
@@ -657,7 +651,7 @@ OK  Decreto 3.321/1999 Protocolo de São Salvador [22 art., até o 22] +preambul
 OK  Decreto 8.767/2016 Desaparecimento Forçado [45 art., até o 45] +preambulo(1435) +decreto(552)
 OK  Decreto 4.388/2002 Estatuto de Roma [128 art., até o 128] +preambulo(2168) +decreto(512)
 OK  Decreto 30.822/1952 Convenção contra o Genocídio [19 art., até o 19]
-OK  Decreto 19.841/1945 Carta das Nações Unidas [111 art., até o 111] +anexo2(29261) +decreto(282)
+OK  Decreto 19.841/1945 Carta das Nações Unidas [111 art., até o 111] +anexo2(29259) +decreto(282)
     ver: 10 rubricas (10: Funções e atribuições | 18: Votação | 20: Processo)
 OK  Decreto 7.030/2009 Convenção de Viena sobre Tratados [85 art., até o 85] +preambulo(1798) +decreto(537)
 OK  Decreto 5.015/2004 Crime Organizado Transnacional (Palermo) [41 art., até o 41] +decreto(539)

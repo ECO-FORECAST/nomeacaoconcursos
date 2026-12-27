@@ -9,7 +9,7 @@ cpp | CPP | Código de Processo Penal | 853 art. | termina aberto ['632', '633',
 ctb | CTB | Código de Trânsito Brasileiro | 391 art. | aviso: O Anexo II, sobre sinalização, é tratado em resoluções do Contran e não está aqui.
 l8069 | Lei 8.069 | Estatuto da Criança e do Adolescente | 329 art. | termina aberto ['233']
 l10257 | Lei 10.257 | Estatuto da Cidade | 62 art. | não consta/riscado ['53']
-lc123 | LC 123 | Estatuto da Microempresa | 134 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
+lc123 | LC 123 | Estatuto da Microempresa | 134 art. | aviso: Os anexos desta norma ainda não estão aqui.
 l8137 | Lei 8.137 | Crimes contra a Ordem Tributária | 23 art. | não consta/riscado ['18']
 l13964 | Lei 13.964 | Pacote Anticrime | 20 art. | não consta/riscado ['4']
 l15190 | Lei 15.190 | Licenciamento Ambiental | 67 art. | termina aberto ['25']
@@ -28,7 +28,7 @@ l11977 | Lei 11.977 | Minha Casa, Minha Vida | 106 art. | termina aberto ['12']
 d57663 | Decreto 57.663 | Lei Uniforme de Genebra | 78 art. | aviso: Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.
 l12815 | Lei 12.815 | Portos | 81 art. | não consta/riscado ['72']
 l4878 | Lei 4.878 | Policiais Federais e Civis do DF | 74 art. | não consta/riscado ['55']
-l13712 | Lei 13.712 | Indenização ao Policial Rodoviário Federal | 6 art. | aviso: Os anexos desta norma não estão aqui. Consulte no Planalto.
+l13712 | Lei 13.712 | Indenização ao Policial Rodoviário Federal | 6 art. | aviso: Os anexos desta norma ainda não estão aqui.
 l4729 | Lei 4.729 | Sonegação Fiscal | 12 art. | não consta/riscado ['2']
 l10684 | Lei 10.684 | Parcelamento Especial | 29 art. | não consta/riscado ['20', '21']
 l11941 | Lei 11.941 | Parcelamento de Débitos Federais | 80 art. | não consta/riscado ['74']
