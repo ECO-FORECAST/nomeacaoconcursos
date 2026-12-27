@@ -213,6 +213,9 @@ def le_goias(B):
         # observação escrita como texto comum (páginas antigas)
         nt=[x.strip() for x in b['v'].split('\n') if re.match(r'^\s*[-–]\s*(Acresc|Reda[cç]|Revog|Inclu[ií]|Vide\b|Declarad|Promulg|Suprimid|Constitu[ií]d|Renumerad|Nova reda)',x)]
         if nt:b=dict(b,n=b['n']+nt,v='\n'.join(x for x in b['v'].split('\n') if x.strip() not in nt))
+        # inciso novo sem travessão, às vezes colado no fim da linha anterior ("; VI regime jurídico")
+        vv=re.sub(r'(?<=[:;]) (?=[IVXL]+ (?!d[aeo]s? |e |deste|desta|ou )[a-zà-ú])','\n',b['v']);vv=re.sub(r'(?m)^([IVXL]+) (?=[a-zà-ú])',r'\1 - ',vv);vv=re.sub(r'(?m)^[ºª.\s]+$','',vv)
+        b=dict(b,v=vv)
         N=[x for x in map(ngo,b['n']) if x];v=[x.strip() for x in b['v'].split('\n') if re.search(r'\w',x)];s=[x.strip() for x in b['s'].split('\n') if re.search(r'\w',x)]
         v=[y for x in v if not re.match(r'^(Ficha T[eé]cnica$|<strong>We|[-–]\s*Vide\b)',x) for y in [ngo(x) if re.match(r'^[-–]\s*(Acresc|Reda|Revog|Inclu)',x) else x] if y]
         if len(v)==1 and s:
@@ -277,7 +280,8 @@ def goias(g,S,rel,dia,publica=True):
                 T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
                 if lid=='go8033':R+=[f"  8033 v={b['v'][:120]!r} s={b['s'][:120]!r} {[n[:110] for n in b['n']]}" for b in B if 'v' in b and re.search(r'Art\.? ?(6|99|100)\b|^.{0,3}(6|99|100)[º. ]',b['v']+' '+b['s'])]
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
-                R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('39','48','51','57','58','75','92-A'),'goadct':('1','40','45','46'),'go8033':('1','2','11','30','90','99','129')}.get(lid,())]
+                R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('59','61','65','69'),'goadct':('45',),'go8033':('1','2','11','30','90','99','129')}.get(lid,())]
+                R+=[f"  VER {a['n']}: {x[:130]}" for a in it or [] if 'n' in a and a['n']!='anexo' for x in a['t'] if re.search(r'[:;] [IVXL]+ (?!d[aeo]s? |e |ou )[a-zà-ú]|^[ºª]',x) or not ROT.match(x) and len(x)<400 and lid!='go20756']
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
                 if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
         except Exception:
