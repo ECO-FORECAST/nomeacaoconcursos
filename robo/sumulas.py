@@ -247,6 +247,21 @@ def tse(g,S,rel,dia):
         if m:it.append(dict(n=m[1],r='cancelada' if m[2] else '',t=[m[3]]))
     ok=[int(a['n']) for a in it]==list(range(1,len(it)+1)) and len(it)>=73;rel.append(f'{"OK" if ok else "REPROVADA"}  Súmulas do TSE: {len(it)}')
     if ok:grava(S,rel,'stse','Súmula TSE','Súmulas do TSE','https://www.tse.jus.br/legislacao/codigo-eleitoral/sumulas/sumulas-do-tse',it,'Súmulas',f'Tribunal Superior Eleitoral, 1 a {len(it)}','2026-12-27','sum')
+TSTF={'trt3':'https://portal.trt3.jus.br/internet/jurisprudencia/uniformizacao-de-jurisprudencia/downloads/arquivo-versao-eletronica-28-6-2024-1.pdf','trt2':'https://ww2.trt2.jus.br/fileadmin/nugep/jurisconsolidada/Juris_consolidada.pdf','res225':TESTE['res225']}
+def tstver(g,S,rel,dia):
+    """só mostra como os livros vêm escritos"""
+    R=[]
+    for k,u in TSTF.items():
+        try:P=paginas(g,u)
+        except Exception as e:R.append(f'{k}: {e!r}'[:300]);continue
+        T='\n\x0c\n'.join(P);open(f'robo/bruto/t_{k}.txt','w').write(T);R.append(f'=== {k}: {len(P)} páginas, {len(T)} letras')
+        if k=='res225':R.append(T[:9000]);continue
+        for q in(r'EQUIPARA[CÇ][AÃ]O SALARIAL\. ART\. 461',r'HORAS "?.?IN ITINERE.{0,3}\. TEMPO',r'CONTRATO DE PRESTA[CÇ][AÃ]O DE SERVI[CÇ]OS\. LEGALIDADE',r'EMBARGOS DE DECLARA[CÇ][AÃ]O\. OMISS',r'HONOR[AÁ]RIOS DE ADVOGADO'):
+            M=[m.start() for m in re.finditer(q,T)];R.append(f'--- {q}: {len(M)} {M[:8]}')
+            for a in M[-2:]:R.append(repr(T[max(0,a-250):a+900]))
+        for q in(r'(?m)^ *S[UÚuú]MULA N[º°o]? ?\d+.{0,60}$',r'(?m)^ *S[uú]mula n[º°o.]* ?\d+.{0,60}$',r'(?m)^ *(?:SUM|SÚM)-\d+.{0,60}$',r'(?m)^ *N[º°o] ?\d+ .{0,60}$'):
+            M=re.findall(q,T);R.append(f'cab {q}: {len(M)} {M[:4]} {M[-3:]}')
+    open('robo/rel_tst.txt','w').write('\n'.join(R));rel.append('TST: '+str(len(R)))
 def dudh(g,S,rel,dia):
     u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
     L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
@@ -266,8 +281,8 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('dudh',dudh)):
-        if tok and k not in tok:continue
+    for k,fn in(('sv',sv),('tse',tse),('tstver',tstver),('dudh',dudh)):
+        if tok and k not in tok or not tok and k=='tstver':continue
         try:fn(g,S,rel,dia)
         except Exception:
             import traceback;rel.append(k+': '+traceback.format_exc()[-500:])
