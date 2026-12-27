@@ -355,11 +355,13 @@ def tst(g,S,rel,dia,publica=True):
             if not cx:sit[re.sub(r'\d+','9',cab)[:42]]+=1
             if not P:vz.append(n)
             if n==394 and k=='OJ-SDI1':
-                q=re.search(r'(A majoração do valor do repouso semanal remunerado, decorrente.{50,600}?FGTS)[.;]?\s*(?:2|II)\s*[.–-]\s*(O item (?:1|I) será aplicado.{10,90}?20[./]0?3[./]2023)',re.sub(r'\s+',' ',T))
+                try:Z9=re.sub(r'\s+',' ','\n'.join(paginas(g,'https://portal.trt3.jus.br/internet/jurisprudencia/incidentes-suscitados-irr-iac-arginc-tst/downloads/irr/Despacho_1VicePresidenteTRT3_Tema_9_IRR___retirada_de_sobrestamento.pdf')))
+                except Exception as e:Z9=repr(e)
+                q=re.search(r'(A majoração do valor do repouso semanal remunerado, decorrente.{50,600}?FGTS)["”\s.;]*(?:2|II)\s*[.–-]\s*(O item (?:1|I) será aplicado.{10,90}?20[./]0?3[./]2023)',Z9)
                 if q:
                     nota=['Nova redação, dada pelo Tribunal Pleno em 20/03/2023, no Tema 9 dos recursos repetitivos (IncJulgRREmbRep-10169-57.2013.5.05.0024, DEJT 31/03/2023). Redação anterior (DEJT divulgado em 09, 10 e 11.06.2010), que vale para as horas extras trabalhadas até 19/03/2023: '+P[0].replace(' (Vide IRR 9)','')]
                     tit='REPOUSO SEMANAL REMUNERADO. INTEGRAÇÃO DAS HORAS EXTRAS. REPERCUSSÃO NO CÁLCULO DAS FÉRIAS, DÉCIMO TERCEIRO SALÁRIO, AVISO PRÉVIO E DEPÓSITOS DO FGTS.';P=['I - '+q[1]+'.','II - '+q[2].replace('item 1','item I')+'.']
-                else:est.append('394: não achei a redação nova')
+                else:est.append('394: não achei a redação nova: '+Z9[max(0,Z9.find('majoração')-60):][:900])
             if n==462 and k=='SUM':tit=re.sub('DO VÍNCULO DE EMPREGO','DA RELAÇÃO DE EMPREGO',tit);nota=['Res. 209/2016, DEJT divulgado em 01, 02 e 03.06.2016, republicada em razão de erro material, DEJT divulgado em 30.06.2016.']
             if difere(tit.rstrip('.'),V):tt.append(f'{n}: {difere(tit,V)[:200]}')
             for x in P:
