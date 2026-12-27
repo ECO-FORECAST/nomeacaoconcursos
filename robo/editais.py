@@ -125,7 +125,7 @@ def esfera(org):
 
 
 # ---------- leitura do edital ----------
-CARGOS = [('Delegado de Polícia', r'delegad[oa] de pol[ií]cia'), ('Defensor Público', r'defensor(a)? p[úu]blic[oa]( substitut[oa])?\b(?! geral)'), ('Promotor de Justiça', r'promotor(a)? de justi[cç]a substitut'), ('Juiz Substituto', r'cargo de juiz'), ('Procurador', r'procurador(a)?( (jur[ií]dic|do munic|municipal|do estado|legislativ|aut[aá]rquic)\w*)?'), ('Advogado', r'advogad[oa]'), ('Investigador de Polícia', r'investigador(a)?( de pol[ií]cia)?'), ('Escrivão de Polícia', r'escriv[ãa][o]?( de pol[ií]cia)?'), ('Oficial Investigador', r'oficial investigador'), ('Perito', r'perit[oa]'), ('Policial Penal', r'policial penal'), ('Analista Judiciário', r'analista judici[aá]rio'), ('Auditor fiscal', r'(auditor(a)?[- ]fiscal|fiscal (de tributos|tribut[aá]ri[oa]|de rendas))'), ('Controlador interno', r'(controlador(a)?|auditor(a)?)( de controle)? intern[oa]'), ('Contador', r'contador(a)?'), ('Administrador', r'administrador(a)?'), ('Analista', r'analista'), ('Professor', r'professor(a)?|docente|pefm'), ('Pedagogo', r'pedagog[oa]'), ('Médico', r'm[ée]dic[oa]'), ('Enfermeiro', r'enfermeir[oa]'), ('Dentista', r'(cirurgi[ãa][o]?[- ])?dentista|odont[oó]log[oa]'), ('Farmacêutico', r'farmac[eê]utic[oa]'), ('Fisioterapeuta', r'fisioterapeuta'), ('Fonoaudiólogo', r'fonoaudi[oó]log[oa]'), ('Nutricionista', r'nutricionista'), ('Psicólogo', r'psic[oó]log[oa]'), ('Assistente social', r'assistente social'), ('Engenheiro', r'engenheir[oa]'), ('Arquiteto', r'arquitet[oa]'), ('Biólogo', r'bi[oó]log[oa]'), ('Veterinário', r'(m[ée]dic[oa][ -])?veterin[aá]ri[oa]'), ('Bibliotecário', r'bibliotec[aá]ri[oa]'), ('Jornalista', r'jornalista')]
+CARGOS = [('Delegado de Polícia', r'delegad[oa] de pol[ií]cia'), ('Defensor Público', r'defensor(a)? p[úu]blic[oa]( substitut[oa])?\b(?! geral)'), ('Promotor de Justiça', r'promotor(a)? de justi[cç]a substitut'), ('Juiz Substituto', r'cargo de juiz'), ('Procurador', r'procurador(a)?( (jur[ií]dic|do munic|municipal|do estado|legislativ|aut[aá]rquic)\w*)?'), ('Advogado', r'advogad[oa]'), ('Investigador de Polícia', r'investigador(a)?( de pol[ií]cia)?'), ('Escrivão de Polícia', r'escriv[ãa][o]?( de pol[ií]cia)?'), ('Oficial Investigador', r'oficial investigador'), ('Perito', r'perit[oa]'), ('Policial Penal', r'policial penal'), ('Analista Judiciário', r'analista judici[aá]rio'), ('Auditor fiscal', r'(auditor(a)?[- ]fiscal|fiscal (de tributos|tribut[aá]ri[oa]|de rendas))'), ('Controlador interno', r'(controlador(a)?|auditor(a)?)( de controle)? intern[oa]'), ('Contador', r'contador(a)?'), ('Administrador', r'administrador(a)?'), ('Analista', r'analista'), ('Professor', r'professor(a)?|docente|pefm'), ('Pedagogo', r'pedagog[oa]'), ('Médico', r'm[ée]dic[oa]s?(?= *(?:[-–(/]|\d|cl[ií]nic|da fam|de fam|do trab|psiq|pedia|gineco|cardio|ortop|plant|esf|psf|generalista|especial|veterin|$))(?! *[-–(]? *(?:que|respons|emit|com |ou ))'), ('Enfermeiro', r'enfermeir[oa]'), ('Dentista', r'(cirurgi[ãa][o]?[- ])?dentista|odont[oó]log[oa]'), ('Farmacêutico', r'farmac[eê]utic[oa]'), ('Fisioterapeuta', r'fisioterapeuta'), ('Fonoaudiólogo', r'fonoaudi[oó]log[oa]'), ('Nutricionista', r'nutricionista'), ('Psicólogo', r'psic[oó]log[oa]'), ('Assistente social', r'assistente social'), ('Engenheiro', r'engenheir[oa]'), ('Arquiteto', r'arquitet[oa]'), ('Biólogo', r'bi[oó]log[oa]'), ('Veterinário', r'(m[ée]dic[oa][ -])?veterin[aá]ri[oa]'), ('Bibliotecário', r'bibliotec[aá]ri[oa]'), ('Jornalista', r'jornalista')]
 JUR = {'Delegado de Polícia', 'Defensor Público', 'Promotor de Justiça', 'Juiz Substituto', 'Procurador', 'Advogado', 'Investigador de Polícia', 'Escrivão de Polícia', 'Oficial Investigador', 'Perito', 'Policial Penal', 'Analista Judiciário'}
 
 
@@ -140,6 +140,8 @@ def acha_cargos(linhas):
         if not re.search(r'R\$|\bCR\b|\b\d{2,3} ?h|\b\d{1,3}\b.*\b\d{1,3}\b', perto):
             continue
         for nome, rx in CARGOS:
+            if nome == 'Médico' and not re.search(r'R\$|\d{2} ?h|\bCR\b|medicina|crm', perto, re.I):
+                continue
             if re.match(r'(?:cargo( de| \d+)?:? ?)?(' + rx + r')\b', l, re.I):
                 vistos[nome] = vistos.get(nome, 0) + 1
                 break
@@ -193,9 +195,9 @@ def periodo(t):
 
 
 def le_pdf(u, lidos):
-    if u in lidos and lidos[u].get('v') == 4:
+    if u in lidos and lidos[u].get('v') == 5:
         return lidos[u]
-    r = {'v': 4, 'em': HOJE}
+    r = {'v': 5, 'em': HOJE}
     try:
         b = pega(u).content
         if b[:4] != b'%PDF':
@@ -218,6 +220,8 @@ def le_pdf(u, lidos):
 def escolhe_pdf(links):
     """links: [(texto, url)] na ordem da página. Devolve o edital de abertura mais atual."""
     ok = [(limpo(a), u) for a, u in links if re.search(r'edital|abertura|regulamento', a, re.I) and not re.search(r'isen[cç]|impugna|gabarito|homolog|resultado|libras|convoca|local|deferi|errata|comunicado|recurso|cronograma|anexo|extrato', a, re.I)]
+    alto = [x for x in ok if re.search(r'superior', x[0] + ' ' + x[1], re.I)]
+    ok = alto or [x for x in ok if not re.search(r'(ensino|n[ií]vel|_|-) ?_?(m[ée]dio|fundamental|t[ée]cnico)', x[0] + ' ' + x[1], re.I)] or ok
     for rx in (r'abertura.*(consolid|atualiz|retificad)|(consolid|atualiz|retificad).*abertura|\(retificado', r'abertura', r'edital (de )?(regulamento|concurso|completo)|^edital$|edital n?.{0,4}0*1\b'):
         c = [x for x in ok if re.search(rx, x[0], re.I) and not re.match(r'(\S+ ){0,6}retifica[cç][ãa]o', x[0], re.I)]
         if c:
@@ -288,7 +292,7 @@ def selecao(banca, host):
             tit = m[2] if m else limpo(p.title.get_text() if p.title else '')
         m = re.search(r'Inscri[cç][õo]es:? (?:de )?(\d\d/\d\d/\d{4})(?: \d\d:\d\d)? a (\d\d/\d\d/\d{4})', t)
         v = re.search(r'(\d[\d.]*) (?:QUANTIDADE DE )?vagas?\b', t, re.I)
-        out.append(item(banca, u, tit, iso(m[1]) if m else '', iso(m[2]) if m else '', pdfs(p, u), t[:6000], v[1].replace('.', '') if v else ''))
+        out.append(item(banca, u, tit, iso(m[1]) if m else '', iso(m[2]) if m else '', pdfs(p, u), t[:6000], v[1].replace('.', '') if v and not re.fullmatch(r'20[23]\d', v[1]) else ''))
         time.sleep(.3)
     return out
 
@@ -368,6 +372,7 @@ def fgv():
     return out
 
 
+ROBOTIZADAS = {'CEPASF', 'CMM', 'Fênix', 'GL Consultoria', 'MB Gestão Pública', 'ICAP', 'Facet', 'Instituto DOM', 'FAPERP', 'Instituto Mais', 'IBDO'}
 # Bancas com página própria: (nome, lista, endereço de cada concurso)
 GERAIS = [('FUNVAPI', 'https://funvapi.com.br/', r'/20(26|27)/\d\d/\d\d/'), ('FAPERP', 'https://portalfaperp.com.br/site/concursos/', r'/(concurso|processo|edital|informacoes)[^#]*\d'), ('Instituto Unicampo', 'https://institutounicampo.com.br/', r'/concurso/[^#]+'), ('MS Concursos', 'https://msconcursos.com.br/', r'/concurso/\d+/'), ('Instituto AOCP', 'https://www.institutoaocp.org.br/', r'/concursos/\d+'), ('Fadesp', 'https://portalfadesp.org.br/', r'concurso|seletivo'), ('Comperve', 'https://www.comperve.ufrn.br/', r'concurso|seletivo'), ('Funcern', 'https://funcern.br/concursos/', r'/concursos?/[^#]+'), ('Fepese', 'https://fepese.org.br/', r'fepese\.org\.br/?$|concurso|seletivo'), ('Fundep', 'https://www.gestaodeconcursos.com.br/', r'concurso'), ('IESES', 'https://www.ieses.org/', r'ieses\.org|concurso'), ('Instituto Mais', 'https://www.institutomais.org.br/', r'/Concursos?/'), ('RBO', 'https://www.rboconcursos.com.br/', r'concurso|informacoes')]
 ORGAO = re.compile(r'prefeitura|munic[ií]pi|c[âa]mara|universidade|instituto federal|cons[óo]rcio|autarquia|companhia|conselho|tribunal|defensoria|minist[ée]rio|secretaria|pol[ií]cia|procuradoria|servi[cç]o (aut[ôo]nomo|municipal)|previd[êe]ncia|funda[cç][ãa]o (municipal|estadual)|hospital|departamento|\bsaae\b|\bsamae\b', re.I)
@@ -434,7 +439,7 @@ def geral(banca, lista, rx, lidos):
 
 def diarios(lidos):
     """Diários oficiais dos municípios, pela API aberta do Querido Diário (Open Knowledge Brasil)."""
-    API, feitos = 'https://api.queridodiario.org.br/gazettes', lidos.setdefault('_qd', {})
+    API, feitos = 'https://api.queridodiario.org.br/gazettes', lidos.setdefault('_qd5', {})
     desde = AGORA.date() - dt.timedelta(days=45 if not feitos else 8)
     G = {}
     for q in ('"concurso público" + "período de inscrição" + edital', '"concurso público" + "período de inscrições" + edital', '"edital de concurso público" + inscrições + "nível superior"', '"edital de abertura" + "concurso público" + inscrições', '"abertura de concurso público" + inscrições'):
@@ -675,7 +680,7 @@ def nome(o):
     o = re.sub(r'(?i)^\s*(concurso p[úu]blico|processo seletivo( simplificado)?|sele[cç][ãa]o p[úu]blica( simplificada)?|processo de sele[cç][ãa]o)\b[\s:–\-]*(edital)?[\sn.ºo°]*[\d/.\-]*\s*[-–]?\s*', '', limpo(o))
     o = re.sub(r'(?i)\s*[-–]?\s*(concurso p[úu]blico|processo seletivo|concurso e processo|edital n|sele[cç][ãa]o p[úu]blica|destinad|para o provimento).*$', '', o)
     o = re.sub(r'(?i)^(e )?\d{1,3}(/\d{4})?( e \d+/\d{4})? ', '', o)
-    o = re.sub(r'(?i)^(prfeitura|perfeitura|prefeitura)\b', 'Prefeitura', o)
+    o = re.sub(r'(?i)^(prfeitura|perfeitura|prefeitura)\b', 'Prefeitura', re.sub(r'\bUscs\b', 'USCS', o))
     o = re.sub(r'\bd([EAO]S?)\b', lambda m: 'd' + m[1].lower(), re.sub(r'(?i)\bmuncicipal\b', 'Municipal', o))
     o = re.sub(r'(?i)\s*-?\s*\bcnpj\b.*$|(?<!\bdo)(?<!\bda)(?<!\bno)(?<!\bpelo)\s+estado de s[ãa]o paulo\b.*$|\s*[-–]\s*(prefeitura|c[âa]mara)( municipal)?\s*$|\s*[–-]\s*faperp\s*$', '', o)
     o = re.sub(r'(?i)\s*[/–-]\s*(rn|pb|pi|ce|sp|mg|pr)\b(?=$|\s*[-–]\s| edital).*$', '', o) if re.match(r'(?i)(prefeitura|c[âa]mara)', o) else o
@@ -716,7 +721,10 @@ def main():
         if chave(x) not in tem and x.get('ate', '') >= HOJE:
             velho['itens'].append({**x, 'desde': x.get('desde') or HOJE})
     for x in velho['itens']:
-        x['org'] = nome(x['org']) if re.match(r'(?i)(prefeitura|c[âa]mara)', x['org']) and (re.search(r' dE | - Prefeitura|[A-ZÀ-Ú]{6,}', x['org']) or x['org'].endswith((' Mg', '/sp'))) else x['org']
+        x['org'] = nome(x['org']) if re.match(r'(?i)(pr?e?feitura|c[âa]mara)', x['org']) and (re.search(r'(?i:muncicipal|^prfeitura)| dE | - Prefeitura|[A-ZÀ-Ú]{6,}', x['org']) or x['org'].endswith((' Mg', '/sp'))) else x['org']
+        x['org'], x['banca'] = x['org'].replace('– Uscs', '– USCS'), {'VUNESP': 'Vunesp'}.get(x['banca'], x['banca'])
+        if x['banca'] in ROBOTIZADAS or 'queridodiario' in x['pag']:   # nunca conferidos à mão: cargos e vagas vêm da leitura de hoje
+            x.pop('cargos', 0), x.pop('vagas', 0), x.pop('jur', 0)
     antes = {chave(x): x for x in velho['itens']}
     cidades()
     brutos, ok = [], set()
@@ -837,8 +845,9 @@ def main():
         sys.exit(1)
     novos.sort(key=lambda x: (x['ate'], x['org']))
     SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
-    lidos['_qd'] = {u: v for u, v in lidos.get('_qd', {}).items() if v['em'] > (AGORA.date() - dt.timedelta(days=60)).isoformat()}
-    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
+    lidos.pop('_qd', 0)
+    lidos['_qd5'] = {u: v for u, v in lidos.get('_qd5', {}).items() if v['em'] > (AGORA.date() - dt.timedelta(days=60)).isoformat()}
+    CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
     (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
