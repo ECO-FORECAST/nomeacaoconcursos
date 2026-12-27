@@ -216,7 +216,7 @@ async function abreConta(){const C=window.claude;if(!C?.use){conta='sem';if(dono
 /* vade-mécum */
 const txt=x=>x==null?'':x[0]==='#'?x.slice(1):x;
 const caixa=(k,id,n)=>edita===k+'|'+id?`<div class="nota ed"><label for="cxn">Anotação</label><textarea id="cxn" rows="3" maxlength="8000" data-k="${esc(k)}" data-id="${esc(id)}">${esc(n||'')}</textarea><div class="row"><button class="go" data-nt="ok">${semPlano()?'Salvar':'Pronto'}</button><button class="alt" data-nt="x">Apagar</button></div></div>`:`<button class="nota" data-nt="ed" data-k="${esc(k)}" data-id="${esc(id)}"><b>Anotação</b><span>${esc(n)}</span></button>`;
-const NT=/\((?:Reda[cç]|Inclu[ií]d|Revogad|Vide|Vig[eê]nc|Renumerad|Regulament|Produ[cç]|Acrescid|Suprimid|Promulga|Express|Mantid)[^()]*(?:\([^()]*\)[^()]*)*\)/gi;
+const NT=/\((?:Reda[cç]|Inclu[ií]d|Revogad|Vide|Vig[eê]nc|Renumerad|Regulament|Produ[cç]|Acrescid|Suprimid|Promulga|Express|Mantid|Alterad|Inserid|Ver )[^()]*(?:\([^()]*\)[^()]*)*\)/gi;
 const linha=(x,b,ms=[],n,w)=>{const sub=x[0]==='#',tb=x[0]==='¦',s=sub?x.slice(1):x,R=[];if(tb)for(let i=0;i<s.length;i++)if(s[i]==='¦')R.push([i,i+1,'sep']);if(!sub)for(const m of s.matchAll(NT))R.push([m.index,m.index+m[0].length,'nt']);
  if(b&&b.length>2){const q=sem(s);if(q.length===s.length){const i=q.indexOf(b);if(i>=0)R.push([i,i+b.length,'bm'])}}
  for(const m of ms)R.push([m.i,m.f,'mc mc-'+m.c,m.id]);
