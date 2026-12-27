@@ -1,0 +1,108 @@
+"""Leis estaduais, lidas no PDF da Assembleia Legislativa. O PDF traz a redação nova com asterisco e, logo abaixo, a antiga: aqui fica só a nova."""
+import re,os,json,time
+ROT=re.compile(r'^(\*)?\s*(?:(Art)\.?\s*(\d[\d.]*)\s*[ºo°]?\s*(-[A-Z]+)?(?=[\s.º°–-])|(§)\s*(\d+)\s*[ºo°]?(-[A-Z])?|(Par[aá]grafo [uú]nico)|([IVXL]+)(-[A-Z])?\s*[-–.](?=\s)|([a-z]{1,2})\)|(\d{1,2})[.)]\s)')
+NOTA=re.compile(r'^\*\s*(?:\(?\s*)(?:(?:In[a-z]{2,4}os?|Arts?|Artigos?|§+|Par[aá]grafos?|Al[ií]neas?|Ite(?:m|ns)|N[uú]meros?|Caput|Ementa|T[ií]tulos?|Cap[ií]tulos?|Se[cç](?:[aã]o|ões)|Subse[cç][aã]o|Anexos?|Tabelas?)\b[^;]{0,45}?\s*)?(?P<a>com (?:nova )?reda[cç][aã]o|reda[cç][aã]o|acrescentad|acrescid|inclu[ií]d|Extint|extint|Revogad|revogad|renumerad|suprimid|Vide|Publicad|Republicad|Regulament|alterad|Obs)',re.I)
+LEI=re.compile(r'(Lei Complementar|Emenda Constitucional|Lei|Medida Provis[oó]ria|Decreto|EC|LC)\s*(?:Estadual\s*)?(?:n[º°.o]*\s*)?([\d.]+)(?:/\d+)?,?\s*(?:de\s*)?(\d{1,2}[º°]?[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}[º°]? de [a-zç]+ de \d{4})?',re.I)
+CAB=re.compile(r'^(T[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|Se[cç][aã]o|SUBSE[CÇ][AÃ]O|Subse[cç][aã]o|LIVRO|Pal[aá]cio \w+.{0,60}(?:Palmas|Goi[aâ]nia)|PAL[AÁ]CIO|DISPOSI[CÇ][OÕ]ES|ATO DAS DISPOSI)\b')
+def frases(T):
+    """refaz os parágrafos que o PDF quebrou em linhas"""
+    out=[];vaz=True;anexo=False
+    for l in T.replace('\x0c','\n').split('\n'):
+        l=re.sub(r'\s+',' ',l).strip()
+        if not l:vaz=True;continue
+        if re.fullmatch(r'[-– ]*(?:P[aá]g(?:ina)?\.? ?)?\d{1,3}(?: ?(?:/|de) ?\d{1,3})?[-– ]*',l):continue
+        if re.match(r'^[“"]?ANEXO\b',l) and any(re.match(r'^Pal[aá]cio|^PAL[AÁ]CIO',x) for x in out[-40:] or ['']) or anexo and re.match(r'^[“"]?ANEXO\b',l):anexo=True
+        if anexo:out.append(l);vaz=False;continue
+        a=out[-1] if out else '';fim=bool(re.search(r'([.;:”"]|\(NR\)|\))$|[;,] (?:e|ou)$',a))
+        m=ROT.match(l);n=NOTA.match(l)
+        # número de artigo ou inciso no meio de uma frase ("nos termos do / art. 5º") não abre parágrafo
+        ini=bool(n or CAB.match(l) or l[0]=='*' or m and (fim or vaz or a.isupper() or m[2]=='Art' and l[:3]=='Art') and not re.search(r'\b(?:o|do|no|ao|art\.|arts\.|§|inciso|incisos|al[ií]nea|e|a|da|na|pelo|deste|desta)$',a))
+        if ini or not out or l.isupper() and not a.isupper() or a.isupper() and not l.isupper() or a.isupper() and l.isupper() and (CAB.match(a) and len(a)<30) or vaz and fim or NOTA.match(a) and fim:out.append(l)
+        else:out[-1]=a+('' if re.search(r'[a-zà-ú]-$',a) else ' ')+l
+        vaz=False
+    return out
+def nota(l):
+    k=NOTA.match(l)['a'].lower();L=LEI.search(l);q=(f'{L[1]} nº {L[2].rstrip(".")}'+(f', de {L[3]}' if L[3] else '')) if L else ''
+    v='Redação dada' if 'reda' in k or 'alterad' in k else 'Incluído' if k[:5] in('acres','inclu') else 'Revogado' if 'revog' in k else 'Extinto' if 'extin' in k else 'Renumerado' if 'renum' in k else ''
+    return f'({v} pela {q})' if v and q else '('+l.lstrip('* ').rstrip('.')+')'
+def vigente(P):
+    """tira a redação antiga que vem repetida depois da nova; devolve o texto e a lista do que saiu"""
+    out=[];fora=[];art=None;arts=set();esc=None;vis=set();velho=None;ult=None;anexo=False
+    for l in P:
+        if re.match(r'^[“"]?ANEXO\b',l) and any(re.match(r'^Pal[aá]cio|^PAL[AÁ]CIO',x) for x in out[-12:]):anexo=True
+        if anexo:out.append(l);continue
+        if NOTA.match(l):
+            if ult=='fora':
+                if re.search('Extint',l):pass
+                continue
+            if out:out[-1]=re.sub(r'\s+$','',out[-1])+' '+nota(l)
+            continue
+        m=ROT.match(l);est=l[:1]=='*';t=l.lstrip('* ')
+        if CAB.match(t) or not m:
+            if velho and not CAB.match(t) and not est:fora.append((art,t));ult='fora';continue
+            if CAB.match(t):velho=None
+            out.append(t);ult='dentro';continue
+        if m[2]:nv,ro=0,m[3].replace('.','')+(m[4] or '')
+        elif m[5] or m[8]:nv,ro=1,'§'+(m[6]+(m[7] or '') if m[5] else 'u')
+        elif m[9]:nv,ro=2,m[9]+(m[10] or '')
+        elif m[11]:nv,ro=3,m[11]
+        else:nv,ro=4,m[12]
+        if nv==0:
+            ja=ro in arts
+            if not ja or est and ro==art:
+                if ro!=art:vis=set();esc=[None]*5
+                arts.add(ro);art=ro;velho=None;esc=[ro]+[None]*4;vis.add((ro,));out.append(t);ult='dentro'
+            else:velho=0;fora.append((ro,t));ult='fora';esc=[ro]+[None]*4
+            continue
+        if art is None:out.append(t);ult='dentro';continue
+        ch=tuple(esc[:nv])+(ro,)
+        if est and velho is not None and nv<=velho+9:velho=None
+        if velho is not None and nv>velho and not est:fora.append((art,t));ult='fora';continue
+        if ch in vis and not est:velho=nv-1 if nv>1 else 1;fora.append((art,t));ult='fora';esc[nv]=ro;continue
+        if velho is not None and nv<=velho:velho=None
+        for z in range(nv,5):esc[z]=None
+        esc[nv]=ro;vis.add(ch);out.append(t);ult='dentro'
+    return out,fora
+def tabela(L):
+    """linhas de valores dos anexos viram tabela"""
+    D=r'\d{1,3}(?:\.\d{3})*,\d{2}';o=[]
+    for l in L:
+        k=re.match(r'^(.*?)\s*((?:'+D+r'\s*){2,})$',l)
+        if k:o.append('¦'+(k[1].strip() or ' ')+'¦'+'¦'.join(re.findall(D,k[2]))+'¦')
+        elif re.fullmatch(r'(?:CLASSES?\s*)?(?:[A-M]\s+){5,}[A-M]',l):o.append('¦'+('Classe' if 'CLASS' in l else ' ')+'¦'+'¦'.join(re.findall(r'\b[A-M]\b',l))+'¦')
+        elif not re.fullmatch(r'[. ]{6,}',l):o.append(l)
+    return o
+TO=[('to3461','Lei 3.461/2019 (TO)','Estatuto dos Servidores da Polícia Civil do Tocantins','https://www.al.to.leg.br/arquivo/62254',263),
+    ('to2314','Lei 2.314/2010 (TO)','Quadro Próprio de Delegados de Polícia Civil do Tocantins','https://www.al.to.leg.br/arquivo/58970',0),
+    ('to4948','Lei 4.948/2025 (TO)','Classe de Substituto e subsídios da Polícia Civil do Tocantins','https://www.al.to.leg.br/arquivo/78762',7),
+    ('to1818','Lei 1.818/2007 (TO)','Estatuto dos Servidores Públicos Civis do Tocantins','https://www.al.to.leg.br/arquivo/67187',0)]
+def tocantins(g,S,rel,dia,publica=True):
+    import leis,sumulas as Z
+    R=[]
+    for lid,sg,nome,u,mx in TO:
+        try:
+            T='\n\x0c\n'.join(Z.paginas(g,u));P=frases(T);V,F=vigente(P);k=next((i for i,l in enumerate(V) if re.match(r'^[“"]?ANEXO\b',l) and i>5 and any(re.match(r'^Pal[aá]cio|^PAL',x) for x in V[max(0,i-12):i])),len(V));V=V[:k]+tabela(V[k:])
+            open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=nome,lid=lid);na=[a['n'] for a in it or [] if 'n' in a]
+            brutos={x.replace('.','') for x in re.findall(r'(?m)^ *\*?Art\. ?(\d[\d.]*)',T)};fal=sorted({int(x) for x in brutos if x}-{int(n) for n in na if n.isdigit()})
+            R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, último art. {[n for n in na if n[0].isdigit()][-1:]}, no PDF e não na lei {fal[:20]}, {pr[:6]} {q[:8]} {av}; tirei {len(F)} trechos de redação antiga')
+            R+=[f'  fora art. {a}: {t[:150]}' for a,t in F[:60]]
+            R+=['  nota: '+x[-210:] for x in V if re.search(r'\((Redação dada|Incluído|Revogado|Extinto|Renumerado)',x)][:25]
+            for a in it or []:
+                if a.get('n') in {'to3461':('2','76','258','anexo'),'to1818':('104',)}.get(lid,('1','2','3','4','5','6','7','8','anexo')):R.append(f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:2300 if a['n']!='anexo' else 3500])
+            if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis do Tocantins',sg.replace(' (TO)',''),dia,'norma',av)
+        except Exception:
+            import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
+    open('robo/rel_estados.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
+STM_U='https://www.aasp.org.br/wp-content/uploads/2024/01/Regimento-STM.pdf'
+def stm(g,S,rel,dia,publica=True):
+    """súmulas do STM: edição oficial do Regimento Interno (2023). As canceladas não têm texto nessa edição; busca na edição de 2010"""
+    import sumulas as Z
+    R=[];X={}
+    for k,u in(('2023',STM_U),('2010','https://www.migalhas.com.br/arquivo_artigo/art20100727-01.pdf')):
+        try:T='\n'.join(Z.paginas(g,u))
+        except Exception as e:R.append(f'{k}: {e!r}'[:200]);continue
+        M=[m for m in re.finditer(r'(?m)^ *S[UÚ]MULA N[º°o.]* ?(\d+)',T)];X[k]={}
+        for a,b in zip(M,M[1:]+[None]):
+            c=re.sub(r'(?<=[a-zà-ú])-\s*\n\s*(?=[a-zà-ú])','-\n',T[a.end():b.start() if b else a.end()+2500]);X[k][int(a[1])]=c
+        R.append(f'{k}: súmulas {sorted(X[k])}');R+=[f'  {n}: {re.sub(chr(10)," / ",x)[:420]}' for n,x in sorted(X[k].items())]
+    open('robo/rel_stm.txt','w').write('\n'.join(R));rel.append('STM: '+R[0][:200])

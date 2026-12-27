@@ -449,8 +449,8 @@ def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
-    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('estudo',estudo),('dudh',dudh)):
-        if tok and k not in tok or not tok and k in('tstver','estudo'):continue
+    for k,fn in(('sv',sv),('tse',tse),('tst',tst),('tstver',tstver),('estudo',estudo),('to',lambda *a:__import__('estados').tocantins(*a)),('stm',lambda *a:__import__('estados').stm(*a)),('tover',lambda g,S,rel,dia:__import__('estados').tocantins(g,S,rel,dia,False)),('dudh',dudh)):
+        if tok and k not in tok or not tok and k in('tstver','estudo','tover'):continue
         try:fn(g,S,rel,dia)
         except Exception:
             import traceback;rel.append(k+': '+traceback.format_exc()[-500:])
