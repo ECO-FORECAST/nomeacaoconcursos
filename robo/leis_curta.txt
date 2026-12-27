@@ -1,10 +1,10 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-STM: 2023: súmulas [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+STM: 18
 === OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XV', '96 XX', '96 XXII', '96 XXV', '96 XXIX', '99 XV', '99 XVII', '99 XX'] ; tirei 11 trechos de redação antiga
-=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 121 trechos de redação antiga
+=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
 === OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
-=== REPROVADA Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], ['artigo dentro do art. 104: Art. 104. É assegurado ao servidor ocupante de car'] ['6 II', '14 II', '95 II', '95 §4', '117 III', '134 XXVI', '157 XIV', '165 III'] ; tirei 79 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['6 II', '14 III', '95 II', '117 III', '134 XXVI', '157 XIV', '165 III'] ; tirei 106 trechos de redação antiga
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
