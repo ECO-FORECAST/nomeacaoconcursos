@@ -1,48 +1,97 @@
 emendas citadas: [55, 56, 57, 58, 59, 61, 62, 63]
-=== REPROVADA Constituição do Paraná: 258 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados', 'artigo dentro do art. 48: Art. 48. A. Ao Corpo de Bombeiros Militar, força e', 'artigo dentro do art. 50: Art. 50. A. A Polícia Penal, dirigida por Policial', 'artigo dentro do art. 60: Art. 60. A. Os militares do Quadro de Oficiais Bom', 'artigo dentro do art. 111: Art. 111. A. Quando o Tribunal de Justiça apreciar'] ['13 XVII', '34 XXIII', '46 IV', '50 §1', '60 III', '93 III', '107 §2', '133 §1', '243 §1', '243 §1']; letras 247077 -> 248061; repetidos 32
+=== REPROVADA Constituição do Paraná: 271 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '34 XXIII', '46 IV', '60 III', '93 III', '107 §2']; letras 247064 -> 248048; repetidos 1
   REP 40: Art. 40. É vedada a participação de servidores públicos no produto da arrecadação de tribu || Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive
-  REP 48: Art. 48. À Polícia Militar, força estadual, instituição permanente e regular, organizada c || Art. 48A. Ao Corpo de Bombeiros Militar, força estadual, instituição permanente e regular,
-  REP 50: Art. 50. A Polícia Científica, com estrutura própria, incumbida das perícias de criminalís || Art.50A. A Polícia Penal, dirigida por Policial Penal desde que atendidos os requisitos pr
-  REP 50.§1: § 1º A função policial científica fundamenta-se na hierarquia e disciplina. || § 1º A função policial penal fundamenta-se na hierarquia, estabelecida em níveis da carrei
-  REP 50.§2: § 2º O Conselho da Polícia Científica é órgão consultivo, normativo e deliberativo, para f || § 2º O ingresso no quadro de servidores do órgão da Polícia Penal será feito, exclusivamen
-  REP 50.§3: § 3º Os cargos da Polícia Científica serão providos mediante concurso público de provas e  || § 3º Os atuais cargos de Agente Penitenciário serão transformados em Policial Penal, nos t
-  REP 60: Art. 60. Não perderá o mandato o Deputado: || Art. 60A. Os militares do Quadro de Oficiais Bombeiro Militar e as Praças Bombeiros-Milita
-  REP 60: Art. 60A. Os militares do Quadro de Oficiais Bombeiro Militar e as Praças Bombeiros-Milita || Art. 60B. Os militares integrantes do Quadro Especial de Oficiais da Polícia Militar que a
-  REP 60: Art. 60B. Os militares integrantes do Quadro Especial de Oficiais da Polícia Militar que a || Art. 60C. Garante aos militares do corpo de bombeiros todos benefícios, auxílios e gratifi
-  REP 60.§u: Parágrafo único. Ocorrendo a vacância dos cargos referidos no caput, as vagas serão revert || Parágrafo único. Aos militares estaduais e aos seus pensionistas é assegurada a percepção 
-  REP 60: Art. 60C. Garante aos militares do corpo de bombeiros todos benefícios, auxílios e gratifi || Art. 60D. Na ausência de norma legal específica, aplica-se aos militares do corpo de bombe
-  REP 60.I: I - investido no cargo de Ministro de Estado, Governador de Território, Secretário de Esta || I - Lei nº 5.940, de 12 de maio de 1969 e suas alterações;
-  REP 60.II: II - licenciado pela Assembléia Legislativa por motivo de doença, ou para tratar, sem remu || II - Lei nº 5.944, de 23 de maio de 1969 e suas alterações;
-  REP 60.III: III - licenciado pela Assembleia Legislativa em razão de nascimento de filho ou adoção. || III - Lei nº 17.172, de 25 de maio de 2012 e suas alterações;
-  REP 111: Art. 111. São partes legítimas para propor a ação direta de inconstitucionalidade de lei o || Art. 111A. Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norm
-  REP 124: Art. 124. Compete à Procuradoria-Geral do Estado, além de outras atribuições que lhe forem || Art. 124A. No processo judicial que versar sobre ato praticado pelo Poder Legislativo ou p
-  REP 133: Art. 133. Leis de iniciativa do Poder Executivo estabelecerão: || Art. 133A. Deverá ser revertido ao Tesouro Estadual 80% (oitenta por centro) do superávit 
-  REP 133.§1: § 1º. A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as dire || § 1º Os valores a que se referem o caput deste artigo poderão ser destinados para a área a
-  REP 133.§2: § 2º. Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser inic || § 2º A reversão de superávit financeiro de que trata o caput deste artigo não se aplica a:
-  REP 133.§3: § 3º. A lei de diretrizes orçamentárias, de caráter anual, compreenderá: || § 3º Os fundos soberanos ou de natureza soberana não se submetem ao disposto neste artigo,
-  REP 133.§4: § 4º. Os Poderes Legislativo, Executivo e Judiciário publicarão, até trinta dias após o en || § 4º A execução do disposto neste artigo será regulamentada por ato do Poder Executivo, qu
-  REP 133.§5: § 5º. Os planos de programas estaduais, regionais e setoriais previstos nesta Constituição || § 5º Os recursos vinculados dos fundos estaduais e das autarquias deverão ser utilizados p
-  REP 133.§6: § 6º. A lei orçamentária anual compreenderá: || § 6º As deliberações dos conselhos vinculados aos fundos deverão ocorrer anualmente e não 
-  REP 133.§7: § 7º. Os orçamentos previstos no § 6º., I, II e III deste artigo, em que constarão, detalh || § 7º A reversão do superávit dos fundos destinados à execução de políticas públicas setori
-  REP 225: Art. 225. Ao adolescente carente, vinculado a programas sociais ou internado em estabeleci || Art. 225A. O Estado protegerá os direitos econômicos, sociais e culturais dos jovens, medi
-  REP 243: Art. 243. A consultoria jurídica e a representação judicial, no que couber, do Poder Legis || Art. 243A. O Poder Legislativo, representado pela sua Procuradoria, comporá a lide em açõe
-  REP 243: Art. 243A. O Poder Legislativo, representado pela sua Procuradoria, comporá a lide em açõe || Art. 243B. A consultoria jurídica, o assessoramento jurídico e a representação judicial, n
-  REP 243.§1: § 1º. Os procuradores da Assembléia Legislativa opinarão nos procedimentos administrativos || § 1º Os Consultores Jurídicos do Poder Judiciário poderão exercer, em caráter extraordinár
-  REP 243.§2: § 2º. A Procuradoria da Assembléia Legislativa será dirigida pelo Procurador-Geral, nomead || § 2º Consultores Jurídicos do Poder Judiciário, aplica-se, no que couber, o disposto nos §
-  REP 243: Art. 243B. A consultoria jurídica, o assessoramento jurídico e a representação judicial, n || Art. 243C. O assessoramento jurídico das atividades técnicas e administrativas e, por dete
-  REP 243.§1: § 1º Os Consultores Jurídicos do Poder Judiciário poderão exercer, em caráter extraordinár || § 1º Os servidores referidos no caput deste artigo podem exercer a representação judicial 
-  REP 243.§2: § 2º Consultores Jurídicos do Poder Judiciário, aplica-se, no que couber, o disposto nos § || § 2º Aos servidores designados nos termos do § 1º deste artigo, aplica-se o disposto no § 
   SEM ROTULO 50: A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalid
   SEM ROTULO 54: O Supremo Tribunal Federal conferiu interpretação conforme a Constituição Federal e estabeleceu que é permitida apenas uma reeleição ou recondução suc
   SEM ROTULO 85: Declarar a inconstitucionalidade do art. 85, § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº
   SEM ROTULO 207: O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF (vide ADI / 6898)
   notas 499; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## viário, de florestas e de mananciais, além de outras formas e funções definidas em lei. (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## rcerão o cargo por quatro anos, podendo ser reeleitos para um único período subseqüente. (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000) ## I - recursos destinados às vinculações constitucionais; (Incluído pela Emenda Constitucional nº 58, de 10/12/2025)
   JUIZ l do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do §3º do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
-PR: Traceback (most recent call last):
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in consts
-    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in <genexpr>
-    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
-                                      ~~~~~~^^^^^
-TypeError: 'int' object is not subscriptable
+  títulos: TÍTULO I – DA ORGANIZAÇÃO DO ESTADO E DOS MUNICÍPIOS / CAPÍTULO I – DA ORGANIZAÇÃO DO ESTADO / SEÇÃO I – DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA COMPETÊNCIA DO ESTADO / CAPÍTULO II – DA ORGANIZAÇÃO MUNICIPAL / SEÇÃO I – DAS DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA CRIAÇÃO, INCORPORAÇÃO, FUSÃO E DESMEMBRAMENTO  / SEÇÃO III – DA INTERVENÇÃO DO ESTADO NOS MUNICÍPIOS / CAPÍTULO III – DAS REGIÕES METROPOLITANAS, AGLOMERAÇÕES URBA / TÍTULO II – DA ADMINISTRAÇÃO PÚBLICA / CAPÍTULO I – DISPOSIÇÕES GERAIS / CAPÍTULO II – DOS SERVIDORES PÚBLICOS CIVIS / CAPÍTULO III – Dos Militares Estaduais / CAPÍTULO IV – DA SEGURANÇA PÚBLICA / TÍTULO III – DA ORGANIZAÇÃO DOS PODERES / CAPÍTULO I – DO PODER LEGISLATIVO / SEÇÃO I – DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO II – DAS ATRIBUIÇÕES DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO III – DOS DEPUTADOS / SEÇÃO IV – DAS REUNIÕES / SEÇÃO V – DAS COMISSÕES / SEÇÃO VI – DO PROCES
+=== REPROVADA ADCT do Paraná: 61 partes, até 61, faltam [29, 44], ['faltam artigos [29, 44]'] []; letras 25738 -> 25690; repetidos 0
+  notas 23; exemplos: ado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## scalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## stitui elemento de integração territorial, econômica e turística do litoral paranaense. (Redação dada pela Emenda Constitucional nº 62, de 08/12/2026) ## do-se, no que couber, as disposições previstas no Estatuto da Procuradoria-Geral do Estado. (Incluído pela Emenda Constitucional nº 59, de 24/03/2026) ## t. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. (Incluído pela Emenda Constitucional nº 21, de 02/08/2007)
+  títulos: 
+  riscado: SEM NOTA n) de seis milhões e um ou mais habitantes, cinqüenta e cinco Vereadores. | 
+  riscado: SEM NOTA § 6º. As Câmaras Municipais elegerão o órgão oficial do Município para publicação das leis. | 
+  riscado: SEM NOTA a) no caso de cargo efetivo conceder-se-á, a cada qüinqüênio de exercício, ao servidor que a requerer, licença especial de três meses, com t | 
+  riscado: SEM NOTA b) se o servidor não quiser gozar do benefício, ficará, para todos os efeitos legais, com o seu acervo de serviço público acrescido do dobro | 
+  riscado: SEM NOTA XXI - creche para os filhos de até seis anos de idade; | 
+  riscado: SEM NOTA XXII - promoção, observando-se rigorosamente os critérios de antiguidade e merecimento. | 
+  riscado: SEM NOTA c) aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionais a esse tempo; | 
+  riscado: SEM NOTA d) aos sessenta e cinco anos de idade, se homem, e sessenta, se mulher, com proventos proporcionais ao tempo de serviço. | 
+  riscado: Art. 39. É vedada a contratação de serviços de terceiros para a realização de atividades que possam ser regularmente exe
+  riscado: Art. 44. O disposto no artigo anterior não se aplica à cessão a órgãos do mesmo Poder, comprovada a necessidade, ou para
+  riscado: § 7º. Aplica-se aos militares estaduais a que se refere este artigo e seus pensionistas o disposto no art. 35, §§ 2º, 3º
+  riscado: § 16. A partir da implantação da remuneração dos militares estaduais na forma do § 15 deste artigo, exigir-se-á, para o 
+  riscado: SEM NOTA Parágrafo único: O Corpo de Bombeiros é integrante da Polícia Militar. | 
+  riscado: SEM NOTA § 4º. Os vencimentos dos delegados de polícia não serão inferiores àqueles atribuídos às carreiras a que se refere o art. 135 da Constituiçã | 
+  riscado: SEM NOTA IV - dispor sobre a criação, transformação ou extinção de cargos, empregos e funções de seus serviços e da administração indireta sob sua vi | 
+  riscado: SEM NOTA Parágrafo único. Importará crime de responsabilidade do Secretário a recusa ou o não-atendimento, no prazo de trinta dias, bem como a presta | 
+  riscado: III - licenciado pela Assembleia Legislativa em razão de nascimento de filho ou adoção. (Incluído pela Emenda Constituci
+  riscado: SEM NOTA § 5º. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido em caráter permanente fará jus, a título de representaçã | 
+  riscado: SEM NOTA II - os Tribunais de Alçada; | 
+  riscado: SEM NOTA X - exercer as demais funções que lhe forem atribuídas por lei. | 
+  riscado: SEM NOTA SEÇÃO III | 
+  riscado: SEM NOTA DO TRIBUNAL DE ALÇADA (Redação dada pela Emenda Constitucional 7 de 24/04/2000) | (Revogado pela Emenda Constitucional 16 de 26/10/2005)
+  riscado: Art. 102. Haverá um Tribunal de Alçada, com sede em Curitiba, com jurisdição territorial em todo o Estado do Paraná, com
+  riscado: SEM NOTA Art. 103. Compete aos Tribunais de Alçada: | 
+  riscado: SEM NOTA I - propor ao Tribunal de Justiça, para encaminhamento à Assembléia Legislativa, a criação e extinção de cargos de suas secretarias e a fixa | 
+  riscado: SEM NOTA II - processar e julgar, originariamente: | 
+  riscado: SEM NOTA a) as ações rescisórias de seus julgados e das sentenças proferidas nos processos de sua competência recursal; | 
+  riscado: SEM NOTA b) as revisões criminais e os "habeas-corpus", nos processos que forem de sua competência recursal; | 
+  riscado: SEM NOTA c) os mandados de segurança contra atos de juiz de primeiro grau praticados nos feitos de sua competência; | 
+  riscado: SEM NOTA d) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais  | 
+  riscado: SEM NOTA e) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões; | 
+  riscado: f) os mandados de segurança contra atos do próprio Tribunal ou de algum de seus órgãos; (Redação dada pela Emenda Consti
+  riscado: SEM NOTA III - julgar em grau de recurso: | 
+  riscado: SEM NOTA a) as ações relativas à locação; | 
+  riscado: SEM NOTA b) as ações possessórias; | 
+  riscado: SEM NOTA c) as ações de usucapião; | 
+  riscado: SEM NOTA d) as ações relativas a matéria fiscal de competência dos Municípios; | 
+  riscado: SEM NOTA e) as ações de acidentes do trabalho; | 
+  riscado: SEM NOTA f) as ações de procedimento sumaríssimo; | 
+  riscado: SEM NOTA g) as execuções por título extrajudicial e ações que lhe forem conexas, exceto as relativas a matéria fiscal de competência do Estado, a fal | 
+  riscado: SEM NOTA h) as ações originárias de contrato de alienação fiduciária; | 
+  riscado: SEM NOTA i) as ações provenientes de contrato de seguro de qualquer natureza; | 
+  riscado: SEM NOTA j) as ações decorrentes de contrato de corretagem; | 
+  riscado: SEM NOTA l) as ações decorrentes de dissolução e liquidação de sociedade civil ou comercial; | 
+  riscado: SEM NOTA m) as ações revocatórias, exceto em matéria falimentar; | 
+  riscado: SEM NOTA n) os crimes ou contravenções relativos a tóxicos ou entorpecentes; | 
+  riscado: SEM NOTA o) os crimes contra o patrimônio, independentemente da natureza da pena cominada; | 
+  riscado: p) os crimes contra a pessoa, excetuados os crimes dolosos contra a vida; (Redação dada pela Emenda Constitucional 7 de 
+  riscado: q) os crimes contra a propriedade imaterial; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
+  riscado: r) os crimes contra o sentimento religioso e contra o respeito aos mortos; (Incluído pela Emenda Constitucional 5 de 09/
+  riscado: s) os crimes contra os costumes; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
+  riscado: t) os crimes contra a incolumidade pública; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
+  riscado: u) os crimes contra a paz pública; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
+  riscado: v) os crimes de corrupção de menores e (Incluído pela Emenda Constitucional 5 de 09/06/1998)
+  riscado: x) as demais infrações a que não seja cominada pena de reclusão, isolada, cumulativa ou alternativamente, exceto as fali
+  riscado: SEM NOTA IV - exercer as demais funções que lhe foram atribuídas por lei. | 
+  riscado: SEM NOTA Art. 104. Nos casos de conexão ou continência entre ações cíveis de competência do Tribunal de Justiça e dos Tribunais de Alçada, prorrogar- | 
+  riscado: SEM NOTA § 1º. Para o efeito previsto neste artigo, considera-se especial a entrância mais alta de primeiro grau. | 
+  riscado: SEM NOTA II - perceber honorários decorrentes da sucumbência, os quais serão recolhidos ao Estado, como renda eventual, à conta da Procuradoria-Geral | 
+  riscado: SEM NOTA Parágrafo único. Cabe ao Estado instituir adicional de até cinco por cento do que for pago à União por pessoas físicas ou jurídicas domicili | 
+  riscado: SEM NOTA § 3º. Às empresas que já prestaram com tradição serviço de transporte coletivo de passageiros, por ato delegatório de qualquer natureza, exp | 
+  riscado: SEM NOTA VII - gestão democrática e colegiada das instituições de ensino mantidas pelo Poder Público estadual, adotando-se sistema eletivo, direto e  | 
+  riscado: SEM NOTA VI - valorização dos profissionais do ensino, garantindo-se, na forma da lei, planos de carreira para todos os cargos do magistério público, | 
+  riscado: SEM NOTA Art. 29. Fica mantida a atual competência dos Tribunais, até que sejam instalados os Tribunais de Alçada criados por esta Constituição. | 
+  riscado: SEM NOTA Art. 44. Os Tribunais de Alçada de Londrina e Cascavel serão instalados, no prazo de cento e oitenta e trezentos e sessenta dias, respectiva | 
+  riscado: SEM NOTA Art. 59. Fica instituída a Fundação Universidade Estadual do Vale do Iguaçu - UNIVALE, reunidas e integradas a Faculdade Estadual de Filosof | 
+  riscado: SEM NOTA Parágrafo único. O Poder Executivo, no prazo de até dois anos da promulgação desta Constituição, enviará à Assembléia Legislativa projeto de | 
+  riscado: Art. 61. A implementação do subsídio previsto nesta Constituição, será gradual e terá início em cento e oitenta dias, co
+  CTX ⟦Art. 39.⟧ ⟦É vedada a contratação de serviços de terceiros para a realização de atividades que possam ser regularmente exercidas por servidores públicos, bem como para cobrança de débitos tributários
+  CTX Art. 40. É vedada a participação de servidores públicos no produto da arrecadação de tributos e multas, inclusive da dívida ativa.
+  CTX Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive perda ou cessação de renda, advindos de ato de exceção ocorrido no período revolucionário, desde que também h
+  CTX Parágrafo único. A verificação do direito e do valor dos prejuizos deverão ser realizados em pleito administrativo, mediante requerimento do interessado, podendo o Poder Executivo pagar o débito atrav
+  CTX Art. 41. É assegurada, nos termos da lei, a participação paritária de servidores públicos na gerência de fundos e entidades para as quais contribuem.
+  CTX ⟦DO TRIBUNAL DE ALÇADA⟧⟦ (Redação dada pela Emenda Constitucional 7 de 24/04/2000)⟧ (Revogado pela Emenda Constitucional 16 de 26/10/2005)
+  CTX ⟦Art. 102.⟧ ⟦Haverá um Tribunal de Alçada, com sede em Curitiba, com jurisdição territorial em todo o Estado do Paraná, composto por um mínimo de vinte e cinco Juízes.⟧⟦ (Redação dada pela Emenda Cons
+  CTX ⟦Art. 103.⟧ ⟦Compete aos Tribunais de Alçada:⟧
+  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
+  CTX ⟦I -⟧ ⟦propor ao Tribunal de Justiça, para encaminhamento à Assembléia Legislativa, a criação e extinção de cargos de suas secretarias e a fixação dos respectivos vencimentos;⟧
+  CTX ⟦IV -⟧ ⟦exercer as demais funções que lhe foram atribuídas por lei.⟧
+  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
+  CTX ⟦Art. 104.⟧ ⟦Nos casos de conexão ou continência entre ações cíveis de competência do Tribunal de Justiça e dos Tribunais de Alçada, prorrogar-se-á a do primeiro, o mesmo ocorrendo quando, em matéria 
+  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
+  CTX SEÇÃO IV
+  fim: Art. 60. A norma instituída pelo caput do art. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. / ('obs', '(Incluído pela Emenda Constitucional 21 de 02/08/2007)') / Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012) / Palácio XIX de Dezembro, em 5 de outubro de 1989. / Anibal Khury / Presidente / José Afonso

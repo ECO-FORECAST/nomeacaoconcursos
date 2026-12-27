@@ -1,11 +1,209 @@
-##### MT0 falhou não é PDF: ['ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'storage.al.mt.gov.br\', p', "TimeoutError('APIRequestContext.get: Timeout 90000ms exceeded.\\nCall log:\\n  - →"] b''
-##### MG0 erro Page.goto: Timeout 60000ms exceeded.
+##### DF0 200 página https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-federal | 2682 linhas, 441490 letras
+ emendas até [69]; artigos 522; riscado 667
+   Padrão
+   Leitura
+   Compilado
+   GOVERNO DO DISTRITO FEDERAL
+   CASA CIVIL
+   LEI ORGÂNICA DO DISTRITO FEDERAL
+   Ver ficha da Norma
+   ...
+   ~XV – é vedada a acumulação remunerada de cargos públicos, exceto quando houver compatibilidade de horários e observado, em qualquer caso, o disposto no inciso X: (Inciso 
+   ~c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas; (Item alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 78, DE 2014.)
+   ~XVI – a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e socied
+   ~XVIII – somente por lei específica pode ser: (Inciso alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 80, DE 2014.)
+   ~a) criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo a lei complementar, neste último caso, definir as
+   ~b) transformada, fundida, cindida, incorporada, privatizada ou extinta entidade de que trata a alínea a. (Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 80, DE 20
+   ~XXIII - aos integrantes da carreira Fiscalização e Inspeção é garantida a independência funcional no exercício de suas atribuições exigido nível superior de escolaridade 
+   = 9: PREÂMBULO
+   = 13: Art. 1º O Distrito Federal, no pleno exercício de sua autonomia política, administrativa e financeira, observa
+   = 2529: ATO DAS DISPOSIÇÕES TRANSITÓRIAS
+   = 2530: Art. 1º Fica criado o Conselho de Ciência e Tecnologia do Distrito Federal a ser integrado por representantes 
+   fim Parágrafo único. Os índices urbanísticos e usos que fazem parte dos Planos Diretores Locais vigentes só poderão ser alte
+   fim Art. 60. As dotações consignadas na lei orçamentária anual para o exercício de 2019 para a Fundação de Apoio à Pesquisa 
+   fim Brasília, 8 de junho da 1993
+   fim ENVIAR FEEDBACK
+##### RO0 200 pdf 83 páginas | 5736 linhas, 458611 letras
+ emendas até [177, 178, 179]; artigos 372; riscado 0
+   @@1
+    
+   Assembleia Legislativa 
+   Estado de Rondônia 
+   Secretaria Legislativa 
+   Departamento Legislativo 
+   Divisão de Publicações e Anais 
+   ...
+   ~Redação anterior: § 2º As dotações decorrentes de emendas parlamentares e de iniciativa de bancada de parlamentares serão 
+   ~Redação anterior: § 2º As dotações decorrentes de emendas de parlamentares serão identificadas na Lei Orçamentária Anual. 
+   ~dotação constante da lei orçamentária anual, decorrente de emendas de parlamentares. (Acrescido pela EC nº 21, de 03/07/2001 – 
+   ~dotação constante da Lei Orçamentária Anual, decorrente de emendas de parlamentares e de iniciativa de 
+   ~dotação constante da Lei Orçamentária Anual, decorrente de emendas de parlamentares. (NR dada pela EC nº 95, de 25/03/2015 – 
+   ~§ 3º  A não execução da programação orçamentária decorrente de emendas de parlamentares, implica crime de responsabilidade, 
+   ~autor da emenda parlamentar, sendo mantida a sua obrigatoriedade de execução. (Acrescido pela EC nº 95, de 25/03/2015 
+   = 40: PREÂMBULO 
+   = 81: Art. 1° O Estado de Rondônia, parte integrante e autônoma da República Federativa do Brasil, reger-se-á por es
+   = 4967: Art. 1° O Governador do Estado, o Presidente do Tribunal de Justiça e os membros da Assembleia Legislativa 
+   = 4981: Disposições Constitucionais Transitórias da Constituição Federal.  (Adin 97-7. - Inconstitucional – Acórdão: D
+   = 5453: Art. 1º O inciso VI do art. 80, a alínea “e” do inciso I do art. 105-A e o art. 250, todos da Constituição do 
+   fim  
+   fim                            Deputado ALEX SILVA                                  Deputado JHONY PAIXÃO 
+   fim                            3º Secretário - ALE/RO                                     4º Secretário - ALE/RO 
+   fim  
+##### SE0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://www.almg.gov.br/legislacao-mineira/texto/CON/1 | 0 linhas, 0 letras
-##### SC0 504 recusado | 0 linhas, 0 letras
-##### RS0 erro Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://aleselegis.al.se.leg.br/Arquivo/Documents/legi | 0 linhas, 0 letras
+##### PE0 200 página https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complemento=0&ano=1989&tipo=&url= | 2306 linhas, 418181 letras
+ emendas até [69, 70, 71]; artigos 457; riscado 1205
+   Texto Anotado
+   Dados Referenciais
+   CONSTITUIÇÃO DO ESTADO DE PERNAMBUCO
+   PREÂMBULO
+   Nós, representantes do povo pernambucano, reunidos sob a proteção de Deus, em Assembléia Estadual Constituinte, tendo presentes as lições de civismo e
+   TÍTULO I
+   DOS PRINCÍPIOS FUNDAMENTAIS
+   ...
+   ~§ 2º Em todos os casos, a perda do mandato será decidida e declarada por voto secreto e maioria de dois terços, mediante provocação da Mesa Diretora ou de partido polític
+   ~§ 3º (REVOGADO) (Revogado da pelo art. 2º da Emenda Constitucional nº 62, de 21 de agosto de 2023.)
+   ~II - Licenciado pela Assembleia Legislativa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultra
+   ~⟦Art. 12. A remuneração do Deputado será constituída de subsídio, dividida em parte fixa e variável, e ajuda de custo, observadas as disposições da Constituição da Repúbl
+   ~Art. 12. Os Deputados perceberão subsídios fixados por Lei, de iniciativa da Assembléia Legislativa, na razão de, no máximo, setenta e cinco por cento daqueles estabeleci
+   ~§ 1º (SUPRIMIDO) (Suprimido pelo art. 1º da Emenda Constitucional nº 1, de 28 de fevereiro de 1992.)
+   ~§ 2º (SUPRIMIDO) (Suprimido pelo art. 1º da Emenda Constitucional nº 1, de 28 de fevereiro de 1992.)
+   = 3: PREÂMBULO
+   = 7: Art. 1º Pernambuco, parte integrante da República Federativa do Brasil, é um Estado Constitucional e Democráti
+   = 2042: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
+   = 2043: ⟦Art. 1º⟧ ⟦O Governador do Estado, o Presidente do Tribunal de Justiça e os membros da Assembléia Legislativa 
+   = 2044: Art. 1º (REVOGADO) (Revogado pelo art. 6º da Emenda Constitucional n˚ 16, de 4 de junho de 1999.)
+   fim Municípios Pernambucanos
+   fim (81) 3183.2211
+   fim E-mail: alepelegis@alepe.pe.gov.br
+   fim Informe algum erro nesta página
+##### RN0 200 pdf 132 páginas | 4323 linhas, 260898 letras
+ emendas até [22, 23, 41]; artigos 207; riscado 0
+   @@1
+    
+    
+    
+   Constituição do Estado  
+   do Rio Grande do Norte 
+    
+   ...
+   ~Emenda Constitucional nº 07, de 2012)  
+   ~mesma data e sem distinção de índices; (Redação dada pela Emenda Constitucional nº 
+   ~subsídios dos Deputados Estaduais; (Redação dada pela Emenda Constitucional nº 11, de 
+   ~dada pela Emenda Constitucional nº 13, de 2014)  
+   ~dada pela Emenda Constitucional nº 13, de 2014)  
+   ~Federal; (Redação dada pela Emenda Constitucional nº 13, de 2014)  
+   ~(Redação dada pela Emenda Constitucional nº 13, de 2014)  
+   = 113: PREÂMBULO 
+   = 123: Art. 1º O Estado do Rio Grande do Norte, Unidade Federada integrante e 
+   = 4006: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS 
+   = 4008: Art. 1º Até a entrada em vigor da lei complementar que fixe normas gerais sobre 
+   fim  
+   fim  
+   fim *Esse texto não substitui a versão publicada no Diário Oficial. 
+   fim  
+##### MS0 200 página https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument | 1685 linhas, 312742 letras
+ emendas até [100, 101, 103]; artigos 353; riscado 203
+   (*) Os textos contidos nesta base de dados têm caráter meramente informativo. Somente os publicados no Diário Oficial estão aptos à produção de efeito
+   ESTADO DE MATO GROSSO DO SUL
+   CONSTITUIÇÃO ESTADUAL Nº , DE 5 DE OUTUBRO DE 1989.
+   Constituição do Estado de Mato Grosso do Sul de 1989.
+   Texto Constitucional promulgado em 5 de outubro de 1989, consolidado com as alterações adotadas pelas Emendas Constitucionais.
+   PREÂMBULO
+   Nós, representantes do povo sul-mato-grossense, reunidos em Assembleia Estadual Constituinte para garantir a dignidade do ser humano e o pleno exercíc
+   ...
+   ~§ 5º Os recursos que, em decorrência de veto, emenda ou rejeição total ou parcial do projeto de lei orçamentária anual, ficarem sem despesas correspondentes, poderão ser 
+   ~§ 6º É obrigatória a execução da programação incluída na lei orçamentária anual, resultante das emendas parlamentares, nos limites da receita corrente líquida realizada n
+   ~II - quando for constatado que o montante previsto poderá resultar no não cumprimento das metas fiscais estabelecidas na lei de diretrizes orçamentárias, situação em que 
+   ~§ 8º As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite máximo de 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prev
+   ~§ 3º Os incentivos concedidos em razão de convênio com outros Estados, celebrados nos termos do art. 23, § 6º, da Constituição de 1967, com a redação dada pela Emenda n. 
+   = 5: PREÂMBULO
+   = 9: Art. 1º O Estado de Mato Grosso do Sul tem como fundamentos:
+   = 1509: Ato das Disposições Constitucionais Gerais e Transitórias
+   = 1510: Art. 1º No ato da promulgação, o Governador do Estado, o Presidente do Tribunal de Justiça e os Deputados à As
+   fim Deputado Daladier Agi
+   fim Deputado José de Oliveira
+   fim Deputado Onevan de Matos
+   fim Deputado Júlio Maia - In memorian
+##### PB0 200 pdf 208 páginas | 7950 linhas, 482651 letras
+ emendas até [62, 103, 104]; artigos 623; riscado 0
+   @@1
+   DO ESTADO DA PARAÍBA
+   1989
+   
+   @@2
+   ESTADO DA PARAÍBA 
+   ASSEMBLEIA LEGISLATIVA 
+   ...
+   ~Emenda Constitucional n° 28, de 18 de dezembro de 2012 
+   ~Emenda Constitucional n° 29, de 19 de dezembro de 2012 
+   ~Emenda Constitucional n° 30, de 19 de dezembro de 2012 
+   ~Emenda Constitucional n° 31, de 19 de dezembro de 2012 
+   ~Emenda Constitucional n° 32, de 25 de setembro de 2013 
+   ~Emenda Constitucional n° 33, de 25 de setembro de 2013 
+   ~Emenda Constitucional n° 34, de 11 de junho de 2014 
+   = 183: Preâmbulo
+   = 281: Ato das Disposições Constitucionais Transitórias (Arts. 1° a 84)
+   = 358: PREÂMBULO
+   = 370: Art. 1° O Estado da Paraíba, com autonomia político-administrativa, é parte 
+   = 4901: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
+   fim Art. 2° Esta Emenda Constitucional entra em vigor na data de sua publicação.
+   fim Paço da Assembleia Legislativa do Estado da Paraíba, “Casa de Epitácio 
+   fim Pessoa”, João Pessoa, 31 de outubro de 2023.
+   fim 
+##### CE0 200 página https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara | 3 linhas, 103 letras
+ emendas até []; artigos 0; riscado 0
+   Constituição do Estado do Ceará
+   Constituição do Estado do Ceará
+   Última atualização: 11/06/2026 às 09:09
+   ...
+   fim Constituição do Estado do Ceará
+   fim Constituição do Estado do Ceará
+   fim Última atualização: 11/06/2026 às 09:09
+##### ES0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticke | 0 linhas, 0 letras
-##### RS1 erro Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www3.al.es.gov.br/arquivo/documents/legislacao | 0 linhas, 0 letras
+##### MA0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://ww3.al.rs.gov.br/dal/Legisla%C3%A7%C3%A3oEstad | 0 linhas, 0 letras
+  - navigating to "https://legislacao.al.ma.leg.br/ged/constituicao-estad | 0 linhas, 0 letras
+##### AM0 200 página https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746 | 3015 linhas, 595482 letras
+ emendas até [132, 139, 142]; artigos 455; riscado 1281
+   Pular para o Conteúdo ou para o Menu
+   CONSTITUIÇÃO DO ESTADO DO AMAZONAS
+   EMENDAS CONSTITUCIONAIS
+   LEIS COMPLEMENTARES
+   LEIS DELEGADAS
+   LEIS ORDINÁRIAS
+   LEIS PROMULGADAS
+   ...
+   ~§ 2º O número de Deputados corresponderá ao triplo da representação do Estado na Câmara Federal e, atingido o número de trinta e seis, será acrescido de tantos quanto for
+   ~⟦§ 3º.⟧⟦ A Assembleia Legislativa é administrada por uma Mesa Diretora, composta por oito cargos, com denominação e atribuições estabelecidas no Regimento Interno do Parl
+   ~⟦§ 3º.⟧⟦ A Assembleia Legislativa é administrada por uma Mesa Diretora, composta por dez cargos, com denominação e atribuições estabelecidas no Regimento Interno do Parla
+   ~§ 3º A Assembleia Legislativa é administrada por uma Mesa Diretora, composta por dez cargos, com denominação e atribuições estabelecidas no Regimento Interno do Parlament
+   ~Art. 22. Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. (Redação dada pelo art. 6º da Emenda Constitucional nº 76, de
+   ~§ 1º Desde a expedição do diploma até a inauguração da legislatura seguinte, os Deputados não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os
+   ~§ 2º Recebida a denúncia contra o Deputado, por crime ocorrido após a diplomação, o Tribunal de Justiça dará ciência à Assembleia Legislativa, que, por iniciativa de part
+   = 18: PREÂMBULO
+   = 22: Art. 1º O Estado do Amazonas, constituído de Municípios, integra com autonomia político-administrativa a Repúb
+   = 2882: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
+   = 2883: Art. 1º Os mandatos dos atuais Governador e Vice-Governador terminarão em 15 de março de 1991.
+   fim § 3º O disposto neste artigo não se aplica a agentes que não hajam ingressado na atividade, em seu primeiro provimento, 
+   fim Art. 62. Ficam vedados novos atos de provimento em serventias mistas. Caso ocorram vacâncias no curso do prazo de seis m
+   fim Art. 63. Não constitui crime de responsabilidade o remanejamento dos recursos do Fundo de Apoio às Micro e Pequenas Empr
+   fim Art. 64. Excepcionalmente, em virtude da calamidade pública, devidamente reconhecida pela Assembleia Legislativa do Esta
+##### SC0 200 página https://leis.alesc.sc.gov.br/ato-normativo/52785 | 10 linhas, 169 letras
+ emendas até []; artigos 0; riscado 0
+   Carregando documento…
+   Ementa
+   Constituição do Estado de Santa Catarina
+   Data
+   19/10/1989
+   Natureza
+   Constituinte/1989
+   ...
+   fim Constituinte/1989
+   fim Publicação
+   fim Nenhuma publicação disponível
+   fim Relacionamentos
+##### SC1 504 recusado | 0 linhas, 0 letras

@@ -14,11 +14,9 @@ emendas citadas: [49, 50, 51, 52, 53, 54, 55, 103]
   JUIZ ria absoluta dos membros da Assembleia Legislativa. (Expressão "Ressalvados os projetos de iniciativa exclusiva", anteriormente constante deste artigo, declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 1546)
   JUIZ § 1º (§ 1º declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 7137)
   JUIZ em que, nesse prazo, houver interposição de ação direta de inconstitucionalidade contra a lei publicada", anteriormente constantes deste dispositivo, declaradas inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 4052)
-SP: Traceback (most recent call last):
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in consts
-    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 148, in <genexpr>
-    R.append('  títulos: '+' / '.join(z['h'][:60] for z in it or [] if 'h' in z)[:1500])
-                                      ~~~~~~^^^^^
-TypeError: 'int' object is not subscriptable
+  títulos: TÍTULO I – Dos Fundamentos do Estado / TÍTULO II – Da Organização dos Poderes / CAPÍTULO I – Disposições Preliminares / CAPÍTULO II – Do Poder Legislativo / SEÇÃO I – Da Organização do Poder Legislativo / SEÇÃO II – Dos Deputados / SEÇÃO III – Das Atribuições do Poder Legislativo / SEÇÃO IV – Do Processo Legislativo / SEÇÃO V – Da Procuradoria da Assembleia Legislativa / SEÇÃO VI – Do Tribunal de Contas / SEÇÃO VII – Da Fiscalização Contábil, Financeira e Orçamentá / CAPÍTULO III – Do Poder Executivo / SEÇÃO I – Do Governador e Vice-Governador do Estado / SEÇÃO II – Das Atribuições do Governador / SEÇÃO III – Da Responsabilidade do Governador / SEÇÃO IV – Dos Secretários de Estado / CAPÍTULO IV – Do Poder Judiciário / SEÇÃO I – Disposições Gerais / SEÇÃO II – Da Competência do Tribunal de Justiça / SEÇÃO III – Do Tribunal de Justiça / SEÇÃO IV – Revogada / SEÇÃO V – Da Justiça Militar do
+=== OK ADCT de São Paulo: 65 partes, até 62, faltam [], [] []; letras 30402 -> 30354; repetidos 0
+  notas 21; exemplos: e deveres, garantias e prerrogativas, proibições e impedimentos dos Procuradores do Estado. (Incluído pela Emenda Constitucional nº 19, de 14/04/2004) ##  imóvel residencial do credor, desde que comprovadamente único à época da imissão na posse. (Incluído pela Emenda Constitucional nº 21, de 14/02/2006) ## § 1º Compõem o Fundo de Combate e Erradicação da Pobreza: (Incluído pela Emenda Constitucional nº 21, de 14/02/2006) ## outras doações, de qualquer natureza, a serem definidas da regulamentação do próprio fundo. (Incluído pela Emenda Constitucional nº 21, de 14/02/2006)
+  JUIZ Art. 17. (Artigo 17 declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 4223)
+  JUIZ Art. 41. (Artigo 41 declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal nos autos da ADI nº 403)
+  títulos: 

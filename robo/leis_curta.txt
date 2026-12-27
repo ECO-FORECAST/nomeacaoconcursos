@@ -1,19 +1,28 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-##### MT0 falhou não é PDF: ['ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'storage.al.mt.gov.br\', p', "TimeoutError('APIRequestContext.get: Timeout 90000ms exceeded.\\nCall log:\\n  - →"] b''
-##### MG0 erro Page.goto: Timeout 60000ms exceeded.
+##### DF0 200 página https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-federal | 2682 linhas, 441490 letras
+##### RO0 200 pdf 83 páginas | 5736 linhas, 458611 letras
+##### SE0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://www.almg.gov.br/legislacao-mineira/texto/CON/1 | 0 linhas, 0 letras
-##### SC0 504 recusado | 0 linhas, 0 letras
-##### RS0 erro Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://aleselegis.al.se.leg.br/Arquivo/Documents/legi | 0 linhas, 0 letras
+##### PE0 200 página https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complemento=0&ano=1989&tipo=&url= | 2306 linhas, 418181 letras
+##### RN0 200 pdf 132 páginas | 4323 linhas, 260898 letras
+##### MS0 200 página https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument | 1685 linhas, 312742 letras
+##### PB0 200 pdf 208 páginas | 7950 linhas, 482651 letras
+##### CE0 200 página https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara | 3 linhas, 103 letras
+##### ES0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticke | 0 linhas, 0 letras
-##### RS1 erro Page.goto: Timeout 60000ms exceeded.
+  - navigating to "https://www3.al.es.gov.br/arquivo/documents/legislacao | 0 linhas, 0 letras
+##### MA0 erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://ww3.al.rs.gov.br/dal/Legisla%C3%A7%C3%A3oEstad | 0 linhas, 0 letras
+  - navigating to "https://legislacao.al.ma.leg.br/ged/constituicao-estad | 0 linhas, 0 letras
+##### AM0 200 página https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746 | 3015 linhas, 595482 letras
+##### SC0 200 página https://leis.alesc.sc.gov.br/ato-normativo/52785 | 10 linhas, 169 letras
+##### SC1 504 recusado | 0 linhas, 0 letras
 === OK Constituição de São Paulo: 308 partes, até 297, faltam [], [] []; letras 235249 -> 236221; repetidos 0
-=== REPROVADA Constituição do Paraná: 258 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados', 'artigo dentro do art. 48: Art. 48. A. Ao Corpo de Bombeiros Militar, força e', 'artigo dentro do art. 50: Art. 50. A. A Polícia Penal, dirigida por Policial', 'artigo dentro do art. 60: Art. 60. A. Os militares do Quadro de Oficiais Bom', 'artigo dentro do art. 111: Art. 111. A. Quando o Tribunal de Justiça apreciar'] ['13 XVII', '34 XXIII', '46 IV', '50 §1', '60 III', '93 III', '107 §2', '133 §1', '243 §1', '243 §1']; letras 247077 -> 248061; repetidos 32
-fontes: 26
+=== OK ADCT de São Paulo: 65 partes, até 62, faltam [], [] []; letras 30402 -> 30354; repetidos 0
+=== REPROVADA Constituição do Paraná: 271 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '34 XXIII', '46 IV', '60 III', '93 III', '107 §2']; letras 247064 -> 248048; repetidos 1
+=== REPROVADA ADCT do Paraná: 61 partes, até 61, faltam [29, 44], ['faltam artigos [29, 44]'] []; letras 25738 -> 25690; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
