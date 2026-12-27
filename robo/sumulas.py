@@ -147,6 +147,7 @@ def minusculas(t,U,D,duv):
             if c!=l and l in BAIXA and not ((l in('penal','civil','comercial','eleitoral','tributário','militar') and re.search(r'Código (de Processo )?$',r) or l=='processo' and r.endswith('Código de '))):c=l
             if l=='processo' and r.endswith('Código de '):c='Processo'
             if l in('penal','civil','comercial','eleitoral','tributário','militar') and re.search(r'Código (de Processo )?$',r):c=l[0].upper()+l[1:]
+            if l in('tribunal','tribunais') and (re.search(r'(Supremo|Superior|Superiores) $',r) or re.match(r'\s+(DE (JUSTIÇA|CONTAS|ALÇADA)|REGIONA|SUPERIOR|FEDERAL|PLENO)',t[pos:])):c=l.capitalize()
             if l in SIG or re.fullmatch(r'[IVX]{2,}',w):c=w
             if l in('lei','decreto','decreto-lei') and i+1<len(P) and P[i+1][0].isdigit():c=l[0].upper()+l[1:]
             if ini:c=c[0].upper()+c[1:]
@@ -161,6 +162,7 @@ def sstf(g,S,rel,dia):
         m=re.fullmatch(r'S[uú]mula (\d{1,3})(?: ?\(.*\))?',l)
         if m and int(m[1])==len(X)+1:c=X.setdefault(int(m[1]),[]);continue
         if re.match(r'Observa',l) and X:c=OB.setdefault(len(X),[]);continue
+        if c is not None and OB.get(len(X)) is c and re.match(r'S[uú]mula \d',l):c.append(l);continue
         if re.match(r'(Fonte de Publica|Refer[eê]ncia Legis|Legisla|Precedente|Data de|Indexa|Veja|Acórd|S[uú]mula \d)',l):c=None
         if c is not None and l and l!='Supremo Tribunal Federal' and not re.fullmatch(r'\d{1,3}/\d{3}',l):c.append(l)
     f=[n for n in range(1,737) if len(' '.join(X.get(n,[])))<25];U,D=caixa();duv=set();it=[]
@@ -171,6 +173,10 @@ def sstf(g,S,rel,dia):
     rel.append(f'{"OK" if len(X)==736 and not f else "REPROVADA"}  Súmulas do STF: {len(X)}, curtas ou vazias {f[:15]}');rel.append('    palavras sem apoio nas leis: '+' '.join(sorted(duv))[:6000])
     for n in(1,4,14,18,145,231,266,279,346,359,394,473,523,619,621,690,711,718,736):
         a=next((a for a in it if a['n']==str(n)),None);rel.append(f'    {n}: '+' | '.join(a['t'])[:400] if a else f'    {n} -')
+    for a in it:
+        o=' '.join(OB.get(int(a['n']),[])).strip(' -')
+        if o and len(o)<1800 and o[-1] in '.")”':a['nota']='Observação do STF: '+re.sub(r'\s+- (?=[A-ZÀ-Ú])',' ',o)
+        elif o:rel.append(f"    observação cortada {a['n']}: {o[-90:]}")
     if len(X)==736 and not f:grava(S,rel,'sstf','Súmula STF','Súmulas do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30',it,'Súmulas','Supremo Tribunal Federal, 1 a 736',dia,'sum',av='O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.')
 def amostra(g,rel):
     for k,u in TESTE.items():
@@ -179,10 +185,67 @@ def amostra(g,rel):
             else:s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(2);t=g.evaluate('()=>document.body.innerText');rel.append(f'TESTE {k}: resposta {s}')
             open(f'robo/bruto/{k}.txt','w').write(t);N=sorted({int(x) for x in re.findall(r'(?i)s[uú]mula (?:vinculante )?(?:n[ºo.° ]*)?(\d{1,3})\b',t)});rel.append(f'TESTE {k}: {len(t)} letras, súmulas citadas {len(N)} {N[:3]}..{N[-3:]}');m=re.search(r'(?i)s[uú]mula (?:vinculante )?(?:n[ºo.° ]*)?(?:11|13)\b',t);rel.append('   '+repr(t[(m.start() if m else 0):(m.start() if m else 0)+700]))
         except Exception as e:rel.append(f'TESTE {k}: {e!r}'[:200])
+SVL='https://h-internet.mprj.mp.br/documents/20184/1330165/Sumulas_Vinculantes_STF_-_2_Edicao.pdf'   # livro do STF, 2ª edição, até a 56
+SVC={'direitohd':'https://www.direitohd.com/sumulasvinculantesstf','damasio':'https://juris.damasio.com.br/sumulas/stf-vinculante'}
+# conferidas na página do STF, uma a uma
+SVF={63:'O tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) não configura crime hediondo, afastando-se a aplicação dos parâmetros mais rigorosos de progressão de regime e de livramento condicional.'}
+def partes(L,rx,fim):
+    X={};c=None
+    for l in L:
+        m=re.match(rx,l)
+        if m:c=X.setdefault(int(m[1]),[]) if int(m[1]) not in X else None;l=m[2] if m.lastindex>1 and m[2] else ''
+        elif re.match(fim,l):c=None
+        if c is not None and l.strip():c.append(l.strip())
+    return {n:re.sub(r'\s+',' ',' '.join(x)).strip() for n,x in X.items()}
+def sv(g,S,rel,dia):
+    F={}
+    try:
+        P=paginas(g,SVL);k=next(i for i in range(len(P)-1,0,-1) if re.search(r'(?i)enunciados das s[uú]mulas',P[i]));k=next((i for i in range(250,len(P)) if re.search(r'S[uú]mula Vinculante 1\b',P[i]) and re.search(r'S[uú]mula Vinculante 2\b',P[i])),k)
+        open('robo/bruto/sv_livro.txt','w').write('\n=====\n'.join(P[k-1:]))
+        L=[re.sub(r'\s+',' ',l).strip() for x in P[k:] for l in x.split('\n')]
+        F['livro']=partes([l for l in L if not re.fullmatch(r'\d{1,3}|(?i:sum[aá]rio|enunciados.*)',l)],r'S[uú]mula Vinculante (\d+)()\s*$',r'(?i)(\[|Data de|Observa|Publica|DJE|ISBN)')
+    except Exception as e:rel.append(f'SV livro: {e!r}'[:300])
+    for k,u in SVC.items():
+        try:
+            s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3)
+            for _ in range(12):g.evaluate('()=>window.scrollTo(0,document.body.scrollHeight)');time.sleep(.4)
+            T=g.evaluate('()=>document.body.innerText');open(f'robo/bruto/sv_{k}.txt','w').write(T);F[k]=partes([re.sub(r'\s+',' ',l).strip() for l in T.split('\n')],r'(?:S[uú]mula(?: Vinculante)?) (\d+)(?: do STF)?(?: \([Cc]ancelada\))?(?: ?[-–:] ?(.*)|\s*)$',r'(?i)(notas?:|vide|\d+$|\d\d/\d\d/|aprova|publica|stf-vinc|data|precedente|ver |leia|copiar)')
+            rel.append(f'SV {k}: resposta {s}, {len(F[k])} súmulas')
+        except Exception as e:rel.append(f'SV {k}: {e!r}'[:300])
+    it=[];ruim=[]
+    for n in range(1,64):
+        V={k:X[n] for k,X in F.items() if len(X.get(n,''))>30}
+        if n in SVF:V['stf']=SVF[n]
+        of=V.get('stf') or V.get('livro');ig=[k for k,x in V.items() if of and nm(x)==nm(of)]
+        if of and len(ig)>1:it.append(dict(n=str(n),r='cancelada' if n==9 else '',t=[of]))
+        else:ruim.append(n);rel.append(f'  SV {n}: '+' || '.join(f'{k}: {x[:420]}' for k,x in V.items()))
+    rel.append(f'{"OK" if len(it)==63 else "REPROVADA"}  Súmulas Vinculantes: {len(it)} iguais em duas fontes, a conferir {ruim}')
+    for a in it:rel.append(f"    SV {a['n']}: {a['t'][0][:700]}")
+    if len(it)==63:grava(S,rel,'sv','Súmula Vinculante','Súmulas Vinculantes do STF','https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26',it,'Súmulas','Supremo Tribunal Federal, 1 a 63',dia,'sum')
+def dudh(g,S,rel,dia):
+    u='https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos';s=g.goto(u,wait_until='domcontentloaded').status;time.sleep(3);T=g.evaluate('()=>document.body.innerText');open('robo/bruto/dudh.txt','w').write(T)
+    L=[re.sub(r'\s+',' ',l).strip() for l in T.split('\n')];L=[l for l in L if l];i=next((i for i,l in enumerate(L) if re.fullmatch(r'(?i)pre[aâ]mbulo',l)),None);X={};c=[] if i is not None else None;pre=c
+    for l in L[(i+1 if i is not None else 0):]:
+        m=re.fullmatch(r'(?i)artigo (\d+)[.ºo°]*',l)
+        if m:
+            if int(m[1])!=len(X)+1:break
+            c=X.setdefault(int(m[1]),[]);continue
+        if len(X)==30 and c:break
+        if c is not None:c.append(l)
+    it=[dict(n='preambulo',r='Preâmbulo',t=pre)] if pre else [];it+=[dict(n=str(n),r='',t=[(f'Artigo {n}. ' if j==0 else '')+l for j,l in enumerate(x)]) for n,x in X.items()]
+    ok=len(X)==30 and all(sum(map(len,x))>40 for x in X.values()) and bool(pre) and sum(map(len,pre))>1500
+    rel.append(f'{"OK" if ok else "REPROVADA"}  Declaração Universal: resposta {s}, {len(X)} artigos, preâmbulo {sum(map(len,pre or []))} letras')
+    for a in it:rel.append(f"    {a['n']}: "+' | '.join(a['t'])[:900])
+    if ok:grava(S,rel,'dudh','DUDH','Declaração Universal dos Direitos Humanos',u,it,'Tratados de direitos humanos e cooperação penal','ONU, 1948',dia,'norma')
 def main(g,S,rel,tok):
     dia=time.strftime('%Y-%m-%d',time.gmtime(time.time()-10800));os.makedirs('robo/bruto',exist_ok=True)
     if 'amostra' in tok:amostra(g,rel)
     if not tok or 'oab' in tok:oab(g,S,rel,dia)
+    for k,fn in(('sv',sv),('dudh',dudh)):
+        if tok and k not in tok:continue
+        try:fn(g,S,rel,dia)
+        except Exception:
+            import traceback;rel.append(k+': '+traceback.format_exc()[-500:])
     if not tok or 'sstf' in tok:
         try:sstf(g,S,rel,dia)
         except Exception:
