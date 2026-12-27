@@ -17,14 +17,14 @@ def urls(t,n,y):
     if t=='M':return[f'mpv/{n}.htm',f'mpv/antigas_2001/{n}.htm']
     if t=='I':return[f'decreto-lei/del{n:04d}.htm',f'decreto-lei/del{n}.htm',f'decreto-lei/1937-1946/del{n:04d}.htm',f'decreto-lei/1965-1988/del{n:04d}.htm']
     if t=='L':
-        if e:return[f'{e}/lei/l{n}.htm',f'{e}/lei/L{n}.htm']
-        a=[f'leis/l{n:04d}.htm',f'leis/{y}/l{n}.htm',f'leis/{y}/l{d}.htm',f'leis/leis_{y}/l{n}.htm']
+        if e:return[f'{e}/lei/l{n}.htm',f'{e}/lei/l{d}.htm',f'{e}/lei/L{n}.htm']
+        a=[f'leis/l{n:04d}.htm',f'leis/l{n}cons.htm',f'leis/l{n}consol.htm',f'leis/l{n}compilado.htm',f'leis/l{n}compilada.htm',f'leis/{y}/l{n}.htm',f'leis/{y}/l{d}.htm',f'leis/leis_{y}/l{n}.htm']
         for i,f in((1930,1949),(1950,1969),(1970,1979),(1980,1988)):
             if i<=y<=f:a.append(f'leis/{i}-{f}/l{n:04d}.htm')
         if 1989<=y<=1994:a.append(f'leis/1989_1994/l{n}.htm')
         return a
     if e:return[f'{e}/decreto/d{n}.htm',f'{e}/decreto/D{n}.htm']
-    a=[f'decreto/d{n:04d}.htm',f'decreto/{y}/d{n}.htm',f'decreto/{y}/d{d}.htm',f'decreto/antigos/d{n:04d}.htm']
+    a=[f'decreto/d{n:04d}.htm',f'decreto/d{n}cons.htm',f'decreto/d{n}compilado.htm',f'decreto/{y}/d{n}.htm',f'decreto/{y}/d{d}.htm',f'decreto/antigos/d{n:04d}.htm']
     for i,f in((1930,1949),(1950,1969),(1970,1979),(1980,1989),(1990,1994)):
         if i<=y<=f:a.append(f'decreto/{i}-{f}/d{n:04d}.htm')
     return a
@@ -40,16 +40,16 @@ def confere(L,it):
     b=sorted({int(n.split('-')[0]) for n in ns});f=[n for n in range(1,b[-1]+1) if n not in b]
     if f:pr.append(f'faltam artigos {f[:12]}')
     if [key(n) for n in ns]!=sorted(key(n) for n in ns):pr.append('fora de ordem')
-    p=next(i for i,l in enumerate(L) if AR.match(l))
+    p=next(i for i,l in enumerate(L) if AR.match(l));tem=set(ns)
     o1=nm(''.join((a.get('r','')+''.join(a['t'])) if 'n' in a else a['t'] for a in it));o2=nm(''.join(so(a.get('r','')+' '+' '.join(a['t'])) if 'n' in a else so(a['t']) for a in it))
     fx=re.compile(r'^\W*Arts?\.?\s*[\d.]+[ºo.]*\s*(?:a|à|e)\s*(?:Art\.? ?)?[\d.]+[\s.]*\(?Revogad')
-    m=[l for l in L[p:] if not fx.match(l) and nm(so(l)) and nm(so(l)) not in o2 and nm(limpa(l)) not in o1]
+    m=[l for l in L[p:] if not fx.match(l) and not re.match(r'^\W*Art\.? ?\d+[º°o]?\W*\(VETADO\)\W*$',l) and nm(so(l)) and nm(so(l)) not in o2 and nm(limpa(l)) not in o1]
     if m:pr.append(f'{len(m)} linhas de fora: '+' / '.join(x[:60] for x in m[:4]))
     for a in it:
         if 'n' not in a:continue
         x=AR.match(a['t'][0])
         if not x or str(int(x[1].replace('.','')))+x[2].replace('–','-')!=a['n']:pr.append(f"número do art. {a['n']}")
-        r=[t[:50] for t in a['t'][1:] if AR.match(t)]
+        r=[t[:50] for t in a['t'][1:] if (y:=AR.match(t)) and not t.startswith('(') and int(y[1].replace('.',''))<=b[-1]]
         if r:pr.append(f"artigo dentro do art. {a['n']}: {r[0]}")
         if not re.search(r'\w{2}',re.sub(AR,'',a['t'][0])) and len(a['t'])<2:pr.append(f"art. {a['n']} vazio")
     return pr
@@ -76,26 +76,83 @@ def ordem(it):
                 if n not in(k,k+1,1):q.append(f"{a['n']} {m[1]}")
                 k=n
     return q
-def processa(txt,rub=False):
-    L=prep(txt);p=next((i for i,l in enumerate(L) if (m:=AR.match(l)) and int(m[1].replace('.',''))==1),None)
-    if p is None:return None,['não achei o art. 1º'],[],''
-    s=next((i for i in range(p+1,len(L)) if SIG.match(L[i])),None);av=''
-    resto=L[s:] if s else [];pr=[]
-    if s is None:
-        s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)',L[i])),len(L));pr.append('sem assinatura no fim')
-    if sum(bool(AR.match(l)) for l in resto)>1:pr.append(f'anexo com artigos ({sum(bool(AR.match(l)) for l in resto)})')
-    if any(re.match(r'^\W*ANEXO',l) for l in resto):av='Os anexos desta norma não estão aqui. Consulte no Planalto.'
-    P.AMB.clear();G=aspas(L[:s])
+DIAG=[]
+def le(L,rub,solta):
+    P.AMB.clear();G=aspas(L,solta);amb=list(P.AMB)
     try:it=ler(G,log=lambda *a:0,rubricas=rub)
-    except Exception as e:return None,[f'leitura: {e!r}'[:120]],[],av
-    if P.AMB:pr.append('citação duvidosa: '+P.AMB[0])
-    pr+=confere(G,it)
+    except Exception as e:return None,[f'leitura: {e!r}'[:120]],amb,G
+    return it,confere(G,it),amb,G
+def nart(it):return sum('n' in a for a in it or [])
+def melhor(L,rub):
+    """aspas que não fecham: testa as duas leituras e só aceita a que fecha a conta"""
+    a=le(L,rub,False)
+    if not a[2]:return a
+    b=le(L,rub,True);fim=lambda x:re.search(r'vigor|vig[eê]ncia|revog|VETADO|convalid',' '.join(next(i for i in reversed(x[0]) if 'n' in i)['t']),re.I)
+    ok=[x for x in(a,b) if x[0] and not x[1]]
+    if len(ok)==2:
+        if nart(b[0])>nart(a[0]) and fim(b):return b
+        if nart(b[0])==nart(a[0]):return a
+        return a[0],['citação duvidosa: '+a[2][0]],a[2],a[3]
+    return ok[0] if ok else (b if len(b[1])<len(a[1]) else a)
+def promulgadas(resto,it):
+    """partes vetadas e depois promulgadas aparecem repetidas depois da assinatura: precisam já estar no texto da lei"""
+    i=next((i for i,l in enumerate(resto) if re.search(r'promulg',l,re.I)),None);j=next((i for i,l in enumerate(resto) if AR.match(l)),None)
+    if i is None or j is None or i>j:return['anexo com artigos']
+    o=nm(''.join(so(a.get('r','')+' '+' '.join(a['t'])) if 'n' in a else so(a['t']) for a in it));f=[]
+    for l in resto[j:]:
+        if SIG.match(l) or re.match(r'^\W*(Este texto|ANEXO)',l):break
+        x=nm(re.sub(r'\.{4,}|\(NR\)',' ',so(l)));y=nm(re.sub(AR,'',re.sub(r'\.{4,}|\(NR\)',' ',so(l))))
+        if y and x not in o and y not in o:f.append(l[:70])
+    return [f'promulgado que não está no texto: {len(f)}: '+' / '.join(f[:3])] if f else []
+def diag(nome,L,it,pr,txt):
+    I=set()
+    for m in re.findall(r'faltam artigos \[([\d, ]+)\]',' '.join(pr)):
+        for n in m.split(', ')[:4]:
+            k=[i for i,l in enumerate(L) if (x:=AR.match(l)) and x[1].replace('.','')==str(int(n)-1)]
+            if k:I|=set(range(k[-1],k[-1]+9))
+            d=[x.strip()[:200] for x in txt.split('\n') if re.search(r'Arts?\W{0,3}\s*'+n+r'\b',x)][:3];DIAG.append(f'  bruto {n}: {d}')
+    for q in re.findall(r"(?:linhas de fora: |artigo dentro do art\. \S+: |citação duvidosa: |repetido )(.{12,40})",'\n'.join(pr)):
+        k=[i for i,l in enumerate(L) if q.split(' / ')[0][:38] in l][:2]
+        for i in k:I|=set(range(i-5,i+4))
+    if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
+    DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
+def processa(txt,rub=False,nome=''):
+    L0=prep(txt);L=L0;av='';pr=[]
+    def corta(L):
+        p=next((i for i,l in enumerate(L) if (m:=AR.match(l)) and int(m[1].replace('.',''))==1),None)
+        if p is None:return None,None
+        return p,next((i for i in range(p+1,len(L)) if SIG.match(L[i])),None)
+    p,s=corta(L)
+    if p is None:return None,['não achei o art. 1º'],[],''
+    rv=next((l for l in L[:p] if re.match(r'^\W*Revogad[oa]\W',l,re.I)),None)
+    if rv:return None,['norma revogada: '+rv[:90]],[],''
+    resto=L[s:] if s else []
+    na=lambda X:sum(bool(AR.match(l)) for l in X)
+    if s and na(resto)>=8 and na(L[p:s])<=8 and not any(re.search('promulgo|partes vetadas',l,re.I) for l in resto):
+        # decreto curto que aprova um regulamento ou promulga um tratado: o texto útil é o anexo
+        k=next(i for i,l in enumerate(resto) if AR.match(l));i=next((i for i,l in enumerate(resto) if re.match(r'^\W*(ANEXO|REGULAMENTO|CONVEN|PACTO|PROTOCOLO|ESTATUTO|TRATADO|ACORDO)',l,re.I)),0)
+        L=resto[min(i,k):];av='Aqui está o texto anexo ao decreto. O decreto em si está no Planalto.'
+        p,s=corta(L)
+        if p is None:return None,['anexo sem art. 1º'],[],''
+        resto=L[s:] if s else []
+    if s is None:
+        s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
+        if not av:pr.append('sem assinatura no fim')
+    it,q1,amb,G=melhor(L[:s],rub);pr+=q1
+    if it and na(resto)>=1:pr+=promulgadas(resto,it)
+    if any(re.match(r'^\W*ANEXO',l) for l in resto):av=(av+' ' if av else '')+'Os demais anexos não estão aqui. Consulte no Planalto.' if av else 'Os anexos desta norma não estão aqui. Consulte no Planalto.'
+    if pr:diag(nome,G,it,pr,txt)
+    if it is None:return None,pr,[],av
+    out=[]
     for a in it:
-        if 'n' in a:a['t']=[x.replace('ʘ','') for x in a['t']];a['r']=a['r'].replace('ʘ','')
+        if 'n' in a:
+            a['t']=[x.replace('ʘ','') for x in a['t']];a['r']=re.sub(r'^\(?(Vigência|Produção de efeitos?)\)?(?=\s|$)(?! encerrada)\s*','',a['r'].replace('ʘ','')).strip()
+            if not rub and a['r'] and 'evogad' not in a['r'] and (HD.match(a['r']) or re.match(r'^(Da|Do|Das|Dos|DA|DO|DAS|DOS) ',a['r'])):out.append(dict(h=6,t=a['r']));a['r']=''
         else:a['t']=a['t'].replace('ʘ','')
-    q=ordem(it);sr=[a['n']+': '+a['r'][:60] for a in it if a.get('r') and 'evogad' not in a['r']]
+        out.append(a)
+    q=ordem(out);sr=[a['n']+': '+a['r'][:60] for a in out if a.get('r') and 'evogad' not in a['r']]
     if sr and not rub:q.append(f'{len(sr)} rubricas ('+' | '.join(sr[:3])+')')
-    return it,pr,q,av
+    return out,pr,q,av
 def ficha(lid,sigla,nome,url,it,av,dia):
     ns=[a['n'] for a in it if 'n' in a];fx=[]
     for n in[int(n) for n in ns if n.isdigit()]:
@@ -141,8 +198,16 @@ def main():
                             if certo(x,n,y):txt,u0=x,cb.split('#')[0]
                     break
                 if not txt:falhas+=1;rel.append(f'NÃO ABRIU  {num} {nome}: {st}');continue
-                K[lid]=u0;it,pr,q,av=processa(txt,rub=lid in('dl3688',))
+                K[lid]=u0;it,pr,q,av=processa(txt,rub=lid in('dl3688',),nome=num)
                 na=sum('n' in a for a in it) if it else 0
+                if pr and re.search('norma revogada|promulgado que',' '.join(pr)):
+                    S['leis']=[x for x in S['leis'] if x['id']!=lid]
+                    for G in S['grupos']:
+                        for i in G['itens']:
+                            if i[3]==lid:i[3]=None
+                    if 'norma revogada' in pr[0]:
+                        for G in S['grupos']:G['itens']=[i for i in G['itens'] if i[1]!=num]
+                    if os.path.exists(f'lei-{lid}.json'):os.remove(f'lei-{lid}.json')
                 if pr:rel.append(f'REPROVADA  {num} {nome} [{na} art.] {u0}\n    '+'\n    '.join(pr[:6]))
                 else:
                     ok+=1;json.dump(dict(id=lid,itens=it),open(f'lei-{lid}.json','w'),ensure_ascii=False,separators=(',',':'))
@@ -161,6 +226,7 @@ def main():
             it,pr,q,av=processa(g.evaluate(JS));a={x['n']:nm(''.join(x['t'])) for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x};c={x['n']:nm(''.join(x['t'])) for x in it or [] if 'n' in x}
             df=[n for n in a if a[n]!=c.get(n) and n!='anexo'];rel.append(f'PROVA {lid}: {len(a)} artigos guardados, {len(c)} relidos, diferentes {df[:12]} {pr[:3]}')
         b.close()
+    open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
     o=[r for r in rel if not r.startswith('OK')]
