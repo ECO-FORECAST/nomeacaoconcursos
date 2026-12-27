@@ -238,7 +238,7 @@ const volta=(l,s)=>`<p class="vt">${s?`<a href="#v-${l.id}">Sumário e pesquisa<
 const cabeca=l=>`<div class="top" style="margin:4px 0 18px"><h2 style="font-size:30px">${esc(l.nome)}</h2><a href="${https(l.url)}">Texto no Planalto</a></div>${l.aviso?`<p class="aviso" style="margin-bottom:20px">${esc(l.aviso)}</p>`:''}`;
 async function vade(alvo,lid){if(!V)return;const eu=++vez,A=$('arts'),b=sem($('bv').value.trim()),sm=$('sm').checked,l=lei(lid),num=/^(art\.?\s*)?\d[\d.]*(-[a-z]+)*$/.test(b)&&(l||!/\.\d/.test(b)||!V.grupos.some(g=>g.itens.some(i=>i[1].includes(b))))?b.replace(/^art\.?\s*/,'').replace(/\./g,''):'',tot=V.grupos.reduce((s,g)=>s+g.itens.length,0),nt=V.leis.reduce((s,l)=>s+l.n,0).toLocaleString('pt-BR');
  jan=null;termo=num?'':b;$('bv').placeholder=l?'Artigo ou assunto nesta lei':'Lei, artigo ou assunto';if(b!==tudo)tudo='';
- $('vinfo').textContent=l?`${l.n.toLocaleString('pt-BR')} ${l.n===1?'artigo':'artigos'}${l.parcial?' no site':''}. Texto copiado do Planalto em ${dt(l.conf||V.conferido)}.`:`${tot} normas e ${nt} artigos para ler aqui. As demais leis abrem no Planalto.`;
+ $('vinfo').textContent=l?`${l.n.toLocaleString('pt-BR')} ${l.n===1?'artigo':'artigos'}${l.parcial?' no site':''}. Texto copiado do Planalto em ${dt(l.conf||V.conferido)}.`:`${tot} normas e ${nt} artigos para ler, marcar e anotar aqui dentro.`;
  const filtra=l=>l.arts.filter(a=>(!sm||temN((l.id+'-'+a.n).toLowerCase()))&&(!b||(num?a.n.toLowerCase()===num:a.s.includes(b)))),bloco=(l,as,mx)=>`<h2 style="font-size:26px;margin:26px 0 6px">${esc(l.nome)}</h2><p class="small" style="margin-bottom:16px">${as.length} ${as.length===1?'artigo':'artigos'}${as.length>mx?`. Mostrando os ${mx} primeiros: escreva mais para afinar.`:''}</p>`+as.slice(0,mx).map(a=>artigo(l,a,num?'':b)+(b?`<p class="small"><a href="#v-${l.id}-${esc(a.n.toLowerCase())}">Ler na sequência da lei</a></p>`:'')).join('');
  const nada=(t,p)=>`<h3>${t}</h3><p>${p}</p>`,falha='<p>Não foi possível carregar a lei. Atualize a página para tentar de novo.</p>';
  if(l){$('indice').innerHTML='';if(!l.arts){A.innerHTML=volta(l)+'<p role="status">Abrindo a lei…</p>';try{await carrega(l.id)}catch(e){if(eu===vez)A.innerHTML=volta(l)+falha;return}if(eu!==vez)return}
@@ -254,8 +254,8 @@ async function vade(alvo,lid){if(!V)return;const eu=++vez,A=$('arts'),b=sem($('b
  if(num){const L=V.leis.filter(l=>tem(l,num));A.innerHTML=L.length?`<div class="gr"><h3>Art. ${esc(ord(num.toUpperCase()))} em qual lei?</h3><ul>${L.map(l=>`<li><a href="#v-${l.id}-${esc(num)}"><b>${esc(l.nome)}</b><em class="s">Abrir</em></a></li>`).join('')}</ul></div>`:nada('Nada encontrado','Nenhuma lei do site tem esse artigo.');return}
  if(b.length<3){A.innerHTML='';return}
  if(tudo!==b){A.innerHTML=`<button class="go" data-j="t">Procurar “${esc($('bv').value.trim())}” dentro dos artigos</button>`;return}
- A.innerHTML='<p role="status">Procurando em todas as leis…</p>';try{await Promise.all(V.leis.map(l=>carrega(l.id)))}catch(e){if(eu===vez)A.innerHTML=falha;return}if(eu!==vez)return;
- A.innerHTML=V.leis.map(l=>[l,filtra(l)]).filter(x=>x[1].length).map(x=>bloco(...x,10)).join('')||nada('Nada encontrado','Nenhum artigo do site tem essa palavra.')}
+ A.innerHTML='<p role="status" id="pct">Procurando em todas as leis…</p>';let ruins=0;for(let i=0;i<V.leis.length;i+=12){await Promise.all(V.leis.slice(i,i+12).map(l=>carrega(l.id).catch(()=>ruins++)));if(eu!==vez)return;const e=$('pct');if(e)e.textContent=`Procurando em todas as leis… ${Math.min(100,Math.round((i+12)/V.leis.length*100))}%`}if(ruins===V.leis.length){A.innerHTML=falha;return}
+ A.innerHTML=(ruins?`<p class="aviso">${ruins===1?'Uma lei não abriu':ruins+' leis não abriram'} agora, por isso o resultado pode estar incompleto. Tente de novo em instantes.</p>`:'')+V.leis.filter(l=>l.arts).map(l=>[l,filtra(l)]).filter(x=>x[1].length).map(x=>bloco(...x,10)).join('')||nada('Nada encontrado','Nenhum artigo do site tem essa palavra.')}
 
 /* questões */
 function drawQ(f){const l=list(),q=cur(),a=S.ans[q.id],done=a!=null,i=l.indexOf(q);
@@ -329,7 +329,7 @@ all();
 $('eb').oninput=$('ejur').onchange=()=>drawEd(location.hash.startsWith('#e-')?location.hash.slice(3):'');get('editais.json').then(x=>{E=x},()=>{E=0}).then(()=>{if(!$('v-editais').hidden)route()});
 Promise.allSettled([get('juris.json'),get('leis.json')]).then(([a,b])=>{
  if(a.status==='fulfilled'){J=a.value;J.itens.sort((x,y)=>y.div<x.div?-1:y.div>x.div?1:0);$('framo').innerHTML='<option value="">Todas as matérias</option>'+[...new Set(J.itens.map(j=>j.ramo))].sort().map(r=>`<option>${esc(r)}</option>`).join('')}
- if(b.status==='fulfilled'){V=b.value;$('atalhos').innerHTML=V.leis.slice(0,3).map(l=>`<a class="alt" href="#v-${esc(l.id)}">${esc(l.nome)}</a>`).join('')}
+ if(b.status==='fulfilled'){V=b.value;V.grupos=V.grupos.map(g=>({nome:g.nome,itens:g.itens.filter(i=>i[3]&&V.leis.some(l=>l.id===i[3]))})).filter(g=>g.itens.length);$('atalhos').innerHTML=V.leis.slice(0,3).map(l=>`<a class="alt" href="#v-${esc(l.id)}">${esc(l.nome)}</a>`).join('')}
  route();const f='<p>Não foi possível carregar. Atualize a página para tentar de novo.</p>';if(!J){$('novos').innerHTML=$('jl').innerHTML=f}if(!V)$('arts').innerHTML=f});
 abreConta();window.claude?.use?.('sample').then(s=>{sample=s}).catch(()=>{});
 }</script>
