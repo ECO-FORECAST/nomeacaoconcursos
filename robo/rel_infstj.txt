@@ -1,83 +1,606 @@
-última edição: 914, 2026-12-15, 17 julgados; já guardadas 232
-593: não veio, resposta 200, 226227 letras,  Informativo nº 593 Período: 9 a 24 de novembro de 2016., 0 itens
-592: não veio, resposta 200, 273816 letras,  Informativo nº 592 Período: 19 de outubro a 8 de novembro de 2016., 0 itens
-591: não veio, resposta 200, 257509 letras,  Informativo nº 591 Período: 4 a 18 de outubro de 2016., 0 itens
-590: não veio, resposta 200, 287216 letras,  Informativo nº 590 Período: 16 de setembro a 3 de outubro de 2016., 0 itens
-589: não veio, resposta 200, 267852 letras,  Informativo nº 589 Período: 1º a 15 de setembro de 2016., 0 itens
-588: não veio, resposta 200, 257133 letras,  Informativo nº 588 Período: 17 a 31 de agosto de 2016., 0 itens
-587: não veio, resposta 200, 240420 letras,  Informativo nº 587 Período: 1º a 16 de agosto de 2016., 0 itens
-parou na 586: 499 s, 7 falhas seguidas
-594: 23 itens, falta d em 3, j em 3
-595: 20 itens, falta p em 4, r em 4, t em 4, d em 4, j em 4
-596: 16 itens, falta d em 1, j em 1
-597: 16 itens, falta d em 1, j em 1
-598: 17 itens, falta d em 1, j em 1
-599: 16 itens, falta d em 1, j em 1
-600: 16 itens, falta d em 1, j em 1
-602: 18 itens, falta d em 6, j em 6
-603: 16 itens, falta d em 2, j em 2
-604: 15 itens, falta d em 1, j em 1
-605: 16 itens, falta d em 2, j em 2
-606: 17 itens, falta d em 2, j em 2
-607: 13 itens, falta d em 1, j em 1
-609: 19 itens, falta d em 4, j em 4
-610: 21 itens, falta p em 6, r em 6, t em 6, d em 6, j em 6
-612: 20 itens, falta d em 2
-614: 21 itens, falta p em 6, r em 6, t em 6, d em 9, j em 6
-615: 17 itens, falta p em 2, r em 2, t em 2, d em 2, j em 2
-616: 14 itens, falta d em 2
-617: 16 itens, falta d em 2
-618: 16 itens, falta p em 1, r em 1, t em 1, d em 1, j em 1
-619: 16 itens, falta p em 3, r em 3, t em 3, d em 3, j em 3
-620: 18 itens, falta p em 1, r em 1, t em 1, d em 4, j em 1
-621: 11 itens, falta d em 1
-622: 20 itens, falta p em 4, r em 4, t em 4, d em 7, j em 4
-624: 21 itens, falta p em 6, r em 6, t em 6, d em 8, j em 6
-625: 15 itens, falta p em 1, r em 1, t em 1, d em 1, j em 1
-626: 15 itens, falta d em 2
-629: 11 itens, falta d em 1
-631: 16 itens, falta d em 1
-633: 15 itens, falta p em 1, r em 1, t em 1, d em 3, j em 1
-635: 19 itens, falta p em 2, r em 2, t em 2, d em 4, j em 2
-637: 16 itens, falta d em 2
-638: 25 itens, falta p em 10, r em 10, t em 10, d em 11, j em 10
-639: 18 itens, falta d em 3
-640: 18 itens, falta d em 1
-645: 18 itens, falta d em 2
-646: 14 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
-647: 14 itens, falta p em 1, r em 1, t em 1, d em 2, j em 1
-648: 16 itens, falta d em 1
-649: 24 itens, falta p em 3, r em 3, t em 3, d em 7, j em 3
-650: 18 itens, falta p em 1, r em 1, t em 1, d em 4, j em 1
-651: 17 itens, falta d em 2
-652: 14 itens, falta d em 1
-653: 17 itens, falta d em 2
-654: 16 itens, falta d em 1
-656: 19 itens, falta d em 1
-657: 24 itens, falta d em 4
-658: 26 itens, falta d em 6
-659: 23 itens, falta p em 1, r em 1, t em 1, d em 3, j em 1
-660: 21 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
-661: 16 itens, falta d em 1
-662: 24 itens, falta d em 4
-664: 17 itens, falta d em 3
-665: 23 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
-669: 12 itens, falta d em 1
-671: 25 itens, falta d em 1
-672: 25 itens, falta d em 1
-674: 16 itens, falta d em 4
-675: 12 itens, falta d em 1
-678: 25 itens, falta d em 3
-679: 27 itens, falta d em 2
-680: 22 itens, falta d em 2
-681: 27 itens, falta d em 4
-682: 22 itens, falta p em 1, r em 1, t em 2, d em 1, j em 1
+última edição: 914, 2026-12-15, 17 julgados; já guardadas 321
+360: não veio, resposta 200, 258678 letras,  Informativo nº 360 Período: 16 a 20 junho de 2008., 0 itens
+358: não veio, resposta 200, 220404 letras,  Informativo nº 358 Período: 2 a 6 junho de 2008., 0 itens
+357: não veio, resposta 200, 257595 letras,  Informativo nº 357 Período: 26 a 30 maio de 2008., 0 itens
+237: não veio, resposta 200, 216550 letras,  Informativo nº 237 Período: 28 de fevereiro a 4 março de 2005., 0 itens
+192: não veio, resposta 200, 232227 letras,  Informativo nº 192 Período: 17 a 21 novembro de 2003., 0 itens
+160: não veio, resposta 200, 213834 letras,  Informativo nº 160 Período: 3 a 7 fevereiro de 2003., 0 itens
+117: não veio, resposta 200, 194689 letras,  Informativo nº 117 Período: 19 a 23 novembro de 2001., 0 itens
+87: não veio, resposta 200, 193448 letras,  Informativo nº 87 Período: 5 a 9 março de 2001., 0 itens
+1: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+2: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+3: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+4: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+5: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+6: 11 itens, falta p em 11, r em 11, t em 11, d em 11, j em 11
+7: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+8: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+9: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+10: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+11: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+12: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+13: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+14: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+15: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+16: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+17: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+18: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+19: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+20: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+21: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+22: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+23: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+24: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+25: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+26: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+27: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+28: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+29: 14 itens, falta p em 14, r em 14, t em 14, d em 14, j em 14
+30: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+31: 13 itens, falta p em 13, r em 13, t em 13, d em 13, j em 13
+32: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+33: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+34: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+35: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+36: 13 itens, falta p em 13, r em 13, t em 13, d em 13, j em 13
+37: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+38: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+39: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+40: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+41: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+42: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+43: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+44: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+45: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+46: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+47: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+48: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+49: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+50: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+51: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+52: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+53: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+54: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+55: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+56: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+57: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+58: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+59: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+60: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+61: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+62: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+63: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+64: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+65: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+66: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+67: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+68: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+69: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+70: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+71: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+72: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+73: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+74: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+75: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+76: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+77: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+78: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+79: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+80: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+81: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+82: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+83: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+84: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+85: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+86: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+88: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+89: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+90: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+91: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+92: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+93: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+94: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+95: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+96: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+97: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+98: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+99: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+100: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+101: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+102: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+103: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+104: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+105: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+106: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+107: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+108: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+109: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+110: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+111: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+112: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+113: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+114: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+115: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+116: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+118: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+119: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+120: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+121: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+122: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+123: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+124: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+125: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+126: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+127: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+128: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+129: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+130: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+131: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+132: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+133: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+134: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+135: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+136: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+137: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+138: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+139: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+140: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+141: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+142: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+143: 14 itens, falta p em 14, r em 14, t em 14, d em 14, j em 14
+144: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+145: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+146: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+147: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+148: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+149: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+150: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+151: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+152: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+153: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+154: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+155: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+156: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+157: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+158: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+159: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+161: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+162: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+163: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+164: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+165: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+166: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+167: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+168: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+169: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+170: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+171: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+172: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+173: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+174: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+175: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+176: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+177: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+178: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+179: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+180: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+181: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+182: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+183: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+184: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+185: 12 itens, falta p em 12, r em 12, t em 12, d em 12, j em 12
+186: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+187: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+188: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+189: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+190: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+191: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+193: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+194: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+195: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+196: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+197: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+198: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+199: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+200: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+201: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+202: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+203: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+204: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+205: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+206: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+207: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+208: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+209: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+210: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+211: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+212: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+213: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+214: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+215: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+216: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+217: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+218: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+219: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+220: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+221: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+222: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+223: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+224: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+225: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+226: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+227: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+228: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+229: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+230: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+231: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+232: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+233: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+234: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+235: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+236: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+238: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+239: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+240: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+241: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+242: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+243: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+244: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+245: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+246: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+247: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+248: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+249: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+250: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+251: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+252: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+253: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+254: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+255: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+256: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+257: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+258: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+259: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+260: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+261: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+262: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+263: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+264: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+265: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+266: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+267: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+268: 14 itens, falta p em 14, r em 14, t em 14, d em 14, j em 14
+269: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+270: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+271: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+272: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+273: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+274: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+275: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+276: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+277: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+278: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+279: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+280: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+281: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+282: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+283: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+284: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+285: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+286: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+287: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+288: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+289: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+290: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+291: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+292: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+293: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+294: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+295: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+296: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+297: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+298: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+299: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+300: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+301: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+302: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+303: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+304: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+305: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+306: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+307: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+308: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+309: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+310: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+311: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+312: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+313: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+314: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+315: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+316: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+317: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+318: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+319: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+320: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+321: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+322: 12 itens, falta p em 12, r em 12, t em 12, d em 12, j em 12
+323: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+324: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+325: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+326: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+327: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+328: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+329: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+330: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+331: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+332: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+333: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+334: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+335: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+336: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+337: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+338: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+339: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+340: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+341: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+342: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+343: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+344: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+345: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+346: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+347: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+348: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+349: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+350: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+351: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+352: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+353: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+354: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+355: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+356: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+359: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+361: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+362: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+363: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+364: 43 itens, falta p em 43, r em 43, t em 43, d em 43, j em 43
+365: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+366: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+367: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+368: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+369: 47 itens, falta p em 47, r em 47, t em 47, d em 47, j em 47
+370: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+371: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+372: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+373: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+374: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+375: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+376: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+377: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+378: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+379: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+380: 41 itens, falta p em 41, r em 41, t em 41, d em 41, j em 41
+381: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+382: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+383: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+384: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+385: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+386: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+387: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+388: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+389: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+390: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+391: 41 itens, falta p em 41, r em 41, t em 41, d em 41, j em 41
+392: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+393: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+394: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+395: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+396: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+397: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+398: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+399: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+400: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+401: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+402: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+403: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+404: 43 itens, falta p em 43, r em 43, t em 43, d em 43, j em 43
+405: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+406: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+407: 42 itens, falta p em 42, r em 42, t em 42, d em 42, j em 42
+408: 42 itens, falta p em 42, r em 42, t em 42, d em 42, j em 42
+409: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+410: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+411: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+412: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+413: 50 itens, falta p em 50, r em 50, t em 50, d em 50, j em 50
+414: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+415: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+416: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+417: 56 itens, falta p em 56, r em 56, t em 56, d em 56, j em 56
+418: 50 itens, falta p em 50, r em 50, t em 50, d em 50, j em 50
+419: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+420: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+421: 39 itens, falta p em 39, r em 39, t em 39, d em 39, j em 39
+422: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+423: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+424: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+425: 52 itens, falta p em 52, r em 52, t em 52, d em 52, j em 52
+426: 46 itens, falta p em 46, r em 46, t em 46, d em 46, j em 46
+427: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+428: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+429: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+430: 42 itens, falta p em 42, r em 42, t em 42, d em 42, j em 42
+431: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+432: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+433: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+434: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+435: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+436: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+437: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+438: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+439: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+440: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+441: 41 itens, falta p em 41, r em 41, t em 41, d em 41, j em 41
+442: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+443: 39 itens, falta p em 39, r em 39, t em 39, d em 39, j em 39
+444: 45 itens, falta p em 45, r em 45, t em 45, d em 45, j em 45
+445: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+446: 9 itens, falta p em 9, r em 9, t em 9, d em 9, j em 9
+447: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+448: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+449: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+450: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+451: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+452: 39 itens, falta p em 39, r em 39, t em 39, d em 39, j em 39
+453: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+454: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+455: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+456: 45 itens, falta p em 45, r em 45, t em 45, d em 45, j em 45
+457: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+458: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+459: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+460: 51 itens, falta p em 51, r em 51, t em 51, d em 51, j em 51
+461: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+462: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+463: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+464: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+465: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+466: 51 itens, falta p em 51, r em 51, t em 51, d em 51, j em 51
+467: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+468: 44 itens, falta p em 44, r em 44, t em 44, d em 44, j em 44
+469: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+470: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+471: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+472: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+473: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+474: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+475: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+476: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+477: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+478: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+479: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+480: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+481: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+482: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+483: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+484: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+485: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+486: 13 itens, falta p em 13, r em 13, t em 13, d em 13, j em 13
+487: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+488: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+489: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+490: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+491: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+492: 36 itens, falta p em 36, r em 36, t em 36, d em 36, j em 36
+493: 47 itens, falta p em 47, r em 47, t em 47, d em 47, j em 47
+494: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+495: 39 itens, falta p em 39, r em 39, t em 39, d em 39, j em 39
+496: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+497: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+498: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+499: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+500: 50 itens, falta p em 50, r em 50, t em 50, d em 50, j em 50
+501: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+502: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+503: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+504: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+505: 51 itens, falta p em 51, r em 51, t em 51, d em 51, j em 51
+506: 81 itens, falta p em 81, r em 81, t em 81, d em 81, j em 81
+507: 64 itens, falta p em 64, r em 64, t em 64, d em 64, j em 64
+508: 74 itens, falta p em 74, r em 74, t em 74, d em 74, j em 74
+509: 42 itens, falta p em 42, r em 42, t em 42, d em 42, j em 42
+510: 41 itens, falta p em 41, r em 41, t em 41, d em 41, j em 41
+511: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+512: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+513: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+514: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+515: 33 itens, falta p em 33, r em 33, t em 33, d em 33, j em 33
+516: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+517: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+518: 38 itens, falta p em 38, r em 38, t em 38, d em 38, j em 38
+519: 39 itens, falta p em 39, r em 39, t em 39, d em 39, j em 39
+520: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+521: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+522: 41 itens, falta p em 41, r em 41, t em 41, d em 41, j em 41
+523: 42 itens, falta p em 42, r em 42, t em 42, d em 42, j em 42
+524: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+525: 16 itens, falta p em 16, r em 16, t em 16, d em 16, j em 16
+526: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+527: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+528: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+529: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+530: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+531: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+532: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+533: 50 itens, falta p em 50, r em 50, t em 50, d em 50, j em 50
+534: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+535: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+536: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+537: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+538: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+539: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+540: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+541: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+542: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+543: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+544: 25 itens, falta p em 25, r em 25, t em 25, d em 25, j em 25
+545: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+546: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+547: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+548: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+549: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+550: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+551: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+552: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+553: 35 itens, falta p em 35, r em 35, t em 35, d em 35, j em 35
+554: 40 itens, falta p em 40, r em 40, t em 40, d em 40, j em 40
+555: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+556: 37 itens, falta p em 37, r em 37, t em 37, d em 37, j em 37
+557: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+558: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+559: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+560: 27 itens, falta p em 27, r em 27, t em 27, d em 27, j em 27
+561: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+562: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+563: 30 itens, falta p em 30, r em 30, t em 30, d em 30, j em 30
+564: 32 itens, falta p em 32, r em 32, t em 32, d em 32, j em 32
+565: 17 itens, falta p em 17, r em 17, t em 17, d em 17, j em 17
+566: 15 itens, falta p em 15, r em 15, t em 15, d em 15, j em 15
+567: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+568: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+569: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+570: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+571: 34 itens, falta p em 34, r em 34, t em 34, d em 34, j em 34
+572: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+573: 29 itens, falta p em 29, r em 29, t em 29, d em 29, j em 29
+574: 43 itens, falta p em 43, r em 43, t em 43, d em 43, j em 43
+575: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+576: 24 itens, falta p em 24, r em 24, t em 24, d em 24, j em 24
+577: 28 itens, falta p em 28, r em 28, t em 28, d em 28, j em 28
+578: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+579: 19 itens, falta p em 19, r em 19, t em 19, d em 19, j em 19
+580: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+581: 26 itens, falta p em 26, r em 26, t em 26, d em 26, j em 26
+582: 9 itens, falta p em 9, r em 9, t em 9, d em 9, j em 9
+583: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+584: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+585: 22 itens, falta p em 22, r em 22, t em 22, d em 22, j em 22
+586: 18 itens, falta p em 18, r em 18, t em 18, d em 18, j em 18
+587: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+588: 20 itens, falta p em 20, r em 20, t em 20, d em 20, j em 20
+589: 23 itens, falta p em 23, r em 23, t em 23, d em 23, j em 23
+590: 31 itens, falta p em 31, r em 31, t em 31, d em 31, j em 31
+591: 21 itens, falta p em 21, r em 21, t em 21, d em 21, j em 21
+592: 24 itens, falta d em 1, j em 1
+593: 16 itens, falta d em 1, j em 1
 914: 17 itens, falta d em 5
-guardadas 321, de 594 a 914; faltam []; julgados 5270
-ramos [('DIREITO PROCESSUAL CIVIL', 1437), ('DIREITO CIVIL', 1002), ('DIREITO PROCESSUAL PENAL', 754), ('DIREITO ADMINISTRATIVO', 653), ('DIREITO PENAL', 583), ('DIREITO TRIBUTÁRIO', 517), ('DIREITO DO CONSUMIDOR', 294), ('DIREITO CONSTITUCIONAL', 201), ('DIREITO EMPRESARIAL', 199), ('DIREITO PREVIDENCIÁRIO', 194), ('DIREITO CIVIL E PROCESSUAL CIVIL', 127), ('DIREITO FALIMENTAR', 108), ('EXECUÇÃO PENAL', 102), ('DIREITO DA CRIANÇA E DO ADOLESCENTE', 100), ('DIREITO AMBIENTAL', 80), ('DIREITO BANCÁRIO', 54), ('RECUPERAÇÃO JUDICIAL', 49), ('DIREITO INTERNACIONAL', 41), ('DIREITO DA SAÚDE', 38), ('DIREITO MARCÁRIO', 35), ('DIREITO DO TRABALHO', 26), ('DIREITO DIGITAL', 26), ('DIREITO AUTORAL', 26), ('DIREITO REGISTRAL', 26), ('DIREITOS HUMANOS', 22), ('DIREITO URBANÍSTICO', 15), ('DIREITO AGRÁRIO', 14), ('DIREITO PROCESSUAL TRABALHISTA', 13), ('DIREITO PROCESSUAL PENAL MILITAR', 13), ('DIREITO PROCESSUAL CIVIL E DO TRABALHO', 13), ('DIREITO DOS GRUPOS VULNERÁVEIS', 12), ('DIREITO FINANCEIRO', 12), ('DIREITO NOTARIAL E REGISTRAL', 11), ('DIREITO COMERCIAL', 11), ('DIREITO PENAL MILITAR', 10), ('DIREITO ADMINISTRATIVO MILITAR', 9), ('DIREITO DO CONSUMIDOR E PROCESSUAL CIVIL', 8), ('DIREITO ECONÔMICO', 7), ('DIREITO ELEITORAL', 7), ('DIREITO DA PESSOA COM DEFICIÊNCIA', 4), ('DIREITO DO IDOSO', 3), ('DIREITO DO TRABALHO E PROCESSUAL TRABALHISTA', 3), ('DIREITO MARÍTIMO', 3), ('DIREITO DOS POVOS ORIGINÁRIOS', 2), ('DIREITO DESPORTIVO', 2), ('DIREITO DA PESSOA IDOSA', 1)]
-órgãos [('TERCEIRA TURMA', 1168), ('QUARTA TURMA', 627), ('SEXTA TURMA', 459), ('RECURSOS REPETITIVOS - AFETAÇÃO', 456), ('RECURSOS REPETITIVOS', 455), ('PRIMEIRA TURMA', 454), ('SEGUNDA TURMA', 434), ('QUINTA TURMA', 415), ('CORTE ESPECIAL', 169), ('PRIMEIRA SEÇÃO', 149), ('TERCEIRA SEÇÃO', 138), ('SEGUNDA SEÇÃO', 138), ('SÚMULAS', 95), ('CORTE ESPECIAL - JULGAMENTO NÃO CONCLUÍDO', 39), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA', 16), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA - AFETAÇÃO', 16), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO FEDERAL', 15), ('PROPOSTA DE REVISÃO DE ENTENDIMENTO FIRMADO EM TEMA REPETITIVO', 9), ('RELEVÂNCIA DA QUESTÃO FEDERAL', 6), ('RECURSOS REPETITIVOS - CANCELAMENTO DE AFETAÇÃO', 4), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO DE DIREITO FEDERAL INFRACONSTITUCIONAL', 4), ('RECURSOS REPETITIVOS - CANCELAMENTOS DE AFETAÇÃO', 3), ('SUSPENSÃO EM INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS - SIRDR', 1)]
+guardadas 906, de 1 a 914; faltam [87, 117, 160, 192, 237, 357, 358, 360]; julgados 21052
+ramos [('DIREITO PROCESSUAL CIVIL', 1445), ('DIREITO CIVIL', 1018), ('DIREITO PROCESSUAL PENAL', 757), ('DIREITO ADMINISTRATIVO', 656), ('DIREITO PENAL', 586), ('DIREITO TRIBUTÁRIO', 518), ('DIREITO DO CONSUMIDOR', 296), ('DIREITO CONSTITUCIONAL', 201), ('DIREITO EMPRESARIAL', 199), ('DIREITO PREVIDENCIÁRIO', 195), ('DIREITO CIVIL E PROCESSUAL CIVIL', 129), ('DIREITO FALIMENTAR', 108), ('EXECUÇÃO PENAL', 102), ('DIREITO DA CRIANÇA E DO ADOLESCENTE', 100), ('DIREITO AMBIENTAL', 80), ('DIREITO BANCÁRIO', 54), ('RECUPERAÇÃO JUDICIAL', 49), ('DIREITO INTERNACIONAL', 41), ('DIREITO DA SAÚDE', 38), ('DIREITO MARCÁRIO', 35), ('DIREITO DO TRABALHO', 26), ('DIREITO REGISTRAL', 26), ('DIREITO DIGITAL', 26), ('DIREITO AUTORAL', 26), ('DIREITOS HUMANOS', 22), ('DIREITO URBANÍSTICO', 15), ('DIREITO PROCESSUAL CIVIL E DO TRABALHO', 14), ('DIREITO AGRÁRIO', 14), ('DIREITO PROCESSUAL TRABALHISTA', 13), ('DIREITO PROCESSUAL PENAL MILITAR', 13), ('DIREITO DOS GRUPOS VULNERÁVEIS', 12), ('DIREITO FINANCEIRO', 12), ('DIREITO NOTARIAL E REGISTRAL', 11), ('DIREITO COMERCIAL', 11), ('DIREITO PENAL MILITAR', 10), ('DIREITO DO CONSUMIDOR E PROCESSUAL CIVIL', 10), ('DIREITO ADMINISTRATIVO MILITAR', 9), ('DIREITO ECONÔMICO', 7), ('DIREITO ELEITORAL', 7), ('DIREITO DA PESSOA COM DEFICIÊNCIA', 4), ('DIREITO MARÍTIMO', 3), ('DIREITO DO TRABALHO E PROCESSUAL TRABALHISTA', 3), ('DIREITO DO IDOSO', 3), ('DIREITO DOS POVOS ORIGINÁRIOS', 2), ('DIREITO DESPORTIVO', 2), ('DIREITO DA PESSOA IDOSA', 1)]
+órgãos [('TERCEIRA TURMA', 3858), ('QUARTA TURMA', 3185), ('SEGUNDA TURMA', 2696), ('SEXTA TURMA', 2230), ('PRIMEIRA TURMA', 2031), ('QUINTA TURMA', 1890), ('PRIMEIRA SEÇÃO', 1049), ('CORTE ESPECIAL', 962), ('SEGUNDA SEÇÃO', 916), ('TERCEIRA SEÇÃO', 912), ('RECURSOS REPETITIVOS', 538), ('RECURSOS REPETITIVOS - AFETAÇÃO', 500), ('SÚMULAS', 166), ('CORTE ESPECIAL - JULGAMENTO NÃO CONCLUÍDO', 39), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA - AFETAÇÃO', 16), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA', 16), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO FEDERAL', 15), ('PROPOSTA DE REVISÃO DE ENTENDIMENTO FIRMADO EM TEMA REPETITIVO', 9), ('RELEVÂNCIA DA QUESTÃO FEDERAL', 6), ('PLENÁRIO', 6), ('RECURSOS REPETITIVOS - CANCELAMENTO DE AFETAÇÃO', 4), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO DE DIREITO FEDERAL INFRACONSTITUCIONAL', 4), ('RECURSOS REPETITIVOS - CANCELAMENTOS DE AFETAÇÃO', 3), ('SUSPENSÃO EM INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS - SIRDR', 1)]
 {"e": 914, "o": "RECURSOS REPETITIVOS", "c": "023254", "p": ["REsp 2.234.270-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 9/12/2026 (Revisão do Tema Repetitivo 1080).", "REsp 1.880.238-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.871.942-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.246-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.241-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080)."], "r": ["DIREITO ADMINISTRATIVO", "DIREITO ADMINISTRATIVO MILITAR"], "t": "Revisão de tese repetitiva alusiva ao Tema 1080. Acréscimo redacional. Extensão do entendimento firmado no Tema Repetitivo 1080/STJ ao Fundo de Saúde do Exército - FUSEX e ao Fundo de Saúde da Marinha - FUSMA. Militar. Pensionista. Direito à assistência médico-hospitalar. Aplicação do art. 50, § 2°, III, §§ 3° e 4°, da Lei n. 6.880/1980, antes da alteração promovida pela Lei n. 13.954/2019. Demonstração de dependência. Necessidade. Tese aplicada quando o instituidor faleceu antes da vigência da lei 13.954/2019. Revisão do Tema Repetitivo 1080.", "d": ["1. Não há direito adquirido a regime jurídico relativo à Assistência Médico-Hospitalar própria das Forças Armadas - benefício condicional, de natureza não previdenciária, diverso da pensão por morte e não vinculado a esta - aos pensionistas ou dependentes de militares falecidos antes ou depois da vigência da Lei n. 13.954/2019;", "2. A definição legal de \"rendimentos do trabalho assalariado\", referida no § 4º do art. 50 da Lei 6.880/1980, na sua redação original, inclui as \"pensões, civis ou militares de qualquer natureza\", conforme expressamente estabelecido no art. 16, inciso XI, da Lei n. 4.506/1964;", "3. A Administração Militar tem o poder-dever de realizar a fiscalização e verificação periódica da manutenção dos requisitos à Assistência Médico-Hospitalar, nos termos da legislação e do regulamento, respeitando o devido processo legal, não se aplicando o prazo decadencial do artigo 54 da Lei n. 9.784/1999, ante a contrariedade à lei e afronta direta aos princípios da legalidade, moralidade e eficiência, previstos no art. 37, caput, bem como o princípio da probi
-{"e": 594, "o": "RECURSOS REPETITIVOS", "c": "016124", "p": ["REsp 1.426.210-RS, Rel. Min. Gurgel de Faria, Primeira Seção, por unanimidade, julgado em 23/11/2016, DJe 09/12/2016."], "r": ["DIREITO ADMINISTRATIVO"], "t": "Piso salarial nacional para os professores da educação básica. Vencimento básico. Reflexo sobre gratificações e demais vantagens. Incidência sobre toda a carreira. Tema 911.", "d": ["A Lei n. 11.738/2008, em seu art. 2º, § 1º, ordena que o vencimento inicial das carreiras do magistério público da educação básica deve corresponder ao piso salarial profissional nacional, sendo vedada a fixação do vencimento básico em valor inferior, não havendo determinação de incidência automática em toda a carreira e reflexo imediato sobre as demais vantagens e gratificações, o que somente ocorrerá se estas determinações estiverem previstas nas legislações locais."], "x": 3250, "j": "2016-11-23"}
-montado: 5171 julgados, 321 informativos; matérias Direito Processual Civil 1585, Direito Civil 1129, Direito Processual Penal 754, Direito Administrativo 659, Direito Penal 583, Direito Tributário 516, Direito Empresarial 334, Direito do Consumidor 302, Direito Constitucional 201, Direito Previdenciário 194, Execução Penal 102, Direito da Criança e do Adolescente 100, Direito Ambiental 80, Direito da Propriedade Intelectual 59, Direito do Trabalho 54, Direito Internacional 41, Direito da Saúde 38, Direito Notarial e Registral 37, Direito Digital 26, Direitos Humanos 22, Direito dos Grupos Vulneráveis 21, Direito Militar 17, Direito Urbanístico 15, Direito Agrário 14, Direito Financeiro 12, Direito Eleitoral 7, Direito Econômico 7, Direito Marítimo 3, Direito Desportivo 2
-leis cpc 935, cc 503, cf 414, cpp 408, cp 370, ctn 154, cdc 143, l11101 114, l11343 83, l8069 83, l8213 71, l7210 62, l8429 49, l9656 43, l11340 43, ctb 41, l9605 32, l6830 31, l8112 29, l8212 29, l8906 28, l7347 27, bf 24, l9610 24, d20910 23, l12850 22, l8137 22, l9430 20, clt 20, dl4657 20, l8245 19, l9279 19, l6404 18, l9249 16, l9494 16, lc87 16, l9514 16, l9784 15, dl911 15, l10522 15, cfl 15, l8987 14, l6015 14, l10833 12, l11419 12, desarm 12, dl3365 12, lc80 11, adct 11, l9718 11, cppm 11, l9307 11, l9613 10, l10637 10, l7713 10, l12016 10, l4717 10, l6880 9, l12965 9, cpm 9, l6766 8, l8036 8, lc109 8, l9099 8, l7492 8, l12414 8, l13431 8, l8625 7, l8080 7, l4591 7, l9873 7, l6938 7, l5764 7, l4595 7, lc123 7, l12594 6, l15040 6, l10741 6, d6514 6, lc116 6, l10259 6, d70235 6, l11941 6, dl3240 5, lc101 5, lc75 5, l9296 5, l7716 5, l8072 5, l8176 5, l12846 5, l10559 5, l13303 5, l1060 5, dl3688 4, l14113 4, l8742 4, lc76 4, l9504 4, d99710 4, dl201 4, l9985 4, l14133 4, l12153 4, l11445 4, l9492 4, l8038 4, l4886 4, hd 3, l8059 3, l14597 3, l9455 3, l11671 3, d678 3, dl37 3, l9469 3, l13874 3, l9250 3, d3048 3, l6385 3, l8629 3, l13869 3, l13709 3, l9474 3, dl167 3, l13445 2, l7418 2, l12527 2, d3413 2, l8935 2, l9868 2, l4504 2, l9096 2, l11416 2, l6001 2, l4320 2, l13146 2, l9394 2, l9074 2, l13465 2, ce 2, l8437 2, l6729 2, d7508 2, lc160 2, l6024 2, lc35 2, lc150 1, l4728 1, l12813 1, d592 1, lc192 1, l8443 1, d4410 1, d5687 1, l15211 1, l8560 1, l13675 1, l7783 1, l8745 1, l14601 1, l13988 1, dl288 1, dl4597 1, d1775 1, d6306 1, l11126 1, d22626 1, l10931 1, dl200 1, d8945 1, l12529 1, l9636 1, l10684 1, l1079 1, lc64 1, l12608 1, l12852 1, d10854 1, l8934 1, d1973 1, dl58 1, l7998 1, l5474 1, l7689 1, dl271 1, l12037 1, l9527 1, l10650 1, l8929 1, l10887 1, l5478 1, l13260 1, l8397 1, l7357 1
-sem artigo ligado: 2643
+{"e": 1, "o": "PRIMEIRA SEÇÃO", "c": "000001", "cru": ["No tema do indeferimento de matrícula de estudante por dívida com universidade particular, a Seção declarou competente o juízo federal. A universidade, em tese, recusou-se a prestar serviço delegado pelo Poder Público (art. 205, CF), transcendendo a lide o âmbito meramente contratual. CC 22.290-RJ, Rel. Min. Aldir Passarinho Júnior, julgado em 26/11/1998."]}
+montado: 20952 julgados, 906 informativos; matérias Direito Processual Civil 1598, Direito Civil 1147, Direito Processual Penal 757, Direito Administrativo 662, Direito Penal 586, Direito Tributário 517, Direito Empresarial 334, Direito do Consumidor 306, Direito Constitucional 201, Direito Previdenciário 195, Execução Penal 102, Direito da Criança e do Adolescente 100, Direito Ambiental 80, Direito da Propriedade Intelectual 59, Direito do Trabalho 55, Direito Internacional 41, Direito da Saúde 38, Direito Notarial e Registral 37, Direito Digital 26, Direitos Humanos 22, Direito dos Grupos Vulneráveis 21, Direito Militar 17, Direito Urbanístico 15, Direito Agrário 14, Direito Financeiro 12, Direito Eleitoral 7, Direito Econômico 7, Direito Marítimo 3, Direito Desportivo 2
+leis cf 1657, cp 1518, cc 1154, cpp 1074, cpc 966, cdc 657, ctn 627, l8069 308, l8112 201, l11101 193, l11343 185, l8213 184, l7210 184, l6830 178, l8429 157, l8906 133, l8212 125, ctb 113, clt 110, l7347 92, l9605 89, l9099 84, l9656 83, adct 81, l8137 80, l6404 76, bf 73, l9279 73, l9610 70, lc87 70, l11340 61, cpm 59, dl3365 57, l7492 57, l8245 54, l6015 52, l9430 51, lc109 50, dl4657 49, desarm 49, l9784 48, l9494 48, l1060 47, l10522 46, l8072 43, l8036 42, l9249 41, l7713 40, l4591 36, l8935 36, l8038 34, dl911 33, l10259 33, l8987 31, l5764 31, l4717 31, d20910 30, l9718 30, l9613 28, l6938 28, l9514 28, l9307 28, lc75 27, l6766 26, l7357 26, l6880 24, lc80 24, l9296 24, dl201 24, l12016 24, l9250 24, l10833 23, l6024 23, l12850 22, l9394 22, l9492 22, l4595 21, cppm 21, l8625 20, l10741 20, l4886 20, l11419 19, l10684 19, l8437 19, l4504 18, l11941 17, lc35 17, l10637 16, l8080 16, l4320 16, dl167 16, cfl 15, l9469 15, l5478 15, dl37 14, lc123 14, l12414 14, lc116 13, dl3688 12, l8742 12, lc76 12, l10559 12, l6515 12, hd 11, l9504 11, lc101 10, l12965 10, l9455 10, l8176 10, l8629 10, l5474 10, l8397 10, l9873 9, l6385 9, l7783 9, l8934 9, lc73 9, l12594 8, l4728 8, d3048 8, l11445 8, l6729 8, l13431 8, lc105 8, dl3240 7, l11671 7, l9868 7, l8560 7, l9278 7, l8059 6, l15040 6, d6514 6, l7716 6, l9985 6, l9074 6, d70235 6, ce 6, l9474 6, l10887 6, lc108 6, dl25 6, l4380 6, l8443 5, l9096 5, l12846 5, l8745 5, l12153 5, d22626 5, l13303 5, l12529 5, dl1455 5, l9393 5, l6858 5, l14113 4, d99710 4, l14133 4, l10931 4, l1079 4, l7998 4, l8929 4, d2044 4, dl413 4, l4878 4, l4132 4, l1521 4, l7418 3, l14597 3, d678 3, l13874 3, dl288 3, dl4597 3, l6001 3, l13869 3, l13709 3, dl200 3, l9636 3, l5197 3, l10216 3, l9609 3, l4947 3, l13445 2, l12527 2, d3413 2, l11416 2, l13146 2, lc64 2, l13465 2, d7508 2, lc160 2, l7689 2, l10650 2, l9433 2, l10257 2, l10779 2, l7853 2, lc150 1, l12813 1, d592 1, lc192 1, d4410 1, d5687 1, l15211 1, l13675 1, l14601 1, l13988 1, d1775 1, d6306 1, l11126 1, d8945 1, l12608 1, l12852 1, d10854 1, d1973 1, dl58 1, dl271 1, l12037 1, l9527 1, l13260 1, l9883 1, l11107 1, l12030 1, l13097 1, lc95 1, l12830 1, d3298 1, l10480 1, l8730 1, l10098 1, l6019 1, l11697 1, l8171 1, l9434 1, l5584 1, l11417 1, l7433 1, l9807 1, l2889 1, l6840 1, lc24 1
+antigas: 15741; sem processo 311 ['stj-590-016032', 'stj-590-016033', 'stj-590-016034', 'stj-587-015969', 'stj-587-015970', 'stj-585-015929', 'stj-585-015930', 'stj-585-015931', 'stj-585-015932', 'stj-585-015933', 'stj-585-015934', 'stj-583-015891', 'stj-581-015853', 'stj-581-015854', 'stj-581-015855', 'stj-580-015890', 'stj-577-015788', 'stj-577-015789', 'stj-577-015790', 'stj-577-015791', 'stj-577-015792', 'stj-577-015793', 'stj-577-015787', 'stj-574-015679', 'stj-574-015680']; sem data 772 ['stj-591-016082', 'stj-591-016083', 'stj-590-016032', 'stj-590-016033', 'stj-590-016034', 'stj-590-016057', 'stj-590-016058', 'stj-590-016059', 'stj-590-016060', 'stj-590-016061', 'stj-590-016062', 'stj-589-016028', 'stj-589-016029', 'stj-589-016030', 'stj-589-016031', 'stj-588-016007', 'stj-588-016008', 'stj-587-015969', 'stj-587-015970', 'stj-587-015988', 'stj-586-015968', 'stj-585-015929', 'stj-585-015930', 'stj-585-015931', 'stj-585-015932']; sem título 15741 ['stj-591-016063', 'stj-591-016064', 'stj-591-016065', 'stj-591-016066', 'stj-591-016067', 'stj-591-016068', 'stj-591-016069', 'stj-591-016070', 'stj-591-016071', 'stj-591-016072', 'stj-591-016073', 'stj-591-016074', 'stj-591-016075', 'stj-591-016076', 'stj-591-016077', 'stj-591-016078', 'stj-591-016079', 'stj-591-016080', 'stj-591-016081', 'stj-591-016082', 'stj-591-016083', 'stj-590-016032', 'stj-590-016033', 'stj-590-016034', 'stj-590-016035']; sem matéria 15741
+títulos stj-591-016063  [REsp 1.452.840-SP] ¦ stj-579-015827  [HC 260.188-AC] ¦ stj-569-015566  [HC 310.515-RS] ¦ stj-558-015285  [REsp 1.496.354-PR] ¦ stj-550-015044  [REsp 1.433.652-RJ] ¦ stj-539-014756  [EREsp 1.030.597-MG] ¦ stj-531-014492  [HC 271.637-RJ] ¦ stj-522-014215  [AR 3.921-SP] ¦ stj-514-013942  [AgRg no REsp 1.222.246-SC] ¦ stj-508-013763  [HC 246.223-BA] ¦ stj-502-013430  [REsp 799.241-RJ] ¦ stj-493-013120  [CC 117.135-RS] ¦ stj-484-012879  [REsp 1.063.474-RS] ¦ stj-475-012628  [REsp 942.658-DF] ¦ stj-467-012381  [REsp 1.237.699-SC] ¦ stj-459-012088  [REsp 1.153.500-DF] ¦ stj-450-011824  [REsp 1.161.003-RS] ¦ stj-441-011553  [CC 95.776-PR] ¦ stj-434-011335  [AgRg no Ag 961.322-SP] ¦ stj-426-011021  [Rcl 3.678-AM] ¦ stj-419-010782  [REsp 1.116.460-SP] ¦ stj-413-010510  [Rel. Min. Aldir Passarinho Jun] ¦ stj-406-010249  [REsp 1.110.561-SP] ¦ stj-399-010032  [RHC 22.919-RS] ¦ stj-391-009729  [Rel. Min. Arnaldo Esteves Lima] ¦ stj-383-009453  [CC 97.456-DF] ¦ stj-376-009225  [REsp 267.229-RJ] ¦ stj-368-008948  [REsp 802.372-MG] ¦ stj-359-008669  [REsp 982.923-PR] ¦ stj-347-008324  [AgRg no Ag 951.447-SP] ¦ stj-337-008056  [CC 87.781-SP] ¦ stj-327-007836  [REsp 724.468-RS] ¦ stj-316-007568  [REsp 614.433-RJ] ¦ stj-305-007278  [REsp 639.252-PR] ¦ stj-296-007043  [REsp 157.579-RS] ¦ stj-284-006750  [Rcl 2.019-RS] ¦ stj-273-006492  [REsp 421.946-DF] ¦ stj-262-006240  [REsp 436.935-RS] ¦ stj-252-005974  [REsp 713.012-DF] ¦ stj-243-005718  [REsp 543.533-SP] ¦ stj-231-005439  [REsp 234.240-SC] ¦ stj-221-005192  [HC 25.973-RJ] ¦ stj-211-004904  [REsp 475.077-SC] ¦ stj-200-004624  [REsp 610.607-RJ] ¦ stj-189-004320  [REsp 443.310- RS, Rel. Min. Lu] ¦ stj-178-004047  [CC 29.637-MG] ¦ stj-168-003817  [REsp 313.771-MG] ¦ stj-154-003522  [REsp 362.375-SP] ¦ stj-143-003249  [RMS 12.516-PR] ¦ stj-133-002967  [EREsp 295.332-BA] ¦ stj-122-002708  [REsp 343.952-MG] ¦ stj-110-002428  [REsp 129.364-SC] ¦ stj-99-002173  [HC 12.731-SP] ¦ stj-89-001894  [REsp 286.172-SP] ¦ stj-77-001591  [CC 29.496-CE] ¦ stj-67-001324  [RMS 11.183-PR] ¦ stj-55-001082  [REsp 237.713-RS] ¦ stj-42-000834  [REsp 196.967-DF] ¦ stj-28-000529  [REsp 212.020-RJ] ¦ stj-15-000279  [REsp 197.962-SP] ¦ stj-2-000039  [HC 3.985-RJ]
+processos longos stj-570-015592 RMS 48619-" target="new">RMS 48.619-RMS 48619-" target="new">RS, Rel. Min. Maria Thereza de Assis Moura, julgado em 15/9/2015, DJe 30/9/2015 ¦ stj-566-015485 REsp 1275910-" target="new">REsp 1.275.910-REsp 1275910-" target="new">RS, Rel. Min. Mauro Campbell Marques, julgado em 4/8/2015, DJe 12/8/2 ¦ stj-566-015495 REsp 1040296-" target="new">REsp 1.040.296-REsp 1040296-" target="new">ES, Rel. originário Min. Marco Buzzi, Rel. para acórdão Min. Luis Fel ¦ stj-565-015477 REsp 1428981-" target="new">REsp 1.428.981-REsp 1428981-" target="new">PR, Rel. Min. Humberto Martins, julgado em 2/6/2015, DJe 6/8/2015. ¦ stj-565-015482 REsp 1374678-" target="new">REsp 1.374.678-REsp 1374678-" target="new">RJ, Rel. Min. Luis Felipe Salomão, julgado em 23/6/2015, DJe 4/8/2015 ¦ stj-564-015462 REsp 1366845-" target="new">REsp 1.366.845-REsp 1366845-" target="new">MG, Rel. Min. Maria Isabel Gallotti, julgado em 18/6/2015, DJe 25/6/2 ¦ stj-558-015294 REsp 1483841-" target="new">REsp 1.483.841-REsp 1483841-" target="new">RS, Rel. Min. Moura Ribeiro, julgado em 17/3/2015, DJe 27/3/2015. ¦ stj-545-014904 Rel. Min. Rogerio Schietti Cruz, julgado em 11/6/2014. ¦ stj-538-014695 Rel. Min. Mauro Campbell Marques, julgado em 26/3/2014. ¦ stj-529-014448 Rel. Min. Maria Thereza de Assis Moura, em 23/10/2013. ¦ stj-514-013934 Rel. Min. Mauro Campbell Marques, em 13/3/2013. ¦ stj-510-013830 AgRg no AgRg nos EDcl no AgRg no Ag 1.230.236-RS, Rel. Min. Mauro Campbell Marques, julgado em 6/11/2012. ¦ stj-507-013655 AgRg no REsp 1.266.098- RS, Rel. Min. Eliana Calmon, julgado em 23/10/2012. ¦ stj-501-013394 Rel. Min. Maria Thereza de Assis Moura, em 8/8/2012. ¦ stj-501-013395 Rel. Min. Maria Thereza de Assis Moura, em 8/8/2012. ¦ stj-501-013396 Rel. Min. Maria Thereza de Assis Moura, em 8/8/2012. ¦ stj-500-013343 Rel. Min. Maria Thereza de Assis Moura, em 28/6/2012. ¦ stj-500-013344 Rel. Min. Maria Thereza de Assis Moura, em 28/6/2012. ¦ stj-492-013094 Rel. Min. Sidnei Beneti, julgado em 28/2/2012. ¦ stj-491-013080 Rel. originário Min. Sebastião Reis Júnior, Rel. para acórdão Min. Maria Thereza de Assis Moura, julgado em 16/2/2012. ¦ stj-481-012790 Rel. Min. Massami Uyeda, julgado em 16/8/2011. ¦ stj-472-012551 Rel. Min. Luis Felipe Salomão, julgado em 10/5/2011. ¦ stj-464-012245 Rel. Min. Maria Thereza de Assis Moura, em 23/2/2011. ¦ stj-462-012194 EDcl nos EDcl nos Edcl no AgRg no REsp 1.031.340-RS, Rel. Min. Aldir Passarinho Junior, julgados em 8/2/2011. ¦ stj-457-012035 Rel. Min. Aldir Passarinho Junior, em 24/11/2010. ¦ stj-457-012036 Rel. Min. Aldir Passarinho Junior, em 24/11/2010. ¦ stj-453-011931 EDcl nos EDcl nos EDcl nos EDcl nos EDcl no AgRg no REsp 731.024-RN, Rel. Min. Gilson Dipp, julgado em 26/10/2010. ¦ stj-451-011859 Rel. Min. João Otávio de Noronha, em 13/10/2010. ¦ stj-444-011671 Rel. Min. Maria Thereza de Assis Moura, em 25/8/2010. ¦ stj-443-011620 Rel. Min. Aldir Passarinho Junior, em 18/8/2010. ¦ stj-437-011413 Rel. Min. Aldir Passarinho Junior, 
+sem artigo ligado: 13088
