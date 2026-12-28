@@ -21,7 +21,7 @@ def linhas(P):
         else:o.append([y,[w]])
     return [(y,sorted(l)) for y,l in o]
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
-TIT=re.compile(r'^\W*(PROVAS? (ESCRITAS? )?OBJETIVAS?( PRELIMINAR| P\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$')
+TIT=re.compile(r'^\W*(PROVAS? (ESCRITAS? )?OBJETIVAS?( PRELIMINAR| P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
@@ -49,6 +49,7 @@ def itens_ce(pdf,N,n=0):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in col:
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
+            if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
             if x<7 and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':' '.join(w[4] for w in l[1:])};I.append(cur)
                 if len(l)>1:rec=l[1][0]-L
@@ -69,7 +70,12 @@ def itens_me(pdf,N,n=0):
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;continue
             f=l[0][4].strip('()')
             if cur is not None and len(cur['o'])<5 and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
-                cur['o'].append(' '.join(w[4] for w in l[1:]));alt=1
+                cur['o'].append('');ant=l[0]
+                for w in l[1:]:
+                    if len(cur['o'])<5 and w[4]=='ABCDE'[len(cur['o'])] and w[0]-ant[2]>6 and cur['o'][-1]:cur['o'].append('')
+                    else:cur['o'][-1]=(cur['o'][-1]+' '+w[4]).strip()
+                    ant=w
+                alt=1
                 if len(l)>1:rec=l[1][0]-L
                 continue
             if cur is None:
@@ -99,12 +105,13 @@ def le(p):
         if len(K)!=P['n']:
             C=list(colunas('/tmp/pdf.pdf'));e.append(f"{len(K)} itens de {P['n']}; último: {K[-1]['q'][-50:] if K else ''}; colunas {len(C)}; início: "+' / '.join(' '.join(w[4] for w in l)[:60]+f'[{l[0][0]:.0f}]' for _,l in (C[0] if C else [])[:7]))
             if not C:e.append('títulos: '+' / '.join(x.strip()[:60] for x in subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout.split('\n') if '--' in x or x.strip().isupper())[:400])
+        G={k:v for k,v in G.items() if n0<k<=N}
         if len(G)!=P['n']:e.append(f'gabarito com {len(G)} de {P["n"]}')
         if not df:e.append('gabarito não é o definitivo')
         I+=K;g.update(G);n0=N
     for q in I:
         if len(q['q'])<(15 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
-        if not ME and not re.search(r'julgue|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
+        if not ME and not re.search(r'julg|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
         if ME and (len(q['o'])!=5 or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
