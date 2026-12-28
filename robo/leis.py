@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 27/12/2026: catalogo da Biblioteca do Senado
+# rodada de 27/12/2026: montagem dos PDFs da Biblioteca do Senado
