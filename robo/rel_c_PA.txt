@@ -1,17 +1,17 @@
 emendas citadas: [95, 96, 97, 98, 99, 100, 101, 102]
-=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '204 II', '270 XV', '285 VII']; letras 319370 -> 321668; repetidos 2
+=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317901 -> 320199; repetidos 2
   REP 99.§11: § 11. A Assembleia Legislativa poderá realizar, com a dispensa de prazos e interstícios regimentais, ... ve de forma remota, mediante regulamentação por Ato da Mesa. || § 11. acrescido pela Emenda Constitucional nº 81/2020 ... § 11. acrescido pela Emenda Constitucional nº 81/2020
   REP 285.§5: § 5º A lei estabelecerá o Plano Estadual de Cultura, de duração plurianual, visando o desenvolviment ... rá e à integração das ações do poder público que conduzem a: || § 5º Valorização da diversidade étnica e regional. ... § 5º Valorização da diversidade étnica e regional.
   SEM ROTULO 128: PROMETO MANTER, DEFENDER, CUMPRIR E FAZER CUMPRIR AS CONSTITUIÇÕES DO BRASIL E DO ESTADO DO PARÁ, OBSERVAR E FAZER OBSERVAR AS LEIS, PROMOVER O BEM GE
-  notas 243; exemplos: ica, arquitetônica, de transporte, de comunicação e digital em seus programas, projetos, serviços e obras. (Incluído pela Emenda Constitucional nº 79) ## Art. 65. (Revogado pela Emenda Constitucional nº 15)
+  notas 247; exemplos: ica, arquitetônica, de transporte, de comunicação e digital em seus programas, projetos, serviços e obras. (Incluído pela Emenda Constitucional nº 79) ##  o que dispõem os arts.39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I da Constituição Federal”. (Redação dada pela Emenda Constitucional nº 15)
   FORMA 1x (Parágrafo único, inserido pela Emenda Constitucional nº 88/23)
   FORMA 1x (Parágrafo único transformado em § 1º pela Emenda Constitucional nº 78/19)
   FORMA 1x (Artigo modificado pela Emenda Constitucional nº 102/26)
   FORMA 1x (Capítulo e artigo inseridos pela Emenda Constitucional nº 71/18)
   FORMA 1x (Parágrafo único transformado em § 1º pela Emenda Constitucional nº 11/97, mantida a redação original)
   JUIZ § 2º Implica responsabilidade a não transmissão de cargo nos casos de ausência ou impedimento. (Inconstitucional) (Parágrafo declarado inconstitucional pelo STF, no julgamento da ADI nº 687-8/PA)
+  JUIZ I - nos caso dos incisos I, II e III, do artigo anterior, de representação fundamentada da Câmara Municipal; (Retirado do inciso I a expressão “ou do Tribunal de Contas dos Municípios”, considerado Inconstitucional pelo STF, no julgamento da ADI nº 2,631-3/PA)
   JUIZ XXXII - autorizar, por dois terços de seus membros, a instauração de processo contra o Governador (Inconstitucional);
-  JUIZ XXXIII - processar e julgar o Governador e o Vice-Governador nos crimes de responsabilidade e os Secretários de Estado nos crimes da mesma natureza conexos com aqueles (Inconstitucional);
 === OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
   notas 3; exemplos: 
   JUIZ stência de título legítimo são consideradas propriedades, devendo a sua regularização, no órgão fundiário do Estado, ocorrer sem nenhum pagamento por parte do interessado. (Artigo declarado Inconstitucional em Sessão do STF realizada em 19/12/2005 (ADIn 3438))

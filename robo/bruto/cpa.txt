@@ -281,7 +281,7 @@ IV - a integração do planejamento e da execução de funções públicas de in
 V - a redução das desigualdades regionais e sociais;
 VI - a participação da sociedade civil organizada no planejamento regional, bem como na fiscalização dos serviços e funções públicas de interesse comum, na forma da lei.
 § 1º A organização regional será regulamentada mediante lei complementar que, dentre outras disposições, instituirá a regionalização administrativa e estabelecerá seus limites, competências e sedes.
-§ 2º O Estado poderá, mediante lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por grupamentos de Municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum. ▪ V. lei complementar nº 27/95, que institui a Região Metropolitana de Belém (alterada pela lei complementar nº 72/2010 e pela lei complementar nº 76/2011) ▪ V. lei complementar nº 79/2012, que institui a Região Metropolitana de Santarém
+§ 2º O Estado poderá, mediante lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por grupamentos de Municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.
 § 3º Os Municípios que integrarem grupamentos previstos neste artigo não poderão nem terão limitada sua autonomia política, financeira e administrativa.
 TÍTULO IV
 DA ORGANIZAÇÃO MUNICIPAL
@@ -373,7 +373,8 @@ III - não tiver sido aplicado o mínimo exigido da receita municipal na manuten
 IV - o Tribunal de Justiça do Estado der provimento a representação para assegurar a observância de princípios indicados nesta Constituição, ou para prover a execução de lei, de ordem ou de decisão judicial.
 Parágrafo único. Durante o período de intervenção, a lei orgânica não poderá ser alterada, salvo se a intervenção foi decretada em decorrência de fatos gerados pela ilegalidade ou inconstitucionalidade da mesma.
 Art. 85. A decretação da intervenção dependerá:
-I - nos caso dos incisos I, II e III, do artigo anterior, de representação fundamentada da Câmara Municipal; ▪ Retirado do inciso I a expressão “ou do Tribunal de Contas dos Municípios”, considerado Inconstitucional pelo STF, no julgamento da ADI nº 2,631-3/PA II - no caso do inciso IV, do artigo anterior, de solicitação do Tribunal de Justiça do Estado.
+I - nos caso dos incisos I, II e III, do artigo anterior, de representação fundamentada da Câmara Municipal; (Retirado do inciso I a expressão “ou do Tribunal de Contas dos Municípios”, considerado Inconstitucional pelo STF, no julgamento da ADI nº 2,631-3/PA)
+II - no caso do inciso IV, do artigo anterior, de solicitação do Tribunal de Justiça do Estado.
 § 1º O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e que, se couber, nomeará o interventor, será submetido à apreciação da Assembleia Legislativa, no prazo de vinte e quatro horas.
 § 2º Se não estiver funcionando a Assembleia Legislativa, far-se-á convocação extraordinária, no mesmo prazo de vinte e quatro horas.
 § 3º No caso do art. 84, IV, dispensada a apreciação pela Assembleia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
@@ -541,7 +542,7 @@ III - leis ordinárias;
 IV - leis delegadas;
 V - decretos legislativos;
 VI - resoluções.
-Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis. ▪ V. lei complementar nº 65/08
+Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
 Subseção II
 Da emenda à Constituição
 Art. 103. A Constituição poderá ser emendada mediante proposta:
@@ -833,7 +834,7 @@ Art. 154. Cada Município é sede de comarca.
 Seção II
 Do Tribunal de Justiça
 Art. 155. O Tribunal de Justiça, com jurisdição em todo o Estado e sede na Capital, compõe-se de Desembargadores, em número fixado em lei de sua iniciativa, na forma do art. 160, VIII, a, desta Constituição.
-Parágrafo único. O acesso ao Tribunal de Justiça far-se-á por antiguidade e merecimento, alternadamente, dentre os juízes de última entrância, observado o disposto no art. 156 desta Constituição. .▪ Artigo com redação determinada pela Emenda Constitucional nº 92/2024
+Parágrafo único. O acesso ao Tribunal de Justiça far-se-á por antiguidade e merecimento, alternadamente, dentre os juízes de última entrância, observado o disposto no art. 156 desta Constituição. (Redação dada pela Emenda Constitucional nº 92)
 Art. 156. Um quinto dos lugares do Tribunal de Justiça será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla pelos órgãos de representação das respectivas classes.
 Parágrafo único. Recebidas as indicações, o Tribunal formará lista tríplice, enviando-a ao Poder Executivo, que, nos vinte dias subsequentes, escolherá um de seus integrantes para nomeação.
 Art. 157. Nos crimes comuns e nos de responsabilidade, os Desembargadores serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
@@ -854,7 +855,7 @@ VII - conceder licença, férias e outros afastamentos a seus membros e aos juí
 VIII - propor à Assembleia Legislativa, observado o disposto no art. 169 da Constituição Federal:
 a) a alteração do número de seus membros;
 b) a criação e extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhe forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes, ressalvados o disposto no art. 48, XV da Constituição Federal; (Redação dada pela Emenda Constitucional nº 15)
-c) a alteração da organização e da divisão judiciárias. ▪ V. lei complementar nº 14/93
+c) a alteração da organização e da divisão judiciárias.
 Art. 161. Além das outras atribuições previstas nesta Constituição, compete ao Tribunal de Justiça:
 I - processar e julgar, originariamente:
 a) o Vice-Governador, os Secretários de Estado, ressalvados o disposto no art. 142, os Prefeitos, os Juízes Estaduais, os Membros do Ministério Público e da Defensoria Pública1, observado o art. 92, XXXIV, nos crimes comuns e de responsabilidade; (Redação dada pela Emenda Constitucional nº 50)
@@ -895,7 +896,7 @@ Dos Juízes de Direito
 Art. 164. Os Juízes de Direito integram a magistratura de carreira e exercem a jurisdição comum estadual de primeiro grau, nas comarcas e juízos.
 Art. 165. A nomeação dos Juízes de Direito será feita pelo Presidente do Tribunal de Justiça, respeitada a ordem de classificação no concurso.
 Art. 166. As comarcas se classificam em entrâncias, sendo a da capital de terceira entrância e as demais, de terceira, segunda e primeira entrâncias, conforme dispuser a lei.
-Art. 167. Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias. ▪ V. lei complementar nº 14/93 - cria Varas privativas nas áreas do Direito Agrário, Minerário e Ambiental (Redação dada pela Emenda Constitucional nº 30)
+Art. 167. Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias. (Redação dada pela Emenda Constitucional nº 30)
 § 1º A lei de organização judiciária definirá a competência dos juízes referidos neste artigo que, ressalvada a competência privativa da Justiça Federal, poderá abranger os processos relativos:
 a) ao Estatuto da Terra, Código Florestal e legislações complementares; (Redação dada pela Emenda Constitucional nº 30)
 b) à política agrícola, agrária e fundiária, nos termos previstos pelas Constituições Federal e Estadual; (Redação dada pela Emenda Constitucional nº 30)
@@ -1083,7 +1084,8 @@ III - os orçamentos anuais;
 § 4º A lei de diretrizes orçamentárias será apresentada até o dia trinta de abril e apreciada pela Assembleia Legislativa até o dia trinta de junho.
 § 5º Os orçamentos anuais serão submetidos à apreciação da Assembleia Legislativa até o dia trinta de setembro e aprovados até o final da sessão legislativa, sendo que o respectivo projeto-de-lei será acompanhado de demonstrativo regionalizado e setorizado das receitas e despesas.
 § 6º O Poder Executivo publicará e enviará ao Poder Legislativo, até trinta dias após o encerramento de cada trimestre, relatório resumindo a execução orçamentária da administração direta e indireta.
-§ 7º Para efeito de redução de desequilíbrios inter-regionais, fica instituído o Programa Especial de Investimento, constituído de parcelas de recursos de diversas fontes a serem definidas na lei orçamentária anual. ▪ V. lei complementar nº 10/92 - dispõe sobre a aplicação, o repasse e os critérios de rateio do programa especial de investimentos I - dos recursos destinados ao Programa de que trata este parágrafo setenta e cinco por cento serão aplicados em programas de apoio às Prefeituras Municipais, de acordo com critérios de rateio a serem definidos em lei complementar estadual;
+§ 7º Para efeito de redução de desequilíbrios inter-regionais, fica instituído o Programa Especial de Investimento, constituído de parcelas de recursos de diversas fontes a serem definidas na lei orçamentária anual.
+I - dos recursos destinados ao Programa de que trata este parágrafo setenta e cinco por cento serão aplicados em programas de apoio às Prefeituras Municipais, de acordo com critérios de rateio a serem definidos em lei complementar estadual;
 II - caberão, também, à lei complementar estadual a definição dos critérios de aplicação e as normas de repasse dos recursos do Programa, sendo vedada a sua destinação em despesas correntes.
 § 8º Os Poderes Judiciário e Legislativo, bem como o Tribunal de Contas do Estado, o Tribunal de Contas dos Municípios, o Ministério Público e a Defensoria Pública, publicarão, também, seus relatórios, nos termos desta Constituição. (Redação dada pela Emenda Constitucional nº 78)
 § 9º Os planos e programas estaduais, regionais e setoriais, previstos nesta Constituição, serão elaborados em consonância com o plano plurianual, e apreciados pela Assembleia Legislativa, que criará mecanismos de fiscalização adequada para sua fiel observância.
@@ -1173,8 +1175,8 @@ Capítulo III
 DA TRIBUTAÇÃO
 Seção I
 Dos princípios gerais
-Art. 216. O sistema tributário será exercido pelo disposto na Constituição Federal, em leis complementares, nesta Constituição e em leis ordinárias. ▪ V. lei Complementar nº 78/2011, que institui a Lei Orgânica da Administração Tributária do Estado do Pará
-Parágrafo único. Lei Complementar, respeitados os princípios da Constituição Federal e suas leis pertinentes, estabelecerá o Código de Defesa do contribuinte, no âmbito do Estado do Pará. ▪ V. lei complementar nº 58/06, que estabelece o Código de Direitos, garantias e obrigações do contribuinte do Estado do Pará (alterada pela LC 59/06) (Incluído pela Emenda Constitucional nº 28)
+Art. 216. O sistema tributário será exercido pelo disposto na Constituição Federal, em leis complementares, nesta Constituição e em leis ordinárias.
+Parágrafo único. Lei Complementar, respeitados os princípios da Constituição Federal e suas leis pertinentes, estabelecerá o Código de Defesa do contribuinte, no âmbito do Estado do Pará. (Incluído pela Emenda Constitucional nº 28)
 Art. 217. O Estado e os Municípios poderão instituir os seguintes tributos:
 I - impostos de sua competência;
 II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos de sua atribuição, específicos e divisíveis, prestados ao contribuinte ou postos à sua disposição;
@@ -1448,7 +1450,7 @@ Art. 243. O Estado participará da administração da política fundiária, prop
 Art. 244. Compete ao Estado a elaboração de uma política especifica para o setor pesqueiro, industrial e artesanal, priorizando este último e a aquicultura, propiciando os mecanismos necessários à sua viabilização, preservação e integral aproveitamento de seus recursos, inclusive da fauna acompanhante da pesca industrial.
 § 1º O Estado garantirá, através de ações e dotações orçamentárias, programas específicos de crédito, pesquisa, assistência técnica e extensão pesqueira.
 § 2º Caberá ao Estado criar mecanismos que garantam a comercialização direta entre pescadores e consumidores.
-§ 3º É proibida a pesca de arrasto ou qualquer outra modalidade predatória nos rios, lagos, estuários e no litoral do Estado, neste caso até o limite mínimo de dez milhas náuticas da costa. ▪ V. lei complementar nº 17/94 - dispõe sobre a instalação, ampliação e operacionalização das indústrias de pesca pelo sistema de arrasto
+§ 3º É proibida a pesca de arrasto ou qualquer outra modalidade predatória nos rios, lagos, estuários e no litoral do Estado, neste caso até o limite mínimo de dez milhas náuticas da costa.
 § 4º A lei disporá sobre os períodos e áreas de pesca, assegurada a participação dos órgãos de representação dos pescadores artesanais, empresas e trabalhadores na indústria da pesca na definição desses períodos e áreas, objetivando preservar a fauna aquática.
 § 5º A pesca artesanal, dado seu caráter social, é considerada atividade prioritária, devendo o Estado proporcionar condições de desenvolvimento desse setor através de regulamentação própria.
 Capítulo IV
@@ -1699,7 +1701,7 @@ VII - noções de direitos humanos. (Incluído pela Emenda Constitucional nº 22
 § 3º O Poder Público oferecerá ensino regular noturno adequado às condições do educando, cujos currículos, qualquer que seja a escola, deverão se adequar às necessidades do aluno trabalhador, respeitados os conteúdos e a carga horária mínimos dispostos em lei.
 § 4º O ensino de história levará em conta, prioritariamente, as contribuições das diversas culturas e etnias para a formação do povo paraense, e o de geografia, as peculiaridades locais e regionais, respeitados os conteúdos e a carga horária mínimos dispostos em lei.
 Art. 277-A. O ensino da língua espanhola será incluído nos currículos escolares a partir dos itinerários formativos, constituindo-se em disciplina obrigatória, no âmbito do Estado do Pará. (Incluído pela Emenda Constitucional nº 83)
-Art. 278. O ensino será organizado em sistema estadual, constituído pelas instituições públicas ou privadas existentes no Estado, que prestem serviços continuados de instrução para a população, pelos Órgãos colegiados, normativos, técnicos ou fiscalizadores e pelos Órgãos do Poder Executivo encarregados de executar as políticas educacionais. ▪ V. lei 6.170/98 que regulamenta o sistema estadual de ensino (alterada pela lei 9.104/2020)
+Art. 278. O ensino será organizado em sistema estadual, constituído pelas instituições públicas ou privadas existentes no Estado, que prestem serviços continuados de instrução para a população, pelos Órgãos colegiados, normativos, técnicos ou fiscalizadores e pelos Órgãos do Poder Executivo encarregados de executar as políticas educacionais.
 § 1º Constitui base do sistema estadual hierarquizado e descentralizado de educação a rede pública regular de ensino custeada pelo Estado do Pará e seus Municípios, para a qual reverterão todas as prioridades de ação em âmbito municipal e estadual.
 § 2º As escolas públicas federais localizadas no Estado integram o sistema como associadas, obedecendo, entretanto, à normatização específica da área federal.
 § 3º Integram o Sistema Estadual de Educação, nos termos da lei: (Redação dada pela Emenda Constitucional nº 89)
@@ -1808,7 +1810,7 @@ Art. 290. O Estado manterá um conselho estadual específico para ciência, tecn
 I - opinar, obrigatoriamente, sobre a política estadual de ciência, tecnologia e inovação; (Redação dada pela Emenda Constitucional nº 69)
 II - opinar, previamente, sobre a proposta orçamentária para o setor;
 III - avaliar a execução das atividades de pesquisas financiadas com recursos estaduais.
-Art. 291. Lei complementar fixará a forma pela qual o Estado do Pará exercerá a faculdade prevista no § 5º do art. 218 da Constituição Federal, respeitado o limite mínimo de três décimos por cento da receita orçamentária. ▪ V. lei complementar nº 61/2007 - institui a Fundação Amazônia Paraense de Amparo à Pesquisa – FAPESPA (alterada pelas Leis Complementares nº s 82/12 e 98/15)
+Art. 291. Lei complementar fixará a forma pela qual o Estado do Pará exercerá a faculdade prevista no § 5º do art. 218 da Constituição Federal, respeitado o limite mínimo de três décimos por cento da receita orçamentária.
 § 1º Aplicação dos recursos a que se refere este artigo far-se-á através de instituição específica de amparo ao desenvolvimento da pesquisa, ciência, tecnologia e inovação, nos termos da lei.
 § 2º À instituição a que se refere o parágrafo anterior incumbe gerir, com exclusividade, os recursos que lhe foram destinados e será denominada Fundação Amazônia de Amparo a Estudos de Ciência, Tecnologia e Inovação do Pará. (Redação dada pela Emenda Constitucional nº 69)
 Capítulo V
@@ -1838,7 +1840,7 @@ Art. 295. A família, base da sociedade, tem especial proteção do Estado.
 § 2º À família será garantida a livre opção quanto ao tamanho da prole, competindo ao Estado apoiar a população na operacionalização do planejamento familiar, reconhecida a maternidade e a paternidade como relevantes funções sociais.
 § 3º O Poder Público assegurará a assistência à família e a cada um de seus integrantes, criando mecanismos para impedir a violência no âmbito de suas relações.
 § 4º A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
-§ 5º Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos de qualquer natureza, urbanos, metropolitanos, rurais ou intermunicipais, mediante a simples apresentação de carteira de identidade ou documento similar, punível o descumprimento com sanções administrativas, sem prejuízo de outras cominações legais. ▪ V. lei complementar nº 15/94 que regulamenta o § 5º do art. 295 da Constituição Estadual
+§ 5º Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos de qualquer natureza, urbanos, metropolitanos, rurais ou intermunicipais, mediante a simples apresentação de carteira de identidade ou documento similar, punível o descumprimento com sanções administrativas, sem prejuízo de outras cominações legais.
 Art. 296. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente, ao jovem e ao idoso, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. (Redação dada pela Emenda Constitucional nº 54)
 § 1º A proteção à vida é feita mediante a efetivação de política social pública que resguarde o nascimento e o desenvolvimento sadio e harmonioso da pessoa humana, em condições dignas de sobrevivência.
 § 2º A criança, o adolescente, o jovem e o idoso gozam de proteção especial, oportunidades e facilidades, estabelecidas por lei ou por outros meios, a fim de lhes facultar desenvolvimento físico, mental, moral, espiritual e social, de forma sadia, em condições de liberdade e dignidade. (Redação dada pela Emenda Constitucional nº 54)
@@ -1878,9 +1880,9 @@ Art. 301. A política penitenciária do Estado tem como objetivo a reeducação 
 § 2º A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado.
 § 3º Às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação, devendo o estabelecimento prisional ter uma creche contígua, atendida por pessoal especializado, para menores até seis anos, garantido o acompanhamento da mãe.
 § 4º O preso terá acesso às informações prestadas pelos meios de comunicação social e, na forma da lei, o direito de receber visitas.
-§ 5º ▪ § 5º revogado pela Emenda Constitucional nº 15/99 (REVOGADO)
-§ 6º ▪ § 6º revogado pela Emenda Constitucional nº 15/99 (REVOGADO)
-§ 7º ▪ § 7º revogado pela Emenda Constitucional nº 15/99 (REVOGADO)
+§ 5º (Revogado pela Emenda Constitucional nº 15)
+§ 6º (Revogado pela Emenda Constitucional nº 15)
+§ 7º (Revogado pela Emenda Constitucional nº 15)
 TÍTULO X
 DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
 Art. 302. Para os cargos e funções que dependem da aprovação da Assembleia Legislativa para nomeação de seus ocupantes, é vedada a interinidade por período superior a sessenta dias.
@@ -1944,7 +1946,7 @@ I - Composição paritária entre Poder Público e sociedade civil, na forma da 
 II - renovação bienal, à razão de um terço de dois terços de cada vez, mantida a proporcionalidade do inciso I, acima, na forma da lei;
 III - eletividade dos representantes da sociedade civil, através de suas entidades, inclusive sindicais, nos termos da lei.
 Art. 322. Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras, é reconhecida a propriedade definitiva, devendo o Estado emitirlhes títulos respectivos no prazo de um ano, após promulgada esta Constituição.
-Art. 323. Aos servidores civis e militares fica assegurado o direito de não comparecer ao trabalho a partir do nonagésimo primeiro dia subsequente ao do protocolo do requerimento de aposentadoria ou de transferência para a reserva, sem prejuízo da percepção de sua remuneração, caso não sejam antes cientificados do indeferimento, na forma da lei. ▪ V. lei complementar nº 04/90 - dispõe sobre o desligamento do trabalho, por parte do servidor público.
+Art. 323. Aos servidores civis e militares fica assegurado o direito de não comparecer ao trabalho a partir do nonagésimo primeiro dia subsequente ao do protocolo do requerimento de aposentadoria ou de transferência para a reserva, sem prejuízo da percepção de sua remuneração, caso não sejam antes cientificados do indeferimento, na forma da lei.
 Art. 324. São gratuitos para os reconhecidamente pobres, na forma da lei:
 a) o registro civil de nascimento e a respectiva certidão; b) o registro e a certidão de óbito;
 c) o registro e a certidão de casamento;

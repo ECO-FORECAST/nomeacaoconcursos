@@ -1,28 +1,15 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287042 -> 288463; repetidos 5
-=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69504 -> 69456; repetidos 1
-=== OK Constituição do Acre: 229 partes, até 223, faltam [], [] ['137 III']; letras 181727 -> 182481; repetidos 1
-=== OK ADCT do Acre: 44 partes, até 43, faltam [], [] []; letras 19578 -> 19530; repetidos 0
-=== REPROVADA Constituição do Espírito Santo: 299 partes, até 283, faltam [273], ['faltam artigos [273]'] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18509 letras']; letras 296817 -> 297897; repetidos 1
+=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18509 letras']; letras 296824 -> 297965; repetidos 1
 === OK ADCT do Espírito Santo: 65 partes, até 65, faltam [], [] []; letras 26112 -> 26064; repetidos 0
-=== OK Constituição de Sergipe: 285 partes, até 281, faltam [], [] []; letras 230427 -> 231800; repetidos 0
-=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 28743 -> 28695; repetidos 0
-=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '204 II', '270 XV', '285 VII']; letras 319370 -> 321668; repetidos 2
+=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317901 -> 320199; repetidos 2
 === OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
-=== REPROVADA Constituição do Amapá: 366 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2', '95 IV', '266 III', '266 III']; letras 311905 -> 315963; repetidos 0
-=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 23801 -> 23746; repetidos 0
-=== OK Constituição do Maranhão: 294 partes, até 276, faltam [], [] ['22 §4']; letras 229336 -> 230431; repetidos 0
-=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31817 -> 31769; repetidos 0
-=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 291325 -> 292753; repetidos 0
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 267865 -> 269069; repetidos 0
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33228 -> 33180; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 289492 -> 290920; repetidos 0
 === OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38450 -> 38402; repetidos 0
 === OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '26 II', '29 II', '70 VI', '73 V', '95 V', '98 II', '99 III', '135 IV', '144-A VI', '144-A IX']; letras 230111 -> 231152; repetidos 0
-=== REPROVADA ADCT do Rio Grande do Norte: 35 partes, até 36, faltam [34], ['faltam artigos [34]'] []; letras 17617 -> 17569; repetidos 0
-=== REPROVADA Constituição do Ceará: 356 partes, até 336, faltam [], ['artigo dentro do art. 30: Art. .9 (Declarado inconstitucional, em controle c', 'artigo dentro do art. 109: Art.. .54 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 110: Art.. .55 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 111: Art.. .56 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 112: Art.. .57 I – propor ao Tribunal de Justiça, para ', 'artigo dentro do art. 113: Art.. .58 (Revogado pela Emenda Constitucional nº '] ['5 V', '16 XII', '49 XXII', '90 II', '130 II', '130 VIII', '131 II', '135 III', '215 VI', '259 IV', '1 rubricas (189: . Do Corpo de Bombeiros. (Inserido pela Emenda constituciona)']; letras 382487 -> 383398; repetidos 0
-=== OK ADCT do Ceará: 52 partes, até 50, faltam [], [] []; letras 43972 -> 43924; repetidos 0
-=== REPROVADA Constituição de Alagoas: 6 partes, até 5, faltam [], ['918 linhas de fora: Seção II X – aplicar suas rendas, observados os deveres de p / VII - criar, organizar e suprimir distritos, guardada a legi / III - pelo exercício de administração própria, no que concer / I - zelar pela guarda da Constituição, das leis e das instit', 'rubrica longa no art. 3: V - promover e estimular, com a colaboração da sociedade, am'] ['5 II', '5 III', '1 rubricas (3: V - promover e estimular, com a colaboração da sociedade, am)']; letras 194692 -> 3176; repetidos 330
-=== REPROVADA ADCT de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 33130 -> 0; repetidos 2
-diarios 0
+=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 17906 -> 17858; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
