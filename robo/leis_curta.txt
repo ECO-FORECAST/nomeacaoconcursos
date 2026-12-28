@@ -1,6 +1,13 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-STF: TJSC: 368 temas, até 368, faltam [] [('igual', 192), ('só na Bahia', 109), ('DIFERENTE', 41), ('tem suspensão', 8), ('só em SC', 7), ('sem tese Afetado', 6), ('sem tese Cancelado', 3), ('sem tese ', 2)]
+infstj: mbda g,S,rel,dia:__import__('estados').tocantins(g,S,rel,dia,False)),('dudh',dudh)):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/informativos.py", line 186, in stj
+    s, c, b = pega(ED.format(f'{n:04d}'))
+                   ^^
+UnboundLocalError: cannot access local variable 'ED' where it is not associated with a value
+
+STF: TJSC: 1477 temas, até 1477, faltam [] [('igual', 603), ('sem RG ou cancelado', 492), ('só TJSC Afetado', 134), ('diferente', 118), ('igual, com suspensão', 27), ('só TJSC Trânsito em julgado', 24), ('só TJSC Sem repercussão geral', 21), ('quase igual', 18), ('só SC tem tese', 12), ('só TJSC Acórdão publicado', 10), ('só BA tem tese', 8), ('só TJSC Mérito julgado', 6), ('só TJSC Em julgamento', 4)]
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -20,4 +27,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Informativos do STJ: 115 edições guardadas, até a 914
+
