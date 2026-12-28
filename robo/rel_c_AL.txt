@@ -1,62 +1,60 @@
 emendas citadas: [42, 43, 44, 45, 46, 47, 48, 50]
-=== REPROVADA Constituição de Alagoas: 292 partes, até 288, faltam [63], ['faltam artigos [63]', 'rubrica longa no art. 13: Houve um erro material, porquanto o último inciso deve ser t', 'rubrica longa no art. 14: Em virtude da nova redação dada ao art. 18, § 4º da Constitu', 'rubrica longa no art. 51: Suspensa a eficácia da expressão “Os proventos da inatividad', 'artigo dentro do art. 52: Art. 52. O benefício da pensão por morte correspon', 'rubrica longa no art. 62: Houve um erro material, porquanto se entende que o legislado'] ['68 II', '86 II', '97 IX', '104 §1', '134 IV', '134 VI', '134 VIII', '145 IV', '213 V', '15 rubricas (13: Houve um erro material, porquanto o último inciso deve ser t | 51: Suspensa a eficácia da expressão “Os proventos da inatividad | 58: Este artigo deve ser interpretado em consonância com as disp)']; letras 257283 -> 250013; repetidos 83
-  REP 2.I: I - assegurar a dignidade da pessoa humana, mediante a preservação dos direitos invioláveis a ela in ...  bem comum;. (Redação dada pela Emenda Constitucional nº 23) || I - assegurar a dignidade da pessoa humana, mediante a preservação dos direitos invioláveis a ela in ... nte a preservação dos direitos invioláveis a ela inerentes;”
-  REP 49.II: II - piso vencimental nunca inferior a 1/40 (um quarenta avos) da maior remuneração estadual fixada  ...  nº 15/1996: (Redação dada pela Emenda Constitucional nº 28) || II - piso vencimental nunca inferior a 1/40 (um quarenta avos) do maior vencimento base ou soldo, e  ... salvadas a gratificação natalina e a remuneração de férias;”
-  REP 49.II: II - piso vencimental nunca inferior a 1/40 (um quarenta avos) do maior vencimento base ou soldo, e  ... salvadas a gratificação natalina e a remuneração de férias;” || II - piso vencimental nunca inferior a 1/40 (um quarenta avos) do maior vencimento-base ou soldo, e  ...  máxima, a gratificação natalina e a remuneração de férias;”
-  REP 49.II: II - piso vencimental nunca inferior a 1/40 (um quarenta avos) do maior vencimento-base ou soldo, e  ...  máxima, a gratificação natalina e a remuneração de férias;” || II - fixação, em lei ordinária, de relação entre a maior e menor retribuição, bem assim do limite má ... o Secretário de Estado e ao Desembargador, respectivamente.”
-  REP 49.V: V - abono-família, pago em razão do dependente do trabalhador de baixa renda nos termos da lei;. (Re ... mos da lei;. (Redação dada pela Emenda Constitucional nº 31) || V - abono-família, em relação a cada um dos seus dependentes, em valor nunca inferior a dez por cent ... der Executivo Estadual, observado o disposto no art. 55, I;”
-  REP 49.VII: VII - licença à maternidade sem prejuízo do cargo, de função ou de emprego ocupado, com duração de c ... ho adotivo;. (Redação dada pela Emenda Constitucional nº 34) || VII - licença à maternidade, sem prejuízo do cargo, de função ou do emprego ocupado, com duração de  ...  por determinação judicial ou recebê-la como filho adotivo;”
-  REP 49.XI: XI - percepção dos vencimentos e salários até o dia 10 (dez) do mês subsequente ao vencido.. (Redaçã ...  ao vencido.. (Redação dada pela Emenda Constitucional nº 3) || XI - Percepção dos vencimentos e salários no último qüinqüídio do mês a que corresponder a remuneraç ...  último qüinqüídio do mês a que corresponder a remuneração”.
-  REP 52: Art. 52. As pensões pagas pelo Instituto de Previdência e Assistência dos Servidores do Estado de Al ... nstituição.. (Redação dada pela Emenda Constitucional nº 28) || Art. 52. O benefício da pensão por morte corresponderá à totalidade da remuneração do servidor civil ... uição, respeitadas quaisquer mutações sobrevindas ao cargo.”
-  REP 57.II: II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos d ... mplementar;. (Redação dada pela Emenda Constitucional nº 40) || II - compulsoriamente, aos setenta anos de idade, com proventos proporcionais ao tempo de serviço;” ...  de idade, com proventos proporcionais ao tempo de serviço;”
-  SEM ROTULO 2: REDAÇÃO ORIGINAL:
-  SEM ROTULO 14: NOTA:
-  SEM ROTULO 14: Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e nomes de entidades ou órgãos, deve vir com a sua letra inicia
-  SEM ROTULO 15: NOTA:
-  SEM ROTULO 15: Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e nomes de entidades ou órgãos, deve vir com a sua letra inicia
-  SEM ROTULO 45: NOTA:
-  SEM ROTULO 45: Inciso com pedido de Suspensão liminar indeferido, por maioria, na ADI nº 127-2-MC. Julgada pelo Pleno do STF em 20/11/1989. Publicada no DJ, de 04/12
-  SEM ROTULO 47: REDAÇÃO ORIGINAL:
-  notas 164; exemplos: vos) da maior remuneração estadual fixada em lei;. REDAÇÃO DADA PELA EMENDA CONSTITUCIONAL nº 15/1996: (Redação dada pela Emenda Constitucional nº 28) ## raticados fora do recinto da Assembleia Legislativa, que sejam incompatíveis com a execução da medida. (Redação dada pela Emenda Constitucional nº 26)
+=== REPROVADA Constituição de Alagoas: 287 partes, até 288, faltam [63, 66, 67, 68, 69, 107], ['faltam artigos [63, 66, 67, 68, 69, 107]', '2 linhas de fora: 32/2007). / 13/1995).', 'rubrica longa no art. 45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007: ', 'rubrica longa no art. 64: § 1º As patentes, conferidas pelo Governador do Estado, com ', 'artigo dentro do art. 104: Art. 104. O Vice-Governador substituirá o Governad', 'rubrica longa no art. 108: I - nomear e exonerar os Secretários de Estado; II - exercer'] ['86 II', '97 IX', '104 §1', '134 IV', '134 VI', '134 VIII', '145 IV', '213 V', '3 rubricas (45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007:  | 64: § 1º As patentes, conferidas pelo Governador do Estado, com  | 108: I - nomear e exonerar os Secretários de Estado; II - exercer)']; letras 216366 -> 211949; repetidos 18
+  REP 49.XVI: XVI - o valor bruto da remuneração e do subsídio dos ocupantes de cargos, funções e empregos público ... de Justiça.. (Redação dada pela Emenda Constitucional nº 28) || XVI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administraç ... inciso aos subsídios dos Deputados Estaduais e Vereadores. (
+  REP 62.§1: § 1º A participação no lucro de exercício à conta do resultado superavitário dos balanços financeiro ... ministração da empresa, respeitado critério definido em lei. || § 1º As patentes, conferidas pelo Governador do Estado, com as prerrogativas, os direitos e os dever ... rmados, sendo-lhes privativos os títulos e postos militares.
+  REP 62.§2: § 2º Na composição dos órgãos colegiados das Autarquias, Fundações Públicas, Empresas Públicas e Soc ... s de classe, em lista tríplice constituída mediante eleição. || § 2º O militar da ativa que aceitar cargo público civil permanente, ressalvada a hipótese de cargo d ... ara a reserva, com os direitos e deveres definidos em lei. (
+  REP 82.§u: Parágrafo único. Expedida a resolução, promoverá o Poder Legislativo, junto ao órgão competente, as  ... ndo à apuração da responsabilidade do agente do ato abusivo. || Parágrafo único. com eficácia suspensa, por decisão unânime, pela ADI nº 127-2-MC, julgada pelo Plen ... cada no DJ, de 4/12/ 1992. Resultado: Aguardando julgamento.
+  REP 88.§1: § 1º Se, no caso deste artigo, a Assembleia Legislativa não se manifestar, em até quarenta e cinco d ... ação sobre os demais assuntos, para que se ultime a votação. || § 1º Indicado e justificado o pedido de urgência na mensagem enviada a Assembleia Legislativa, se es ... o constitucional determinado, até que se ultime a votação. (
+  REP 95.§7: § 7º Caso não existam, no momento da vacância do cargo, Membros do Ministério Público junto ao Tribu ... m definida neste artigo, será ela sucessivamente renovada. ( || § 7º Cumprida ordem definida neste artigo, será ela sucessivamente renovada.” ... em definida neste artigo, será ela sucessivamente renovada.”
+  REP 104: Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá na hipótese ... e impedimento e o sucederá na hipótese de vacância do cargo. || Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá no de vacân ... vernador no caso de impedimento e o sucederá no de vacância.
+  REP 104.§1: § 1º Impedidos o Governador e o Vice-Governador do Estado, serão sucessivamente chamados ao exercíci ... va Estadual e o Presidente do Tribunal de Justiça do Estado. || § 1º Impedidos o Governador e o Vice-Governador do Estado ou vagos os respectivos cargos, serão cham ... ssembleia Legislativa e o Presidente do Tribunal de Justiça.
+  REP 104.§2: § 2º Vagos os cargos de Governador e de Vice-Governador do Estado, proceder-se-á na conformidade do  ... a preenchê-los, noventa dias após a abertura da última vaga. || § 2º Estando vago o cargo de Vice-Governador, far-se-á eleição do seu sucessor, cabendo à Assembleia ... se-á eleição do seu sucessor, cabendo à Assembleia elegê-lo.
+  FALTA 66: CONSTITUIÇÃO DO ESTADO DE ALAGOAS / Art. 66. Aos policiais militares inativados por incapacidade temporária ou defin / fica assegurado direito ao auxílio invalidez, na forma do que dispuser a lei.
+  FALTA 67: fica assegurado direito ao auxílio invalidez, na forma do que dispuser a lei. / Art. 67. O sistema de remuneração do pessoal da Polícia Militar será estabelecid / em  lei,  não  podendo  o  soldo  do  posto  de  Coronel  ser  inferior  a  quar
+  FALTA 68: Das Disposições Gerais / Art. 68. O Poder Legislativo do Estado é exercido pela Assembleia Legislativa, q / se compõe de deputados eleitos pelo povo, através de voto direto e secreto, segu
+  FALTA 69: III – a Coordenação Geral para Assuntos Legislativos. / Art. 69. A Assembleia Legislativa Estadual, reunir-se-á, anualmente, na Capital  / Estado, de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro. (Re
+  FALTA 69: REDAÇÃO ORIGINAL: / “Art. 69. A Assembleia Legislativa reunir-se-á, anualmente, na Capital do Estado / dezembro.”
+  FALTA 107: Das Atribuições do Governador e do Vice-Governador / Art. 107. Compete privativamente ao Governador do Estado: / I – nomear e exonerar os Secretários de Estado;
+  SEM ROTULO 74: 26/2002).
+  SEM ROTULO 74: 26/2002).
+  SEM ROTULO 74: 26/2002).
+  SEM ROTULO 95: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 30/2003:
+  SEM ROTULO 177: 44/2019). REDAÇÃO DADA PELA EMENADA CONSTITUCINAL nº 27/2002:
+  SEM ROTULO 244: 48/2020).
+  notas 98; exemplos: ração mensal, ao Secretário de Estado, ao Deputado Estadual e ao Desembargador do Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 28) ## Art. 159-A. À Defensoria Pública é assegurada autonomia administrativa e funcional, cabendo-lhe:. (Redação dada pela Emenda Constitucional nº 32)
   JUIZ I - (Declarado Inconstitucional, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, julgada em 12/06/2017, publicada no Diário de Justiça Eletrônico – DJE nº 126, de 13/06/2017)
   JUIZ l, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, (em sede de Embargos de Declaração), julgada em 17/10/2017, publicado no Diário de Justiça Eletrônico – DJE nº 239, de 19/10/2017)
-=== REPROVADA ADCT de Alagoas: 41 partes, até 41, faltam [], ['rubrica longa no art. 22: Artigo com eficácia suspensa, por unanimidade, até decisão f', 'rubrica longa no art. 37: Artigo com eficácia suspensa, por unanimidade, até decisão f'] ['2 rubricas (22: Artigo com eficácia suspensa, por unanimidade, até decisão f | 37: Artigo com eficácia suspensa, por unanimidade, até decisão f)']; letras 25656 -> 24944; repetidos 0
-  SEM ROTULO 12: REDAÇÃO ORIGINAL:
-  SEM ROTULO 12: REDAÇÃO ORIGINAL:
-  SEM ROTULO 12: REDAÇÃO ORIGINAL:
-  SEM ROTULO 12: REDAÇÃO ORIGINAL:
-  SEM ROTULO 12: “Parágrafo único. Cumprida a ordem definida neste artigo, será ela sucessivamente renovada.”
-  SEM ROTULO 16: NOTA:
-  SEM ROTULO 16: Artigo com eficácia suspensa, por unanimidade, até decisão final da ação, pela ADI nº 362-3-MC, julgada pelo Pleno do STF em 27/09/1990, publicada no 
-  SEM ROTULO 30: NOTA:
-  notas 2; exemplos: 
-  DUAS REDACOES ('2', None, 'I', None, None) EC 23 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 28 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'V', None, None) EC 31 0
-  DUAS REDACOES ('49', None, 'VII', None, None) EC 34 0
-  DUAS REDACOES ('49', None, 'XI', None, None) EC 3 0
-  REDACAO ANTIGA SAIU ('49', None, 'XVI', None, None) EC 28 < 50: XVI – o valor bruto da remuneração e do subsídio dos ocupant / ('obs', '(Redação acrescentada pela Emenda Constitucional nº
-  DUAS REDACOES ('2', None, 'I', None, None) EC 23 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 28 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'V', None, None) EC 31 0
-  DUAS REDACOES ('49', None, 'VII', None, None) EC 34 0
-  DUAS REDACOES ('49', None, 'XI', None, None) EC 3 0
-  DUAS REDACOES ('52', None, None, None, None) EC 28 0
-  DUAS REDACOES ('57', None, 'II', None, None) EC 40 0
+=== OK ADCT de Alagoas: 45 partes, até 45, faltam [], [] []; letras 28623 -> 28576; repetidos 1
+  REP 41.§4: § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao Norte: inicia-se o limite do Mu ... o-se deste limite até o limite com o Estado de Pernambuco. ( || § 4º O Município de Estrela de Alagoas terá os seguintes limites: ao Norte: niciamse o limite do Mun ... o material, deve-se interpretar o niciam-se como iniciam-se.
+  notas 7; exemplos: or cento) até a integralização de 1,5% (um e meio por cento) a partir do exercício financeiro de 2006. (Redação dada pela Emenda Constitucional nº 25) ## ontas do Estado de Alagoas, aposentar-se-ão, compulsoriamente, aos 75 (setenta e cinco) anos de idade. (Redação dada pela Emenda Constitucional nº 40)
+  DUAS REDACOES ('49', None, 'XVI', None, None) EC 28 0
   DUAS REDACOES ('62', '§1', None, None, None) EC 0 0
-  REDACAO ANTIGA SAIU ('62', '§2', None, None, None) EC 0 < 43: § 2º Na composição dos órgãos colegiados das Autarquias, Fun
-  DUAS REDACOES ('2', None, 'I', None, None) EC 23 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 28 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('49', None, 'V', None, None) EC 31 0
-  DUAS REDACOES ('49', None, 'VII', None, None) EC 34 0
-  corte: ['NOTA:', 'Emenda à Constituição Estadual nº 14/96, data venia, fez referência equivocada ao § 4º, do art. 43 do ADCT. O entendimento correto leva e crer que a modificação relaciona-se ao § 4º, do art. 41, o que se assevera pela inexistência de parágrafo no art. 43. Incidência, na hipótese, de mero erro material.', 'REDAÇÃO ORIG
+  DUAS REDACOES ('62', '§2', None, None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('74', '§8', None, None, None) EC 0 < 26: § 8º As imunidades de Deputados Estaduais, subsistirão duran
+  DUAS REDACOES ('49', None, 'XVI', None, None) EC 28 0
+  DUAS REDACOES ('62', '§1', None, None, None) EC 0 0
+  DUAS REDACOES ('62', '§2', None, None, None) EC 0 0
+  DUAS REDACOES ('82', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('88', '§1', None, None, None) EC 0 0
+  DUAS REDACOES ('95', '§7', None, None, None) EC 0 0
+  DUAS REDACOES ('104', None, None, None, None) EC 0 0
+  DUAS REDACOES ('104', '§1', None, None, None) EC 0 0
+  DUAS REDACOES ('104', '§2', None, None, None) EC 0 0
+  DUAS REDACOES ('104', '§3', None, None, None) EC 0 0
+  DUAS REDACOES ('104', '§4', None, None, None) EC 0 0
+  DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('177', '§3', 'II', None, 'a') EC 0 0
+  DUAS REDACOES ('177', '§3', 'II', None, 'b') EC 0 0
+  DUAS REDACOES ('177', '§8', None, None, None) EC 0 0
+  DUAS REDACOES ('199', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('203', None, None, None, None) EC 0 0
+  DUAS REDACOES ('277', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('t41', '§4', None, None, None) EC 0 0
+  textos antigos tirados: 93
+  corte: ['Art. 45. Até que entre em vigor a Lei Complementar de que trata o inciso II do art. 57 da Constituição Estadual, os Desembargadores e Juízes de Direito do Tribunal de Justiça do Estado de Alagoas, os membros do Ministério Público Estadual e os Conselheiros do Tribunal de Contas do Estado de Alagoas, aposentar-se-ão, compulsori
   cab: # ## CONSTITUIÇÃO DO ESTADO DE ALAGOAS ## NOTA:
+  longos: “§ 4º O Município de Estrela de Alagoas terá os seguintes limites: ao 
+  baixos: nº 16/1997). ## nº 14/1996).
   CRU: respectivo cargo; / n) o desaforamento dos processos criminais; / o) a ação direta da inconstitucionalidade de lei ou de ato normativo estadual ou / municipal, lesivos a esta Constituição; / p) as incompatibilidades e suspeições, opostas e não reconhecidas, aos / Desembargadores, ao Procurador Geral da Justiça, ao Defensor Público-Geral do Estado ou / ao Corregedor Geral da Justiça; (Redação dada pela Emenda Constitucional nº 32/2007). / REDAÇÃO ORIGINAL: / “p) as incompatibilidades e suspeições, opostas e não reconhecidas, aos Desembargadores, ao Procurador Geral d / Corregedor Geral da Justiça;” / q) os embargos opostos aos seus acórdãos; / r) a argüição de descumprimento de preceito fundamental decorrente desta / Constituição. / X – processar e julgar, como órgão de Segunda Instância: / a) os recursos interpostos de atos, despachos e decisões dos Juízes de Direito, em / feitos cíveis e criminais, na conformidade da lei processual; / 70 / @@72 / CONSTITUIÇÃO DO ESTADO DE ALAGOAS / b) os recursos interpostos da aplicação de penas disciplinares pelo Presidente do
   INICIO: 5 / @@6 / CONSTITUIÇÃO DO ESTADO DE ALAGOAS / TÍTULO I / DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado de Alagoas, constituído de Municípios autônomos, é unidade / político-administrativa da República Federativa do Brasil. / Parágrafo único. Todo poder emana do povo, que o exerce por meio de / representantes eleitos ou diretamente, nos termos da Constituição da República e desta / Constituição. / Art. 2º É finalidade do Estado de Alagoas, guardadas as diretrizes estabelecidas na / Constituição Federal, promover o bem-estar social, calcado nos princípios de liberdade / democrática, igualdade jurídica, solidariedade e justiça, cumprindo-lhe, especificamente:
-  fim: § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao Norte: inicia-se o limite do Município de Estrela de Alagoas no cruzame / ('obs', '(Redação dada pela Emenda Constitucional nº 14/1996)') / NOTA:
+  fim: ('obs', '(Redação acrescentada pela Emenda Constitucional nº 25/2002)') / Art. 45. Até que entre em vigor a Lei Complementar de que trata o inciso II do art. 57 da Constituição Estadual, os Desembargadores e Juízes / ('obs', '(Redação acrescentada pela Emenda Constitucional nº 40/2015)')

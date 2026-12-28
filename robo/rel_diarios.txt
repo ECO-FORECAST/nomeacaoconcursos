@@ -1,14 +1,9 @@
-MA /2025/12/DIARIO_214_09.12.2025.pdf HTTPSConnectionPool(host='www.al.ma.leg.br', port=443): Max 
-MA 2025/12/DIARIO_214_09.12.2025_.pdf HTTPSConnectionPool(host='www.al.ma.leg.br', port=443): Max 
-PB ario-oficial-19-06-2025-portal.pdf 403
-## CE 200 5389 letras, emendas [129, 130, 131, 133, 135, 136] | Fortaleza, Domingo, 27 Dezembro 2026 Banco Eletrônico de Leis Temáticas PRINCIPAL CONSTITUIÇÃO FEDERAL LEGISLAÇÃO FEDERAL CONSTITUIÇÃO DO CEARÁ LEGISLAÇÃO DO CEARÁ REGIMENTO INTERNO JURISPRUDÊNCIAS Vo | [['', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['Constituição Federal', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['Palácio do Planalto Presidência da República', 'http://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm'], ['Constituição Federal em Áudio', 'https://belt.al.ce.gov.br/index.php/constituicao-federal/constituicao-federal-em-audio'], ['Constituição Federal em pdf', 'https://belt.al.ce.gov.br/index.php/constituicao-federal/constituicao-federal-em-pdf'], ['Pesquisa por Ordem Alfabética', 'https://belt.al.ce.gov.br/index.php/constituicao-federal/indice-tematico-remissivo-aos-artigos-cf'], ['Legislação Federal', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['Portal da Legislação do Governo Federal', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['Constituição do Ceará', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/emendas-a-constituicao-do-ceara#'], ['Constituição do Ceará em pdf', 'https://belt.al.ce.gov.br/index.php/constituicao-do-ceara/constituicao-do-ceara-em-pdf']]
-## SE Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://aleselegis.al.se
-## AP Page.goto: net::ERR_CONNECTION_RESET at https://www.al.ap.gov.br/pagina.php?pg=exibir_legi
-## RN 403 861 letras, emendas [] | Acesso Bloqueado! Devido a questões de segurança e ao aumento de ataques cibernéticos provenientes de outros países, o acesso aos sítios do Tribunal de Justiça do Rio Grande do Norte (TJRN) está bloqu | []
-## AC 200 2532 letras, emendas [] |  Início Pesquisar Legislação Constituição Sobre Entenda a Legislação Filtros Filtro Por Deputado Filtro Por Autor Externo Filtro Por Tipo Filtro Por Situação Filtro Por Temas Filtro Por Anos Ementário | [['Constituição', 'https://app.al.ac.leg.br/legisla-e/constituicao'], ['Constituição', 'https://app.al.ac.leg.br/legisla-e/constituicao']]
-## ES Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www3.al.es.gov.b
-## RJ 404 158 letras, emendas [] | Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable. | []
+CE ndas-a-constituicao-do-ceara/item/11002-emenda-constitucional-n-126-de-02-de-abril-de-2025 ::  
+CE tuicao-do-ceara/item/11043-emenda-constitucional-n-127-de-7-de-maio-de-2025-d-o-07-05-2025 ::  
+CE uicao-do-ceara/item/11069-emenda-constitucional-n-128-de-21-de-maio-de-2025-d-o-21-05-2025 ::  
+CE -ceara/item/11221-emenda-constitucional-n-129-de-26-de-agosto-de-2025-d-o-alece-27-08-2025 ::  
+CE s-a-constituicao-do-ceara/item/11275-emenda-a-constituicao-n-130-de-25-de-setembro-de-2025 ::  
+CE as-a-constituicao-do-ceara/item/11304-emenda-a-constituicao-n-131-de-16-de-outubro-de-2025 ::  
+CE o-ceara/item/11318-emenda-a-constituicao-n-133-de-5-de-novembro-de-2025-d-o-alece-05-11-25 ::  
+CE eara/item/11378-emenda-a-constituicao-n-135-de-27-de-novembro-de-2025-d-o-alece-27-11-2025 ::  
+CE cao-do-ceara/item/11602-emenda-a-constituicao-n-136-de-12-de-maio-de-2026-doalece-13-05-26 ::  
