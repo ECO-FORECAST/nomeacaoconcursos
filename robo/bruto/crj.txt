@@ -233,12 +233,10 @@ X - a administração fazendária e seus servidores fiscais terão, em suas áre
 XI - a lei estabelecerá os casos de contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público;
 XII - à revisão geral da remuneração dos servidores públicos, sem distinção de índices entre servidores públicos civis e militares, far-se-á sempre na mesma data;
 XIII - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos Poderes do Estado do Rio de Janeiro, do Ministério Público, do tribunal de Contas do Estado, da procuradoria Geral do Estado e da Defensoria Pública e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Desembargadores do Tribunal de Justiça, nos termos do § 12 do art. 37 da Constituição da República Federativa do Brasil; (Redação dada pela Emenda Constitucional nº 58, de 26/06/2014)
-§ 1º Ficam diferidos para 01/01/2018 os pagamentos relativos ao acréscimo remuneratório decorrente da aplicação do disposto nos incisos lII e IV do caput deste artigo.
-§ 2º O montante nominal dos valores não pagos até 31/12/2017, em decorrência do disposto no §1º deste artigo, será restituído em 12 (doze) parcelas mensais iguais e sucessivas, a partir de janeiro de 2018. (Incluído pela Emenda Constitucional nº 67, de 19/07/2016)
 XIV - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
 XV - é vedada a vinculação ou equiparação de vencimentos, para o efeito de remuneração de pessoal do serviço público, ressalvado o disposto no inciso anterior e no artigo 82, § 1º, desta Constituição;
 XVI - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento;
-XVII - o servidor público estadual, civil ou militar, poderá gozar licença especial e férias na forma da lei ou de ambas dispor, sob a forma de direito de contagem em dobro para efeito de aposentadoria;
+XVII - o servidor público estadual, civil ou militar, poderá gozar licença especial e férias na forma da lei ou de ambas dispor, sob a forma de direito de contagem em dobro para efeito de aposentadoria [ou tê-las transformadas em pecúnia indenizatória, segundo sua opção]; (Trecho entre colchetes declarado inconstitucional: ADI nº 227, STF)
 XVIII - os vencimentos dos servidores públicos, civis e militares, são irredutíveis e a remuneração observará o que dispõem os incisos XIII e XIV deste artigo e o artigo 153, III e § 2º, I, da Constituição da República;
 XIX - é vedada a acumulação remunerada de cargos públicos, exceto quando houver compatibilidade de horários:
 a) a de dois cargos de professor, assim considerado o de especialista de educação;
@@ -390,7 +388,7 @@ Art. 90. São estáveis, após dois anos de efetivo exercício, os servidores no
 § 1º O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe que seja assegurada ampla defesa.
 § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga reconduzido ao cargo de origem, sem direito à indenização, aproveitado em outro cargo ou posto em disponibilidade.
 § 3º Ocorrendo extinção do cargo, o funcionário estável ficará em disponibilidade remunerada, com vencimentos e vantagens integrais, pelo prazo máximo de um ano, até seu aproveitamento obrigatório em função equivalente no serviço público. (Inconstitucional a expressão “pelo prazo máximo de um ano” e não recepcionada a expressão “com vencimentos e vantagens integrais”: ADI nº 239, STF)
-[§ 4º O servidor público civil demitido por ato administrativo, se absolvido pela justiça, na ação que deu causa a demissão, será reintegrado ao serviço público com todos os direitos adquiridos] (Inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000) (Incluído pela Emenda Constitucional nº 43, de 2009)
+§ 4º (Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)
 Seção IV
 DOS SERVIDORES PÚBLICOS MILITARES
 Art. 91. São servidores militares estaduais os integrantes da Polícia Militar e do Corpo de Bombeiros Militar.
@@ -406,7 +404,7 @@ Art. 91. São servidores militares estaduais os integrantes da Polícia Militar 
 § 10. (Revogado pela Emenda Constitucional nº 90, de 05/10/2021)
 § 11. O Estado fornecerá aos servidores militares os equipamentos de proteção individual adequados aos diversos riscos a que são submetidos em suas atividades operacionais.
 § 12. (Inconstitucional: ADI nº 3.478, STF)
-[§ 13. O servidor público militar estadual demitido por ato administrativo, se absolvido pela justiça, na ação que deu causa a demissão, será reintegrado à Corporação com todos os direitos restabelecidos] (Inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)
+§ 13. (Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)
 Art. 92. Aos servidores militares ficam assegurados os seguintes direitos:
 I - garantia de salário, nunca inferior ao mínimo, para os que recebem remuneração variável;
 II - décimo terceiro salário com base na remunerarão integral ou no valor da aposentadoria;
@@ -503,7 +501,8 @@ Art. 102. Os Deputados são invioláveis, civil e penalmente, por quaisquer de s
 § 5º A sustação do processo suspende a prescrição, enquanto durar o mandato.
 § 6º Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
 § 7º A incorporação de Deputados às Forças Armadas, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa.
-§ 8º As imunidades de Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Assembleia Legislativa, que sejam incompatíveis com a execução da medida. (Redação dada pela Emenda Constitucional nº 53, de 26/06/2012) (Incluído pela Emenda Constitucional nº 74, de 18/12/2019)
+§ 8º As imunidades de Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Assembleia Legislativa, que sejam incompatíveis com a execução da medida. (Redação dada pela Emenda Constitucional nº 53, de 26/06/2012)
+§ 9º (Inconstitucional: TJRJ, ADI nº 0044492-72.2023.8.19.0000)
 § 10. Garante a presença, aos Deputados Estaduais, de assessoria e equipamento de gravação de áudio e vídeo, para viabilizar a fiscalização dos Órgãos Públicos da Administração Direta, Indireta, Fundacional e Autárquica do Estado do Rio de Janeiro e a fiscalização na aplicação de recursos financeiros no âmbito estadual para assuntos relacionados à atividade parlamentar, de acordo com o disposto no Artigo 5º, V, X e XXXIII da Constituição Federal. (Incluído pela Emenda Constitucional nº 88, de 30/06/2021)
 Art. 103. Os Deputados não poderão:
 I - desde a expedição do diploma:
@@ -702,7 +701,8 @@ II - quatro pela Assembleia Legislativa.
 § 3º Os Conselheiros do Tribunal de Contas do Estado terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 89.
 § 4º O auditor, quando em substituição a Conselheiro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de direito da mais alta entrância. (Redação dada pela Emenda Constitucional nº 53, de 26/06/2012)
 § 5º Os Conselheiros, nos casos de crimes comuns e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça. (Renumerado pela Emenda Constitucional nº 53, de 26/06/2012)
-§ 7º Fica vedada a nomeação para Conselheiro do Tribunal de Constas o cidadão que: (Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)
+§ 6º (Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)
+§ 7º Fica vedada a nomeação para Conselheiro do Tribunal de Constas o cidadão que:
 I - tenha contra sua pessoa representação julgada procedente pela Justiça Eleitoral, em decisão transitada em julgado ou proferida por órgão colegiado, em processo de apuração de abuso do poder econômico ou político, para a eleição na qual concorrem ou tenham sido diplomados, bem como para as que se realizaram nos 8 (oito) anos anteriores;
 II - que forem condenados, em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso do prazo de 8 (oito) anos após o cumprimento da pena, pelos crimes:
 1 - contra a economia popular, a fé pública, a administração pública e o patrimônio público;
@@ -836,7 +836,7 @@ Art. 152. O Poder Judiciário é assegurada autonomia administrativa e financeir
 § 1º O Tribunal de Justiça elaborará a proposta orçamentária do Poder Judiciário dentro dos limites estipulados em conjunto com os demais Poderes na Lei de Diretrizes Orçamentárias.
 § 2º O encaminhamento da proposta, depois de aprovada pelo Tribunal de Justiça, será feito pelo seu Presidente, à Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 7, de 27/05/1998)
 § 3º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
-§ 4º l. (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
+§ 4º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
 § 5º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
 Art. 153. À exceção dos créditos de natureza alimentícia, os pagamentos devidos pela Fazenda Estadual ou Municipal, em virtude de sentença judicial, serão feitos exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
 § 1º É obrigatória a inclusão, no orçamento das entidades de direito público, de verba necessária ao pagamento dos seus débitos, constantes de precatórios judiciários, apresentados até 1º de julho, data em que terão atualizados os seus valores, fazendo-se o pagamento até o final do exercício seguinte.
@@ -900,8 +900,8 @@ b) a representação do Procurador-Geral da Justiça que tenha por objeto a inte
 c) nos crimes comuns, o Vice-Governador e os Deputados;
 d) nos crimes comuns e de responsabilidade:
 1 - os Secretários de Estado, ressalvado o disposto no parágrafo único do artigo 150, desta Constituição;
-2 - os juízes estaduais e os membros do Ministério Público, das Procuradorias Gerais do Estado, da Assembleia Legislativa e da Defensoria Pública e os Delegados de Polícia, ressalvada a competência da Justiça Eleitoral;
-3 - os Prefeitos, os Vice-Prefeitos e os Vereadores;
+2 - os juízes estaduais e os membros do Ministério Público, das Procuradorias Gerais do Estado, da Assembleia Legislativa e da Defensoria Pública e os Delegados de Polícia, ressalvada a competência da Justiça Eleitoral; (Inconstitucional quanto aos membros das Procuradorias Gerais do Estado, da Assembleia Legislativa e da Defensoria Pública e aos Delegados de Polícia: ADI nº 558, STF)
+3 - os Prefeitos, os Vice-Prefeitos e os Vereadores; (Inconstitucional quanto aos Vice-Prefeitos e Vereadores: ADI nº 558, STF)
 e) mandado de segurança e o habeas data contra atos:
 1 - do Governador;
 2 - do próprio Tribunal;
@@ -1248,11 +1248,13 @@ III - o orçamento da seguridade social, abrangendo todas as entidades e órgão
 I - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter obrigatório, para a realização do disposto nos § 11 do art. 210. (Redação dada pela Emenda Constitucional nº 97, de 24/10/2023)
 § 10. A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. (Redação dada pela Emenda Constitucional nº 97, de 24/10/2023)
 § 11. O disposto no §10, nos termos da lei de diretrizes orçamentárias:
-I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais; (Incluído pela Emenda Constitucional nº 97, de 24/10/2023)
+I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais;
+II - não se aplica nos casos de impedimentos de ordem técnica devidamente justificados. (Incluído pela Emenda Constitucional nº 97, de 24/10/2023)
 § 12. O Estado organizará e manterá registro centralizado de projetos de investimentos contendo análises de viabilidade, análise de risco, estimativas de custos e informações sobre a execução física e financeira. (Incluído pela Emenda Constitucional nº 97, de 24/10/2023)
 Art. 210. O Plano Estratégico de Desenvolvimento Econômico e Social de Estado – PEDES e os projetos de lei relativos ao plano plurianual, as diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pela Assembleia Legislativa.
 § 1º Caberá a uma comissão permanente instituída pelo Regimento Interno:
 I - examinar e emitir parecer sobre os projetos referidos neste artigo e sobre as contas apresentadas anualmente pelo Governador do Estado;
+II - examinar e emitir parecer sobre os planos e programas estaduais, regionais e setoriais e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais Comissões da Assembleia Legislativa instituída pelo Regimento Interno.
 § 2º As emendas serão apresentadas na Comissão permanente instituída pelo Regimento Interno, que sobre elas emitirá parecer, para posteriormente serem apreciadas pelo Plenário da Assembleia Legislativa na forma regimental.
 § 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem, somente podem ser aprovadas caso:
 I - sejam compatíveis com o Plano Estratégico de Desenvolvimento Econômico e Social de Estado - PEDES, o plano plurianual e com a lei de diretrizes orçamentárias;
@@ -1842,7 +1844,7 @@ Art. 314. (Inconstitucional: ADI nº 4.102, STF)
 § 2º A distribuição dos recursos públicos assegurará prioridade ao ensino obrigatório, nos termos dos planos nacional e estadual de educação[, e garantirá um percentual mínimo de 10% (dez por cento) para a educação especial.] (Trecho entre colchetes declarado inconstitucional: ADI nº 4.102, STF)
 § 3º Os programas suplementares de alimentação e assistência ao educando, no ensino fundamental, serão financiados com recursos provenientes de contribuições sociais e de outras dotações orçamentárias.
 § 4º O ensino fundamental público terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhido, na forma da lei, pelas empresas, que dela poderão deduzir a aplicação realizada no ensino fundamental para seus empregados e dependentes.
-§ 5º o. (Inconstitucional: ADI nº 4.102, STF)
+§ 5º (Inconstitucional: ADI nº 4.102, STF)
 Art. 314-A. O Estado aplicará, anualmente, 75% (setenta e cinco por cento) dos recursos provenientes dos royalties de petróleo, quando oriundos da produção realizada no horizonte geológico denominado pré-sal, decorrentes de áreas cuja declaração de comercialidade tenha ocorrido a partir de 03/12/2012, no custeio de despesas com manutenção e desenvolvimento do ensino público, especialmente na educação pública básica desenvolvida em tempo integral, inclusive no pagamento de salários e outras verbas de natureza remuneratória a profissionais de educação em efetivo exercício em instituições de ensino públicas.
 Parágrafo único. Dos recursos de que trata o caput deste artigo, no mínimo, 25% (vinte e cinco por cento) serão destinados à manutenção, desenvolvimento e custeio das instituições de ensino superior públicas estaduais, respeitada a proporcionalidade disposta no artigo 314. (Incluído pela Emenda Constitucional nº 84, de 16/12/2020)
 Art. 315. Os recursos públicos estaduais destinados à educação serão dirigidos exclusivamente à rede pública de ensino.

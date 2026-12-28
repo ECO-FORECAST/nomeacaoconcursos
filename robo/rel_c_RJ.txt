@@ -1,12 +1,9 @@
 emendas citadas: [91, 92, 93, 95, 96, 97, 98, 99]
-=== REPROVADA Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], ['rubrica longa no art. 92: [§ 13. O servidor público militar estadual demitido por ato '] ['77 XIV', '77 §1', '102 §10', '128 §7', '145 XVI', '163 IV', '166 §2', '1 rubricas (92: [§ 13. O servidor público militar estadual demitido por ato )']; letras 335419 -> 337034; repetidos 5
-  REP 77.§1: § 1º Ficam diferidos para 01/01/2018 os pagamentos relativos ao acréscimo remuneratório decorrente d ... ação do disposto nos incisos lII e IV do caput deste artigo. || § 1º Compreende-se na administração direta os serviços sem personalidade jurídica própria, integrado ... ndo as fundações instituídas ou mantidas pelo Poder Público.
-  REP 77.§2: § 2º O montante nominal dos valores não pagos até 31/12/2017, em decorrência do disposto no §1º dest ... . (Incluído pela Emenda Constitucional nº 67, de 19/07/2016) || § 2º Considera-se: ... § 2º Considera-se:
+=== OK Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], [] ['145 XVI', '163 IV', '166 §2']; letras 335292 -> 337180; repetidos 3
   REP 161.IV.1: 1 - os Secretários de Estado, ressalvado o disposto no parágrafo único do artigo 150, desta Constitu ... sposto no parágrafo único do artigo 150, desta Constituição; || 1 - do Governador; ... 1 - do Governador;
-  REP 161.IV.2: 2 - os juízes estaduais e os membros do Ministério Público, das Procuradorias Gerais do Estado, da A ... s de Polícia, ressalvada a competência da Justiça Eleitoral; || 2 - do próprio Tribunal; ... 2 - do próprio Tribunal;
-  REP 161.IV.3: 3 - os Prefeitos, os Vice-Prefeitos e os Vereadores; ... 3 - os Prefeitos, os Vice-Prefeitos e os Vereadores; || 3 - da Mesa Diretora e do Presidente da Assembleia Legislativa; ...  da Mesa Diretora e do Presidente da Assembleia Legislativa;
-  SEM ROTULO 90: [§ 4º O servidor público civil demitido por ato administrativo, se absolvido pela justiça, na ação que deu causa a demissão, será reintegrado ao servi
-  notas 221; exemplos: ída pelo Poder Público, bem como nos casos legalmente previstos para regularização fundiária. (Redação dada pela Emenda Constitucional nº 42, de 2009) ## o exercício os dias em que deixou de comparecer ao serviço, por conta de tal justificativa. (Incluído pela Emenda Constitucional nº 65, de 15/06/2016)
+  REP 161.IV.2: 2 - os juízes estaduais e os membros do Ministério Público, das Procuradorias Gerais do Estado, da A ... ensoria Pública e aos Delegados de Polícia: ADI nº 558, STF) || 2 - do próprio Tribunal; ... 2 - do próprio Tribunal;
+  REP 161.IV.3: 3 - os Prefeitos, os Vice-Prefeitos e os Vereadores; (Inconstitucional quanto aos Vice-Prefeitos e V ... nal quanto aos Vice-Prefeitos e Vereadores: ADI nº 558, STF) || 3 - da Mesa Diretora e do Presidente da Assembleia Legislativa; ...  da Mesa Diretora e do Presidente da Assembleia Legislativa;
+  notas 219; exemplos: ída pelo Poder Público, bem como nos casos legalmente previstos para regularização fundiária. (Redação dada pela Emenda Constitucional nº 42, de 2009) ## o exercício os dias em que deixou de comparecer ao serviço, por conta de tal justificativa. (Incluído pela Emenda Constitucional nº 65, de 15/06/2016)
   FORMA 8x (Revogado pela Emenda Constitucional nº 90, de 05/10/2021)
   FORMA 7x (Redação dada pela Emenda Constitucional nº 91, de 2022)
   FORMA 4x (Revogado pela Emenda Constitucional nº 49, de 2011)
@@ -15,67 +12,41 @@ emendas citadas: [91, 92, 93, 95, 96, 97, 98, 99]
   JUIZ § 4º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
   JUIZ V - o sepultamento e os procedimentos a ele necessários, inclusive o fornecimento de esquife pelo concessionário de serviço funerário. (Inconstitucional: ADI nº 1.221, STF)
   JUIZ Art. 42. (Inconstitucional: ADI nº 238, STF)
-=== REPROVADA ADCT do Rio de Janeiro: 103 partes, até 101, faltam [92], ['faltam artigos [92]'] ['10 III']; letras 41168 -> 41120; repetidos 0
-  FALTA 92: ¤A C Ó R D Ã O Vistos, relatados e discutidos estes autos de Representação de In / * Art. 92. Aos servidores militares ficam assegurados os seguintes direitos: / I - garantia de salário, nunca inferior ao mínimo, para os que recebem remuneraç
-  FALTA 92: ¤Ementa: - Município. Criação. Procedimento. Discriminação ilegítima. 1. Da regr / ¤* Art. 92. Ficam restabelecidos, a contar da data da promulgação desta Constitu / ¤* STF - ADIN - 237-6/600, de 1990 - Decisão do Mérito: “Por votação UNÂNIME, o 
-  notas 21; exemplos: l o prazo de até 60 (sessenta) dias para deliberação a contar da data de sua reapresentação. (Incluído pela Emenda Constitucional nº 1, de 26/06/1991) ## m que esta o seja, estendendo-se-lhes, também, os benefícios assistenciais a que aquele faça jus. (Revogado pela Emenda Constitucional nº 27, de 2002)
+=== OK ADCT do Rio de Janeiro: 104 partes, até 101, faltam [], [] []; letras 41591 -> 41543; repetidos 0
+  notas 19; exemplos: l o prazo de até 60 (sessenta) dias para deliberação a contar da data de sua reapresentação. (Incluído pela Emenda Constitucional nº 1, de 26/06/1991) ## epção de pensão vitalícia de valor igual à remuneração, sobre ela incidindo as correções futuras. (Revogado pela Emenda Constitucional nº 27, de 2002)
   FORMA 1x (Incluído pela Emenda Constitucional nº 80, de 2020)
   JUIZ § 3º (Inconstitucional: ADI nº 552, STF)
   JUIZ Art. 29. (Inconstitucional: ADI nº 233, STF)
   JUIZ Art. 30. (Inconstitucional: ADI nº 233, STF)
-  COLCHETES [§ 4º O servidor público civil demitido por ato administrativo, se absolvido pela justiça, na ação que deu causa a demissão, será reintegrado ao serviço público com todos os direitos adquiridos] (Inco ... Inconstitucional: TJRJ, r
-  COLCHETES [§ 13. O servidor público militar estadual demitido por ato administrativo, se absolvido pela justiça, na ação que deu causa a demissão, será reintegrado à Corporação com todos os direitos restabeleci ...  à Corporação com todos o
-  SUMIU 128.§5.I I - impedir o funcionamento administrativo de Câmara Municipal ou da A
-  SUMIU 128.§5.II II - desatender, sem motivo justo, pedido de informações, de auditoria
-  SUMIU 128.§5.III III - não cumprir prazo constitucional ou legal para o exercício de su
-  SUMIU 128.§5.IV IV - deixar de prestar contas à Assembleia Legislativa;
-  SUMIU 128.§5.V V - incidir em quaisquer das proibições do art. 167 da Constituição da
-  SUMIU 128.§5.VI VI - praticar, contra expressa disposição de lei, ato de sua competênc
-  SUMIU 128.§5.VII VII - omitir-se ou negligenciar na defesa de bens, rendas, direitos ou
-  SUMIU 128.§5.VIII VIII - proceder de modo incompatível com a dignidade e o decoro do car
-  SUMIU 128.§5.I I - a notícia, por escrito e com firma reconhecida, poderá ser formula
-  SUMIU 128.§5.II II - a instauração do processo administrativo dependerá de aprovação p
-  SUMIU 128.§5.III III - constituir-se-á comissão processante especial, composta por cinc
-  SUMIU 128.§5.IV IV - recebidos os autos, o Presidente determinará a citação do noticia
-  SUMIU 128.§5.V V - o noticiado deverá ser intimado de todos os atos do processo, pess
-  SUMIU 128.§5.VI VI - concluída a instrução, será aberta vista do processo ao noticiado
-  SUMIU 128.§5.VII VII - havendo julgamento, o parecer final será lido com Plenário e, de
-  SUMIU 128.§5.VIII VIII - concluída a defesa, proceder-se-á a tantas votações quantas for
-  SUMIU 128.§5.IX IX - o processo será concluído em noventa dias, contados da data em qu
   REVOGADO SEM NOTA 163 Art. 163 - Os Tribunais de Alçada dotados de autonomia administrativa, ... istrativa, terão jurisdição, sede e número de juízes que a lei determinar, observados os seguintes princípios:
   SUMIU 163.I I - sua competência, em matéria cível, estará limitada a recursos:
   SUMIU 163.a a) em quaisquer ações relativas a locação de imóveis, bem assim nas po
   SUMIU 163.b b) nas ações relativas a matéria fiscal da competência dos Municípios;
   SUMIU 163.c c) nas ações de procedimento sumaríssimo, em razão da matéria;
   SUMIU 163.d d) nas ações de acidentes de trabalho;
-  riscados: 42:42=238 ## 69.§u:§u=234 ## 77.III:III=243 ## 77.VII:VII=2931 ## 83.IX:IX=4782 ## 89:89=3848 ## 91.§12:§12=3478 ## 92.§u:§u=858 ## 104.§2:§2=3208 ## 104.§2:§2=3208 ## 181.I.g:g=230 ## 181.IV.a:a=230 ## 183.§4.c:c=244 ## 183.§4.b:b=244 ## 183.§5:§5=3644 ## 188.§1:§1=245 ## 188.§2:§2=138 ## 188.§1:§1=138 ## 189.§3:§3=237 ## 226.§1:§1=553 ## 286:286=240 ## 314:314=4102 ## 364:364=1348 ## t16.§3:§3=552 ## t29:29=233 ## t30:30=233 ## t29:29=233 ## t33:33=240 ## t57.§3:§3=551 ## t57.§2:§2=551 ## t61:61=237 ## t68:68=242 ## t69:69=248 ## t68:68=248 ## t71:71=1448 ## t74:74=248 ## t75:75=249 ## t74:74=249 ## t77:77=231 ## t78:78=250 ## t77:77=250 ## t79:79=308 ## t78:78=308 ## t77:77=308 ## t80:80=231 ## t79:79=231 ## t78:78=231 ## t77:77=231 ## t82:82=139 ## t91.§5:§5=222 ## t91.§4:§4=222 ## t91.§3:§3=222 ## t91.§2:§2=222 ## t91.§1:§1=222 ## t91.§5:§5=237 ## t91.§4:§4=237 ## t91.§3:§3=237 ## t91.§2:§2=237 ## t91.§1:§1=237
-  RISCOS 42:42=238 69.§u:§u=234 77.III:III=243 77.VII:VII=2931 83.IX:IX=4782 89:89=3848 91.§12:§12=3478 92.§u:§u=858 104.§2:§2=3208 104.§2:§2=3208 181.I.g:g=230 181.IV.a:a=230 183.§4.c:c=244 183.§4.b:b=244 183.§5:§5=3644 188.§1:§1=245 188.§2:§2=138 188.§1:§1=138 189.§3:§3=237 226.§1:§1=553 286:286=240 314:314=4102 364:364=1348 t16.§3:§3=552 t29:29=233 t30:30=233 t29:29=233 t33:33=240 t57.§3:§3=551 t57.§2:§2=551 t61:61=237 t68:68=242 t69:69=248 t68:68=248 t71:71=1448 t74:74=248 t75:75=249 t74:74=249 t77:77=231 t78:78=250 t77:77=250 t79:79=308 t78:78=308 t77:77=308 t80:80=231 t79:79=231 t78:78=231 t77:77=231 t82:82=139 t91.§5:§5=222 t91.§4:§4=222 t91.§3:§3=222 t91.§2:§2=222 t91.§1:§1=222 t91.§5:§5=237 t91.§4:§4=237 t91.§3:§3=237 t91.§2:§2=237 t91.§1:§1=237
-  RISCO SOLTO XVII - o servidor público estadual, civil ou militar, poderá gozar licença especial e férias na forma da lei ou de ambas
-  SEM LUGAR Declarado Inconstitucional através da Representação nº 0031439.78.2010.8.19.0000
-  SEM LUGAR ⟦* § 9º Autoriza o livre acesso a deputados estaduais, independentemente de serem membros de Comissões Permane
-  SEM LUGAR SUSPENSA A EFICÁCIA DO * ⟦§ 5º⟧ § 6º ⟦São infrações administrativas de Conselheiro do Tribunal de Contas, suje
-  SEM LUGAR SUSPENSA A EFICÁCIA DO * ⟦§ 6º⟧ § 7º. ⟦Assegurados o contraditório e ampla defesa, o processo administrativo p
-  RISCO SOLTO § 4º ⟦Se as propostas orçamentárias de que trata este artigo forem encaminhadas em desacordo com os limites estipulados 
-  SEM LUGAR II - não se aplica nos casos de impedimentos de ordem técnica devidamente justificados.
-  SEM LUGAR II - examinar e emitir parecer sobre os planos e programas estaduais, regionais e setoriais e exercer o acompa
-  SEM LUGAR Norma submetida à ADI 3161, cujo o resultado foi o seguinte: "O Tribunal, por maioria, admitindo a compatibili
+  SUMIU 163.e e) nas execuções por título extrajudicial, exceto as relativas a matér
+  SUMIU 163.II II - a competência em matéria criminal estará limitada a habeas corpus
+  SUMIU 163.a a) nos crimes contra o patrimônio, seja qual for a natureza da pena co
+  SUMIU 163.b b) nas demais infrações a que não seja cominada pena de reclusão isola
+  SUMIU 163.III III - a matéria atribuída à competência dos Tribunais de Alçada poderá
+  SUMIU 166.§1 § 1º Compete à Justiça Militar estadual processar e julgar os militare
+  SUMIU 210.I I - examinar e emitir parecer sobre os projetos referidos neste artigo
+  SUMIU 210.II II - examinar e emitir parecer sobre os planos e programas estaduais, 
+  SUMIU 210.I I - sejam compatíveis com o plano plurianual e com a lei de diretrizes
+  SUMIU 210.I I - sejam compatíveis com o Plano Estratégico de Desenvolvimento Econô
+  SUMIU 210.II II - indiquem os recursos necessários, admitidos apenas os proveniente
+  SUMIU 210.a a) dotações para pessoal e seus encargos;
+  SUMIU 210.b b) serviço da dívida
+  SUMIU 210.c c) transferências tributárias constitucionais para Municípios;
+  SUMIU 210.III III - sejam relacionadas:
+  SUMIU 210.a a) com a correção de erros ou omissões ou
+  SUMIU 210.b b) com os dispositivos do texto do projeto de lei.
+  REVOGADO SEM NOTA t13 Art. 13. Ficam elevadas à categoria de Comarca da Capital as Comarcas  ... s, Teresópolis e Nova Friburgo, e à categoria de Comarca de 2ª entrância, a Comarca de Santo Antônio de Pádua.
+  DUAS REDACOES ('161', None, 'IV', '1', None) EC 0 0
+  riscados: 42:42=238 ## 69.§u:§u=234 ## 77.III:III=243 ## 77.VII:VII=2931 ## 83.IX:IX=4782 ## 89:89=3848 ## 91.§12:§12=3478 ## 92.§u:§u=858 ## 104.§2:§2=3208 ## 104.§2:§2=3208 ## 181.I.g:g=230 ## 181.IV.a:a=230 ## 183.§4.c:c=244 ## 183.§4.b:b=244 ## 183.§5:§5=3644 ## 188.§1:§1=245 ## 188.§2:§2=138 ## 188.§1:§1=138 ## 189.§3:§3=237 ## 226.§1:§1=553 ## 286:286=240 ## 314:314=4102 ## 314.§5:§5=4102 ## 364:364=1348 ## t16.§3:§3=552 ## t29:29=233 ## t30:30=233 ## t29:29=233 ## t33:33=240 ## t57.§3:§3=551 ## t57.§2:§2=551 ## t61:61=237 ## t68:68=242 ## t69:69=248 ## t68:68=248 ## t71:71=1448 ## t74:74=248 ## t75:75=249 ## t74:74=249 ## t77:77=231 ## t78:78=250 ## t77:77=250 ## t79:79=308 ## t78:78=308 ## t77:77=308 ## t80:80=231 ## t79:79=231 ## t78:78=231 ## t77:77=231 ## t82:82=139 ## t91:91=222 ## t90:90=222
+  RISCOS 42:42=238 69.§u:§u=234 77.III:III=243 77.VII:VII=2931 83.IX:IX=4782 89:89=3848 91.§12:§12=3478 92.§u:§u=858 104.§2:§2=3208 104.§2:§2=3208 181.I.g:g=230 181.IV.a:a=230 183.§4.c:c=244 183.§4.b:b=244 183.§5:§5=3644 188.§1:§1=245 188.§2:§2=138 188.§1:§1=138 189.§3:§3=237 226.§1:§1=553 286:286=240 314:314=4102 314.§5:§5=4102 364:364=1348 t16.§3:§3=552 t29:29=233 t30:30=233 t29:29=233 t33:33=240 t57.§3:§3=551 t57.§2:§2=551 t61:61=237 t68:68=242 t69:69=248 t68:68=248 t71:71=1448 t74:74=248 t75:75=249 t74:74=249 t77:77=231 t78:78=250 t77:77=250 t79:79=308 t78:78=308 t77:77=308 t80:80=231 t79:79=231 t78:78=231 t77:77=231 t82:82=139 t91:91=222 t90:90=222
   SEM LUGAR Em 12/08/2009 , DATA DE PUBLICAÇÃO DJE 12/03/2010 - ATA Nº 6/2010. DJE nº 45, divulgado em 11/03/2010
-  RISCO SOLTO § 5º. ⟦Os recursos federais transferidos ao Estado para aplicação no ensino de 1º grau serão distribuídos entre o Estado
   SEM LUGAR Lei Federal nº 9394, de 20 de dezembro de 1996, que Estabelece as diretrizes e bases da educação nacional.
-  SEM LUGAR II. - assistência médica, hospitalar e educacional gratuita extensiva aos dependentes;
-  SEM LUGAR 1990 - 50% (cinquenta por cento).
-  SEM LUGAR 1991 - 58,33% (cinquenta e oito vírgula trinta e três por cento).
-  SEM LUGAR 1992 - 66,66% (sessenta e seis vírgula sessenta e seis por cento).
-  SEM LUGAR 1993 - 75% (setenta e cinco por cento).
-  SEM LUGAR 1994 a 1999 - 75% (setenta e cinco por cento).
-  RISCO SOLTO I - n⟦os Distritos de Imbariê e Xerém, ambos do Município de Duque de Caxias, que constituirão um único Município denomi
-  SEM USO 77.XVII
-  SEM USO 161.IV.d.2
-  SEM USO 161.IV.d.3
-  SEM USO 347
-  SEM USO t92
-  SEM USO 102.§9
-  SEM USO 128.§6
   CRU: § 2º O Procurador-Geral de Justiça poderá ser destituído por deliberação da maioria absoluta do Poder Legislat / Art. 172. Lei complementar, cuja iniciativa é facultada ao Procurador-Geral da Justiça, estabelecerá a organiz / I - as seguintes garantias: / a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transita / b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do M / * b) ⟦inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente d / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / c) irredutibilidade de vencimentos, observado quanto a remuneração o que dispõe o artigo 77, XIII, desta Const / * c) ⟦irredutibilidade de subsídio, observado quanto a remuneração o que dispõem os artigos 77, XIII, desta Co / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / II - as seguintes vedações: / a) receber, a qualquer título e sob qualquer pretexto, honorários, percentagem ou custas processuais; / ¤* a) ⟦receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades pública / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / b) exercer a advocacia; / c) participar de sociedade comercial, na forma da lei; / d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério; / e) exercer atividade político-partidária, salvo exceções previstas na lei. / ¤* e) ⟦exercer atividade político-partidária⟧; / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF
   INICIO: @@@ 7348 327 / Constituição Estadual / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Texto do Título / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador, o Presidente do Tribunal de Justiça e os membros da Assembléia prest / Art. 2º Os vencimentos, a remuneração, as vantagens e os adicionais, bem como os proventos / Art. 3º Os servidores públicos civis do Estado e dos Municípios, da administração direta,  / § 1º O tempo de serviço dos servidores referidos neste artigo será contado como título qua / § 2º O disposto neste artigo não se aplica aos ocupantes de cargos, funções e empregos de  / § 3º O disposto neste artigo não se aplica aos professores de nível superior, nos termos d / Art. 4º Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, / * Art. 5º É restabelecida, desde a data da extinção ou transformação dos respectivos cargo
   fim: ('obs', '(Incluído pela Emenda Constitucional nº 90, de 05/10/2021)') / Art. 101. Fica assegurada, aos servidores licenciados, a manutenção de todas as vantagens e benefícios que possuam, enquanto no exercício do / ('obs', '(Incluído pela Emenda Constitucional nº 90, de 05/10/2021)') / Rio de Janeiro, 05/10/1989.

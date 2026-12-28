@@ -1,12 +1,13 @@
+LIDO DA CÓPIA GUARDADA (erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071c)
 emendas citadas: [63, 64, 65, 66, 67, 68, 69, 70]
-=== REPROVADA Constituição do Amapá: 366 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2', '95 IV', '266 III', '266 III']; letras 311905 -> 315963; repetidos 0
+=== REPROVADA Constituição do Amapá: 365 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2', '95 IV', '266 III', '266 III']; letras 311914 -> 315972; repetidos 0
   FALTA 44: discência universitária e nível médio. / Art. 44. Será garantido, mediante lei, a ser promulgada em até cento e oitenta d / operações pesqueiras, da fauna acompanhante da pesca no Estado.
   notas 396; exemplos: vedadas todas as formas de proselitismo e atos que possam incomodar os outros internos. (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006) ## ndo a inquérito ou processo em qualquer jurisdição, nos casos previstos em lei específica.: (Revogado pela Emenda Constitucional nº 54, de 12/04/2017)
-  FORMA 4x (Redação dada pela Emenda Constitucional nº 9)
+  FORMA 3x (Redação dada pela Emenda Constitucional nº 9)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 14, de 20/12/1999)
   FORMA 1x (Suprimido pela Emenda Constitucional nº 35)
+  FORMA 1x (Redação dada pela Emenda Constitucional nº 22, de 2001)
   FORMA 1x (Incluído pela Emenda Constitucional nº 2)
-  FORMA 1x (Antigo parágrafo único renomeado pela Emenda Constitucional nº 35, de 21/03/2006)
   JUIZ § 3º (Dispositivo declarado inconstitucional pela Ação Direta Inconstitucionalidade nº 887)
 === OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 23801 -> 23746; repetidos 0
   notas 22; exemplos: chidas pela Assembléia Legislativa, observados os requisitos do § 1º do mencionado artigo.: (Revogado pela Emenda Constitucional nº 35, de 21/03/2006) ## sembléia Legislativa designará uma Comissão Especial composta de cinco deputados estaduais; (Incluído pela Emenda Constitucional nº 10, de 19/12/1997)
