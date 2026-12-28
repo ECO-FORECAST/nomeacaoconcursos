@@ -1,10 +1,8 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== REPROVADA Constituição de Alagoas: 292 partes, até 288, faltam [63, 107], ['faltam artigos [63, 107]', 'rubrica longa no art. 45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007: ', 'rubrica longa no art. 64: § 1º As patentes, conferidas pelo Governador do Estado, com ', 'artigo dentro do art. 104: Art. 104. O Vice-Governador substituirá o Governad', 'rubrica longa no art. 108: I - nomear e exonerar os Secretários de Estado; II - exercer', 'rubrica longa no art. 159-A: REDAÇÃO ORIGINAL: “Parágrafo Único. A lei disporá sobre as c'] ['14 V', '97 IX', '104 §1', '12 rubricas (45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007:  | 53: REDAÇÃO ORIGINAL: “Parágrafo Único. É ainda assegurada a pen | 64: § 1º As patentes, conferidas pelo Governador do Estado, com )']; letras 263543 -> 255209; repetidos 10
-=== OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] ['1 rubricas (13: REDAÇÃO ORIGINAL: “Parágrafo único. Cumprida a ordem definid)']; letras 33704 -> 33546; repetidos 0
 === OK Constituição de Minas Gerais: 312 partes, até 299, faltam [], [] []; letras 327763 -> 329398; repetidos 2
 === OK ADCT de Minas Gerais: 164 partes, até 163, faltam [], [] []; letras 120712 -> 120664; repetidos 0
-=== REPROVADA Constituição de Santa Catarina: 214 partes, até 196, faltam [], ['sinal estranho em 29', 'sinal estranho em 155'] ['120 IV', '120 §13', '155 VI']; letras 244561 -> 245670; repetidos 0
+=== OK Constituição de Santa Catarina: 214 partes, até 196, faltam [], [] ['120 IV', '120 §13', '155 VI']; letras 244357 -> 245465; repetidos 0
 === OK ADCT de Santa Catarina: 62 partes, até 61, faltam [], [] []; letras 21876 -> 21828; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
