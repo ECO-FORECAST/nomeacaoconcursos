@@ -1,8 +1,26 @@
 LIDO DA CÓPIA GUARDADA (504 recusado)
 emendas citadas: [77]
 === REPROVADA Constituição de Santa Catarina: 206 partes, até 196, faltam [41, 42, 52, 73, 74], ['faltam artigos [41, 42, 52, 73, 74]', '51 linhas de fora: § 3º Lei complementar federal poderá definir como sujeito pa / § 5º Lei complementar federal disporá sobre: / I - as regras para a distribuição do produto da arrecadação  / a) a sua forma de cálculo;', 'rubrica longa no art. 43: § 3º Recebida a denúncia contra Deputado, por crime ocorrido'] ['16 §5', '40 XVII', '40 XXI', '45 §2', '57 VI', '105 V', '120 §8', '132 §4', '1 rubricas (43: § 3º Recebida a denúncia contra Deputado, por crime ocorrido)']; letras 220011 -> 212220; repetidos 0
+  FALTA 41: do Poder Legislativo, pela maioria absoluta dos seus membros.  /  Art. 41.23F23F23F  A Assembleia Legislativa ou qualquer de suas comissões  / poderá convocar Secretário de Estado e titulares de Fundações, 
+  FALTA 41: ao número de alunos de cada fundação.  / Art. 41. Os cursos profissionalizantes a que se refere o art. 164,            / § 3º, da Constituição ficam vinculados a Fundação Educacional de Santa 
+  FALTA 42: Dos Deputados  / Art. 42.24F24F24F /  Os Deputados são invioláveis, civil e penalmente, por 
+  FALTA 42: Catarina – FESC -, exceto os de preparação para o magistério.  / Art. 42. É assegurado o exercício cumulativo de dois cargos ou  / empregos privativos de profissionais de saúde que estivessem sendo 
+  FALTA 52: 31F31F31F / Art. 52. Não será admitido aumento da despesa prevista:  /  I - nos projetos de iniciativa exclusiva do Governador do Estado, 
+  FALTA 52: direito de optar pela permanência, conforme estabelecido em Lei.  / Art. 52.100F100F107F /  Os militares estaduais, lotados funcionalmente nas 
+  FALTA 73: crimes serão definidas em lei especial.  / Art. 73. O Governador será submetido a processo e julgamento,  / nos crimes de responsabilidade, perante a Assembleia Legislativa e, nos 
+  FALTA 74: Dos Secretários de Estado  / Art. 74. Os Secretários de Estado são auxiliares diretos do  / Governador, escolhidos dentre brasileiros maiores de vinte e um anos e 
   notas 21; exemplos: Parágrafo único. (Revogado pela Emenda Constitucional nº 64) ## II - (Revogado pela Emenda Constitucional nº 39)
 === REPROVADA ADCT de Santa Catarina: 51 partes, até 56, faltam [4, 6, 15, 50, 52], ['faltam artigos [4, 6, 15, 50, 52]'] []; letras 80758 -> 22016; repetidos 0
+  FALTA 4: DOS DIREITOS E GARANTIAS FUNDAMENTAIS  / Art. 4º1F1F1F /  O Estado, por suas leis e pelos atos de seus agentes, 
+  FALTA 4: reguladoras deste artigo.  / Art. 4º Enquanto não promulgada a lei prevista no art. 16, § 4º, da  / Constituição, o prazo nele referido é fixado em doze meses, e em seis 
+  FALTA 6: administrativamente nos termos desta Constituição e das leis que adotar.  / Art. 6º O território do Estado compreende o espaço físico que  / atualmente se encontra sob seu domínio e jurisdição. 
+  FALTA 6: o disposto no art. 22.  / Art. 6º Os servidores públicos civis do Estado e dos Municípios, da  / administração direta, autárquica e fundacional, inclusive os admitidos em 
+  FALTA 15:  III - a remuneração do pessoal.    / Art. 15. As pessoas jurídicas de direito público e as de direito  / privado prestadoras de serviços públicos responderão pelos danos que 
+  FALTA 15: Art. 14. (revogado – EC 38)  / Art. 15. Ficam extintos os efeitos jurídicos de qualquer ato  / legislativo ou administrativo lavrado a partir da instalação da Assembleia 
+  FALTA 50: Das Leis  / Art. 50.29F29F29F /  A iniciativa das leis complementares e ordinárias cabe a 
+  FALTA 50:  -  209  -  /  Art. 50.99F99F106F  A aplicação mínima a que se refere o art. 155, § 2º, inci / II, da Constituição do Estado, em ações e serviços públicos de saúde, será 
+  FALTA 52: 31F31F31F / Art. 52. Não será admitido aumento da despesa prevista:  /  I - nos projetos de iniciativa exclusiva do Governador do Estado, 
+  FALTA 52: direito de optar pela permanência, conforme estabelecido em Lei.  / Art. 52.100F100F107F /  Os militares estaduais, lotados funcionalmente nas 
   notas 7; exemplos: Art. 48. (Revogado pela Emenda Constitucional nº 90) ## erviços públicos de saúde, será gradativamente implementada até o exercício fiscal de 2019, observado que: (Revogado pela Emenda Constitucional nº 90)
   REDACAO ANTIGA (DEPOIS) SAIU ('40', '§1', None, None, None) EC 0 > 0: § 1º Os Secretários de Estado e titulares de Fundações, Auta
   REDACAO ANTIGA (DEPOIS) SAIU ('40', '§1', None, None, None) EC 0 > 0: § 1º Os Deputados, desde a expedição do diploma, serão subme
@@ -21,6 +39,7 @@ emendas citadas: [77]
   REDACAO ANTIGA (DEPOIS) SAIU ('133', None, 'I', None, None) EC 0 > 0: I – 50% (cinquenta por cento) do produto da arrecadação do i
   REDACAO ANTIGA (DEPOIS) SAIU ('133', None, 'II', None, 'b') EC 0 > 0: b) dos recursos relativos ao imposto sobre produtos industri
   REDACAO ANTIGA (DEPOIS) SAIU ('133', '§3', None, None, None) EC 0 > 0: § 3º As parcelas de receita pertencentes aos Municípios de q / I - 65% (sessenta e cinco por cento), no mínimo, na proporçã / II - até 35% (trinta e cinco por cento), de
+  corte: SEM CORTE
   cab: - # -
   longos: - acesso; competência comum da União, Estado e Municípios (art.9º, V)  ## - acompanhamento e fiscalização, competência à comissão permanente (ar
   CRU: direitos; / b) operações relativas à circulação de mercadorias e / prestações de serviços de transporte interestadual e / intermunicipal e de comunicação, ainda que as operações / e as prestações se iniciem no exterior; / c) propriedade de veículos automotores; / II - (Revogado – EC 97) / Art. 13077F77F80F /  . O imposto sobre a transmissão causa mortis e doação: / I - incidirá sobre: / a) os bens imóveis situados no Estado e respectivos direitos; / b) os bens móveis, títulos e créditos quando o inventário ou / o arrolamento se processar ou o doador tiver domicílio no / Estado; /  EC nº 97 – alínea ‘b’ inciso I, V, VI e VII do art. 130 (NR) (AC) / @@145 / - 133 - / b) os bens móveis, títulos e créditos quando o de cujus fosse / domiciliado neste Estado ou o doador tiver domicílio neste / Estado;

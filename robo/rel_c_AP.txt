@@ -1,10 +1,54 @@
-AP:  and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
-                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-StopIteration
-
-3406 linhas
-  ~128: TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS 339 a 357 / TÍTULO X - ato DAS DISPOSIÇÕES CONSTITUCIONAIS transitórias 1° a 63 / TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta 
-  ~3174: § 2º A concessão do benefício far-se-á nos termos de lei a ser proposta pelo Poder Executi / TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação.
-  ~3232: votados dentro de, no máximo, trinta dias. / Art. 13. A revisão desta Constituição será realizada imediatamente após concluída a revisã / Constituição Federal / Art. 14. A Assembléia Legislativa, através de comissão, com auxílio do Tribunal de Contas 
-  ~130: TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / Federal , nos limites de sua autonomia e no território sob sua jurisdição. (Redação do art / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta
-  ~3175: TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação. / Art. 2º As Câmaras Municipais votarão sua Lei Orgânica respectiva até seis meses após a pr
+emendas citadas: [63, 64, 65, 66, 67, 68, 69, 70]
+=== REPROVADA Constituição do Amapá: 363 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'rubrica longa no art. 5: I - plebiscito; II - referendo; III - iniciativa popular.: §', 'artigo dentro do art. 26: Art. 26. Os subsídios do Prefeito, do Vice-Prefeit', 'artigo dentro do art. 75: Art. 75. A segurança pública, dever do Estado, dir', 'artigo dentro do art. 216: Art. 216. É vedado ao Estado, sem prévia autorizaç'] ['4 IV', '4 XV', '26 §1', '42 §3', '42 §1', '95 IV', '266 III', '266 III', '1 rubricas (5: I - plebiscito; II - referendo; III - iniciativa popular.: §)']; letras 314297 -> 317298; repetidos 25
+  REP 4.I: I - ninguém será privado do exercício de direito à saúde e à educação, ou por ele prejudicado, nem d ... ejudicado, nem dos serviços essenciais à saúde e à educação; || I - plebiscito; ... I - plebiscito;
+  REP 4.II: II - as autoridades competentes são obrigadas a tomar providências imediatas a pedido de quem sofra  ...  à liberdade ou ao patrimônio, sob pena de responsabilidade; || II - referendo; ... II - referendo;
+  REP 26: Art. 26. Os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais serão fixados por l ... ts. 150, II, 153, III e 153, § 2º, I da Constituição Federal || Art. 26. Os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais serão fixados por l ... rts. 150, II, 153, II e 153, § 2º, I da constituição Federal
+  REP 26.§1: § 1º O subsídio dos vereadores será fixado por lei de iniciativa das respectivas Câmaras Municipais, ... imos fixados no inciso VI do art. 29 da Constituição Federal || § 1º Os subsídios dos Vereadores serão fixados por lei de iniciativa da Câmara Municipal, nos limite ... nicipal, nos limites estabelecidos pela Constituição Federal
+  REP 26.§2: § 2º A lei a que se referem o caput deste artigo e o § 1º deverá ser aprovada e publicada antes da d ... edação dada pela Emenda Constitucional nº 14, de 20/12/1999) || § 2º A remuneração dos servidores municipais e os subsídios a que trata este artigo, somente poderão ... eral anual, sempre na mesma data e sem distinção de índices.
+  REP 42.I: I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisito ... edação dada pela Emenda Constitucional nº 14, de 20/12/1999) || I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisito ... rasileiros que preencham os requisitos estabelecidos em lei;
+  REP 42.XIII: XIII - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados ... edação dada pela Emenda Constitucional nº 14, de 20/12/1999) || XIII - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados ... scimos ulteriores sob o mesmo título ou idêntico fundamento;
+  REP 42.XV.a: a) a de dois cargos de professor;. : (Incluído pela Emenda Constitucional nº 35, de 21/03/2006) (Sup ...  (Suprimido pela Emenda Constitucional nº 14, de 20/12/1999) || a) de dois cargos de professor; ... a) de dois cargos de professor;
+  REP 42.XV.b: b) a de um cargo de professor com outro, técnico ou científico;. : (Incluído pela Emenda Constitucio ...  (Suprimido pela Emenda Constitucional nº 14, de 20/12/1999) || b) de um cargo de professor com outro técnico ou científico; ... b) de um cargo de professor com outro técnico ou científico;
+  FALTA 44: discência universitária e nível médio. / Art. 44. Será garantido, mediante lei, a ser promulgada em até cento e oitenta d / operações pesqueiras, da fauna acompanhante da pesca no Estado.
+  SEM ROTULO 308: CAPÍTULO IX - DO MEIO AMBIENTE Art. 310. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia q
+  notas 397; exemplos: vedadas todas as formas de proselitismo e atos que possam incomodar os outros internos. (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006) ##  que se refere este artigo, o disposto no art. 40, §§ 7º e 8º, da Constituição Federal. (Redação dada pela Emenda Constitucional nº 14, de 20/12/1999)
+  FORMA 4x (Redação dada pela Emenda Constitucional nº 9)
+  FORMA 1x (Renumerado pela Emenda Constitucional nº 14, de 20/12/1999)
+  FORMA 1x (Suprimido pela Emenda Constitucional nº 35)
+  FORMA 1x (Incluído pela Emenda Constitucional nº 2)
+  FORMA 1x (Antigo parágrafo único renomeado pela Emenda Constitucional nº 35, de 21/03/2006)
+  JUIZ § 3º (Dispositivo declarado inconstitucional pela Ação Direta Inconstitucionalidade nº 887)
+=== REPROVADA ADCT do Amapá: 65 partes, até 65, faltam [], ['artigo dentro do art. 24: Art. 24. Até que seja disciplinada por lei, de ini'] []; letras 24668 -> 24613; repetidos 2
+  REP 24: Art. 24. A lei que instituir a justiça de paz manterá os atuais juízes de paz até a posse dos novos  ... edação dada pela Emenda Constitucional nº 35, de 21/03/2006) || Art. 24. Até que seja disciplinada por lei, de iniciativa do Tribunal de Justiça, e empossados os ju ... dual será regulada por ato normativo do Tribunal de Justiça.
+  REP 56.IV: IV - Todos os bens móveis e imóveis que vierem a ser deixados pelos complexos operacionais das empre ... edação dada pela Emenda Constitucional nº 13, de 29/09/1999) || IV - Os bens e benfeitorias que vierem a ser deixados pelos complexos operacionais das empresas desa ... . (Incluído pela Emenda Constitucional nº 10, de 19/12/1997)
+  notas 24; exemplos: ão para distribuí-la, ampla e gratuitamente, a todos os organismos públicos e interessados.: (Incluído pela Emenda Constitucional nº 5, de 14/03/1996) ## volva o Estado do Amapá, será objeto de apreciação e deliberação da Assembléia Legislativa; (Incluído pela Emenda Constitucional nº 10, de 19/12/1997)
+  JUIZ Art. 29. (Dispositivo declarado inconstitucional pela Ação Direta de Inconstitucionalidade nº 1267-3)
+  DUAS REDACOES ('5', None, None, None, None) EC 35 0
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('5', None, 'III', None, None) EC 0 < 35: III - as autoridade competentes garantirão a livre reunião e
+  DUAS REDACOES ('5', None, None, None, None) EC 35 0
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', None, None, None, None) EC 0 0
+  DUAS REDACOES ('5', None, None, None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 0 < 35: Art. 5º -C A iniciativa popular será exercida na forma dos a
+  DUAS REDACOES ('5', None, None, None, None) EC 35 0
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', None, None, None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 0 < 35: Art. 5º -B Através de plebiscito o eleitorado se manifestará
+  DUAS REDACOES ('5', None, None, None, None) EC 35 0
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 0 < 35: Art. 5º -A A soberania popular, no âmbito do Estado do Amapá
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', None, None, None, None) EC 35 35
+  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 35 < 65: Art. 5º -D São direitos sociais a educação, a saúde, o traba / ('obs', '(Artigo acrescentado pela Emenda Constitucional nº 
+  DUAS REDACOES ('5', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  corte: SEM CORTE
+  CRU: @@33 / Parágrafo único. Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente no local  / Constitucional nº 35 DE 21/03/2006). / Seção V - DA JUSTIÇA MILITAR / Art. 138. A Justiça Militar do Estado do Amapá é competente para processar e julgar os militares estaduais, no / atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao Tribunal  / oficiais e da graduação de praças. (Redação dada pela Emenda Constitucional nº 35 DE 21/03/2006). / Art. 139. Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militare / disciplinares militares, cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e jul / Constitucional nº 35 DE 21/03/2006). / Seção VI - DOS JUIZADOS ESPECIAIS / Art. 140. Os juizados especiais serão providos por juízes togados, ou togados e leigos, competentes para conci / menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssim / transação e o julgamento de recurso por turmas de juízes de primeiro grau. / Seção VII - DA JUSTIÇA DE PAZ / Art. 141. A Justiça de Paz compõe-se de cidadãos remunerados, eleitos pelo voto direto, universal e secreto, c / forma da lei, celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de ha / jurisdicional, além de outras previstas na legislação. / § 1º A eleição do juiz de paz, observados o sistema majoritário e a coincidência com as eleições municipais, s / § 2º Haverá em cada município em juiz de paz para cada Cartório de Registro Civil e Casamento.
+  INICIO: CAPÍTULO XIII - DOS DIREITOS HUMANOS 333 a 334 / CAPÍTULO XIv - Da política penitenciária 335 a 338 / TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS 339 a 357 / TÍTULO X - ato DAS DISPOSIÇÕES CONSTITUCIONAIS transitórias 1° a 63 / TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / Federal , nos limites de sua autonomia e no território sob sua jurisdição. (Redação do art / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta / § 2º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executiv / § 3º Salvo as exceções previstas nesta Constituição é vedado a qualquer dos Poderes delega / a de outro. / Art. 2º São princípios fundamentais do Estado, dentre outros constantes, expressa ou impli / I - o respeito à unidade da Federação, a esta Constituição, à Constituição Federal e à inv
+  fim: ('obs', '(Artigo acrescentado pela Emenda Constitucional nº 68, de 11/04/2024)') / Art. 65. Até que seja criado o Quadro de Oficiais Especialistas (QOE) nas respectivas Corporações por meio de lei complementar, permanecem v / ('obs', '(Artigo acrescentado pela Emenda Constitucional nº 68, de 11/04/2024)')

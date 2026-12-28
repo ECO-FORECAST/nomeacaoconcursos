@@ -1,52 +1,44 @@
 emendas citadas: [54, 55, 56, 57, 58, 67, 69, 169]
-=== REPROVADA Constituição de Sergipe: 285 partes, até 281, faltam [], ['artigo dentro do art. 51: Art. 51. A Assembleia Legislativa reunir-se-á, anu'] ['83 III', '136 V', '1 rubricas (37: DJE 17/09/2010))']; letras 238897 -> 240205; repetidos 6
-  REP 7.V: V - organizar e manter as Polícias Civil e Militar; ... V - organizar e manter as Polícias Civil e Militar; || V - organizar e manter as Polícias Civil, Militar e Penal assim como o Corpo de Bombeiros Militar; ( ... edação dada pela Emenda Constitucional nº 54, de 12/03/2021)
-  REP 10.§u: Parágrafo único. Cabe ao Estado explorar, diretamente ou mediante concessão a empresa estatal, com e ... idade de distribuição, os serviços locais de gás canalizado. || Parágrafo único. Cabe ao Estado explorar diretamente, ou mediante concessão, os serviços locais de g ... edação dada pela Emenda Constitucional nº 51, de 15/04/2020)
-  REP 30.§8.I: I - aos servidores titulares de cargos efetivos do Estado e dos Municípios, incluídas suas autarquia ... ; (Incluído pela Emenda Constitucional nº 46, de 05/11/2015) || I - aos servidores titulares de cargos efetivos do Estado, incluídas suas autarquias e fundações; (R ... edação dada pela Emenda Constitucional nº 50, de 26/12/2019)
+=== OK Constituição de Sergipe: 285 partes, até 281, faltam [], [] ['83 III', '136 V']; letras 236096 -> 237419; repetidos 1
   REP 46.XIII: XIII - fixação do quadro funcional e de empregos públicos das empresas públicas, sociedades de econo ... o; (Revogado pela Emenda Constitucional nº 7, de 10/09/1991) || XIII - normas gerais para a exploração, concessão ou permissão, assim como para a fixação de tempo o ...  (Renumerado pela Emenda Constitucional nº 7, de 10/09/1991)
-  REP 51: Art. 51. A Assembleia Legislativa reunir-se-á, anualmente, em sua sede, na Capital do Estado, de 15  ...  fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro. || Art. 51. A Assembleia Legislativa reunir-se-á, anualmente, em sua sede, na capital do Estado, de 02  ... edação dada pela Emenda Constitucional nº 49, de 25/11/2019)
-  REP 151.§8: § 8º Ressalvado impedimento de ordem técnica ou jurídica, é obrigatória a execução orçamentária e fi ... : (Incluído pela Emenda Constitucional nº 48, de 26/06/2019) || § 8º Ressalvado impedimento de ordem técnica ou jurídica, é obrigatória a execução orçamentária e fi ... edação dada pela Emenda Constitucional nº 53, de 10/12/2020)
-  SEM ROTULO 14: DJE 17/09/2010).
-  SEM ROTULO 23: DJE 17/09/2010).
-  SEM ROTULO 37: DJE 17/09/2010)
-  SEM ROTULO 281: Aracaju, 05/10/1989. Guido Azevedo Presidente Reinaldo Moura Ferreira Vice-Presidente Carlos Alberto de Oliveira 1º Secretário Antônio Arimatéa Rosa 2
-  notas 154; exemplos:  remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. (Redação dada pela Emenda Constitucional nº 32, de 29/07/2004) ## s casos de adoção, ou guarda judicial para fins de adoção, de crianças ou adolescentes; (Redação dada pela Emenda Constitucional nº 58, de 27/06/2024)
+  notas 147; exemplos:  remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. (Redação dada pela Emenda Constitucional nº 32, de 29/07/2004) ## s casos de adoção, ou guarda judicial para fins de adoção, de crianças ou adolescentes; (Redação dada pela Emenda Constitucional nº 58, de 27/06/2024)
   FORMA 1x (Parágrafo único convertido em § 1º pela Emenda Constitucional nº 13, de 12/12/1996)
   FORMA 1x (Redação dada pela Emenda Constitucional nº 56)
   JUIZ almente sem prévia autorização da Câmara Municipal, cujo deferimento da licença ou ausência de deliberação suspende a prescrição enquanto durar o mandato; (Expressão declarada inconstitucional pelo STF. ADI 371/SE. Relator Min. Maurício Corrêa. DJE 23/04/2004)
-  JUIZ inistração pública direta, indireta ou fundacional, estadual ou municipal, salvo a hipótese de posse em virtude de aprovação em concurso público realizado antes de sua eleição. (Expressão declarada inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau.
+  JUIZ ca direta, indireta ou fundacional, estadual ou municipal, salvo a hipótese de posse em virtude de aprovação em concurso público realizado antes de sua eleição. (Expressão declarada inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
   JUIZ raves na administração municipal, que exijam imediatas providências do Tribunal de Contas, a fim de serem evitados prejuízos ou dilapidação dos recursos públicos. (Declarado inconstitucional pelo STF. ADI 1.106/SE. Relator Min. Maurício Corrêa. DJE 13/12/2002)
-=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 29404 -> 29356; repetidos 0
+=== OK ADCT de Sergipe: 67 partes, até 67, faltam [], [] []; letras 37266 -> 37218; repetidos 0
   SEM ROTULO 23: Ato das Disposições Constitucionais Transitórias, pelo desmembramento da área descrita no parágrafo único deste artigo, dando-se sua instalação após a
-  notas 11; exemplos:  Dura e núcleos habitacionais Santa Maria, Maria do Carmo Alves e Antônio Carlos Valadares. (Incluído pela Emenda Constitucional nº 16, de 30/06/1999) ## dor do Estado, respeitando o “caput” do art. 71 e seu inciso I, observada a seguinte ordem: (Incluído pela Emenda Constitucional nº 25, de 23/08/2000)
+  notas 19; exemplos:  Dura e núcleos habitacionais Santa Maria, Maria do Carmo Alves e Antônio Carlos Valadares. (Incluído pela Emenda Constitucional nº 16, de 30/06/1999) ## ira delas por Auditor do Tribunal de Contas do Estado, observado o critério de antiguidade; (Incluído pela Emenda Constitucional nº 25, de 23/08/2000)
   JUIZ o proventos fixados em lei, não podendo ser inferiores a vinte e cinco por cento do vencimento básico e representação do magistrado da entrância a que estiverem servindo. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
   JUIZ essar no cargo efetivo da respectiva carreira, mediante concurso interno de provas e títulos, desde que possuidores de vínculo funcional anterior com o Estado de Sergipe. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('7', None, 'V', None, None) EC 0 < 54: V - organizar e manter as Polícias Civil e Militar;
+  REDACAO ANTIGA SAIU ('10', '§u', None, None, None) EC 0 < 51: Parágrafo único. Cabe ao Estado explorar, diretamente ou med
   REDACAO ANTIGA SAIU ('25', None, 'XII', None, None) EC 0 < 7: XII - é vedada a acumulação remunerada de cargos e empregos 
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('25', None, 'XII', None, 'c') EC 0 < 31: c) a de dois cargos privativos de médico;
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('28', None, None, None, None) EC 0 < 32: Art. 28. O Estado e os Municípios instituirão, no âmbito de 
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('28', '§u', None, None, None) EC 0 < 32: Parágrafo único. A lei assegurará aos servidores do Estado e
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('29', None, 'XI', None, None) EC 0 < 41: XI - licença à gestante, sem prejuízo do emprego e do salári
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('29', None, 'XI', None, None) EC 41 < 58: XI – licença-maternidade, sem prejuízo do vínculo estatutári / ('obs', '(Redação dada pela Emenda Constitucional nº 41, de 
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('30', None, None, None, None) EC 0 < 50: Art. 30. Dar-se-á a aposentadoria do servidor público estadu
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('10', '§u', None, None, None) EC 0 0
   REDACAO ANTIGA SAIU ('30', None, 'I', None, None) EC 0 < 50: I - com proventos integrais: / a) por invalidez permanente decorrente de acidente em serviç / ('obs', '(Revogado pela Emenda Constitucional nº 50, de 26/1 / b) aos trinta e cinco 
-  DUAS REDACOES ('7', None, 'V', None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('30', None, 'II', None, None) EC 0 < 50: II - com proventos proporcionais: / a) aos trinta anos de serviço, se homem, e aos vinte e cinco / ('obs', '(Revogado pela Emenda Constitucional nº 50, de 26/1 / b) aos sessenta 
+  REDACAO ANTIGA SAIU ('30', None, 'III', None, None) EC 0 < 46: III - ex-officio, aos setenta anos de idade, com proventos p
+  REDACAO ANTIGA SAIU ('30', None, 'III', None, None) EC 46 < 50: III - compulsoriamente, aos 75 (setenta e cinco anos de idad / ('obs', '(Redação dada pela Emenda Constitucional nº 46, 05/
+  REDACAO ANTIGA SAIU ('30', '§1', None, None, None) EC 0 < 50: § 1º Lei complementar poderá estabelecer exceção ao disposto
+  REDACAO ANTIGA SAIU ('30', '§1', 'I', None, None) EC 50 < 54: I - O policial civil e os ocupantes dos cargos de guarda de  / ('obs', '(Inciso incluído pela Emenda Constitucional nº 50, 
+  REDACAO ANTIGA SAIU ('30', '§8', 'I', None, None) EC 46 < 50: I – aos servidores titulares de cargos efetivos do Estado e  / ('obs', '(Incluído pela Emenda Constitucional nº 46, de 05/1
+  REDACAO ANTIGA SAIU ('31', None, None, None, None) EC 0 < 35: Art. 31. Os servidores nomeados em virtude de aprovação em c
+  REDACAO ANTIGA SAIU ('33', None, None, None, None) EC 0 < 13: Art. 33. São servidores militares do Estado os integrantes d
+  REDACAO ANTIGA SAIU ('35', None, 'IV', None, None) EC 0 < 42: IV - licença à gestante, com duração de cento e vinte dias;
+  REDACAO ANTIGA SAIU ('35', None, 'IV', None, None) EC 42 < 58: IV - licença-maternidade, sem prejuízo do vínculo estatutári / ('obs', '(Redação dada pela Emenda Constitucional nº 42, de 
+  REDACAO ANTIGA SAIU ('37', None, None, None, None) EC 0 < 3: Art. 37. A Assembleia Legislativa elaborará sua proposta orç / ('obs', '(Expressão “nunca inferior a três por cento” declar
+  REDACAO ANTIGA SAIU ('37', None, None, None, None) EC 3 < 15: Art. 37. A Assembleia Legislativa elaborará sua proposta orç / ('obs', '(Redação dada pela Emenda Constitucional nº 03, de 
+  REDACAO ANTIGA SAIU ('42', None, None, None, None) EC 0 < 29: Art. 42. Os Deputados Estaduais são invioláveis, por suas op
+  REDACAO ANTIGA SAIU ('42', '§1', None, None, None) EC 0 < 29: § 1º Desde a expedição do diploma os Deputados não poderão s
+  REDACAO ANTIGA SAIU ('42', '§2', None, None, None) EC 0 < 29: § 2º O indeferimento do pedido de licença ou ausência de del
+  corte: ['II - em casos de impedimento de ordem técnica ou jurídica, conforme § 8º do citado art. 151 desta mesma Constituição, respeitado o montante a ser destinado à área de saúde, nos termos do "caput" deste artigo. (Inciso incluído pela Emenda Constitucional nº 52, de 29 de abril de 2020)', 'Aracaju, 05 de outubro de 1989. Guido Aze
   cab: # ## ATUALIZADA ATÉ A EC N° #/# ## CONSTITUIÇÃO DO ESTADO DE SERGIPE
   CRU: Galvão. DJE 12/11/1999). / § 1º O Ministério Público tem por chefe o / Procurador-Geral de Justiça, nomeado pelo Governador do Estado / dentre integrantes da carreira, maiores de trinta e cinco anos, / indicados em lista tríplice organizada pelo Colégio de Procuradores / de Justiça, para um mandato de dois anos, permitida a recondução. / (Redação dada pela Emenda Constitucional nº 19, de 09 de / dezembro de 1999) (O STF conferiu interpretação conforme à / Constituição para que a expressão “permitida a recondução” seja / entendida como “permitida uma recondução”. ADI 3.077/SE. / Relatora Min. Cármen Lúcia. DJE 01/08/2017) / § 2º A destituição do Procurador Geral de Justiça, por / iniciativa do Governador do Estado, deverá ser precedida de / autorização da maioria absoluta dos membros da Assembleia / Legislativa. / § 3º Poderá ainda a Assembleia Legislativa, por / deliberação da maioria absoluta, destituir o Procurador Geral de / 143 / @@144 / CONSTITUIÇÃO DO ESTADO DE SERGIPE
   INICIO: DE SERGIPE. / TÍTULO I / DO ESTADO, DOS DIREITOS E GARANTIAS / CAPÍTULO I / DO ESTADO DE SERGIPE E SEU TERRITÓRIO / Art. 1º O Estado de Sergipe, unidade da República / Federativa do Brasil, autônomo e constituído sob o regime da / democracia representativa, rege-se por esta Constituição e leis que / adotar dentro de sua competência e promoverá a defesa da / cidadania, da dignidade da pessoa humana, da moralidade, da / probidade e eficiência administrativas, dos valores sociais do / trabalho, da livre iniciativa, objetivando a construção de uma / sociedade democrática, livre, desenvolvida e justa.
-  fim: Art. 45. O Poder Executivo elaborará no prazo de cento e oitenta dias, contados a partir da data da promulgação desta Constituição, planos d / Art. 46. É assegurado aos delegados de polícia, bacharéis em Direito, investidos no cargo até a data da promulgação da Constituição Federal, / ('obs', '(Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)') / Art. 47. Serão revistas pela Assembleia Legislativa, no prazo de três anos da promulgação desta Constituição, todas as doações, vendas, conc / Parágrafo único. Para as revisões de que trata o caput deste artigo, o Poder Executivo enviará a relação dos respectivos atos num prazo de a / Art. 48. Dentro de cento e oitenta dias contados da promulgação da Constituição Estadual, o Poder Público Estadual providenciará a demarcaçã / Art. 49. A lei a que se refere o art. 260 será elaborada no prazo de cento e oitenta dias da promulgação desta Constituição.
+  fim: ('obs', '(Inciso incluído pela Emenda Constitucional nº 52, de 29/04/2020)') / II - em casos de impedimento de ordem técnica ou jurídica, conforme § 8º do citado art. 151 desta mesma Constituição, respeitado o montante  / ('obs', '(Inciso incluído pela Emenda Constitucional nº 52, de 29/04/2020)')
