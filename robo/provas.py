@@ -21,20 +21,27 @@ def linhas(P):
         else:o.append([y,[w]])
     return [(y,sorted(l)) for y,l in o]
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
+TIT=re.compile(r'^\W*(PROVAS? (ESCRITAS? )?OBJETIVAS?( PRELIMINAR| P\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$')
+COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
-    """Colunas do caderno, em ordem de leitura, a partir do título da prova objetiva."""
-    ok=False
-    for W,P in palavras(pdf):
-        L=linhas(P);y0=0
-        for y,l in L:
-            t=' '.join(w[4] for w in l)
-            if CAB.search(t) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
-            if not ok and re.search(r'^\W*(PROVAS? OBJETIVAS?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$',t) and re.search(r'--',t):ok=True;y0=y+3
-        if not ok:continue
-        P=[w for w in P if (w[1]+w[3])/2>y0]
-        for c in(0,1):
-            C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
-            if C:yield linhas(C)
+    """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
+    PG=[(W,[w for w in P if not COD.match(w[4])]) for W,P in palavras(pdf)]
+    for traco in(1,0):
+        o=[];ok=False
+        for W,P in PG:
+            L=linhas(P);y0=0
+            if not ok and not traco and re.search(r'Ao receber|LEIA COM ATEN',' '.join(w[4] for w in P)):continue
+            for y,l in L:
+                t=' '.join(w[4] for w in l)
+                if CAB.search(t) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
+                if not ok and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
+            if not ok:continue
+            P=[w for w in P if (w[1]+w[3])/2>y0]
+            for c in(0,1):
+                C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
+                if C:o.append(linhas(C))
+        if o:return o
+    return []
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 def itens_ce(pdf,N,n=0):
     I=[];cmd=[];cur=None;rec=0
@@ -75,11 +82,11 @@ def itens_me(pdf,N,n=0):
     return I
 def gabarito(pdf):
     t=subprocess.run(['pdftotext','-layout','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout;g={}
-    for a,b in re.findall(r'^\s*(?:Item|Quest[ãa]o)\s+([\d ]+)\n\s*Gabarito\s+([A-EX ]+)$',t,re.M):
-        a,b=a.split(),b.split();assert len(a)==len(b),(a,b);g.update(zip(map(int,a),b))
+    for a,b in re.findall(r'^\s*(?:Item|Quest[ãa]o)\s+([\d ]+)\n\s*Gabarito\s+([A-EX0* ]+)$',t,re.M):
+        a,b=a.split(),b.split();b=b[:len(a)];assert len(a)==len(b),(a,b);g.update((int(i),x) for i,x in zip(a,b) if x not in'0*' and int(i))
     return g,bool(re.search('DEFINITIVO',t))
 def le(p):
-    I=[];g={};e=[];n0=0;ME=p['tipo']=='ME'
+    I=[];g={};e=[];n0=p.get('ini',0);ME=p['tipo']=='ME'
     for P in p.get('partes') or [p]:
         for k in('pdf','gab'):open(f'/tmp/{k}.pdf','wb').write(baixa(P[k]))
         t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
@@ -88,7 +95,7 @@ def le(p):
         f=itens_me if ME else itens_ce;G,df=gabarito('/tmp/gab.pdf');N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
-        if G and min(G)<=n0:G={k+n0:v for k,v in G.items()}
+        if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
         if len(K)!=P['n']:
             C=list(colunas('/tmp/pdf.pdf'));e.append(f"{len(K)} itens de {P['n']}; último: {K[-1]['q'][-50:] if K else ''}; colunas {len(C)}; início: "+' / '.join(' '.join(w[4] for w in l)[:60]+f'[{l[0][0]:.0f}]' for _,l in (C[0] if C else [])[:7]))
             if not C:e.append('títulos: '+' / '.join(x.strip()[:60] for x in subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout.split('\n') if '--' in x or x.strip().isupper())[:400])
@@ -118,6 +125,6 @@ if __name__=='__main__':
             I=le(p)
             if I:json.dump({'itens':I},open(s,'w'),ensure_ascii=False,separators=(',',':'))
         except Exception as e:diz('ERRO',p['arq'],repr(e)[:300])
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes')}|{'total':p['n']})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':p['n']})
     json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0)
     open('robo/rel_provas.txt','w').write('\n'.join(R))

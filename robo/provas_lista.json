@@ -63,25 +63,14 @@
   "nivel": "Superior",
   "form": "Direito",
   "at": "Policial",
-  "n": 120,
+  "n": 90,
   "tipo": "CE",
   "pag": "https://www.cebraspe.org.br/concursos/PC_AL_22_DELEGADO",
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_001_01.PDF",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_001_01.PDF",
   "car": "Delegado de Polícia",
   "uf": "Alagoas",
-  "partes": [
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_CG1_01.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_CG1_01.PDF",
-    "n": 50
-   },
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_001_01.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_001_01.PDF",
-    "n": 70
-   }
-  ]
+  "ini": 30
  },
  {
   "arq": "pc-ce-2025-delegado",
@@ -93,7 +82,7 @@
   "nivel": "Superior",
   "form": "Direito",
   "at": "Policial",
-  "n": 120,
+  "n": 100,
   "tipo": "CE",
   "pag": "https://www.cebraspe.org.br/concursos/PC_CE_25_DELEGADO",
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_CE_25_DELEGADO/arquivos/084_PC_CE_001_01.pdf",
@@ -129,25 +118,14 @@
   "nivel": "Superior",
   "form": "Direito",
   "at": "Policial",
-  "n": 100,
+  "n": 50,
   "tipo": "ME",
   "pag": "https://www.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO",
   "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_001_01.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_001_01.pdf",
   "car": "Delegado de Polícia",
   "uf": "Mato Grosso",
-  "partes": [
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_CG1_01.pdf",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_CG1_01.pdf",
-    "n": 40
-   },
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_001_01.pdf",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_001_01.pdf",
-    "n": 60
-   }
-  ]
+  "ini": 30
  },
  {
   "arq": "pc-pb-2021-delegado",
@@ -159,25 +137,14 @@
   "nivel": "Superior",
   "form": "Direito",
   "at": "Policial",
-  "n": 80,
+  "n": 60,
   "tipo": "ME",
   "pag": "https://www.cebraspe.org.br/concursos/PC_PB_21",
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_001_01.PDF",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_001_01.PDF",
   "car": "Delegado de Polícia",
   "uf": "Paraíba",
-  "partes": [
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_CG1_01.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_CG1_01.PDF",
-    "n": 30
-   },
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_001_01.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_001_01.PDF",
-    "n": 50
-   }
-  ]
+  "ini": 20
  },
  {
   "arq": "pc-pe-2016-delegado",
@@ -225,24 +192,13 @@
   "nivel": "Superior",
   "form": "Direito",
   "at": "Policial",
-  "n": 120,
+  "n": 90,
   "tipo": "CE",
   "pag": "https://www.cebraspe.org.br/concursos/PC_SE_18_DELEGADO",
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_ESPECFICOS_MATRIZ.PDF",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_001_00.PDF",
   "car": "Delegado de Polícia",
   "uf": "Sergipe",
-  "partes": [
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_GERAIS_MATRIZ.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_CG1.PDF",
-    "n": 50
-   },
-   {
-    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_ESPECFICOS_MATRIZ.PDF",
-    "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_001_00.PDF",
-    "n": 70
-   }
-  ]
+  "ini": 30
  }
 ]
