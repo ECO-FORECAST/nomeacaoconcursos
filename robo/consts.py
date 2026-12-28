@@ -1105,6 +1105,29 @@ PRONTOS['RS']=RS;PRONTOS['CE']=CE
 ARQ['RS']='https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359';UF['RS']=[ARQ['RS']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
 CONF={'RS','MT','CE','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
+# palavras que a quebra de linha ou a falta de espaço da publicação grudou
+GRUDA=[('didático','escolar','-'),('didático','pedagógic[ao]s?','-'),('artístico','culturais','-'),('político','parlamentar(?:es)?','-'),('médico','social','-'),('ecológico','econômic[ao]s?','-'),('afro','brasileir[ao]s?','-'),('não','incidência','-'),('auto','organização','-'),('inter','vivos','-'),('extra','orçamentári[ao]s?','-'),
+ ('tóxico','inebriantes','-'),('delegacão','(?= de atribui)','delegação'),('bem','estar','-'),('procurador','geral','-'),('vice','(?:prefeito|presidência|presidente|governador)','-'),('segunda','feira','-'),('mato','grossenses?','-'),('matérias','primas','-'),('pré','escolas?','-'),
+ ('plano','plurianual',' '),('agente','público',' '),('quando','convocado',' '),('caput','poderão',' '),('no','caput',' '),('cujo','ingresso',' '),('sem','prévia',' '),('a','cobrança',' '),('e','patrimonial',' '),('deque','(?= trata)','de que'),('acultura','(?= dos índios)','a cultura'),('dispusera','(?= lei estadual)','dispuser a')]
+GRUDA=[(re.compile(r'(?i)\b('+a+')('+b+r')\b' if len(c)==1 else r'\b'+a+b),c) for a,b,c in GRUDA]
+_VC={}
+def descola0(w):
+    for r,c in GRUDA:w=r.sub(lambda m:m[1]+c+m[2] if len(c)==1 else c,w)
+    return re.sub(r'\b(\w{2,}[áêôí])(l[oa]s?)\b',r'\1-\2',w)
+def descola(w,S,f):
+    """hífen perdido na quebra de linha: só recoloca quando a palavra grudada não existe em nenhuma lei federal do site"""
+    import glob
+    if not _VC:
+        UFs={i[3] for G in S['grupos'] if G['nome']=='Constituições estaduais' for i in G['itens']};_VC['']=1
+        for x in glob.glob('lei-*.json'):
+            if x[4:-5] in UFs:continue
+            for p in set(re.findall(r'[A-Za-zÀ-ÿ]+(?:-[A-Za-zÀ-ÿ]+)*',open(x).read().lower())):_VC[p]=_VC.get(p,0)+1
+    w=descola0(w)
+    def g(m):
+        p,b,s=m[0].lower(),m[1],m[2]
+        if p in _VC or b.lower() not in _VC or re.search('[^aeiouáéíóúâêôrzm]$',b.lower()):return m[0]
+        f.log=getattr(f,'log',[]);f.log.append(f'HÍFEN {m[0]} -> {b}-{s}');return b+'-'+s
+    return re.sub(r'\b([A-Za-zÀ-ÿ]{3,}?)(se|lhes?)\b',g,w)
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
@@ -1134,7 +1157,7 @@ def consts(g,S,rel,dia,publica=True):
             open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
             PUB=[]
             for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}' if uf!='DF' else 'Lei Orgânica do DF',f'Constituição do Estado {d} {nm}' if uf!='DF' else 'Lei Orgânica do Distrito Federal',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
-                V,rep=junta(P);V=[acerta(w) for w in V];open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
+                V,rep=junta(P);V=[descola(acerta(w),S,f) for w in V];open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
                 if not lid.endswith('dt') and it and pre.strip():it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
                 na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
                 txt=sum(len(x) for z in it or [] for x in z.get('t',[]));ori=sum(len(x) for x in V if not CB.match(x))
@@ -1158,6 +1181,7 @@ def consts(g,S,rel,dia,publica=True):
             if getattr(f,'velhas',0):R.append(f'  textos antigos tirados: {f.velhas}')
             if getattr(f,'risc',0):R.append('  riscados: '+' ## '.join(f.risc))
             if getattr(f,'parte',0):R.append('  riscado em parte: '+' ## '.join(f.parte[:9]))
+            R+=['  '+x for x in getattr(f,'log',[]) if x.startswith('HÍFEN')][:40]
             if uf=='RJ':R+=['  RISCOS '+' '.join(f.risc)]+['  '+x[:230] for x in f.log]
             if uf in('RS','CE'):R+=['  '+x[:230] for x in getattr(f,'log',[])[:150]]+([f'  notas {f.nn}; chamadas {len(f.ch)}: '+' '.join(f.ch)]+['  RODAPE '+x for x in f.notas] if uf=='CE' else [])
             if uf=='AP':R+=['  '+x[:190] for x in getattr(f,'log',[])[:160]]

@@ -384,7 +384,8 @@ def goias(g,S,rel,dia,publica=True):
                 if k:V[k+1]=re.sub(r'^Art\. 11º O Governador','Art. 1º O Governador',V[k+1])
                 if k:partes=[(lid,sg,nome,V[:k],rot),('goadct','ADCT de Goiás','Disposições Transitórias da Constituição de Goiás',V[k:],rot)]
             for lid,sg,nome,W,rot in partes:
-                T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
+                from consts import descola0
+                W=[descola0(x) for x in W];T='\n'.join(W);open(f'robo/bruto/{lid}.txt','w').write(T);it,pr,q,av=leis.processa(T,nome=nome,lid=lid);pr=[x for x in pr if not(lid=='goce' and x=='sem assinatura no fim')];na=[a['n'] for a in it or [] if 'n' in a];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
                 if lid=='go8033':R+=[f"  8033 v={b['v'][:120]!r} s={b['s'][:120]!r} {[n[:110] for n in b['n']]}" for b in B if 'v' in b and re.search(r'Art\.? ?(6|99|100)\b|^.{0,3}(6|99|100)[º. ]',b['v']+' '+b['s'])]
                 R.append(f'=== {"OK" if it and not pr and not fal else "REPROVADA"} {sg}: {len(na)} partes, vai até {max(nu or {0})}, faltam {fal[:20]}, {pr[:6]} {q[:10]} {av}; riscado sem substituto: {len(susp)}')
                 R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('59','61','65','69'),'goadct':('45',),'go8033':('3','6','11','40','41','47','48','49','90','139')}.get(lid,())]
