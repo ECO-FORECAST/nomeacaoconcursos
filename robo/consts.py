@@ -546,6 +546,22 @@ EMD['RO']=[('99.§u','Parágrafo único. (Inconstitucional) (ADI 5281 e 5324 - D
 def PI(L):
     return corta(limpa([re.sub(r'\s*(?:Altera[çc][ãa]o|Inclus[ãa]o) feita pel[oa] .*$','',l) for l in L],PI,JUIZG),r'(?i)^(Teresina|Sala das)|05/10/1989',f=PI)
 PRONTOS['PI']=PI;PRONTOS['AC']=AC
+ANO_RN={'13':'2014','18':'2019','19':'2019','20':'2020'}
+def preRN(L):
+    """o PDF solta o fim de algumas notas ("de 2014)") em outra linha: fecha a nota e tira a sobra"""
+    L=[l for l in L if l.strip()];O=[];ab=lambda x:x.count('(')-x.count(')')
+    for i,l in enumerate(L):
+        c=l.strip()
+        if re.fullmatch(r'(?:de )?\d{4}\)',c) and O:
+            j=len(O)-1
+            while j and O[j].startswith('@@'):j-=1
+            u=' '.join(O[max(0,j-2):j+1]);k=u.rfind('(')
+            if k<0 or ')' in u[k:]:continue
+        m=re.search(r'\((?:Inclu|Reda|Renum|Repos|Acres)[^()]*Constitucional nº (\d+),?(?: de)?$',c)
+        n=next((x.strip() for x in L[i+1:] if not x.startswith('@@')),'')
+        if m and m[1] in ANO_RN and rot(n):c=re.sub(r',?(?: de)?$','',c)+f', de {ANO_RN[m[1]]})'
+        O.append(c)
+    return O
 def prePA(L):
     L=[re.sub(r'\(INCONSTITUCIONAL\)\s*\d+','(Inconstitucional)',l).replace('(INCONSTITUCIONAL)','(Inconstitucional)') for l in L]
     """notas com marcador (▪ ou *) viram parenteses"""
@@ -563,7 +579,7 @@ def prePA(L):
         O.append(l)
     if n:O.append('('+n.strip(' .;')+')')
     return [re.sub(r'(?<=[.;])\s+\.$','',x) for x in O]
-PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
+PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
 CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
