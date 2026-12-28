@@ -17,7 +17,7 @@ UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-fed
  'RS':['https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359','https://ww3.al.rs.gov.br/dal/LegislaçãoEstadual/ConstituiçãoEstadual/tabid/3683/Default.aspx'],
  'BA':['https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989']}
 # paginas oficiais que so abrem dentro do Brasil: o texto fica guardado em robo/fonte
-ARQ={'PI':'https://sapl.al.pi.leg.br/ta/42/text','ES':'https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html','SE':'https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'}
+ARQ={'SC':'https://leis.alesc.sc.gov.br/ato-normativo/52785','MG':'https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/atualizado','PI':'https://sapl.al.pi.leg.br/ta/42/text','ES':'https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html','SE':'https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'}
 def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
@@ -579,7 +579,88 @@ def prePA(L):
         O.append(l)
     if n:O.append('('+n.strip(' .;')+')')
     return [re.sub(r'(?<=[.;])\s+\.$','',x) for x in O]
-PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
+def MG(L):
+    """texto atualizado da ALMG (corpo e transitórias): sai a transcrição do que foi revogado e o que está riscado"""
+    ROTU=r'^(Art\. ?[\d.]+[º°]?(?:-[A-Z]+)?|§ ?\d+[º°]?(?:-[A-Z]+)?|Parágrafo único|[IVXLC]+(?:-[A-Z]+)?|[a-z]\))';O=[];i=0;f=MG;f.velhas=0;f.risc=[]
+    L=[l.strip() for l in L if l.strip()]
+    while i<len(L):
+        l=L[i]
+        if re.match(r'(?i)^Dispositivos? (revogado|suprimido)s?:',l):
+            j=i+1
+            while not re.search(r'["”]\W*$',L[j]) and j<i+12 and not L[j+1].startswith('('):j+=1
+            f.velhas+=1;i=j+1;continue
+        if l.startswith('⟦'):          # riscado: vale a redação que vem depois; se foi revogado, fica o aviso
+            j=i+1
+            while L[j].startswith('('):j+=1
+            r=[x for x in L[i+1:j] if re.search('(?i)revogad|suprimid',x)];f.risc.append(l[1:60]+' -> '+(r[0][:80] if r else L[j][:80]))
+            if r:O.append(re.match(ROTU,l[1:])[1]+' - '+r[-1])
+            i=j;continue
+        if O and (re.match(r'^[a-zà-ú]',l) and not re.match(r'^[a-z]\)',l) or re.match('^Deficiência e do Idoso',l)) and not O[-1].startswith('('):O[-1]+=' '+l;i+=1;continue
+        if l.startswith('(') and l.count('(')>l.count(')'):l+=')'
+        if re.match(r'(?i)^\([^()]*regulamentad',l) and not re.search(r'ADI',l):i+=1;continue
+        m=re.match(r'^(\(.*?Emenda à Constituição nº \d+, de [\d/]+), produzindo (efeitos [^()]*)\)$',l)
+        if m:
+            l=m[1]+')';k=len(O)-1
+            while k and O[k].startswith('('):k-=1
+            O[k]+=f' (Observação: produz {m[2].strip(" .")})'
+        O.append(l);i+=1
+    return corta(limpa(O,MG,JUIZG),r'(?i)^(Pal[aá]cio|Sala das|PARTICIPANTES)',f=MG)
+def SC(L):
+    """texto completo da ALESC, com o antigo riscado; decisões do STF em linha própria"""
+    T=lambda l:re.sub(r'\s+',' ',l).strip();O=[];alvo=[];SC.adi=[];SC.risc=[]
+    def nota(m):
+        t=m[0];n=re.search(r'\b[EL]C\s*/?\s*0*(\d+)\W*(?:de\s*)?(\d{4})?',t)
+        if not n:return t
+        q=t[:n.start()].lower();v='Revogado' if 'revogad' in q else 'Suprimido' if 'suprimid' in q else 'Renumerado' if 'renumerad' in q or 'denominar' in q else 'Incluído' if re.search('inclu[ií]d|inserid|acresc[ie]',q) else 'Redação dada'
+        return f'({v} pela Emenda Constitucional nº {n[1]}'+(f', de {n[2]}' if n[2] else '')+')'
+    def rotulo(l):return rot(re.sub('[⟦⟧]','',l).strip())
+    cheio=lambda l:'⟦' in l and not re.search(r'\w',re.sub(r'\((?:[^()]|\([^()]*\))*\)','',re.sub(r'⟦[^⟧]*⟧','',l)))
+    for l in L[next(i for i,l in enumerate(L) if l.strip()=='PREÂMBULO'):]:
+        l=re.sub(r'(?i)Redação','Redação',T(l.replace('°','º')));l=re.sub(r'⟧\)',')⟧',l);l=re.sub(r'⟦([º.\s,;:()]*)⟧',r'\1',l);l=T(re.sub(r'⟧(\s*)⟦',r'\1',l))
+        l=re.sub(r'\s*[;.]?\s*\((?:NR|AC)\)\s*\.?',lambda m:(re.search('[;.]',m[0]) or [''])[0]+' ',l);l=T(re.sub(r'\s+⟧','⟧ ',l))
+        l=re.sub(r'^⟦(?:[IVXLC]+|Parágrafo único)⟧\.?\s*(?=[IVXLC]+ [-–]|§ 1º)','',l);l=re.sub(r'^CAPÍTULO i$','CAPÍTULO I',l)
+        a=re.sub('[⟦⟧]','',l)
+        if re.match(r'^\W*(VER )?(ADI|ADIN)\b',a):
+            c=re.sub(r'^\W*(VER )?','',a).strip();c=c[:-1] if c.endswith(')') and c.count(')')>c.count('(') else c
+            while re.search(r'\([^()]*\)',c):c=re.sub(r'\s*\(([^()]*)\)',r', \1',c)
+            c=T(c.replace('(',', ').replace('pocedente','procedente').replace(' ,',',')).strip(' .');c=re.sub(r'\.\s*–',' –',c)
+            ruim=re.search(r'(?i)improcedente|prejudicad|não conhec|neg(?:ado|o|ou) (?:seguimento|provimento)|extint|ilegitimidade|perda de objeto',c);SC.adi.append(('FORA ' if ruim else 'NOTA ')+c[:110])
+            if ruim or not O:continue
+            n='('+('' if re.search('(?i)inconstitu',c) else 'Inconstitucional: ')+c+')'
+            G=[]
+            for i in range(len(O)-1,-1,-1):
+                if not cheio(O[i]) or not rotulo(O[i]):break
+                G.append(i)
+            if not G:
+                if '⟦' in O[-1]:O[-1]=O[-1].replace('⟦','[').replace('⟧',']')+' (Trecho entre colchetes declarado inconstitucional: '+c+')'
+                else:O[-1]+=' '+n
+                alvo=[];continue
+            z=re.split(r'(?i)julg|decis[aã]o|procedente',c)[0] if re.search(r'(?i)§|inciso|al[ií]nea|parágrafo',re.split(r'(?i)julg|decis[aã]o|procedente',c)[0]) else c
+            ps={x for w in re.findall(r'§§?[ºª]?\s*((?:\d+º?(?:-[A-Z])?(?:\s*,\s*|\s+e\s+|\s+)?)+)',z) for x in re.findall(r'\d+',w)};inc={x for w in re.findall(r'(?i)incisos? ((?:[IVXLC]+(?:\s*,\s*|\s+e\s+)?)+)',z) for x in re.findall('[IVXLC]+',w)};al=set(re.findall(r'(?i)al[ií]neas? [“"]?([a-z])\b',z));pu=bool(re.search('(?i)parágrafo único',z))
+            K={i:rotulo(O[i]) for i in G};top=min(k[0] for k in K.values());E=[]
+            if al:E=[i for i in G if K[i][0]==4 and K[i][1] in al]
+            if not E and inc:E=[i for i in G if K[i][0]==2 and K[i][1] in inc]
+            if ps:E+=[i for i in G if K[i][0]==1 and K[i][1].strip('§') in ps and (not inc or K[i][1].strip('§') not in re.findall(r'(?:do|no) § (\d+)',z))]
+            if not E and pu:E=[i for i in G if K[i][1]=='§u']
+            if not E:E=[next(i for i in G if K[i][0]==top)]
+            for i in E:O[i]+=' '+n
+            SC.risc.append(c[:50]+' => '+', '.join(K[i][1] for i in E));alvo=E;continue
+        if re.match(r'^\W*EC\s*/?\d',a):
+            m=re.search(r'(?i)revoga (o|a|os|as) ',a)
+            if m and not re.search('(?i)express',a):
+                for i in alvo:O[i]+=' (Revogado pela Emenda Constitucional nº 38, de 2004)'
+            continue
+        l=re.sub(r'\((?:Reda|Revog)[^()]*\b[EL]C\b[^()]*\)?',nota,l)
+        l=re.sub(r'\(Revogado pela Emenda Constitucional nº (\d+), de (\d{4})\)\.? \(Entra em vigor a contar de 1º de janeiro de (\d{4})\)',lambda m:f'(Vale até 31/12/{int(m[3])-1}: a Emenda Constitucional nº {m[1]}, de {m[2]}, revoga este dispositivo a partir de 01/01/{m[3]})',l)
+        l=re.sub(r'\(Entra em vigor a contar de 1º de janeiro de (\d{4})\)',r'(Em vigor a partir de 01/01/\1)',l);l=re.sub(r'(?<=\))\.(?=$| )','',l)
+        m=re.match(r'^((?:Art\. ?\d+º?(?:-[A-Z])?\.?|§ ?\d+º?|Parágrafo único\.?|[IVXLC]+(?:-[A-Z])? ?[-–]|[a-z]\))\s*)⟦([^⟧]*)⟧([.;,\s]*)((?:\(.*)?)$',l)
+        if m:l='⟦'+m[1]+m[2]+'⟧ '+m[4]
+        if l.startswith('(') and O:O[-1]+=' '+l;continue
+        if l:O.append(l)
+    SC.parte=[l[:200]+' ... '+l[-90:] for l in O if '⟦' in l and not cheio(l)]
+    return corta(vence(limpa(O,SC,JUIZG),SC),r'(?i)^(Florian[óo]polis,|Sala das|Pal[aá]cio)|05/10/1989',f=SC)
+PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','RO','RN','CE','AL')})
+PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
 CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
@@ -626,6 +707,9 @@ def consts(g,S,rel,dia,publica=True):
             if uf=='RR':R+=['  RR10 '+repr(l[:60]) for l in L if re.match(r'\W*Art\W*10\W',l)][:14]
             if getattr(f,'dump',0):open(f'robo/rel_{uf.lower()}_antigas.txt','w').write('\n'.join(f.dump))
             if getattr(f,'velhas',0):R.append(f'  textos antigos tirados: {f.velhas}')
+            if getattr(f,'risc',0):R.append('  riscados: '+' ## '.join(f.risc))
+            if getattr(f,'parte',0):R.append('  riscado em parte: '+' ## '.join(f.parte[:9]))
+            if uf=='SC':R.append('  adi: '+' ## '.join(f.adi))
             if getattr(f,'corte',None):R.append('  corte: '+f.corte)
             for w in('cab','longos','baixos'):
                 if getattr(f,w,None):R.append(f'  {w}: '+' ## '.join(getattr(f,w)[:5]))

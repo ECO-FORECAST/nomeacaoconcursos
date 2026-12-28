@@ -156,7 +156,7 @@ TOC='https://www.al.to.leg.br/arquivos/documento_68367.PDF'
 def notas2(l):
     """observação da emenda em forma curta, com todas as emendas citadas"""
     o=[]
-    for v,n,d in re.findall(r'(?i)(acrescentad|acrescid|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad)[^()]*?Emendas? (?:Constituciona(?:l|is)|à Constitui[cç][aã]o)\s*(?:n[.º°o]*\s*)?(\d+)(?:/\d{4})?(?:,?\s*de\s*(\d{1,2}/\d{1,2}/\d{4}))?',l):
+    for v,n,d in re.findall(r'(?i)(acrescentad|acrescid|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad)[^()]*?Emendas? (?:Constituciona(?:l|is)|à Constitui[cç][aã]o)\s*(?:n[.º°o]*\s*)?(\d+)(?:/\d{4})?(?:,?\s*de\s*(\d{1,2}/\d{1,2}/\d{4}|\d{4}\b(?!/)))?',l):
         k=v.lower();o.append(('Incluído' if k[:5] in('acres','inclu') else 'Revogado' if k[:3]=='rev' else 'Renumerado' if k[:3]=='ren' else 'Suprimido' if k[:3]=='sup' else 'Redação dada')+f' pela Emenda Constitucional nº {int(n)}'+(f', de {d}' if d else ''))
     return '('+'; '.join(x if z==0 else x[0].lower()+x[1:] for z,x in enumerate(o))+')' if o else '('+l.strip('*() .')+')'
 NT2=re.compile(r'(?i)^\*?\s*\((?=[^()]*(?:acresc|inclu[ií]d|reda[cç][aã]o|revogad|renumerad|suprimid|alterad))(?=.*(?:emenda|EC\b))')
