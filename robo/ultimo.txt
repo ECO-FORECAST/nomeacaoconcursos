@@ -1,16 +1,18 @@
-Rodou em 27/12/2026 22:18
-149 editais, 0 novos, 101 com link direto
+Rodou em 28/12/2026 07:11
+149 editais, 3 novos, 100 com link direto
 
 == Bancas
 CEPASF: 2
-CMM: 4
+CMM: 3
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
-DOU: 4 dias, 0 editais abertos para leitura
-Diário Oficial da União: 0
-Diários municipais: 13 edições com concurso, 0 para ler
+DOU: 4 dias, 6 editais abertos para leitura
+Diário Oficial da União: 1
 Diários municipais: 4
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 9 edições com concurso, 0 para ler
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 7
@@ -26,7 +28,7 @@ GL Consultoria: 11
 IBDO: 0
 ICAP: 2
 IESES: 1 endereços, 1 lidos, 0 aproveitados
-Império: 3
+Império: 4
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
 Instituto Avalia: 2 páginas
 Instituto DOM: 8
@@ -37,7 +39,7 @@ MB Gestão Pública: 1
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 0
 página FAPERP: 9
@@ -54,6 +56,9 @@ página MS Concursos: 0
 página RBO: 0
 
 == Novos
+MT mun | Prefeitura de Terra Nova do Norte/mt |  | Império | 2026-12-28 a 2027-01-05 | SEM PDF
+SP mun | Prefeitura de Pompéia | Professor | CMM | 2026-12-28 a 2027-01-07 | https://cmmconcursos.com.br/arquivo.php?file=edital/1/354/166592a33544b846c7bae56848573661.pdf
+BR est | Área de Administração |  | FGV | 2027-01-04 a 2027-02-04 | https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951
 
 == Em prova
 
@@ -78,7 +83,6 @@ Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomai
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
 
 == Ficaram de fora
-CMM | Prefeitura de Anhumas | sem nível superior confirmado | https://portal.cmmconcursos.com.br/edital/ver/350
 FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
 FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
 FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/

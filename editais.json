@@ -1,48 +1,7 @@
 {
- "atualizado": "2026-12-27",
- "hora": "22:18",
+ "atualizado": "2026-12-28",
+ "hora": "07:11",
  "itens": [
-  {
-   "esf": "mun",
-   "uf": "SC",
-   "org": "Prefeitura de Bocaina do Sul",
-   "cargos": "Professor, médico, farmacêutico, fisioterapeuta e outros",
-   "de": "2026-12-08",
-   "ate": "2026-12-27",
-   "banca": "Legalle",
-   "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2582",
-   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf",
-   "tipo": "c",
-   "desde": "2026-12-27",
-   "id": "sc-prefeitura-de-bocaina-do-sul"
-  },
-  {
-   "esf": "mun",
-   "uf": "SP",
-   "org": "Prefeitura de Colina",
-   "de": "2026-12-16",
-   "ate": "2026-12-27",
-   "banca": "CMM",
-   "pag": "https://portal.cmmconcursos.com.br/edital/ver/351",
-   "ed": "https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf",
-   "tipo": "c",
-   "desde": "2026-12-27",
-   "id": "sp-prefeitura-de-colina"
-  },
-  {
-   "esf": "mun",
-   "uf": "SC",
-   "org": "Prefeitura de Correia Pinto",
-   "cargos": "Professor",
-   "de": "2026-12-08",
-   "ate": "2026-12-27",
-   "banca": "Legalle",
-   "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2573",
-   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2573/5ec37a9543900219070573aadc40152c.pdf",
-   "tipo": "c",
-   "desde": "2026-12-27",
-   "id": "sc-prefeitura-de-correia-pinto"
-  },
   {
    "esf": "mun",
    "uf": "MG",
@@ -723,6 +682,18 @@
   },
   {
    "esf": "mun",
+   "uf": "MT",
+   "org": "Prefeitura de Terra Nova do Norte/mt",
+   "de": "2026-12-28",
+   "ate": "2027-01-05",
+   "banca": "Império",
+   "pag": "https://portal.imperioconcursos.com.br/edital/ver/187",
+   "tipo": "c",
+   "desde": "2026-12-28",
+   "id": "mt-prefeitura-de-terra-nova-do-norte-mt"
+  },
+  {
+   "esf": "mun",
    "uf": "SC",
    "org": "Prefeitura de Galvão",
    "vagas": "26",
@@ -863,6 +834,20 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/698a11f4-864c-4b58-b36f-d526ed4d3891.pdf",
    "tipo": "c",
    "id": "sc-prefeitura-de-major-gercino"
+  },
+  {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de Pompéia",
+   "cargos": "Professor",
+   "de": "2026-12-28",
+   "ate": "2027-01-07",
+   "banca": "CMM",
+   "pag": "https://portal.cmmconcursos.com.br/edital/ver/354",
+   "ed": "https://cmmconcursos.com.br/arquivo.php?file=edital/1/354/166592a33544b846c7bae56848573661.pdf",
+   "tipo": "c",
+   "desde": "2026-12-28",
+   "id": "sp-prefeitura-de-pompeia"
   },
   {
    "esf": "mun",
@@ -1844,6 +1829,19 @@
    "tipo": "c",
    "jur": 1,
    "id": "br-receita-federal"
+  },
+  {
+   "esf": "est",
+   "uf": "BR",
+   "org": "Área de Administração",
+   "de": "2027-01-04",
+   "ate": "2027-02-04",
+   "banca": "FGV",
+   "pag": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951",
+   "ed": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951",
+   "tipo": "c",
+   "desde": "2026-12-28",
+   "id": "br-area-de-administracao"
   },
   {
    "esf": "est",
