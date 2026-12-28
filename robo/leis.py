@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 27/12/2026: AC, RS, RO, RN, AP e os demais, com corte na assinatura
+# rodada de 28/12/2026: ES e SE pelas assembleias; AP, RO, AL, MG e CE sem o texto antigo
