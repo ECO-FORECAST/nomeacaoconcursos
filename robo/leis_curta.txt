@@ -1,5 +1,6 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
+STF: TJSC: 1477 temas, até 1477, faltam [] [('igual', 606), ('sem RG ou cancelado', 492), ('só TJSC Afetado', 134), ('diferente', 117), ('igual, com suspensão', 27), ('só TJSC Trânsito em julgado', 24), ('só TJSC Sem repercussão geral', 21), ('quase igual', 19), ('só SC tem tese', 12), ('só TJSC Acórdão publicado', 10), ('só TJSC Mérito julgado', 6), ('só BA tem tese', 5), ('só TJSC Em julgamento', 4)]
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -20,3 +21,4 @@ PROVA clt: não abriu
 
 == APROVADAS ==
 OK Informativos do STJ: 232 edições guardadas, até a 914
+OK Teses do STF: 1477 temas, até 1477; Direito Administrativo e outras matérias de Direito Público 296, Direito Ambiental 3, Direito Civil 31, Direito Eleitoral 17, Direito Internacional 3, Direito Penal 29, Direito Penal Militar 1, Direito Previdenciário e assistencial 35, Direito Processual Civil e do Trabalho 94, Direito Processual Penal 38, Direito Tributário 239, Direito do Consumidor 10, Direito do Trabalho 25, Temas ainda sem tese 144, Temas sem repercussão geral 491, Temas cancelados 21
