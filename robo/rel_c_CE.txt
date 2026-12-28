@@ -1,65 +1,106 @@
 emendas citadas: [119, 120, 121, 122, 123, 124, 125, 126]
-=== REPROVADA Constituição do Ceará: 356 partes, até 336, faltam [], ['artigo dentro do art. 30: Art. .9 (Declarado inconstitucional, em controle c', 'artigo dentro do art. 109: Art.. .54 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 110: Art.. .55 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 111: Art.. .56 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 112: Art.. .57 I – propor ao Tribunal de Justiça, para ', 'artigo dentro do art. 113: Art.. .58 (Revogado pela Emenda Constitucional nº '] ['5 V', '16 XII', '49 XXII', '90 II', '130 II', '130 VIII', '131 II', '135 III', '215 VI', '259 IV', '1 rubricas (189: . Do Corpo de Bombeiros. (Inserido pela Emenda constituciona)']; letras 382487 -> 383398; repetidos 0
-  SEM ROTULO 12: Art. (Revogado pela Emenda Constitucional nº 65, de 16/09/2009)
-  SEM ROTULO 30: Art. .9 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, pu
-  SEM ROTULO 67: Art. (Revogado pela Emenda Constitucional nº 75, de 20/12/2012)
-  SEM ROTULO 79: Art. (Revogado pela Emenda Constitucional nº 92, de 16/08/2017)
-  SEM ROTULO 81: Art. (Revogado pela Emenda Constitucional nº 92, de 16/08/2017)
-  SEM ROTULO 97: Art. (Revogado pela Emenda Constitucional nº 63, de 02/07/2009)
+=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['16 XII', '259 IV']; letras 356202 -> 357226; repetidos 0
   SEM ROTULO 98: 102, XI;
-  SEM ROTULO 101: Art. (Revogado pela Emenda Constitucional nº 63, de 02/07/2009)
-  notas 391; exemplos: cioeconômicas e socioculturais para fins de planejamento e gestão das ações do governo. (Redação dada pela Emenda Constitucional nº 62, de 22/04/2009) ## seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos deputados. (Redação dada pela Emenda Constitucional nº 118, de 23/11/2022)
+  notas 433; exemplos: § 4º (Revogado pela Emenda Constitucional nº 65, de 16/09/2009) ## ratégico de longo prazo, plano plurianual, diretrizes orçamentárias e orçamento anual. (Redação dada pela Emenda Constitucional nº 114, de 30/03/2022)
+  FORMA 10x (Substituída a expressão “Tribunal de Contas dos Municípios” por “Tribunal de Contas do Estado” pela Emenda constitucional n 92, de 16/08/2017)
+  FORMA 9x (Renumerado pela Emenda Constitucional nº 83, de 28/05/2015)
+  FORMA 6x (Substituída a expressão “Tribunal de Contas dos Municípios” por “Tribunal de Contas do Estado do Ceará” pela Emenda constitucional nº 92, de 16/08/2017)
   FORMA 6x (Redação dada pela Emenda Constitucional nº 26)
   FORMA 5x (Suprimido pela Emenda Constitucional nº 92, de 16/08/2017)
-  FORMA 5x (Inserido pela Emenda constitucional nº 101, de 13/08/2020)
-  FORMA 4x (Inserida pela Emenda Constitucional nº 31, de 12/08/1997)
-  FORMA 2x (Inserido pela Emenda Constitucional nº 79 de 05/12/2013)
-  JUIZ Art. .9 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, publicada no dia 24/08/2009, no DJE)
-  JUIZ § 3º 10 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, publicada no dia 24/08/2009, no DJE)
-  JUIZ § 6º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal)
-=== OK ADCT do Ceará: 52 partes, até 50, faltam [], [] []; letras 43972 -> 43924; repetidos 0
-  SEM ROTULO 12: Art. .150 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, 
-  SEM ROTULO 16: Art. .152 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 3315, no dia 06/03/2008, p
-  SEM ROTULO 25: Art. .155 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
-  SEM ROTULO 26: Art.. 159 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
-  SEM ROTULO 27: Art. .160 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 145-1, no dia 20/06/2018, 
-  SEM ROTULO 28: Art. .161 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 145-1, no dia 20/06/2018, 
-  SEM ROTULO 29: Art.. 162 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
-  SEM ROTULO 30: Art.. 163 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
-  notas 5; exemplos: 
+  JUIZ Art. 30. (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 307-1, decisão de 13/02/2008)
+  JUIZ § 3º (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 307-1, decisão de 13/02/2008)
+  JUIZ § 6º (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 307-1, decisão de 13/02/2008)
+=== OK ADCT do Ceará: 54 partes, até 52, faltam [], [] []; letras 40783 -> 40735; repetidos 0
+  notas 9; exemplos: s no inciso II do § 1º deste artigo, conforme definido na Lei de Diretrizes Orçamentárias. (Incluído pela Emenda Constitucional nº 130, de 25/09/2025) ## sos I e II do § 9º, e observando a regra de atualização do inciso II do § 1º deste artigo. (Incluído pela Emenda Constitucional nº 130, de 25/09/2025)
   FORMA 5x (Inserido pela Emenda constitucional nº 102, de 03/12/2020)
+  FORMA 4x (Redação dada pela Emenda Constitucional nº 25, de 15/12/1995)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 25, de 15/12/1995)
-  JUIZ § 5º 149 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, publicada no dia 06/11/2014, no DJE)
-  JUIZ Art. .150 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, publicada no dia 06/11/2014, no DJE)
-  JUIZ Art. .152 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 3315, no dia 06/03/2008, publicada no dia 14/05/2008, no DJE e no DOU)
-  PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 61)
-  PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 65,
-  REDACAO ANTIGA SAIU ('1', None, None, None, None) EC 0 < 65: Art. 1º O Estado do Ceará, unidade integrante da República F
-  REDACAO ANTIGA SAIU ('2', None, None, None, None) EC 0 < 65: Art. 2º O povo é a fonte de legitimidade dos poderes constit
-  REDACAO ANTIGA SAIU ('3', '§1', None, None, None) EC 0 < 65: § 1º O Poder Legislativo é exercido pela Assembleia Legislat
-  REDACAO ANTIGA SAIU ('3', '§2', None, None, None) EC 0 < 65: § 2º O Poder Executivo é exercido pelo Governador do Estado,
-  REDACAO ANTIGA SAIU ('3', '§3', None, None, None) EC 0 < 65: § 3º O Poder Judiciário é exercido por juízes e tribunais.
-  REDACAO ANTIGA SAIU ('4', None, None, None, None) EC 0 < 62: Art. 4º O espaço territorial cearense é constituído por conf
-  REDACAO ANTIGA SAIU ('5', None, 'I', None, None) EC 0 < 65: I – eleição para provimento de cargos representativos;
-  REDACAO ANTIGA SAIU ('6', None, None, None, None) EC 0 < 65: Art. 6º A iniciativa popular será exercida pela apresentação
-  REDACAO ANTIGA SAIU ('7', '§4', None, None, None) EC 0 < 65: § 4º Pode o cidadão, diante da lesão ao patrimônio público, 
-  REDACAO ANTIGA SAIU ('11', None, None, None, None) EC 0 < 92: Art. 11. Qualquer cidadão, partido político, associação ou s
-  REDACAO ANTIGA SAIU ('14', None, 'III', None, None) EC 0 < 65: III – defesa da igualdade e combate a qualquer forma de disc
-  REDACAO ANTIGA SAIU ('14', None, 'IV', None, None) EC 0 < 65: IV – respeito à legalidade, à moralidade e à probidade admin
-  REDACAO ANTIGA SAIU ('14', None, 'IX', None, None) EC 0 < 65: IX – desenvolvimento dos serviços sociais e programas para g
-  REDACAO ANTIGA SAIU ('14', None, 'XVI', None, None) EC 0 < 65: XVI – elaboração e execução de planos estaduais de ordenação
-  REDACAO ANTIGA SAIU ('15', None, None, None, None) EC 0 < 65: Art. 15. É competência comum do Estado, da União e dos Munic
-  REDACAO ANTIGA SAIU ('16', None, None, None, None) EC 0 < 65: Art. 16. O Estado participará, em caráter concorrente, da le
-  REDACAO ANTIGA SAIU ('16', '§2', None, None, None) EC 0 < 65: § 2º A superveniência de lei federal contrária à legislação 
-  REDACAO ANTIGA SAIU ('17', '§u', None, None, None) EC 0 < 65: Parágrafo único. Os Poderes Estaduais têm sede na capital do
-  REDACAO ANTIGA SAIU ('19', '§1', None, None, None) EC 0 < 26: § 1º A alienação de bens imóveis do Estado dependerá, em cad
-  REDACAO ANTIGA SAIU ('19', '§1', None, None, None) EC 26 < 119: § 1º Exceto nas hipóteses previstas nas letras b e c, do inc / ('obs', '(Redação dada pela Emenda Constitucional nº 26, de0
-  REDACAO ANTIGA SAIU ('20', None, None, None, None) EC 0 < 65: Art. 20. É vedado ao Estado e aos Municípios:
-  REDACAO ANTIGA SAIU ('21', None, None, None, None) EC 0 < 32: Art. 21. Ao Estado do Ceará cabe explorar diretamente, media
-  REDACAO ANTIGA SAIU ('24', None, None, None, None) EC 0 < 65: Art. 24. Incumbe ao Estado e aos seus Municípios costeiros m
-  corte: ['§ 3º O remanejamento dependerá da aquiescência formal dos Poderes ou órgãos envolvidos e será formalizado por meio de decreto do Poder Executivo. (Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024).', 'Fortaleza, 5 de outubro de 1989. – Antônio Câmara, Presidente – Antônio dos Santos, 1º Vice-Presidente, – Mac
+  JUIZ § 5º (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 251-1, decisão de 27/08/2014)
+  JUIZ Art. 12. (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 251-1, decisão de 27/08/2014)
+  JUIZ Art. 16. (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI nº 3315, decisão de 06/03/2008)
+  EMENDA 127 330.§2: ['§ 2º Os Deputados Estaduais não serão contribuintes do Sistema Único de que trata o caput deste artigo e poderão ter sistema próprio de previdência social, ma
+  EMENDA 128 248.§2+: 
+  EMENDA 129 132*: ['Art. 132. O Conselho Superior do Ministério Público, sob a presidência do Procurador-Geral de Justiça, exercerá o controle hierárquico de ordem administrativa
+  EMENDA 130 t42*: ['Art. 42. Fica instituído o Novo Regime Fiscal no âmbito dos orçamentos Fiscal e da Seguridade Social do Estado, que vigorará por dez exercícios financeiros, n
+  EMENDA 130 t43.§9.II+: 
+  EMENDA 130 t43.§10+: 
+  EMENDA 130 t43.§11+: 
+  EMENDA 131 14.XX+: 
+  EMENDA 133 56*: ['Art. 56. A Assembleia Legislativa criará comissões parlamentares de inquérito para apuração de fato determinado, sempre que o requerer a quarta parte dos seus
+  EMENDA 134 209+: 
+  EMENDA 137 153-A.§5+: 
+  EMENDA 137 153-A.§6+: 
+  EMENDA 137 153-A.§7+: 
+  EMENDA 137 153-A.§8+: 
+  EMENDA 137 153-A+: 
+  EMENDA 137 154.§15+: 
+  EMENDA 137 192.§2+: 
+  EMENDA 137 195+: 
+  EMENDA 137 195+: 
+  EMENDA 137 195-A+: 
+  EMENDA 137 196.I.c: ['c) propriedade de veículos automotores;']
+  EMENDA 137 196.§1: ['§ 1º A competência para instituição de impostos prevista na alínea a do inciso I, quando se tratar das hipóteses mencionadas no inciso III do art. 155 da Cons
+  EMENDA 137 197.II*: ['II – relativamente a bens móveis, títulos e créditos, quando o inventário ou arrolamento se processar em seu território, ou nele tiver domicílio o doador.']
+  EMENDA 137 198*: ['Art. 198. Em relação aos impostos de competência do Estado, na repartição das respectivas receitas, pertencem aos Municípios: I cinquenta por cento do produto
+  EMENDA 137 199.V*: ['V – fixará o Estado as alíquotas para as operações internas, observado o seguinte:', 'a) limite mínimo não inferior ao estabelecido pelo Senado Federal para a
+  § 1º E PARÁGRAFO ÚNICO 4
+  TROCA 31: saem 4 filhos: I – população superior a c / II – eleitorado não inferi / III – centro urbano já con / IV – distrito devidamente 
+  PARÁGRAFO ÚNICO SAIU 41: Parágrafo único. O controle externo da Câmara de Vereadores 
+  TROCA 43.§2: saem 19 filhos: I - (Revogado pela Emenda  / a) (Revogado pela Emenda C / b) (Revogado pela Emenda C / c) (Revogado pela Emenda C / d) (Revogado pela Emenda C
+  PARÁGRAFO ÚNICO SAIU 49: Parágrafo único. (Revogado pela Emenda Constitucional n° 61,
+  TROCA 67: saem 5 filhos: I – avaliar o cumprimento  / II – comprovar a legalidad / III – exercer o controle d / IV – apoiar o controle ext / Parágrafo único. Os respon
+  TROCA 82.§3: saem 6 filhos: I – a nacionalidade brasil / II – o pleno exercício dos / III – o alistamento eleito / IV – o domicílio eleitoral / V – a filiação partidária;
+  § 1º E PARÁGRAFO ÚNICO 87
+  PARÁGRAFO ÚNICO SAIU 87: Parágrafo único. Ocorrendo a vacância nos últimos dois anos 
+  PARÁGRAFO ÚNICO SAIU 92: Parágrafo único. Os Secretários de Estado deverão, no ato da
+  TROCA 168.§4: saem 2 filhos: I - (Revogado pela Emenda  / II - (Revogado pela Emenda
+  PARÁGRAFO ÚNICO SAIU 169: Parágrafo único. Ao servidor afastado do cargo de carreira d
+  PARÁGRAFO ÚNICO SAIU 178: Parágrafo único. Todos os órgãos que integram o sistema de s
+  PARÁGRAFO ÚNICO SAIU 183: Parágrafo único. A Chefia da Polícia Civil é privativa de de
+  DECLARADO SEM DECISÃO § 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Declarado inconstitucional por decisão do STF sem a pronúncia de nuli
+  TROCA 211: saem 5 filhos: I – as receitas e despesas / II – os valores ocorridos  / III – a comparação mensal  / IV – as previsões atualiza / Parágrafo único. Os trimes
+  § 1º E PARÁGRAFO ÚNICO 256
+  PARÁGRAFO ÚNICO SAIU 325: Parágrafo único. (Revogado pela Emenda Constitucional nº 65,
+  TROCA 331.§1.II: saem 3 filhos: a) (Revogado pela Emenda C / b) (Revogado pela Emenda C / c) (Revogado pela Emenda C
+  TROCA 331.§2: saem 3 filhos: I – cobertura dos eventos  / II – concessão de auxílios / III – pensão por morte do 
+  TROCA 331.§4: saem 4 filhos: I - (Revogado pela Emenda  / II - (Revogado pela Emenda / III - (Revogado pela Emend / IV - (Revogado pela Emenda
+  TROCA t2: saem 4 filhos: I – ao Norte, confinando c / II – Ao Oeste, confinando  / III – ao Sul, confinando c / IV – ao Leste, confinando 
+  PARÁGRAFO ÚNICO SAIU t2: Parágrafo único. A área descrita passa a compor o novo espaç
+  notas 170; chamadas 146: 1 2 3 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 40 41 42 43 44 45 46 47 48 49 52 53 54 55 56 57 58 59 60 61 62 63 64 65 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 84 85 86 87 89 90 91 92 93 94 95 96 97 98 99 100 101 103 106 107 108 109 110 111 112 113 114 115 116 117 119 120 121 122 123 124 125 126 127 128 129 133 134 135 136 137 138 139 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 160 161 164 165 166 167 168 169 170
+  RODAPE 6: a como Juizados Especiais, podendo ser cíveis, criminais ou da Fazenda Pública, além do Juizado Móvel, que trabalha em casos de acidentes de trânsito.
+  RODAPE 7: 7 Ar guida a inconstitucionalidade na ADI nº 307-1, julgada improcedente. DJE 01/07/2009.
+  RODAPE 19: 19  V er Emenda Constitucional nº 88, de 21 de dezembro de 2016 (Novo Regime Fiscal).
+  RODAPE 20: 0 Havia o questionamento na ADI nº 6715. No entanto, houve a perda do objeto  questionado devido à EC nº105/2020 ter revogado o dispositivo impugnado.
+  RODAPE 31: 31  O § 2º foi renumerado como § 3º e, em seu lugar, foi inserido um novo § 2º pela Emenda Constitucional nº 65, de 16 de setembro de 2009.
+  RODAPE 32: questionando o dispositivo (ADI nº 3728). No entanto, houve a perda do objeto questionado devido à EC nº 59/2006 ter revogado o dispositivo impugnado.
+  RODAPE 33: No entanto, esse entendimento foi declarado inconstitucional pela ADI nº 5767. Data da sessão de julgamento: 10/10/2018. Ver ADI nº 5767, no anexo II.
+  RODAPE 43: DI nº 251-1. Posteriormente, declarada a inconstitucionalidade na ADI nº 251-1. Data da sessão de julgamento 27/08/2014. Ver ADI n° 251-1 no Anexo II.
+  RODAPE 45: 45 V er art. 96, II.
+  RODAPE 48: 1-1, foram apresentados os fundamentos da inconstitucionalidade, caso esse dispositivo continuas- se a viger. Data da sessão de julgamento 27/08/2014.
+  RODAPE 52: , em 2007, ação julgada procedente para excluir da norma do art. 108, inciso VII, alínea b, a expressão acima questionada. Ver ADI n° 3140 no Anexo I.
+  RODAPE 73: Complementar n° 20, de 29 de junho de 2000; e Lei Complementar n° 27 de 17, de janeiro de 2001, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
+  RODAPE 79: plementar nº 15, de 07 de dezembro de 1999; e Lei Complementar n° 25, de 08 de janeiro de 2001, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
+  RODAPE 82: ecido no art. 135 da Constituição Federal, tratamento remuneratório idêntico ao dos membros do Ministério Público”, deferida pelo STF na ADI nº 145-1.
+  RODAPE 84: 84  V er art. 3º da Emenda Constitucional Federal nº 19, de 04 de junho de 1998 DOU 05/06/1998.
+  RODAPE 88: a por decisão monocrática em 26 de junho de 1999. Publicada no DJE de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo II.
+  RODAPE 89: ada por decisão monocrática em 26 de junho de 1999. Publicada no DJ de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo I.
+  RODAPE 91: onstitucionalidade na ADI nº 749-1, na qual o STF não se pronunciou quanto a ele, embora tenha julgado todos os outros dispositivos inconstitucionais.
+  RODAPE 94: erviço público, prevista no art. 37, XIII, da Constituição Federal. Julgado em 20/06/2018 e publicado no DJE 10/08/2018. Ver ADI n° 145-1 no Anexo II.
+  RODAPE 99: . Além desse, havia também uma arguição na ADI n° 702-5, que foi julgada prejudicada pelo Supremo. Ver íntegra das ADIs. n° 145-1 e 702-5 no Anexo II.
+  RODAPE 113: rejudicada sua análise pelo STF devido à revogação ocorrida pela EC nº 28/1997. Publicada no DJE e no DOU em 25/06/2018. Ver ADI nº 145-1 no Anexo II.
+  RODAPE 114: prejudicada sua análise devido à revogação ocorrida pela EC nº 28/1997. Decisão publicada no DJE e no DOU em 25/06/2018. Ver ADI nº 145-1 no Anexo II.
+  RODAPE 125: novamente. No entanto, a ação foi extinta, devido à revogação superve- niente ocasionada pela EC nº 65/2009. Ver ADIs n.°s 143-4 e 2824-3 no Anexo II.
+  RODAPE 132: ncia dos municípios para regular e executar o licenciamento ambiental de atividades e empreendimentos de impacto local. Ver ADI n° 2142-7 no Anexo II.
+  RODAPE 135: , de 09 de janeiro de 2020. Deve-se analisar também a Lei n.º 18.310 de 17 de fevereiro de 2023 no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
+  RODAPE 137: 137  V er Lei Federal n° 10.741, de 1° de outubro de 2003, DOU 03/10/2003 (Estatuto do Idoso).
+  RODAPE 138: 138  Ver Lei Federal n° 10.741, de 1° de outubro de 2003 DOU 03/10/2003 (Estatuto do Idoso).
+  RODAPE 140:  no Banco Eletrônico de Leis Temáticas (Belt) da Alece. Ver também Lei Federal n° 10.741, de 1° de outubro de 2003 DOU 03/10/2003 (Estatuto do Idoso).
+  RODAPE 167: 167 Arguida a inconstitucionalidade no Tribunal de Justiça do Estado do Ceará. Aguardando julgamento de mérito.
+  RODAPE 168: 168 Arguida a inconstitucionalidade no Tribunal de Justiça do Estado do Ceará. Aguardando julgamento de mérito.
+  RODAPE 169: 169 Ar guida a inconstitucionalidade no Tribunal de Justiça do Estado do Ceará. Aguardando julgamento de mérito.
+  RODAPE 170: 170 Arguida a inconstitucionalidade no Tribunal de Justiça do Estado do Ceará. Aguardando julgamento de mérito.
   cab: # | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº # de # de março de # ## Atualizada até a Emenda Constitucional nº # de # de março de # - CONSTITUIÇÃO DO ESTADO DO CEARÁ | #
   longos: Art. 2º Em razão da construção do Açude Público do Castanhão, deverá s
   CRU: atividades que possam ser regularmente exercidas por servidores. / § 4º (Declarado inconstitucional, em controle concentrado, pelo / Supremo Tribunal Federal). / 93 V er ADI n° 749-1 no Anexo II. / (Decisão proferida na ADI nº 749-1, no dia 20 de março de 2003, publicada / no dia 28 de março de 2003, no DJE).93 / (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). / Art. 162-A Os Poderes Legislativo, Executivo e Judiciário, os Tribunais de Contas / do Estado e dos Municípios, o Ministério Público, as Autarquias e as Fundações / Públicas do Estado do Ceará publicarão, dentro do ano civil, no Diário Oficial / do Estado, relação dos servidores públicos e militares, ativos e inativos, e / pensionistas, devendo a identificação ser por nome, sem abreviações, cargo / efetivo ou função, cargo em comissão ou função gratificada, posto ou graduação, / matrícula, órgão de lotação e de exercício. (Inserido pela Emenda Constitucional / nº 46, de 22 de novembro de 2001). / Art. 162- A. Os Poderes Legislativo, Executivo e Judiciário, o Tribunal / de Contas do Estado do Ceará, o Ministério Público, as Autarquias / e as Fundações Públicas do Estado do Ceará publicarão, dentro / do ano civil, no Diário Oficial do Estado, relação dos servidores / públicos e militares, ativos e inativos, e pensionistas, devendo
   INICIO: cidadãos verificarem o que vigorava anteriormente. / DEFINIÇÃO EXEMPLO / ARTIGO É a unidade básica de articu- / lação da norma, indicado pela / abreviatura "Art.". / Art. 1.º / Art. 2.º / Art. 3.º / . . . / Art. 10 / Art. 11 / Art. 12 / PARÁGRAFO É utilizado para explicar
-  fim: ('obs', '(Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024)') / § 3º O remanejamento dependerá da aquiescência formal dos Poderes ou órgãos envolvidos e será formalizado por meio de decreto do Poder Execu / ('obs', '(Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024)')
+  fim: Parágrafo único. O remanejamento de que trata o caput deste artigo: / I - implicará redução, na exata proporção, do limite individualizado previsto para o Poder ou órgão demandante, no exercício de 2027; / II - dependerá da aquiescência formal do Poder ou órgão demandante e será formalizado por Decreto do Poder Executivo.

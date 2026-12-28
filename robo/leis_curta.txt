@@ -1,7 +1,9 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304445 -> 305894; repetidos 0
-=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24115 -> 24067; repetidos 0
+=== OK Constituição do Rio Grande do Sul: 275 partes, até 268, faltam [], [] []; letras 213404 -> 214749; repetidos 0
+=== OK ADCT do Rio Grande do Sul: 69 partes, até 68, faltam [], [] []; letras 26454 -> 26406; repetidos 0
+=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['16 XII', '259 IV']; letras 356202 -> 357226; repetidos 0
+=== OK ADCT do Ceará: 54 partes, até 52, faltam [], [] []; letras 40783 -> 40735; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

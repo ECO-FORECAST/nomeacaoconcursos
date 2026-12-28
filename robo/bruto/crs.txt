@@ -14,7 +14,7 @@ Art. 4º A cidade de Porto Alegre é a capital do Estado, e nela os Poderes têm
 Art. 5º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.
 Parágrafo único. É vedado a qualquer dos Poderes delegar atribuições, e ao cidadão investido em um deles, exercer função em outro, salvo nos casos previstos nesta Constituição.
 Art. 6º São símbolos do Estado a Bandeira Rio-Grandense, o Hino Farroupilha e as Armas, tradicionais.
-Parágrafo único. O dia 20 de setembro é a data magna, sendo considerado feriado no Estado. (Renumerado pela Emenda Constitucional nº 83, de 28/09/2023)
+§ 1º O dia 20 de setembro é a data magna, sendo considerado feriado no Estado. (Renumerado pela Emenda Constitucional nº 83, de 28/09/2023)
 § 2º Os símbolos do Estado de que trata o “caput” deste artigo são protegidos por esta Constituição e sua alteração somente se dará mediante os critérios estabelecidos em lei que disponha sobre a forma e a apresentação dos símbolos do Estado, aprovada por maioria absoluta dos membros da Assembleia Legislativa. (Incluído pela Emenda Constitucional nº 83, de 28/09/2023)
 Art. 7º São bens do Estado:
 I - as terras devolutas situadas em seu território e não compreendidas entre as da União;
@@ -37,7 +37,7 @@ Art. 8º O Município, dotado de autonomia política, administrativa e financeir
 § 2º A sede do Município lhe dá o nome.
 Art. 9º A criação, incorporação, fusão ou desmembramento de Municípios, far-se-ão por lei estadual. (Redação dada pela Emenda Constitucional nº 20, de 05/11/1997)
 Art. 10. São Poderes do Município, independentes e harmônicos entre si, o Legislativo, exercido pela Câmara Municipal, e o Executivo, exercido pelo Prefeito.
-Art. 11. A remuneração do Prefeito, Vice-Prefeito e dos Vereadores será fixada pela Câmara Municipal, em cada legislatura para a subseqüente, em data anterior à realização das eleições para os respectivos cargos, observado o que dispõe a Constituição Federal.
+Art. 11. A remuneração do Prefeito, Vice-Prefeito e dos Vereadores será fixada pela Câmara Municipal, em cada legislatura para a subsequente, em data anterior à realização das eleições para os respectivos cargos, observado o que dispõe a Constituição Federal.
 Art. 12. Às Câmaras Municipais, no exercício de suas funções legislativas e fiscalizadoras, é assegurada a prestação de informações que solicitarem aos órgãos estaduais da administração direta e indireta situados nos Municípios, no prazo de dez dias úteis a contar da data da solicitação.
 Art. 13. É competência do Município, além da prevista na Constituição Federal e ressalvada a do Estado:
 I - exercer o poder de polícia administrativa nas matérias de interesse local, tais como proteção à saúde, aí incluídas a vigilância e a fiscalização sanitárias, e proteção ao meio-ambiente, ao sossego, à higiene e à funcionalidade, bem como dispor sobre as penalidades por infração às leis e regulamentos locais;
@@ -63,8 +63,8 @@ c) probidade administrativa.
 § 1º A intervenção no Município dar-se-á por decreto do Governador:
 a) de ofício, ou mediante representação de dois terços da Câmara Municipal, ou do Tribunal de Contas do Estado, nos casos dos incisos I, II e III;
 b) mediante requisição do Tribunal de Justiça, no caso do inciso IV.
-§ 2º O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e, se couber, nomeará interventor, será submetido, no prazo de vinte e quatro horas, à apreciação da Assembléia Legislativa, a qual, se não estiver reunida, será convocada extraordinariamente, no mesmo prazo.
-§ 3º No caso do inciso IV, dispensada a apreciação da Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se esta medida bastar ao restabelecimento da normalidade.
+§ 2º O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e, se couber, nomeará interventor, será submetido, no prazo de vinte e quatro horas, à apreciação da Assembleia Legislativa, a qual, se não estiver reunida, será convocada extraordinariamente, no mesmo prazo.
+§ 3º No caso do inciso IV, dispensada a apreciação da Assembleia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se esta medida bastar ao restabelecimento da normalidade.
 § 4º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal.
 CAPÍTULO III
 DA REGIÃO METROPOLITANA, DAS AGLOMERAÇÕES URBANAS E DAS MICRORREGIÕES
@@ -92,29 +92,25 @@ Art. 20. A investidura em cargo ou emprego público assim como a admissão de em
 § 2º Os pontos correspondentes aos títulos não poderão somar mais de vinte e cinco por cento do total dos pontos do concurso.
 § 3º A não-observância do disposto neste artigo acarretará a nulidade do ato e a punição da autoridade responsável.
 § 4º Os cargos em comissão destinam-se à transmissão das diretrizes políticas para a execução administrativa e ao assessoramento. (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
-§ 5º Os cargos em comissão não podem ser ocupados por cônjuges ou companheiros e parentes, consangüíneos, afins ou por adoção, até o segundo grau: (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
+§ 5º Os cargos em comissão não podem ser ocupados por cônjuges ou companheiros e parentes, consanguíneos, afins ou por adoção, até o segundo grau: (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 I - do Governador, do Vice-Governador, do Procurador-Geral do Estado, do Defensor Público-Geral do Estado e dos Secretários de Estado, ou titulares de cargos que lhes sejam equiparados, no âmbito da administração direta do Poder Executivo; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 II - dos Desembargadores e Juízes de 2º grau, no âmbito do Poder Judiciário; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
-III - dos Deputados Estaduais, no âmbito da Assembléia Legislativa; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
+III - dos Deputados Estaduais, no âmbito da Assembleia Legislativa; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 IV - dos Procuradores de Justiça, no âmbito da Procuradoria-Geral de Justiça; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 V - dos Conselheiros e Auditores Substitutos de Conselheiros, no âmbito do Tribunal de Contas do Estado; (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 VI - dos Presidentes, Diretores-Gerais, ou titulares de cargos equivalentes, e dos Vice-Presidentes, ou equivalentes, no âmbito da respectiva autarquia, fundação instituída ou mantida pelo Poder Público, empresa pública ou sociedade de economia mista. (Incluído pela Emenda Constitucional nº 12, de 14/12/1995)
 Art. 21. Integram a administração indireta as autarquias, sociedades de economia mista, empresas públicas e fundações instituídas ou mantidas pelo Estado.
 § 1º Às empresas públicas aplicam-se as normas pertinentes às sociedades de economia mista.
 § 2º As fundações públicas ou de direito público instituídas pelo Estado são equiparadas às autarquias, regendo-se por todas as normas a estas aplicáveis.
-Art. 22. Dependem de lei específica, mediante aprovação por maioria absoluta dos membros da Assembléia Legislativa: (Redação dada pela Emenda Constitucional nº 2, de 30/04/1992)
+Art. 22. Dependem de lei específica, mediante aprovação por maioria absoluta dos membros da Assembleia Legislativa: (Redação dada pela Emenda Constitucional nº 2, de 30/04/1992)
 I - a criação, extinção, fusão, incorporação ou cisão de qualquer entidade da administração indireta;
 II - a alienação do controle acionário de sociedade de economia mista.
-Parágrafo único. A criação de subsidiárias das entidades mencionadas neste artigo assim como a participação delas em empresa privada dependerão de autorização legislativa.
 § 1º A criação de subsidiárias das entidades mencionadas neste artigo assim como a participação delas em empresa privada dependerão de autorização legislativa. (Renumerado pela Emenda Constitucional nº 31, de 18/06/2002)
-§ 2º Especialmente no caso das Sociedades de Economia Mista Banco do Estado do Rio Grande do Sul S.A. e Companhia Riograndense de Saneamento a alienação ou transferência do seu controle acionário, bem como a sua extinção, fusão, incorporação ou cisão dependerá de consulta popular, sob a forma de plebiscito. (Incluído pela Emenda Constitucional nº 31, de 18/06/2002) (Revogado pela Emenda Constitucional nº 80)
-§ 3º Nas sociedades de economia mista, em que possuir o controle acionário, o Estado fica obrigado a manter o poder de gestão, exercendo o direito de maioria de votos na assembléia geral, de eleger a maioria dos administradores da companhia, de dirigir as atividades sociais e de orientar o funcionamento dos órgãos da companhia, sendo vedado qualquer tipo de acordo ou avença que implique em abdicar ou restringir seus direitos. (Incluído pela Emenda Constitucional nº 31, de 18/06/2002)
-§ 4º A alienação, transferência do controle acionário, cisão, incorporação, fusão ou extinção da Companhia Estadual de Energia Elétrica – CEEE –, Companhia Rio-grandense de Mineração – CRM – e da Companhia de Gás do Estado do Rio Grande do Sul – SULGÁS – somente poderão ser realizadas após manifestação favorável da população expressa em consulta plebiscitária. (Redação dada pela Emenda Constitucional nº 71, de 23/02/2016) (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-§ 5º A alienação ou transferência do controle acionário, bem como a extinção, fusão, incorporação ou cisão da Companhia de Processamento de Dados do Estado do Rio Grande do Sul - PROCERGS -, dependerá de manifestação favorável da população, sob forma de plebiscito. (Incluído pela Emenda Constitucional nº 47, de 16/12/2004) (Revogado pela Emenda Constitucional nº 80)
-§ 6º O disposto no § 4º não será aplicável relativamente à reestruturação societária da Companhia Estadual de Energia Elétrica – CEEE –, que venha a ser procedida para atender ao que estabelece a Lei Federal nº 10.848, de 15/03/2004, no que se refere à necessidade de segregação das atividades de distribuição de energia elétrica das demais atividades por ela exercidas, devendo ser observado o seguinte: (Incluído pela Emenda Constitucional nº 53, de 12/09/2006) (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-I - o Estado do Rio Grande do Sul deverá, obrigatoriamente, manter o controle acionário e o poder direto de gestão das empresas resultantes da reestruturação que venha a ser procedida, conservando, no mínimo, 51% (cinqüenta e um por cento) do total do capital votante e 51% (cinqüenta e um por cento) do total do capital social, em cada uma das empresas, de forma direta na empresa controladora e através desta, nas controladas; (Incluído pela Emenda Constitucional nº 53, de 12/09/2006) (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-II - fica vedada à delegação da gestão a pessoa jurídica em qualquer das empresas referidas no inciso anterior; (Incluído pela Emenda Constitucional nº 53, de 12/09/2006) (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-III - as empresas resultantes, sucessoras ou remanescentes da segregação das atividades da CEEE ficarão sujeitas à consulta plebiscitária prevista no § 4º. (Incluído pela Emenda Constitucional nº 53, de 12/09/2006) (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
+§ 2º (Revogado pela Emenda Constitucional nº 80)
+§ 3º Nas sociedades de economia mista, em que possuir o controle acionário, o Estado fica obrigado a manter o poder de gestão, exercendo o direito de maioria de votos na assembleia geral, de eleger a maioria dos administradores da companhia, de dirigir as atividades sociais e de orientar o funcionamento dos órgãos da companhia, sendo vedado qualquer tipo de acordo ou avença que implique em abdicar ou restringir seus direitos. (Incluído pela Emenda Constitucional nº 31, de 18/06/2002)
+§ 4º (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
+§ 5º (Revogado pela Emenda Constitucional nº 80)
+§ 6º (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
 Art. 23. Todas as pessoas têm direito, independentemente de pagamento de qualquer natureza, à informação sobre o que consta a seu respeito, a qualquer título, nos registros ou bancos de dados das entidades governamentais ou de caráter público.
 § 1º Os registros e bancos de dados não poderão conter informações referentes a convicção política, filosófica ou religiosa.
 § 2º Qualquer pessoa poderá exigir, por via administrativa, em processo sigiloso ou não, a retificação ou a atualização das informações a seu respeito e de seus dependentes.
@@ -134,14 +130,14 @@ Parágrafo único. Enquanto durar o mandato, o órgão empregador recolherá men
 Art. 27. É assegurado:
 I - aos sindicatos e associações dos servidores da administração direta ou indireta:
 a) participar das decisões de interesse da categoria;
-b) descontar em folha de pagamento as mensalidades de seus associados e demais parcelas, a favor da entidade, desde que aprovadas em assembléia geral;
+b) descontar em folha de pagamento as mensalidades de seus associados e demais parcelas, a favor da entidade, desde que aprovadas em assembleia geral;
 c) eleger delegado sindical;
 II - aos representantes das entidades mencionadas no inciso anterior, nos casos previstos em lei, o desempenho, com dispensa de suas atividades funcionais, de mandato em confederação, federação, sindicato e associação de servidores públicos, sem qualquer prejuízo para sua situação funcional ou remuneratória, exceto promoção por merecimento;
 III - aos servidores públicos e empregados da administração indireta, estabilidade a partir do registro da candidatura até um ano após o término do mandato sindical, salvo demissão precedida de processo administrativo disciplinar ou judicial.
 § 1º Ao Estado e às entidades de sua administração indireta é vedado qualquer ato de discriminação sindical em relação a seus servidores e empregados, bem como influência nas respectivas organizações.
 § 2º O órgão estadual encarregado da formulação da política salarial contará com a participação paritária de representantes dos servidores públicos e empregados da administração pública, na forma da lei.
 § 3º Aos representantes de que trata o inciso II do “caput” fica assegurada a remuneração do cargo, vedado o pagamento de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão. (Incluído pela Emenda Constitucional nº 78, de 03/02/2020)
-Art. 28. Aos servidores das fundações instituídas e mantidas pelo Estado são assegurados os mesmos direitos daqueles das fundações públicas, observado o respectivo regime jurídico. (Declarada a inconstitucionalidade do dispositivo na ADI nº 191/STF, DJE de 07/03/2008)
+Art. 28. (Declarada a inconstitucionalidade do dispositivo na ADI nº 191/STF, DJE de 07/03/2008)
 Seção II
 Dos Servidores Públicos Civis
 Art. 29. São direitos dos servidores públicos civis do Estado, além de outros previstos na Constituição Federal, nesta Constituição e nas leis:
@@ -152,7 +148,7 @@ IV - remuneração do trabalho noturno superior à do diurno;
 V - salário-família ou abono familiar para os dependentes do servidor de baixa renda, na forma da lei; (Redação dada pela Emenda Constitucional nº 78, de 03/02/2020)
 VI - duração do trabalho normal não superior a oito horas diárias e quarenta semanais, facultada a compensação de horários e a redução da jornada conforme o estabelecido em lei;
 VII - repouso semanal remunerado, preferencialmente aos domingos;
-VIII - remuneração do serviço extraordinário, superior, no mínimo em cinqüenta por cento, à do normal;
+VIII - remuneração do serviço extraordinário, superior, no mínimo em cinquenta por cento, à do normal;
 IX - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que a remuneração normal, e pagamento antecipado;
 X - licença à gestante, sem prejuízo do emprego e da remuneração, com a duração de cento e vinte dias;
 XI - licença-paternidade, nos termos fixados em lei;
@@ -168,7 +164,7 @@ I - as vantagens de caráter individual;
 II - as vantagens relativas à natureza e ao local de trabalho;
 III - os limites máximo e mínimo de remuneração e a relação entre esses limites, sendo aquele o valor estabelecido de acordo com o art. 37, XI, da Constituição Federal.
 § 2º As carreiras, em qualquer dos Poderes, serão organizadas de modo a favorecer o acesso generalizado aos cargos públicos.
-§ 3º As promoções de grau a grau, nos cargos organizados em carreiras, obedecerão aos critérios de merecimento e antigüidade, alternadamente, e a lei estabelecerá normas que assegurem critérios objetivos na avaliação do merecimento.
+§ 3º As promoções de grau a grau, nos cargos organizados em carreiras, obedecerão aos critérios de merecimento e antiguidade, alternadamente, e a lei estabelecerá normas que assegurem critérios objetivos na avaliação do merecimento.
 § 4º A lei poderá criar cargo de provimento efetivo isolado quando o número, no respectivo quadro, não comportar a organização em carreira.
 § 5º Aos cargos isolados aplicar-se-á o disposto no “caput”.
 § 6º As promoções de grau a grau, nos cargos organizados em carreiras, ocorrerão em momento definido mediante juízo de conveniência e oportunidade da Administração Pública, observados os limites estabelecidos pela lei de responsabilidade fiscal e a necessária previsão legal de cargo vago, produzindo efeitos a contar da respectiva publicação no Diário Oficial do Estado, vedada a retroação, ressalvados os casos de indenização por preterição, na forma da lei. (Incluído pela Emenda Constitucional nº 78, de 03/02/2020)
@@ -176,13 +172,13 @@ III - os limites máximo e mínimo de remuneração e a relação entre esses li
 Art. 32. Os cargos em comissão, criados por lei em número e com remuneração certos e com atribuições definidas de direção, chefia ou assessoramento, são de livre nomeação e exoneração, observados os requisitos gerais de provimento em cargos estaduais. (Redação dada pela Emenda Constitucional nº 12, de 14/12/1995)
 § 1º Os cargos em comissão não serão organizados em carreira.
 § 2º A lei poderá estabelecer, a par dos gerais, requisitos específicos de escolaridade, habilitação profissional, saúde e outros para investidura em cargos em comissão.
-§ 3º Aos ocupantes de cargos de que trata este artigo será assegurado, quando exonerados, o direito a um vencimento integral por ano continuado na função, desde que não titulem outro cargo ou função pública. (Revogado pela Emenda Constitucional nº 12, de 14/12/1995) (Declarada a inconstitucionalidade do dispositivo na ADI nº 182/STF, DJE de 05/12/1997)
-§ 4º Não terão direito às vantagens do parágrafo anterior os Secretários de Estado, Presidentes, Diretores e Superintendentes da administração direta, autárquica e de fundações públicas. (Revogado pela Emenda Constitucional nº 12, de 14/12/1995) (Declarada a inconstitucionalidade do dispositivo na ADI nº 182/STF, DJE de 05/12/1997)
-§ 5º O servidor público que se beneficiar das vantagens do § 3º deste artigo e, num prazo inferior a dois anos, for reconduzido a cargo de provimento em comissão não terá direito ao benefício. (Revogado pela Emenda Constitucional nº 12, de 14/12/1995) (Declarada a inconstitucionalidade do dispositivo na ADI nº 182/STF, DJE de 05/12/1997)
+§ 3º (Revogado pela Emenda Constitucional nº 12, de 14/12/1995)
+§ 4º (Revogado pela Emenda Constitucional nº 12, de 14/12/1995)
+§ 5º (Revogado pela Emenda Constitucional nº 12, de 14/12/1995)
 Art. 33. Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo.
 § 1º A remuneração dos servidores públicos do Estado e os subsídios dos membros de qualquer dos Poderes, do Tribunal de Contas, do Ministério Público, dos Procuradores, dos Defensores Públicos, dos detentores de mandato eletivo e dos Secretários de Estado, estabelecidos conforme o § 4º do art. 39 da Constituição Federal, somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, sendo assegurada através de lei de iniciativa do Poder Executivo a revisão geral anual da remuneração de todos os agentes públicos, civis e militares, ativos, inativos e pensionistas, sempre na mesma data e sem distinção de índices. (Redação dada pela Emenda Constitucional nº 57, de 21/05/2008)
 § 2º O índice de reajuste dos vencimentos dos servidores não poderá ser inferior ao necessário para repor seu poder aquisitivo.
-§ 3º As gratificações e adicionais por tempo de serviço serão assegurados a todos os servidores estaduais e reger-se-ão por critérios uniformes quanto à incidência, ao número e às condições de aquisição, na forma da lei. (Revogado pela Emenda Constitucional nº 78, de 03/02/2020)
+§ 3º (Revogado pela Emenda Constitucional nº 78, de 03/02/2020)
 § 4º A lei assegurará aos servidores públicos estaduais, após cada quinquênio de efetivo exercício, o direito ao afastamento, por meio de licença para participar de curso de capacitação profissional que guarde pertinência com seu cargo ou função, com a respectiva remuneração, sem prejuízo de sua situação funcional, por até 3 (três) meses, não acumuláveis, conforme disciplina legal, vedada a conversão em pecúnia para aquele servidor que não a requerer, na forma da lei. (Redação dada pela Emenda Constitucional nº 75, de 01/03/2019)
 § 5º A Administração terá o prazo de 3 (três) anos, contado da data de requerimento do pedido pelo servidor, para a concessão da licença capacitação, sendo que, em caso de descumprimento do prazo, haverá a conversão em pecúnia. (Incluído pela Emenda Constitucional nº 75, de 01/03/2019)
 § 6º Fica vedado atribuir aos servidores da administração pública qualquer gratificação de equivalência superior à remuneração fixada para os cargos ou funções de confiança criados em lei. (Renumerado pela Emenda Constitucional nº 75, de 01/03/2019)
@@ -224,11 +220,11 @@ III - regime de dedicação exclusiva, nos termos da lei, ressalvado o disposto 
 IV - estabilidade às praças com cinco anos de efetivo serviço prestado à Corporação.
 § 1º Lei complementar disporá, observado o disposto no art. 42, § 1º, da Constituição Federal, sobre as matérias do art. 142, § 3º, inciso X, da Constituição Federal. (Redação dada pela Emenda Constitucional nº 78, de 03/02/2020)
 § 2º Lei Complementar disporá sobre a promoção extraordinária do servidor militar que morrer ou ficar permanentemente inválido em virtude de lesão sofrida em serviço, bem como, na mesma situação, praticar ato de bravura. (Redação dada pela Emenda Constitucional nº 17, de 16/07/1997)
-§ 3º Os servidores militares integrantes do Corpo de Bombeiros perceberão adicional de insalubridade. (Revogado pela Emenda Constitucional nº 78, de 03/02/2020)
+§ 3º (Revogado pela Emenda Constitucional nº 78, de 03/02/2020)
 § 4º É assegurado o direito de livre associação profissional.
-§ 5º Fica assegurada a isonomia de remuneração entre os integrantes da Brigada Militar, do Corpo de Bombeiros Militar e da Polícia Civil. (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014) (Declarada a inconstitucionalidade do dispositivo na ADI nº 5260/STF, DJE de 29/10/2018)
+§ 5º (Declarada a inconstitucionalidade do dispositivo na ADI nº 5260/STF, DJE de 29/10/2018)
 Art. 47. Aplicam-se aos servidores militares do Estado as normas pertinentes da Constituição Federal e as gerais que a União, no exercício de sua competência, editar, bem como o disposto nos arts. 29, I, II, III, V, IX, X, XI, XII e XIII; 31, §§ 6º e 7º; 32, § 1º; 33, “caput” e §§ 1º, 2º, 3º, 4º, 9º e 10; 35; 36; 37; 38, § 3º; 40; 41; 42; 43; 44 e 45 desta Constituição. (Redação dada pela Emenda Constitucional nº 78, de 03/02/2020)
-Art. 48. A lei poderá criar cargos em comissão privativos de servidores militares, correspondentes às funções de confiança a serem desempenhadas junto ao Governo do Estado e aos Presidentes da Assembléia Legislativa e dos Tribunais estaduais.
+Art. 48. A lei poderá criar cargos em comissão privativos de servidores militares, correspondentes às funções de confiança a serem desempenhadas junto ao Governo do Estado e aos Presidentes da Assembleia Legislativa e dos Tribunais estaduais.
 Parágrafo único. Os titulares dos cargos previstos neste artigo manterão a condição de servidor público militar e estarão sujeitos a regime peculiar decorrente da exonerabilidade “ad nutum”.
 TÍTULO III
 DA ORGANIZAÇÃO DOS PODERES
@@ -236,23 +232,23 @@ CAPÍTULO I
 DO PODER LEGISLATIVO
 Seção I
 Disposições Gerais
-Art. 49. O Poder Legislativo é exercido pela Assembléia Legislativa.
+Art. 49. O Poder Legislativo é exercido pela Assembleia Legislativa.
 § 1º O número de Deputados corresponderá ao triplo da representação do Estado na Câmara Federal e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
 § 2º Cada legislatura tem a duração de quatro anos.
 § 3º A primeira sessão de cada legislatura realizar-se-á a trinta e um de janeiro, para posse dos Deputados, procedendo-se, na mesma data, à eleição da Mesa e, a seguir, à da Comissão Representativa de que trata o § 6º do art. 56.
-§ 4º Será de dois anos o mandato de membro da Mesa, vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente.
-Art. 50. A Assembléia Legislativa reunir-se-á, anualmente, na Capital do Estado, de 1º de fevereiro a 16 de julho e de 1º de agosto a 22 de dezembro, salvo prorrogação, ou convocação extraordinária. (Redação dada pela Emenda Constitucional nº 52, de 29/03/2006)
-§ 1º A convocação extraordinária da Assembléia Legislativa caberá:
+§ 4º Será de dois anos o mandato de membro da Mesa, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
+Art. 50. A Assembleia Legislativa reunir-se-á, anualmente, na Capital do Estado, de 1º de fevereiro a 16 de julho e de 1º de agosto a 22 de dezembro, salvo prorrogação, ou convocação extraordinária. (Redação dada pela Emenda Constitucional nº 52, de 29/03/2006)
+§ 1º A convocação extraordinária da Assembleia Legislativa caberá:
 I - ao Governador;
-II - ao Presidente da Assembléia Legislativa em caso de decretação de estado de defesa ou estado de sítio pelo Governo Federal ou de intervenção federal no Estado e para o compromisso e a posse do Governador e do Vice-Governador do Estado;
+II - ao Presidente da Assembleia Legislativa em caso de decretação de estado de defesa ou estado de sítio pelo Governo Federal ou de intervenção federal no Estado e para o compromisso e a posse do Governador e do Vice-Governador do Estado;
 III - à maioria de seus membros.
-§ 2º Na sessão legislativa extraordinária, a Assembléia Legislativa deliberará, exclusivamente, sobre a matéria da convocação.
-§ 3º A convocação da Assembléia Legislativa, na situação prevista no inciso I, destina-se à apreciação de matéria relevante, plenamente justificada. (Redação dada pela Emenda Constitucional nº 41, de 07/05/2004)
+§ 2º Na sessão legislativa extraordinária, a Assembleia Legislativa deliberará, exclusivamente, sobre a matéria da convocação.
+§ 3º A convocação da Assembleia Legislativa, na situação prevista no inciso I, destina-se à apreciação de matéria relevante, plenamente justificada. (Redação dada pela Emenda Constitucional nº 41, de 07/05/2004)
 § 4º A sessão legislativa extraordinária ocorrerá sem ônus adicional para o Estado. (Incluído pela Emenda Constitucional nº 41, de 07/05/2004)
-Art. 51. As deliberações da Assembléia Legislativa, salvo disposição em contrário nesta Constituição, serão tomadas por maioria de votos, individuais e intransferíveis, presente a maioria de seus membros.
+Art. 51. As deliberações da Assembleia Legislativa, salvo disposição em contrário nesta Constituição, serão tomadas por maioria de votos, individuais e intransferíveis, presente a maioria de seus membros.
 Seção II
-Das Atribuições da Assembléia Legislativa
-Art. 52. Compete à Assembléia Legislativa, com a sanção do Governador, não exigida esta para o especificado no art. 53, dispor sobre todas as matérias de competência do Estado, especialmente sobre:
+Das Atribuições da Assembleia Legislativa
+Art. 52. Compete à Assembleia Legislativa, com a sanção do Governador, não exigida esta para o especificado no art. 53, dispor sobre todas as matérias de competência do Estado, especialmente sobre:
 I - plano plurianual, diretrizes orçamentárias e orçamentos anuais;
 II - tributos do Estado, arrecadação e distribuição das rendas;
 III - normas gerais sobre a alienação, cessão, permuta, arrendamento ou aquisição de bens públicos;
@@ -267,12 +263,12 @@ XI - criação, incorporação, fusão e desmembramento de Municípios;
 XII - instituição de região metropolitana, aglomerações urbanas e microrregiões;
 XIII - criação, estruturação e atribuições das Secretarias e órgãos da administração do Estado;
 XIV - matéria prevista no art. 24 da Constituição Federal.
-Art. 53. Compete exclusivamente à Assembléia Legislativa, além de outras atribuições previstas nesta Constituição:
+Art. 53. Compete exclusivamente à Assembleia Legislativa, além de outras atribuições previstas nesta Constituição:
 I - receber o compromisso do Governador e do Vice-Governador do Estado, dar-lhes posse, conceder-lhes licença e receber sua renúncia;
 II - apreciar os relatórios do Governador, sobre a execução dos planos de governo;
 III - julgar, anualmente, as contas do Governador e, se este não as prestar até trinta dias após a data fixada nesta Constituição, eleger comissão para tomá-las, determinando providências para punição dos que forem encontrados em culpa;
-IV - autorizar o Governador e o Vice-Governador a afastar-se do Estado por mais de quinze dias, ou do País por qualquer tempo; (Declarada a inconstitucionalidade da expressão “ou do País por qualquer tempo” na ADI nº 775/STF, DJE de 25/04/2014)
-V - autorizar, por dois terços de seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretários de Estado; (Declarada a inconstitucionalidade do dispositivo na ADI nº 4674/STF, DJE de 15/08/2017)
+IV - autorizar o Governador e o Vice-Governador a afastar-se do Estado por mais de quinze dias, ou do País por qualquer tempo (Declarada a inconstitucionalidade da expressão “ou do País por qualquer tempo” na ADI nº 775/STF, DJE de 25/04/2014)
+V - (Declarada a inconstitucionalidade do dispositivo na ADI nº 4674/STF, DJE de 15/08/2017)
 VI - processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade, e os Secretários de Estado nos crimes da mesma natureza conexos com aqueles;
 VII - processar e julgar o Procurador-Geral de Justiça, o Procurador-Geral do Estado e o Defensor Público-Geral do Estado nos crimes de responsabilidade; (Redação dada pela Emenda Constitucional nº 50, de 24/08/2005)
 VIII - declarar a perda de mandato de Deputado, por maioria absoluta de seus membros;
@@ -287,15 +283,15 @@ XVI - zelar pela preservação de sua competência legislativa em face da atribu
 XVII - solicitar a intervenção federal no Estado para garantir o livre exercício de suas funções;
 XVIII - apreciar decreto de intervenção nos Municípios;
 XIX - exercer a fiscalização e o controle dos atos do Poder Executivo, inclusive na administração indireta, através de processo estabelecido nesta Constituição e na lei;
-XX - solicitar informações aos Poderes Executivo e Judiciário, por escrito, nos termos da lei, sobre fatos relacionados com cada um deles e sobre matéria legislativa em tramitação na Assembléia Legislativa ou sujeita a fiscalização desta; (Conferida interpretação conforme à Constituição à expressão “sobre fatos relacionados com cada um deles”, de modo a excluir os atos jurisdicionais na ADI nº 134, DJE de 03/09/2004)
+XX - solicitar informações aos Poderes Executivo e Judiciário, por escrito, nos termos da lei, sobre fatos relacionados com cada um deles e sobre matéria legislativa em tramitação na Assembleia Legislativa ou sujeita a fiscalização desta; (Conferida interpretação conforme à Constituição à expressão “sobre fatos relacionados com cada um deles”, de modo a excluir os atos jurisdicionais na ADI nº 134, DJE de 03/09/2004)
 XXI - convocar Secretário de Estado para prestar, pessoalmente, informações sobre assuntos de sua Pasta, previamente determinados, importando crime de responsabilidade a ausência sem justificação adequada;
 XXII - apreciar anualmente as contas do Tribunal de Contas do Estado;
 XXIII - deliberar sobre os pareceres emitidos pela comissão permanente de que trata o § 1º do art. 152;
 XXIV - apreciar convênios e acordos em que o Estado seja parte, no prazo de trinta dias, salvo se outro prazo for fixado por lei;
 XXV - apreciar as propostas de empréstimos, operações ou acordos externos do Estado;
-XXVI - autorizar dívidas da administração pública direta e indireta cujo prazo de resgate exceda ao término do mandato dos contratantes; (Declarada a inconstitucionalidade do dispositivo na ADI nº 177/STF, DJE de 25/10/1996)
+XXVI - (Declarada a inconstitucionalidade do dispositivo na ADI nº 177/STF, DJE de 25/10/1996)
 XXVII - autorizar previamente a alienação de bens imóveis do Estado;
-XXVIII - aprovar previamente, após argüição pública, a escolha de: (Redação dada pela Emenda Constitucional nº 54, de 16/11/2006)
+XXVIII - aprovar previamente, após arguição pública, a escolha de: (Redação dada pela Emenda Constitucional nº 54, de 16/11/2006)
 a) Conselheiros do Tribunal de Contas indicados pelo Governador;
 b) diretores das entidades do sistema financeiro do Estado;
 c) titulares de outros cargos que a lei determinar;
@@ -307,10 +303,10 @@ XXXIII - eleger sua Mesa, respeitando, dentro do possível, os critérios de rep
 XXXIV - determinar a prorrogação de suas sessões;
 XXXV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias, bem como elaborar sua folha de pagamento; (Redação dada pela Emenda Constitucional nº 57, de 21/05/2008)
 XXXVI - mudar temporariamente sua sede, bem como o local de reunião de suas comissões.
-Parágrafo único. Nos casos previstos nos incisos VI e VII, presidirá a Assembléia Legislativa o Presidente do Tribunal de Justiça do Estado, limitando-se a condenação, que somente será proferida por voto de dois terços dos membros do Poder Legislativo, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
-Art. 54. Compete à Mesa representar a Assembléia Legislativa, ativa e passivamente, judicial e extrajudicialmente.
-§ 1º A representação da Mesa em juízo bem como a consultoria e o assessoramento jurídico do Poder Legislativo competem à Procuradoria da Assembléia Legislativa.
-§ 2º Os cargos de Procurador da Assembléia Legislativa serão organizados em carreira, com ingresso mediante concurso público de provas e títulos, realizado pela Assembléia Legislativa, com a participação da Ordem dos Advogados do Brasil.
+Parágrafo único. Nos casos previstos nos incisos VI e VII, presidirá a Assembleia Legislativa o Presidente do Tribunal de Justiça do Estado, limitando-se a condenação, que somente será proferida por voto de dois terços dos membros do Poder Legislativo, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
+Art. 54. Compete à Mesa representar a Assembleia Legislativa, ativa e passivamente, judicial e extrajudicialmente.
+§ 1º A representação da Mesa em juízo bem como a consultoria e o assessoramento jurídico do Poder Legislativo competem à Procuradoria da Assembleia Legislativa.
+§ 2º Os cargos de Procurador da Assembleia Legislativa serão organizados em carreira, com ingresso mediante concurso público de provas e títulos, realizado pela Assembleia Legislativa, com a participação da Ordem dos Advogados do Brasil.
 Seção III
 Dos Deputados
 Art. 55. Aplicam-se aos Deputados as regras da Constituição Federal sobre inviolabilidade, imunidades, remuneração, perda de mandato, licença, impedimento e incorporação às Forças Armadas.
@@ -318,7 +314,7 @@ Art. 55. Aplicam-se aos Deputados as regras da Constituição Federal sobre invi
 § 2º Os Deputados Estaduais têm livre acesso aos órgãos da administração direta e indireta do Estado, mesmo sem prévio aviso, sendo-lhes devidas todas as informações necessárias.
 Seção IV
 Das Comissões
-Art. 56. A Assembléia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas nesta Constituição, no seu Regimento ou no ato de que resultar sua criação.
+Art. 56. A Assembleia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas nesta Constituição, no seu Regimento ou no ato de que resultar sua criação.
 § 1º Na constituição de cada comissão será assegurada, quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares.
 § 2º Às comissões, em razão da matéria de sua competência, cabem, entre outras definidas no Regimento, as seguintes atribuições:
 I - realizar audiências públicas com entidades da sociedade civil;
@@ -331,7 +327,7 @@ VII - discutir e votar projetos de lei e convênios que dispensarem, na forma do
 § 3º Aplica-se ao inciso VII do parágrafo anterior, no que diz respeito aos convênios, o disposto no § 2º do art. 62.
 § 4º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento, serão criadas para apuração de fato determinado e por prazo certo, mediante requerimento de um terço dos Deputados.
 § 5º As conclusões das comissões parlamentares de inquérito serão encaminhadas, se for o caso, no prazo de trinta dias, ao Ministério Público, para que promova a responsabilidade civil e criminal dos infratores.
-§ 6º Durante o recesso haverá uma Comissão Representativa da Assembléia Legislativa, eleita na última sessão ordinária do período legislativo, com atribuições definidas no Regimento, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação dos partidos ou dos blocos parlamentares.
+§ 6º Durante o recesso haverá uma Comissão Representativa da Assembleia Legislativa, eleita na última sessão ordinária do período legislativo, com atribuições definidas no Regimento, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação dos partidos ou dos blocos parlamentares.
 § 7º O Poder Legislativo poderá credenciar entidades civis, representativas de segmentos sociais, legalmente constituídas, para participar em atividades das comissões permanentes, com direito a voz.
 § 8º A comissão permanente de que trata o § 1º do art. 152 terá sua composição e funcionamento conforme dispuser o Regimento.
 Seção V
@@ -353,12 +349,12 @@ II - do Governador;
 III - de mais de um quinto das Câmaras Municipais, manifestando-se, cada uma delas, pela maioria relativa de seus membros;
 IV - de iniciativa popular.
 § 1º A Constituição não poderá ser emendada na vigência de intervenção federal no Estado, estado de defesa ou estado de sítio.
-§ 2º A proposta será discutida e votada em dois turnos, considerando-se aprovada quando obtiver, em ambos, o voto favorável de três quintos dos membros da Assembléia Legislativa.
-§ 3º A emenda à Constituição será promulgada pela Mesa da Assembléia Legislativa, com o respectivo número de ordem.
+§ 2º A proposta será discutida e votada em dois turnos, considerando-se aprovada quando obtiver, em ambos, o voto favorável de três quintos dos membros da Assembleia Legislativa.
+§ 3º A emenda à Constituição será promulgada pela Mesa da Assembleia Legislativa, com o respectivo número de ordem.
 § 4º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não poderá ser objeto de nova proposta na mesma sessão legislativa.
 Subseção III
 Das Leis
-Art. 59. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou comissão técnica da Assembléia Legislativa, à Mesa, ao Governador, ao Tribunal de Justiça, ao Procurador-Geral de Justiça, às Câmaras Municipais e aos cidadãos, nos casos e na forma previstos nesta Constituição.
+Art. 59. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou comissão técnica da Assembleia Legislativa, à Mesa, ao Governador, ao Tribunal de Justiça, ao Procurador-Geral de Justiça, às Câmaras Municipais e aos cidadãos, nos casos e na forma previstos nesta Constituição.
 Parágrafo único. As leis complementares serão aprovadas pela maioria absoluta dos Deputados.
 Art. 60. São de iniciativa privativa do Governador do Estado as leis que:
 I - fixem ou modifiquem os efetivos da Brigada Militar e do Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
@@ -369,26 +365,26 @@ c) organização da Defensoria Pública do Estado;
 d) criação, estruturação e atribuições das Secretarias e órgãos da administração pública.
 Art. 61. Não será admitido aumento na despesa prevista:
 I - nos projetos de iniciativa privativa do Governador, ressalvado o disposto no art. 152;
-II - nos projetos sobre organização dos serviços administrativos da Assembléia Legislativa, dos Tribunais e do Ministério Público.
-Art. 62. Nos projetos de sua iniciativa o Governador poderá solicitar à Assembléia Legislativa que os aprecie em regime de urgência.
-§ 1º Recebida a solicitação do Governador, a Assembléia Legislativa terá trinta dias para apreciação do projeto de que trata o pedido.
+II - nos projetos sobre organização dos serviços administrativos da Assembleia Legislativa, dos Tribunais e do Ministério Público.
+Art. 62. Nos projetos de sua iniciativa o Governador poderá solicitar à Assembleia Legislativa que os aprecie em regime de urgência.
+§ 1º Recebida a solicitação do Governador, a Assembleia Legislativa terá trinta dias para apreciação do projeto de que trata o pedido.
 § 2º Não havendo deliberação sobre o projeto no prazo previsto, será ele incluído na ordem do dia, sobrestando-se a deliberação de qualquer outro assunto até que se ultime a votação.
 § 3º O prazo de que trata este artigo será suspenso durante o recesso parlamentar.
-Art. 63. Transcorridos trinta dias do recebimento de qualquer proposição em tramitação na Assembléia Legislativa, seu Presidente, a requerimento de qualquer dos Deputados, mandará incluí-la na ordem do dia, para ser discutida e votada, desde que com parecer da Comissão de Constituição e Justiça. (Redação dada pela Emenda Constitucional nº 1, de 18/06/1991)
-§ 1º A Comissão de Constituição e Justiça, no caso de ainda não se ter manifestado quanto à proposição, terá prazo de três dias úteis, contados da data de entrada do requerimento de que trata este artigo, para apresentar parecer. (Redação dada pela Emenda Constitucional nº 1, de 18/06/1991) (Revogado pela Emenda Constitucional nº 39, de 12/12/2003)
+Art. 63. Transcorridos trinta dias do recebimento de qualquer proposição em tramitação na Assembleia Legislativa, seu Presidente, a requerimento de qualquer dos Deputados, mandará incluí-la na ordem do dia, para ser discutida e votada, desde que com parecer da Comissão de Constituição e Justiça. (Redação dada pela Emenda Constitucional nº 1, de 18/06/1991)
+§ 1º (Revogado pela Emenda Constitucional nº 39, de 12/12/2003)
 § 2º A proposição somente será retirada da ordem do dia se o autor desistir do requerimento. (Redação dada pela Emenda Constitucional nº 1, de 18/06/1991)
-Art. 64. As matérias constantes de projeto de lei rejeitado somente poderão constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria dos membros da Assembléia Legislativa.
-Art. 65. A Assembléia Legislativa, mediante requerimento subscrito pela maioria de seus membros, pode retirar da ordem do dia, em caso de convocação extraordinária, projeto de lei que não tenha tramitado no Poder Legislativo por no mínimo trinta dias.
+Art. 64. As matérias constantes de projeto de lei rejeitado somente poderão constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria dos membros da Assembleia Legislativa.
+Art. 65. A Assembleia Legislativa, mediante requerimento subscrito pela maioria de seus membros, pode retirar da ordem do dia, em caso de convocação extraordinária, projeto de lei que não tenha tramitado no Poder Legislativo por no mínimo trinta dias.
 Art. 66. O projeto de lei, se aprovado, será enviado ao Governador, o qual, em aquiescendo, o sancionará.
-§ 1º Se o Governador julgar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á, total ou parcialmente, dentro de quinze dias úteis contados a partir daquele em que o recebeu, e publicará no Diário Oficial o motivo do veto, devolvendo o projeto ou a parte vetada ao Presidente da Assembléia, dentro de quarenta e oito horas.
+§ 1º Se o Governador julgar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á, total ou parcialmente, dentro de quinze dias úteis contados a partir daquele em que o recebeu, e publicará no Diário Oficial o motivo do veto, devolvendo o projeto ou a parte vetada ao Presidente da Assembleia, dentro de quarenta e oito horas.
 § 2º O veto parcial deverá abranger o texto integral de artigo, de parágrafo, de inciso ou de alínea.
 § 3º Decorrido o prazo de quinze dias, o silêncio do Governador importará sanção.
-§ 4º O veto será apreciado no prazo de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos membros da Assembléia Legislativa.
+§ 4º O veto será apreciado no prazo de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos membros da Assembleia Legislativa.
 § 5º Se o veto for rejeitado, será o projeto enviado, para promulgação, ao Governador.
 § 6º Esgotado, sem deliberação, o prazo estabelecido no § 4º, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.
-§ 7º Se, nas hipóteses dos §§ 3º e 5º, a lei não for promulgada pelo Governador no prazo de quarenta e oito horas, o Presidente da Assembléia Legislativa a promulgará, e, se este não o fizer em igual prazo, caberá ao primeiro Vice-Presidente fazê-lo.
+§ 7º Se, nas hipóteses dos §§ 3º e 5º, a lei não for promulgada pelo Governador no prazo de quarenta e oito horas, o Presidente da Assembleia Legislativa a promulgará, e, se este não o fizer em igual prazo, caberá ao primeiro Vice-Presidente fazê-lo.
 Art. 67. As leis vigorarão a partir do décimo dia de sua publicação oficial, salvo se, para tanto, estabelecerem outro prazo.
-§ 1º O disposto no “caput” não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subseqüente ao da aprovação da respectiva lei. (Incluído pela Emenda Constitucional nº 21, de 11/12/1997)
+§ 1º O disposto no “caput” não se aplica às leis que alteram normas para a apuração dos índices de participação dos municípios na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de 1º de janeiro do ano subsequente ao da aprovação da respectiva lei. (Incluído pela Emenda Constitucional nº 21, de 11/12/1997)
 § 2º O disposto no parágrafo anterior não se aplica às leis que tratam de criação, incorporação, fusão, desmembramento, anexação e extinção de municípios. (Incluído pela Emenda Constitucional nº 21, de 11/12/1997)
 Subseção IV
 Da Iniciativa Popular
@@ -397,31 +393,29 @@ I - projeto de lei;
 II - proposta de emenda constitucional;
 III - emenda a projeto de lei orçamentária, de lei de diretrizes orçamentárias e de lei de plano plurianual, conforme disciplinado no art. 152, § 6º.
 § 1º A iniciativa popular, nos casos dos incisos I e II, será tomada por, no mínimo, um por cento do eleitorado que tenha votado nas últimas eleições gerais do Estado, distribuído, no mínimo, em um décimo dos Municípios, com não menos de meio por cento dos eleitores de cada um deles.
-§ 2º Recebido o requerimento, a Assembléia Legislativa verificará o cumprimento dos requisitos previstos no § 1º, dando-lhe tramitação idêntica à dos demais projetos.
-§ 3º Os projetos de iniciativa popular, quando rejeitados pela Assembléia Legislativa, serão submetidos a referendo popular se, no prazo de cento e vinte dias, dez por cento do eleitorado que tenha votado nas últimas eleições gerais do Estado o requerer.
-§ 4º Os resultados das consultas referendárias serão promulgados pelo Presidente da Assembléia Legislativa.
-Art. 69. A Assembléia Legislativa e as Câmaras Municipais, no âmbito de suas competências, poderão promover consultas referendárias e plebiscitárias sobre atos, autorizações ou concessões do Poder Executivo e sobre matéria legislativa sancionada ou vetada.
+§ 2º Recebido o requerimento, a Assembleia Legislativa verificará o cumprimento dos requisitos previstos no § 1º, dando-lhe tramitação idêntica à dos demais projetos.
+§ 3º Os projetos de iniciativa popular, quando rejeitados pela Assembleia Legislativa, serão submetidos a referendo popular se, no prazo de cento e vinte dias, dez por cento do eleitorado que tenha votado nas últimas eleições gerais do Estado o requerer.
+§ 4º Os resultados das consultas referendárias serão promulgados pelo Presidente da Assembleia Legislativa.
+Art. 69. A Assembleia Legislativa e as Câmaras Municipais, no âmbito de suas competências, poderão promover consultas referendárias e plebiscitárias sobre atos, autorizações ou concessões do Poder Executivo e sobre matéria legislativa sancionada ou vetada.
 Parágrafo único. As consultas referendárias e plebiscitárias serão formuladas em termos de aprovação ou rejeição dos atos, autorizações ou concessões do Poder Executivo, bem como do teor da matéria legislativa.
 Seção VI
 Da Fiscalização Contábil, Financeira e Orçamentária
-Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e dos órgãos e entidades da administração direta e indireta, e de quaisquer entidades constituídas ou mantidas pelo Estado, quanto à legalidade, legitimidade, moralidade, publicidade, eficiência, eficácia, economicidade, aplicação de subvenções e renúncia de receitas, será exercida pela Assembléia Legislativa mediante controle externo e pelo sistema de controle interno de cada um dos Poderes, observado o disposto nos arts. 70 a 75 da Constituição Federal.
+Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e dos órgãos e entidades da administração direta e indireta, e de quaisquer entidades constituídas ou mantidas pelo Estado, quanto à legalidade, legitimidade, moralidade, publicidade, eficiência, eficácia, economicidade, aplicação de subvenções e renúncia de receitas, será exercida pela Assembleia Legislativa mediante controle externo e pelo sistema de controle interno de cada um dos Poderes, observado o disposto nos arts. 70 a 75 da Constituição Federal.
 Parágrafo único. Prestará contas qualquer pessoa física, jurídica ou entidade que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
-Art. 71. O controle externo, a cargo da Assembléia Legislativa, será exercido com auxílio do Tribunal de Contas, ao qual compete, além das atribuições previstas nos arts. 71 e 96 da Constituição Federal, adaptados ao Estado, emitir parecer prévio sobre as contas que os Prefeitos Municipais devem prestar anualmente.
+Art. 71. O controle externo, a cargo da Assembleia Legislativa, será exercido com auxílio do Tribunal de Contas, ao qual compete, além das atribuições previstas nos arts. 71 e 96 da Constituição Federal, adaptados ao Estado, emitir parecer prévio sobre as contas que os Prefeitos Municipais devem prestar anualmente.
 § 1º Os contratos de locação de prédios e de serviços firmados entre quaisquer das entidades referidas no artigo anterior e fundações privadas de caráter previdenciário e assistencial de servidores deverão ser encaminhados ao Tribunal de Contas, que também avaliará os valores neles estabelecidos.
 § 2º O Tribunal de Contas terá amplo poder de investigação, cabendo-lhe requisitar e examinar, diretamente ou através de seu corpo técnico, a qualquer tempo, todos os elementos necessários ao exercício de suas atribuições.
 § 3º Não poderá ser negada qualquer informação, a pretexto de sigilo, ao Tribunal de Contas.
-§ 4º A Mesa ou as comissões da Assembléia Legislativa poderão requisitar, em caráter reservado, informações sobre inspeções realizadas pelo Tribunal de Contas, ainda que as conclusões não tenham sido julgadas ou aprovadas.
+§ 4º A Mesa ou as comissões da Assembleia Legislativa poderão requisitar, em caráter reservado, informações sobre inspeções realizadas pelo Tribunal de Contas, ainda que as conclusões não tenham sido julgadas ou aprovadas.
 § 5º Compete ao Tribunal de Contas avaliar a eficiência e eficácia dos sistemas de controle interno dos órgãos e entidades por ele fiscalizados.
-Art. 72. O Tribunal de Contas do Estado encaminhará à Assembléia Legislativa, anualmente, relatório da fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade e aplicação de recursos públicos, bem como dos respectivos quadros demonstrativos de pessoal.
+Art. 72. O Tribunal de Contas do Estado encaminhará à Assembleia Legislativa, anualmente, relatório da fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade e aplicação de recursos públicos, bem como dos respectivos quadros demonstrativos de pessoal.
 Art. 73. Para efeito dos procedimentos previstos no art. 72 da Constituição Federal, é competente, na esfera estadual, a comissão prevista no § 1º do art. 152.
-Art. 74. Os Conselheiros do Tribunal de Contas do Estado serão escolhidos, satisfeitos os requisitos do art. 73, § 1º, da Constituição Federal: (Declarada a inconstitucionalidade do dispositivo na ADI nº 892/STF, DJE de 26/04/2002)
-I - cinco pela Assembléia Legislativa, mediante proposta de um terço de seus Deputados, com aprovação por maioria absoluta; (Declarada a inconstitucionalidade do dispositivo na ADI nº 892/STF, DJE de 26/04/2002)
-II - dois pelo Governador, mediante aprovação por maioria absoluta dos membros da Assembléia Legislativa, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal de Contas, indicados em lista tríplice elaborada pelo Tribunal, segundo os critérios de antigüidade e merecimento. (Declarada a inconstitucionalidade do dispositivo na ADI nº 892/STF, DJE de 26/04/2002)
+Art. 74. (Declarada a inconstitucionalidade do dispositivo na ADI nº 892/STF, DJE de 26/04/2002)
 § 1º Os Conselheiros do Tribunal de Contas terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça do Estado e somente poderão aposentar-se com as vantagens do cargo quando o tiverem exercido efetivamente por mais de cinco anos.
-§ 2º Os Auditores Substitutos de Conselheiro, em número de sete, nomeados pelo Governador do Estado após aprovação em concurso público de provas e títulos realizado pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão as mesmas garantias e impedimentos dos Conselheiros, e subsídios que corresponderão a noventa e cinco por cento dos subsídios de Conselheiros, e quando em substituição a esses, também os mesmos vencimentos do titular. 2º Os auditores substitutos de Conselheiros, em número de sete, nomeados pelo Governador após aprovação em concurso público de provas e de títulos realizado pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão, quando em substituição a Conselheiro, as mesmas garantias, impedimentos, vencimentos e vantagens do titular e, quando no exercício das demais atribuições da judicatura, os dos Juízes do Tribunal de Alçada. (Redação dada pela Emenda Constitucional nº 51, de 30/11/2005) (Declarada a inconstitucionalidade da Emenda Constitucional nº 51, de 30/11/2005 na ADI nº 6472/STF, DJE de 04/05/2023) (Declarada a inconstitucionalidade da expressão “e, quando no exercício das demais atribuições da judicatura, os dos Juízes do Tribunal de Alçada” na ADI nº 134, DJE de 03/09/2004) (Redação repristinada pela decisão da ADI nº 6472/STF, DJE de 04/05/2023)
+§ 2º Os auditores substitutos de Conselheiros, em número de sete, nomeados pelo Governador após aprovação em concurso público de provas e de títulos realizado pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão, quando em substituição a Conselheiro, as mesmas garantias, impedimentos, vencimentos e vantagens do titular [e, quando no exercício das demais atribuições da judicatura, os dos Juízes do Tribunal de Alçada.] (Trecho entre colchetes: Declarada a inconstitucionalidade da expressão “e, quando no exercício das demais atribuições da judicatura, os dos Juízes do Tribunal de Alçada” na ADI nº 134, DJE de 03/09/2004) (Redação retornou seus efeitos, a contar de 05/05/2024, nos termos da decisão na ADI nº 6472/STF, DJE de 05/05/2023)
 Art. 75. A lei disporá sobre a organização do Tribunal de Contas, podendo constituir câmaras e criar delegações ou órgãos destinados a auxiliá-lo no exercício de suas funções e na descentralização de seus trabalhos.
 Art. 76. O sistema de controle interno previsto no art. 74 da Constituição Federal terá, no Estado, organização una e integrada, compondo órgão de contabilidade e auditoria-geral do Estado, com delegações junto às unidades administrativas dos três Poderes, tendo sua competência e quadro de pessoal definidos em lei.
-Parágrafo único. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência, sob pena de responsabilidade, ao Tribunal de Contas do Estado, o qual comunicará a ocorrência, em caráter reservado, à Mesa da Assembléia Legislativa. (Incluído pela Emenda Constitucional nº 4, de 15/12/1993)
+Parágrafo único. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência, sob pena de responsabilidade, ao Tribunal de Contas do Estado, o qual comunicará a ocorrência, em caráter reservado, à Mesa da Assembleia Legislativa. (Incluído pela Emenda Constitucional nº 4, de 15/12/1993)
 Art. 77. O Ministério Público junto ao Tribunal de Contas, instituído na forma do art. 130 da Constituição Federal, será regulamentado por lei.
 CAPÍTULO II
 DO PODER EXECUTIVO
@@ -429,50 +423,50 @@ Seção I
 Do Governador e do Vice-Governador
 Art. 78. O Poder Executivo é exercido pelo Governador do Estado, auxiliado pelos Secretários de Estado.
 Art. 79. O Governador e o Vice-Governador serão eleitos, simultaneamente, noventa dias antes do término do mandato de seus antecessores, observadas a forma de eleição e as condições de elegibilidade previstas na Constituição Federal.
-§ 1º A posse realizar-se-á perante a Assembléia Legislativa.
+§ 1º A posse realizar-se-á perante a Assembleia Legislativa.
 § 2º O Governador e o Vice-Governador prestarão, no ato de posse, o seguinte compromisso: "Prometo manter, defender e cumprir a Constituição, observar as leis e patrocinar o bem comum do povo rio-grandense".
-§ 3º Se, decorridos dez dias da data fixada para a posse, o Governador e o Vice-Governador, salvo motivo de força maior, não tiverem assumido o cargo, este será declarado vago pela Assembléia Legislativa.
+§ 3º Se, decorridos dez dias da data fixada para a posse, o Governador e o Vice-Governador, salvo motivo de força maior, não tiverem assumido o cargo, este será declarado vago pela Assembleia Legislativa.
 Art. 80. O Vice-Governador exercerá as funções de Governador nos casos de impedimento deste, bem como as funções que lhe forem conferidas em lei ou delegadas pelo titular, e suceder-lhe-á em caso de vaga.
-§ 1º Em caso de impedimento simultâneo do Governador e do Vice-Governador, ou de vacância de ambos os cargos, serão sucessivamente chamados a exercer o cargo de Governador o Presidente da Assembléia Legislativa e o do Tribunal de Justiça do Estado.
-§ 2º Em caso de vacância de ambos os cargos, far-se-á nova eleição noventa dias depois de aberta a segunda vaga, e os eleitos completarão os períodos de seus antecessores, salvo se a segunda vaga ocorrer a menos de um ano do término do quadriênio, caso em que se continuará observando o disposto no parágrafo anterior.
-Art. 81. O Governador e o Vice-Governador não poderão, sem licença da Assembléia Legislativa, ausentar-se do País, por qualquer tempo, nem do Estado, por mais de quinze dias, sob pena de perda do cargo. (Declarada a inconstitucionalidade da expressão “por qualquer tempo” na ADI nº 775/STF, DJE de 25/04/2014)
+§ 1º Em caso de impedimento simultâneo do Governador e do Vice-Governador, ou de vacância de ambos os cargos, serão sucessivamente chamados a exercer o cargo de Governador o Presidente da Assembleia Legislativa e o do Tribunal de Justiça do Estado.
+§ 2º Em caso de vacância de ambos os cargos, far-se-á nova eleição noventa dias depois de aberta a segunda vaga, e os eleitos completarão os períodos de seus antecessores, [salvo se a segunda vaga ocorrer a menos de um ano do término do quadriênio, caso em que se continuará observando o disposto no parágrafo anterior]. (Trecho entre colchetes: Declarada a inconstitucionalidade da expressão “salvo se a segunda vaga ocorrer a menos de um ano do término do quadriênio, caso em que se continuará observando o disposto no parágrafo anterior” na ADI nº 7138/STF, DJE de 06/03/2025)
+Art. 81. O Governador e o Vice-Governador não poderão, sem licença da Assembleia Legislativa, ausentar-se do País, por qualquer tempo nem do Estado, por mais de quinze dias, sob pena de perda do cargo. (Declarada a inconstitucionalidade da expressão “por qualquer tempo” na ADI nº 775/STF, DJE de 25/04/2014)
 Seção II
 Das Atribuições do Governador
 Art. 82. Compete ao Governador, privativamente:
 I - nomear e exonerar os Secretários de Estado;
 II - exercer, com o auxílio dos Secretários de Estado, a direção superior da administração estadual;
 III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição;
-IV - sancionar projetos de lei aprovados pela Assembléia Legislativa, promulgar e fazer publicar as leis;
+IV - sancionar projetos de lei aprovados pela Assembleia Legislativa, promulgar e fazer publicar as leis;
 V - expedir decretos e regulamentos para a fiel execução das leis;
-VI - vetar, total ou parcialmente, projetos de lei aprovados pela Assembléia Legislativa;
+VI - vetar, total ou parcialmente, projetos de lei aprovados pela Assembleia Legislativa;
 VII - dispor sobre a organização e o funcionamento da administração estadual;
 VIII - decretar e executar intervenção em Município, nos casos e na forma previstos na Constituição Federal e nesta Constituição;
-IX - expor, em mensagem que remeterá à Assembléia Legislativa por ocasião da abertura da sessão anual, a situação do Estado e os planos do Governo;
-X - prestar, por escrito e no prazo de trinta dias, as informações que a Assembléia solicitar a respeito dos serviços a cargo do Poder Executivo;
-XI - enviar à Assembléia Legislativa os projetos de lei do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais, previstos nesta Constituição;
-XII - prestar à Assembléia Legislativa, até 15 de abril de cada ano, as contas referentes ao exercício anterior e apresentar-lhe o relatório de atividades do Poder Executivo, em sessão pública;
-XIII - exercer o comando supremo da Brigada Militar e do Corpo de Bombeiros Militar, proverlhe os postos e nomear os oficiais superiores para as respectivas funções; (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
+IX - expor, em mensagem que remeterá à Assembleia Legislativa por ocasião da abertura da sessão anual, a situação do Estado e os planos do Governo;
+X - prestar, por escrito e no prazo de trinta dias, as informações que a Assembleia solicitar a respeito dos serviços a cargo do Poder Executivo;
+XI - enviar à Assembleia Legislativa os projetos de lei do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais, previstos nesta Constituição;
+XII - prestar à Assembleia Legislativa, até 15 de abril de cada ano, as contas referentes ao exercício anterior e apresentar-lhe o relatório de atividades do Poder Executivo, em sessão pública;
+XIII - exercer o comando supremo da Brigada Militar e do Corpo de Bombeiros Militar, prover-lhe os postos e nomear os oficiais superiores para as respectivas funções; (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
 XIV - nomear o Procurador-Geral do Estado, o Procurador-Geral de Justiça e o Defensor Público-Geral do Estado, na forma prevista nesta Constituição; (Redação dada pela Emenda Constitucional nº 50, de 24/08/2005)
 XV - atribuir caráter jurídico-normativo a pareceres da Procuradoria-Geral do Estado, que serão cogentes para a administração pública;
 XVI - nomear magistrados, nos casos previstos na Constituição Federal e nesta Constituição;
 XVII - nomear os Conselheiros do Tribunal de Contas, observado o disposto no art. 74;
 XVIII - prover os cargos do Poder Executivo, na forma da lei;
 XIX - conferir condecorações e distinções honoríficas;
-XX - contrair empréstimos e realizar operações de crédito, mediante prévia autorização da Assembléia Legislativa;
+XX - contrair empréstimos e realizar operações de crédito, mediante prévia autorização da Assembleia Legislativa;
 XXI - celebrar convênios com a União, o Distrito Federal, com outros Estados e com Municípios para a execução de obras e serviços;
 XXII - exercer outras atribuições previstas nesta Constituição.
 § 1º O Governador do Estado poderá delegar ao Vice-Governador e a Secretários de Estado, bem como ao Procurador-Geral do Estado, as atribuições previstas nos incisos VII e XVIII deste artigo, e ainda, caso a caso, a prevista no inciso XXI.
-§ 2º Os convênios de que trata o item XXI, qualquer que seja a denominação dada ao respectivo instrumento, somente poderão ser postos em execução após aprovados pela Assembléia Legislativa. (Declarada a inconstitucionalidade do dispositivo na ADI nº 177/STF, DJE de 25/10/1996)
+§ 2º (Declarada a inconstitucionalidade do dispositivo na ADI nº 177/STF, DJE de 25/10/1996)
 Seção III
 Das Responsabilidades
 Art. 83. São crimes de responsabilidade do Governador do Estado os previstos na Constituição Federal e definidos em lei.
-Art. 84. O Governador do Estado, admitida a acusação pelo voto de dois terços dos Deputados, será submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, ou perante a Assembléia Legislativa, nos crimes de responsabilidade. (Declarada a inconstitucionalidade da expressão “admitida a acusação pelo voto de dois terços dos Deputados” na ADI nº 4674/STF, DJE de 15/08/2017)
+Art. 84. O Governador do Estado, [admitida a acusação pelo voto de dois terços dos Deputados], será submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, ou perante a Assembleia Legislativa, nos crimes de responsabilidade. (Trecho entre colchetes: Declarada a inconstitucionalidade da expressão “admitida a acusação pelo voto de dois terços dos Deputados” na ADI nº 4674/STF, DJE de 15/08/2017)
 § 1º O Governador ficará suspenso de suas funções:
-I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Superior Tribunal de Justiça; (Declarada a inconstitucionalidade do dispositivo na ADI nº 4674/STF, DJE de 15/08/2017)
-II - nos crimes de responsabilidade, após a instauração do processo pela Assembléia Legislativa.
+I - (Declarada a inconstitucionalidade do dispositivo na ADI nº 4674/STF, DJE de 15/08/2017)
+II - nos crimes de responsabilidade, após a instauração do processo pela Assembleia Legislativa.
 § 2º Se, dentro de cento e oitenta dias contados do recebimento da denúncia, o julgamento não estiver concluído, cessará o afastamento do Governador, sem prejuízo do regular prosseguimento do processo.
-§ 3º Enquanto não sobrevier a sentença condenatória, nas infrações penais comuns, o Governador do Estado não estará sujeito a prisão. (Declarada a inconstitucionalidade do dispositivo na ADI nº 1027/STF, DJEs de 17/11/1995 e 24/11/95)
-§ 4º O Governador do Estado, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções. (Declarada a inconstitucionalidade do dispositivo na ADI nº 1027/STF, DJEs de 17/11/1995 e 24/11/95)
+§ 3º (Declarada a inconstitucionalidade do dispositivo na ADI nº 1027/STF, DJEs de 17/11/1995 e 24/11/95)
+§ 4º (Declarada a inconstitucionalidade do dispositivo na ADI nº 1027/STF, DJEs de 17/11/1995 e 24/11/95)
 Seção IV
 Dos Secretários de Estado
 Art. 85. Os Secretários de Estado, auxiliares do Governador, serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.
@@ -485,7 +479,7 @@ II - desde a posse:
 a) ser proprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, ou nela exercer função remunerada;
 b) aceitar ou exercer qualquer cargo, função ou emprego, remunerado ou não, em qualquer empresa comercial ou industrial, ou em corporação ou fundação que goze de favor do Poder Público;
 c) exercer qualquer outro cargo público ou desempenhar mandato público eletivo.
-§ 1º O disposto no inciso I, alínea b, não abrange a posse em cargo público conseqüente de aprovação em concurso público.
+§ 1º O disposto no inciso I, alínea b, não abrange a posse em cargo público consequente de aprovação em concurso público.
 § 2º Desde a posse, os Secretários de Estado detentores de mandato de Senador, de Deputado Federal ou Deputado Estadual afastar-se-ão de seu exercício, podendo os Deputados Estaduais optar por sua remuneração.
 Art. 88. Os Secretários de Estado incorrerão em crimes de responsabilidade nas hipóteses referidas no art. 83.
 Art. 89. A lei disporá sobre a criação, a estrutura básica e a área de competência das Secretarias.
@@ -497,7 +491,7 @@ II - referendar atos governamentais relativos aos assuntos da respectiva Secreta
 III - expedir instruções para a execução de leis, decretos e regulamentos;
 IV - apresentar ao Governador relatório anual das atividades da Secretaria a seu cargo;
 V - praticar os atos para os quais recebam delegação de competência do Governador;
-VI - comparecer à Assembléia Legislativa nos casos previstos nesta Constituição, a fim de prestar informações ou esclarecimentos a respeito de assuntos compreendidos na área da respectiva Secretaria, sob pena de responsabilidade.
+VI - comparecer à Assembleia Legislativa nos casos previstos nesta Constituição, a fim de prestar informações ou esclarecimentos a respeito de assuntos compreendidos na área da respectiva Secretaria, sob pena de responsabilidade.
 CAPÍTULO III
 DO PODER JUDICIÁRIO
 Seção I
@@ -548,7 +542,7 @@ I - organizar os serviços auxiliares dos juízos da justiça comum de primeira 
 II - conceder licença, férias e outros afastamentos aos juízes e servidores que lhe forem imediatamente vinculados;
 III - prover os cargos de Juiz de carreira da Magistratura estadual sob sua jurisdição;
 IV - prover, por concurso público de provas ou de provas e títulos, exceto os de confiança, assim definidos em lei, os cargos necessários à administração da justiça comum, inclusive os de serventias judiciais, atendido o disposto no art. 154, X, desta Constituição;
-V - propor à Assembléia Legislativa, observados os parâmetros constitucionais e legais, bem como as diretrizes orçamentárias:
+V - propor à Assembleia Legislativa, observados os parâmetros constitucionais e legais, bem como as diretrizes orçamentárias:
 a) a alteração do número de seus membros e do Tribunal Militar; (Redação dada pela Emenda Constitucional nº 22, de 11/12/1997)
 b) a criação e a extinção de cargos nos órgãos do Poder Judiciário estadual e a fixação dos vencimentos de seus membros;
 c) a criação e a extinção de cargos nos serviços auxiliares da Justiça Estadual e a fixação dos vencimentos dos seus servidores;
@@ -557,26 +551,26 @@ e) a organização e divisão judiciárias;
 f) projeto de lei complementar dispondo sobre o Estatuto da Magistratura Estadual;
 g) normas de processo e de procedimento, cível e penal, de competência legislativa concorrente do Estado, em especial as aplicáveis aos Juizados Especiais; (Redação dada pela Emenda Constitucional nº 22, de 11/12/1997)
 VI - estabelecer o sistema de controle orçamentário interno do Poder Judiciário, para os fins previstos no art. 74 da Constituição Federal;
-VII - elaborar e encaminhar, depois de ouvir o Tribunal Militar do Estado, as propostas orçamentárias do Poder Judiciário, dentro dos limites estipulados conjuntamente com os demais Poderes, na lei de diretrizes orçamentárias; (Redação dada pela Emenda Constitucional nº 22, de 11/12/1997) (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
+VII - (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
 VIII - eleger dois Desembargadores e dois Juízes de Direito e elaborar a lista sêxtupla para o preenchimento da vaga destinada aos advogados, a ser enviada ao Presidente da República, para integrarem o Tribunal Regional Eleitoral, observando o mesmo processo para os respectivos substitutos;
 IX - solicitar a intervenção no Estado, por intermédio do Supremo Tribunal Federal, nos casos previstos na Constituição Federal;
 X - processar e julgar o Vice-Governador nas infrações penais comuns;
 XI - processar e julgar, nas infrações penais comuns, inclusive nas dolosas contra a vida, e nos crimes de responsabilidade, os Deputados Estaduais, os Juízes estaduais, os membros do Ministério Público estadual, os Prefeitos Municipais, o Procurador-Geral do Estado e os Secretários de Estado, ressalvado, quanto aos dois últimos, o disposto nos incisos VI e VII do art. 53;
 XII - processar e julgar:
 a) os “habeas corpus”, quando o coator ou o paciente for membro do Poder Legislativo estadual, servidor ou autoridade cujos atos estejam diretamente submetidos à jurisdição do Tribunal de Justiça, quando se tratar de crime sujeito a esta mesma jurisdição em única instância, ou quando houver perigo de se consumar a violência antes que outro Juiz ou Tribunal possa conhecer do pedido;
-b) os mandados de segurança, os “habeas data” e os mandados de injunção contra atos ou omissões do Governador do Estado, da Assembléia Legislativa e seus órgãos, dos Secretários de Estado, do Tribunal de Contas do Estado e seus órgãos, dos Juízes de primeira instância, dos membros do Ministério Público e do Procurador-Geral do Estado;
+b) os mandados de segurança, os “habeas data” e os mandados de injunção contra atos ou omissões do Governador do Estado, da Assembleia Legislativa e seus órgãos, dos Secretários de Estado, do Tribunal de Contas do Estado e seus órgãos, dos Juízes de primeira instância, dos membros do Ministério Público e do Procurador-Geral do Estado;
 c) a representação oferecida pelo Procurador-Geral de Justiça para assegurar a observância dos princípios indicados na Constituição Estadual, ou para prover a execução de lei, ordem ou decisão judicial, para fins de intervenção do Estado nos Municípios;
 d) a ação direta da inconstitucionalidade de lei ou ato normativo estadual perante esta Constituição, e de municipal perante esta e a Constituição Federal, inclusive por omissão; (Declarada a inconstitucionalidade da expressão “e a Constituição Federal” na ADI nº 409/STF, DJE de 26/04/2002)
 e) os mandados de injunção contra atos ou omissões dos Prefeitos Municipais e das Câmaras de Vereadores;
 XIII - julgar, em grau de recurso, matéria cível e penal de sua competência; (Redação dada pela Emenda Constitucional nº 22, de 11/12/1997)
-XIV - prestar, por escrito, através de seu presidente, no prazo máximo de trinta dias, todas as informações que a Assembléia Legislativa solicitar a respeito da administração dos Tribunais. (Redação dada pela Emenda Constitucional nº 13, de 14/12/1995)
+XIV - prestar, por escrito, através de seu presidente, no prazo máximo de trinta dias, todas as informações que a Assembleia Legislativa solicitar a respeito da administração dos Tribunais. (Redação dada pela Emenda Constitucional nº 13, de 14/12/1995)
 § 1º Podem propor a ação de inconstitucionalidade de lei ou ato normativo estadual, ou por omissão:
 I - o Governador do Estado;
-II - a Mesa da Assembléia Legislativa;
+II - a Mesa da Assembleia Legislativa;
 III - o Procurador-Geral de Justiça;
 IV - o Defensor Público-Geral do Estado; (Redação dada pela Emenda Constitucional nº 50, de 24/08/2005)
 V - o Conselho Seccional da Ordem dos Advogados do Brasil;
-VI - partido político com representação na Assembléia Legislativa;
+VI - partido político com representação na Assembleia Legislativa;
 VII - entidade sindical ou de classe de âmbito nacional ou estadual;
 VIII - as entidades de defesa do meio ambiente, dos direitos humanos e dos consumidores, de âmbito nacional ou estadual, legalmente constituídas;
 IX - o Prefeito Municipal;
@@ -594,19 +588,8 @@ IX - as entidades de defesa do meio ambiente, dos direitos humanos e dos consumi
 X - associações de bairro e entidades de defesa dos interesses comunitários legalmente constituídas há mais de um ano.
 § 3º O Procurador-Geral de Justiça deverá ser previamente ouvido nas ações de inconstitucionalidade.
 § 4º Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou de ato normativo, citará previamente o Procurador-Geral do Estado, que defenderá o ato ou texto impugnado.
-Seção III
-Do Tribunal de Alçada (Suprimido pela Emenda Constitucional nº 22, de 11/12/1997)
-Art. 96. O Tribunal de Alçada é constituído de Juízes, cujo número será definido em lei, escolhidos nos termos da Constituição Federal. (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-Art. 97. Compete ao Tribunal de Alçada, além do que lhe atribuem esta Constituição e a lei, julgar em grau de recurso: (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-I - as ações de procedimento sumaríssimo em razão da matéria; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-II - as ações possessórias, de nunciação de obra nova e de usucapião; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-III - as ações relativas à compra-e-venda com reserva de domínio, à promessa de compra-evenda, a consórcio de veículos, a locação, inclusive arrendamento mercantil, e a alienação fiduciária; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-IV - as ações de acidente do trabalho, qualquer que seja seu fundamento; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-V - as ações de execução e as relativas à existência, validade e eficácia de título executivo extrajudicial, exceto as pertinentes a matéria fiscal de competência do Estado; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-VI - as ações relativas à competência fiscal dos Municípios; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-VII - os processos cautelares, os embargos de terceiros e as suspeições e impedimentos de Juízes, nos feitos de sua competência; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-VIII - os crimes contra o patrimônio, seja qual for a natureza da pena cominada, excluído o de roubo qualificado por lesão corporal grave ou morte; (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
-IX - as demais infrações a que não seja cominada pena de reclusão superior a quatro anos, com exceção dos crimes e contravenções relativos a entorpecentes e drogas afins, a falências, contra os costumes, os dolosos contra a vida e os de responsabilidade dos servidores públicos estaduais. (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
+Art. 96. (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
+Art. 97. (Revogado pela Emenda Constitucional nº 22, de 11/12/1997)
 Seção IV
 Dos Juízes de Primeiro Grau
 Art. 98. A lei de organização judiciária discriminará a competência territorial e material dos Juízes de primeiro grau, segundo um sistema de Comarcas e Varas que garanta eficiência na prestação jurisdicional.
@@ -630,16 +613,13 @@ Art. 103. A lei disporá sobre a criação de Juizados de Paz, para a celebraç�
 Seção V
 Da Justiça Militar
 Art. 104. A Justiça Militar, organizada com observância dos preceitos da Constituição Federal, terá como órgãos de primeiro grau os Conselhos de Justiça e como órgão de segundo grau o Tribunal Militar do Estado. (Declarada a constitucionalidade do dispositivo, aditando-lhe a expressão “instituído(s) por lei”, na ADI nº 4360/STF, DJE de 08/01/2024)
-§ 1º O Tribunal Militar do Estado compor-se-á de sete Juízes, sendo quatro militares e três civis, todos de investidura vitalícia, nomeados pelo Governador do Estado, depois de aprovada a escolha pela Assembléia Legislativa. (Declarada a inconstitucionalidade do dispositivo na ADI nº 725/STF, DJE de 04/09/1998)
+§ 1º (Declarada a inconstitucionalidade do dispositivo na ADI nº 725/STF, DJE de 04/09/1998)
 § 2º A escolha dos Juízes militares será feita dentre coronéis da ativa pertencentes ao Quadro de Oficiais da Brigada Militar ou do Corpo de Bombeiros Militar. (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
-§ 3º Os Juízes civis serão escolhidos dentre membros do Ministério Público, advogados de notório saber jurídico e ilibada conduta, com mais de dez anos de efetiva atividade profissional, e dentre Juízes-Auditores, assegurada a estes, obrigatoriamente, uma vaga. (Declarada a inconstitucionalidade do dispositivo na ADI nº 725/STF, DJE de 04/09/1998)
-§ 4º A estrutura dos órgãos da Justiça Militar, as atribuições de seus membros e a carreira de Juiz-Auditor serão estabelecidas na Lei de Organização Judiciária, de iniciativa do Tribunal de Justiça. (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
-§ 5º Os Juízes do Tribunal Militar do Estado terão vencimento, vantagens, direitos, garantias, prerrogativas e impedimentos iguais aos Desembargadores do Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 22, de 11/12/1997) (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
+§ 3º (Declarada a inconstitucionalidade do dispositivo na ADI nº 725/STF, DJE de 04/09/1998)
+§ 4º (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
+§ 5º (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
 Art. 105. Compete à Justiça Militar Estadual processar e julgar os servidores militares estaduais nos crimes militares definidos em lei.
-Art. 106. Compete ao Tribunal Militar do Estado, além das matérias definidas nesta Constituição, julgar os recursos dos Conselhos de Justiça Militar e ainda: (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
-I - prover, na forma da lei, por ato do Presidente, os cargos de Juiz-Auditor e os dos servidores vinculados à Justiça Militar; (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
-II - decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças, na forma da lei; (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
-III - exercer outras atribuições definidas em lei. (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
+Art. 106. (Declarada a inconstitucionalidade do dispositivo na ADI nº 4360/STF, DJE de 08/01/2024)
 CAPÍTULO IV
 DAS FUNÇÕES ESSENCIAIS À JUSTIÇA
 Seção I
@@ -647,17 +627,17 @@ Do Ministério Público
 Art. 107. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
 Art. 108. O Ministério Público tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador do Estado dentre integrantes da carreira, indicados em lista tríplice, mediante eleição, para mandato de dois anos, permitida uma recondução por igual período, na forma da lei complementar.
 § 1º Decorrido o prazo previsto em lei sem nomeação do Procurador-Geral de Justiça, será investido no cargo o integrante da lista tríplice mais votado.
-§ 2º O Procurador-Geral de Justiça poderá ser destituído por deliberação da maioria absoluta da Assembléia Legislativa, nos casos e na forma da lei complementar estadual.
-§ 3º O Procurador-Geral de Justiça comparecerá, anualmente, à Assembléia Legislativa para relatar, em sessão pública, as atividades e necessidades do Ministério Público.
+§ 2º O Procurador-Geral de Justiça poderá ser destituído por deliberação da maioria absoluta da Assembleia Legislativa, nos casos e na forma da lei complementar estadual.
+§ 3º O Procurador-Geral de Justiça comparecerá, anualmente, à Assembleia Legislativa para relatar, em sessão pública, as atividades e necessidades do Ministério Público.
 § 4º A lei complementar a que se refere este artigo, de iniciativa facultada ao Procurador-Geral, estabelecerá a organização, as atribuições e o estatuto do Ministério Público, observados, além de outros, os seguintes princípios:
 I - aproveitamento em cursos oficiais de preparação para ingresso ou promoção na carreira;
 II - residência do membro do Ministério Público na Comarca de sua classificação;
-III - progressão na carreira de entrância a entrância, correspondentes aos graus da carreira da Magistratura estadual, por antigüidade e merecimento, alternadamente, sendo exigido em cada uma o interstício de dois anos de efetivo exercício, salvo se não houver candidato com os requisitos necessários;
+III - progressão na carreira de entrância a entrância, correspondentes aos graus da carreira da Magistratura estadual, por antiguidade e merecimento, alternadamente, sendo exigido em cada uma o interstício de dois anos de efetivo exercício, salvo se não houver candidato com os requisitos necessários;
 IV - ingresso na carreira mediante concurso público de provas e títulos, assegurada a participação da Ordem dos Advogados do Brasil em sua realização e observada, nas nomeações, a ordem de classificação.
-Art. 109. Ao Ministério Público é assegurada autonomia administrativa e funcional, cabendolhe, na forma de sua lei complementar:
+Art. 109. Ao Ministério Público é assegurada autonomia administrativa e funcional, cabendo-lhe, na forma de sua lei complementar:
 I - praticar atos próprios de gestão;
 II - praticar atos e decidir sobre a situação funcional do pessoal da carreira e dos serviços auxiliares, organizados em quadros próprios;
-III - propor à Assembléia Legislativa a criação e extinção de seus cargos e serviços auxiliares, bem como a fixação dos vencimentos de seus membros e servidores;
+III - propor à Assembleia Legislativa a criação e extinção de seus cargos e serviços auxiliares, bem como a fixação dos vencimentos de seus membros e servidores;
 IV - prover os cargos iniciais da carreira e dos serviços auxiliares, bem como nos casos de promoção, remoção e demais formas de provimento derivado;
 V - organizar suas secretarias e os serviços auxiliares das Promotorias de Justiça.
 Parágrafo único. O provimento, a aposentadoria e a concessão das vantagens inerentes aos cargos da carreira e dos serviços auxiliares, previstos em lei, dar-se-ão por ato do Procurador-Geral.
@@ -699,7 +679,7 @@ Art. 116. As atribuições da Procuradoria-Geral do Estado serão exercidas pelo
 I - ingresso na carreira, pela classe inicial, mediante concurso público de provas e de títulos, organizado e realizado pela Procuradoria-Geral do Estado, com a participação da Ordem dos Advogados do Brasil;
 II - estabilidade após dois anos no exercício do cargo;
 III - irredutibilidade de vencimentos, sujeitos, entretanto, aos impostos gerais, inclusive os de renda e extraordinários;
-IV - progressão na carreira de classe a classe, correspondentes aos graus da carreira da Magistratura estadual, por antigüidade e merecimento, alternadamente, sendo exigido em cada uma o interstício de dois anos de efetivo exercício, salvo se não houver candidato com os requisitos necessários.
+IV - progressão na carreira de classe a classe, correspondentes aos graus da carreira da Magistratura estadual, por antiguidade e merecimento, alternadamente, sendo exigido em cada uma o interstício de dois anos de efetivo exercício, salvo se não houver candidato com os requisitos necessários.
 § 2º Aplicam-se aos Procuradores do Estado as seguintes vedações:
 I - receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais;
 II - exercer a advocacia fora das atribuições institucionais;
@@ -714,15 +694,14 @@ Da Defensoria Pública
 Art. 120. A Defensoria Pública é instituição essencial à função jurisdicional do Estado, incumbindo-lhe a orientação jurídica e a defesa, em todos os graus, dos necessitados, na forma do art. 5º, LXXIV, da Constituição Federal, estendendo-se os seus serviços por todas as comarcas do Estado, de acordo com as necessidades e a forma prescrita em lei complementar estadual. (Redação dada pela Emenda Constitucional nº 50, de 24/08/2005)
 § 1º A Defensoria Pública tem como chefe o Defensor Público-Geral, nomeado pelo Governador do Estado dentre os integrantes das classes especial e final da carreira de Defensor Público, indicados em lista tríplice, mediante eleição de todos os membros da carreira da Defensoria Pública, por voto obrigatório e secreto, para mandato de dois anos, permitida uma recondução por igual período. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 § 2º Decorrido o prazo de 15 (quinze) dias do envio da lista tríplice ao Governador do Estado sem a nomeação do Defensor Público-Geral, será investido no cargo o integrante da lista tríplice mais votado. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
-§ 3º O Defensor Público-Geral poderá ser destituído por deliberação da maioria absoluta da Assembléia Legislativa, nos casos e na forma de lei complementar estadual. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
-§ 4º O Defensor Público-Geral do Estado comparecerá, anualmente, à Assembléia Legislativa para relatar, em sessão pública, as atividades e necessidades da Defensoria Pública. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
-Parágrafo único. São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional.
+§ 3º O Defensor Público-Geral poderá ser destituído por deliberação da maioria absoluta da Assembleia Legislativa, nos casos e na forma de lei complementar estadual. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
+§ 4º O Defensor Público-Geral do Estado comparecerá, anualmente, à Assembleia Legislativa para relatar, em sessão pública, as atividades e necessidades da Defensoria Pública. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 § 5º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional. (Renumerado pela Emenda Constitucional nº 50, de 24/08/2005)
 Art. 121. Lei complementar organizará a Defensoria Pública no Estado, dispondo sobre sua competência, estrutura e funcionamento, bem como sobre a carreira de seus membros, observando as normas previstas na legislação federal e nesta Constituição.
 § 1º À Defensoria Pública é assegurada autonomia funcional, administrativa e orçamentária, cabendo-lhe, na forma de lei complementar: (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 I - praticar atos próprios de gestão; (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 II - praticar atos e decidir sobre a situação funcional do pessoal de carreira e dos serviços auxiliares, organizados em quadros próprios; (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
-III - propor à Assembléia Legislativa a criação e a extinção de seus cargos e serviços auxiliares, bem como a fixação dos vencimentos de seus membros e servidores; (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
+III - propor à Assembleia Legislativa a criação e a extinção de seus cargos e serviços auxiliares, bem como a fixação dos vencimentos de seus membros e servidores; (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 IV - prover os cargos iniciais da carreira e dos serviços auxiliares, bem como nos casos de promoção, remoção e demais formas de provimento derivado; (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 V - organizar suas secretarias, núcleos e coordenadorias e os serviços auxiliares das Defensorias Públicas. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
 § 2º O provimento, a aposentadoria e a concessão das vantagens inerentes aos cargos da carreira e dos serviços auxiliares, previstos em lei, dar-se-ão por ato do Defensor Público-Geral do Estado. (Incluído pela Emenda Constitucional nº 50, de 24/08/2005)
@@ -738,11 +717,11 @@ Disposições Gerais
 Art. 124. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública, das prerrogativas da cidadania, da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:
 I - Brigada Militar;
 II - Polícia Civil;
-III - Instituto-Geral de Perícias. (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014)
+III - Coordenadoria-Geral de Perícias; (Redação retornou seus efeitos, nos termos da decisão na ADI nº 2827/STF, DJE de 14/11/2014)
 IV - Corpo de Bombeiros Militar. (Incluído pela Emenda Constitucional nº 67, de 17/06/2014)
 V - Polícia Penal. (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
 Art. 125. A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a assegurar-lhes a eficiência das atividades.
-Parágrafo único. O Estado só poderá operar serviços de informações que se refiram exclusivamente ao que a lei defina como delinqüência.
+Parágrafo único. O Estado só poderá operar serviços de informações que se refiram exclusivamente ao que a lei defina como delinquência.
 Art. 126. A sociedade participará, através dos Conselhos de Defesa e Segurança da Comunidade, no encaminhamento e solução dos problemas atinentes à segurança pública, na forma da lei.
 Art. 127. O policial civil e militar, o bombeiro militar e os servidores dos quadros do Instituto-Geral de Perícias e da Polícia Penal, quando feridos em serviço, terão direito ao custeio integral, pelo Estado, das despesas médicas, hospitalares e de reabilitação para o exercício de atividades que lhes garantam a subsistência. (Redação dada pela Emenda Constitucional nº 82, de 10/08/2022)
 Parágrafo único. Lei disporá sobre a promoção extraordinária do servidor integrante dos quadros da Polícia Civil, do Instituto-Geral de Perícias e da Polícia Penal que morrer ou ficar permanentemente inválido em virtude de lesão sofrida em serviço, bem como, na mesma situação, praticar ato de bravura. (Redação dada pela Emenda Constitucional nº 82, de 10/08/2022)
@@ -750,7 +729,7 @@ Art. 128. Os Municípios poderão constituir:
 I - guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei;
 II - serviços civis e auxiliares de combate ao fogo, de prevenção de incêndios e de atividades de defesa civil.
 Seção II
-Da Brigada Militar Da Brigada Militar e do Corpo de Bombeiros Militar (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
+Da Brigada Militar e do Corpo de Bombeiros Militar (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
 Art. 129. À Brigada Militar, dirigida pelo Comandante-Geral, oficial da ativa do quadro da Polícia Militar, do último posto da carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado, incumbem a polícia ostensiva, a preservação da ordem pública e a polícia judiciária militar. (Redação dada pela Emenda Constitucional nº 73, de 12/07/2017)
 Art. 130. Ao Corpo de Bombeiros Militar, dirigido pelo(a) Comandante-Geral, oficial(a) da ativa do quadro de Bombeiro Militar, do último posto da carreira, de livre escolha, nomeação e exoneração pelo(a) Governador(a) do Estado, competem a prevenção e o combate de incêndios, as buscas e salvamentos, as ações de defesa civil e a polícia judiciária militar, na forma definida em lei complementar. (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
 Parágrafo único. São autoridades bombeiros militares o(a) Comandante-Geral do Corpo de Bombeiros Militar, os(as) oficiais(las) e as praças em comando de fração destacada. (Redação dada pela Emenda Constitucional nº 67, de 17/06/2014)
@@ -765,13 +744,9 @@ Parágrafo único. São autoridades policiais os Delegados de Polícia de carrei
 Art. 134. A organização, garantias, direitos e deveres do pessoal da Polícia Civil serão definidos em lei complementar e terão por princípios a hierarquia e a disciplina.
 Parágrafo único. O recrutamento, a seleção, a formação, o aperfeiçoamento e a especialização do pessoal da Polícia Civil competem à Academia de Polícia Civil.
 Art. 135. São assegurados aos Delegados de Polícia de carreira vencimentos de conformidade com os arts. 135 e 241 da Constituição Federal.
-Seção IV
-Da Coordenadoria-Geral de Perícias Do Instituto-Geral de Perícias Da Coordenadoria-Geral de Perícias (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014) (Redação repristinada pela decisão da ADI nº 2827/STF, DJE de 14/11/2014)
-Art. 136. Ao Instituto-Geral de Perícias incumbem as perícias médico-legais e criminalísticas, os serviços de identificação e o desenvolvimento de estudos e pesquisas em sua área de atuação. (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014)
-§ 1º O Instituto-Geral de Perícias, dirigido por Perito, com notório conhecimento científico e experiência funcional, de livre escolha, nomeação e exoneração pelo Governador do Estado, tem seu pessoal organizado em carreira, através de estatuto próprio. (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014)
-§ 2º Os integrantes das carreiras do quadro de pessoal do Instituto-Geral de Perícias terão regime de trabalho de tempo integral e dedicação exclusiva. (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014)
-§ 3º Lei Complementar organizará o Instituto-Geral de Perícias. (Redação dada pela Emenda Constitucional nº 19, de 16/07/1997) (Declarada a inconstitucionalidade da Emenda Constitucional nº 19, de 16/07/1997 na ADI nº 2827/STF, DJE de 14/11/2014)
-Seção V Da Polícia Penal (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
+Art. 136. (Revogado pela Emenda Constitucional nº 72, de 07/04/2016)
+Seção V (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
+Da Polícia Penal (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
 Art. 136-A. À Polícia Penal, vinculada ao órgão administrador do sistema penal do Estado, essencial à segurança pública e à execução penal, compete a segurança e a administração dos estabelecimentos penais, na forma da lei. (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
 § 1º O quadro de servidores da Polícia Penal contará com categorias funcionais com atribuições de vigilância, custódia e segurança de pessoas presas e dos estabelecimentos penais, bem como de atividades administrativas, técnicas e de orientação e assistência à execução penal e à reintegração social, dentre outras definidas em lei, e será organizado em carreiras, com ingresso mediante concurso público de provas ou de provas e títulos. (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
 § 2º Poderão ser objeto de execução indireta as atividades materiais acessórias, instrumentais ou complementares desenvolvidas em estabelecimentos penais. (Incluído pela Emenda Constitucional nº 82, de 10/08/2022)
@@ -806,14 +781,13 @@ II - taxas, em razão do exercício do poder de polícia ou pela utilização, e
 III - contribuição de melhoria, decorrente de obras públicas.
 § 2º O Poder Executivo estadual fará publicar, no máximo a cada dois anos, regulamentação tributária consolidada.
 Art. 141. A concessão de anistia, remissão, isenção, benefícios e incentivos fiscais, bem como de dilatação de prazos de pagamento de tributo só será feita mediante autorização legislativa.
-Parágrafo único. As isenções, os benefícios e incentivos fiscais objeto de convênios celebrados entre o Estado e as demais unidades da Federação serão estabelecidos por prazo certo e sob condições determinadas e somente terão eficácia após ratificação pela Assembléia Legislativa.
+Parágrafo único. As isenções, os benefícios e incentivos fiscais objeto de convênios celebrados entre o Estado e as demais unidades da Federação serão estabelecidos por prazo certo e sob condições determinadas e somente terão eficácia após ratificação pela Assembleia Legislativa.
 Art. 142. São inaplicáveis quaisquer disposições legais excludentes ou limitativas do direito de fiscalizar pessoas ou entidades vinculadas, direta ou indiretamente, ao fato gerador dos tributos estaduais.
-Parágrafo único. O Estado poderá firmar convênios com os Municípios, incumbindo estes de prestar informações e coligir dados, em especial os relacionados com o trânsito de mercadorias ou produtos, com vista a resguardar o efetivo ingresso de tributos estaduais nos quais tenham participação.
-§ 1º O Estado poderá firmar convênios com os municípios, incumbindo estes de prestar informações e coligir dados, em especial os relacionados com o trânsito de mercadorias ou produtos, com vista a resguardar o efetivo ingresso de tributos estaduais nos quais tenham participação, assim como o Estado deverá informar os dados das operações com cartões de crédito e outros às municipalidades, para fins de fiscalização e de recolhimento do Imposto sobre Serviços de Qualquer Natureza, como disposto no Código Tributário Nacional. (Redação dada pela Emenda Constitucional nº 60, de 18/08/2011)
+§ 1º O Estado poderá firmar convênios com os municípios, incumbindo estes de prestar informações e coligir dados, em especial os relacionados com o trânsito de mercadorias ou produtos, com vista a resguardar o efetivo ingresso de tributos estaduais nos quais tenham participação, assim como o Estado deverá informar os dados das operações com cartões de crédito e outros às municipalidades, para fins de fiscalização e de recolhimento do Imposto sobre Serviços de Qualquer Natureza, como disposto no Código Tributário Nacional. (Renumerado pela Emenda Constitucional nº 60, de 18/08/2011)
 § 2º O fornecimento das informações disponíveis para os municípios ocorrerá de forma continuada, por meio eletrônico, contendo rol de todas as operações com cartões de crédito, de débito e outros, ocorridas em seus respectivos territórios, por administradora de cartões, na forma do convênio. (Incluído pela Emenda Constitucional nº 60, de 18/08/2011)
-Art. 143. O Estado repassará a totalidade dos recursos de origem tributária pertencentes aos Municípios até o décimo dia do mês subseqüente ao da arrecadação.
+Art. 143. O Estado repassará a totalidade dos recursos de origem tributária pertencentes aos Municípios até o décimo dia do mês subsequente ao da arrecadação.
 Parágrafo único. O não-cumprimento do prazo fixado neste artigo implica a atualização monetária dos valores não repassados.
-Art. 144. A receita proveniente de multas por infração de trânsito, nas vias públicas municipais, será do município onde estas se verificarem, sendo repassadas no mês subseqüente ao da efetiva arrecadação. (Redação dada pela Emenda Constitucional nº 8, de 28/06/1995)
+Art. 144. A receita proveniente de multas por infração de trânsito, nas vias públicas municipais, será do município onde estas se verificarem, sendo repassadas no mês subsequente ao da efetiva arrecadação. (Redação dada pela Emenda Constitucional nº 8, de 28/06/1995)
 Seção II
 Dos Impostos do Estado
 Art. 145. Compete ao Estado instituir:
@@ -864,7 +838,10 @@ III - dos orçamentos anuais.
 § 1º A lei que aprovar o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas, quantificados física e financeiramente, dos programas da administração direta e indireta, de suas fundações, das empresas públicas e das empresas em que o Estado detenha, direta ou indiretamente, a maioria do capital social com direito a voto.
 § 2º O plano plurianual será elaborado em consonância com o plano global de desenvolvimento econômico e social do Estado, podendo ser revisto quando necessário.
 § 3º A Lei de Diretrizes Orçamentárias compreenderá as metas e prioridades da administração pública estadual, contidas no Plano Plurianual, para o exercício financeiro subsequente, orientará a elaboração dos orçamentos anuais, disporá sobre as alterações na legislação tributária e estabelecerá a política tarifária das empresas da Administração Indireta e a de aplicação das agências financeiras oficiais de fomento, sendo que, no primeiro ano do mandato do Governador, as metas e as prioridades para o exercício subsequente integrarão o Projeto de Lei do Plano Plurianual, como anexo. (Redação dada pela Emenda Constitucional nº 65, de 09/08/2012)
-§ 4º Os orçamentos anuais, de execução obrigatória, compatibilizados com o plano plurianual, elaborados com participação popular na forma da lei, e em conformidade com a lei de diretrizes orçamentárias, serão os seguintes: (Redação dada pela Emenda Constitucional nº 30, de 28/02/2002) (Declarada a inconstitucionalidade do dispositivo na ADI nº 2680/STF, DJE de 24/06/2020)
+§ 4º Os orçamentos anuais, compatibilizados com o plano plurianual e elaborados em conformidade com a lei de diretrizes orçamentárias, serão os seguintes: (Redação retornou seus efeitos, nos termos da decisão na ADI nº 2680/STF, DJE de 24/06/2020)
+I - o orçamento geral da administração direta, compreendendo as receitas e despesas dos Poderes do Estado, seus órgãos e fundos;
+II - os orçamentos das autarquias estaduais;
+III - os orçamentos das fundações mantidas pelo Estado.
 § 5º O orçamento geral da administração direta será acompanhado:
 I - dos orçamentos das empresas públicas e de outras empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital com direito a voto;
 II - da consolidação dos orçamentos dos entes que desenvolvem ações voltadas à seguridade social;
@@ -880,19 +857,20 @@ I - a autorização para a abertura de créditos suplementares;
 II - a contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei;
 III - a forma de aplicação do superávit ou o modo de cobrir o déficit.
 § 10. A consolidação a que se refere o inciso II do § 5º compreenderá as receitas e despesas relativas à saúde, à previdência e à assistência social, incluídas as oriundas das transferências, e será elaborada com base nos programas de trabalho dos órgãos incumbidos de tais serviços, integrantes da administração direta e indireta.
-§ 11. Na impossibilidade ou inconveniência da execução integral dos orçamentos previstos no § 4º, o Poder Executivo enviará, até 31 de outubro de cada ano, projeto de lei à Assembléia Legislativa, que será apreciado de acordo com o disposto no art. 62, solicitando autorização para cancelamento das respectivas dotações, contendo justificativa das razões de natureza técnica, econômico-financeira, operacional ou jurídica que impossibilitem a execução. (Incluído pela Emenda Constitucional nº 30, de 28/02/2002) (Declarada a inconstitucionalidade do dispositivo na ADI nº 2680/STF, DJE de 24/06/2020)
-§ 12. No caso de existência de eventuais saldos de dotações orçamentárias não executadas até o final do exercício, o Poder Executivo apresentará, juntamente com a mensagem prevista no inciso IX do art. 82, relatório por função e grupo de despesa, acompanhado de justificativa com as razões que impossibilitaram a sua execução. (Incluído pela Emenda Constitucional nº 30, de 28/02/2002) (Declarada a inconstitucionalidade do dispositivo na ADI nº 2680/STF, DJE de 24/06/2020)
+§ 11. (Declarada a inconstitucionalidade do dispositivo na ADI nº 2680/STF, DJE de 24/06/2020)
+§ 12. (Declarada a inconstitucionalidade do dispositivo na ADI nº 2680/STF, DJE de 24/06/2020)
+§ 13. As leis orçamentárias, incluindo o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual, deverão delinear expressamente, de acordo com a disponibilidade fiscal e observadas as normas de finanças públicas, recursos e ações destinadas ao fomento do turismo, da cultura e do desporto, reconhecendo-os como vetores estratégicos de desenvolvimento econômico e social do Estado e utilizando como critério orientador o potencial de arrecadação do Imposto sobre Bens e Serviços – IBS – decorrente do consumo nos destinos que atraiam eventos e festividades de grande fluxo de visitantes regionais e internacionais. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
 Art. 150. O Poder Executivo publicará, até o trigésimo dia após o encerramento de cada mês, relatório resumido da execução orçamentária, bem como apresentará ao Poder Legislativo, trimestralmente, o comportamento das finanças públicas e da evolução da dívida pública, devendo constar do demonstrativo correspondente aos trimestres civis do ano:
 I - as receitas, despesas e a evolução da dívida pública da administração direta e indireta constantes do seu orçamento, em seus valores mensais;
 II - os valores realizados desde o início do exercício até o último mês do trimestre objeto da análise financeira;
 III - a comparação mensal dos valores do inciso anterior com os correspondentes previstos no orçamento já atualizado por suas alterações;
 IV - as previsões atualizadas de seus valores até o final do exercício financeiro.
-Parágrafo único. O Governo Estadual e as instituições integrantes da administração direta e indireta encaminharão à Assembléia Legislativa, bimestralmente, demonstrativo pormenorizado de seu fluxo de caixa.
+Parágrafo único. O Governo Estadual e as instituições integrantes da administração direta e indireta encaminharão à Assembleia Legislativa, bimestralmente, demonstrativo pormenorizado de seu fluxo de caixa.
 Art. 151. A lei disciplinará o acompanhamento físico-financeiro do plano plurianual e dos orçamentos anuais.
 Art. 152. O plano plurianual, as diretrizes orçamentárias, os orçamentos anuais e os créditos adicionais constarão de projetos de lei encaminhados ao Poder Legislativo.
 § 1º Caberá a uma comissão permanente de Deputados:
 I - examinar os projetos referidos neste artigo e as contas apresentadas anualmente pelo Governador do Estado, emitindo parecer;
-II - examinar os planos e programas estaduais, regionais e setoriais previstos nesta Constituição, emitindo parecer, e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais comissões da Assembléia Legislativa, criadas de acordo com esta Constituição.
+II - examinar os planos e programas estaduais, regionais e setoriais previstos nesta Constituição, emitindo parecer, e exercer o acompanhamento e a fiscalização orçamentária, sem prejuízo da atuação das demais comissões da Assembleia Legislativa, criadas de acordo com esta Constituição.
 § 2º As emendas serão apresentadas na comissão, que sobre elas emitirá parecer, e apreciadas, na forma regimental, pelo Plenário.
 § 3º As emendas aos projetos de leis orçamentárias anuais ou aos projetos que as modifiquem somente poderão ser aprovadas quando:
 I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias;
@@ -905,7 +883,7 @@ III - sejam relacionados com:
 a) a correção de erros ou omissões;
 b) os dispositivos do texto do projeto de lei.
 § 4º As emendas ao projeto de lei de diretrizes orçamentárias não serão aprovadas quando incompatíveis com o plano plurianual.
-§ 5º O Governador do Estado poderá enviar mensagem à Assembléia Legislativa para propor modificações nos projetos a que se refere este artigo, enquanto não iniciada a votação, na comissão permanente, da parte cuja alteração se propõe.
+§ 5º O Governador do Estado poderá enviar mensagem à Assembleia Legislativa para propor modificações nos projetos a que se refere este artigo, enquanto não iniciada a votação, na comissão permanente, da parte cuja alteração se propõe.
 § 6º Durante o período de pauta regimental, poderão ser apresentadas emendas populares aos projetos de lei do plano plurianual, de diretrizes orçamentárias e do orçamento anual, desde que firmadas por, no mínimo, quinhentos eleitores ou encaminhadas por duas entidades representativas da sociedade.
 § 7º O Poder Legislativo dará conhecimento, a toda instituição e pessoa interessada, dos projetos de lei do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais, franqueando-os ao público no mínimo trinta dias antes de submetê-los à apreciação do Plenário.
 § 8º Os projetos de lei do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais serão enviados ao Poder Legislativo, pelo Governador do Estado, nos seguintes prazos:
@@ -933,7 +911,7 @@ a) se houver prévia dotação orçamentária suficiente para atender às proje�
 b) se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista;
 XI - as subvenções ou auxílios do Poder Público às entidades de previdência privada com fins lucrativos.
 § 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
-§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, hipótese em que poderão ser reabertos nos limites de seus saldos mediante a indicação de recursos financeiros provenientes do orçamento subseqüente, ao qual serão incorporados.
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, hipótese em que poderão ser reabertos nos limites de seus saldos mediante a indicação de recursos financeiros provenientes do orçamento subsequente, ao qual serão incorporados.
 § 3º A abertura de créditos extraordinários somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública, devendo ser convertida em lei no prazo de trinta dias.
 § 4º Na hipótese do parágrafo anterior, o Estado prestará socorro material e financeiro ao Município atingido, se lhe for solicitado.
 § 5º É permitida a vinculação de receitas próprias geradas pelos impostos a que se refere o artigo 145, para a prestação de garantias e contragarantias à União e para pagamento de débitos para com ela, mediante autorização legislativa prévia e específica. (Redação dada pela Emenda Constitucional nº 6, de 12/04/1994)
@@ -987,9 +965,9 @@ IV - ao uso das pequenas quedas-d'água, seja para geração de energia, seja pa
 V - à utilização de tecnologia alternativa.
 Parágrafo único. O Estado, na operação de qualquer obra destinada à produção de hidreletricidade ou irrigação, não poderá iniciar a inundação da bacia de acumulação prevista enquanto todos os atingidos não tiverem assegurado o reassentamento ou a indenização.
 Art. 163. Incumbe ao Estado a prestação de serviços públicos, diretamente ou, através de licitação, sob regime de concessão ou permissão, devendo garantir-lhes a qualidade.
-§ 1º Na hipótese de privatização das empresas públicas e sociedades de economia mista, os empregados terão preferência em assumi-las sob forma de cooperativas. (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-§ 2º Os serviços públicos considerados essenciais não poderão ser objeto de monopólio privado. (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
-§ 3º A distribuição e comercialização do gás canalizado é monopólio do Estado. (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
+§ 1º (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
+§ 2º (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
+§ 3º (Revogado pela Emenda Constitucional nº 77, de 08/05/2019)
 § 4º Será assegurado o equilíbrio econômico-financeiro dos contratos de concessão e permissão, vedada a estipulação de quaisquer benefícios tarifários a uma classe ou coletividade de usuários, sem a correspondente e imediata readequação do valor das tarifas, resultante da repercussão financeira dos benefícios concedidos. (Incluído pela Emenda Constitucional nº 27, de 15/12/1999)
 Art. 163-A. Compete ao Estado explorar, na forma da lei, diretamente ou mediante concessão, permissão ou autorização, a infraestrutura e os serviços de transporte ferroviário que não transponham os limites de seu território, nem interliguem diretamente portos brasileiros. (Incluído pela Emenda Constitucional nº 84, de 20/12/2023)
 Art. 164. O Estado manterá programas de prevenção e socorro nos casos de calamidade pública em que a população tenha ameaçados os seus recursos, meios de abastecimento ou de sobrevivência.
@@ -999,12 +977,12 @@ CAPÍTULO II
 DA POLÍTICA DE DESENVOLVIMENTO ESTADUAL E REGIONAL
 Art. 166. A política de desenvolvimento estadual e regional, em consonância com os princípios da ordem econômica, tem por objetivo promover: (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
 I - a melhoria da qualidade de vida da população com desenvolvimento social e econômico sustentável; (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
-II - a distribuição eqüitativa da riqueza produzida com redução das desigualdades sociais e regionais; (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
+II - a distribuição equitativa da riqueza produzida com redução das desigualdades sociais e regionais; (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
 III - a proteção da natureza e a ordenação territorial, mediante o controle da implantação dos empreendimentos públicos e privados em cada região e o estímulo à permanência do homem no campo; (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
 IV - a integração da organização, do planejamento e da execução das funções públicas de interesse comum de uma mesma região, nos termos dos arts. 16, 17 e 18 desta Constituição; (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
 V - a integração e a descentralização das ações públicas setoriais em nível regional, através do planejamento regionalizado. (Redação dada pela Emenda Constitucional nº 28, de 13/12/2001)
 Art. 167. A definição das diretrizes globais, regionais e setoriais da política de desenvolvimento caberá a órgão específico, com representação paritária do Governo do Estado e da sociedade civil, através dos trabalhadores rurais e urbanos, servidores públicos e empresários, dentre outros, todos eleitos em suas entidades representativas.
-§ 1º As diretrizes previstas neste artigo serão implementadas mediante o plano estadual de desenvolvimento, que será encaminhado pelo Governador à Assembléia Legislativa juntamente com o plano plurianual, observando-se os mesmos prazos de aprovação.
+§ 1º As diretrizes previstas neste artigo serão implementadas mediante o plano estadual de desenvolvimento, que será encaminhado pelo Governador à Assembleia Legislativa juntamente com o plano plurianual, observando-se os mesmos prazos de aprovação.
 § 2º O plano estadual de desenvolvimento respeitará as peculiaridades locais e indicará as fontes dos recursos necessários a sua execução.
 § 3º Lei complementar estabelecerá mecanismos de compensação financeira para os Municípios que sofrerem limitações ou perda na arrecadação decorrentes do planejamento regional.
 Art. 168. O sistema de planejamento será integrado pelo órgão previsto no artigo anterior e disporá de mecanismos que assegurem ao cidadão o acesso às informações sobre qualidade de vida, meio ambiente, condições de serviços e atividades econômicas e sociais, bem como a participação popular no processo decisório.
@@ -1031,7 +1009,7 @@ Art. 173. A lei estabelecerá a política estadual de habitação, a qual dever�
 Art. 174. O Estado e os Municípios estabelecerão programas destinados a facilitar o acesso da população à habitação, como condição essencial à qualidade de vida e ao desenvolvimento.
 § 1º Os programas de interesse social serão promovidos e executados com a colaboração da sociedade e objetivarão prioritariamente:
 I - a regularização fundiária;
-II - a dotação de infra-estrutura básica e de equipamentos sociais;
+II - a dotação de infraestrutura básica e de equipamentos sociais;
 III - a implantação de empreendimentos habitacionais.
 § 2º A lei estabelecerá os equipamentos mínimos necessários à implantação de conjuntos habitacionais de interesse social.
 Art. 175. O Estado, a fim de facilitar o acesso à habitação, apoiará a construção de moradias populares realizada pelos próprios interessados, por cooperativas habitacionais e através de outras modalidades alternativas.
@@ -1047,7 +1025,7 @@ V - promover a recuperação dos bolsões de favelamento, sua integração e art
 VI - integrar as atividades urbanas e rurais;
 VII - distribuir os benefícios e encargos do processo de desenvolvimento das cidades, inibindo a especulação imobiliária, os vazios urbanos e a excessiva concentração urbana;
 VIII - impedir as agressões ao meio ambiente, estimulando ações preventivas e corretivas;
-IX - promover a integração, racionalização e otimização da infra-estrutura urbana básica, priorizando os aglomerados de maior densidade populacional e as populações de menor renda;
+IX - promover a integração, racionalização e otimização da infraestrutura urbana básica, priorizando os aglomerados de maior densidade populacional e as populações de menor renda;
 X - preservar os sítios, as edificações e os monumentos de valor histórico, artístico e cultural;
 XI - promover o desenvolvimento econômico local;
 XII - preservar as zonas de proteção de aeródromos, incluindo-as no planejamento e ordenação referidos no “caput”.
@@ -1077,10 +1055,10 @@ VI - os instrumentos de implementação e as formas de participação comunitár
 CAPÍTULO VI
 DA POLÍTICA AGRÍCOLA E FUNDIÁRIA
 Art. 180. O Estado, com vista à promoção da justiça social, colaborará na execução do plano nacional de reforma agrária e promoverá a distribuição da propriedade rural em seu território.
-Parágrafo único. Em cumprimento ao disposto neste artigo, o Estado intervirá na forma de utilização da terra e dos recursos hídricos para assegurar-lhes o uso racional, e para prevenir e corrigir seu uso anti-social e eliminar as distorções do regime de latifúndio.
+Parágrafo único. Em cumprimento ao disposto neste artigo, o Estado intervirá na forma de utilização da terra e dos recursos hídricos para assegurar-lhes o uso racional, e para prevenir e corrigir seu uso antissocial e eliminar as distorções do regime de latifúndio.
 Art. 181. Na consecução dos objetivos previstos no artigo anterior, o Estado facilitará o acesso do homem à terra, através de tributação especial e por meio de planos de colonização, de assentamento e reassentamento, de reaglutinações fundiárias, de aldeamento de camponeses ou instalação de granjas cooperativas, observada a legislação federal, utilizando, para tal fim, as terras:
 I - devolutas do Estado;
-II - havidas por compra-e-venda;
+II - havidas por compra e venda;
 III - de propriedade do Estado sem destinação legal específica;
 IV - havidas através de reversão de posse, quando indevidamente ocupadas ou exploradas por terceiros a qualquer título.
 § 1º As terras referidas neste artigo, ou parte delas, quando não-apropriadas ao uso agrícola, serão destinadas à instalação de parques de preservação.
@@ -1140,14 +1118,15 @@ Art. 195. O Estado implementará política especial de proteção e atendimento 
 § 1º A lei disporá sobre a garantia de crédito especial, por instituições financeiras estaduais, às pessoas portadoras de deficiência e às entidades que trabalhem na promoção de deficientes.
 § 2º Os logradouros e edifícios públicos serão adaptados para permitir o livre acesso aos deficientes físicos.
 CAPÍTULO II
-DA EDUCAÇÃO, DA CULTURA, DO DESPORTO, DA CIÊNCIA E TECNOLOGIA, DA COMUNICAÇÃO SOCIAL E DO TURISMO
+DA EDUCAÇÃO, DA CULTURA, DO DESPORTO, DA CIÊNCIA E
+TECNOLOGIA, DA COMUNICAÇÃO SOCIAL E DO TURISMO
 Seção I
 Da Educação
 Art. 196. A educação, direito de todos e dever do Estado e da família, baseada na justiça social, na democracia e no respeito aos direitos humanos, ao meio ambiente e aos valores culturais, visa ao desenvolvimento do educando como pessoa e à sua qualificação para o trabalho e o exercício da cidadania.
 Art. 197. O ensino será ministrado com base nos seguintes princípios:
 I - igualdade de condições para o acesso e permanência na escola;
 II - liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber;
-III - pluralismo de idéias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino;
+III - pluralismo de ideias e de concepções pedagógicas, e coexistência de instituições públicas e privadas de ensino;
 IV - gratuidade do ensino público nos estabelecimentos oficiais;
 V - valorização dos profissionais do ensino;
 VI - gestão democrática do ensino público;
@@ -1172,7 +1151,7 @@ Art. 200. O acesso ao ensino obrigatório e gratuito é direito público subjeti
 § 1º O não-oferecimento do ensino obrigatório e gratuito ou a sua oferta irregular, pelo Poder Público, importam responsabilidade da autoridade competente.
 § 2º Compete ao Estado, articulado com os Municípios, recensear os educandos para o ensino fundamental, fazendo-lhes a chamada anualmente.
 § 3º Transcorridos dez dias úteis do pedido de vaga, incorrerá em responsabilidade administrativa a autoridade estadual ou municipal competente que não garantir, ao interessado devidamente habilitado, o acesso à escola fundamental.
-§ 4º A comprovação do cumprimento do dever de freqüência obrigatória dos alunos do ensino fundamental será feita por meio de instrumento apropriado, regulado em lei.
+§ 4º A comprovação do cumprimento do dever de frequência obrigatória dos alunos do ensino fundamental será feita por meio de instrumento apropriado, regulado em lei.
 Art. 201. Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 I - comprovem finalidade não-lucrativa e apliquem seus excedentes financeiros em educação;
 II - assegurem a destinação de seu patrimônio a outra escola comunitária, filantrópica ou confessional, ou ao Poder Público, no caso de encerramento de suas atividades.
@@ -1181,7 +1160,7 @@ II - assegurem a destinação de seu patrimônio a outra escola comunitária, fi
 § 3º O Estado aplicará 0,5% (meio por cento) da receita líquida de impostos próprios na manutenção e desenvolvimento do ensino superior público e, através de crédito educativo e de bolsa de estudos, integral ou parcial, no ensino superior comunitário, cabendo à lei complementar regular a alocação e fiscalização deste recurso. (Redação dada pela Emenda Constitucional nº 66, de 19/12/2012)
 Art. 202. O Estado aplicará, no exercício financeiro, no mínimo, trinta e cinco por cento da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino público.
 § 1º A parcela de arrecadação de impostos transferida pelo Estado aos Municípios não é considerada receita do Estado para efeito do cálculo previsto neste artigo.
-§ 2º Não menos de dez por cento dos recursos destinados ao ensino previstos neste artigo serão aplicados na manutenção e conservação das escolas públicas estaduais, através de transferências trimestrais de verbas às unidades escolares, de forma a criar condições que lhes garantam o funcionamento normal e um padrão mínimo de qualidade. (Declarada a inconstitucionalidade do dispositivo na ADI nº 820/STF, DJE de 29/02/2008)
+§ 2º (Declarada a inconstitucionalidade do dispositivo na ADI nº 820/STF, DJE de 29/02/2008)
 § 3º É vedada às escolas públicas a cobrança de taxas ou contribuições a qualquer título.
 Art. 203. Anualmente, o Governo publicará relatório da execução financeira da despesa em educação, por fonte de recursos, discriminando os gastos mensais.
 § 1º Será fornecido ao Conselho Estadual de Educação, semestralmente, relatório da execução financeira da despesa em educação, discriminando os gastos mensais, em especial os aplicados na construção, reforma, manutenção ou conservação das escolas, as fontes e critérios de distribuição dos recursos e os estabelecimentos e instituições beneficiados.
@@ -1200,7 +1179,7 @@ IV - os órgãos de educação estaduais. (Redação dada pela Emenda Constituci
 § 1º O Estado organizará seu sistema de ensino em regime de colaboração com os sistemas municipais e federal. (Redação dada pela Emenda Constitucional nº 64, de 18/04/2012)
 § 2º Na organização do Sistema Estadual de Ensino, o Estado definirá com os municípios formas de colaboração, de modo a assegurar a universalização do ensino obrigatório. (Redação dada pela Emenda Constitucional nº 64, de 18/04/2012)
 Art. 207. O Conselho Estadual de Educação, órgão consultivo, normativo, fiscalizador e deliberativo do sistema estadual de ensino, terá autonomia administrativa e dotação orçamentária própria, com as demais atribuições, composição e funcionamento regulados por lei.
-§ 1º Na composição do Conselho Estadual de Educação, um terço dos membros será de livre escolha do Governador do Estado, cabendo às entidades da comunidade escolar indicar os demais. (Declarada a inconstitucionalidade do dispositivo na ADI nº 854/STF, DJE de 15/03/2019)
+§ 1º (Declarada a inconstitucionalidade do dispositivo na ADI nº 854/STF, DJE de 15/03/2019)
 § 2º O Conselho Estadual de Educação poderá delegar parte de suas atribuições aos Conselhos Municipais de Educação.
 Art. 208. A lei estabelecerá o plano estadual de educação, de duração plurianual, em consonância com o plano nacional de educação, visando à articulação e ao desenvolvimento do ensino nos diversos níveis, e à integração das ações desenvolvidas pelo Poder Público que conduzam à:
 I - erradicação do analfabetismo;
@@ -1223,7 +1202,7 @@ III - política especial para formação, em nível médio, de professores das s
 Art. 212. É assegurado aos pais, professores, alunos e funcionários organizarem-se, em todos os estabelecimentos de ensino, através de associações, grêmios ou outras formas.
 Parágrafo único. Será responsabilizada a autoridade educacional que embaraçar ou impedir a organização ou o funcionamento das entidades referidas neste artigo.
 Art. 213. As escolas públicas estaduais contarão com conselhos escolares, constituídos pela direção da escola e representantes dos segmentos da comunidade escolar, na forma da lei.
-§ 1º Os diretores das escolas públicas estaduais serão escolhidos, mediante eleição direta e uninominal, pela comunidade escolar, na forma da lei. (Declarada a inconstitucionalidade do dispositivo na ADI nº 578/STF, DJE de 18/05/2001)
+§ 1º (Declarada a inconstitucionalidade do dispositivo na ADI nº 578/STF, DJE de 18/05/2001)
 § 2º Os estabelecimento públicos de ensino estarão à disposição da comunidade, através de programações organizadas em comum.
 Art. 214. O Poder Público garantirá educação especial às pessoas com deficiência, em qualquer idade, bem como às pessoas com altas habilidades, nas modalidades que se lhes adequarem. (Redação dada pela Emenda Constitucional nº 68, de 24/06/2014)
 § 1º É assegurada a implementação de programas governamentais para a formação, qualificação e ocupação dos sujeitos a que se refere o “caput” deste artigo. (Redação dada pela Emenda Constitucional nº 68, de 24/06/2014)
@@ -1276,6 +1255,7 @@ III - emitir pareceres sobre questões técnico-culturais.
 Parágrafo único. Na composição do Conselho Estadual de Cultura, um terço dos membros será indicado pelo Governador do Estado, sendo os demais eleitos pelas entidades dos diversos segmentos culturais.
 Art. 226. As entidades da administração indireta do Estado sujeitas a tributos federais, quando a lei facultar a destinação de parte destes, a título de incentivo fiscal, às atividades culturais, deverão aplicá-los nas instituições e entidades dos diversos segmentos de produção cultural vinculadas ao órgão responsável pela cultura, sob pena de responsabilidade, sem prejuízo da dotação orçamentária à cultura.
 Art. 227. O Estado promoverá, apoiando diretamente ou através das instituições oficiais de desenvolvimento econômico, a consolidação da produção cinematográfica, teatral, fonográfica, literária, musical, de dança e de artes plásticas, bem como outras formas de manifestação cultural, criando condições que viabilizem a continuidade destas no Estado, na forma da lei.
+Parágrafo único. O Estado incentivará e apoiará a realização de eventos e manifestações culturais que possuam reconhecido potencial de atração de público externo, podendo, para tanto, destinar recursos provenientes de leis de incentivo à cultura para projetos que visem a esse objetivo, em articulação com a política estadual de turismo. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
 Art. 228. O Estado colaborará com as ações culturais dos Municípios, devendo aplicar recursos para atender e incentivar a produção local e para proporcionar o acesso da população à cultura de forma ativa e criativa, e não apenas como espectadora e consumidora.
 Art. 229. O Estado preservará a produção cultural gaúcha em livro, imagem e som, através do depósito legal de tais produções em suas instituições culturais, na forma da lei, resguardados os direitos autorais, conexos e de imagem.
 Art. 230. O Estado e os Municípios propiciarão o acesso às obras de arte, com a exposição destas em locais públicos, e incentivarão a instalação e manutenção de bibliotecas nas sedes e Distritos, dedicando ainda atenção especial à aquisição de bens culturais, para garantir-lhes a permanência no território estadual.
@@ -1287,13 +1267,14 @@ I - a promoção prioritária do desporto educacional, em termos de recursos hum
 II - a dotação de instalações esportivas e recreativas para as instituições escolares públicas;
 III - o incentivo à pesquisa no campo da educação física, do desporto, do lazer e da recreação;
 IV - a garantia de condições para a prática de educação física, do lazer e do esporte ao deficiente físico, sensorial e mental.
-Parágrafo único. Os estabelecimentos especializados em atividades de educação física, esportes e recreação ficam sujeitos a registro, supervisão e orientação normativa do Estado, na forma da lei.
+§ 1º Os estabelecimentos especializados em atividades de educação física, esportes e recreação ficam sujeitos a registro, supervisão e orientação normativa do Estado, na forma da lei. (Renumerado pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 2º O Estado apoiará a realização de competições e eventos desportivos com grande potencial de atração de público externo, podendo, para tanto, destinar recursos orçamentários para incentivo ao esporte e para projetos que visem a esse objetivo, em articulação com a política estadual de turismo. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
 Art. 233. Compete ao Estado legislar, concorrentemente, sobre a utilização das áreas de recreação e lazer, e sobre a demarcação dos locais destinados ao repouso, à pesca profissional ou amadora, e ao desporto em geral, nas praias de mar, lagoas e rios.
 Seção IV
 Da Ciência e Tecnologia
 Art. 234. Cabe ao Estado, com vista a promover o desenvolvimento da ciência e da tecnologia:
 I - proporcionar a formação e o aperfeiçoamento de recursos humanos para a ciência e tecnologia;
-II - criar departamento especializado que orientará gratuitamente o encaminhamento de registro de patente de idéias e invenções;
+II - criar departamento especializado que orientará gratuitamente o encaminhamento de registro de patente de ideias e invenções;
 III - incentivar e privilegiar a pesquisa tecnológica voltada ao aperfeiçoamento do uso e controle dos recursos naturais e regionais, com ênfase ao carvão mineral;
 IV - apoiar e estimular as empresas e entidades cooperativas, fundacionais ou autárquicas que investirem em pesquisa e desenvolvimento tecnológico e na formação e aperfeiçoamento de seus recursos humanos.
 § 1º O disposto no inciso IV fica condicionado à garantia, pelas referidas empresas e entidades, de permanência no emprego aos trabalhadores, com a necessária capacitação destes para o desempenho eventual de novas atribuições.
@@ -1308,25 +1289,40 @@ Art. 237. A manifestação do pensamento, a criação, a expressão e a informa�
 § 1º Nenhuma lei conterá dispositivo que possa constituir embaraço à plena liberdade de informação jornalística em qualquer veículo, empresa e assessoria de comunicação social, observado o disposto no art. 5º, IV, V, X, XIII e XIV, da Constituição Federal.
 § 2º É vedada toda e qualquer censura de natureza política, ideológica ou artística.
 § 3º A publicação de veículo impresso de comunicação independe de licença de autoridade.
-Art. 238. Os órgãos de comunicação social pertencentes ao Estado, às fundações instituídas pelo Poder Público ou a quaisquer entidades sujeitas, direta ou indiretamente, ao controle econômico estatal serão utilizados de modo a salvaguardar sua independência perante o Governo Estadual e demais Poderes Públicos, e a assegurar a possibilidade de expressão e confronto de diversas correntes de opinião. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-Parágrafo único. Para os efeitos do disposto neste artigo, cada órgão de comunicação social do Estado será orientado pelo Conselho de Comunicação Social, composto por representantes da Assembléia Legislativa, Universidades, órgãos culturais e de educação do Estado e do Município, bem como da sociedade civil e dos servidores, nos termos dos respectivos estatutos. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-Art. 239. Os partidos políticos e as organizações sindicais, profissionais, comunitárias, culturais e ambientais dedicadas à defesa dos direitos humanos e à liberdade de expressão e informação social, de âmbito estadual, terão direito a espaço periódico e gratuito nos órgãos de comunicação social pertencentes ao Estado, de acordo com sua representatividade e critérios a serem definidos em lei. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-Parágrafo único. Os partidos políticos representados na Assembléia Legislativa e que não façam parte do Governo terão direito, nos termos da lei: (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-I - a ocupar espaços nas publicações pertencentes a entidade pública ou dela dependentes; (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-II - a ratear, de acordo com sua representatividade, a dimensão dos espaços concedidos ao Governo; (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
-III - a responder, nos mesmos órgãos e no mesmo espaço, às declarações políticas do Governo. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
+Art. 238. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
+Art. 239. (Declarada a inconstitucionalidade do dispositivo na ADI nº 821/STF, DJE de 26/11/2015)
 Seção VI
 Do Turismo
 Art. 240. O Estado instituirá política estadual de turismo e definirá as diretrizes a observar nas ações públicas e privadas, com vista a promover e incentivar o turismo como fator de desenvolvimento social e econômico.
 § 1º Para o cumprimento do disposto neste artigo, cabe ao Estado, através de órgão em nível de secretaria, em ação conjunta com os Municípios, promover:
 I - o inventário e a regulamentação do uso, ocupação e fruição dos bens naturais e culturais de interesse turístico;
-II - a infra-estrutura básica necessária à prática do turismo, apoiando e realizando os investimentos na produção, criação e qualificação dos empreendimentos, equipamentos e instalações ou serviços turísticos, através de linhas de crédito especiais e incentivos;
+II - a infraestrutura básica necessária à prática do turismo, apoiando e realizando os investimentos na produção, criação e qualificação dos empreendimentos, equipamentos e instalações ou serviços turísticos, através de linhas de crédito especiais e incentivos;
 III - implantação de ações que visem ao permanente controle de qualidade dos bens e serviços turísticos;
 IV - medidas específicas para o desenvolvimento dos recursos humanos para o setor;
 V - elaboração sistemática de pesquisas sobre oferta e demanda turística, com análise dos fatores de oscilação do mercado;
 VI - fomento ao intercâmbio permanente com outros Estados da Federação e com o exterior, em especial com os países do Prata, visando ao fortalecimento do espírito de fraternidade e aumento do fluxo turístico nos dois sentidos, bem como a elevação da média de permanência do turista em território do Estado;
 VII - construção de albergues populares, favorecendo o lazer das camadas pobres da população.
-§ 2º As iniciativas previstas neste artigo estender-se-ão aos pequenos proprietários rurais, localizados em regiões demarcadas em lei, como forma de viabilizar alternativas econômicas que estimulem sua permanência no meio rural.
+VIII - a criação, a delimitação e o fomento de Distritos Turísticos, Estâncias Turísticas, Municípios de Interesse Turístico e outras tipologias ou categorias de territórios turísticos e criativos, mediante lei específica, observando a vocação e o potencial de cada região ou localidade, e promovendo a governança colaborativa entre o Estado, os municípios envolvidos e a iniciativa privada mediante regime de parceria público-privada, cooperação ou colaboração institucional, adotando-se modelo de gestão compartilhada para seu desenvolvimento. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 2º Para os municípios que integrarem as tipologias ou categorias de territórios turísticos de que trata o inciso VIII do § 1º deste artigo e que optarem por receber recursos estaduais destinados à promoção turística, à cultura e ao desporto, a lei complementar estadual mencionada no § 4º deste artigo definirá os critérios para a demonstração de comprometimento orçamentário local, podendo incluir a alocação de recursos próprios para a execução de programas, projetos e ações que visem à promoção do turismo, bem como à realização de eventos culturais e de desporto em seu território, em alinhamento com as diretrizes da política estadual de turismo e as finalidades do Fundo a que se refere este artigo, respeitada a autonomia municipal para dispor sobre a gestão de suas receitas e despesas. (Redação dada pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 3º As iniciativas previstas neste artigo, em conjunto com as políticas públicas de desenvolvimento rural e de fomento a produtos gaúchos com controle de origem, poderão ser incentivadas e financiadas por fundo próprio e, inclusive, pelo Fundo de Desenvolvimento do Turismo – FUNDETUR – a que se refere o § 4º deste artigo, e estender-se-ão e serão incentivadas no meio rural, em especial junto às agroindústrias, visando à diversificação, à agregação de valor econômico, à permanência de famílias no campo e à valorização dos produtos, das paisagens e da cultura local, com a colaboração da extensão rural e assistência técnica oficial, incluindo o apoio da EMATER no desenvolvimento de roteiros, produtos e serviços turísticos, na adequação sanitária e legal de empreendimentos e na comercialização integrada, com o objetivo de aumentar o fluxo turístico e a geração de renda nas comunidades rurais. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 4º Fica estabelecido em nível constitucional o Fundo de Desenvolvimento do Turismo – FUNDETUR, com o objetivo de promover e financiar, de forma continuada e sustentável, programas, projetos e ações de desenvolvimento, promoção mercadológica, inteligência de mercado, infraestrutura dedicada, qualificação das atividades nos territórios vinculados ao turismo, incluído o apoio às operações e ao ordenamento de Instâncias de Governança Regional – IGRs, observado o que segue: (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+I - lei específica, em conformidade com o art. 146 desta Constituição e a legislação de responsabilidade fiscal, definirá a composição do Fundo, os critérios de sua gestão, a forma de participação social e as condições de alocação de seus recursos, assegurando a transparência, a eficiência na aplicação, inclusive em regime de parceria público-privada, cooperação ou colaboração institucional, e estabelecendo diretrizes para a execução de suas dotações orçamentárias anuais em nível mínimo de 75% (setenta e cinco por cento), buscando a máxima efetividade e eficiência, sem prejuízo da observância dos limites e metas fiscais; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+II - a alocação de recursos do Fundo priorizará a promoção turística, a atração de investimentos turísticos, a inovação e a sustentabilidade nos territórios com vocação turística, cultural e desportiva, em consonância com o Plano Plurianual e a Lei de Diretrizes Orçamentárias; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+III - o Estado poderá, mediante lei específica que observe o disposto no inciso VIII do § 1º deste artigo, instituir diferentes tipologias de territórios turísticos, criativos, culturais e desportivos, tais como Distritos Turísticos, Estâncias Culturais ou Polos Desportivos, estabelecendo critérios e incentivos específicos para sua delimitação e fomento, em conformidade com o Mapa do Turismo Brasileiro e com as diretrizes estaduais para cada setor; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+IV - respeitadas as diretrizes constitucionais e legais, o Governo do Estado, em conjunto com a sociedade civil e com o apoio das instituições, promoverá a integração dos calendários de festividades culturais e de eventos de grande porte, inclusive os desportivos, visando à potencialização dos recursos orçamentários alocados setorialmente e os respectivos benefícios fiscais, a fim de incentivar o fluxo turístico e as viagens regionais e internacionais. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+Seção VII (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+Da Transversalidade da Estratégia Fiscal Setorial
+para o Desenvolvimento Econômico e Social (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+Art. 240-A. Fica reconhecida a centralidade turística do princípio do destino, introduzido pela Emenda Constitucional Federal nº 132, de 20/12/2023, cabendo ao Estado adotar medidas para assegurar que o Imposto sobre Bens e Serviços – IBS – tenha potencializada sua arrecadação derivada do fluxo turístico, seja este internacional, regional ou local, abrangendo viagens, bem como eventos e festividades culturais e desportivas, incrementando o consumo local e regional, observadas as seguintes diretrizes: (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+I - adoção de ações de formação e qualificação direcionadas à população, em conjunto ou em parceria com instituições nacionais de formação vinculadas ao Sistema S, com especial atenção à integração de alunos do ensino fundamental, do ensino médio e da Educação de Jovens e Adultos – EJA, com o objetivo de capacitá-los para o aprimoramento e a colaboração na elevação da qualidade dos serviços oferecidos aos visitantes; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+II - estímulo a projetos e iniciativas que promovam o fluxo de viagens internas e as originadas do exterior, reconhecendo o setor como estratégico para a geração de riqueza, emprego e renda no Estado; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+III - valorização do patrimônio natural, cultural, histórico e gastronômico do Rio Grande do Sul, por meio do fomento à diversificação da oferta turística regional, de forma a atrair diferentes perfis de visitantes e ampliar o período de permanência média no Estado; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+IV - individualização da execução das ações e dos programas de publicidade institucional governamental daquelas destinadas à promoção turística, garantindo a continuidade e a consistência da imagem do destino a longo prazo, preservando sua identidade e valores como fator de propaganda e marketing mercadológico e cultural, utilizando a marca de destino como elemento central em ações de divulgação; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+V - adoção de políticas fiscais, administrativas e de incentivo ao turismo, em articulação com entes federativos e a iniciativa privada, que promovam o consumo de bens e serviços durante a realização de eventos e festividades de relevante interesse cultural ou desportivo; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+VI - a lei complementar prevista no § 2º deste artigo estabelecerá os mecanismos e critérios para a priorização de aplicação de recursos, considerando o incremento da receita do IBS gerada pelo fluxo turístico, em projetos de desenvolvimento local e regional, visando à sustentabilidade econômica, social e ambiental das regiões beneficiadas, incluídas as ações de promoção turística, observada a inconstitucionalidade da vinculação direta de receita de impostos; (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+VII - fortalecimento da integração entre órgãos de turismo, cultura e desporto para planejamento e execução de ações voltadas à potencialização de suas ações, com consequente incremento da arrecadação do IBS, sem prejuízo da observância às normas gerais de direito financeiro. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 1º O Estado priorizará a gestão otimizada, transparente e transversal dos recursos públicos, tanto orçamentários quanto provenientes de benefícios fiscais, inclusive no regime de transição tributária, destinados à programação de atividades nas áreas de educação, cultura, desporto, comunicação social e turismo, visando a impulsionar o desenvolvimento econômico e social do Rio Grande do Sul, considerada a nova sistemática de tributação do consumo pelo destino. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
+§ 2º O Poder Executivo poderá regulamentar a presente Seção por meio de lei complementar, estabelecendo os critérios e mecanismos de controle social para garantir a efetividade e a transparência na aplicação dos recursos, bem como para monitorar os resultados alcançados em termos de desenvolvimento turístico, cultural, desportivo e econômico do Estado. (Incluído pela Emenda Constitucional nº 86, de 12/06/2026)
 CAPÍTULO III
 DA SAÚDE E DO SANEAMENTO BÁSICO
 Seção I
@@ -1336,7 +1332,7 @@ Parágrafo único. O dever do Estado, garantido por adequada política social e 
 Art. 242. As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada do Sistema Único de Saúde no âmbito do Estado, observadas as seguintes diretrizes:
 I - descentralização político-administrativa, com direção única em cada esfera do Governo;
 II - integralidade na prestação de ações preventivas, curativas e reabilitadoras, adequadas às diversas realidades epidemiológicas;
-III - universalização e eqüidade em todos os níveis de atenção à saúde, para a população urbana e rural;
+III - universalização e equidade em todos os níveis de atenção à saúde, para a população urbana e rural;
 IV - participação, com poder decisório, das entidades populares representativas de usuários e trabalhadores da saúde, na formulação, gestão, controle e fiscalização das políticas de saúde.
 Art. 243. Ao Sistema Único de Saúde no âmbito do Estado, além de suas atribuições inerentes, incumbe, na forma da lei:
 I - coordenar e integrar as ações e serviços estaduais e municipais de saúde individual e coletiva;
@@ -1397,7 +1393,7 @@ IX - incentivar e auxiliar tecnicamente movimentos comunitários e entidades de 
 X - promover o gerenciamento costeiro para disciplinar o uso de recursos naturais da região litorânea e conservar as praias e sua paisagem típica;
 XI - promover o manejo ecológico dos solos, respeitando sua vocação quanto à capacidade de uso;
 XII - fiscalizar, cadastrar e manter as florestas e as unidades públicas estaduais de conservação, fomentando o florestamento ecológico e conservando, na forma da lei, as florestas remanescentes do Estado;
-XIII - combater as queimadas, ressalvada a hipótese de que, se peculiaridades locais justificarem o emprego do fogo em práticas agropastoris ou florestais, ocorra permissão estabelecida em ato do poder público municipal, estadual ou federal circunscrevendo as áreas e estabelecendo normas de precaução; (Redação dada pela Emenda Constitucional nº 32, de 26/06/2002) (Declarada a inconstitucionalidade da Emenda Constitucional nº 32, de 26/06/2002 na ADI nº 70005054010/TJ, DJE de 15/04/2003)
+XIII - combater as queimadas, responsabilizando o usuário da terra por suas consequências; (Redação retornou seus efeitos, nos termos da decisão na ADI nº 70005054010/TJ, DJE de 15/04/2003)
 XIV - promover a adoção de formas alternativas renováveis de energia; (Incluído pela Emenda Constitucional nº 43, de 20/05/2004)
 XV - estimular a criação de Reservas Particulares do Patrimônio Natural (RPPNs); (Incluído pela Emenda Constitucional nº 46, de 11/08/2004)
 XVI - valorizar e preservar o Pampa Gaúcho, sua cultura, patrimônio genético, diversidade de fauna e vegetação nativa, garantindo-se a denominação de origem. (Incluído pela Emenda Constitucional nº 48, de 23/02/2005)
@@ -1407,16 +1403,17 @@ Art. 252. A lei disporá sobre a organização do sistema estadual de proteção
 Art. 253. É vedada a produção, o transporte, a comercialização e o uso de medicamentos, biocidas, agrotóxicos ou produtos químicos e biológicos cujo emprego tenha sido comprovado como nocivo em qualquer parte do território nacional por razões toxicológicas, farmacológicas ou de degradação ambiental.
 Art. 254. A concessão de financiamentos pelo sistema bancário estadual a quaisquer empreendimentos que produzam alteração no meio ambiente será obrigatoriamente condicionada à apresentação de projeto, aprovado pelo órgão ambiental do Estado, contemplando a manutenção ou restauração do meio ambiente onde se situarem.
 Parágrafo único. O disposto neste artigo aplica-se também nos casos em que o Estado encaminhar solicitações de financiamento, interno ou externo.
-Art. 255. A implantação ou ampliação de distritos ou pólos industriais, de indústria carbo ou petroquímicas, bem como de empreendimentos, definidos em lei, que possam alterar significativa ou irreversivelmente uma região ou a vida de uma comunidade, dependerá de aprovação da Assembléia Legislativa. (Redação dada pela Emenda Constitucional nº 3, de 15/12/1992)
-Art. 256. A implantação, no Estado, de instalações industriais para a produção de energia nuclear dependerá de consulta plebiscitária, bem como do atendimento às condições ambientais e urbanísticas exigidas em lei estadual. (Declarada a inconstitucionalidade do dispositivo na ADI nº 330/STF, DJE de 10/12/2020)
-Art. 257. É vedado, em todo o território estadual, o transporte e o depósito ou qualquer outra forma de disposição de resíduos que tenham sua origem na utilização de energia nuclear e de resíduos tóxicos ou radioativos, quando provenientes de outros Estados ou países. (Declarada a inconstitucionalidade do dispositivo na ADI nº 330/STF, DJE de 10/12/2020)
+Art. 255. A implantação ou ampliação de distritos ou pólos industriais, de indústria carbo ou petroquímicas, bem como de empreendimentos, definidos em lei, que possam alterar significativa ou irreversivelmente uma região ou a vida de uma comunidade, dependerá de aprovação da Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 3, de 15/12/1992)
+Art. 256. (Declarada a inconstitucionalidade do dispositivo na ADI nº 330/STF, DJE de 10/12/2020)
+Art. 257. (Declarada a inconstitucionalidade do dispositivo na ADI nº 330/STF, DJE de 10/12/2020)
 Art. 258. Os órgãos de pesquisa e as instituições científicas oficiais e de Universidades somente poderão realizar, no âmbito do Estado, a coleta de material, experimentação e escavações para fins científicos mediante licença do órgão fiscalizador e dispensando tratamento adequado ao solo.
 Parágrafo único. Toda área com indícios ou vestígios de sítios paleontológicos ou arqueológicos será preservada para fins específicos de estudo.
 Art. 259. As unidades estaduais públicas de conservação são consideradas patrimônio público inalienável, permitidas concessões para iniciativa privada, atividades ou empreendimentos públicos ou privados, cuja gestão deverá observar o princípio da sustentabilidade e respeitar seus planos de manejo. (Redação dada pela Emenda Constitucional nº 81, de 20/08/2021)
 CAPÍTULO V
-DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO IDOSO, DOS ÍNDIOS E DA DEFESA DO CONSUMIDOR DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DOS JOVENS, DO IDOSO, DOS ÍNDIOS E DA DEFESA DO CONSUMIDOR (Redação dada pela Emenda Constitucional nº 61)
+DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DOS JOVENS,
+DO IDOSO, DOS ÍNDIOS E DA DEFESA DO CONSUMIDOR (Redação dada pela Emenda Constitucional nº 61)
 Seção I
-Da Família, da Criança, do Adolescente e do Idoso Da Família, da Criança, do Adolescente, da Juventude e do Idoso (Redação dada pela Emenda Constitucional nº 61)
+Da Família, da Criança, do Adolescente, da Juventude e do Idoso (Redação dada pela Emenda Constitucional nº 61)
 Art. 260. O Estado desenvolverá política e programas de assistência social e proteção à criança, ao adolescente, ao jovem e ao idoso, portadores ou não de deficiência, com a participação de entidades civis, obedecendo aos seguintes preceitos: (Redação dada pela Emenda Constitucional nº 61)
 I - aplicação, na assistência materno-infantil, de percentual mínimo, fixado em lei, dos recursos públicos destinados à saúde;
 II - criação de programas de prevenção e atendimento especializado à criança, ao adolescente e aos jovens dependentes de entorpecentes e drogas afins; (Redação dada pela Emenda Constitucional nº 61)
@@ -1449,8 +1446,8 @@ Art. 264. O Estado promoverá e incentivará a autopreservação das comunidades
 § 2º Cabe ao Poder Público auxiliar as comunidades indígenas na organização, para suas populações nativas e ocorrentes, de programas de estudos e pesquisas de seu idioma, arte e cultura, a fim de transmitir seu conhecimento às gerações futuras.
 § 3º É vedada qualquer forma de deturpação externa da cultura indígena, violência às comunidades ou a seus membros, bem como a utilização para fins de exploração.
 § 4º São asseguradas às comunidades indígenas proteção e assistência social e de saúde prestadas pelo Poder Público estadual e municipal.
-Art. 265. O Estado proporcionará às comunidades indígenas o ensino regular, ministrado de forma intercultural e bilíngüe, na língua indígena da comunidade e em português, respeitando, valorizando e resgatando seus métodos próprios de aprendizagem, sua língua e tradição cultural.
-Parágrafo único. O ensino indígena será implementado através da formação qualificada de professores indígenas bilíngües para o atendimento dessas comunidades, subordinando sua implantação à solicitação, por parte de cada comunidade interessada, ao órgão estadual da educação.
+Art. 265. O Estado proporcionará às comunidades indígenas o ensino regular, ministrado de forma intercultural e bilíngue, na língua indígena da comunidade e em português, respeitando, valorizando e resgatando seus métodos próprios de aprendizagem, sua língua e tradição cultural.
+Parágrafo único. O ensino indígena será implementado através da formação qualificada de professores indígenas bilíngues para o atendimento dessas comunidades, subordinando sua implantação à solicitação, por parte de cada comunidade interessada, ao órgão estadual da educação.
 Seção III
 Da Defesa do Consumidor
 Art. 266. O Estado promoverá ação sistemática de proteção ao consumidor, de modo a garantir-lhe a segurança e a saúde, e a defesa de seus interesses econômicos.
@@ -1466,4 +1463,4 @@ VII - fiscalizar a qualidade de bens e serviços, assim como seus preços, pesos
 VIII - estimular o consumo sustentável. (Incluído pela Emenda Constitucional nº 37, de 12/12/2003)
 TÍTULO VIII
 DISPOSIÇÃO FINAL
-Art. 268. Esta Constituição e o Ato das Disposições Constitucionais Transitórias, depois de assinados pelos Deputados, serão promulgados simultaneamente pela Mesa da Assembléia Constituinte e entrarão em vigor na data de sua publicação.
+Art. 268. Esta Constituição e o Ato das Disposições Constitucionais Transitórias, depois de assinados pelos Deputados, serão promulgados simultaneamente pela Mesa da Assembleia Constituinte e entrarão em vigor na data de sua publicação.
