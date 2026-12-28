@@ -1,0 +1,1170 @@
+{
+"31": {
+"m": "Direito Penal",
+"s": "Crimes contra a vida",
+"com": [
+"O STJ admite as duas juntas, porque uma é subjetiva (o motivo torpe) e a outra, objetiva (a condição da vítima, em contexto de violência doméstica)."
+],
+"ba": [
+[
+"CP, art. 121",
+"cp-121"
+],
+[
+"CP, art. 121-A",
+"cp-121-a"
+]
+],
+"des": "Desde a Lei 14.994/2024, o feminicídio deixou de ser qualificadora do homicídio e virou crime autônomo, no art. 121-A."
+},
+"32": {
+"m": "Direito Penal",
+"s": "Crimes contra a honra",
+"com": [
+"O STF equiparou a injúria racial ao racismo, que é imprescritível (HC 154.248, de 2021). Em 2023, a lei levou essa injúria para a Lei 7.716."
+],
+"ba": [
+[
+"Lei 7.716, art. 2º-A",
+"l7716-2-a"
+],
+[
+"CF, art. 5º",
+"cf-5"
+]
+]
+},
+"33": {
+"m": "Direito Penal",
+"s": "Crimes contra a honra",
+"com": [
+"Quem se retrata por completo da calúnia ou da difamação antes da sentença fica isento de pena, e o ofendido não precisa aceitar. Na injúria não há essa saída."
+],
+"ba": [
+[
+"CP, art. 143",
+"cp-143"
+],
+[
+"CP, art. 107",
+"cp-107"
+]
+]
+},
+"34": {
+"m": "Direito Penal",
+"s": "Crimes contra a vida",
+"com": [
+"Desde 2019, instigar ou ajudar alguém a se automutilar é crime próprio, no mesmo artigo do induzimento ao suicídio. Não é lesão corporal."
+],
+"ba": [
+[
+"CP, art. 122",
+"cp-122"
+]
+]
+},
+"35": {
+"m": "Direito Penal",
+"s": "Crimes contra a fé pública",
+"com": [
+"A conduta é típica. A autodefesa permite calar, mas não mentir sobre a própria identidade: Súmula 522 do STJ."
+],
+"ba": [
+[
+"Súmula 522 do STJ",
+"sstj-522"
+],
+[
+"CP, art. 307",
+"cp-307"
+]
+]
+},
+"36": {
+"m": "Direito Penal",
+"s": "Prescrição",
+"com": [
+"João tinha 20 anos na data do crime, e para o menor de 21 o prazo cai pela metade. O recebimento da denúncia interrompe a contagem."
+],
+"ba": [
+[
+"CP, art. 115",
+"cp-115"
+],
+[
+"CP, art. 117",
+"cp-117"
+]
+]
+},
+"37": {
+"m": "Direito Penal",
+"s": "Crimes contra o patrimônio",
+"com": [
+"Pedro levou o cofre inteiro, e o furto já estava consumado quando ele o abriu. O rompimento só qualifica quando serve para subtrair a coisa. Quanto a João, comerciante que devia saber da origem, a receptação qualificada é possível."
+],
+"ba": [
+[
+"CP, art. 155",
+"cp-155"
+],
+[
+"CP, art. 180",
+"cp-180"
+]
+]
+},
+"38": {
+"m": "Direito Penal",
+"s": "Crimes contra o patrimônio",
+"com": [
+"O furto contra ascendente gera isenção de pena, e não exclusão da ilicitude, e não tem relação com representação. A isenção não vale se a vítima tem 60 anos ou mais."
+],
+"ba": [
+[
+"CP, art. 181",
+"cp-181"
+],
+[
+"CP, art. 183",
+"cp-183"
+]
+]
+},
+"39": {
+"m": "Direito Penal",
+"s": "Tentativa e desistência",
+"com": [
+"Quem desiste ou impede o resultado por vontade própria não responde pela tentativa, só pelo que já fez."
+],
+"ba": [
+[
+"CP, art. 15",
+"cp-15"
+]
+]
+},
+"40": {
+"m": "Direito Penal",
+"s": "Concurso de crimes",
+"com": [
+"No concurso formal impróprio as penas se somam. A exasperação, que é aplicar uma pena com aumento, vale para o formal próprio e o crime continuado."
+],
+"ba": [
+[
+"CP, art. 70",
+"cp-70"
+],
+[
+"CP, art. 71",
+"cp-71"
+]
+]
+},
+"41": {
+"m": "Direito Penal",
+"s": "Erro de proibição",
+"com": [
+"São situações opostas. No erro de proibição, a pessoa acha que pode e não pode. No delito putativo, acha que é crime e não é."
+],
+"ba": [
+[
+"CP, art. 21",
+"cp-21"
+]
+]
+},
+"42": {
+"m": "Direito Penal",
+"s": "Medida de segurança",
+"com": [
+"A saída é sempre condicional por um ano. Se nesse prazo houver fato que indique perigo, a situação anterior volta."
+],
+"ba": [
+[
+"CP, art. 97",
+"cp-97"
+]
+]
+},
+"43": {
+"m": "Direito Processual Penal",
+"s": "Inquérito policial",
+"com": [
+"Sem a representação, nem o inquérito pode começar. O item errou ao dispensá-la nessa fase."
+],
+"ba": [
+[
+"CPP, art. 5º",
+"cpp-5"
+]
+]
+},
+"44": {
+"m": "Direito Processual Penal",
+"s": "Inquérito policial",
+"com": [
+"O Código permite ao delegado e ao Ministério Público requisitar dados cadastrais em crimes como a extorsão mediante sequestro. Dado cadastral é diferente do conteúdo de comunicação, que exige ordem judicial."
+],
+"ba": [
+[
+"CPP, art. 13-A",
+"cpp-13-a"
+]
+]
+},
+"45": {
+"m": "Direito Processual Penal",
+"s": "Cadeia de custódia",
+"com": [
+"A quebra não anula a prova de forma automática. Para o STJ, o juiz avalia no caso concreto se a prova ainda é confiável."
+],
+"ba": [
+[
+"CPP, art. 158-A",
+"cpp-158-a"
+]
+]
+},
+"46": {
+"m": "Direito Processual Penal",
+"s": "Reconhecimento de pessoas",
+"com": [
+"O procedimento serve para apontar um desconhecido. Se a vítima já conhece e identifica o autor, ele é dispensável. O STJ confirmou isso em 2025, no Tema 1.258."
+],
+"ba": [
+[
+"CPP, art. 226",
+"cpp-226"
+],
+[
+"Tema 1.258 do STJ",
+"tstj-1258"
+]
+]
+},
+"47": {
+"m": "Direito Processual Penal",
+"s": "Suspeição e impedimento",
+"com": [
+"É o texto do Código. O delegado, porém, deve se declarar suspeito quando houver motivo legal."
+],
+"ba": [
+[
+"CPP, art. 107",
+"cpp-107"
+]
+]
+},
+"48": {
+"m": "Direito Processual Penal",
+"s": "Interrogatório",
+"com": [
+"No inquérito a presença do defensor não é obrigatória. Mas, se o investigado tem advogado, impedir que ele acompanhe o ato gera nulidade."
+],
+"ba": [
+[
+"Lei 8.906, art. 7º",
+"l8906-7"
+],
+[
+"CPP, art. 185",
+"cpp-185"
+]
+]
+},
+"49": {
+"m": "Direito Processual Penal",
+"s": "Provas",
+"com": [
+"A regra tem exceções na própria lei: falta de nexo entre as provas e fonte independente. Por isso o \"sempre\" torna o item errado."
+],
+"ba": [
+[
+"CPP, art. 157",
+"cpp-157"
+]
+]
+},
+"50": {
+"m": "Direito Processual Penal",
+"s": "Termo circunstanciado",
+"com": [
+"O termo é um registro simples, não um ato de investigação, e segue direto para o juizado. Não há exigência de homologação pela autoridade policial."
+],
+"ba": [
+[
+"Lei 9.099, art. 69",
+"l9099-69"
+]
+]
+},
+"51": {
+"m": "Direito Processual Penal",
+"s": "Condução coercitiva",
+"com": [
+"O STF proibiu a condução coercitiva para interrogar investigado ou réu (ADPFs 395 e 444). A da vítima que falta sem motivo justo continua válida."
+],
+"ba": [
+[
+"CPP, art. 201",
+"cpp-201"
+]
+]
+},
+"52": {
+"m": "Direito Processual Penal",
+"s": "Prisão temporária",
+"com": [
+"A banca anulou porque o trecho \"deverá ser solto no dia 15\" prejudicou o julgamento objetivo. Para o estudo: são cinco dias, prorrogáveis por mais cinco, e o dia da prisão entra na conta."
+],
+"ba": [
+[
+"Lei 7.960, art. 2º",
+"l7960-2"
+]
+]
+},
+"53": {
+"m": "Direito Processual Penal",
+"s": "Inquérito policial",
+"com": [
+"O delegado conduz o inquérito mesmo quando a origem é um pedido do Ministério Público, e seus atos podem ser atacados por habeas corpus."
+],
+"ba": [
+[
+"CPP, art. 5º",
+"cpp-5"
+]
+]
+},
+"54": {
+"m": "Direito Processual Penal",
+"s": "Citação e intimação",
+"com": [
+"A regra é da citação do militar, feita pelo chefe do serviço, e o Código manda aplicá-la também às intimações."
+],
+"ba": [
+[
+"CPP, art. 358",
+"cpp-358"
+],
+[
+"CPP, art. 370",
+"cpp-370"
+]
+]
+},
+"55": {
+"m": "Direito Constitucional",
+"s": "Fontes do Direito Constitucional",
+"com": [
+"O positivismo jurídico separa o direito da moral e da religião. A norma vale porque foi posta pela autoridade competente."
+]
+},
+"56": {
+"m": "Direito Constitucional",
+"s": "Controle de constitucionalidade",
+"com": [
+"ADI e ADC têm efeito dúplice: julgar uma ADC improcedente é declarar a norma inconstitucional. Nesse caso, dois terços do STF podem modular os efeitos."
+],
+"ba": [
+[
+"Lei 9.868, art. 24",
+"l9868-24"
+],
+[
+"Lei 9.868, art. 27",
+"l9868-27"
+]
+]
+},
+"57": {
+"m": "Direito Constitucional",
+"s": "Classificação das Constituições",
+"com": [
+"A Constituição dirigente fixa metas e programas para o Estado. Os objetivos do art. 3º são um exemplo."
+],
+"ba": [
+[
+"CF, art. 3º",
+"cf-3"
+]
+]
+},
+"58": {
+"m": "Direito Constitucional",
+"s": "Poder constituinte",
+"com": [
+"O derivado é criado pelo originário e fica abaixo dele. Só altera a Constituição dentro dos limites que ela impõe, como as cláusulas pétreas."
+],
+"ba": [
+[
+"CF, art. 60",
+"cf-60"
+]
+]
+},
+"59": {
+"m": "Direito Constitucional",
+"s": "Federalismo",
+"com": [
+"O município integra a Federação, mas não tem representantes no Congresso. O Senado representa os estados e o Distrito Federal."
+],
+"ba": [
+[
+"CF, art. 18",
+"cf-18"
+],
+[
+"CF, art. 46",
+"cf-46"
+]
+]
+},
+"60": {
+"m": "Direito Constitucional",
+"s": "Direitos fundamentais",
+"com": [
+"O texto fala em residentes, mas o STF estende a proteção a todos, inclusive ao estrangeiro de passagem."
+],
+"ba": [
+[
+"CF, art. 5º",
+"cf-5"
+]
+]
+},
+"61": {
+"m": "Direito Constitucional",
+"s": "Direitos políticos",
+"com": [
+"Filiação partidária é condição de elegibilidade. Em 2025, o STF fixou que o sistema brasileiro não admite candidatura avulsa (Tema 974)."
+],
+"ba": [
+[
+"CF, art. 14",
+"cf-14"
+]
+]
+},
+"62": {
+"m": "Direito Constitucional",
+"s": "Habeas corpus",
+"com": [
+"A Constituição fala em ilegalidade ou abuso de poder. A ilegalidade pode vir de particular, como o hospital que retém o paciente por falta de pagamento."
+],
+"ba": [
+[
+"CF, art. 5º",
+"cf-5"
+]
+]
+},
+"63": {
+"m": "Direito Constitucional",
+"s": "Partidos políticos",
+"com": [
+"Não é \"qualquer\" representante. O senador, eleito pelo sistema majoritário, não perde o mandato (ADI 5.081). Para deputados e vereadores, há exceções: anuência do partido e justa causa."
+],
+"ba": [
+[
+"CF, art. 17",
+"cf-17"
+]
+]
+},
+"64": {
+"m": "Direito Constitucional",
+"s": "Tribunal do júri",
+"com": [
+"É a Súmula Vinculante 45: o júri prevalece sobre o foro criado só pela Constituição estadual."
+],
+"ba": [
+[
+"Súmula Vinculante 45",
+"sv-45"
+]
+]
+},
+"65": {
+"m": "Direito Constitucional",
+"s": "Servidores públicos",
+"com": [
+"O Judiciário não aumenta vencimentos com base em isonomia: Súmula Vinculante 37. A equiparação de remunerações também é vedada."
+],
+"ba": [
+[
+"Súmula Vinculante 37",
+"sv-37"
+],
+[
+"CF, art. 37",
+"cf-37"
+]
+]
+},
+"66": {
+"m": "Direito Constitucional",
+"s": "Presidente da República",
+"com": [
+"O afastamento só vem com o recebimento da denúncia pelo STF, e não com o oferecimento. Antes disso, dois terços da Câmara precisam autorizar."
+],
+"ba": [
+[
+"CF, art. 86",
+"cf-86"
+]
+]
+},
+"67": {
+"m": "Direito Constitucional",
+"s": "Ministério Público",
+"com": [
+"A legitimidade não é exclusiva. A própria Constituição ressalva a de terceiros, como a Defensoria e as associações."
+],
+"ba": [
+[
+"CF, art. 129",
+"cf-129"
+]
+]
+},
+"68": {
+"m": "Direito Constitucional",
+"s": "Forças Armadas",
+"com": [
+"São três os Poderes, e nenhum moderador. O STF confirmou isso em 2024 (ADI 6.457)."
+],
+"ba": [
+[
+"CF, art. 142",
+"cf-142"
+],
+[
+"CF, art. 2º",
+"cf-2"
+]
+]
+},
+"69": {
+"m": "Direito Administrativo",
+"s": "Pregão",
+"com": [
+"A banca anulou porque o item admitia mais de uma interpretação. Hoje o prazo para recorrer é de três dias úteis, na Lei 14.133."
+],
+"ba": [
+[
+"Lei 14.133, art. 165",
+"l14133-165"
+]
+]
+},
+"70": {
+"m": "Direito Administrativo",
+"s": "Pregão",
+"com": [
+"Era a regra da Lei 10.520/2002: pelo menos oito dias úteis entre a publicação do aviso e a apresentação das propostas."
+],
+"ba": [
+[
+"Lei 14.133, art. 55",
+"l14133-55"
+]
+],
+"des": "A Lei 10.520 foi revogada. Na Lei 14.133, pelo menor preço ou maior desconto, o mínimo é de 8 dias úteis para bens e 10 para serviços comuns."
+},
+"71": {
+"m": "Direito Administrativo",
+"s": "Pregão",
+"com": [
+"A intenção de recorrer tinha de ser manifestada na hora; os três dias eram para apresentar as razões. A Lei 14.133 manteve a manifestação imediata."
+],
+"ba": [
+[
+"Lei 14.133, art. 165",
+"l14133-165"
+]
+]
+},
+"72": {
+"m": "Direito Administrativo",
+"s": "Pregão",
+"com": [
+"Os 60 dias da Lei 10.520 valiam só se o edital não fixasse outro prazo. Na Lei 14.133, a validade da proposta é a indicada no edital."
+],
+"ba": [
+[
+"Lei 14.133, art. 90",
+"l14133-90"
+]
+]
+},
+"73": {
+"m": "Direito Administrativo",
+"s": "Parcerias público-privadas",
+"com": [
+"O seguro-garantia está na lista de garantias da administração, desde que a seguradora não seja controlada pelo Poder Público."
+],
+"ba": [
+[
+"Lei 11.079, art. 8º",
+"l11079-8"
+]
+]
+},
+"74": {
+"m": "Direito Administrativo",
+"s": "Parcerias público-privadas",
+"com": [
+"Para entrar no fundo garantidor, o bem de uso comum ou especial precisa ser desafetado, um a um."
+],
+"ba": [
+[
+"Lei 11.079, art. 16",
+"l11079-16"
+]
+]
+},
+"75": {
+"m": "Direito Administrativo",
+"s": "Parcerias público-privadas",
+"com": [
+"\"Defeso\" significa proibido. A lei faz o contrário: deixa o edital prever a correção de falhas e a complementação de documentos."
+],
+"ba": [
+[
+"Lei 11.079, art. 12",
+"l11079-12"
+]
+]
+},
+"76": {
+"m": "Direito Administrativo",
+"s": "Parcerias público-privadas",
+"com": [
+"Desde a Lei 14.133, a parceria pode ser licitada por concorrência ou por diálogo competitivo."
+],
+"ba": [
+[
+"Lei 11.079, art. 10",
+"l11079-10"
+]
+]
+},
+"77": {
+"m": "Direito Administrativo",
+"s": "Concessão de serviços públicos",
+"com": [
+"Trocar o controle da concessionária sem a anuência prévia do poder concedente leva à caducidade. Com a anuência, a troca é possível."
+],
+"ba": [
+[
+"Lei 8.987, art. 27",
+"l8987-27"
+]
+]
+},
+"78": {
+"m": "Direito Administrativo",
+"s": "Concessão de serviços públicos",
+"com": [
+"O edital pode prever o julgamento antes da habilitação. Assim, só se examinam os documentos do melhor classificado."
+],
+"ba": [
+[
+"Lei 8.987, art. 18-A",
+"l8987-18-a"
+]
+]
+},
+"79": {
+"m": "Direito Administrativo",
+"s": "Concessão de serviços públicos",
+"com": [
+"A subconcessão não é livre. Precisa estar prevista no contrato, ser autorizada pelo poder concedente e passar por concorrência."
+],
+"ba": [
+[
+"Lei 8.987, art. 26",
+"l8987-26"
+]
+]
+},
+"80": {
+"m": "Direito Administrativo",
+"s": "Processo administrativo",
+"com": [
+"A regra é a capacidade aos 18 anos, salvo previsão especial em ato normativo próprio. A exceção descrita no item não existe na lei."
+],
+"ba": [
+[
+"Lei 9.784, art. 10",
+"l9784-10"
+]
+]
+},
+"81": {
+"m": "Direito Administrativo",
+"s": "Processo administrativo",
+"com": [
+"Qualquer uma das duas condições já dá prioridade: ter 60 anos ou mais, ou ter deficiência física ou mental."
+],
+"ba": [
+[
+"Lei 9.784, art. 69-A",
+"l9784-69-a"
+]
+]
+},
+"82": {
+"m": "Direito Administrativo",
+"s": "Processo administrativo",
+"com": [
+"A decisão coordenada não se aplica quando há autoridades de Poderes diferentes. Também fica fora de licitação e de processo sancionador."
+],
+"ba": [
+[
+"Lei 9.784, art. 49-A",
+"l9784-49-a"
+]
+]
+},
+"83": {
+"m": "Direito Civil",
+"s": "Negócio jurídico",
+"com": [
+"A banca anulou porque o item escreveu \"norma\" no lugar de \"forma\". O requisito é a forma prescrita ou não defesa em lei."
+],
+"ba": [
+[
+"CC, art. 104",
+"cc-104"
+]
+]
+},
+"84": {
+"m": "Direito Civil",
+"s": "Negócio jurídico",
+"com": [
+"Condição depende de evento futuro e incerto. Se o evento é certo, trata-se de termo."
+],
+"ba": [
+[
+"CC, art. 121",
+"cc-121"
+]
+]
+},
+"85": {
+"m": "Direito Civil",
+"s": "Negócio jurídico",
+"com": [
+"A forma como as partes agem depois do negócio é um dos critérios de interpretação da lei."
+],
+"ba": [
+[
+"CC, art. 113",
+"cc-113"
+]
+]
+},
+"86": {
+"m": "Direito Civil",
+"s": "Negócio jurídico",
+"com": [
+"Dolo e coação tornam o negócio anulável, não nulo. Entre os vícios mais cobrados, a simulação é o que gera nulidade."
+],
+"ba": [
+[
+"CC, art. 171",
+"cc-171"
+],
+[
+"CC, art. 167",
+"cc-167"
+]
+]
+},
+"87": {
+"m": "Direito Civil",
+"s": "Negócio jurídico",
+"com": [
+"Colocar data falsa, anterior ou posterior, em documento particular é uma das formas de simulação previstas no Código."
+],
+"ba": [
+[
+"CC, art. 167",
+"cc-167"
+]
+]
+},
+"88": {
+"m": "Direito Civil",
+"s": "Ato ilícito",
+"com": [
+"A definição do Código exige violar direito e causar dano a outra pessoa, ainda que só moral."
+],
+"ba": [
+[
+"CC, art. 186",
+"cc-186"
+]
+]
+},
+"89": {
+"m": "Direito Civil",
+"s": "Perdas e danos",
+"com": [
+"Dano emergente é o que se perdeu. Lucro cessante é o que razoavelmente se deixou de ganhar."
+],
+"ba": [
+[
+"CC, art. 402",
+"cc-402"
+]
+]
+},
+"90": {
+"m": "Direito Civil",
+"s": "Ato ilícito",
+"com": [
+"O exercício regular de um direito, ao lado da legítima defesa, afasta a ilicitude. Se houver abuso, volta a ser ilícito."
+],
+"ba": [
+[
+"CC, art. 188",
+"cc-188"
+]
+]
+},
+"91": {
+"m": "Direito Civil",
+"s": "Prescrição e decadência",
+"com": [
+"Na decadência convencional, a parte pode alegar em qualquer grau, mas o juiz não pode suprir. Só a decadência legal é conhecida de ofício."
+],
+"ba": [
+[
+"CC, art. 211",
+"cc-211"
+]
+]
+},
+"92": {
+"m": "Direito Civil",
+"s": "Prescrição e decadência",
+"com": [
+"A prescrição atinge a pretensão, e a decadência atinge o próprio direito. As duas servem à segurança jurídica."
+],
+"ba": [
+[
+"CC, art. 189",
+"cc-189"
+]
+]
+},
+"93": {
+"m": "Direito Civil",
+"s": "Prescrição e decadência",
+"com": [
+"Quando o devedor reconhece a dívida de forma inequívoca, mesmo fora do processo, o prazo é interrompido."
+],
+"ba": [
+[
+"CC, art. 202",
+"cc-202"
+]
+]
+},
+"94": {
+"m": "Direito Civil",
+"s": "Prescrição e decadência",
+"com": [
+"Prazo de prescrição não muda por acordo. Não confunda com a decadência, que pode ser convencional."
+],
+"ba": [
+[
+"CC, art. 192",
+"cc-192"
+]
+]
+},
+"95": {
+"m": "Direito Civil",
+"s": "Responsabilidade civil",
+"com": [
+"É a teoria do risco: quem exerce atividade perigosa por natureza responde sem culpa."
+],
+"ba": [
+[
+"CC, art. 927",
+"cc-927"
+]
+]
+},
+"96": {
+"m": "Direito Civil",
+"s": "Responsabilidade civil",
+"com": [
+"As duas esferas são independentes, mas o que o juízo criminal já decidiu sobre a existência do fato e a autoria não se rediscute no cível."
+],
+"ba": [
+[
+"CC, art. 935",
+"cc-935"
+]
+]
+},
+"97": {
+"m": "Direito Administrativo",
+"s": "Estatuto da Polícia Civil de Alagoas",
+"com": [
+"O Estatuto define a função policial como o dever de determinar, fiscalizar e executar ordens ou missões policiais (Lei estadual 3.437/1975, art. 11)."
+]
+},
+"98": {
+"m": "Direito Administrativo",
+"s": "Servidores de Alagoas",
+"com": [
+"A banca anulou porque o item admitia mais de uma interpretação."
+]
+},
+"99": {
+"m": "Legislação Penal Especial",
+"s": "Estatuto da Criança e do Adolescente",
+"com": [
+"Hospedar criança ou adolescente sem os pais ou o responsável só é possível com autorização. Aos 15 anos a regra ainda vale."
+],
+"ba": [
+[
+"ECA, art. 82",
+"l8069-82"
+],
+[
+"ECA, art. 250",
+"l8069-250"
+]
+]
+},
+"100": {
+"m": "Direitos Humanos",
+"s": "Convenção Americana sobre Direitos Humanos",
+"com": [
+"Não há crime sem lei anterior, qualquer que seja a pena. A Convenção traz a mesma garantia no art. 9º."
+],
+"ba": [
+[
+"CP, art. 1º",
+"cp-1"
+],
+[
+"CF, art. 5º",
+"cf-5"
+]
+]
+},
+"101": {
+"m": "Legislação Penal Especial",
+"s": "Lei de Drogas",
+"com": [
+"É o contrário: a internação só é indicada quando os recursos fora do hospital se mostram insuficientes."
+],
+"ba": [
+[
+"Lei 11.343, art. 23-A",
+"l11343-23-a"
+]
+]
+},
+"102": {
+"m": "Legislação Penal Especial",
+"s": "Lei de Drogas",
+"com": [
+"O tráfico privilegiado não é equiparado a hediondo. O STF decidiu assim em 2016 (HC 118.533), e a Lei de Execução Penal passou a dizer isso em 2019."
+],
+"ba": [
+[
+"LEP, art. 112",
+"l7210-112"
+],
+[
+"Lei 11.343, art. 33",
+"l11343-33"
+]
+]
+},
+"103": {
+"m": "Legislação Penal Especial",
+"s": "Organização criminosa",
+"com": [
+"A infiltração exige autorização judicial prévia, motivada e sigilosa, que fixa os limites da atuação."
+],
+"ba": [
+[
+"Lei 12.850, art. 10",
+"l12850-10"
+]
+]
+},
+"104": {
+"m": "Legislação Penal Especial",
+"s": "Tortura",
+"com": [
+"A tortura do preso não exige finalidade especial. Nas outras formas, a lei pede um motivo, como obter confissão ou castigar."
+],
+"ba": [
+[
+"Lei 9.455, art. 1º",
+"l9455-1"
+]
+]
+},
+"105": {
+"m": "Legislação Penal Especial",
+"s": "Propriedade intelectual",
+"com": [
+"O crime é reproduzir para fins de comércio sem autorização expressa. Com a autorização do autor, não há crime."
+],
+"ba": [
+[
+"Lei 9.609, art. 12",
+"l9609-12"
+]
+]
+},
+"106": {
+"m": "Legislação Penal Especial",
+"s": "Lei Maria da Penha",
+"com": [
+"A banca anulou porque faltavam dados no item, como o contexto doméstico, familiar ou de afeto. No mérito, o STJ aplica a lei à mulher trans (REsp 1.977.124)."
+],
+"ba": [
+[
+"Lei 11.340, art. 5º",
+"l11340-5"
+]
+]
+},
+"107": {
+"m": "Legislação Penal Especial",
+"s": "Estatuto da Pessoa Idosa",
+"com": [
+"Ser idoso não é ser pessoa com deficiência. O item misturou dois estatutos, e cada um tem o seu crime de abandono, ligado a hospitais, abrigos e locais parecidos."
+],
+"ba": [
+[
+"Estatuto da Pessoa Idosa, art. 98",
+"l10741-98"
+],
+[
+"Lei 13.146, art. 90",
+"l13146-90"
+]
+]
+},
+"108": {
+"m": "Legislação Penal Especial",
+"s": "Estatuto da Pessoa Idosa",
+"com": [
+"A lei pune com reclusão e multa quem desdenha, humilha, menospreza ou discrimina pessoa idosa, por qualquer motivo."
+],
+"ba": [
+[
+"Estatuto da Pessoa Idosa, art. 96",
+"l10741-96"
+]
+]
+},
+"109": {
+"m": "Medicina Legal",
+"s": "Introdução à Medicina Legal",
+"com": [
+"O item traz uma divisão didática clássica: a pessoa em si mesma, a pessoa em seu meio e a pessoa diante das decisões da Justiça."
+]
+},
+"110": {
+"m": "Medicina Legal",
+"s": "Perícias",
+"com": [
+"O assistente técnico é admitido pelo juiz, não pelo Ministério Público, e atua depois que os peritos oficiais concluem os exames e o laudo."
+],
+"ba": [
+[
+"CPP, art. 159",
+"cpp-159"
+]
+]
+},
+"111": {
+"m": "Medicina Legal",
+"s": "Documentos médico-legais",
+"com": [
+"O relatório escrito pelo perito é o laudo; ditado ao escrivão, é o auto. Parecer é a resposta técnica a uma consulta."
+]
+},
+"112": {
+"m": "Medicina Legal",
+"s": "Identificação",
+"com": [
+"No sistema de Vucetich, zero indica dedo amputado e X indica cicatriz ou defeito que impede a leitura."
+]
+},
+"113": {
+"m": "Medicina Legal",
+"s": "Documentos médico-legais",
+"com": [
+"Atestado pedido pela administração é o administrativo. O oficioso atende a interesse particular, como justificar falta na escola."
+]
+},
+"114": {
+"m": "Medicina Legal",
+"s": "Balística forense",
+"com": [
+"Na precessão, o eixo do projétil oscila durante o trajeto. Se ele chega inclinado ao alvo, a área atingida é maior."
+]
+},
+"115": {
+"m": "Medicina Legal",
+"s": "Lesões por arma branca",
+"com": [
+"O instrumento é cortante, mas a lesão que ele produz se chama incisa. O item trocou o nome do instrumento pelo da ferida."
+]
+},
+"116": {
+"m": "Medicina Legal",
+"s": "Lesões por arma de fogo",
+"com": [
+"O sinal de Werkgaertner é a marca da boca do cano, e às vezes da alça de mira, gravada na pele. Indica tiro encostado."
+]
+},
+"117": {
+"m": "Medicina Legal",
+"s": "Cronotanatognose",
+"com": [
+"Essas moscas formam a primeira legião da fauna cadavérica, que a doutrina associa ao período de 8 a 15 dias, e não a três."
+]
+},
+"118": {
+"m": "Medicina Legal",
+"s": "Cronotanatognose",
+"com": [
+"Os cristais no sangue putrefeito aparecem por volta do terceiro dia, e não em 24 horas."
+]
+},
+"119": {
+"m": "Medicina Legal",
+"s": "Lesões por eletricidade",
+"com": [
+"O sinal de Lichtenberg é o desenho em forma de galhos deixado pelo raio, que é eletricidade natural. A marca do contato com a artificial é a de Jellinek."
+]
+},
+"120": {
+"m": "Medicina Legal",
+"s": "Lesões por ação térmica",
+"com": [
+"Primeiro grau é a vermelhidão, segundo grau são as bolhas, terceiro é a morte do tecido e quarto, a carbonização."
+]
+}
+}
