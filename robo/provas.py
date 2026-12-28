@@ -92,6 +92,12 @@ def itens_me(pdf,N,n=0):
                 q=cur['q'];cur['q']=t if not q else q+'\n'+t if x>7 and re.search(r'[.:;?!”"]$',q) else junta(q,t)
             elif x>7 and (not rec or abs(x-rec)<6):cur['o'][-1]=junta(cur['o'][-1],t)
             else:cur=None;cmd=[t]
+    for q in I:
+        if re.fullmatch(r'\W*\d{1,3}\W*',q['tx']):q['tx']=''   # número de página
+        q['q']=re.sub(r'\bm 2\b ?(?=[,.;)])','m²',q['q']);q['q']=re.sub(r'\bm 2\b','m²',q['q']);q['o']=[re.sub(r'\bm 2\b','m²',re.sub(r'\bm 2 (?=[,.;)])','m²',x)) for x in q['o']]
+        if re.search(r' I .+[.;] II ',q['q'],re.S):   # itens I, II, III em linhas próprias
+            for r in('I','II','III','IV','V'):q['q']=re.sub(r'(?<=\S) '+r+r' (?=[A-ZÀ-Ý][a-zà-ÿ]|[AEOÉ] |[a-z]|[A-Z]{2,} )','\n'+r+'. ',q['q'],count=1) if r=='I' or '\n'+{'II':'I','III':'II','IV':'III','V':'IV'}[r]+'. ' in q['q'] else q['q']
+            q['q']=re.sub(r' (?=Assinale a opção correta\.$)','\n',q['q'])
     return I
 def gabarito(pdf):
     t=subprocess.run(['pdftotext','-layout','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout;g={}
