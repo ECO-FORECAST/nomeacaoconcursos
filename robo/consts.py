@@ -416,7 +416,7 @@ UF.update({'RR':[BD+'70439/Constituicao_Estado_RR.pdf?sequence=8&isAllowed=y'],'
 UF.update({'MT':['https://storage.al.mt.gov.br/api/v1/download/default/1118053'],'SC':['https://leis.alesc.sc.gov.br/anexo-documento/101'],'ES':[BD+'70429/Constituicao_Estado_ES.pdf?sequence=8&isAllowed=y'],'CE':[BD+'70432/Constituicao_Estado_CE.pdf?sequence=9&isAllowed=y'],'MG':[BD+'70446/Constituicao_Estado_MG.pdf?sequence=11&isAllowed=y'],'AL':[BD+'70455/Constituicao_Estado_AL.pdf?sequence=5&isAllowed=y'],'RN':[BD+'70437/Constituicao_Estado_RN.pdf?sequence=11&isAllowed=y'],'RR':['https://atos.tjrr.jus.br/atos/detalhar/11'],
  'PI':['https://www.tcepi.tc.br/wp-content/uploads/2025/09/Constituicao-do-Estado-do-Piaui-de-1989.pdf']})
 def RR(L):
-    L=[re.sub(r'^(\W*Art\. ?\d+)\. ?([A-Z])\. ',r'\1-\2. ',l) for l in L]
+    L=[re.sub(r'^(\W*Art\s*\.?\s*10)[\s.º°oª–—-]*([B-Z])\s*[.º–-]+\s*(?=[A-Z])',r'\1-\2. ',l) for l in L]
     return corta(vence(limpa(L[next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)):],RR,JUIZG),RR),r'(?i)^(Pal[aá]cio|Sala das|Boa Vista)|^Este texto|05/10/1989\W*$|31/12/1991\W*$',f=RR)
 PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
 PRONTOS['RR']=RR;PRONTOS.update({x:PDF(x) for x in('AP','MA','MT','PB','RS','SC','SE','RO','RN','ES','CE','MG','AL','PI')})
@@ -458,6 +458,7 @@ def consts(g,S,rel,dia,publica=True):
                 if publica and uf in CONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,no,UF[uf][0],it,'Constituições estaduais',nm if uf!='DF' and not lid.endswith('dt') else 'Distrito Federal' if uf=='DF' and not lid.endswith('dt') else nm if not lid.endswith('dt') else nm+', transitórias',dia,'norma',av)
             if hasattr(f,'fora'):R+=['  '+x[:240] for x in f.fora if not x.startswith(('VIVA VENCE','PARTE','SEM ROTULO','NOTA DO','VER ','RETICENCIAS')) or 'EMENDA' in x][:25]
             R+=ctx(uf,L)
+            if uf=='RR':R+=['  RR10 '+repr(l[:60]) for l in L if re.match(r'\W*Art\W*10\W',l)][:14]
             for w in('cab','longos','baixos'):
                 if getattr(f,w,None):R.append(f'  {w}: '+' ## '.join(getattr(f,w)[:5]))
             if uf not in CONF and getattr(f,'cab',None) is not None:
@@ -536,16 +537,22 @@ def diarios(g,S,rel,dia):
     """emendas novas lidas no diário oficial de cada assembleia"""
     import sumulas as Z
     R=[]
+    import requests,io,pypdf
     for uf,us in DIA.items():
+        ruim=0
         for u in us:
-            try:T='\n'.join(Z.paginas(g,u))
-            except Exception as x:R.append(f'{uf} {u[-34:]} {str(x)[:60]}');continue
+            if ruim>1:break
+            try:
+                q=requests.get(u,timeout=20,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) NomeacaoConcursos/1.0 (+https://nomeacaoconcursos.com.br)'})
+                if q.content[:4]!=b'%PDF':R.append(f'{uf} {u[-34:]} {q.status_code}');continue
+                T='\n'.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(q.content)).pages)
+            except Exception as x:R.append(f'{uf} {u[-34:]} {str(x)[:60]}');ruim+=1;continue
             I=[m.start() for m in re.finditer(r'(?i)EMENDA\s+CONSTITUCIONAL\s+N[º°.o]*\s*\d+[^\n]{0,20}DE\s+\d',T)];R.append(f'== {uf} {u[-34:]} {len(T)} letras, {len(I)} achados');f=-1
             for i in I[:6]:
                 if i>f:R.append(re.sub(r'\s+',' ',T[i:i+4200]));f=i+4200
     for uf,u in LST.items():
         try:
-            pg=g.context.new_page();r=pg.goto(u,wait_until='domcontentloaded',timeout=60000);pg.wait_for_timeout(5000);t=pg.evaluate("()=>document.body.innerText");h=pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>[a.textContent.trim().slice(0,70),a.href]).filter(x=>/emenda|constitu|compilad|baixar|pdf/i.test(x.join(' ')))");pg.close()
+            pg=g.context.new_page();r=pg.goto(u,wait_until='domcontentloaded',timeout=30000);pg.wait_for_timeout(5000);t=pg.evaluate("()=>document.body.innerText");h=pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>[a.textContent.trim().slice(0,70),a.href]).filter(x=>/emenda|constitu|compilad|baixar|pdf/i.test(x.join(' ')))");pg.close()
             E=sorted({int(x) for x in re.findall(r'(?i)Emendas? (?:Constituciona(?:l|is)|à Constituição)(?: Estadual)?[ ,]*(?:n[º°.o]*\s*)?0*(\d{1,3})\b',t)});R.append(f'## {uf} {r.status} {len(t)} letras, emendas {E[-6:]} | '+re.sub(r'\s+',' ',t)[:200]+' | '+str(h[:14]))
         except Exception as x:R.append(f'## {uf} {str(x)[:90]}')
     open('robo/rel_diarios.txt','w').write('\n'.join(R));rel.append(f'diarios {len(R)}')
