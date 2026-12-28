@@ -1,15 +1,9 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18509 letras']; letras 296824 -> 297965; repetidos 1
+=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18509 letras']; letras 295684 -> 296825; repetidos 1
 === OK ADCT do Espírito Santo: 65 partes, até 65, faltam [], [] []; letras 26112 -> 26064; repetidos 0
-=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317901 -> 320199; repetidos 2
-=== OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
-=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 267865 -> 269069; repetidos 0
-=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33228 -> 33180; repetidos 0
-=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 289492 -> 290920; repetidos 0
-=== OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38450 -> 38402; repetidos 0
-=== OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '26 II', '29 II', '70 VI', '73 V', '95 V', '98 II', '99 III', '135 IV', '144-A VI', '144-A IX']; letras 230111 -> 231152; repetidos 0
-=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 17906 -> 17858; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286702 -> 288130; repetidos 0
+=== OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38211 -> 38163; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
