@@ -1,9 +1,7 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== REPROVADA Constituição do Amapá: 365 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2', '95 IV', '266 III', '266 III']; letras 312012 -> 316070; repetidos 0
-=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 23801 -> 23746; repetidos 0
-=== OK Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], [] ['145 XVI', '166 §2']; letras 336638 -> 338526; repetidos 3
-=== OK ADCT do Rio de Janeiro: 104 partes, até 101, faltam [], [] []; letras 41623 -> 41575; repetidos 0
+=== REPROVADA Constituição do Amapá: 370 partes, até 357, faltam [108], ['faltam artigos [108]', '1 linhas de fora: TÍTULO X'] ['5 XV', '26 VIII', '67 §3', '67 §1', '176 §15']; letras 303721 -> 304770; repetidos 0
+=== REPROVADA ADCT do Amapá: 62 partes, até 65, faltam [2, 29, 55], ['faltam artigos [2, 29, 55]'] []; letras 23793 -> 23745; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
