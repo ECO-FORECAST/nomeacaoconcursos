@@ -33,7 +33,7 @@ def colunas(pdf):
             if not ok and not traco and re.search(r'Ao receber|LEIA COM ATEN',' '.join(w[4] for w in P)):continue
             for y,l in L:
                 t=' '.join(w[4] for w in l)
-                if CAB.search(t) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
+                if CAB.search(t) or re.match(r'^\W*Matriz_\d',t,re.I) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
                 if not ok and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
             if not ok:continue
             P=[w for w in P if (w[1]+w[3])/2>y0]
@@ -118,6 +118,12 @@ def le(p):
         x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c='ABCDE'.index(x) if ME and x else {'C':0,'E':1}.get(x))
         if 'c' in q and q['c'] is None and not q.get('anu'):e.append(f"item {q['n']}: sem gabarito")
         c=C.get(str(q['n']));c and q.update(c)
+    if e:
+        F=[(i,round(l[0][0]),round(y),' '.join(w[4] for w in l)+' <'+','.join(f'{w[0]:.0f}' for w in l[1:3])+'>') for i,c in enumerate(colunas('/tmp/pdf.pdf')) for y,l in c];D=[]
+        for x in [int(m[1]) for m in (re.match(r'(?:item|questão) (\d+)',a) for a in e) if m][:16:3 if len(e)>9 else 1]:
+            j=next((i for i,f in enumerate(F) if re.match(rf'QUEST[ÃA]O {x}\b' if ME else rf'{x} ',f[3],re.I)),None)
+            if j is not None:D+=[f'== {x}']+[f'{f[0]}|{f[1]}|{f[2]}|{f[3]}' for f in F[max(0,j-(1 if ME else 9)):j+(24 if ME else 4)]]
+        open('robo/diag.txt','a').write('\n### '+p['arq']+'\n'+'\n'.join(D[:130]))
     diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e[:9] or 'nenhum',len(e))
     if not e and not C:
         os.makedirs('robo/espera',exist_ok=True);json.dump(I,open(f"robo/espera/{p['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'));diz('   espera os comentários');return None
@@ -125,7 +131,7 @@ def le(p):
     return None if e else I
 if __name__=='__main__':
     os.makedirs('questoes',exist_ok=True);ix=[]
-    subprocess.run('rm -rf robo/provas_txt',shell=True)
+    subprocess.run('rm -rf robo/provas_txt robo/diag.txt',shell=True)
     for p in json.load(open('robo/provas_lista.json')):
         s=f"questoes/{p['arq']}.json"
         try:
