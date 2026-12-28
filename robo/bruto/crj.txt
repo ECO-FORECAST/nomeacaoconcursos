@@ -20,7 +20,7 @@ Parágrafo único. É dever do Estado garantir a todos uma qualidade de vida com
 Art. 9º O Estado do Rio de Janeiro garantirá, através de lei e dos demais atos dos seus órgãos e agentes, a imediata e plena efetividade dos direitos e garantias individuais e coletivos, mencionados na Constituição da República, bem como de quaisquer outros decorrentes do regime e dos princípios que ela adota e daqueles constantes dos tratados internacionais firmados pela República Federativa do Brasil.
 § 1º Ninguém será discriminado, prejudicado ou privilegiado em razão de nascimento, idade, etnia, raça, cor, sexo, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, deficiência física ou mental, por ter cumprido pena nem por qualquer particularidade ou condição.
 § 2º O Estado e os Municípios estabelecerão sanções de natureza administrativa, econômica e financeira a quem incorrer em qualquer tipo de discriminação, independentemente das sanções criminais previstas em lei.
-§ 3º Serão proibidas as diferenças salariais para trabalho igual, assim como critérios de admissão e estabilidade profissional discriminatórios por quaisquer dos motivos previstos no § 1º e atendidas as qualificações das profissões estabelecidas em lei.*
+§ 3º Serão proibidas as diferenças salariais para trabalho igual, assim como critérios de admissão e estabilidade profissional discriminatórios por quaisquer dos motivos previstos no § 1º e atendidas as qualificações das profissões estabelecidas em lei.
 § 4º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
 Art. 10. As omissões do Poder Público na esfera administrativa, que tornem inviável o exercício dos direitos constitucionais, serão supridas, no prazo fixado em lei, sob pena de responsabilidade da autoridade competente, após requerimento do interessado, sem prejuízo da utilização do mandado de injunção, da ação de inconstitucionalidade e demais medidas judiciais.
 Art. 11. Qualquer cidadão é parte legítima para propor ação popular que vise anular ato lesivo ao patrimônio público ou de entidade na qual o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má fé, isento de custas judiciais e do ônus da sucumbência.
@@ -100,7 +100,7 @@ CAPÍTULO III
 DA FAMÍLIA. DA CRIANÇA, DO ADOLESCENTE, DO IDOSO
 Art. 45. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente, ao jovem e ao idoso, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. (Redação dada pela Emenda Constitucional nº 53, de 26/06/2012)
 Art. 46. É reconhecida como entidade familiar a união estável entre homem e mulher e a comunidade formada por pai, mãe ou qualquer dos ascendentes ou descendentes.
-Art. 47. Os filhos havidos ou não da relação de casamento, ou por * adoção, terão os mesmos direitos ou qualificações, proibidas quaisquer designações discriminatórias relativas à filiação, garantindo o Estado o acesso gratuito aos meios ou recursos necessários à determinação da paternidade ou da maternidade.
+Art. 47. Os filhos havidos ou não da relação de casamento, ou por adoção, terão os mesmos direitos ou qualificações, proibidas quaisquer designações discriminatórias relativas à filiação, garantindo o Estado o acesso gratuito aos meios ou recursos necessários à determinação da paternidade ou da maternidade.
 Art. 48. Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher.
 Art. 49. A lei disporá sobre a criação de mecanismos que facilitem o trânsito e as atividades da gestante em qualquer local.
 Art. 50. As pessoas jurídicas de direito público, poderão receber menores de 14 a 18 anos incompletos, para estágio supervisionado, educativo e profissionalizante.
@@ -918,15 +918,14 @@ V - julgar, em grau de recurso, as causas decididas em primeira instância, no �
 VI - exercer as demais atribuições que lhe são conferidas pela Lei de Organização e Divisão Judiciárias.
 § 1º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
 § 2º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
-Art. 162. A representação de inconstitucionalidade de leis ou de atos normativos estaduais ou municipais, em face desta Constituição, pode ser proposta pelo Governador do Estado, pela Mesa, por Comissão Permanente ou pelos membros da Assembleia Legislativa, pelo Procurador-Geral da Justiça, pelo Procurador-Geral do Estado, pelo **Defensor Público Geral do Estado, por Prefeito Municipal, por Mesa de Câmara de Vereadores, pelo Conselho Seccional da Ordem dos Advogados do Brasil, por partido político com representação na Assembléia Legislativa ou em Câmara de Vereadores, e por federação sindical ou entidade de classe de âmbito estadual. (Redação dada pela Emenda Constitucional nº 16, de 14/12/2000)
+Art. 162. A representação de inconstitucionalidade de leis ou de atos normativos estaduais ou municipais, em face desta Constituição, pode ser proposta pelo Governador do Estado, pela Mesa, por Comissão Permanente ou pelos membros da Assembleia Legislativa, pelo Procurador-Geral da Justiça, pelo Procurador-Geral do Estado, pelo Defensor Público Geral do Estado, por Prefeito Municipal, por Mesa de Câmara de Vereadores, pelo Conselho Seccional da Ordem dos Advogados do Brasil, por partido político com representação na Assembléia Legislativa ou em Câmara de Vereadores, e por federação sindical ou entidade de classe de âmbito estadual. (Redação dada pela Emenda Constitucional nº 16, de 14/12/2000)
 § 1º O Procurador-Geral da Justiça deverá ser previamente ouvido nas ações de inconstitucionalidade.
 § 2º Declarada a inconstitucionalidade, por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em 30 (trinta) dias.
 § 3º Quando não for o autor da representação de inconstitucionalidade, o Procurador-Geral do Estado nela oficiará.
 § 4º Declarada a inconstitucionalidade, a decisão será comunicada à Assembleia Legislativa ou à Câmara Municipal.
 Seção IV
 DOS TRIBUNAIS DE ALÇADA E DE OUTROS TRIBUNAIS CRIADOS POR LEI
-Art. 163. (Revogado ou sem efeito, conforme a publicação oficial)
-IV - (Suprimido pela Emenda Constitucional nº 7, de 27/05/1998)
+Art. 163. (Suprimido pela Emenda Constitucional nº 7, de 27/05/1998)
 Seção V
 DOS JUÍZES DE DIREITO
 Art. 164. Os Juízes de Direito, integrando a magistratura de carreira, exercem a jurisdição comum de primeiro grau, nas Comarcas e Juízos, conforme estabelecido na Lei de Organização e Divisão Judiciárias.
@@ -1296,30 +1295,22 @@ IX - a instituição de fundos de qualquer natureza, sem prévia autorização l
 § 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o processo legislativo do artigo 167, § 3º, da Constituição da República.
 § 4º Fica vedada ao Estado e aos Municípios a contratação de empréstimos sob garantia de receitas futuras sem previsão do impacto a recair nas subseqüentes administrações financeiras estadual e municipais.
 Art. 212. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público, da Procuradoria Geral do Estado e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, na forma da lei complementar a que se refere o artigo 165, § 9º, da Constituição da República Federativa do Brasil. (Redação dada pela Emenda Constitucional nº 26, de 10/04/2002)
-Parágrafo único. Cada Poder e cada Instituição Constitucional instituirá Fundo Público Especial destinado à complementação de recursos financeiros para programas e projetos de modernização, desenvolvimento, aperfeiçoamento e especialização de recursos humanos, bem como para seu reaparelhamento, observando-se que:
+§ 1º Cada Poder e cada Instituição Constitucional instituirá Fundo Público Especial destinado à complementação de recursos financeiros para programas e projetos de modernização, desenvolvimento, aperfeiçoamento e especialização de recursos humanos, bem como para seu reaparelhamento, observando-se que: (Renumerado pela Emenda Constitucional nº 100, de 17/12/2026)
 I - o Fundo Público Especial será regulamentado por Lei de iniciativa própria de cada seu órgão dirigente;
 II - o Fundo Público Especial será submetido às normas da Lei Complementar federal editada com fundamento no art. 165, § 9º, II, da Constituição Federal. (Redação dada pela Emenda Constitucional nº 82, de 16/12/2020)
+III - Lei específica, de iniciativa do respectivo órgão dirigente, poderá autorizar a utilização de receitas próprias e disponibilidades financeiras dos fundos públicos especiais para o financiamento de despesas de pessoal e encargos sociais dos respectivos Poderes e instituições constitucionais, inclusive despesas de exercícios anteriores e obrigações decorrentes de decisões judiciais, desde que observadas as vinculações constitucionais e federais, as finalidades legalmente estabelecidas e as normas de responsabilidade fiscal. (Incluído pela Emenda Constitucional nº 100, de 17/12/2026)
+§ 2º É vedada a transferência aos fundos públicos especiais de recursos financeiros provenientes dos repasses duodecimais de que trata o caput deste artigo, inclusive dos respectivos rendimentos de aplicação financeira, observado o disposto no § 1º do art. 168 da Constituição Federal. (Incluído pela Emenda Constitucional nº 100, de 17/12/2026)
+§ 3º Os saldos financeiros decorrentes dos recursos entregues na forma do caput deste artigo, inclusive os respectivos rendimentos de aplicação financeira, deverão ser restituídos ao caixa único do Tesouro Estadual ou terão seus valores deduzidos das primeiras parcelas duodecimais do exercício seguinte, nos termos do § 2º do art. 168 da Constituição Federal. (Incluído pela Emenda Constitucional nº 100, de 17/12/2026)
 Art. 212-A. O superávit financeiro, por fonte de recursos, dos fundos estaduais e especiais, das autarquias e das fundações estaduais, apurado ao final de cada exercício financeiro será transferido ao Tesouro estadual, de forma desvinculada.
-Parágrafo único. Excetuam-se da transferência ao Tesouro de que trata o caput deste artigo:
-I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal;
-II - receitas de contribuições providenciarias;
-III - receitas de contribuições dos servidores para assistência à saúde;
-IV - receitas que pertencem aos Municípios ou à União;
-V - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei;
-VI - recursos de convênios, acordos judiciais, e ajustes com Ministério Público e Tribunal de Contas, bem como operações de crédito, quando houver;
-VII - recursos públicos provenientes da exploração do petróleo e do gás natural, com a finalidade de constituir uma poupança pública para gerações futuras;
-VIII - fundos dos Poderes Legislativo e Judiciário, do Ministério Público, Defensoria Pública e da Procuradoria Geral do Estado do Rio de Janeiro;
-IX - Fundo Estadual de Habitação de Interesse Social – FEHIS, instituído pela Lei nº 4.962, de 20/12/2006;
-X - Fundo para a Infância e Adolescência (FIA), instituído pela Lei nº 1.697, de 22/08/1990;
-XI - Fundo para a Defesa dos Direitos da Pessoa Idosa, instituído pela Lei nº 2.536, de 08/04/1996;
-XII - Fundo Estadual de Assistência Social (FEAS), instituído pela Lei nº 2.554, de 14/05/1996;
-XIII - Fundo para Integração da Pessoa Portadora de Deficiência (FUPDE), instituído pela Lei nº 2.525, de 22/01/1996;
-XIV - Fundo Estadual da Cultura, instituído pela Lei nº 2.927, de 30/04/1998;
-XV - Fundo Estadual de Defesa Agropecuária, instituído pela Lei nº 3.345, de 29/12/1999;
-XVI - Fundo para as Ciências do Estado do RJ (FUNCIERJ), instituído pela Lei nº 1.791, de 15/01/1991;
-XVII - Fundo Estadual de Enfrentamento à Violência contra as Mulheres, instituído pela Lei nº 8.332, de 29/03/2019;
-XVIII - Recursos oriundos de doação por parte de pessoas físicas e empresas da iniciativa privada, instituído pela Lei nº 9.809, de 22/07/2022.
-XIX - Recursos do Fundo de Apoio ao Desenvolvimento Tecnológico - FATEC de que trata o art. 61 da Lei Estadual nº 9.809, de 22/07/2022 (Incluído pela Emenda Constitucional nº 95, de 24/10/2023)
+Parágrafo único. Excetuam-se da transferência ao Tesouro de que trata o caput deste artigo: (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+II - receitas de contribuições previdenciárias; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+III - receitas de contribuições dos servidores para assistência à saúde; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+IV - receitas que pertencem aos Municípios ou à União; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+V - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+VI - recursos de convênios, acordos judiciais, e ajustes com Ministério Público e Tribunal de Contas, bem como operações de crédito, quando houver; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+VII - fundos dos Poderes Legislativo e Judiciário, do Ministério Público, Defensoria Pública e da Procuradoria Geral do Estado do Rio de Janeiro; (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
+VIII - recursos públicos provenientes da exploração do petróleo e do gás natural, com a finalidade de constituir uma poupança pública para gerações futuras. (Redação dada pela Emenda Constitucional nº 100, de 17/12/2026)
 Art. 212-B. A transferência de que trata o artigo anterior não se aplica aos recursos da Fundação de Previdência Complementar do Estado do Rio de Janeiro - RJPrev, criada pela Lei nº 6.243, de 21/05/2012, e do Fundo Único de Previdência Social do Estado do Rio de Janeiro - Rioprevidência, criado pela Lei nº 3189 de 22/02/1999. (Incluído pela Emenda Constitucional nº 95, de 24/10/2023)
 Art. 213. A despesa com pessoal ativo e inativo do Estado não poderá exceder os limites estabelecidos em lei complementar.
 § 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos ou alteração de estrutura de carreiras, bem como a admissão de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, só poderão ser feitas:
@@ -1856,7 +1847,7 @@ III - melhoria da qualidade de ensino;
 IV - formação para o trabalho;
 V - promoção humanística, científica e tecnológica do País.
 Parágrafo único. A lei organizará, nos termos do § 1º do artigo 211 da Constituição da República, o sistema estadual integrado de ensino, constituído pelos vários serviços educacionais desenvolvidos no território fluminense.
-Art. 317. Serão fixados conteúdos mínimos para o ensino de 1º e 2º graus, em complementação regional àqueles a serem fixados pela * Lei de Diretrizes e Bases da Educação Nacional, de modo a assegurar formação básica comum e respeito aos valores culturais e artísticos nacionais e latino-americanos.
+Art. 317. Serão fixados conteúdos mínimos para o ensino de 1º e 2º graus, em complementação regional àqueles a serem fixados pela Lei de Diretrizes e Bases da Educação Nacional, de modo a assegurar formação básica comum e respeito aos valores culturais e artísticos nacionais e latino-americanos.
 § 1º Às comunidades indígenas serão também assegurados a utilização de suas línguas maternas e processos próprios de aprendizagem.
 § 2º Os programas a serem elaborados observarão, obrigatoriamente, as especificidades regionais.
 § 3º A língua espanhola passa a constar do núcleo obrigatório de disciplinas de todas as séries do 2º grau da rede estadual de ensino, tendo em vista, primordialmente, o que estabelece a Constituição da República em seu artigo 4º, parágrafo único.
@@ -1888,7 +1879,7 @@ III - formação de pessoal qualificado para a gestão da cultura em suas múlti
 IV - democratização do acesso aos bens de cultura;
 V - valorização da diversidade étnica e regional. (Incluído pela Emenda Constitucional nº 53, de 26/06/2012)
 Art. 323. O Conselho Estadual de Cultura, incumbido de regulamentar, orientar e acompanhar a política cultural do Estado, terá suas atribuições e composições definidas em lei, observando-se a representação das áreas de trabalhadores e empresários da cultura.
-Parágrafo único. A lei disporá sobre a composição do * Conselho Estadual de Cultura, devendo a indicação de seus membros ser submetida à Assembléia Legislativa.
+Parágrafo único. A lei disporá sobre a composição do Conselho Estadual de Cultura, devendo a indicação de seus membros ser submetida à Assembléia Legislativa.
 Art. 324. O Poder Público, com a colaboração da comunidade, promoverá e protegerá o patrimônio cultural do Estado do Rio de Janeiro por meio de inventários, registros, vigilância, tombamento, desapropriação e de outras formas de acautelamento e preservação.
 § 1º Os documentos de valor histórico-cultural terão sua preservação assegurada, inclusive mediante recolhimento a arquivo público estadual.
 § 2º Os danos e ameaças ao patrimônio cultural serão punidos na forma da lei.
@@ -1920,6 +1911,8 @@ Art. 331. O Poder Público promoverá e incentivará a pesquisa e a capacitaçã
 § 1º A pesquisa e a capacitação tecnológicas voltar-se-ão preponderantemente para o desenvolvimento econômico e social do Estado do Rio de Janeiro.
 § 2º O Poder Público, nos termos da lei, apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao País, formação e aperfeiçoamento de seus recursos humanos, que pratiquem sistemas de remuneração que assegurem ao empregado, desvinculada do salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho e que se voltem especialmente às atividades relacionadas ao desenvolvimento de pesquisas e produção de material ou equipamento especializado para pessoas portadoras de deficiência.
 Art. 332. O Estado do Rio de Janeiro destinará, anualmente, à Fundação de Amparo à Pesquisa – FAPERJ, 2% (dois por cento) da receita tributária do exercício, deduzidas as transferências e vinculações constitucionais e legais. (Redação dada pela Emenda Constitucional nº 32, de 09/12/2003)
+§ 1º Os passivos não liquidados, cuja competência tenha ocorrido a partir do ano de 2015 até 31/12/2020, serão extintos, salvo se for o caso de despesas de exercícios anteriores, nos termos da Lei Federal nº 4.320, de 17/03/1964. (Incluído pela Emenda Constitucional nº 100, de 17/12/2026)
+§ 2º Os valores correspondentes aos percentuais não destinados à Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro – FAPERJ –, nos exercícios financeiros de 2015 a 2020, não constituirão obrigação de compensação ou de aplicação pelo Estado em exercícios financeiros subsequentes. (Incluído pela Emenda Constitucional nº 100, de 17/12/2026)
 Art. 333. As políticas científica e tecnológica tomarão como princípios o respeito à vida e à saúde humana, o aproveitamento racional e não predatório dos recursos naturais, a preservação e a recuperação do meio ambiente, bem como o respeito aos valores culturais do povo.
 § 1º As universidades e demais instituições de pesquisa sediadas no Estado devem participar no processo de formulação e acompanhamento da política científica e tecnológica.
 § 2º O Estado garantirá, na forma da lei, o acesso às informações que permitam ao indivíduo, às entidades e à sociedade o acompanhamento das atividades de impacto social, tecnológico, econômico e ambiental.
@@ -2005,7 +1998,7 @@ XXI - 49 (quarenta e nove) Vereadores, nos Municípios de mais de 5.000.000 (cin
 XXII - 51 (cinquenta e um) Vereadores, nos Municípios de mais de 6.000.000 (seis milhões) de habitantes e de até 7.000.000 (sete milhões) de habitantes;
 XXIII - 53 (cinquenta e três) Vereadores, nos Municípios de mais de 7.000.000 (sete milhões) de habitantes e de até 8.000.000 (oito milhões) de habitantes; e
 XXIV - 55 (cinquenta e cinco) Vereadores, nos Municípios de mais de 8.000.000 (oito milhões) de habitantes. (Redação dada pela Emenda Constitucional nº 53, de 26/06/2012)
-Parágrafo único. A população do Município será aquela existente até 31de dezembro do ano anterior ao da eleição, apurada pelo órgão federal competente.
+Parágrafo único. A população do Município será aquela existente até 31 de dezembro do ano anterior ao da eleição, apurada pelo órgão federal competente.
 Art. 347. Os subsídios dos Vereadores obedecerão ao disposto no artigo 29-A da Constituição da República.
 Parágrafo único. Os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais obedecerão ao disposto no inciso V do artigo 29 da Constituição da República". (Redação dada pela Emenda Constitucional nº 49, de 2011)
 Art. 348. Os subsídios dos Vereadores serão fixados por lei, a qual deve ser publicada no mesmo veículo de comunicação que divulgue os demais atos municipais, de iniciativa da Câmara Municipal, em cada Legislatura para a subsequente, consoante inciso VI do artigo 29 da Constituição Federal. (Redação dada pela Emenda Constitucional nº 49, de 2011)

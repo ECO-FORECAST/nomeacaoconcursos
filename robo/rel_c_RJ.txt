@@ -1,34 +1,23 @@
 emendas citadas: [91, 92, 93, 95, 96, 97, 98, 99]
-=== OK Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], [] ['145 XVI', '163 IV', '166 §2']; letras 335292 -> 337180; repetidos 3
+=== OK Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], [] ['145 XVI', '166 §2']; letras 336638 -> 338526; repetidos 3
   REP 161.IV.1: 1 - os Secretários de Estado, ressalvado o disposto no parágrafo único do artigo 150, desta Constitu ... sposto no parágrafo único do artigo 150, desta Constituição; || 1 - do Governador; ... 1 - do Governador;
   REP 161.IV.2: 2 - os juízes estaduais e os membros do Ministério Público, das Procuradorias Gerais do Estado, da A ... ensoria Pública e aos Delegados de Polícia: ADI nº 558, STF) || 2 - do próprio Tribunal; ... 2 - do próprio Tribunal;
   REP 161.IV.3: 3 - os Prefeitos, os Vice-Prefeitos e os Vereadores; (Inconstitucional quanto aos Vice-Prefeitos e V ... nal quanto aos Vice-Prefeitos e Vereadores: ADI nº 558, STF) || 3 - da Mesa Diretora e do Presidente da Assembleia Legislativa; ...  da Mesa Diretora e do Presidente da Assembleia Legislativa;
-  notas 219; exemplos: ída pelo Poder Público, bem como nos casos legalmente previstos para regularização fundiária. (Redação dada pela Emenda Constitucional nº 42, de 2009) ## o exercício os dias em que deixou de comparecer ao serviço, por conta de tal justificativa. (Incluído pela Emenda Constitucional nº 65, de 15/06/2016)
+  notas 232; exemplos: ída pelo Poder Público, bem como nos casos legalmente previstos para regularização fundiária. (Redação dada pela Emenda Constitucional nº 42, de 2009) ## ncia social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição. (Incluído pela Emenda Constitucional nº 90, de 05/10/2021)
   FORMA 8x (Revogado pela Emenda Constitucional nº 90, de 05/10/2021)
   FORMA 7x (Redação dada pela Emenda Constitucional nº 91, de 2022)
   FORMA 4x (Revogado pela Emenda Constitucional nº 49, de 2011)
-  FORMA 3x (Renumerado pela Emenda Constitucional nº 53, de 26/06/2012)
+  FORMA 4x (Renumerado pela Emenda Constitucional nº 53, de 26/06/2012)
   FORMA 3x (Incluído pela Emenda Constitucional nº 86)
   JUIZ § 4º (Incluído pela Emenda Constitucional nº 37, de 31/05/2006; emenda declarada inconstitucional: ADI nº 2.700, STF)
   JUIZ V - o sepultamento e os procedimentos a ele necessários, inclusive o fornecimento de esquife pelo concessionário de serviço funerário. (Inconstitucional: ADI nº 1.221, STF)
   JUIZ Art. 42. (Inconstitucional: ADI nº 238, STF)
-=== OK ADCT do Rio de Janeiro: 104 partes, até 101, faltam [], [] []; letras 41591 -> 41543; repetidos 0
-  notas 19; exemplos: l o prazo de até 60 (sessenta) dias para deliberação a contar da data de sua reapresentação. (Incluído pela Emenda Constitucional nº 1, de 26/06/1991) ## epção de pensão vitalícia de valor igual à remuneração, sobre ela incidindo as correções futuras. (Revogado pela Emenda Constitucional nº 27, de 2002)
+=== OK ADCT do Rio de Janeiro: 104 partes, até 101, faltam [], [] []; letras 41623 -> 41575; repetidos 0
+  notas 18; exemplos: III - outras receitas a serem regulamentas pelo município. (Incluído pela Emenda Constitucional nº 80, de 2020) ## m que esta o seja, estendendo-se-lhes, também, os benefícios assistenciais a que aquele faça jus. (Revogado pela Emenda Constitucional nº 27, de 2002)
   FORMA 1x (Incluído pela Emenda Constitucional nº 80, de 2020)
   JUIZ § 3º (Inconstitucional: ADI nº 552, STF)
   JUIZ Art. 29. (Inconstitucional: ADI nº 233, STF)
   JUIZ Art. 30. (Inconstitucional: ADI nº 233, STF)
-  REVOGADO SEM NOTA 163 Art. 163 - Os Tribunais de Alçada dotados de autonomia administrativa, ... istrativa, terão jurisdição, sede e número de juízes que a lei determinar, observados os seguintes princípios:
-  SUMIU 163.I I - sua competência, em matéria cível, estará limitada a recursos:
-  SUMIU 163.a a) em quaisquer ações relativas a locação de imóveis, bem assim nas po
-  SUMIU 163.b b) nas ações relativas a matéria fiscal da competência dos Municípios;
-  SUMIU 163.c c) nas ações de procedimento sumaríssimo, em razão da matéria;
-  SUMIU 163.d d) nas ações de acidentes de trabalho;
-  SUMIU 163.e e) nas execuções por título extrajudicial, exceto as relativas a matér
-  SUMIU 163.II II - a competência em matéria criminal estará limitada a habeas corpus
-  SUMIU 163.a a) nos crimes contra o patrimônio, seja qual for a natureza da pena co
-  SUMIU 163.b b) nas demais infrações a que não seja cominada pena de reclusão isola
-  SUMIU 163.III III - a matéria atribuída à competência dos Tribunais de Alçada poderá
   SUMIU 166.§1 § 1º Compete à Justiça Militar estadual processar e julgar os militare
   SUMIU 210.I I - examinar e emitir parecer sobre os projetos referidos neste artigo
   SUMIU 210.II II - examinar e emitir parecer sobre os planos e programas estaduais, 
@@ -41,12 +30,15 @@ emendas citadas: [91, 92, 93, 95, 96, 97, 98, 99]
   SUMIU 210.III III - sejam relacionadas:
   SUMIU 210.a a) com a correção de erros ou omissões ou
   SUMIU 210.b b) com os dispositivos do texto do projeto de lei.
-  REVOGADO SEM NOTA t13 Art. 13. Ficam elevadas à categoria de Comarca da Capital as Comarcas  ... s, Teresópolis e Nova Friburgo, e à categoria de Comarca de 2ª entrância, a Comarca de Santo Antônio de Pádua.
   DUAS REDACOES ('161', None, 'IV', '1', None) EC 0 0
+  DUAS REDACOES ('161', None, 'IV', '2', None) EC 0 0
+  DUAS REDACOES ('161', None, 'IV', '3', None) EC 0 0
+  REDACAO ANTIGA SAIU ('206', '§u', None, None, None) EC 0 < 53: Parágrafo único - Essa vedação não impede o Estado de condic
+  DUAS REDACOES ('161', None, 'IV', '1', None) EC 0 0
+  DUAS REDACOES ('161', None, 'IV', '2', None) EC 0 0
+  DUAS REDACOES ('161', None, 'IV', '3', None) EC 0 0
   riscados: 42:42=238 ## 69.§u:§u=234 ## 77.III:III=243 ## 77.VII:VII=2931 ## 83.IX:IX=4782 ## 89:89=3848 ## 91.§12:§12=3478 ## 92.§u:§u=858 ## 104.§2:§2=3208 ## 104.§2:§2=3208 ## 181.I.g:g=230 ## 181.IV.a:a=230 ## 183.§4.c:c=244 ## 183.§4.b:b=244 ## 183.§5:§5=3644 ## 188.§1:§1=245 ## 188.§2:§2=138 ## 188.§1:§1=138 ## 189.§3:§3=237 ## 226.§1:§1=553 ## 286:286=240 ## 314:314=4102 ## 314.§5:§5=4102 ## 364:364=1348 ## t16.§3:§3=552 ## t29:29=233 ## t30:30=233 ## t29:29=233 ## t33:33=240 ## t57.§3:§3=551 ## t57.§2:§2=551 ## t61:61=237 ## t68:68=242 ## t69:69=248 ## t68:68=248 ## t71:71=1448 ## t74:74=248 ## t75:75=249 ## t74:74=249 ## t77:77=231 ## t78:78=250 ## t77:77=250 ## t79:79=308 ## t78:78=308 ## t77:77=308 ## t80:80=231 ## t79:79=231 ## t78:78=231 ## t77:77=231 ## t82:82=139 ## t91:91=222 ## t90:90=222
   RISCOS 42:42=238 69.§u:§u=234 77.III:III=243 77.VII:VII=2931 83.IX:IX=4782 89:89=3848 91.§12:§12=3478 92.§u:§u=858 104.§2:§2=3208 104.§2:§2=3208 181.I.g:g=230 181.IV.a:a=230 183.§4.c:c=244 183.§4.b:b=244 183.§5:§5=3644 188.§1:§1=245 188.§2:§2=138 188.§1:§1=138 189.§3:§3=237 226.§1:§1=553 286:286=240 314:314=4102 314.§5:§5=4102 364:364=1348 t16.§3:§3=552 t29:29=233 t30:30=233 t29:29=233 t33:33=240 t57.§3:§3=551 t57.§2:§2=551 t61:61=237 t68:68=242 t69:69=248 t68:68=248 t71:71=1448 t74:74=248 t75:75=249 t74:74=249 t77:77=231 t78:78=250 t77:77=250 t79:79=308 t78:78=308 t77:77=308 t80:80=231 t79:79=231 t78:78=231 t77:77=231 t82:82=139 t91:91=222 t90:90=222
   SEM LUGAR Em 12/08/2009 , DATA DE PUBLICAÇÃO DJE 12/03/2010 - ATA Nº 6/2010. DJE nº 45, divulgado em 11/03/2010
   SEM LUGAR Lei Federal nº 9394, de 20 de dezembro de 1996, que Estabelece as diretrizes e bases da educação nacional.
-  CRU: § 2º O Procurador-Geral de Justiça poderá ser destituído por deliberação da maioria absoluta do Poder Legislat / Art. 172. Lei complementar, cuja iniciativa é facultada ao Procurador-Geral da Justiça, estabelecerá a organiz / I - as seguintes garantias: / a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transita / b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do M / * b) ⟦inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente d / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / c) irredutibilidade de vencimentos, observado quanto a remuneração o que dispõe o artigo 77, XIII, desta Const / * c) ⟦irredutibilidade de subsídio, observado quanto a remuneração o que dispõem os artigos 77, XIII, desta Co / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / II - as seguintes vedações: / a) receber, a qualquer título e sob qualquer pretexto, honorários, percentagem ou custas processuais; / ¤* a) ⟦receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades pública / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF / b) exercer a advocacia; / c) participar de sociedade comercial, na forma da lei; / d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério; / e) exercer atividade político-partidária, salvo exceções previstas na lei. / ¤* e) ⟦exercer atividade político-partidária⟧; / ¤* Nova redação dada pela Emenda Constitucional nº 37, de 31 de maio de 2006. - Declarada Inconstitucional STF
-  INICIO: @@@ 7348 327 / Constituição Estadual / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Texto do Título / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador, o Presidente do Tribunal de Justiça e os membros da Assembléia prest / Art. 2º Os vencimentos, a remuneração, as vantagens e os adicionais, bem como os proventos / Art. 3º Os servidores públicos civis do Estado e dos Municípios, da administração direta,  / § 1º O tempo de serviço dos servidores referidos neste artigo será contado como título qua / § 2º O disposto neste artigo não se aplica aos ocupantes de cargos, funções e empregos de  / § 3º O disposto neste artigo não se aplica aos professores de nível superior, nos termos d / Art. 4º Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, / * Art. 5º É restabelecida, desde a data da extinção ou transformação dos respectivos cargo
   fim: ('obs', '(Incluído pela Emenda Constitucional nº 90, de 05/10/2021)') / Art. 101. Fica assegurada, aos servidores licenciados, a manutenção de todas as vantagens e benefícios que possuam, enquanto no exercício do / ('obs', '(Incluído pela Emenda Constitucional nº 90, de 05/10/2021)') / Rio de Janeiro, 05/10/1989.
