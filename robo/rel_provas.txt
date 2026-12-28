@@ -3,11 +3,11 @@ pf-2025-delegado | aviso da banca: nenhum
 pf-2021-delegado | aviso da banca: É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
    120 itens; 4 anulados; 120 comentados; problemas: nenhum 0
 pf-2018-delegado | aviso da banca: nenhum
-   120 itens; 4 anulados; 0 comentados; problemas: ["item 8: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 9: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 10: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 11: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 47: comando 'urso de crimes, crime impossível e arrependimento posterior.'", "item 48: comando 'urso de crimes, crime impossível e arrependimento posterior.'", "item 49: comando 'urso de crimes, crime impossível e arrependimento posterior.'", "item 50: comando 'urso de crimes, crime impossível e arrependimento posterior.'", "item 51: comando 'urso de crimes, crime impossível e arrependimento posterior.'"] 38
+   120 itens; 4 anulados; 0 comentados; problemas: ["item 8: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 9: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 10: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 11: comando 'nistrativa e regime disciplinar do servidor público federal,'", "item 54: comando 'Matriz_408_DGPPF001_ Pag 8N112913'", "item 55: comando 'Matriz_408_DGPPF001_ Pag 8N112913'", "item 56: comando 'Matriz_408_DGPPF001_ Pag 8N112913'", "item 99: comando 'dos bens e cuidavam da plantação. Nessa situação hipotética,'", "item 100: comando 'dos bens e cuidavam da plantação. Nessa situação hipotética,'"] 14
 pc-al-2022-delegado | aviso da banca: nenhum
    90 itens; 5 anulados; 0 comentados; problemas: ["item 119: 'O sinal de Lichtemberg corresponde ao ponto de contato da'"] 1
 pc-ce-2025-delegado | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA P1 -- / STF.'] 2
+   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 34; início: Questão 1[51] / Nos termos da Constituição do Estado do Ceará, o Conselho de[28] / Segurança Pública é órgão com funções[28] / A deliberativas e fiscalizadoras, goza de autonomia[28] / administrativa e financeira, e dispõe da dotação orçamentári[43] / que lhe seja diretamente vinculada.[43] / B consultivas e deliberativas, tem autonomia administrativa [28]'] 1
 pc-ma-2017-delegado | aviso da banca: nenhum
    100 itens; 5 anulados; 0 comentados; problemas: ["questão 48: 1 alternativas: ' vaginal detectou espermatozoides e PSA.'"] 1
 pjc-mt-2017-delegado | aviso da banca: nenhum
@@ -19,4 +19,5 @@ pc-pe-2016-delegado | aviso da banca: nenhum
 pc-rj-2021-delegado | aviso da banca: nenhum
    100 itens; 3 anulados; 0 comentados; problemas: ["questão 10: 1 alternativas: ' mediante decisão judicial autorizativa.'", "questão 20: 1 alternativas: ' R$ 20 mil para a manutenção do esquema.'", "questão 28: 1 alternativas: 's dois aeroportos nas próximas 24 horas.'", "questão 46: 1 alternativas: ' vista os danos causados ao seu veículo.'", "questão 91: 1 alternativas: ', tais como descritas por Mario Carrara.'", "questão 95: 1 alternativas: 'vores carminados, sangue fluido e róseo.'"] 6
 pc-se-2018-delegado | aviso da banca: nenhum
-   90 itens; 2 anulados; 0 comentados; problemas: ['gabarito com 120 de 90'] 1
+   90 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+   espera os comentários
