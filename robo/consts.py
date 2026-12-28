@@ -978,7 +978,7 @@ def preCE(L,f):
             while i<len(L) and len(x)<7 and (not fim(x[-1]) or re.match(r'^\s*(?:V ?er |Posteriormente|Contudo|No entanto|Al ?ém d)',L[i])):x.append(L[i].rstrip());i+=1
             f.notas.append(f'{n}: '+' '.join(x)[-150:]) if len(x)>2 or not re.search('[Aa]nexo I|Belt',x[-1]) else None
             n+=1;continue
-        if O and re.search(r'\b(?:arts?|[Ll]ei|nº)\.?$',O[-1]) and re.match(r'^\d',l):O[-1]+=' '+l;i+=1;continue
+        if O and re.search(r'\b(?:arts?|[Ll]ei|nº)\.?$',O[-1]) and re.match(r'^\d',l) and len(O[-1])<200:O[-1]+=' '+l;i+=1;continue
         O.append(l);i+=1
     def ch(l):
         def g(m):f.ch.append(m[0]);return ''
@@ -1049,6 +1049,14 @@ def CE(L):
         else:P[i]=re.sub(r'^§ (\d+)º ?([A-H])\.',r'§ \1º-\2.',x)
     f.log.append(f'EXPRESSÕES SUPRIMIDAS {n}');aplica(P,EMD['CE'],f)
     return corta(P,r'(?i)^Fortaleza, ',f=f)
+EMD['MT']=[('3.III','III - propiciar educação, habitação, saúde e assistência pública à maternidade, à infância, à adolescência, à pessoa idosa e à pessoa com deficiência;',121,'17/12/2025'),
+ ('85.§2+','§ 3º Considera-se como policial penal o cargo de assistente do sistema penitenciário perfil assistente administrativo.',122,'07/04/2026'),
+ ('106.VI','VI - exercício da fiscalização dos estabelecimentos prisionais e dos que abrigam pessoas idosas, menores, incapazes ou pessoas com deficiências;',121,'17/12/2025'),
+ ('228.I','I - a proteção à família, à maternidade, à infância, à adolescência e à pessoa idosa;',121,'17/12/2025'),
+ ('232','Art. 232. O Estado criará e desenvolverá, na forma da lei, a Política de Assistência Integral à Pessoa Idosa, visando a assegurar e a implementar os direitos da pessoa idosa.',121,'17/12/2025'),
+ ('247+','Parágrafo único. O Plano Estadual de Cultura estabelecido em lei terá duração decenal, sendo revisto periodicamente, e visa ao desenvolvimento cultural do Estado e à integração das ações do Poder Público que conduzem à:',120,'17/12/2025')]
+EMD['MT']+=[('247.§u'+c,t,120,'17/12/2025') for c,t in(('+','I - defesa e valorização do patrimônio cultural mato-grossense;'),('.I+','II - produção, promoção e difusão de bens culturais;'),('.II+','III - formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões;'),('.III+','IV - democratização do acesso aos bens de cultura;'),('.IV+','V - valorização da diversidade étnica e regional.'))]
+UF['MT']=[BD+'70444/Constituicao_Estado_MT.pdf?sequence=5&isAllowed=y']      # livro da Assembleia guardado no Senado (EC 119); as EC 120 a 122 vêm do texto oficial de 2026
 _7,_8='15/12/2026',137
 EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Previdência Social os titulares de mandato eletivo estadual ou municipal, salvo se vinculados a regime próprio de previdência social, na forma da legislação específica.',127,'07/05/2025'),
  ('248.§2+','§ 3º O Estado promoverá políticas públicas de incentivo e apoio à saúde mental, com o objetivo de prevenir, diagnosticar e tratar os transtornos mentais, bem como promover a saúde mental e o bem-estar da população.',128,'21/05/2025'),
@@ -1095,8 +1103,8 @@ EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Pr
  ('t51+',['Art. 52. Excepcionalmente, no ano de 2026, os Poderes ou os órgãos de que trata o caput do art. 43 deste Ato das Disposições Constitucionais Transitórias poderão remanejar, para acrescer ao limite individualizado de despesas primárias correntes previsto para o referido exercício, parte do respectivo valor de limite individualizado projetado para o exercício de 2027.','Parágrafo único. O remanejamento de que trata o caput deste artigo:','I - implicará redução, na exata proporção, do limite individualizado previsto para o Poder ou órgão demandante, no exercício de 2027;','II - dependerá da aquiescência formal do Poder ou órgão demandante e será formalizado por Decreto do Poder Executivo.'],138,'15/12/2026')]
 PRONTOS['RS']=RS;PRONTOS['CE']=CE
 ARQ['RS']='https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359';UF['RS']=[ARQ['RS']]
-UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'RS','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
+UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
+CONF={'RS','MT','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob

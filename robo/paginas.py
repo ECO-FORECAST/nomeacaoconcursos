@@ -1,0 +1,241 @@
+"""Uma página própria para cada lei, para as pesquisas do Google acharem o texto direto.
+
+Lê o que já está conferido no site (leis.json, lei-*.json, editais.json e juris.json) e escreve:
+  vade-mecum/<lei>.html   texto inteiro da norma
+  vade-mecum/index.html   todas as leis
+  concursos/<uf>.html e concursos/index.html
+  jurisprudencia.html
+  sitemap.xml
+Não muda nenhum texto de lei: só copia.
+"""
+import json, os, re, subprocess, sys, time, unicodedata, pathlib
+from html import escape as E
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+SITE = 'https://nomeacaoconcursos.com.br/'
+UFS = {'AC': ('Acre', 'no'), 'AL': ('Alagoas', 'em'), 'AP': ('Amapá', 'no'), 'AM': ('Amazonas', 'no'), 'BA': ('Bahia', 'na'), 'CE': ('Ceará', 'no'), 'DF': ('Distrito Federal', 'no'), 'ES': ('Espírito Santo', 'no'), 'GO': ('Goiás', 'em'), 'MA': ('Maranhão', 'no'), 'MT': ('Mato Grosso', 'em'), 'MS': ('Mato Grosso do Sul', 'em'), 'MG': ('Minas Gerais', 'em'), 'PA': ('Pará', 'no'), 'PB': ('Paraíba', 'na'), 'PR': ('Paraná', 'no'), 'PE': ('Pernambuco', 'em'), 'PI': ('Piauí', 'no'), 'RJ': ('Rio de Janeiro', 'no'), 'RN': ('Rio Grande do Norte', 'no'), 'RS': ('Rio Grande do Sul', 'no'), 'RO': ('Rondônia', 'em'), 'RR': ('Roraima', 'em'), 'SC': ('Santa Catarina', 'em'), 'SP': ('São Paulo', 'em'), 'SE': ('Sergipe', 'em'), 'TO': ('Tocantins', 'no')}
+
+sem = lambda s: unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode()
+slug = lambda s: re.sub(r'[^a-z0-9]+', '-', sem(s).lower()).strip('-')[:80].strip('-')
+data = lambda d: '/'.join(reversed(str(d or '')[:10].split('-')))
+mil = lambda n: f'{n:,}'.replace(',', '.')
+
+
+def estilo():
+    """o mesmo estilo do site, copiado do index.html"""
+    t = (RAIZ / 'index.html').read_text(encoding='utf-8')
+    s = re.findall(r'<style>(.*?)</style>', t, re.S)
+    pega = [x for x in s if re.match(r'\s*(:root\{color|header\{position|footer\{)', x)]
+    if len(pega) != 3:
+        raise SystemExit('estilo do site mudou: ' + str(len(pega)))
+    return '\n'.join(pega) + '''
+main{padding-block:28px 60px}h1{font-size:clamp(32px,5vw,46px);margin:10px 0 12px}h2{font-size:27px;margin:38px 0 10px}h3{font-size:20px}
+.mi{font-size:14px;color:var(--mut)}.mi a{display:inline-block;padding:8px 0}.lead{margin-bottom:18px}
+.art{padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:80px}.art h3 a{color:inherit;text-decoration:none}.art h3 a:hover{text-decoration:underline}
+.art p{margin:7px 0;overflow-wrap:anywhere}.nt{color:var(--mut);font-size:.88em}.sub{font-weight:700}
+.tb{overflow-x:auto}.tb table{border-collapse:collapse;font-size:.92em}.tb td{border-bottom:1px solid var(--line);padding:7px 10px 7px 0;vertical-align:top}
+.aviso{border-left:4px solid var(--gold);padding:8px 14px;background:var(--soft)}
+.li{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.li li{margin:0;border-bottom:1px solid var(--line)}.li a{display:block;padding:11px 0;min-height:44px;text-decoration:none}.li b{display:block}.li a:hover b{text-decoration:underline}.li span{font-size:14px;color:var(--mut)}
+details{margin:18px 0;border:1px solid var(--line);border-radius:4px;padding:4px 16px}summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--link)}
+.ed{padding:16px 0;border-top:1px solid var(--line)}.ed p{margin-top:5px}
+'''
+
+
+NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('jurisprudencia', 'Jurisprudência'), ('vade-mecum/sumulas-vinculantes-do-stf', 'Súmulas')]
+
+
+def pagina(cam, tit, desc, corpo, trilha, aqui=''):
+    url = SITE + cam
+    nav = ''.join(f'<a href="/{u}"{" aria-current=page" if u == aqui else ""}>{E(t)}</a>' for u, t in NAV)
+    mi = [('Início', '')] + trilha
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(mi)]}, ensure_ascii=False).replace('<', '\\u003c')
+    migalha = ' / '.join(f'<a href="/{u}">{E(n)}</a>' for n, u in mi[:-1]) + f' / {E(mi[-1][0])}'
+    return f'''<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(tit)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{E(tit)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Nomeação Concursos">
+<script type="application/ld+json">{ld}</script>
+<link rel="icon" href="/icone.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="/vade-mecum/estilo.css"></head><body>
+<header><div class="w"><a class="logo" href="/">Nomeação<small>Concursos</small></a><nav aria-label="Principal">{nav}</nav></div></header>
+<main><div class="w"><p class="mi">{migalha}</p>
+{corpo}
+</div></main>
+<footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a><p>Site sem vínculo com a OAB, bancas, tribunais ou órgãos públicos. Em caso de dúvida, vale o texto publicado no diário oficial.</p></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a></div></div></footer>
+</body></html>
+'''
+
+
+NT = re.compile(r'\((?:Reda[cç]|Inclu[ií]d|Revogad|Vide|Vig[eê]nc|Renumerad|Regulament|Produ[cç]|Acrescid|Suprimid|Promulga|Express|Mantid|Alterad|Inserid|Ver |Artigo incl)[^()]*(?:\([^()]*\)[^()]*)*\)', re.I)
+
+
+def linhas(t):
+    o, tab = [], []
+
+    def fecha():
+        if tab:
+            o.append('<div class="tb"><table>' + ''.join('<tr>' + ''.join(f'<td>{E(c)}</td>' for c in x.split('¦')[1:-1]) + '</tr>' for x in tab) + '</table></div>')
+            tab.clear()
+    for x in t:
+        if x[:1] == '¦':
+            tab.append(x)
+            continue
+        fecha()
+        if x[:1] == '#':
+            o.append(f'<p class="sub">{E(x[1:])}</p>')
+        else:
+            r, i = '', 0
+            for m in NT.finditer(x):
+                r += E(x[i:m.start()]) + f'<span class="nt">{E(m[0])}</span>'
+                i = m.end()
+            o.append('<p>' + r + E(x[i:]) + '</p>')
+    fecha()
+    return ''.join(o)
+
+
+esp = lambda n: not n[:1].isdigit()
+ord1 = lambda n: re.sub(r'^(\d+)(\d{3})', r'\1.\2', n)
+ordi = lambda n: re.sub(r'^(\d)(?=-|$)', r'\1º', ord1(n))
+
+
+def rotulo(l, a):
+    n, r = a['n'], a.get('r') or ''
+    if esp(n):
+        return r or n
+    if l.get('tipo') == 'sum':
+        return f"{l['sigla']} {ord1(n)}" + (f' ({r})' if r else '')
+    return f'Art. {ordi(n)}' + (f': {r}' if r else '')
+
+
+def quantos(l):
+    n = l['n']
+    if l.get('tipo') == 'sum':
+        s = ('súmula', 'súmulas') if re.search('s[uú]mula', l['nome'], re.I) else ('precedente', 'precedentes') if l['sigla'].startswith('PN') else ('orientação', 'orientações')
+    else:
+        s = ('artigo', 'artigos')
+    return f'{mil(n)} {s[n != 1]}'
+
+
+def lei(l, num, sl, itens, dia):
+    cam = 'vade-mecum/' + sl
+    ano = dia[:4]
+    num = num if re.match(r'(?i)^(lei|decreto|resolu|medida|c[oó]digo|estatuto|emenda)', num or '') and slug(num) not in slug(l['nome']) else ''
+    sumu = l.get('tipo') == 'sum'
+    nome = l['nome'] + (f' ({num})' if num else '')
+    # o Google corta títulos longos: nome da lei primeiro, o resto só se couber
+    tit = next((t for t in (f'{nome} atualizado {ano}: texto completo grátis', f'{nome}: texto atualizado {ano}', f'{nome} | Vade-mécum', nome) if len(t) <= 66), nome)
+    tit = tit.replace(' atualizado ' + ano + ': texto completo', f': texto atualizado {ano},')
+    q = quantos(l)
+    desc = (f"{l['nome']}: {q} com o texto atualizado, inclusive as canceladas, para ler grátis. " if sumu else f"{nome}: texto atualizado e completo, {q}, para ler grátis e sem cadastro. ") + 'Pesquise, grife e anote no vade-mécum do Nomeação Concursos.'
+    tits = [(i, x) for i, x in enumerate(itens) if x.get('h')]
+    c = [f"<h1>{E(l['nome'])}</h1>", '<p class="lead">' + (f'{E(num)}. ' if num else '') + f"{q[0].upper() + q[1:]}, com o texto atualizado. Conferido em {data(l.get('conf') or dia)}.</p>",
+         f'<p><a class="go" href="/#v-{l["id"]}">Pesquisar, grifar e anotar</a></p>']
+    if l.get('aviso'):
+        c.append(f'<p class="aviso" style="margin-top:18px">{E(l["aviso"])}</p>')
+    if len(tits) > 4:
+        c.append('<details><summary>Sumário</summary><ul>' + ''.join(f'<li><a href="#t{i}">{E(x["t"])}</a></li>' for i, x in tits if x['h'] <= 5) + '</ul></details>')
+    for i, x in enumerate(itens):
+        if x.get('h'):
+            h = 2 if x['h'] < 5 else 3
+            c.append(f'<h{h} id="t{i}">{E(x["t"])}</h{h}>')
+            continue
+        a = x['n'].lower()
+        c.append(f'<div class="art" id="a-{E(a)}"><h3><a href="/#v-{l["id"]}-{E(a)}">{E(rotulo(l, x))}</a></h3>' + (f'<p class="mi">{E(x["parte"])}</p>' if x.get('parte') else '') + linhas(x['t']) + (f'<p class="aviso">{E(x["novo"])}</p>' if x.get('novo') else '') + (f'<p class="mi">{E(x["nota"])}</p>' if x.get('nota') else '') + '</div>')
+    return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)])
+
+
+def edital(e):
+    cab = E(e['org']) + (f" ({e['uf']})" if e.get('uf') and e['uf'] != 'BR' and e['uf'] not in e['org'] else '')
+    p = [x for x in (e.get('cargos') and E(str(e['cargos'])), e.get('vagas') and f"Vagas: {E(str(e['vagas']))}", e.get('sal') and f"Salário: até R$ {E(str(e['sal']))}", e.get('banca') and f"Banca: {E(str(e['banca']))}") if x]
+    ins = f"Inscrições de {data(e['de'])} a {data(e['ate'])}" if e.get('de') and e.get('ate') else f"Inscrições até {data(e['ate'])}" if e.get('ate') else ''
+    return f'<div class="ed"><h3>{cab}</h3>' + (f'<p><b>{ins}</b></p>' if ins else '') + ''.join(f'<p>{x}</p>' for x in p) + f'<p><a href="/#e-{E(e["id"])}">Ver o concurso</a></p></div>'
+
+
+def concursos(dia, feitas):
+    f = RAIZ / 'editais.json'
+    if not f.exists():
+        return
+    J = json.loads(f.read_text(encoding='utf-8'))
+    hoje = time.strftime('%Y-%m-%d', time.gmtime(time.time() - 10800))
+    V = [e for e in J['itens'] if (e.get('ate') or '9') >= hoje]
+    V.sort(key=lambda e: (e.get('ate') or '9', e['org']))
+    ano, at = hoje[:4], data(J['atualizado'])
+    por = {u: [e for e in V if e.get('uf') == u] for u in UFS}
+    nac = [e for e in V if e.get('uf') not in UFS]
+    lk = ''.join(f'<li><a href="/concursos/{slug(UFS[u][0])}"><b>{UFS[u][0]}</b><span>{len(por[u])} {"concurso aberto" if len(por[u]) == 1 else "concursos abertos"}</span></a></li>' for u in sorted(UFS, key=lambda u: sem(UFS[u][0])))
+    corpo = f'<h1>Concursos abertos</h1><p class="lead">{len(V)} concursos públicos de nível superior com inscrição aberta ou prevista, separados por estado. Atualizado em {at}.</p><p><a class="go" href="/#editais">Pesquisar nos editais</a></p><h2>Por estado</h2><ul class="li">{lk}</ul><h2>Nacionais e federais</h2>' + (''.join(map(edital, nac)) or '<p>Nenhum com inscrição aberta hoje.</p>') + '<h2>Todos, pelo fim da inscrição</h2>' + ''.join(edital(e) for e in V if e not in nac)
+    feitas['concursos/'] = (J['atualizado'], pagina('concursos/', f'Concursos abertos {ano}: editais por estado | Nomeação', f'Concursos públicos abertos em {ano}, por estado: inscrição, vagas, salário, banca e link do edital. Consulta grátis, atualizada todos os dias.', corpo, [('Concursos abertos', 'concursos/')], 'concursos/'))
+    for u, (n, em) in UFS.items():
+        c = 'concursos/' + slug(n)
+        co = f'<h1>Concursos abertos {em} {n}</h1><p class="lead">Concursos públicos de nível superior {em} {n}, com inscrição, vagas, salário, banca e edital. Atualizado em {at}.</p>' + (''.join(map(edital, por[u])) or '<p>Nenhum com inscrição aberta hoje. A página é atualizada todos os dias.</p>') + (f'<h2>Concursos nacionais e federais</h2>' + ''.join(map(edital, nac)) if nac else '')
+        feitas[c] = (J['atualizado'], pagina(c, f'Concursos {n} {ano}: editais abertos | Nomeação', f'Concursos públicos abertos {em} {n} em {ano}: inscrição, vagas, salário, banca e link do edital. Consulta grátis, atualizada todos os dias.', co, [('Concursos abertos', 'concursos/'), (n, c)]))
+
+
+def gera(so_concursos=False):
+    os.chdir(RAIZ)
+    dia = time.strftime('%Y-%m-%d', time.gmtime(time.time() - 10800))
+    feitas = {}
+    concursos(dia, feitas)
+    fs = RAIZ / 'robo' / 'enderecos.json'      # endereço de cada lei: depois de criado, não muda mais
+    N = json.loads(fs.read_text(encoding='utf-8')) if fs.exists() else {}
+    fd = RAIZ / 'robo' / 'enderecos_dia.json'
+    D = json.loads(fd.read_text(encoding='utf-8')) if fd.exists() else {}
+    if not so_concursos:
+        S = json.loads((RAIZ / 'leis.json').read_text(encoding='utf-8'))
+        L = {l['id']: l for l in S['leis']}
+        num = {i[3]: i[1] for g in S['grupos'] for i in g['itens'] if i[3]}
+        usados = set(N.values())
+        for l in S['leis']:
+            if l['id'] not in N:
+                s = slug(l['nome'])
+                if s in usados:
+                    s = slug(l['nome'] + ' ' + num.get(l['id'], l['id']))
+                if s in usados:
+                    s += '-' + slug(l['id'])
+                usados.add(s)
+                N[l['id']] = s
+        fs.write_text(json.dumps(N, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
+        for l in S['leis']:
+            f = RAIZ / f"lei-{l['id']}.json"
+            if not f.exists():
+                continue
+            c, h = lei(l, num.get(l['id'], ''), N[l['id']], json.loads(f.read_text(encoding='utf-8'))['itens'], dia)
+            feitas[c] = (None, h)
+        tot = sum(l['n'] for l in S['leis'])
+        gr = ''
+        for g in S['grupos']:
+            it = [i for i in g['itens'] if i[3] in L]
+            if it:
+                gr += f'<h2 id="{slug(g["nome"])}">{E(g["nome"])}</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{E(i[1])}, {quantos(L[i[3]])}</span></a></li>' for i in it) + '</ul>'
+        corpo = f'<h1>Vade-mécum online grátis</h1><p class="lead">{len(L)} leis, códigos, constituições e súmulas com o texto atualizado, em {mil(tot)} artigos e enunciados. Para qualquer concurso, da OAB à magistratura, sem cadastro.</p><p><a class="go" href="/#vade">Pesquisar, grifar e anotar</a></p><details><summary>Assuntos</summary><ul>' + ''.join(f'<li><a href="#{slug(g["nome"])}">{E(g["nome"])}</a></li>' for g in S['grupos']) + '</ul></details>' + gr
+        feitas['vade-mecum/'] = (None, pagina('vade-mecum/', f'Vade-mécum online grátis {dia[:4]}: leis, códigos e súmulas', f'Vade mecum online, grátis e atualizado: Constituição, códigos, {len(L)} leis e súmulas do STF, STJ, TST, TSE e STM. Pesquise, grife e anote, sem cadastro.', corpo, [('Vade-mécum', 'vade-mecum/')], 'vade-mecum/'))
+        su = [i for g in S['grupos'] if g['nome'] == 'Súmulas' for i in g['itens'] if i[3] in L]
+        J = json.loads((RAIZ / 'juris.json').read_text(encoding='utf-8')) if (RAIZ / 'juris.json').exists() else dict(itens=[], atualizado=dia)
+        cj = '<h1>Jurisprudência do STF e do STJ para concursos</h1><p class="lead">Súmulas completas, inclusive as canceladas, e julgados recentes explicados: o caso, os motivos da decisão e o artigo de lei.</p><h2>Súmulas</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{quantos(L[i[3]])}</span></a></li>' for i in su) + '</ul><h2>Julgados recentes</h2>' + ''.join(f'<div class="ed"><h3>{E(j["tit"])}</h3><p>{E(j["trib"])}, {E(j["proc"])}, Informativo {j["inf"]}, de {data(j["div"])}. {E(j["ramo"])}.</p><p><a href="/#j-{E(j["id"])}">Ver o julgado</a></p></div>' for j in J['itens'])
+        feitas['jurisprudencia'] = (J['atualizado'], pagina('jurisprudencia', 'Jurisprudência STF e STJ para concursos: súmulas e julgados', 'Jurisprudência para concursos: súmulas do STF, STJ, TST, TSE e STM, súmulas vinculantes e julgados recentes do STF e do STJ explicados.', cj, [('Jurisprudência', 'jurisprudencia')], 'jurisprudencia'))
+        for p in ('vade-mecum',):      # tira a página de lei que saiu do site
+            (RAIZ / p).mkdir(exist_ok=True)
+            for x in (RAIZ / p).glob('*.html'):
+                if x.stem != 'index' and f'{p}/{x.stem}' not in feitas:
+                    x.unlink()
+                    D.pop(f'{p}/{x.stem}', None)
+        (RAIZ / 'vade-mecum' / 'estilo.css').write_text(estilo(), encoding='utf-8')
+    corte = lambda h: re.sub(r'Conferido em [\d/]+|Atualizado em [\d/]+', '', h)
+    for c, (d, h) in feitas.items():
+        f = RAIZ / (c + 'index.html' if c.endswith('/') else c + '.html')
+        f.parent.mkdir(exist_ok=True)
+        if not f.exists() or corte(f.read_text(encoding='utf-8')) != corte(h):
+            D[c] = dia      # a data do mapa só muda quando o texto muda
+        f.write_text(h, encoding='utf-8')
+    fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
+    M = [('', dia)] + sorted(D.items(), key=lambda x: (x[0].count('/') and not x[0].endswith('/'), x[0]))
+    (RAIZ / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{d}</lastmod></url>' for c, d in M) + '\n</urlset>\n', encoding='utf-8')
+    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'], capture_output=True)
+    return len(feitas)
+
+
+if __name__ == '__main__':
+    print(gera('concursos' in sys.argv[1:]))

@@ -423,6 +423,11 @@ def main():
         rel.append(f'RETIRADA  {x}')
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
+    try:
+        import paginas;print('páginas:',paginas.gera())
+        if os.path.exists('robo/paginas_erro.txt'):os.remove('robo/paginas_erro.txt')
+    except Exception:
+        import traceback;open('robo/paginas_erro.txt','w').write(traceback.format_exc())
     subprocess.run(['git','add','-A','--','lei-*.json','robo'])  # inclui as leis retiradas
     o=[r for r in rel if not r.startswith('OK')]
     open('robo/leis_curta.txt' if curta else 'robo/leis_ultimo.txt','w').write(f'{dia}: {ok} aprovadas, {sum(r.startswith("REPROVADA") for r in rel)} reprovadas, {falhas} não abriram\n\n'+'\n'.join(o)+'\n\n== APROVADAS ==\n'+'\n'.join(r for r in rel if r.startswith('OK'))+'\n')
@@ -430,4 +435,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 28/12/2026: RS no site, CE segunda conferencia
+# rodada de 28/12/2026: RS, CE e MT, e uma pagina por lei
