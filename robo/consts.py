@@ -982,7 +982,7 @@ def preCE(L,f):
         O.append(l);i+=1
     def ch(l):
         def g(m):f.ch.append(m[0]);return ''
-        l=re.sub(r'(?<=[;:.)”])(?<!art\.)(?<!rts\.)\s+(?:[4-9]|\d\d|1[0-7]\d)$',g,l);l=re.sub(r'(?<=[a-zà-ú]{5})\d{1,3}(?=[.,;:])',g,l)
+        l=re.sub(r'(?<=[;:.)”])(?<!art\.)(?<!rts\.)\s+(?:[4-9]|\d\d|1[0-7]\d)$',g,l);l=re.sub(r'(?<=[a-zà-ú]{4})\d{1,3}(?=[.,;:])',g,l)
         return re.sub(r'(?:(?<=[A-Za-zà-ú)”"][.;,:])|(?<=[a-zà-ú)”"]))(?<!art\.)(?<!arts\.)(?<!nº\.)\d{1,3}(?=\s*$|\s+[A-ZÀ-Ú(–])',g,l)
     O=[ch(l) if not l.startswith('@@') and not re.match(r'^\d+\s+\|',l) else l for l in O];f.nn=n-1;return O
 def CE(L):
@@ -1039,7 +1039,7 @@ def CE(L):
         mor=c if c and re.match(r'(?i)^\W*\((?:revogad|suprimid|declarado incons)',rot(l)[3]) else None if c else mor
         R.append(l)
     f.longos=[l[:70] for l in R if len(l)>1700][:12]
-    R=[re.sub(r'\bde(?=\d\d de )','de ',l.replace('dezembrlo','dezembro').replace('Procurador--Geral','Procurador-Geral').replace('órgãos, do, do ','órgãos, do ').replace('nº do processo (0622098-92.2017.8.06.0000).','nº do processo 0622098-92.2017.8.06.0000)')) for l in R]
+    R=[re.sub(r'\bde(?=\d\d de )','de ',l.replace('dezembrlo','dezembro').replace('Procurador--Geral','Procurador-Geral').replace('órgãos, do, do ','órgãos, do ').replace('processo (0622098-92.2017.8.06.0000)).','processo 0622098-92.2017.8.06.0000)').replace('processo (0622098-92.2017.8.06.0000))','processo 0622098-92.2017.8.06.0000)').replace('processo (0622098-92.2017.8.06.0000).','processo 0622098-92.2017.8.06.0000)')) for l in R]
     P=limpa(R,f,JUIZG);n=0
     for i,x in enumerate(P):
         if isinstance(x,tuple):
@@ -1104,7 +1104,7 @@ EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Pr
 PRONTOS['RS']=RS;PRONTOS['CE']=CE
 ARQ['RS']='https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359';UF['RS']=[ARQ['RS']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'RS','MT','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
+CONF={'RS','MT','CE','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
