@@ -623,14 +623,14 @@ def SC(L):
     def rotulo(l):return rot(re.sub('[⟦⟧]','',l).strip())
     cheio=lambda l:'⟦' in l and not re.search(r'\w',re.sub(r'\((?:[^()]|\([^()]*\))*\)','',re.sub(r'⟦[^⟧]*⟧','',l)))
     for l in L[next(i for i,l in enumerate(L) if l.strip()=='PREÂMBULO'):]:
-        l=re.sub(r'(?i)Redação','Redação',T(l.replace('°','º')));l=re.sub(r'⟧\)',')⟧',l);l=re.sub(r'⟦([º.\s,;:()]*)⟧',r'\1',l);l=T(re.sub(r'⟧(\s*)⟦',r'\1',l))
+        l=re.sub(r'(?i)Redação','Redação',T(l.replace('°','º')));l=T(re.sub(r'⟧(\s*)⟦',r'\1',l));l=re.sub(r'⟧\)',')⟧',l);l=re.sub(r'⟦([º.\s,;:()]*)⟧',r'\1',l)
         l=re.sub(r'\s*[;.]?\s*\((?:NR|AC)\)\s*\.?',lambda m:(re.search('[;.]',m[0]) or [''])[0]+' ',l);l=T(re.sub(r'\s+⟧','⟧ ',l))
         l=re.sub(r'^⟦(?:[IVXLC]+|Parágrafo único)⟧\.?\s*(?=[IVXLC]+ [-–]|§ 1º)','',l);l=re.sub(r'^CAPÍTULO i$','CAPÍTULO I',l)
         a=re.sub('[⟦⟧]','',l)
         if re.match(r'^\W*(VER )?(ADI|ADIN)\b',a):
             c=re.sub(r'^\W*(VER )?','',a).strip();c=c[:-1] if c.endswith(')') and c.count(')')>c.count('(') else c
             while re.search(r'\([^()]*\)',c):c=re.sub(r'\s*\(([^()]*)\)',r', \1',c)
-            c=T(c.replace('(',', ').replace('pocedente','procedente').replace(' ,',',')).strip(' .');c=re.sub(r'\.\s*–',' –',c)
+            c=T(re.sub(r'\bEC/0*(\d+)',r'EC \1',c).replace('(',', ').replace('pocedente','procedente').replace(' ,',',')).strip(' .');c=re.sub(r'\.\s*–',' –',c)
             ruim=re.search(r'(?i)improcedente|prejudicad|não conhec|neg(?:ado|o|ou) (?:seguimento|provimento)|extint|ilegitimidade|perda de objeto',c);SC.adi.append(('FORA ' if ruim else 'NOTA ')+c[:110])
             if ruim or not O:continue
             n='('+('' if re.search('(?i)inconstitu',c) else 'Inconstitucional: ')+c+')'
@@ -650,8 +650,12 @@ def SC(L):
             if ps:E+=[i for i in G if K[i][0]==1 and K[i][1].strip('§') in ps and (not inc or K[i][1].strip('§') not in re.findall(r'(?:do|no) § (\d+)',z))]
             if not E and pu:E=[i for i in G if K[i][1]=='§u']
             if not E:E=[next(i for i in G if K[i][0]==top)]
+            for i in range(len(O)-1,max(-1,len(O)-20),-1):      # outros dispositivos do mesmo artigo citados na decisão
+                k=rotulo(O[i])
+                if k and k[0]==0 and i not in G:break
+                if k and i not in E and cheio(O[i]) and '(' not in re.sub(r'⟦[^⟧]*⟧','',O[i]) and (k[0]==2 and k[1] in inc or k[0]==1 and k[1].strip('§') in ps and not inc):E.append(i)
             for i in E:O[i]+=' '+n
-            SC.risc.append(c[:50]+' => '+', '.join(K[i][1] for i in E));alvo=E;continue
+            SC.risc.append(c[:50]+' => '+', '.join(rotulo(O[i])[1] for i in E));alvo=E;continue
         if re.match(r'^\W*EC\s*/?\d',a):
             m=re.search(r'(?i)revoga (o|a|os|as) ',a)
             if m and not re.search('(?i)express',a):
@@ -662,14 +666,16 @@ def SC(L):
         l=re.sub(r'\(Entra em vigor a contar de 1º de janeiro de (\d{4})\)',r'(Em vigor a partir de 01/01/\1)',l);l=re.sub(r'(?<=\))\.(?=$| )','',l)
         m=re.match(r'^((?:Art\. ?\d+º?(?:-[A-Z])?\.?|§ ?\d+º?|Parágrafo único\.?|[IVXLC]+(?:-[A-Z])? ?[-–]|[a-z]\))\s*)⟦([^⟧]*)⟧([.;,\s]*)((?:\(.*)?)$',l)
         if m:l='⟦'+m[1]+m[2]+'⟧ '+m[4]
-        if l.startswith('(') and O:O[-1]+=' '+l;continue
+        if l.count('⟦')>l.count('⟧'):      # o risco pegou a nota junto: fecha antes dela
+            m=re.match(r'^(⟦.*?)\s*((?:\((?:Redação|Inclu|Revog|Renum|Supr)[^()]*\)\s*)+)$',l);l=m[1]+'⟧ '+m[2] if m else l+'⟧'
+        if (l.startswith('(') or re.match(r'^[a-zà-ú]',l) and not rot(l)) and O:O[-1]+=' '+l;continue
         if l:O.append(l)
     SC.parte=[l[:200]+' ... '+l[-90:] for l in O if '⟦' in l and not cheio(l)]
     return corta(vence(limpa(O,SC,JUIZG),SC),r'(?i)^(Florian[óo]polis,|Sala das|Pal[aá]cio)|05/10/1989',f=SC)
 PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','RO','RN','CE','AL')})
 PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
+CONF={'MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
