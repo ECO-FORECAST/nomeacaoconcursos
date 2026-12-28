@@ -91,7 +91,7 @@ def obs(l):
     if re.search(r'(?i)inconstitu|restaurad|suspens|liminar|\bADIN?\b|repristin',l):return '('+l.strip('() .')+')'
     return notas2(l)
 def acerta(w):
-    w=re.sub(r'^(\S+ -) ?[;.,](?= ?\()',r'\1',w);w=re.sub(r'(?<=[a-zà-ú\d])\.\.(?= \(|$)','.',w);w=re.sub(r'(?<=[.;])\s+[A-ZÀ-Ú][\wÀ-ú ]{3,28}(?:\s?\([A-Z]{2}\))?,\s*\d\d/(?:09|10|12)/(?:1989|1991)\s*[-–—.].*?(?=\((?:Reda|Renum|Inclu|Revog)|$)',' ',w).strip();w=re.sub(r'\(VIDE ADI \((Revogad)',r'(\1',w);return re.sub(r';\.(?= \()',';',w)
+    w=re.sub(r'(?<=;)\s*\d{4}\)$','',re.sub(r'^(Art\. \d+\.)(?:\s*nº \d+\))+',r'\1',w));w=re.sub(r'^(\S+ -) ?[;.,](?= ?\()',r'\1',w);w=re.sub(r'(?<=[a-zà-ú\d])\.\.(?= \(|$)','.',w);w=re.sub(r'(?<=[.;])\s+[A-ZÀ-Ú][\wÀ-ú ]{3,28}(?:\s?\([A-Z]{2}\))?,\s*\d\d/(?:09|10|12)/(?:1989|1991)\s*[-–—.].*?(?=\((?:Reda|Renum|Inclu|Revog)|$)',' ',w).strip();w=re.sub(r'\(VIDE ADI \((Revogad)',r'(\1',w);return re.sub(r';\.(?= \()',';',w)
 def junta(P):
     """P: linhas já limpas, uma por dispositivo, com as observações em ('obs', texto). Aponta repetições em vez de escolher sozinha"""
     out=[];rep=[];esc=[None]*5;V={}
@@ -332,7 +332,7 @@ def BA(L):
         while j<len(P) and isinstance(P[j],tuple):j+=1
         fora.append(f'EMENDA {e} {c}: '+str(P[i:j])[:300])
         if '+' in c:P[j:j]=[t,o]
-        else:P[i:j]=[t,o]
+        else:P[i:j]=[t,o] if e else [t]
     BA.fora=fora
     return corta(P,r'(?i)^Salvador\b.*1989|^Salvador, |05/10/1989\W*$|^Sala das|^(Coriolano|Mesa da Assembl)|^Voltar',f=BA)
 CTX={'PR':[r'^.{0,20}[uú]nico.{0,3} ?\.\.\.',r'^Art\.? ?46\b']}
@@ -362,7 +362,7 @@ def aplica(P,EM,f):
         if isinstance(t,list):P[j:j]=[t[0],('obs',o[1].replace('(Incl','(Artigo incl')),*t[1:]]
         elif mais:P[j:j]=[t,o] if e else [t]
         elif rev:P[i:j]=[txt.strip()+' '+o[1]]
-        else:P[i:j]=[t,o]
+        else:P[i:j]=[t,o] if e else [t]
     return P
 NVR=re.compile(r'^\s*(?:,|;|(?:d[aoe]s?|deste|desta|c/c|combinado|do art)\b)')
 LETRA=r'^(\W*Art\. ?\d+)\s*[º°]?(?:\s*[-–]|[-–]\s*)([A-Z])\b(?:\.|(?<=[B-DF-NP-Z])(?=\s*[A-Z(–-])|(?=\s+[AO]s?\s|\s*\())'
@@ -385,6 +385,27 @@ def tira_antiga(O,f):
             i+=2 if i+1<len(O) and not rot(O[i+1]) else 1;continue
         R.append(re.sub(r'\s*•\s*(?=\(|$|•)',' ',re.sub(r'^•\s*','',l)).strip());i+=1
     return [x for x in R if x]
+def tira_anterior(O,f):
+    """'Redação anterior: X' logo depois de X é só a frase antiga; depois dos filhos de X é o artigo antigo inteiro, com os filhos dele"""
+    R=[];cur=[None]*5;d=None
+    for l in O:
+        m=re.match(r'(?is)^\W*(?:Reda[çc][ãa]o anterior|Dispositivo revogado)\W*(.*)$',l)
+        k=rot(m[1] if m else l) if not CB.match(l) else None
+        if m:
+            if not k:continue
+            c=cur[:k[0]]+[k[1]]
+            if cur[:k[0]+1]==c and any(cur[k[0]+1:]):d=k[0];f.dump.append('ANTIGO INTEIRO '+'.'.join(x for x in c if x)+' depois de '+'.'.join(x for x in cur if x)+': '+m[1][:60])
+            else:d=None
+            continue
+        if CB.match(l) or re.match('(?i)ATO DAS DISPOSI',l):d=None
+        if d is not None and k:
+            if k[0]<=d or re.search(r'REVOGADO|nconstituc|EC n|Emenda Constitucional',l):
+                if k[0]>d:f.dump.append('   fica '+l[:80])
+                d=None if k[0]<=d else d
+            else:f.dump.append('   sai '+l[:90]);continue
+        if k:cur[k[0]]=k[1];cur[k[0]+1:]=[None]*(4-k[0])
+        R.append(l)
+    return R
 def paragrafos(L,f):
     """linhas de um PDF -> parágrafos: tira cabeçalho e rodapé repetidos e só abre parágrafo novo em rótulo, título ou observação"""
     PG=[];
@@ -450,6 +471,7 @@ def PDF(uf,fim=r'(?i)^(Pal[aá]cio|Sala das|Sala de|Plen[aá]rio|Mesa da|Este te
         if uf=='AL':M=[l for l in M if not re.search(r'\.{6,}\s*\d*\s*$',l)]
         O=paragrafos(M,f)
         if uf in('AL','MG'):O=tira_antiga(O,f)
+        if uf=='RO':f.dump=[];O=tira_anterior(O,f)
         O=[x for x in O if not re.match(r'(?i)^\W*(Redação anterior|Dispositivo revogado|\d{1,3} V ?er ADI)\b',x)]
         if uf=='CE':
             O=[re.sub(r'(?<=[.;,a-zà-ú)])\s*\.{0,2}\s?\d{1,3}(?=\s*\((?:Reda|Inser|Inclu|Revog|Supr|Decl|Renum|Subst))','',re.sub(r'^((?:Art\. ?\d+(?:-[A-Z])?\.?|§ ?\d+º?\.?|[IVXLC]+ ?[-–]|[a-z]\))\s*[. ]*)\d{1,3}\.?\s*(?=\()',r'\1 ',re.sub(r'\s*\b\d{1,3} V ?er ADI[^()]*?Anexo II\.?','',x))) for x in O]
@@ -498,6 +520,7 @@ def ES(L):
         if re.match(r'(?i)^\W*(Nota:|ADI ?(n|\d))',c):fecha();b=[c];continue
         if b is not None and re.match(r'(?i)^(Relator|Requerente|Requerid|Interess|Decis|Liminar|Medida Caut|Resultado|Julgamento|Publica)',c):b.append(c);continue
         fecha()
+        l=re.sub(r'^\s*([A-Za-z]{1,3})⟦(?=[a-z]*\.? ?\d)',r'⟦\1',l)
         l=re.sub(NE,lambda m:'('+re.sub(r'^Dispositivo (\w)',lambda q:q[1].upper(),m[1]).replace('Excluído','Suprimido').replace('excluído','suprimido')+')',l)
         if '⟦' in l and re.search('(?i)revigorad',l):l=re.sub('[⟦⟧]','',l)
         l=re.sub(DIN,lambda m:' ('+re.sub(r'^Dispositivo d','D',m[1].strip(' .'))+')',l);O.append(l)
@@ -507,29 +530,31 @@ def SE(L):
     i=next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l));L=['PREÂMBULO']+[re.sub(r'^(⟦?)/(?=[IVXLC§])',r'\1',l) for l in L[i+1:] if l.strip()!='Texto compilado']
     return corta(vence(limpa(L,SE,JUIZG),SE),r'(?i)^(Aracaju,|Sala das|Pal[aá]cio)|05/10/1989',f=SE)
 ES.primeira=ES.velha_depois=False
-EMD['RO']=[('16.§4+','§ 4º-A. Compete ao Estado explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de transporte rodoviário intermunicipal de passageiros, na forma da lei, observada a exigência de prévia licitação para a concessão e a permissão.',180,'18/12/2026')]
+EMD['RN']=[('t33+','Art. 34. O Governador do Estado poderá propor, em 2023, por meio de projeto de lei complementar, alteração do método de correção dos limites a que se refere o § 1º do art. 33 deste Ato das Disposições Constitucionais Transitórias.',19,'19/12/2019')]
+EMD['RO']=[('99.§u','Parágrafo único. (Inconstitucional) (ADI 5281 e 5324 - Decisão 11/05/2021)',0,''),('16.§4+','§ 4º-A. Compete ao Estado explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de transporte rodoviário intermunicipal de passageiros, na forma da lei, observada a exigência de prévia licitação para a concessão e a permissão.',180,'18/12/2026')]
 def PI(L):
     return corta(limpa([re.sub(r'\s*(?:Altera[çc][ãa]o|Inclus[ãa]o) feita pel[oa] .*$','',l) for l in L],PI,JUIZG),r'(?i)^(Teresina|Sala das)|05/10/1989',f=PI)
 PRONTOS['PI']=PI;PRONTOS['AC']=AC
 def prePA(L):
     L=[re.sub(r'\(INCONSTITUCIONAL\)\s*\d+','(Inconstitucional)',l).replace('(INCONSTITUCIONAL)','(Inconstitucional)') for l in L]
     """notas com marcador (▪ ou *) viram parenteses"""
+    L=[y for l in L for y in re.split(r'(?<=\S)\s*(?=[▪\uf0a7\uf0b7])',l)]
     O=[];n=None
     for l in L:
-        c=l.strip()
+        c=re.sub(r'^\.(?=▪)','',l.strip())
         if n is not None:
             if c and not c.startswith('@@') and (not rot(c) or n=='') and not CB.match(c) and not re.match(r'^[▪•*]',c) and not re.search(r'\d/\d{2,4}\W*$|\d{4}\W*$|\)\W*$',n):n+=' '+c;continue
             if c.startswith('@@') and not re.search(r'\d/\d{2,4}\W*$|\d{4}\W*$|\)\W*$',n):continue
             O.append('('+n.strip(' .;')+')');n=None
         if re.fullmatch(r'[▪•\uf0a7\uf0b7]',c):n='';continue
         m=re.match(r'^[▪•*\uf0a7\uf0b7]\s*(?=\S)(.*)$',c)
-        if m and re.search(r'(?i)emenda|reda[çc]|inclu|acresc|revog|inser|ADI|suspens|inconst|renumer|suprim',m[1]):n=m[1];continue
+        if m and (c[0]!='*' or re.search(r'(?i)emenda|reda[çc]|inclu|acresc|revog|inser|ADI|suspens|inconst|renumer|suprim',m[1])):n=re.sub(r'^V\.\s*(?=lei|art|decreto|ADI)','Vide ',m[1]);continue
         O.append(l)
     if n:O.append('('+n.strip(' .;')+')')
-    return O
+    return [re.sub(r'(?<=[.;])\s+\.$','',x) for x in O]
 PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC'}      # estados já conferidos: só esses vão para o site
+CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
@@ -572,6 +597,7 @@ def consts(g,S,rel,dia,publica=True):
             if hasattr(f,'fora'):R+=['  '+x[:240] for x in f.fora if not x.startswith(('VIVA VENCE','PARTE','SEM ROTULO','NOTA DO','VER ','RETICENCIAS')) or 'EMENDA' in x][:25]
             R+=ctx(uf,L)
             if uf=='RR':R+=['  RR10 '+repr(l[:60]) for l in L if re.match(r'\W*Art\W*10\W',l)][:14]
+            if getattr(f,'dump',0):open(f'robo/rel_{uf.lower()}_antigas.txt','w').write('\n'.join(f.dump))
             if getattr(f,'velhas',0):R.append(f'  textos antigos tirados: {f.velhas}')
             if getattr(f,'corte',None):R.append('  corte: '+f.corte)
             for w in('cab','longos','baixos'):
@@ -665,17 +691,6 @@ def diarios(g,S,rel,dia):
             I=[m.start() for m in re.finditer(r'(?i)EMENDA\s+CONSTITUCIONAL\s+N[º°.o]*\s*\d+[^\n]{0,20}DE\s+\d',T)];R.append(f'== {uf} {u[-34:]} {len(T)} letras, {len(I)} achados');f=-1
             for i in I[:6]:
                 if i>f:R.append(re.sub(r'\s+',' ',T[i:i+4200]));f=i+4200
-    try:
-        import requests as rq
-        L=open('robo/bruto/c_RO0.txt').read();T=re.sub(r'\s+',' ',re.sub(r'\n(?=\s*(?:Art\. ?\d|§ ?\d|Par[aá]grafo [uú]nico|[IVXLC]+ ?[-–]|[a-z]\) |Reda[çc][ãa]o anterior|Dispositivo revogado))',' ¶ ',L)).split(' ¶ ')
-        Q=[]
-        for i,x in enumerate(T):
-            if re.match(r'(?i)\W*Reda[çc][ãa]o anterior\W*(Art|§|Par)|\W*Dispositivo revogado\W*(Art|§|Par)',x):
-                j=i+1
-                while j<len(T) and not re.match(r'\W*Art\. ?\d',T[j]) and j<i+16:j+=1
-                Q.append(' | '.join(y[:46]+('..'+''.join(re.findall(r'EC n?º? ?\d+|Emenda Constitucional nº \d+|REVOGADO|nconstituc',y)[:3])) for y in T[max(0,i-1):j+1]))
-        open('robo/rel_ro_antigas.txt','w').write('\n'.join(Q))
-    except Exception as x:R.append('RO antigas '+str(x)[:80])
     import glob
     AV=[]
     for fn in sorted(glob.glob('robo/bruto/c_*.txt')+glob.glob('robo/fonte/*.txt')):
