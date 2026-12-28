@@ -29,15 +29,15 @@ def colunas(pdf):
         for y,l in L:
             t=' '.join(w[4] for w in l)
             if CAB.search(t) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
-            if not ok and re.search(r'^\W*(PROVAS? OBJETIVAS?|CONHECIMENTOS ESPEC[ÍI]FICOS)\W*$',t) and re.search(r'--',t):ok=True;y0=y+3
+            if not ok and re.search(r'^\W*(PROVAS? OBJETIVAS?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$',t) and re.search(r'--',t):ok=True;y0=y+3
         if not ok:continue
         P=[w for w in P if (w[1]+w[3])/2>y0]
         for c in(0,1):
             C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
             if C:yield linhas(C)
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
-def itens_ce(pdf,N):
-    n=0;I=[];cmd=[];cur=None;rec=0
+def itens_ce(pdf,N,n=0):
+    I=[];cmd=[];cur=None;rec=0
     for col in colunas(pdf):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in col:
@@ -51,28 +51,63 @@ def itens_ce(pdf,N):
             if not cmd or x>7:cmd.append(t)
             else:cmd[-1]=junta(cmd[-1],t)
     return I
+def itens_me(pdf,N,n=0):
+    """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
+    I=[];cur=None;cmd=[];alt=None;rec=0
+    for col in colunas(pdf):
+        xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
+        for y,l in col:
+            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(\d+)\W*$',t,re.I)
+            if m and int(m[1])==n+1 and n<N:
+                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;continue
+            f=l[0][4].strip('()')
+            if cur is not None and len(cur['o'])<5 and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
+                cur['o'].append(' '.join(w[4] for w in l[1:]));alt=1
+                if len(l)>1:rec=l[1][0]-L
+                continue
+            if cur is None:
+                if not cmd or x>7:cmd.append(t)
+                else:cmd[-1]=junta(cmd[-1],t)
+            elif alt is None:
+                q=cur['q'];cur['q']=t if not q else q+'\n'+t if x>7 and re.search(r'[.:;?!”"]$',q) else junta(q,t)
+            elif x>7 and (not rec or abs(x-rec)<6):cur['o'][-1]=junta(cur['o'][-1],t)
+            else:cur=None;cmd=[t]
+    return I
 def gabarito(pdf):
     t=subprocess.run(['pdftotext','-layout','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout;g={}
-    for a,b in re.findall(r'^\s*Item\s+([\d ]+)\n\s*Gabarito\s+([A-EX ]+)$',t,re.M):
+    for a,b in re.findall(r'^\s*(?:Item|Quest[ãa]o)\s+([\d ]+)\n\s*Gabarito\s+([A-EX ]+)$',t,re.M):
         a,b=a.split(),b.split();assert len(a)==len(b),(a,b);g.update(zip(map(int,a),b))
     return g,bool(re.search('DEFINITIVO',t))
 def le(p):
-    for k in('pdf','gab'):open(f'/tmp/{k}.pdf','wb').write(baixa(p[k]))
-    t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
-    av=next((m for m in re.finditer(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t) if re.search(r'material|caderno|didátic|citada|desta prova|total ou parcial',m[0],re.I)),None);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
-    if av and re.search(r'proibid|vedad',av[0],re.I):diz('  A BANCA PROÍBE A REPRODUÇÃO: não publicada');return None
-    I=itens_ce('/tmp/pdf.pdf',p['n']);g,df=gabarito('/tmp/gab.pdf');e=[]
-    if len(I)!=p['n']:e.append(f"{len(I)} itens de {p['n']}")
-    if len(g)!=p['n']:e.append(f'gabarito com {len(g)}')
-    if not df:e.append('gabarito não é o definitivo')
+    I=[];g={};e=[];n0=0;ME=p['tipo']=='ME'
+    for P in p.get('partes') or [p]:
+        for k in('pdf','gab'):open(f'/tmp/{k}.pdf','wb').write(baixa(P[k]))
+        t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
+        av=next((m for m in re.finditer(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t) if re.search(r'material|caderno|didátic|citada|desta prova|total ou parcial',m[0],re.I)),None);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
+        if av and re.search(r'proibid|vedad',av[0],re.I):diz('  A BANCA PROÍBE A REPRODUÇÃO: não publicada');return None
+        f=itens_me if ME else itens_ce;G,df=gabarito('/tmp/gab.pdf');N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
+        if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
+        for q in K:q['n']+=d
+        if G and min(G)<=n0:G={k+n0:v for k,v in G.items()}
+        if len(K)!=P['n']:
+            C=list(colunas('/tmp/pdf.pdf'));e.append(f"{len(K)} itens de {P['n']}; último: {K[-1]['q'][-50:] if K else ''}; colunas {len(C)}; início: "+' / '.join(' '.join(w[4] for w in l)[:60]+f'[{l[0][0]:.0f}]' for _,l in (C[0] if C else [])[:7]))
+            if not C:e.append('títulos: '+' / '.join(x.strip()[:60] for x in subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout.split('\n') if '--' in x or x.strip().isupper())[:400])
+        if len(G)!=P['n']:e.append(f'gabarito com {len(G)} de {P["n"]}')
+        if not df:e.append('gabarito não é o definitivo')
+        I+=K;g.update(G);n0=N
     for q in I:
-        if len(q['q'])<30 or not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
-        if not re.search(r'julgue|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
+        if len(q['q'])<(15 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
+        if not ME and not re.search(r'julgue|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
+        if ME and (len(q['o'])!=5 or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
-        x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c={'C':0,'E':1}[x])
+        x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c='ABCDE'.index(x) if ME and x else {'C':0,'E':1}.get(x))
+        if 'c' in q and q['c'] is None and not q.get('anu'):e.append(f"item {q['n']}: sem gabarito")
         c=C.get(str(q['n']));c and q.update(c)
-    diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e or 'nenhum')
+    diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e[:9] or 'nenhum',len(e))
+    if not e and not C:
+        os.makedirs('robo/espera',exist_ok=True);json.dump(I,open(f"robo/espera/{p['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'));diz('   espera os comentários');return None
+    x=f"robo/espera/{p['arq']}.json";os.path.exists(x) and os.remove(x)
     return None if e else I
 if __name__=='__main__':
     os.makedirs('questoes',exist_ok=True);ix=[]
@@ -83,6 +118,6 @@ if __name__=='__main__':
             I=le(p)
             if I:json.dump({'itens':I},open(s,'w'),ensure_ascii=False,separators=(',',':'))
         except Exception as e:diz('ERRO',p['arq'],repr(e)[:300])
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab')}|{'total':p['n']})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes')}|{'total':p['n']})
     json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0)
     open('robo/rel_provas.txt','w').write('\n'.join(R))

@@ -34,5 +34,215 @@
   "gab": "https://cdn.cebraspe.org.br/concursos/pf_21/arquivos/GAB_DEFINITIVO_MATRIZ_577_PF_001_00.PDF",
   "car": "Delegado de Polícia",
   "uf": "Nacional"
+ },
+ {
+  "arq": "pf-2018-delegado",
+  "nome": "Cebraspe, 2018, Polícia Federal, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Federal",
+  "ano": 2018,
+  "cargo": "Delegado de Polícia Federal",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 120,
+  "tipo": "CE",
+  "pag": "https://www.cebraspe.org.br/concursos/PF_18",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPF001__PAG_8.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/GAB_DEFINITIVO_408_DGPPF001__PAG_8.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Nacional"
+ },
+ {
+  "arq": "pc-al-2022-delegado",
+  "nome": "Cebraspe, 2022, Polícia Civil de Alagoas, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil de Alagoas",
+  "ano": 2022,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 120,
+  "tipo": "CE",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_AL_22_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_001_01.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_001_01.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Alagoas",
+  "partes": [
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_CG1_01.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_CG1_01.PDF",
+    "n": 50
+   },
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_001_01.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/GAB_DEFINITIVO_705_DELEGADO_PC_AL_001_01.PDF",
+    "n": 70
+   }
+  ]
+ },
+ {
+  "arq": "pc-ce-2025-delegado",
+  "nome": "Cebraspe, 2025, Polícia Civil do Ceará, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil do Ceará",
+  "ano": 2025,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 120,
+  "tipo": "CE",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_CE_25_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_CE_25_DELEGADO/arquivos/084_PC_CE_001_01.pdf",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_CE_25_DELEGADO/arquivos/Gab_Definitivo_084_PC_CE_001_01.pdf",
+  "car": "Delegado de Polícia",
+  "uf": "Ceará"
+ },
+ {
+  "arq": "pc-ma-2017-delegado",
+  "nome": "Cebraspe, 2017, Polícia Civil do Maranhão, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil do Maranhão",
+  "ano": 2017,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 100,
+  "tipo": "ME",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_MA_17_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_MA_17_DELEGADO/arquivos/372_PCMADELEGADO_001_01.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_MA_17_DELEGADO/arquivos/GAB_DEFINITIVO_372_PCMADELEGADO_001_01.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Maranhão"
+ },
+ {
+  "arq": "pjc-mt-2017-delegado",
+  "nome": "Cebraspe, 2017, Polícia Civil de Mato Grosso, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil de Mato Grosso",
+  "ano": 2017,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 100,
+  "tipo": "ME",
+  "pag": "https://www.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_001_01.pdf",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_001_01.pdf",
+  "car": "Delegado de Polícia",
+  "uf": "Mato Grosso",
+  "partes": [
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_CG1_01.pdf",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_CG1_01.pdf",
+    "n": 40
+   },
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/320_PJCMT_001_01.pdf",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PJC_MT_17_DELEGADO/arquivos/Gab_Definitivo_320_PJCMT_001_01.pdf",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "arq": "pc-pb-2021-delegado",
+  "nome": "Cebraspe, 2021, Polícia Civil da Paraíba, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil da Paraíba",
+  "ano": 2021,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 80,
+  "tipo": "ME",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_PB_21",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_001_01.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_001_01.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Paraíba",
+  "partes": [
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_CG1_01.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_CG1_01.PDF",
+    "n": 30
+   },
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/627_PCPB_001_01.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_PB_21/arquivos/GAB_DEFINITIVO_627_PCPB_001_01.PDF",
+    "n": 50
+   }
+  ]
+ },
+ {
+  "arq": "pc-pe-2016-delegado",
+  "nome": "Cebraspe, 2016, Polícia Civil de Pernambuco, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil de Pernambuco",
+  "ano": 2016,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 100,
+  "tipo": "ME",
+  "pag": "https://www.cebraspe.org.br/concursos/SDS_PE_16_CIVIL",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/257_SDS_PE_001_01.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/Gab_Definitivo_257_SDS_PE_001_01.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Pernambuco"
+ },
+ {
+  "arq": "pc-rj-2021-delegado",
+  "nome": "Cebraspe, 2021, Polícia Civil do Rio de Janeiro, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil do Rio de Janeiro",
+  "ano": 2021,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 100,
+  "tipo": "ME",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_RJ_21_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RJ_21_DELEGADO/arquivos/662_PCRJ_001_01.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_RJ_21_DELEGADO/arquivos/GAB_DEFINITIVO_662_PCRJ_001_01.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Rio de Janeiro"
+ },
+ {
+  "arq": "pc-se-2018-delegado",
+  "nome": "Cebraspe, 2018, Polícia Civil de Sergipe, Delegado",
+  "banca": "Cebraspe",
+  "org": "Polícia Civil de Sergipe",
+  "ano": 2018,
+  "cargo": "Delegado de Polícia Civil",
+  "nivel": "Superior",
+  "form": "Direito",
+  "at": "Policial",
+  "n": 120,
+  "tipo": "CE",
+  "pag": "https://www.cebraspe.org.br/concursos/PC_SE_18_DELEGADO",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_ESPECFICOS_MATRIZ.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_001_00.PDF",
+  "car": "Delegado de Polícia",
+  "uf": "Sergipe",
+  "partes": [
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_GERAIS_MATRIZ.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_CG1.PDF",
+    "n": 50
+   },
+   {
+    "pdf": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/CONHECIMENTOS_ESPECFICOS_MATRIZ.PDF",
+    "gab": "https://cdn.cebraspe.org.br/concursos/PC_SE_18_DELEGADO/arquivos/GAB_DEFINITIVO_MATRIZ_414_PCSE_001_00.PDF",
+    "n": 70
+   }
+  ]
  }
 ]
