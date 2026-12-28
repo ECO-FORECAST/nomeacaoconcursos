@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 27/12/2026: constituicoes pela Biblioteca do Senado, lote 2
+# rodada de 27/12/2026: segunda fonte para achar as emendas mais novas
