@@ -1,45 +1,49 @@
 emendas citadas: [46, 47, 48, 49, 50, 51, 52, 53]
-=== REPROVADA Constituição de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 195293 -> 0; repetidos 283
-  REP 7.II: II - as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob  ... quelas sob domínio da União, dos Municípios ou de terceiros; || II - recusar fé aos documentos públicos; ... II - recusar fé aos documentos públicos;
-  REP 7.§u.IV: IV - estabelecer preferências entre si. ... IV - estabelecer preferências entre si. || IV - as terras devolutas não compreendidas entre as da União. ... V - as terras devolutas não compreendidas entre as da União.
-  REP 12.III: III - pelo exercício de administração própria, no que concerne ao seu peculiar interesse; ... istração própria, no que concerne ao seu peculiar interesse; || III - promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle de ... ntrole de uso, do parcelamento e da ocupação do solo urbano;
-  REP 12.IV: IV - pela instituição e pela arrecadação dos tributos de sua competência; ... tituição e pela arrecadação dos tributos de sua competência; || IV - desenvolver ações de proteção ao patrimônio histórico-cultural e ao meio ambiente, observadas a ... slações e as atividades fiscalizadoras da União e do Estado;
-  REP 12.II: II - pela eleição direta do Prefeito, do Vice-Prefeito e dos Vereadores; ... eição direta do Prefeito, do Vice-Prefeito e dos Vereadores; || II - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-e ... opulação e de proteção às pessoas portadoras de deficiência;
-  REP 12.V: V - pela organização dos serviços públicos locais. ... V - pela organização dos serviços públicos locais. || V - fomentar a produção agropecuária e organizar o abastecimento alimentar; ... produção agropecuária e organizar o abastecimento alimentar;
-  REP 12.I: I - zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrim ...  instituições democráticas e conservar o patrimônio público; || I - realização do planejamento municipal com a participação de entidades representativas da comunida ... tes, respeitados os prazos e as condições prescritas em lei;
-  REP 29.§u: Parágrafo único. A remuneração do Vice-Prefeito compreenderá representação correspondente à que perc ... dio equivalente a dois terços daquele que for a este devido. || Parágrafo único. O Prefeito Municipal poderá delegar as atribuições mencionadas nos incisos VI e XI  ...  os limites estabelecidos nos respectivos atos de delegação.
-  REP 29.§u.III: III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição e na Lei Org ...  e nos casos previstos nesta Constituição e na Lei Orgânica; || III - expropriação por interesse social, necessidade ou utilidade pública. ... ação por interesse social, necessidade ou utilidade pública.
+=== REPROVADA Constituição de Alagoas: 6 partes, até 5, faltam [], ['918 linhas de fora: Seção II X – aplicar suas rendas, observados os deveres de p / VII - criar, organizar e suprimir distritos, guardada a legi / III - pelo exercício de administração própria, no que concer / I - zelar pela guarda da Constituição, das leis e das instit', 'rubrica longa no art. 3: V - promover e estimular, com a colaboração da sociedade, am'] ['5 II', '5 III', '1 rubricas (3: V - promover e estimular, com a colaboração da sociedade, am)']; letras 194692 -> 3176; repetidos 330
+  REP 5.II: II - as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob  ... quelas sob domínio da União, dos Municípios ou de terceiros; || II - recusar fé aos documentos públicos; ... II - recusar fé aos documentos públicos;
+  REP 5.§u.IV: IV - estabelecer preferências entre si. ... IV - estabelecer preferências entre si. || IV - as terras devolutas não compreendidas entre as da União. Art. 9º É vedado ao Estado de Alagoas  ... ião. Art. 9º É vedado ao Estado de Alagoas e aos Municípios:
+  REP 5.§u.III: III - criar distinções entre brasileiros, em razão de credo, cor, raça, sexo, condição social ou ori ...  razão de credo, cor, raça, sexo, condição social ou origem; || III - pelo exercício de administração própria, no que concerne ao seu peculiar interesse; ... istração própria, no que concerne ao seu peculiar interesse;
+  REP 5.§u.I: I - pelo poder de auto-organizar-se mediante a decretação de sua Lei Orgânica; Das Disposições Gerai ... nte a decretação de sua Lei Orgânica; Das Disposições Gerais || I - zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrim ...  instituições democráticas e conservar o patrimônio público;
+  REP 5.§u.IV: IV - as terras devolutas não compreendidas entre as da União. Art. 9º É vedado ao Estado de Alagoas  ... ião. Art. 9º É vedado ao Estado de Alagoas e aos Municípios: || IV - pela instituição e pela arrecadação dos tributos de sua competência; ... tituição e pela arrecadação dos tributos de sua competência;
+  REP 5.§u.III: III - pelo exercício de administração própria, no que concerne ao seu peculiar interesse; ... istração própria, no que concerne ao seu peculiar interesse; || III - promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle de ... ntrole de uso, do parcelamento e da ocupação do solo urbano;
+  REP 5.§u.IV: IV - pela instituição e pela arrecadação dos tributos de sua competência; ... tituição e pela arrecadação dos tributos de sua competência; || IV - desenvolver ações de proteção ao patrimônio histórico-cultural e ao meio ambiente, observadas a ... slações e as atividades fiscalizadoras da União e do Estado;
+  REP 5.§u.II: II - pela eleição direta do Prefeito, do Vice-Prefeito e dos Vereadores; ... eição direta do Prefeito, do Vice-Prefeito e dos Vereadores; || II - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-e ... opulação e de proteção às pessoas portadoras de deficiência;
+  REP 5.§u.V: V - pela organização dos serviços públicos locais. ... V - pela organização dos serviços públicos locais. || V - fomentar a produção agropecuária e organizar o abastecimento alimentar; ... produção agropecuária e organizar o abastecimento alimentar;
+  SEM ROTULO 4: Seção I Art. 7º Exercerá o Estado, exclusiva, concorrente ou supletivamente, as competências que lhe são reservadas pela Constituição da República, se
+  SEM ROTULO 5: Subseção I Art. 10. O Município, ente político-administrativo autônomo, regerse-á pela Lei Orgânica que adotar, respeitados os princípios estabelecido
+  notas 1; exemplos: 
+=== REPROVADA ADCT de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 33130 -> 0; repetidos 2
+  REP 6.§1: § 1º Havendo solicitação dos Municípios interessados, o Estado encarregar-se-á dos trabalhos demarca ... ado o disposto nesta Constituição e na Constituição Federal. || § 1º Publicada a Lei de que trata este artigo, será aberta, pelo prazo de trinta dias, oportunidade  ... les admitidos antes do advento da Constituição da República.
+  REP 19.§2: § 2º Tratando-se de área a que o interesse público reclame redestinação, promoverá o Estado a remoçã ... domínio pleno sobre esta, observadas as formalidades legais. || § 2º Cumprida a obrigação de que trata o parágrafo precedente, instituirá o Estado, a cada ano, pelo ...  as carreiras de Procurador de Estado e de Defensor Público.
   notas 0; exemplos: 
-=== REPROVADA ADCT de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 19233 -> 0; repetidos 0
-  notas 0; exemplos: 
-  PAR UNICO VIROU § 1º Parágrafo único. (Redação dada pela Emenda Constitucional nº
-  REDACAO ANTIGA SAIU ('t4', '§u', None, None, None) EC 0 < 38: Parágrafo único. São poderes do Estado o Legislativo, o Exec
-  DUAS REDACOES ('t7', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('t7', '§u', 'IV', None, None) EC 0 0
-  DUAS REDACOES ('t12', None, 'III', None, None) EC 0 0
-  DUAS REDACOES ('t12', None, 'IV', None, None) EC 0 0
-  DUAS REDACOES ('t12', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('t12', None, 'V', None, None) EC 0 0
-  DUAS REDACOES ('t12', None, 'I', None, None) EC 0 0
-  DUAS REDACOES ('t29', '§u', None, None, None) EC 0 0
-  DUAS REDACOES ('t29', '§u', 'III', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', 'II', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', 'II', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', 'I', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§3', 'III', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§u', None, None, None) EC 0 0
-  DUAS REDACOES ('t30', '§u', 'IV', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§u', 'III', None, None) EC 0 0
-  DUAS REDACOES ('t30', '§u', 'I', None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('4', '§u', None, None, None) EC 0 < 38: Parágrafo único. São poderes do Estado o Legislativo, o Exec
+  DUAS REDACOES ('5', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'V', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'VI', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'I', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'VII', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'VIII', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'VI', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'II', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('5', '§u', 'IV', None, None) EC 0 0
   cab: #
-  longos: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS (Arts. 1º a 44)...... ## § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao N ## REDAÇÃO ORIGINAL: “§ 4º O Município de Estrela de Alagoas terá os segu
-  baixos: nº 01/1990). ## referida Emenda). REDAÇÃO DADA PELA EMENDA CONSTITUCIONAL Nº 29/2003: "Parágrafo ## fundações públicas. ## prejuízo, na ordem que lhe couber, quanto à antiguidade, bem como, ao candidato  ## procedimentos que serão adotados quando houver impedimentos legais e técnicos, c
+  longos: § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao N ## REDAÇÃO ORIGINAL: “§ 4º O Município de Estrela de Alagoas terá os segu
+  baixos: fundações públicas. ## prejuízo, na ordem que lhe couber, quanto à antiguidade, bem como, ao candidato  ## procedimentos que serão adotados quando houver impedimentos legais e técnicos, c ## responsabilidade de todos, é exercida para a preservação da ordem pública e da i
   CRU: para abertura de créditos suplementares e contratação de operações de / crédito, inclusive por antecipação de receita, nos termos da lei. / § 9º Caberá à lei complementar estadual: / I – dispor sobre o exercício financeiro, a vigência, os prazos, a / tramitação legislativa, a elaboração e a organização do plano plurianual, / da lei de diretrizes orçamentárias e da lei orçamentária anual; / REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCINAL Nº / 42/2019: “III – dispor sobre critérios para a execução equitativa, além de / II – estabelecer normas de gestão financeira e patrimonial da / administração direta e indireta, bem como condições para a instituição e / funcionamento de fundos; e / III – dispor sobre critérios para a execução equitativa, além de / procedimentos que serão adotados quando houver impedimentos legais / e técnicos, cumprimento de restos a pagar e limitação das programações / de caráter obrigatório, para a realização no disposto no § 14 do art. 177. / (Redação dada pela Emenda Constitucional nº 53/2026). / 112 / @@113 / procedimentos que serão adotados quando houver impedimentos legais e técnicos, / cumprimento de restos a pagar e limitação das programações de caráter obrigatório,
   INICIO: EMENDA CONSTITUCIONAL N° 38, de 2010...................................................... / EMENDA CONSTITUCIONAL N° 37, de 2010...................................................... / EMENDA CONSTITUCIONAL N° 39, de 2014...................................................... / EMENDA CONSTITUCIONAL N° 53, de 2024...................................................... / @@15 / Art. 1º O Estado de Alagoas, constituído de Municípios / autônomos, é unidade político-administrativa da República Federativa / do Brasil. / Art. 2º É finalidade do Estado de Alagoas, guardadas as diretrizes / estabelecidas na Constituição Federal, promover o bem-estar social, / calcado nos princípios de liberdade democrática, igualdade jurídica, / solidariedade e justiça, cumprindo-lhe, especificamente: / TÍTULO I
   fim: ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)') / IV – a partir de 01/07/2023: 100% (cem por cento) do subsídio mensal, em espécie, do limite fixado no inciso XVI do art. 49 da Constituição  / ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)') / Maceió, 05/10/1989 EMENDAS À CONSTITUIÇÃO DO ESTADO DE ALAGOAS Art. 1º O artigo 69 da Constituição do Estado de Alagoas passará a ter a segu / SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA / ESTADUAL, em Maceió, 14/11/1990. EMENDA CONSTITUCIONAL nº 1/90 ALTERA A REDAÇÃO DO ARTIGO 69 DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS. / A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE

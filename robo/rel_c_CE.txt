@@ -1,41 +1,34 @@
 emendas citadas: [119, 120, 121, 122, 123, 124, 125, 126]
-=== REPROVADA Constituição do Ceará: 352 partes, até 336, faltam [45, 70, 193, 194], ['faltam artigos [45, 70, 193, 194]', '1 linhas de fora: nº 3, de 15/08/1991).', 'artigo dentro do art. 30: Art. .9 (Declarado inconstitucional, em controle c', 'rubrica longa no art. 46: § 1º O número de Deputados corresponde ao triplo dos represe', 'artigo dentro do art. 109: Art.. .54 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 110: Art.. .55 (Revogado pela Emenda Constitucional nº '] ['5 V', '16 XII', '49 XXII', '90 II', '130 II', '130 VIII', '131 II', '135 III', '215 VI', '259 IV', '2 rubricas (46: § 1º O número de Deputados corresponde ao triplo dos represe | 189: . Do Corpo de Bombeiros. (Inserido pela Emenda constituciona)']; letras 380671 -> 381239; repetidos 0
-  FALTA 45: Disposições Gerais / Art. 45. O Poder Legislativo é exercido pela Assembleia Legislativa,  / constituída por representantes do povo, eleitos, pelo sistema 
-  FALTA 45: (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). / Art. 45. No caso de descumprimento de limite individualizado,  / aplicam-se, até o final do exercício de retorno das despesas aos 
-  FALTA 70: exercido com o auxílio do Tribunal de Contas do Estado.24 / Art. 70. A comissão permanente da Assembleia Legislativa, incum- / bida de emitir parecer sobre os projetos de lei relativos ao plano 
-  FALTA 193: 2014, no DJE).116 / Art. 193. As microempresas são isentas de tributos estaduais nos  / limites definidos pela União, como elemento indicativo dessa 
-  FALTA 194: no dia 30 de outubro de 2014 no DJE). 118 / Art. 194. Os projetos de lei sobre matéria financeira exigem, para sua aprovação / pela Assembleia Legislativa, maioria absoluta de votos, devendo indicar as 
-  FALTA 194: fontes de recursos, sempre que houver aumento de despesa.  / Art. 194. (Revogado).  / (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
-  SEM ROTULO 11: 1992).. (Suprimido pela Emenda Constitucional nº 92, de 16/08/2017)
+=== REPROVADA Constituição do Ceará: 356 partes, até 336, faltam [], ['artigo dentro do art. 30: Art. .9 (Declarado inconstitucional, em controle c', 'artigo dentro do art. 109: Art.. .54 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 110: Art.. .55 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 111: Art.. .56 (Revogado pela Emenda Constitucional nº ', 'artigo dentro do art. 112: Art.. .57 I – propor ao Tribunal de Justiça, para ', 'artigo dentro do art. 113: Art.. .58 (Revogado pela Emenda Constitucional nº '] ['5 V', '16 XII', '49 XXII', '90 II', '130 II', '130 VIII', '131 II', '135 III', '215 VI', '259 IV', '1 rubricas (189: . Do Corpo de Bombeiros. (Inserido pela Emenda constituciona)']; letras 382487 -> 383398; repetidos 0
   SEM ROTULO 12: Art. (Revogado pela Emenda Constitucional nº 65, de 16/09/2009)
   SEM ROTULO 30: Art. .9 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, pu
-  SEM ROTULO 38: 07/04/1994).
-  SEM ROTULO 42: 16/12/1992).
-  SEM ROTULO 47: 19 V er Emenda Constitucional nº 88, de 21/12/2016 (Novo Regime Fiscal). 20 Havia o questionamento na ADI nº 6715. No entanto, houve a perda do objeto
-  SEM ROTULO 49: dezembro de 2003).
-  SEM ROTULO 60: de dezembro de 2008).
-  notas 391; exemplos: cioeconômicas e socioculturais para fins de planejamento e gestão das ações do governo. (Redação dada pela Emenda Constitucional nº 62, de 22/04/2009) ## er Judiciário, do Ministério Público, da Defensoria Pública e dos Tribunais de Contas. (Redação dada pela Emenda Constitucional nº 80, de 10/04/2014).
+  SEM ROTULO 67: Art. (Revogado pela Emenda Constitucional nº 75, de 20/12/2012)
+  SEM ROTULO 79: Art. (Revogado pela Emenda Constitucional nº 92, de 16/08/2017)
+  SEM ROTULO 81: Art. (Revogado pela Emenda Constitucional nº 92, de 16/08/2017)
+  SEM ROTULO 97: Art. (Revogado pela Emenda Constitucional nº 63, de 02/07/2009)
+  SEM ROTULO 98: 102, XI;
+  SEM ROTULO 101: Art. (Revogado pela Emenda Constitucional nº 63, de 02/07/2009)
+  notas 391; exemplos: cioeconômicas e socioculturais para fins de planejamento e gestão das ações do governo. (Redação dada pela Emenda Constitucional nº 62, de 22/04/2009) ## seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos deputados. (Redação dada pela Emenda Constitucional nº 118, de 23/11/2022)
   FORMA 6x (Redação dada pela Emenda Constitucional nº 26)
   FORMA 5x (Suprimido pela Emenda Constitucional nº 92, de 16/08/2017)
   FORMA 5x (Inserido pela Emenda constitucional nº 101, de 13/08/2020)
+  FORMA 4x (Inserida pela Emenda Constitucional nº 31, de 12/08/1997)
   FORMA 2x (Inserido pela Emenda Constitucional nº 79 de 05/12/2013)
-  FORMA 2x (Redação dada pela Emenda Constitucional nº 118, de 23 de novembro de 2022)
   JUIZ Art. .9 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, publicada no dia 24/08/2009, no DJE)
   JUIZ § 3º 10 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 307-1, no dia 13/02/2008, publicada no dia 24/08/2009, no DJE)
   JUIZ § 6º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal)
-=== OK ADCT do Ceará: 52 partes, até 50, faltam [], [] []; letras 44414 -> 44368; repetidos 0
-  SEM ROTULO 2: A) ao Norte com o Município de Morada Nova: Começa na interseção da reta que liga a foz do riacho Junqueiro no Rio Juaguaribe, à foz do riacho Mão Que
-  SEM ROTULO 2: B) Ao Leste com o município de Alto Santo: Começa na interseção da reta tirada entre o ponto de Latitude 5º 23’ 45” e Longitude 38º 26’ 26” e o ponto 
-  SEM ROTULO 2: B) Ao Leste com o município de Alto Santo: Começa na interseção da reta tirada entre o ponto de latitude 5º 23’ 45” e longitude 38º 26’ 26” e o ponto 
-  SEM ROTULO 2: C) Ainda a Leste com o município de Iracema: Permanece a mesma divisa definida na Lei 3.814/57, alínea “e”.. (Redação dada pela Emenda Constitucional 
-  SEM ROTULO 2: C) Ainda a Leste com o município de Iracema: Permanece a mesma divisa definida na alínea “C” da Lei 3.550 de 09/03/1957. (Redação dada pela Emenda Con
-  SEM ROTULO 2: D) Ao Sul com o município de Jaguaribe: Permanece a mesma divisa definida na Lei 3.550/57, alínea “d”.. (Redação dada pela Emenda Constitucional nº 25
-  SEM ROTULO 2: E) A Oeste com o município de Jaguaretama: Começa no cruzamento da estrada que liga as cidades de Jaguaribe e Jaguaretama no riacho Manoel Lopes, daí 
+=== OK ADCT do Ceará: 52 partes, até 50, faltam [], [] []; letras 43972 -> 43924; repetidos 0
   SEM ROTULO 12: Art. .150 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, 
-  notas 12; exemplos: de Iracema: Permanece a mesma divisa definida na alínea “C” da Lei 3.550 de 09/03/1957. (Redação dada pela Emenda Constitucional nº 30, de 13/05/1997) ## riacho Junqueiro no Rio Jaguaribe para a foz do riacho Mão Quebrada no riacho Desterro. (Redação dada pela Emenda Constitucional nº 25, de 15/12/1995)
+  SEM ROTULO 16: Art. .152 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 3315, no dia 06/03/2008, p
+  SEM ROTULO 25: Art. .155 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
+  SEM ROTULO 26: Art.. 159 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
+  SEM ROTULO 27: Art. .160 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 145-1, no dia 20/06/2018, 
+  SEM ROTULO 28: Art. .161 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 145-1, no dia 20/06/2018, 
+  SEM ROTULO 29: Art.. 162 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
+  SEM ROTULO 30: Art.. 163 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 289-9, no dia 09/02/2007, 
+  notas 5; exemplos: 
   FORMA 5x (Inserido pela Emenda constitucional nº 102, de 03/12/2020)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 25, de 15/12/1995)
-  FORMA 1x (Redação dada pela Emenda Constitucional nº 09, de 16 de dezembro de 1992)
   JUIZ § 5º 149 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, publicada no dia 06/11/2014, no DJE)
   JUIZ Art. .150 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 251-1, no dia 27/08/2014, publicada no dia 06/11/2014, no DJE)
   JUIZ Art. .152 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal) (Decisão proferida na ADI nº 3315, no dia 06/03/2008, publicada no dia 14/05/2008, no DJE e no DOU)
@@ -50,7 +43,7 @@ emendas citadas: [119, 120, 121, 122, 123, 124, 125, 126]
   REDACAO ANTIGA SAIU ('5', None, 'I', None, None) EC 0 < 65: I – eleição para provimento de cargos representativos;
   REDACAO ANTIGA SAIU ('6', None, None, None, None) EC 0 < 65: Art. 6º A iniciativa popular será exercida pela apresentação
   REDACAO ANTIGA SAIU ('7', '§4', None, None, None) EC 0 < 65: § 4º Pode o cidadão, diante da lesão ao patrimônio público, 
-  REDACAO ANTIGA SAIU ('11', None, None, None, None) EC 0 < 9: Art. 11. Qualquer cidadão, partido político, associação ou s
+  REDACAO ANTIGA SAIU ('11', None, None, None, None) EC 0 < 92: Art. 11. Qualquer cidadão, partido político, associação ou s
   REDACAO ANTIGA SAIU ('14', None, 'III', None, None) EC 0 < 65: III – defesa da igualdade e combate a qualquer forma de disc
   REDACAO ANTIGA SAIU ('14', None, 'IV', None, None) EC 0 < 65: IV – respeito à legalidade, à moralidade e à probidade admin
   REDACAO ANTIGA SAIU ('14', None, 'IX', None, None) EC 0 < 65: IX – desenvolvimento dos serviços sociais e programas para g
@@ -66,7 +59,7 @@ emendas citadas: [119, 120, 121, 122, 123, 124, 125, 126]
   REDACAO ANTIGA SAIU ('24', None, None, None, None) EC 0 < 65: Art. 24. Incumbe ao Estado e aos seus Municípios costeiros m
   corte: ['§ 3º O remanejamento dependerá da aquiescência formal dos Poderes ou órgãos envolvidos e será formalizado por meio de decreto do Poder Executivo. (Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024).', 'Fortaleza, 5 de outubro de 1989. – Antônio Câmara, Presidente – Antônio dos Santos, 1º Vice-Presidente, – Mac
   cab: # | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº # de # de março de # ## Atualizada até a Emenda Constitucional nº # de # de março de # - CONSTITUIÇÃO DO ESTADO DO CEARÁ | #
-  baixos: nº 3, de 15 de agosto de 1991). ## de 2022). ## nº 47, de 13 de dezembro de 2001). ## de 16 de setembro de 2009). ## nº 29, de 30 de abril de 1997).
+  longos: Art. 2º Em razão da construção do Açude Público do Castanhão, deverá s
   CRU: atividades que possam ser regularmente exercidas por servidores. / § 4º (Declarado inconstitucional, em controle concentrado, pelo / Supremo Tribunal Federal). / 93 V er ADI n° 749-1 no Anexo II. / (Decisão proferida na ADI nº 749-1, no dia 20 de março de 2003, publicada / no dia 28 de março de 2003, no DJE).93 / (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). / Art. 162-A Os Poderes Legislativo, Executivo e Judiciário, os Tribunais de Contas / do Estado e dos Municípios, o Ministério Público, as Autarquias e as Fundações / Públicas do Estado do Ceará publicarão, dentro do ano civil, no Diário Oficial / do Estado, relação dos servidores públicos e militares, ativos e inativos, e / pensionistas, devendo a identificação ser por nome, sem abreviações, cargo / efetivo ou função, cargo em comissão ou função gratificada, posto ou graduação, / matrícula, órgão de lotação e de exercício. (Inserido pela Emenda Constitucional / nº 46, de 22 de novembro de 2001). / Art. 162- A. Os Poderes Legislativo, Executivo e Judiciário, o Tribunal / de Contas do Estado do Ceará, o Ministério Público, as Autarquias / e as Fundações Públicas do Estado do Ceará publicarão, dentro / do ano civil, no Diário Oficial do Estado, relação dos servidores / públicos e militares, ativos e inativos, e pensionistas, devendo
   INICIO: cidadãos verificarem o que vigorava anteriormente. / DEFINIÇÃO EXEMPLO / ARTIGO É a unidade básica de articu- / lação da norma, indicado pela / abreviatura "Art.". / Art. 1.º / Art. 2.º / Art. 3.º / . . . / Art. 10 / Art. 11 / Art. 12 / PARÁGRAFO É utilizado para explicar
   fim: ('obs', '(Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024)') / § 3º O remanejamento dependerá da aquiescência formal dos Poderes ou órgãos envolvidos e será formalizado por meio de decreto do Poder Execu / ('obs', '(Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024)')

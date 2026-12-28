@@ -1,29 +1,13 @@
 emendas citadas: [94, 95, 96, 97, 98, 99, 100, 101]
-=== REPROVADA Constituição do Maranhão: 292 partes, até 276, faltam [160], ['faltam artigos [160]', 'rubrica longa no art. 136-A: I - plano plurianual; II - as diretrizes orçamentárias; III '] ['22 §4', '1 rubricas (136-A: I - plano plurianual; II - as diretrizes orçamentárias; III )']; letras 229813 -> 226461; repetidos 0
-  FALTA 160: Do Orçamento, Fiscalização e Controle / Art. 160. O orçamento anual do Município atenderá às  / disposições contidas nas Constituições Federal e Estadual, às 
-  SEM ROTULO 20: 100, de 01/11/2024)
-  SEM ROTULO 32: 62, de 29/12/2010)
-  SEM ROTULO 36: 39, de 18/03/2003)
-  SEM ROTULO 42: 30/08/2013)
-  SEM ROTULO 43: 23, de 23/12/1998)
-  SEM ROTULO 51: 53, de 26/12/2007)
-  SEM ROTULO 52: 09/01/2001)
-  SEM ROTULO 54: 23/12/1998)
-  notas 432; exemplos: ios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 100, de 01/11/2024) ## II - reservada a lei complementar; (Incluído pela Emenda Constitucional nº 38, de 30/01/2003)
-  FORMA 6x (Redação dada pela Emenda Constitucional nº 58, de 4 de de- zembro de 2009)
-  FORMA 3x (Redação dada pela Emenda Constitucional nº 58, de 4 de dezem- bro de 2009)
-  FORMA 3x (Redação dada pela Emenda Constitucional nº 100, de 1º de novembro de 2024)
-  FORMA 3x (Redação dada pela Emenda Constitucional nº 28, de 28 de março de 2000)
-  FORMA 3x (Redação dada pela Emenda Constitucional nº 38, de 30 de janeiro de 2003)
+=== OK Constituição do Maranhão: 294 partes, até 276, faltam [], [] ['22 §4']; letras 229336 -> 230431; repetidos 0
+  notas 439; exemplos: ios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 100, de 01/11/2024) ##  aprovado pela Assembleia Legislativa e pendente de sanção ou veto do Governador do Estado. (Incluído pela Emenda Constitucional nº 38, de 30/01/2003)
+  FORMA 1x (Redação dada pela Emenda Constitucional nº nº 39, de 18/03/2003)
+  FORMA 1x (Incluído pela Emenda Constituição nº 38, de 30/01/2003)
   JUIZ II - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 4698, DJe de 11/09/2018)
   JUIZ VI - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 3555, DJe de 08/05/2009)
-  JUIZ VIII - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 4698, DJe de 11/09/2018)
-=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31925 -> 31805; repetidos 0
-  SEM ROTULO 51: 10/08/2018)
-  SEM ROTULO 55: 99, de 29/10/2024)
-  SEM ROTULO 67: 99, de 29/10/2024)
+  JUIZ seus membros e eleição da Mesa Diretora para o mandato de dois anos, permitida a reeleição. (Declarado constitucional nas Ações Diretas de Inconstitucionalidade nº s 6685 e 6699, DJe de 05/11/2021) (Redação dada pela Emenda Constitucional nº 60, de 23/12/2010)
+=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31817 -> 31769; repetidos 0
   notas 100; exemplos: ernância existentes no Maranhão, sendo-lhes garantidos seus princípios e suas metodologias. (Incluído pela Emenda Constitucional nº 61, de 29/12/2010) ## II - (Revogado pela Emenda Constitucional nº 4, de 24/06/1991)
-  FORMA 1x (Redação dada pela Emenda Constitucional nº 99, de 29 de ou- tubro de 2024)
   JUIZ Art. 5º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 3546, DJe de 25/11/2020)
   JUIZ Art. 45. (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade nº 3418, DJe de 04/12/2018)
   EMENDA 102 92.II: ['II - o Procurador-Geral do Estado e o Procurador-Geral da Justiça;']
@@ -36,5 +20,4 @@ emendas citadas: [94, 95, 96, 97, 98, 99, 100, 101]
   EMENDA 103 136-B.§1+: 
   corte: ['Art. 71. Os recursos do Fundo Estadual da Juventude são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual. (Redação dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)', 'São Luís (MA), 5 de outubro de 1989. IVAR SALDANHA – Presidente, CARLOS GUTERRES - l° Vice-President
   cab: # ## CONSTITUIÇÃO DO ESTADO DO MARANHÃO
-  baixos: dezembro de 2009) ## zembro de 2009) ## bro de 2009) ## de 4 de dezembro de 2009) ## de dezembro de 2009)
-  fim: de 29/10/2024) / Art. 71. Os recursos do Fundo Estadual da Juventude são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda / ('obs', '(Redação dada pela Emenda Constitucional nº 99, de 29/10/2024)')
+  fim: ('obs', '(Redação dada pela Emenda Constitucional nº 99, de 29/10/2024)') / Art. 71. Os recursos do Fundo Estadual da Juventude são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda / ('obs', '(Redação dada pela Emenda Constitucional nº 99, de 29/10/2024)')

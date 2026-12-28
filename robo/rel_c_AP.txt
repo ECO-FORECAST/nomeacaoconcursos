@@ -1,21 +1,17 @@
 emendas citadas: [63, 64, 65, 66, 67, 68, 69, 70]
-=== REPROVADA Constituição do Amapá: 60 partes, até 60, faltam [44, 57, 58, 59], ['faltam artigos [44, 57, 58, 59]', '473 linhas de fora: Seção III - DOS SERVIDORES PÚBLICOS MILITARES Art. 67. São s / § 4º O oficial da Polícia Militar e do Corpo de Bombeiros Mi / § 7º Serão transferidos para reserva remunerada o Comandante / § 8º A lei disporá sobre os limites de idade, a estabilidade', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2']; letras 131145 -> 52398; repetidos 0
+=== REPROVADA Constituição do Amapá: 366 partes, até 357, faltam [44, 156, 309], ['faltam artigos [44, 156, 309]', 'artigo dentro do art. 5-D: Art. 5º E Fica assegurada a presença da sociedade '] ['4 XV', '42 §3', '42 §2', '95 IV', '266 III', '266 III']; letras 311905 -> 315963; repetidos 0
   FALTA 44: discência universitária e nível médio. / Art. 44. Será garantido, mediante lei, a ser promulgada em até cento e oitenta d / operações pesqueiras, da fauna acompanhante da pesca no Estado.
-  FALTA 57: Art. 56. O exercício de mandato eletivo por parte do servidor público obedecerá  / Art. 57. O Estado manterá, na forma da lei, regime previdenciário, e assistencia / social dos servidores de sua administração pública direta, autarquias e fundaçõe
-  FALTA 57: superior. (Antigo parágrafo único acrescentado pela Emenda Constitucional nº 10  / Art. 57. Os vencimentos, a remuneração, as vantagens e os adicionais, bem como o / Constituição serão imediatamente reduzidos aos limites dela decorrentes, não se 
-  FALTA 58: social dos servidores de sua administração pública direta, autarquias e fundaçõe / Art. 58. O regime previdenciário e assistencial será custeado pela administração / próprios servidores, além de outras fontes, na forma da lei.
-  FALTA 58: indireta. (Artigo acrescentado pela Emenda Constitucional nº 35 DE 21/03/2006). / Art. 58. O Poder Executivo adotará todas as providências necessárias à implantaç / DE 21/03/2006).
-  FALTA 59: custeio total. / Art. 59. Nenhuma pensão, globalmente ou pelo somatório das cotas individuais com / estadual.
-  FALTA 59: DE 21/03/2006). / Art. 59. No prazo de 60 (sessenta) dias, contados da data de publicação desta em / regulamentação do § 10 do art. 304 desta Constituição. (Artigo acrescentado pela
-  SEM ROTULO 4: 35 DE 21/03/2006).
-  SEM ROTULO 25: 21/03/2006).
-  notas 81; exemplos: vedadas todas as formas de proselitismo e atos que possam incomodar os outros internos. (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006) ##  As contas da Mesa Diretora das Câmaras Municipais serão julgadas pelo Tribunal de Contas do Estado. (Redação dada pela Emenda Constitucional nº 35 DE
+  notas 396; exemplos: vedadas todas as formas de proselitismo e atos que possam incomodar os outros internos. (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006) ## ndo a inquérito ou processo em qualquer jurisdição, nos casos previstos em lei específica.: (Revogado pela Emenda Constitucional nº 54, de 12/04/2017)
+  FORMA 4x (Redação dada pela Emenda Constitucional nº 9)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 14, de 20/12/1999)
-  FORMA 1x (Redação dada pela Emenda Constitucional nº 35 DE 21/03/2006)
+  FORMA 1x (Suprimido pela Emenda Constitucional nº 35)
+  FORMA 1x (Incluído pela Emenda Constitucional nº 2)
+  FORMA 1x (Antigo parágrafo único renomeado pela Emenda Constitucional nº 35, de 21/03/2006)
+  JUIZ § 3º (Dispositivo declarado inconstitucional pela Ação Direta Inconstitucionalidade nº 887)
 === OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 23801 -> 23746; repetidos 0
   notas 22; exemplos: chidas pela Assembléia Legislativa, observados os requisitos do § 1º do mencionado artigo.: (Revogado pela Emenda Constitucional nº 35, de 21/03/2006) ## sembléia Legislativa designará uma Comissão Especial composta de cinco deputados estaduais; (Incluído pela Emenda Constitucional nº 10, de 19/12/1997)
   JUIZ Art. 29. (Dispositivo declarado inconstitucional pela Ação Direta de Inconstitucionalidade nº 1267-3)
-  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 0 < 65: Art. 5º Todos são iguais perante a lei, sem distinção de qua
+  REDACAO ANTIGA SAIU ('5', None, None, None, None) EC 35 < 65: Art. 5º Todos são iguais perante a lei, sem distinção de qua / ('obs', '(Redação dada pela Emenda Constitucional nº 35 DE 2
   REDACAO ANTIGA (DEPOIS) SAIU ('26', None, None, None, None) EC 0 > 0: Art. 26. Os subsídios do Prefeito, do Vice-Prefeito e dos Se / § 1º Os subsídios dos Vereadores serão fixados por lei de in / § 2º A remuneração dos servidores municipais
   REDACAO ANTIGA (DEPOIS) SAIU ('42', None, 'I', None, None) EC 14 > 0: I - os cargos, empregos e funções públicas são acessíveis ao
   REDACAO ANTIGA (DEPOIS) SAIU ('42', None, 'XIII', None, None) EC 14 > 0: XIII - os acréscimos pecuniários percebidos por servidor púb
@@ -27,21 +23,17 @@ emendas citadas: [63, 64, 65, 66, 67, 68, 69, 70]
   REDACAO ANTIGA (DEPOIS) SAIU ('42', '§1', None, None, None) EC 0 > 0: § 1º Os atos não normativos poderão ter reduzida sua publica
   REDACAO ANTIGA SAIU ('42', '§2', None, None, None) EC 0 < 17: § 2º A inobservância do disposto nos incisos II, III e IV de
   REDACAO ANTIGA SAIU ('47', '§1', None, None, None) EC 0 < 14: § 1º A fixação dos padrões de vencimentos e dos demais compo / I - a natureza, o grau de responsabilidade e a complexidade  / II - os requisitos para investidura; / III - a pecul
-  REDACAO ANTIGA SAIU ('60', '§u', None, None, None) EC 14 < 55: Parágrafo único. O regime de previdência complementar de que / ('obs', '(Redação do artigo dada pela Emenda Constitucional 
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§1', None, None, None) EC 0 > 0: § 1º Aplica-se, no que couber, aos servidores a que se refer
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', None, None, None) EC 0 > 0: § 2º No que não colidir com a legislação específica, aplica-
-  REDACAO ANTIGA SAIU ('60', '§u', None, None, None) EC 55 < 68: Parágrafo único. O pagamento da gratificação natalina será e / ('obs', '(Redação do artigo dada pela Emenda Constitucional  / ('obs', '(Artigo acrescentado pela Emenda Constituc
-  REDACAO ANTIGA SAIU ('60', '§1', None, None, None) EC 0 < 68: § 1º O valor da pensão por morte será rateado, na forma da l
-  REDACAO ANTIGA SAIU ('60', '§2', None, None, None) EC 0 < 66: § 2º O órgão ou entidade previdenciária do Estado não poderá
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', 'I', None, None) EC 0 > 0: I - Polícia Civil;
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', 'II', None, None) EC 0 > 0: II - Polícia Militar;
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', 'III', None, None) EC 0 > 0: III - Corpo de Bombeiros Militar;
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', 'IV', None, None) EC 0 > 0: IV - Polícia Técnico-Científica.
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§u', None, None, None) EC 68 > 35: Parágrafo único. A remuneração dos servidores policiais inte / ('obs', '(Parágrafo acrescentado pela Emenda Constitucional 
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§1', None, None, None) EC 68 > 61: § 1º É dever dos órgãos responsáveis pela segurança pública  / ('obs', '(Redação dada pela Emenda Constitucional nº 61, de 
-  REDACAO ANTIGA (DEPOIS) SAIU ('60', '§2', None, None, None) EC 66 > 0: § 2º É assegurada autonomia administrativa e financeira aos 
+  REDACAO ANTIGA (DEPOIS) SAIU ('75', None, None, None, None) EC 0 > 0: Art. 75. A segurança pública, dever do Estado, direito e res / I - Polícia Civil; / II - Polícia Militar; / III - Corpo de Bombeiros Militar; / IV - Polícia Técnico-Cient
+  REDACAO ANTIGA (DEPOIS) SAIU ('112', '§1', None, None, None) EC 35 > 0: "§ 1º No caso de contrato, o ato de sustação será adotado di
+  REDACAO ANTIGA (DEPOIS) SAIU ('119', None, 'XXII', None, None) EC 35 > 0: "XXII - prover e extinguir cargos públicos estaduais, na for
+  REDACAO ANTIGA (DEPOIS) SAIU ('120', '§u', None, None, None) EC 18 > 0: Parágrafo Único. As normas de processo e julgamento de crime
+  REDACAO ANTIGA (DEPOIS) SAIU ('176', '§8', None, None, None) EC 60 > 59: "§ 8º As emendas individuais ao projeto de lei orçamentária  / ('obs', '(Parágrafo acrescentado pela Emenda Constitucional 
+  REDACAO ANTIGA SAIU ('206', None, None, None, None) EC 42 < 57: Art. 206. A alienação ou a concessão, a qualquer título, de  / ('obs', '(Redação dada pela Emenda Constitucional nº 42, de 
+  REDACAO ANTIGA (DEPOIS) SAIU ('216', None, None, None, None) EC 57 > 0: Art. 216. É vedado ao Estado, sem prévia autorização do órgã / I - promover a alienação ou concessão de terras públicas e d / II - promover a legitimação, alienação ou 
+  REDACAO ANTIGA (DEPOIS) SAIU ('310', None, None, None, None) EC 0 > 0: Art. 310. Todos têm direito ao meio ambiente ecologicamente 
+  REDACAO ANTIGA (DEPOIS) SAIU ('t24', None, None, None, None) EC 35 > 0: Art. 24. Até que seja disciplinada por lei, de iniciativa do / Parágrafo único. No prazo de 180 (cento e oitenta) dias, con / ('obs', '(Parágrafo acrescentado pela Emen
+  REDACAO ANTIGA (DEPOIS) SAIU ('t56', None, 'IV', None, None) EC 13 > 10: IV - Os bens e benfeitorias que vierem a ser deixados pelos  / ('obs', '(Inciso acrescentado pela Emenda Constitucional nº 
   corte: SEM CORTE
-  longos: Parágrafo único. Cabe ao órgão estadual determinar a largura da faixa 
   CRU: @@33 / Parágrafo único. Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente no local  / Constitucional nº 35 DE 21/03/2006). / Seção V - DA JUSTIÇA MILITAR / Art. 138. A Justiça Militar do Estado do Amapá é competente para processar e julgar os militares estaduais, no / atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao Tribunal  / oficiais e da graduação de praças. (Redação dada pela Emenda Constitucional nº 35 DE 21/03/2006). / Art. 139. Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militare / disciplinares militares, cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e jul / Constitucional nº 35 DE 21/03/2006). / Seção VI - DOS JUIZADOS ESPECIAIS / Art. 140. Os juizados especiais serão providos por juízes togados, ou togados e leigos, competentes para conci / menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssim / transação e o julgamento de recurso por turmas de juízes de primeiro grau. / Seção VII - DA JUSTIÇA DE PAZ / Art. 141. A Justiça de Paz compõe-se de cidadãos remunerados, eleitos pelo voto direto, universal e secreto, c / forma da lei, celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de ha / jurisdicional, além de outras previstas na legislação. / § 1º A eleição do juiz de paz, observados o sistema majoritário e a coincidência com as eleições municipais, s / § 2º Haverá em cada município em juiz de paz para cada Cartório de Registro Civil e Casamento.
   INICIO: CAPÍTULO XIII - DOS DIREITOS HUMANOS 333 a 334 / CAPÍTULO XIv - Da política penitenciária 335 a 338 / TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS 339 a 357 / TÍTULO X - ato DAS DISPOSIÇÕES CONSTITUCIONAIS transitórias 1° a 63 / TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / Federal , nos limites de sua autonomia e no território sob sua jurisdição. (Redação do art / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta / § 2º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executiv / § 3º Salvo as exceções previstas nesta Constituição é vedado a qualquer dos Poderes delega / a de outro. / Art. 2º São princípios fundamentais do Estado, dentre outros constantes, expressa ou impli / I - o respeito à unidade da Federação, a esta Constituição, à Constituição Federal e à inv
   fim: ('obs', '(Artigo acrescentado pela Emenda Constitucional nº 68, de 11/04/2024)') / Art. 65. Até que seja criado o Quadro de Oficiais Especialistas (QOE) nas respectivas Corporações por meio de lei complementar, permanecem v / ('obs', '(Artigo acrescentado pela Emenda Constitucional nº 68, de 11/04/2024)')

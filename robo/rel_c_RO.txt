@@ -1,23 +1,23 @@
 emendas citadas: [67, 103, 146, 151, 152, 162, 166, 179]
-=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 291061 -> 292489; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 291325 -> 292753; repetidos 0
   SEM ROTULO 9: Redação original: XVI - organização, efetivos, garantias, direitos e deveres da Polícia Militar.
   SEM ROTULO 9: Redação original: XVII - organização, efetivos, garantias, direitos e deveres da Polícia Penal. (Incluído pela Emenda Constitucional nº 138, de 18/03/
-  notas 410; exemplos: vos, garantias, direitos e deveres da Polícia Militar e do Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 112, de 13/10/2016) ## calizar os atos administrativos e financeiros das Instituições mantidas pelo Poder Público. (Incluído pela Emenda Constitucional nº 24, de 04/03/2002)
+  notas 410; exemplos: itos e deveres da Polícia Penal. (Redação dada pela Emenda Constitucional nº 139, de 30/04/2020) (Inconstitucional - ADI 0803183-59.2020.8.22.0000 RO) ## calizar os atos administrativos e financeiros das Instituições mantidas pelo Poder Público. (Incluído pela Emenda Constitucional nº 24, de 04/03/2002)
   FORMA 19x (Revogado pela Emenda Constitucional nº 112, de 13/10/2016)
   FORMA 14x (Redação dada pela Emenda Constitucional nº 169)
   FORMA 7x (Revogado pela Emenda Constitucional nº 96)
   FORMA 5x (NR dada pela Emenda Constitucional nº 112, de 13/10/2016 – DO-e-ALE nº 174, de 13/10/2016)
   FORMA 3x (Renumerado pela Emenda Constitucional nº 21, de 03/07/2001)
+  JUIZ cedente com efeitos ex tunc nos termos do voto da Relatora, por maioria, vencido o Juiz Jorge Luiz dos Santos Leal” Acórdão publicado no Do-e-ALE/RO nº 76, de 29/04/2024, Trânsito em Julgado em 19/03/2024 (após o STF negar seguimento ao Recurso Extraordinário)
   JUIZ XVII - organização, efetivos, garantias, direitos e deveres da Polícia Penal. (Redação dada pela Emenda Constitucional nº 139, de 30/04/2020) (Inconstitucional - ADI 0803183-59.2020.8.22.0000 RO)
   JUIZ as e Fundações do Estado, serão escolhidos e nomeados pelo Governador, após aprovação pela maioria absoluta dos Membros da Assembleia Legislativa. (Incluído pela Emenda Constitucional nº 123, de 17/05/2017) (Inconstitucional – ADI 6775 – DJe 226 de 17/11/2021)
-  JUIZ § 6º Constituirá crime de responsabilidade do titular de poder ou responsável administrativo de órgão, autarquia ou fundação, a retenção dolosa da remuneração do servidor. (Inconstitucional - ADIN 132-9 - Acórdão: DJ 30.05.2003)
 === OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38450 -> 38402; repetidos 0
   notas 22; exemplos: ompondo o Quadro em Extinção da Administração Federal, ficam cedidos ao Estado de Rondônia. (Incluído pela Emenda Constitucional nº 32, de 30/06/2003) ## o), além do reajuste geral de salários que for concedido aos servidores do Poder Executivo. (Incluído pela Emenda Constitucional nº 41, de 18/01/2006)
   FORMA 1x (Suprimido pela Emenda Constitucional nº 2, de 29/10/1991)
   JUIZ elecerá a política salarial, assegurando a reposição das perdas salariais dos servidores públicos nos prazos estabelecidos no art. 24 das Disposições Constitucionais Transitórias da Constituição Federal. (Adin 97-7. - Inconstitucional – Acórdão: DJ 22/10/1993)
   JUIZ a proporá ao Judiciário a declaração de nulidade do ato e encaminhará o processo ao Ministério Público Estadual que formalizará, no prazo máximo de sessenta dias, a ação cabível. (Adin 132-9 Prejudicada a ação de Inconstitucionalidade – Acórdão: DJ 30/05/2003)
   JUIZ oderes Legislativo, Executivo ou Judiciário, respeitada a opção, serão absorvidos pelo órgão ou instituição em que estiverem exercendo suas funções, ressalvados os cargos em comissão ou funções de confiança. (Adin 97-7. Inconstitucional – Acórdão: DJ 22/10/93)
-  REDACAO ANTIGA (DEPOIS) SAIU ('6', '§2', None, None, None) EC 126 > 126: § 2º Será instituído, mediante lei complementar, zoneamento  / ('obs', '(Dispositivo com a vigência restaurada diante do ef
+  REDACAO ANTIGA SAIU ('6', '§2', None, None, None) EC 126 < 127: § 2º Será instituído, mediante lei complementar o zoneamento / ('obs', '(Redação dada pela Emenda Constitucional nº 126, de
   REDACAO ANTIGA (DEPOIS) SAIU ('17', '§u', None, None, None) EC 164 > 9: Parágrafo único. Lei disporá sobre adaptação dos logradouros / ('obs', '(Redação dada pela Emenda Constitucional nº 09, de1
   REDACAO ANTIGA (DEPOIS) SAIU ('20-A', None, None, None, None) EC 155 > 109: Art. 20-A. A remuneração dos ocupantes de cargos, funções e  / ('obs', '(NR dada pela Emenda Constitucional nº 109, de 06/0 / ('obs', '(Inconstitucional – ADI 6746 
   REDACAO ANTIGA SAIU ('32', None, None, None, None) EC 0 < 158: Art. 32. Os Deputados são imunes e invioláveis por suas opin
@@ -36,7 +36,7 @@ emendas citadas: [67, 103, 146, 151, 152, 162, 166, 179]
   REDACAO ANTIGA (DEPOIS) SAIU ('135', '§4', 'I', None, None) EC 165 > 37: I - o projeto de lei das diretrizes orçamentárias e o projet / ('obs', '(Acrescido pela Emenda Constitucional nº 37, de 27/
   REDACAO ANTIGA (DEPOIS) SAIU ('135', '§4', 'II', None, None) EC 165 > 37: II - o projeto de lei orçamentária anual será enviado até 30 / ('obs', '(Acrescido pela Emenda Constitucional nº 37, de 27/
   REDACAO ANTIGA (DEPOIS) SAIU ('136-A', '§3', None, None, None) EC 148 > 21: § 3º A não execução da programação orçamentária decorrente d / ('obs', '(Acrescido pela Emenda Constitucional nº 21, de 03/
-  REDACAO ANTIGA SAIU ('136-A', '§7', None, None, None) EC 104 < 143: § 7º / ('obs', '(Inconstitucional – Emenda Constitucional 104/2015,
+  REDACAO ANTIGA SAIU ('136-A', '§7', None, None, None) EC 104 < 105: § 7º / ('obs', '(Inconstitucional – Emenda Constitucional 104/2015,
   REDACAO ANTIGA (DEPOIS) SAIU ('136-A', '§7', None, None, None) EC 143 > 140: § 7º REVOGADO a ações e serviços públicos de saúde ou educaç / ('obs', '(Revogado pela Emenda Constitucional nº 140, de 02/ / ('obs', '(Redação dada pela Emenda Co
   REDACAO ANTIGA SAIU ('137-A', None, 'II', None, None) EC 147 < 159: II - o excedente de repasse duodecimal apurado pelos Poderes / ('obs', '(Redação dada pela Emenda Constitucional nº 147, de
   REDACAO ANTIGA (DEPOIS) SAIU ('137-A', '§7', None, None, None) EC 176 > 142: § 7º A fiscalização do cumprimento das regras dispostas nest / ('obs', '(Acrescido pela Emenda Constitucional nº 142, de 17
