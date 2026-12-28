@@ -114,7 +114,7 @@ IX - promover programas de construção de moradias e a melhoria das condições
 X - combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos;
 XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seu território;
 XII - estabelecer e implantar política de educação para a segurança do trânsito;
-XIII - instituir por lei oplano plurianual de Saneamento Básico, estabelecendo diretrizes e programas para as ações nesse campo, com dotações previstas no Plano Plurianual, no Orçamento Plurianual e nos Orçamentos Anuais do Estado;
+XIII - instituir por lei o plano plurianual de Saneamento Básico, estabelecendo diretrizes e programas para as ações nesse campo, com dotações previstas no Plano Plurianual, no Orçamento Plurianual e nos Orçamentos Anuais do Estado;
 XIV - promover medidas de caráter preventivo sobre o fenômeno das secas, através de uma comissão permanente, composta de representantes dos setores competentes estaduais e regionais, devendo a comissão elaborar relatório anual, distribuindo-o com os Municípios para adoção das devidas providências.
 § 4º No domínio da legislação concorrente, o Estado exercerá competência suplementar.
 § 5º Inexistindo lei federal sobre normas gerais, o Estado exercerá a competência legislativa plena para atender as suas peculiaridades.
@@ -221,7 +221,7 @@ VI - para garantir o livre exercício de qualquer dos poderes. (VIDE ADI nº 661
 § 6º O interventor apresentará contas de sua administração à Câmara Municipal e ao Tribunal de Contas dos Municípios, sob as mesmas condições estabelecidas para o Prefeito Municipal. (Redação dada pela Emenda Constitucional nº 5)
 § 7º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes retornarão, salvo impedimento legal.
 § 8º A renúncia, morte ou afastamento voluntário das autoridades responsáveis pelo Município não fazem cessar os motivos da intervenção. (Incluído pela Emenda Constitucional nº 8)
-SEÇAO V
+SEÇÃO V
 DA CÂMARA MUNICIPAL E DOS VEREADORES
 Art. 16. O Poder Legislativo Municipal é exercido pela Câmara Municipal, que se compõe de Vereadores, em número proporcional à população do Município, observados os limites previstos no art. 29 da Constituição Federal e no art. 13 desta Constituição.
 Parágrafo único. O número de Vereadores em cada Município será fixado em lei estadual, para cada legislatura, de acordo com a população existente, apurada pelo órgão federal competente, até o último dia do ano anterior à eleição.
@@ -256,7 +256,7 @@ III - investido, interinamente, nos cargos de Deputado Federal, Deputado Estadua
 Art. 20. Ao servidor eleito Vereador aplicam-se as seguintes normas:
 I - havendo compatibilidade de horário, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo dos subsídios a que faz jus;
 II - não havendo compatibilidade, ficará afastado do seu cargo, emprego ou função, contando-se-lhe o tempo de serviço para todos os efeitos legais, exceto para promoção por merecimento.
-SEÇAO VI
+SEÇÃO VI
 DO PROCESSO LEGISLATIVO MUNICIPAL
 Art. 21. A Lei Orgânica do Município regulará o processo legislativo municipal, em obediência às regras do processo legislativo estadual.
 § 1º A iniciativa dos projetos de lei cabe aos cidadãos, a qualquer Vereador ou Comissão da Câmara Municipal e ao Prefeito, sendo privativa deste a do plano plurianual, da lei de diretrizes orçamentárias, dos orçamentos anuais, da criação de cargos, funções ou empregos públicos, nas administrações direta, indireta e autárquica ou do aumento de sua remuneração, da organização administrativa, do regime jurídico do servidor, do provimento de cargos, estabilidade e aposentadoria, da criação, estruturação e atribuições dos órgãos da administração pública, do plano diretor e da delimitação da zona urbana.
@@ -267,7 +267,7 @@ DO PREFEITO E VICE-PREFEITO
 Art. 22. O Prefeito é o chefe do governo municipal.
 § 1º A eleição de Prefeito e Vice-Prefeito far-se-á, na forma da Constituição Federal, e ambos tomarão posse no dia primeiro de janeiro subsequente, em sessão da Câmara Municipal ou, se esta não estiver reunida, perante o Juiz Eleitoral da Zona.
 § 2º Nos casos de Municípios com mais de duzentos mil eleitores, será considerado eleito o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, não computados os brancos e os nulos.
-§ 3º Se nenhum candidato alcançar maioria na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo ao segundo escrutínio somente os dois candidatos mais votados e,considerando-se eleito, aquele que obtiver a maioria dos votos válidos.
+§ 3º Se nenhum candidato alcançar maioria na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo ao segundo escrutínio somente os dois candidatos mais votados e, considerando-se eleito, aquele que obtiver a maioria dos votos válidos.
 § 4º Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
 § 5º Se, na hipótese dos parágrafos anteriores, remanescer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso.
 § 6º Nos casos de Municípios com menos de duzentos mil eleitores, será considerado eleito o candidato que obtiver a maioria dos votos válidos.
@@ -290,6 +290,7 @@ Art. 23. O Prefeito eleito será substituído, nos casos de impedimento, licenç
 § 4º A remuneração do Prefeito e do Vice-Prefeito será fixada no último ano de cada legislatura para a subsequente, observados os critérios e limites estabelecidos na Constituição Federal e nesta Constituição, não podendo ser superior à percebida em espécie por Deputado Estadual e será corrigida monetariamente pelo índice inflacionário.
 § 5º A remuneração do Vice-Prefeito corresponderá à metade do valor mensal pago ao Prefeito. (VIDE ADI nº 2738)
 § 6º O Prefeito prestará contas anuais da administração financeira geral do Município à Câmara Municipal, nos prazos e formas estabelecidos em lei, com parecer prévio do Tribunal de Contas que deverá ser elaborado no prazo máximo de 01 (um) ano após a sua apresentação.
+§ 7º Em caso de impedimento do Presidente da Câmara Municipal assumir eventualmente a Chefia do Poder Executivo Municipal, conforme disposto no § 1º, a Lei Orgânica do Município definirá a linha sucessória. (Incluído pela Emenda Constitucional nº 55)
 CAPÍTULO V
 DAS REGIÕES METROPOLITANAS, AGLOMERAÇÕES URBANAS E MICRORREGIÕES
 Art. 24. O Estado poderá, mediante lei complementar, ouvidos os Municípios a serem integrados, instituir regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamento de Municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum, assegurando, paritariamente, a participação dos Municípios envolvidos e da sociedade civil na gestão regional.
@@ -323,7 +324,7 @@ XV - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos
 XVI - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo; (Redação dada pela Emenda Constitucional nº 18)
 XVII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público; (Redação dada pela Emenda Constitucional nº 18)
 XVIII - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores; (Redação dada pela Emenda Constitucional nº 18)
-XIX - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XV e XVIII deste artigo e nos arts. 39, § 4º, 150, n,153,III,e 153, § 2º, I, da Constituição Federal; (Redação dada pela Emenda Constitucional nº 18)
+XIX - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XV e XVIII deste artigo e nos arts. 39, § 4º, 150, II, 153, III,e 153, § 2º, I, da Constituição Federal; (Redação dada pela Emenda Constitucional nº 18)
 XX - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XV: (Redação dada pela Emenda Constitucional nº 18)
 a) a de dois cargos de professor; (Redação dada pela Emenda Constitucional nº 18)
 b) a de um cargo de professor com outro, técnico ou científico; (Redação dada pela Emenda Constitucional nº 18)
@@ -346,18 +347,20 @@ II - os controles e critérios de avaliação de desempenho, direitos, obrigaç�
 III - a remuneração do pessoal. (Incluído pela Emenda Constitucional nº 18)
 § 6º O disposto no inciso XV aplica-se às empresas públicas e às sociedades de economia mista e suas subsidiárias, que receberem recursos públicos para pagamento de despesas de pessoal ou de custeio em geral. (Incluído pela Emenda Constitucional nº 18)
 § 7º É vedada a percepção simultânea de proventos e aposentadoria decorrentes dos arts. 34 e 41 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração. (Incluído pela Emenda Constitucional nº 18)
+§ 8º Para efeito no disposto no inciso XV, fica fixado, a partir de 01/01/2027, nos termos do § 18 do art. 37 da Constituição Federal, inserido pela Emenda Constitucional nº 132, de 20/12/2023, como limite da remuneração no Estado da Paraíba, aos servidores de carreira da administração tributária estadual, o mesmo limite aplicável aos servidores da União. (Incluído pela Emenda Constitucional nº 57)
+§ 9º Até que advenha o prazo do parágrafo anterior, o limite da remuneração, vencimento, subsídio, proventos, pensões ou outra espécie remuneratória, no Estado da Paraíba, aos servidores de carreira da administração tributária estadual, será o subsídio mensal dos desembargadores do Tribunal de Justiça do Estado da Paraíba, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal. (Incluído pela Emenda Constitucional nº 57)
 Art. 31. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições: (Redação dada pela Emenda Constitucional nº 18)
 I - tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função; (Redação dada pela Emenda Constitucional nº 18)
 II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração; (Redação dada pela Emenda Constitucional nº 18)
 III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior; (Redação dada pela Emenda Constitucional nº 18)
 IV - em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento; (Redação dada pela Emenda Constitucional nº 18)
-V - para efeito de benefício previdenciário, no caso de afastamento, os valores serão determinados como se no exercício estivesse. (Redação dada pela Emenda Constitucional nº 18)
+V - para efeito de benefício previdenciário, no caso de afastamento, os valores serão determinados como se no exercício estivesse; (Redação dada pela Emenda Constitucional nº 18)
 VI - na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem. (Redação dada pela Emenda Constitucional nº 46)
 CAPÍTULO II
 DOS SERVIDORES PÚBLICOS (Redação dada pela Emenda Constitucional nº 18)
 Art. 32. O Estado instituirá conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. (Redação dada pela Emenda Constitucional nº 18)
 § 1º A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará: (Renumerado pela Emenda Constitucional nº 18)
-I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira; * (Incluído pela Emenda Constitucional nº 18)
+I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira; (Incluído pela Emenda Constitucional nº 18)
 II - os requisitos para a investidura; (Incluído pela Emenda Constitucional nº 18)
 III - as peculiaridades dos cargos. (Incluído pela Emenda Constitucional nº 18)
 § 2º O Estado manterá escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados. (Incluído pela Emenda Constitucional nº 18)
@@ -391,7 +394,7 @@ III - voluntariamente, no âmbito do Estado, aos 62 (sessenta e dois) anos de id
 § 3º No âmbito do Estado, as regras de cálculo e reajustamento dos benefícios de aposentadoria serão as mesmas aplicáveis aos servidores da União e seus respectivos dependentes. (Redação dada pela Emenda Constitucional nº 47)
 § 4º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 5º ao 7º deste artigo. (Incluído pela Emenda Constitucional nº 46)
 § 5º No âmbito do Estado, a aposentadoria de servidores com deficiência, previamente submetidos à avaliação biopsicossocial, a ser realizada por equipe multiprofissional e interdisciplinar, observará os requisitos e critérios estabelecidos por lei complementar federal, que estabelecerá idade e tempo de contribuição diferenciados. (Incluído pela Emenda Constitucional nº 46)
-§ 6º As aposentadorias de ocupantes dos cargos estaduais de agente penitenciário, de agente sócioeducativo ou de policial civil observarão as mesmas regras aplicáveis aos servidores da União de que trata o art. 144, caput, incisos I a III da Constituição Federal. (Incluído pela Emenda Constitucional nº 46)
+§ 6º As aposentadorias de ocupantes dos cargos estaduais de agente penitenciário, de agente socioeducativo ou de policial civil observarão as mesmas regras aplicáveis aos servidores da União de que trata o art. 144, caput, incisos I a III da Constituição Federal. (Incluído pela Emenda Constitucional nº 46)
 § 7º Os requisitos e critérios para aposentadoria de servidores estaduais cujas atividades sejam exercidas com efetiva exposição a agentes nocivos químicos, físicos ou biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação, e o enquadramento por periculosidade serão estabelecidos em lei complementar estadual, contemplando idade e tempo de contribuição diferenciados. (Incluído pela Emenda Constitucional nº 46)
 § 8º De acordo com o disposto em lei complementar estadual, os ocupantes do cargo de professor terão idade mínima reduzida em 5 (cinco) anos em relação ao disposto no inciso III do § 1º do caput deste artigo, desde que comprovem tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio. (Incluído pela Emenda Constitucional nº 46)
 § 9º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do regime previsto neste artigo, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Incluído pela Emenda Constitucional nº 46)
@@ -429,7 +432,7 @@ Art. 37. Ao servidor é assegurado, na forma da lei, o direito de petição, par
 Art. 38. Lei Complementar, de iniciativa do Governador do Estado, disciplinará a política salarial do servidor público, fixando o limite máximo e a relação de valores entre a maior e menor remuneração, estabelecendo os pisos salariais das diversas categorias funcionais, a data base do reajuste de vencimentos e os critérios para a sua atualização permanente.
 Parágrafo único. É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo. (Incluído pela Emenda Constitucional nº 46)
 Art. 39. É assegurado ao servidor público o princípio da hierarquia salarial, na formada lei, observada a iniciativa privada dos Poderes e Órgãos competentes e respeitado o disposto no art. 32, § 1º, I, II e III. (Redação dada pela Emenda Constitucional nº 18)
-Art. 40. É vedada a concessão e percepção de quaisquer vantagens remuneratórias não estabelecidas em lei específica. * (Redação dada pela Emenda Constitucional nº 18)
+Art. 40. É vedada a concessão e percepção de quaisquer vantagens remuneratórias não estabelecidas em lei específica. (Redação dada pela Emenda Constitucional nº 18)
 CAPÍTULO III
 DOS MILITARES (Redação dada pela Emenda Constitucional nº 18)
 Art. 41. São militares do Estado os membros da Polícia Militar e do Corpo de Bombeiros, instituições organizadas com base na hierarquia e na disciplina, aplicando-se-lhes, no que couber, o disposto no art. 42 da Constituição Federal, notadamente: (Redação dada pela Emenda Constitucional nº 18)
@@ -438,15 +441,15 @@ II - o militar em atividade que tomar posse em cargo ou emprego público civil p
 III - o militar da ativa que, de acordo com a lei, tomar posse em cargo, emprego ou função pública civil temporária, não eletiva, ainda que da administração indireta, ficará agregado ao respectivo quadro e somente poderá, enquanto permanecer nessa situação, ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a reserva, ocorrendo esta depois de dois anos, contínuos ou não, de afastamento, nos termos da lei; (Incluído pela Emenda Constitucional nº 18)
 IV - ao militar são proibidas a sindicalização e a greve; (Incluído pela Emenda Constitucional nº 18)
 V - o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos; (Incluído pela Emenda Constitucional nº 18)
-VI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou comele incompatível, por decisão do Tribunal competente, em tempo de paz, ou de Tribunal especial, em tempo de guerra; (Incluído pela Emenda Constitucional nº 18)
+VI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão do Tribunal competente, em tempo de paz, ou de Tribunal especial, em tempo de guerra; (Incluído pela Emenda Constitucional nº 18)
 VII - o oficial condenado na justiça comum ou militar à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso anterior; (Incluído pela Emenda Constitucional nº 18)
-VIII - aplica-se aos militares o disposto nos arts. 30, XV, XVII, XVIII e XIX, e 33, III, V,IX, X e XI desta Constituição e nos arts.7º, XXV, e 40, § 9º da Constituição Federal; (Incluído pela Emenda Constitucional nº 18)
+VIII - aplica-se aos militares o disposto nos arts. 30, XV, XVII, XVIII e XIX, e 33, III, V, IX, X e XI desta Constituição e nos arts.7º, XXV, e 40, § 9º da Constituição Federal; (Incluído pela Emenda Constitucional nº 18)
 IX - aplica-se aos militares e a seus pensionistas o disposto no art. 40, §§ 7º e 8º da Constituição Federal; (Incluído pela Emenda Constitucional nº 18)
 X - a lei disporá sobre o ingresso na Polícia Militar e Corpo de Bombeiros Militar, os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade, os direitos, os deveres, a remuneração, as prerrogativas e situações especiais dos militares, consideradas as peculiaridades de suas atividades; (Incluído pela Emenda Constitucional nº 18)
 XI - não caberá habeas corpus em relação a punições disciplinares militares; (Incluído pela Emenda Constitucional nº 18)
 XII - o militar alistável como eleitor é elegível, atendidas as seguintes condições: (Incluído pela Emenda Constitucional nº 18)
 a) se contar menos de dez anos de serviço, deverá afastar-se da atividade; (Incluído pela Emenda Constitucional nº 18)
-b) se contar mais de dez anos de serviço, será agregado pela autoridade superior e,se eleito, passará automaticamente, no ato da diplomação, para a inatividade. (Incluído pela Emenda Constitucional nº 18)
+b) se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade. (Incluído pela Emenda Constitucional nº 18)
 XIII - As promoções dos militares serão feitas por merecimento e antiguidade, de acordo com a proporcionalidade estabelecida em lei. (Incluído pela Emenda Constitucional nº 18)
 CAPÍTULO IV
 DA SEGURANÇA PÚBLICA E DA DEFESA SOCIAL (Redação dada pela Emenda Constitucional nº 25)
@@ -462,7 +465,7 @@ V - Polícia Civil do Estado da Paraíba; (Incluído pela Emenda Constitucional 
 VI - Departamento Estadual de Trânsito; (Incluído pela Emenda Constitucional nº 25)
 VII - Polícia Penal, vinculada ao órgão administrador da administração penitenciária deste Estado. (Incluído pela Emenda Constitucional nº 48)
 § 1º A legislação estadual disciplinará a organização e o funcionamento da Secretaria de Estado encarregada de exercer, em nome do Governador, o comando do sistema organizacional da segurança e da defesa social. (Redação dada pela Emenda Constitucional nº 25)
-§ 2º A Polícia Civil, a Polícia Militar, o Corpo de Bombeiros Militar e a Policia Penal terão estatutos próprios e serão organizados pela legislação complementar, em carreiras regidas pelos princípios da hierarquia e da disciplina. (Redação dada pela Emenda Constitucional nº 48)
+§ 2º A Polícia Civil, a Polícia Militar, o Corpo de Bombeiros Militar e a Polícia Penal terão estatutos próprios e serão organizados pela legislação complementar, em carreiras regidas pelos princípios da hierarquia e da disciplina. (Redação dada pela Emenda Constitucional nº 48)
 § 3º O Departamento Estadual de Trânsito será organizado por Lei como autarquia subordinada à Secretaria de Estado da Segurança e da Defesa Social. (Incluído pela Emenda Constitucional nº 25)
 § 4º As competências, o funcionamento e a composição do Conselho Estadual da Segurança e da Defesa Social e do Conselho Estadual de Trânsito serão definidos em lei. (Incluído pela Emenda Constitucional nº 25)
 SEÇÃO II
@@ -482,7 +485,7 @@ Art. 45. O ingresso na carreira policial civil far-se-á nas classes iniciais de
 Art. 46. O Estado promoverá, post mortem, o policial civil que vier a falecer no exercício da atividade profissional ou em razão dela.
 Parágrafo único. Aplica-se aos beneficiários dos policiais civis promovidos post mortem, nas condições do art. 45 desta Constituição, o disposto no inciso V e § 5º do art. 201 e no art. 202, da Constituição Federal.
 Art. 47. Aplica-se também aos Policiais Civis, o disposto no art. 7º, VIII, XII, XVII, XVIII e XIX da Constituição Federal.
-SEÇAO III
+SEÇÃO III
 DA POLÍCIA MILITAR E DO CORPO DE BOMBEIROS (Redação dada pela Emenda Constitucional nº 25)
 Art. 48. A Polícia Militar do Estado da Paraíba e o Corpo de Bombeiros Militar do Estado da Paraíba, forças auxiliares e reservas do Exército, são instituições permanentes e organizadas com base na hierarquia e na disciplina. (Redação dada pela Emenda Constitucional nº 38)
 § 1º Caberá à Polícia Militar do Estado da Paraíba, comandada por oficial do último posto da ativa da Corporação, nomeado para exercer, em comissão, o cargo de Comandante Geral da Polícia Militar, executar, em harmonia e cooperação com outros órgãos: (Renumerado pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
@@ -492,7 +495,7 @@ III - as atividades de defesa civil; (Incluído pela Emenda Constitucional nº 2
 IV - a assistência e o auxílio às pessoas que necessitem de socorro e orientação; (Incluído pela Emenda Constitucional nº 25)
 V - a segurança pessoal do Governador e do Vice-Governador, bem como de seus familiares e dos locais de trabalho e de residência por eles utilizados; (Incluído pela Emenda Constitucional nº 25)
 VI - a assessoria militar às Presidências dos Poderes Legislativo e Judiciário, do Tribunal de Contas do Estado, do Ministério Público Estadual, da Defensoria Pública, bem como, à Prefeitura Municipal da Capital do Estado; (Incluído pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
-VII - outras atividades compatíveis com seus objetivos,constantes em lei. (Incluído pela Emenda Constitucional nº 25)
+VII - outras atividades compatíveis com seus objetivos, constantes em lei. (Incluído pela Emenda Constitucional nº 25)
 § 2º Cabe ao Corpo de Bombeiros Militar do Estado da Paraíba, comandado por oficial do último posto da ativa da Corporação, nomeado para exercer, em comissão, o cargo de Comandante Geral do Corpo de Bombeiros Militar, executar, em harmonia e cooperação com outros órgãos: (Incluído pela Emenda Constitucional nº 25)
 I - as ações de prevenção e combate a incêndios; (Incluído pela Emenda Constitucional nº 25)
 II - as ações de busca e salvamento; (Incluído pela Emenda Constitucional nº 25)
@@ -515,7 +518,7 @@ Art. 48-A. São militares do Estado, os integrantes da Polícia Militar e do Cor
 § 13. Aos pensionistas dos militares, aplica-se o que for fixado em lei complementar específica. (Incluído pela Emenda Constitucional nº 37)
 § 14. O servidor público militar estadual, que foi licenciado a pedido por ato administrativo sem atender às formalidades constitucionais em que pese também a publicação do ato em Diário Oficial, estabelecido no art. 37 da Constituição Federal, deve ser reintegrado à corporação com todos os direitos restabelecidos. (Incluído pela Emenda Constitucional nº 37, de 2014. (VIDE ADI nº 2014272-83.2014.815.0000)
 SEÇÃO IV
-DA POLÍCIA PENAL * (Incluído pela Emenda Constitucional nº 48)
+DA POLÍCIA PENAL (Incluído pela Emenda Constitucional nº 48)
 Art. 48-B. À Polícia Penal do Estado da Paraíba cabe a segurança dos estabelecimentos penais, além de outras atribuições definidas em lei específica de iniciativa do Poder Executivo. (Incluído pela Emenda Constitucional nº 48)
 Art. 48-C. O preenchimento do quadro de servidores da Polícia Penal da Paraíba será feito, exclusivamente, por meio de concurso público e por meio da Transformação dos cargos referidos no art. 4º da Emenda Constitucional Federal nº 104, de 04/12/2019. (Incluído pela Emenda Constitucional nº 48)
 TÍTULO V
@@ -566,7 +569,7 @@ XI - conhecer do veto e sobre ele deliberar por maioria absoluta; (Redação dad
 XII - aprovar intervenção estadual no Município e o nome do interventor, ou suspendê-la; (Redação dada pela Emenda Constitucional nº 41)
 XIII - sustar os atos normativos do Poder Executivo que exorbitem do Poder regulamentar ou de limites da delegação legislativa;
 XIV - fixar os subsídios dos Deputados Estaduais por lei, de iniciativa da Assembleia Legislativa, na razão de, no máximo, setenta e cinco por cento daqueles estabelecidos em espécie para os Deputados Federais, nos termos do § 2º do art. 27 da Constituição da República Federativa do Brasil; (Redação dada pela Emenda Constitucional nº 24)
-XV - fixar, para cada exercício financeiro, a remuneração do Governador, e do Vice-Governador e dos Secretários de Estado, observado o que dispõe o art. 150, II; 153, III § 2º, I da Constituição Federal;
+XV - fixar, para cada exercício financeiro, a remuneração do Governador, e do Vice-Governador e dos Secretários de Estado, observado o que dispõe o art. 150, II; 153, III, § 2º, I da Constituição Federal;
 XVI - julgar, anualmente, as contas prestadas pelo Governador do Estado e apreciar os relatórios sobre a execução de planos de governo;
 XVII - fiscalizar e controlar, diretamente, ou por qualquer de suas Comissões, os atos do Poder Executivo, incluídos os da Administração indireta;
 XVIII - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros poderes;
@@ -583,7 +586,7 @@ SEÇÃO III
 DOS DEPUTADOS
 Art. 55. Os Deputados Estaduais são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. (Redação dada pela Emenda Constitucional nº 14)
 § 1º Os Deputados, desde a expedição do diploma, serão submetidos a julgamento perante o Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 14)
-§ 2º Desde a expedição do diploma, os membros da Assembleia Legislativa não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos, dentro de vinte e quatro horas, à Casa,para que, pelo voto da maioria de seus membros, resolva sobre a prisão. (Redação dada pela Emenda Constitucional nº 14)
+§ 2º Desde a expedição do diploma, os membros da Assembleia Legislativa não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos, dentro de vinte e quatro horas, à Casa, para que, pelo voto da maioria de seus membros, resolva sobre a prisão. (Redação dada pela Emenda Constitucional nº 14)
 § 3º Recebida a denúncia contra o Deputado Estadual, por crime ocorrido após a diplomação, o Tribunal de Justiça dará ciência à Assembleia Legislativa, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação. (Redação dada pela Emenda Constitucional nº 14)
 § 4º O pedido de sustação será apreciado pela Casa no prazo improrrogável de quarenta e cinco dias de seu recebimento pela Mesa Diretora. (Redação dada pela Emenda Constitucional nº 14)
 § 5º A sustação do processo suspende a prescrição, enquanto durar o mandato. (Redação dada pela Emenda Constitucional nº 14)
@@ -615,7 +618,7 @@ II - licenciado pela Mesa da Assembleia Legislativa por motivo de doença, ou pa
 § 1º O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo, ou de licença superior a cento e vinte dias.
 § 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la, se faltarem mais de quinze meses para o término do mandato.
 § 3º Na hipótese do inciso I, o Deputado poderá optar pela remuneração do mandato.
-SEÇAO IV
+SEÇÃO IV
 DAS REUNIÕES
 Art. 59. A Assembleia Legislativa reunir-se-á, na Capital do Estado, anualmente, de 1º de fevereiro a 30 de junho e de 1º de agosto a 20 de dezembro, podendo neste ínterim, se reunir de forma itinerante em ponto diverso do território paraibano, por deliberação da maioria absoluta dos seus membros. (Redação dada pela Emenda Constitucional nº 40)
 § 1º As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subsequente, quando recaírem em sábados, domingos ou feriados.
@@ -628,7 +631,7 @@ II - receber o compromisso do Governador e do Vice-Governador do Estado.
 I - pelo Presidente da Assembleia, em caso de intervenção nos Municípios, e para o compromisso e posse do Governador e Vice-Governador do Estado;
 II - pelo Governador do Estado, ou a requerimento da maioria dos membros da Casa, em caso de urgência ou interesse público relevante.
 § 6º Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada. (Redação dada pela Emenda Constitucional nº 26)
-SEÇAO V
+SEÇÃO V
 DAS COMISSÕES
 Art. 60. A Assembleia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no regimento ou no ato de que resultar sua criação.
 § 1º Na constituição da Mesa e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos políticos ou dos blocos parlamentares que participam da Casa.
@@ -763,7 +766,7 @@ III - exercer o controle das operações de crédito, avais e garantias, bem com
 IV - apoiar o controle externo no exercício de sua missão institucional.
 § 1º Os responsáveis pelo controle interno ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária.
 § 2º Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado, que procederá no prazo máximo de sessenta dias à apuração, enviando relatório conclusivo à Assembleia Legislativa e ao denunciante.
-Art. 77. É vedado ao Conselheiro, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função, salvo de um cargo de magistério, bem como receber, a qualquer título, custas ou participação nos processos ou ainda dedicar-se à atividade político-partidária.
+Art. 77. É vedado ao Conselheiro, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função, salvo de um cargo de magistério, e a Chefia do Poder Executivo da capital do Estado, observando-se o disposto no art. 23, § 7º, desta Constituição, bem como receber, a qualquer título, custas ou participação nos processos ou ainda dedicar-se à atividade político-partidária. (Redação dada pela Emenda Constitucional nº 55)
 CAPÍTULOII DO PODER EXECUTIVO
 SEÇÃO I
 DO GOVERNADOR E DO VICE-GOVERNADOR DE ESTADO
@@ -809,12 +812,11 @@ XVIII - exercer o comando supremo de todos os órgãos integrantes do Sistema Or
 XIX - propor ação de inconstitucionalidade;
 XX - prover, de forma definitiva ou temporária, as funções gratificadas e os cargos públicos criados por lei e integrados à Estrutura Organizacional do Poder Executivo Estadual. (Incluído pela Emenda Constitucional nº 25)
 Parágrafo único. O Chefe do Poder Executivo poderá delegar as atribuições constantes nos incisos deste artigo, exceto as dos incisos I, III, IV, V, VIII, X, XII, XIII, XVII e XVIII, por Decreto Governamental, aos Secretários de Estado e ao Procurador Geral do Estado, que observarão os limites traçados nas respectivas delegações. (Redação dada pela Emenda Constitucional nº 25)
-SEÇAO III
+SEÇÃO III
 DA RESPONSABILIDADE DO GOVERNADOR DO ESTADO
 Art. 87. São crimes de responsabilidade os atos do Governador que atentem contra a Constituição Federal ou do Estado e, especialmente, contra:
-I - a existência da União, do Estado e do Município;
-II - o livre exercício do Poder Legislativo, do Poder Judiciário e do Ministério Público;
-III - o livre exercício dos direitos políticos, individuais e sociais;
+I - a existência da União, do Estado e do Município; Público;
+II - o livre exercício do Poder Legislativo, do Poder Judiciário e do Ministério III - o livre exercício dos direitos políticos, individuais e sociais;
 IV - a segurança interna do Estado;
 V - a probidade na administração;
 VI - o cumprimento das leis e das decisões judiciais;
@@ -830,7 +832,7 @@ II - nos crimes de responsabilidade, após a instauração do processo pela Asse
 § 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Governador, sem prejuízo do regular prosseguimento do processo. (VIDE ADI nº 4778)
 § 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Governador do Estado não estará sujeito a prisão. (VIDE ADI nº 978)
 § 4º O Governador do Estado, na vigência de seu mandato, não poderá ser responsabilizado por atos estranhos ao exercício de suas funções. (VIDE ADI nº 978)
-SEÇAO IV
+SEÇÃO IV
 DOS SECRETÁRIOS DE ESTADO
 Art. 89. Os Secretários de Estado, auxiliares diretos e da confiança do Governador, serão livremente escolhidos e nomeados dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos. (VIDE ADI nº 185)
 Parágrafo único. Compete ao Secretário de Estado, além de outras atribuições estabelecidas nesta Constituição e na lei: (Renumerado pela Emenda Constitucional nº 25, de 2007. (VIDE ADI nº 185)
@@ -876,7 +878,7 @@ Art. 98. O Juiz titular residirá na respectiva comarca e o Juiz substituto na c
 Art. 99. Ao Poder Judiciário é assegurada autonomia administrativa e financeira.
 Art. 100. Todos os julgamentos dos órgãos do Poder Judiciário serão públicos e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei, se o interesse público o exigir, limitar a sua presença, em determinados atos, às próprias partes e seus advogados, ou somente a estes.
 Art. 101. As decisões administrativas do Tribunal de Justiça serão motivadas, sendo as disciplinares de natureza originária ou recursal, tomadas pelo voto da maioria absoluta dos seus membros.
-SEÇAO II
+SEÇÃO II
 DO TRIBUNAL DE JUSTIÇA
 Art. 102. O Tribunal de Justiça, com sede na Capital e jurisdição em todo o território do Estado compõe-se de vinte e um Desembargadores. (VIDE ADI nº 469)
 Art. 103. Um quinto do Tribunal de Justiça será composto de membros do Ministério Público, com mais de dez anos de carreira, e de advogados de notável saber jurídico e reputação ilibada, com mais de dez anos de efetiva atividade profissional e menos de sessenta e cinco anos de idade, indicados em lista sêxtupla pelos órgãos de representação respectivos, conforme a classe a que pertencer o cargo a ser provido.
@@ -899,9 +901,8 @@ d) alteração da Organização Judiciária;
 e) a criação e extinção de novas comarcas ou varas;
 f) o orçamento do Poder Judiciário.
 XI - intervenção no Estado por intermédio do Supremo Tribunal Federal;
-XII - nomear, na forma da lei, promover, remover, aposentar e colocar em disponibilidade os Juízes de sua jurisdição;
-XIII - processar e julgar: (Redação dada pela Emenda Constitucional nº 25)
-a) os Secretários de Estado, o Procurador-Geral do Estado, o Defensor Público-Geral do Estado, bem como seus substitutos legais, nos crimes comuns e de responsabilidade, não conexos com os do Governador; (Redação dada pela Emenda Constitucional nº 25)
+XII - nomear, na forma da lei, promover, remover, aposentar e colocar em disponibilidade os Juízes de sua jurisdição; 2007)
+XIII - processar e julgar: os Secretários de Estado, o Procurador-Geral do Estado, o Defensor Público-Geral do Estado, bem como seus substitutos legais, nos crimes comuns e de responsabilidade, não conexos com os do Governador; (Redação dada pela Emenda Constitucional nº 25)
 b) nos crimes comuns e de responsabilidade, o Vice-Governador, os Deputados Estaduais, os Juízes Estaduais, os membros do Ministério Público, da Procuradoria-Geral do Estado, da Defensoria Pública e os Prefeitos, ressalvada a competência da Justiça Eleitoral; (VIDE ADI nº 469)
 c) os “habeas-corpus” quando o coator ou o paciente for juiz de primeiro grau, Deputado Estadual, Vice-Governador, membros da Procuradoria-Geral de Justiça, do Estado ou da Defensoria Pública, Prefeitos Municipais, Auditor e Juízes do Conselho Especial ou Permanente da Justiça Militar;
 d) os mandados de segurança e “habeas-data” contra atos e omissões do Governador do Estado, dos Secretários de Estado, da Assembleia Legislativa e de seus órgãos, do Tribunal de Contas e de seus órgãos, do Tribunal de Contas dos Municípios e de órgãos; (Redação dada pela Emenda Constitucional nº 5)
@@ -1021,7 +1022,7 @@ IV - a representação do Governo do Estado junto aos Conselhos de Administraç�
 V - a unificação e a divulgação da jurisprudência administrativa predominante do Estado;
 VI - a fixação e controle da orientação jurídico-normativa que deve prevalecer para todos os órgãos da administração estadual;
 VII - a supervisão, na forma da lei, das atividades dos órgãos jurídicos setoriais da administração centralizada e autárquica.
-Art. 134. A competência, atribuições e encargos conferidos por esta Constituição e por lei à Procuradoria-Geral do Estado serão exercidos privativamente pelos Procuradores do Estado submetidos a regime jurídico especial e organizados em carreira composta exclusivamente por cargos de provimento efetivo, observado o disposto nos arts.37, XII; 39, § 1º; 132 e 135, da Constituição Federal.
+Art. 134. A competência, atribuições e encargos conferidos por esta Constituição e por lei à Procuradoria-Geral do Estado serão exercidos privativamente pelos Procuradores do Estado submetidos a regime jurídico especial e organizados em carreira composta exclusivamente por cargos de provimento efetivo, observado o disposto nos arts. 37, XII; 39, § 1º; 132 e 135, da Constituição Federal.
 Art. 135. A estrutura organizacional, a competência, as atribuições e o funcionamento da Procuradoria-Geral do Estado e o Estatuto próprio dos Procuradores do Estado serão dispostos em lei complementar, obedecendo aos seguintes princípios:
 I - autonomia funcional, administrativa e financeira; (VIDE ADI nº 217)
 II - ingresso na carreira de Procurador do Estado na classe inicial, exclusivamente por nomeação, precedida do indispensável concurso público de provas e títulos, organizado e realizado pela Procuradoria-Geral do Estado, com participação da Ordem dos Advogados do Brasil - Seccional Paraíba;
@@ -1060,7 +1061,7 @@ III - o Conselho Superior da Procuradoria-Geral do Estado;
 IV - a Corregedoria-Geral da Procuradoria-Geral do Estado;
 V - as Procuradorias Especializadas;
 VI - os órgãos setoriais e regionais, na forma da lei de organização.
-Art. 138. A Procuradoria-Geral do Estado será chefiada pelo Procurador-Geral do Estado, nomeado em Comissão pelo Governador do Estado, com prerrogativas de Secretário de Estado, dentre os membros estáveis da carreira,maiores de 30 (trinta) anos, de notório saber jurídico e reputação ilibada. (Redação dada pela Emenda Constitucional nº 35) (VIDE ADI nº 5211)
+Art. 138. A Procuradoria-Geral do Estado será chefiada pelo Procurador-Geral do Estado, nomeado em Comissão pelo Governador do Estado, com prerrogativas de Secretário de Estado, dentre os membros estáveis da carreira, maiores de 30 (trinta) anos, de notório saber jurídico e reputação ilibada. (Redação dada pela Emenda Constitucional nº 35) (VIDE ADI nº 5211)
 § 1º O Procurador-Geral do Estado tem prerrogativas, privilégios, honras, distinção, remuneração e vedações inerentes aos Secretários de Estado.
 § 2º O Procurador-Geral do Estado detém, em relação aos Procuradores do Estado, atribuições para dar posse, tomar termos de compromisso e exercício, declarar a condição de vitaliciedade, remover por permuta ou a pedido, decidir sobre direitos de natureza patrimonial; exercer o poder disciplinar, ressalvada a competência do Conselho Superior da Procuradoria-Geral do Estado, e conceder férias, aposentadoria, licenças e afastamentos legais previstos no Estatuto dos Procuradores do Estado e no Estatuto dos Servidores Públicos Civis do Estado da Paraíba.
 § 3º Para preenchimento dos cargos de Procurador-Geral Adjunto e de Procurador Corregedor serão observadas as mesmas exigências e condições impostas ao exercício do cargo de Procurador-Geral do Estado. (VIDE ADI nº 217)
@@ -1114,7 +1115,7 @@ DO CONSELHO ESTADUAL DE JUSTIÇA
 Art. 147. O Conselho Estadual de Justiça é órgão de fiscalização da atividade administrativa e do desempenho dos deveres funcionais do Poder Judiciário, do Ministério Público, da Advocacia-Geral do Estado e da Defensoria Pública. (VIDE ADI nº 135)
 § 1º O Conselho de Justiça será integrado por dois desembargadores, um representante da Assembleia Legislativa do Estado, o Procurador-Geral de Justiça, o Procurador-Geral do Estado e o Presidente da Ordem dos Advogados do Brasil - Seccional Paraíba. (VIDE ADI nº 135)
 § 2º Lei complementar definirá a organização e o funcionamento do Conselho Estadual de Justiça. (VIDE ADI nº 135)
-SEÇAO V
+SEÇÃO V
 Parte Geral
 Art. 148. Às carreiras disciplinadas no Capítulo IV deste Título aplica-se o princípio da isonomia salarial e terão os seus reajustes fixados na mesma época, atribuindo-se idênticos índices percentuais.
 Art. 149. O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações.
@@ -1128,7 +1129,7 @@ TÍTULO VI
 DA TRIBUTAÇÃO E DO ORÇAMENTO
 CAPÍTULO I
 DO SISTEMA TRIBUTÁRIO ESTADUAL
-SEÇAO I
+SEÇÃO I
 DOS PRINCÍPIOS GERAIS
 Art. 156. O Estado e os Municípios poderão instituir os seguintes tributos:
 I - impostos;
@@ -1213,7 +1214,7 @@ Parágrafo único. A lei determinará medidas para que os consumidores sejam esc
 Art. 162. O Estado ainda receberá como receita tributária:
 I - o produto da arrecadação do imposto da União sobre a renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por ele, suas autarquias e pelas fundações que instituir e mantiver;
 II - vinte por cento do produto da arrecadação do imposto que a União instituir, no exercício da competência que lhe é atribuída pelo art. 154, I, da Constituição Federal;
-III - o percentual que lhe couber, no fundo de participação de que trata a alínea ado inciso I, do art. 159 da Constituição Federal;
+III - o percentual que lhe couber, no fundo de participação de que trata a alínea a do inciso I, do art. 159 da Constituição Federal;
 IV - o percentual que couber, no produto do imposto sobre produtos industrializados, nos termos do inciso II do art. 159 da Constituição Federal.
 SEÇÃO III
 DOS IMPOSTOS PERTENCENTES AO MUNICÍPIO
@@ -1249,7 +1250,7 @@ I - orçamento fiscal referente aos Poderes do Estado, seus fundos, órgãos e e
 II - o orçamento de investimento das empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto;
 III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a elas vinculados, da administração direta ou indireta, bem como fundos e fundações instituídas e mantidas pelo Poder Público.
 § 1º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
-§ 2º O orçamento fiscal e o orçamento de investimento das empresas estatais, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter-regionais, segundo o critério populacional.
+§ 2º O orçamento fiscal e o orçamento de investimento das empresas estatais, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades interregionais, segundo o critério populacional.
 Art. 168. Observados os princípios estabelecidos na Constituição Federal e em lei complementar federal, o Estado legislará, também por lei complementar, para:
 I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei de diretrizes orçamentárias e de orçamento anual;
 II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta, inclusive fundações instituídas ou mantidas pelo Estado, bem como condições para a instituição e funcionamento de fundos.
@@ -1367,7 +1368,7 @@ Art. 187. O Estado só poderá construir penitenciárias em área não compreend
 CAPÍTULO III
 DA POLÍTICA RURAL
 Art. 188. O Estado promoverá a justa distribuição da propriedade, atendendo ao interesse social, mediante desapropriação, respeitada a legislação federal, de modo a assegurar o acesso à terra e aos meios de produção.
-Art. 189. O Estado adotará programas de desenvolvimento rural destinados a fomentar a produção agropecuária, organizar o abastecimento alimentar e fixar ohomem no campo, compatibilizados com a política agrícola e com o plano de reforma agrária estabelecidos pela União.
+Art. 189. O Estado adotará programas de desenvolvimento rural destinados a fomentar a produção agropecuária, organizar o abastecimento alimentar e fixar o homem no campo, compatibilizados com a política agrícola e com o plano de reforma agrária estabelecidos pela União.
 § 1º Para a consecução desses objetivos será assegurada, no planejamento e na execução da política rural, na forma da lei, a participação dos setores de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de comercialização, armazenamento, transportes e abastecimentos, levando-se em conta, especialmente:
 a) instrumentos creditícios e fiscais;
 b) incentivo à pesquisa tecnológica e científica;
@@ -1387,7 +1388,7 @@ I - adoção de plano integrado e permanente, estabelecido em lei, para o desenv
 II - desenvolvimento da infraestrutura e a conservação dos parques estaduais, reservas biológicas, inscrições e pegadas rupestres, cavernas, bem como todo potencial natural que venha a ser de interesse turístico;
 III - estímulo à produção artesanal, típica de cada região do Estado, mediante política de redução de tarifas devidas por serviços estaduais, conforme especificação em lei;
 IV - apoio a programas de orientação e divulgação do turismo regional;
-V - criação de um fundo de assistência ao turismo, em benefício das cidades históricas e estâncias hidrominerais desprovidas de recursos;
+V - criação de um fundo de assistência ao turismo, em beneficio das cidades históricas e estâncias hidrominerais desprovidas de recursos;
 VI - regulamentação do uso, ocupação e fruição dos bens naturais e culturais de interesse turístico;
 VII - manutenção e aparelhamento das estâncias hidrominerais e de seus conglomerados;
 VIII - proteção ao patrimônio ecológico e histórico-cultural do Estado;
@@ -1413,7 +1414,7 @@ VI - diversidade da base de financiamento;
 VII - caráter democrático e descentralizado da gestão administrativa do servidor público ativo e inativo.
 Art. 194. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, mediante recursos provenientes dos orçamentos do Estado e do Município, das contribuições sociais destes, dos servidores e dos concursos de prognósticos.
 § 1º O Estado poderá instituir novas fontes de receita para financiar a seguridade social.
-§ 2º Nenhum benefício ou serviço da seguridade social será criado, majorado ou estendido sem a correspondente fonte de custeio.
+§ 2º Nenhum beneficio ou serviço da seguridade social será criado, majorado ou estendido sem a correspondente fonte de custeio.
 § 3º O Estado e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. (Incluído pela Emenda Constitucional nº 46)
 Art. 195. A pessoa jurídica em débito com o sistema da seguridade social não poderá contratar com o Estado nem dele receber benefícios, incentivos fiscais ou crédito.
 SEÇÃO II
@@ -1584,7 +1585,7 @@ I - preservar e restaurar os processos ecológicos essenciais;
 II - proteger a fauna e a flora, proibindo as práticas que coloquem em risco sua função ecológica, provoquem a extinção da espécie ou submetam os animais à crueldade;
 III - proibir as alterações físicas, químicas ou biológicas, direta ou indiretamente nocivas à saúde, à segurança e ao bem-estar da comunidade;
 IV - promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente;
-V - criar a disciplina Educação Ambiental para os 1º, 2º e 3ºgraus, em todo o Estado;
+V - criar a disciplina Educação Ambiental para os 1º, 2º e 3º graus, em todo o Estado;
 VI - preservar os ecossistemas naturais, garantindo a sobrevivência da fauna e da flora silvestres, notadamente das espécies raras ou ameaçadas de extinção;
 VII - considerar de interesse ecológico do Estado toda a faixa de praia de seu território até duzentos metros da maré de sizígia, bem como a falésia do Cabo Branco, Coqueirinho, Tambaba, Tabatinga, Forte e Cardosa e, ainda, os remanescentes da Mata Atlântica, compreendendo as matas de Mamanguape, Rio Vermelho, Buraquinho, Amém, Aldeia e Cavaçu, de Areia, as matas do Curimataú, Brejo, Agreste, Sertão, Cariri, a reserva florestal de São José da Mata, no Município de Campina Grande, e o Pico do Jabre, em Teixeira, sendo dever de todos preservá-los nos termos da lei e desta Constituição;
 VIII - elaborar o inventário e o mapeamento das coberturas vegetais nativas, visando à adoção de medidas especiais de proteção;
@@ -1744,19 +1745,19 @@ III - o Presidente do Tribunal de Justiça;
 IV - os Líderes da maioria e da minoria da Assembleia Legislativa;
 V - um Secretário de Estado indicado pelo Colégio de Secretários;
 VI - os Ex-Governadores do Estado, desde que tenham exercido a Chefia do Poder Executivo em caráter permanente, ou em caráter de substituição por período superior a 1 (um) ano.
-Art. 276. Integram o Conselho Consultivo, na condição de membros efetivos, para o exercício de um mandato de 3(três) anos, permitida a recondução uma só vez, sete cidadãos brasileiros com mais de 35 (trinta e cinco)anos de idade e de notório saber, assim indicados: (Redação dada pela Emenda Constitucional nº 38)
+Art. 276. Integram o Conselho Consultivo, na condição de membros efetivos, para o exercício de um mandato de 3 (três) anos, permitida a recondução uma só vez, sete cidadãos brasileiros com mais de 35 (trinta e cinco) anos de idade e de notório saber, assim indicados: (Redação dada pela Emenda Constitucional nº 38)
 I - 1 (um) pelo Ministério Público do Estado; (Redação dada pela Emenda Constitucional nº 38)
 II - 1 (um) pela Defensoria Pública do Estado; (Redação dada pela Emenda Constitucional nº 38)
 III - 1 (um) pela Ordem dos Advogados do Brasil - Seccional Paraíba; (Redação dada pela Emenda Constitucional nº 38)
-IV - 2(dois) eleitos pela Assembleia Legislativa do Estado, por indicação das entidades representativas da Sociedade Civil; (Redação dada pela Emenda Constitucional nº 38)
-V - 2(dois) escolhidos pelo Governador do Estado dentre os indicados por entidades de representação de classe dos empregados e dos empregadores. (Redação dada pela Emenda Constitucional nº 38)
+IV - 2 (dois) eleitos pela Assembleia Legislativa do Estado, por indicação das entidades representativas da Sociedade Civil; (Redação dada pela Emenda Constitucional nº 38)
+V - 2 (dois) escolhidos pelo Governador do Estado dentre os indicados por entidades de representação de classe dos empregados e dos empregadores. (Redação dada pela Emenda Constitucional nº 38)
 Art. 277. Aos membros natos e aos membros efetivos do Conselho, enquanto no exercício do mandato, são asseguradas as garantias conferidas aos Secretários de Estado e as honras correspondentes a esse posicionamento hierárquico, inclusive, o seu julgamento, nos crimes comuns, pelo Tribunal de Justiça do Estado.
 Parágrafo único. O mandato de Conselheiro se reveste do caráter de gratuidade, sendo o seu exercício considerado de prestação de serviço público de natureza relevante.
 Art. 278. A lei regulará a organização e funcionamento do Conselho Consultivo do Estado.
 Art. 279. Torna-se efetiva, em caso de vacância, a delegação dos serviços notariais e de registro em favor dos substitutos e responsáveis pela titularidade, desde que legalmente investidos na função à data da promulgação desta Constituição. (VIDE ADI nº 469)
 Art. 280. Em cumprimento ao determinado no art. 31 do Ato das Disposições Transitórias da Constituição Federal, ficam estatizadas as serventias do foro judicial, assim definidas em lei, respeitados os direitos dos atuais titulares.
 Parágrafo único. Caberá ao Tribunal de Justiça, na conformidade do art. 96 da Constituição Federal, fixar normas de funcionamento das serventias judiciais, como serviço auxiliar, criando, provendo e fixando vencimentos dos seus titulares.
-Art. 281. Ficam asseguradas as vantagens de que tratam as Leis nº 4.650de 29/11/1984, e 4.835 de 01/07/1986, independentemente de outros benefícios que venham a ser estabelecidos.
+Art. 281. Ficam asseguradas as vantagens de que tratam as Leis nº 4.650 de 29/11/1984, e 4.835 de 01/07/1986, independentemente de outros benefícios que venham a ser estabelecidos.
 Art. 282. As Comissões de Licitação de obras e serviços de órgãos da Administração Estadual terão como membro um representante indicado pelo Sindicato da Construção Civil, na sua jurisdição.
 § 1º Fica proibido, para efeito de licitação, a junção de várias obras num mesmo processo licitatório.
 § 2º Toda e qualquer obra licitada sem os recursos previamente assegurados fica passiva de nulidade, por manifestação de qualquer interessado.
