@@ -169,6 +169,9 @@ PROC = re.compile(r'(?:^|(?<=[.;)”"]) |(?<=; e )|(?<=, e ))((?:[A-Z][\w\[\]]*\
 SEGREDO = re.compile(r'(?:^|(?<=[.;)]) )((?:Processo (?:em|sob) segredo|(?:Rel\.|Relator)).{0,40})')
 
 
+ABREV = re.compile(r'\b(?:Min|Mins|Rel|Des|Dr|Dra|Sr|Sra|Exmo|Exma|Cia|Ltda|Prof|Súm|Res|Dec|Inf|Proc|Cons|Gov|Pres|arts?|incs?|als?|fls?|segs?|min|rel|cf)\.$')
+
+
 def velha(T, e, d, k, i, L):
     P = [p for p in i['cru'] if p]
     if i.get('h'):
@@ -238,7 +241,13 @@ def velha(T, e, d, k, i, L):
     o['v'] = 1
     x = P or i['cru'][-1:]
     b = ''
+    F = []
     for f in re.split(r'(?<=[a-zà-ú)\d”"]{2}\.) (?=[A-ZÀ-Ú"“(])', ' '.join(x)):
+        if F and ABREV.search(F[-1]):      # 'Min.', 'Cia.' não terminam a frase
+            F[-1] += ' ' + f
+        else:
+            F.append(f)
+    for f in F:
         if b and len(b) + len(f) > 340:
             break
         b += (' ' if b else '') + f
