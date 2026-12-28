@@ -86,7 +86,8 @@ def ramos(T):
 
 def paragr(t):
     t = re.sub(r'([^\s.\d]|\d{3})([.;:])(?=(?:\d{1,2}\.){1,3} ?[A-ZÀ-Ú])', r'\1\2\n', t or '')
-    t = re.sub(r'(?<=[.;:])(?=\d{1,2}\) ?[A-ZÀ-Ú]|[a-h]\) ?\w)', '\n', t)
+    t = re.sub(r'(?<=[.;:])(?=\d{1,2}\) ?[A-ZÀ-Ú]|\d\.\d\) ?\w|[a-h]\) ?\w)', '\n', t)
+    t = re.sub(r'(?<=[a-zà-ú)]{3}\.)(?=[A-ZÀ-Ú][a-zà-ú]+ )', '\n', t)
     o = []
     for x in limpo(t):
         x = re.sub(r'\s+([,.;:])(?=\s|$)', r'\1', x).strip()
@@ -96,6 +97,7 @@ def paragr(t):
     return o
 
 
+ESTR = r'[<>�]|&\w+;|\s[,.;]\s|[a-zà-ú]\.[A-ZÀ-Ú][a-zà-ú]|https?:|  '
 num = lambda v, m: int(v) if re.fullmatch(r'\d{1,4}', (v or '').strip()) and 0 < int(v) <= m else 0
 dbr = lambda d, dia: '/'.join(reversed(d.split('-'))) if re.fullmatch(r'20\d\d-\d\d-\d\d', d or '') and '2008' < d <= dia else ''
 
@@ -103,12 +105,14 @@ dbr = lambda d, dia: '/'.join(reversed(d.split('-'))) if re.fullmatch(r'20\d\d-\
 def item(v, dia, ramo):
     te, qu = paragr(v.get('teseFirmada')), paragr(v.get('questaoSubmetidaAJulgamento'))
     s = v['situacao'].strip()
-    r = 'cancelado' if s.startswith('Cancelad') else 'revisado' if s == 'Revisado' else '' if te else 'ainda sem tese'
+    r = 'cancelado' if s.startswith('Cancelad') else 'revisado' if s == 'Revisado' else '' if te else 'sem tese' if s.startswith(('Trânsito', 'Sem Processo')) else 'ainda sem tese'
     t = []
     if te:
-        t += ['#Tese firmada'] + te
+        t += ['#Tese cancelada' if r == 'cancelado' else '#Tese firmada'] + te
     elif r == 'cancelado':
         t += ['Tema cancelado pelo STJ, sem tese em vigor.']
+    elif r == 'sem tese':
+        t += ['O arquivo do STJ não traz tese para este número.']
     else:
         t += ['O STJ ainda não firmou a tese deste tema.']
     if qu:
@@ -157,7 +161,7 @@ def stj(g, S, rel, dia, publica=True):
         for n, v in A:
             r = rm(v['assuntos'], (v.get('orgaoJulgador') or '').strip())
             it, tem = item(v, dia, r)
-            G.setdefault(r if tem else 'Temas cancelados' if it['r'] == 'cancelado' else 'Temas ainda sem tese', []).append(it)
+            G.setdefault('Temas cancelados' if it['r'] == 'cancelado' else r if tem else 'Temas ainda sem tese', []).append(it)
             C[v['situacao'], tem] += 1
         ordem = sorted(x for x in G if not x.startswith('Temas') and x != 'Outras matérias') + [x for x in ('Outras matérias', 'Temas ainda sem tese', 'Temas cancelados') if x in G]
         I = []
@@ -169,8 +173,8 @@ def stj(g, S, rel, dia, publica=True):
         fal = [n for n in range(1, max(ns) + 1) if n not in ns]
         R.append(f'{"OK" if len(ns) == len(set(ns)) and len(fal) < 40 else "REPROVADA"} {nome}: {len(A)}, até {max(ns)}, faltam {fal}; ' + ', '.join(f'{r} {len(G[r])}' for r in ordem))
         R.append('   situações: ' + str(C.most_common(30)))
-        cu = [i['n'] for x in G.values() for i in x if any(len(y) < 12 and y[0] != '#' for y in i['t'])]
-        es = [f"{i['n']}: {y[:60]}" for x in G.values() for i in x for y in i['t'] if re.search(r'[<>�]|&\w+;|\s[,.;]\s|[a-zà-ú]\.[A-ZÀ-Ú][a-zà-ú]', y)]
+        cu = [f"{i['n']}: {y}" for x in G.values() for i in x for y in i['t'] if len(y) < 12 and y[0] != '#']
+        es = [f"{i['n']}: {y[max(0, m.start() - 25):m.end() + 15]}" for x in G.values() for i in x for y in i['t'] for m in [re.search(ESTR, y)] if m]
         R.append(f'   curtos {cu[:20]}; estranhos {len(es)} {es[:25]}')
         for i in [i for x in G.values() for i in x][:3]:
             R.append('   ' + json.dumps(i, ensure_ascii=False)[:1500])
@@ -178,6 +182,102 @@ def stj(g, S, rel, dia, publica=True):
             Z.grava(S, rel, lid, sg, nome, BASE, I, 'Teses do STF e do STJ', 'Superior Tribunal de Justiça, 1 a ' + f'{max(ns):,}'.replace(',', '.'), dia, 'sum')
     open('robo/rel_teses.txt', 'w').write('\n'.join(R))
     rel += [x for x in R if x.startswith(('OK', 'REPROVADA'))]
+
+
+def tab_pdf(g, u):
+    """linhas de uma planilha publicada em PDF; a linha que continua na outra página é juntada"""
+    import subprocess, sys
+    import sumulas as Z
+    try:
+        import pdfplumber
+    except ImportError:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'pdfplumber'], check=True)
+        import pdfplumber
+    Z.baixa(g, u)
+    O = []
+    with pdfplumber.open(io.BytesIO(Z.baixa.b)) as d:
+        inf = str(d.metadata)[:300]
+        for p in d.pages:
+            for T in p.extract_tables():
+                for l in T:
+                    l = [(c or '').strip() for c in l]
+                    if not any(l) or re.match(r'(?i)(n[uú]mero )?tema$', l[0].replace('\n', ' ')):
+                        continue
+                    n = re.match(r'^(\d{1,2}\.\d{3}|\d{1,4})$', l[0])
+                    if n or not O:
+                        O.append(l)
+                    elif not l[0]:
+                        O[-1] = [a + ('\n' if a and b else '') + b for a, b in zip(O[-1] + [''] * 9, l)][:max(len(l), len(O[-1]))]
+                    else:
+                        O.append(l)
+            p.close()
+    return O, inf
+
+
+def une(t):
+    t = re.sub(r'(?<=\w)-\n(?=\w)', '-', t or '')
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def paragr_stf(t):
+    t = une(t)
+    if t[:1] in '"“' and t[-1:] in '"”':
+        t = t[1:-1].strip()
+    t = re.sub(r'(?<=[;.:]) (?:e )?(?=(?:[IVX]{1,5}|\d{1,2}(?:\.\d{1,2})?) ?[-–)] ?\S|\d{1,2}(?:\.\d{1,2})?\. ?[A-ZÀ-Ú]|\([ivx]{1,4}\) |[a-h]\) )', '\n', t)
+    return [x.strip() for x in t.split('\n') if x.strip()]
+
+
+MAT = {'administrativo': 'Direito Administrativo', 'tributário': 'Direito Tributário', 'processual civil': 'Direito Processual Civil', 'civil': 'Direito Civil', 'consumidor': 'Direito do Consumidor', 'previdenciário': 'Direito Previdenciário', 'penal': 'Direito Penal', 'processual penal': 'Direito Processual Penal', 'eleitoral': 'Direito Eleitoral', 'trabalho': 'Direito do Trabalho', 'internacional': 'Direito Internacional', 'ambiental': 'Direito Ambiental', 'constitucional': 'Direito Constitucional'}
+
+
+def stf(g, S, rel, dia, publica=False):
+    R = []
+    A, inf = tab_pdf(g, PDFS['tjsc'])
+    R.append(f'tjsc {inf} {len(A)} linhas, colunas {Counter(map(len, A)).most_common(4)}')
+    B = []
+    for k in ('tjba_transito', 'tjba_julgado'):
+        try:
+            b, i2 = tab_pdf(g, PDFS[k])
+            B += b
+            R.append(f'{k} {i2} {len(b)} linhas, colunas {Counter(map(len, b)).most_common(4)}; ex.: {b[0]}')
+        except Exception as e:
+            R.append(f'{k} falhou {e!r}'[:200])
+    X = {}
+    for l in A:
+        n = l[0].replace('.', '')
+        if n.isdigit() and len(l) >= 7:
+            X.setdefault(int(n), []).append(l)
+        else:
+            R.append(f'  SEM NÚMERO {str(l)[:200]}')
+    ns = sorted(X)
+    R.append(f'temas {len(ns)}, até {ns[-1]}, faltam {[n for n in range(1, ns[-1] + 1) if n not in X]}, repetidos {[n for n in ns if len(X[n]) > 1]}')
+    R.append('situações ' + str(Counter(une(X[n][0][3]) for n in ns).most_common(30)))
+    R.append('matérias ' + str(Counter(une(c) for n in ns for c in X[n][0][6:8]).most_common(60)))
+    nz = lambda t: re.sub(r'[^a-z0-9]', '', une(t).lower())
+    Y = {}
+    for l in B:
+        n = l[0].replace('.', '')
+        if n.isdigit():
+            Y[int(n)] = l
+    ig = dif = 0
+    D = []
+    for n in ns:
+        a = une(X[n][0][5])
+        b = une(Y[n][5]) if n in Y and len(Y[n]) > 5 else ''
+        if a and b and 'http' not in a:
+            if nz(a) == nz(b):
+                ig += 1
+            else:
+                dif += 1
+                D.append(f'  DIF {n}: {a[:170]} || {b[:170]}')
+        elif not a or 'http' in a:
+            D.append(f'  SEM TESE {n} [{une(X[n][0][3])}] {a[:60]} || tjba: {b[:120]}')
+    R.append(f'comparadas: iguais {ig}, diferentes {dif}')
+    R += D
+    json.dump({n: X[n][0] for n in ns}, open('robo/bruto/stf_tjsc.json', 'w'), ensure_ascii=False, indent=0)
+    json.dump(Y, open('robo/bruto/stf_tjba.json', 'w'), ensure_ascii=False, indent=0)
+    open('robo/rel_stf.txt', 'w').write('\n'.join(R))
+    rel.append('STF: ' + R[len(R) - len(D) - 1])
 
 
 def stf_ver(g, S, rel, dia):
