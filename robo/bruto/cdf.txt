@@ -135,7 +135,7 @@ I - os cargos, os empregos e as funções públicas são acessíveis aos brasile
 II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado, em lei, de livre nomeação e exoneração; (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 III - o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;
 IV - durante o prazo improrrogável previsto no edital de convocação, o aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados, para assumir cargo ou emprego na carreira;
-V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e, a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado(a) Inconstitucional pelo(a) ADI 6585 de 17/05/2021)
+V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e [pelo menos cinqüenta por cento dos cargos em comissão], a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado inconstitucional pela ADI 6585 de 17/05/2021)
 VI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 VII - a lei reservará percentual de cargos e empregos públicos para portadores de deficiência, garantindo as adaptações necessárias a sua participação em concursos públicos, bem como definirá critérios de sua admissão;
 VIII - a lei estabelecerá os casos de contratação de pessoal por tempo determinado para atender a necessidade temporária de excepcional interesse público;
@@ -160,7 +160,7 @@ XIX - depende de autorização legislativa, em cada caso, a criação de subsidi
 XX - ressalvada a legislação federal aplicável, ao servidor público do Distrito Federal é proibido substituir, sob qualquer pretexto, trabalhadores de empresas privadas em greve;
 XXI - todo agente público, qualquer que seja sua categoria ou a natureza do cargo, emprego, função, é obrigado a declarar seus bens na posse, exoneração ou aposentaria;
 XXII - lei disporá sobre cargos que exijam exame psicotécnico para ingresso e acompanhamento psicológico para progressão funcional;
-XXIII - aos integrantes da carreira Fiscalização e Inspeção é garantida a independência funcional no exercício de suas atribuições exigido nível superior de escolaridade para ingresso na carreira. (Dispositivo acrescido pelo(a) EMENDA A LEI ORGÂNICA Nº 21, DE 18/12/1997)
+XXIII - aos integrantes da carreira Fiscalização e Inspeção é garantida a independência funcional no exercício de suas atribuições exigido nível superior de escolaridade para ingresso na carreira. (Dispositivo acrescido pelo(a) EMENDA A LEI ORGÂNICA nº 21, DE 18/12/1997)
 § 1º É direito do agente público, entre outros, o acesso à profissionalização e ao treinamento como estímulo à produtividade e à eficiência.
 § 2º A lei estabelecerá a punição do servidor público que descumprir os preceitos estabelecidos neste artigo.
 § 3º São obrigados a fazer declaração pública anual de seus bens, sem prejuízo do disposto no art. 97, os seguintes agentes públicos: (Incluído pela Emenda à Lei Orgânica nº 4/1996)
@@ -174,8 +174,11 @@ VII - Conselheiros do Tribunal de Contas do Distrito Federal; (Incluído pela Em
 VIII - Deputados Distritais; (Incluído pela Emenda à Lei Orgânica nº 4/1996)
 IX - Defensor Público-Geral do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 § 4º Para efeito do limite remuneratório de que trata o inciso XI, não serão computadas as parcelas de caráter indenizatório previstas em lei. (Incluído pela Emenda à Lei Orgânica nº 46/2006)
+§ 5º (Parágrafo declarado inconstitucional pela ADI 6584 de 19/10/2020)
 § 6º Do percentual definido no inciso V deste artigo excluem-se os cargos em comissão dos gabinetes parlamentares e lideranças partidárias da Câmara Legislativa do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 50/2007)
 § 7º Para a privatização ou extinção de empresa pública ou sociedade de economia mista a que se refere o inciso XVIII deste artigo, a lei específica dependerá de aprovação por dois terços dos membros da Câmara Legislativa. (Incluído pela Emenda à Lei Orgânica nº 59/2010)
+I - (Inciso declarado inconstitucional pela ADI 30649-3 de 13/11/2015)
+II - (Inciso declarado inconstitucional pela ADI 30649-3 de 13/11/2015)
 § 8º É proibida a designação para função de confiança ou a nomeação para emprego ou cargo em comissão, incluídos os de natureza especial, de pessoa condenada, em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso do prazo de 8 anos após o cumprimento da pena, salvo se sobrevier decisão judicial pela absolvição do réu ou pela extinção da punibilidade, por: (Redação dada pela Emenda à Lei Orgânica nº 113/2019)
 I - ato tipificado como causa de inelegibilidade prevista na legislação eleitoral; (Incluído pela Emenda à Lei Orgânica nº 113/2019)
 II - prática de crimes previstos na Lei federal nº 8.069, de 13/07/1990 - Estatuto da Criança e do Adolescente; (Incluído pela Emenda à Lei Orgânica nº 113/2019)
@@ -183,13 +186,14 @@ III - prática de crimes previstos na Lei federal nº 10.741, de 01/10/2003 - Es
 IV - prática de crimes previstos na Lei nº 11.340, de 07/08/2006 - Lei Maria da Penha. (Incluído pela Emenda à Lei Orgânica nº 113/2019)
 § 9º Fica vedada a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada, na administração pública direta e indireta em qualquer dos Poderes do Distrito Federal, compreendido na vedação o ajuste mediante designações recíprocas. (Incluído pela Emenda à Lei Orgânica nº 67/2013)
 § 10. A vedação de que trata o § 9º não se aplica aos ocupantes de cargo efetivo da carreira em cuja estrutura esteja o cargo em comissão ou a função gratificada ocupada. (Incluído pela Emenda à Lei Orgânica nº 67/2013)
+§ 11. (Parágrafo declarado inconstitucional pela ADI 23917-7 de 25/09/2014)
 § 12. A lei deve dispor sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 § 13. A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração pública pode ser ampliada mediante contrato, a ser firmado entre seus administradores e o Poder Público, que tenha por objeto a fixação de metas de desempenho para o órgão ou a entidade, cabendo à lei dispor sobre: (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 I - prazo de duração do contrato; (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 II - controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes; (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 III - remuneração do pessoal. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 § 14. É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 da Constituição Federal com a remuneração ou subsídio de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Lei Orgânica, os cargos eletivos e os cargos em comissão declarados, em lei, de livre nomeação e exoneração. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
-"XXIV – a carreira Políticas Públicas e Gestão Governamental é reconhecida como típica de Estado, de caráter estratégico, integrante do Ciclo de Gestão do Distrito Federal, garantindo aos seus integrantes a transversalidade no exercício das atribuições de planejamento estratégico institucional, formulação, implementação, monitoramento e avaliação das políticas públicas do Distrito Federal; (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+XXIV - a carreira Políticas Públicas e Gestão Governamental é reconhecida como típica de Estado, de caráter estratégico, integrante do Ciclo de Gestão do Distrito Federal, garantindo aos seus integrantes a transversalidade no exercício das atribuições de planejamento estratégico institucional, formulação, implementação, monitoramento e avaliação das políticas públicas do Distrito Federal; (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 XXV - a carreira Atividades de Defesa do Consumidor do Distrito Federal é reconhecida como carreira típica de Estado, em razão do exercício de atribuições permanentes, essenciais, técnicas e finalísticas relacionadas à proteção e defesa do consumidor, à fiscalização das relações de consumo, ao exercício do poder de polícia administrativa, à instrução de processos administrativos, à mediação de conflitos consumeristas, à orientação e educação para o consumo e à implementação das políticas públicas de defesa do consumidor no Distrito Federal, observado o disposto na legislação específica." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 Art. 20. As pessoas jurídicas de direito público e as de direito privado, prestadoras de serviços públicos, responderão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
 Art. 21. É vedado discriminar ou prejudicar qualquer pessoa pelo fato de haver litigado ou estar litigando contra os órgãos públicos do Distrito Federal, nas esferas administrativa ou judicial.
@@ -198,7 +202,7 @@ Art. 22. Os atos da administração pública de qualquer dos Poderes do Distrito
 I - os atos administrativos são públicos, salvo quando a lei, no interesse da administração, impuser sigilo;
 II - a administração é obrigada a fornecer certidão ou cópia autenticada de atos, contratos e convênios administrativos a qualquer interessado, no prazo máximo de trinta dias, sob pena de responsabilidade de autoridade competente ou servidor que negar ou retardar a expedição;
 III - é garantida a gratuidade da expedição da primeira via da cédula de identidade pessoal; (Redação dada pela Emenda à Lei Orgânica nº 19/1997)
-IV - (Revogado)
+IV - (Revogado ou sem efeito, conforme a publicação oficial)
 VI - a todos são assegurados a razoável duração do processo administrativo e os meios que garantam a celeridade de sua tramitação. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 V - a publicidade dos atos, programas, obras, serviços e as campanhas dos órgãos e entidades da administração pública, ainda que não custeada diretamente pelo erário, obedecerá ao seguinte:
 ter caráter educativo, informativo ou de orientação social, dela não podendo constar símbolos, expressões, nomes ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
@@ -210,7 +214,7 @@ ser suspensa noventa dias antes das eleições, ressalvadas aquelas essenciais a
 I - as reclamações relativas à prestação dos serviços públicos em geral, assegurada a manutenção de serviços de atendimento ao usuário e a avaliação periódica externa e interna da qualidade dos serviços; (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 II - o acesso dos usuários a registros administrativos e informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII, da Constituição Federal; (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 III - a representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
-§ 5º (Revogado)
+§ 5º (Declarado inconstitucional pela ADI 6522 de 04/08/2020)
 § 6º Também não caracteriza promoção pessoal a inclusão em material de divulgação parlamentar do nome do autor que teve a iniciativa do ato, programa, obra ou serviço públicos, incluídos os decorrentes de emendas à lei orçamentária anual. (Incluído pela Emenda à Lei Orgânica nº 114/2019) (Dada interpretação conforme pelo(a) ADI 6522 de 04/08/2020)
 Art. 23. A administração pública é obrigada a:
 I - atender a requisições judiciais nos prazos fixados pela autoridade judiciária;
@@ -223,7 +227,6 @@ Art. 25. Os serviços públicos constituem dever do Distrito Federal e serão pr
 Art. 26. Observada a legislação federal, as obras, compras, alienações e serviços da administração serão contratados mediante processo de licitação pública, nos termos da lei.
 Art. 27. Os atos de improbidade administrativa importarão suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
 Art. 28. É vedada a contratação de obras e serviços públicos sem prévia aprovação do respectivo projeto, sob pena de nulidade do ato de contratação.
-Art. 29. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 Art. 30. Lei disporá sobre participação popular na fiscalização da prestação dos serviços públicos do Distrito Federal.
 Seção III
 Da Administração Tributária
@@ -296,15 +299,14 @@ d) aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher, com 
 § 8º O tempo de serviço prestado sob o regime de aposentadoria especial será computado da mesma forma, quando o servidor ocupar outro cargo de regime idêntico, ou pelo critério da proporcionalidade, quando se tratar de regimes diversos, na forma da lei.
 Art. 42. É assegurada a participação de servidores públicos na gerência de fundos e entidades para os quais contribui, na forma da lei.
 Art. 43. Será concedida licença para atendimento de filho, genitor e cônjuge doente, a homem ou mulher, mediante comprovação por atestado médico da rede oficial de saúde do Distrito Federal.
-Parágrafo único. (Revogado)
+Parágrafo único. (declarado inconstitucional pela ADI 27902-3 de 30/06/2016)
 Art. 44. Ao servidor público da administração direta, autárquica e fundacional do Distrito Federal, fica assegurado:
 I - percebimento de adicional de um por cento por ano de serviço público efetivo, nos termos da lei;
 II - contagem, para todos os efeitos legais, do período em que o servidor estiver de licença concedida por junta médica oficial;
 III - contagem recíproca, para efeito de aposentadoria, do tempo de contribuição na administração pública e na atividade privada, rural e urbana, na forma prevista no art. 201, § 9º, da Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 Parágrafo único. Ficam assegurados os benefícios constantes do art. 35, III, IV e V, e do art. 43 desta Lei Orgânica aos servidores das empresas públicas e das sociedades de economia mista do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 96/2016)
 CAPÍTULO VII
-DOS SERVIDORES PÚBLICOS MILITARES
-Art. 45. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
+DOS SERVIDORES PÚBLICOS MILITARES (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 CAPÍTULO VIII
 DOS BENS DO DISTRITO FEDERAL
 Art. 46. São bens do Distrito Federal:
@@ -317,7 +319,7 @@ Art. 47. Os bens do Distrito Federal declarados inservíveis em processo regular
 Art. 48. O uso de bens do Distrito Federal por terceiros poderá ser feito mediante concessão administrativa de uso, permissão ou autorização, conforme o caso e o interesse público, na forma da lei.
 Art. 49. A aquisição por compra ou permuta, bem como a alienação dos bens imóveis do Distrito Federal dependerão de prévia avaliação e autorização da Câmara Legislativa, subordinada à comprovação da existência de interesse público e à observância da legislação pertinente à licitação.
 Art. 50. O Governador encaminhará, anualmente, à Câmara Legislativa relatório do qual conste a identificação dos bens do Distrito Federal objeto de concessão ou permissão de uso no exercício, assim como sua destinação e beneficiário.
-Parágrafo Único. O descumprimento do disposto neste artigo importa crime de responsabilidade.
+Parágrafo único. O descumprimento do disposto neste artigo importa crime de responsabilidade.
 Art. 51. Os bens do Distrito Federal destinar-se-ão prioritariamente ao uso público, respeitadas as normas de proteção ao meio ambiente, ao patrimônio histórico, cultural, arquitetônico e paisagístico, e garantido o interesse social.
 § 1º Os bens públicos tornar-se-ão indisponíveis ou disponíveis por meio de afetação ou desafetação, respectivamente, nos termos da lei.
 § 2º A desafetação, por lei específica, só será admitida em caso de comprovado interesse público, após ampla audiência à população interessada.
@@ -350,7 +352,7 @@ V - efetuar a cobrança judicial das dívidas para com a Câmara Legislativa. (I
 § 2º O ingresso na carreira de Procurador da Câmara Legislativa far-se-á mediante Concurso público de provas e títulos. (Incluído pela Emenda à Lei Orgânica nº 9/1996)
 § 3º A Câmara Legislativa do Distrito Federal regulamentará a organização e o funcionamento da sua Procuradoria-Geral e da respectiva carreira de Procurador da Câmara Legislativa. (Redação dada pela Emenda à Lei Orgânica nº 14/1997)
 § 4º A Câmara Legislativa disporá, ainda, sobre o funcionamento da sua Procuradoria-Geral até que sejam providos por concurso público os respectivos cargos daquele órgão. (Incluído pela Emenda à Lei Orgânica nº 14/1997)
-"Art. 57-A. A carreira Legislativa da Câmara Legislativa do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das atividades institucionais do Poder Legislativo." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+Art. 57-A. A carreira Legislativa da Câmara Legislativa do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das atividades institucionais do Poder Legislativo." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 Seção II
 Das Atribuições da Câmara Legislativa.
 Art. 58. Cabe à Câmara Legislativa, com a sanção do Governador, não exigida esta para o especificado no art. 60 desta Lei Orgânica, dispor sobre todas as matérias de competência do Distrito Federal, especialmente sobre:
@@ -398,7 +400,7 @@ XX - aprovar previamente a indicação ou destituição do Procurador-Geral do D
 XXI - convocar o Procurador-Geral do Distrito Federal e o Defensor Público-Geral do Distrito Federal a prestar informações sobre assuntos previamente determinados, no prazo de trinta dias, sujeitando-se estes às penas da lei por ausência injustificada; (Redação dada pela Emenda à Lei Orgânica nº 61/2012)
 XXII - declarar a perda do mandato do Governador e do Vice-Governador;
 XXIII - autorizar, por dois terços dos seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretário de Estado do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-XXIV - processar o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Expressão Declarado(a) Inconstitucional pelo(a) ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e [Secretários de Governo] Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 XXV - processar e julgar o Procurador-Geral nos crimes de responsabilidade;
 XXVI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 XXVII - aprovar previamente, em votação ostensiva, após argüição pública, a escolha dos membros do conselho de Governo indicados pelo Governador; (Redação dada pela Emenda à Lei Orgânica nº 47/2006)
@@ -414,7 +416,6 @@ XXXVI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 XXXVII - emendar a Lei Orgânica, promulgar leis, nos casos de silêncio do Governador, expedir decretos legislativos e resoluções;
 XXXVIII - regulamentar as formas de participação popular previstas nesta Lei Orgânica;
 XXXIX - indicar membros do Conselho de Governo, nos termos do art. 108, V;
-XL - (Revogado pela Emenda à Lei Orgânica nº 28/1999)
 XL - conceder título de cidadão benemérito ou honorário, nos termos do regimento interno;
 XLII - autorizar referendo e convocar plebiscito. (Incluído pela Emenda à Lei Orgânica nº 25/1998)
 § 1º Em sua função fiscalizadora, a Câmara Legislativa observará, no que couber, o disposto nos arts. 70 a 75 da Constituição Federal.
@@ -573,9 +574,9 @@ V - a lei que dispõe sobre as atribuições do Vice-Governador do Distrito Fede
 VI - a lei que dispõe sobre a organização do sistema de educação do Distrito Federal;
 VII - a lei de organização da previdência dos servidores públicos do Distrito Federal;
 VIII - a lei que dispõe sobre o plano diretor de ordenamento territorial do Distrito Federal;
-IX — a lei que dispõe sobre a Lei de Uso e Ocupação do Solo; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-X — a lei que dispõe sobre o Plano de Preservação do Conjunto Urbanístico de Brasília; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-XI — a lei que dispõe sobre o Plano de Desenvolvimento Local; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+IX - a lei que dispõe sobre a Lei de Uso e Ocupação do Solo; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+X - a lei que dispõe sobre o Plano de Preservação do Conjunto Urbanístico de Brasília; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+XI - a lei que dispõe sobre o Plano de Desenvolvimento Local; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 XII - a lei de organização e funcionamento da Defensoria Pública do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 61/2012)
 Subseção III
 Da Iniciativa Popular
@@ -657,8 +658,7 @@ III - conceder licença, férias e outros afastamentos a Conselheiros e Auditore
 IV - propor à Câmara Legislativa a criação, transformação e extinção de cargos e a fixação dos respectivos vencimentos;
 V - elaborar sua proposta orçamentária, observados os princípios estabelecidos na lei de diretrizes orçamentárias.
 Art. 84-A. O Tribunal de Contas do Distrito Federal é representado por seu Presidente e, judicialmente, por sua Procuradoria-Geral. (Incluído pela Emenda à Lei Orgânica nº 95/2016)
-§ 1º (Revogado)
-I - (Revogado)
+§ 1º (Declarado inconstitucional pela ADI 4362 de 24/08/2001)
 II - promover a defesa do Tribunal de Contas do Distrito Federal, requerendo a qualquer órgão, entidade ou tribunal as medidas de interesse da Justiça, da Administração e do Erário; (Incluído pela Emenda à Lei Orgânica nº 95/2016)
 III - promover a uniformização da jurisprudência administrativa e a compilação da legislação de interesse do Tribunal de Contas do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 95/2016)
 § 2º O ingresso no cargo de Procurador do Tribunal de Contas do Distrito Federal é feito mediante concurso público de provas e títulos. (Incluído pela Emenda à Lei Orgânica nº 95/2016)
@@ -732,8 +732,8 @@ XXV - decretar situação de emergência e estado de calamidade pública no Dist
 XXVI - pratica os demais atos de administração, nos limites da competência do Poder Executivo;
 XXVII - nomear, dispensar, exonerar, demitir e destituir servidores da administração pública direta, autárquica e fundacional. (Redação dada pela Emenda à Lei Orgânica nº 64/2013)
 XXVIII - nomear e destituir o Defensor Público-Geral do Distrito Federal, na forma da lei; (Incluído pela Emenda à Lei Orgânica nº 61/2012)
-XXIX - (Revogado)
-Parágrafo único. (Revogado)
+XXIX - (declarado inconstitucional pela ADI 2017 00 2 0221743 de 07/11/2017)
+Parágrafo único. (declarado inconstitucional pela ADI 2017 00 2 0221743 de 07/11/2017)
 Seção III
 Da Responsabilidade do Governador
 Art. 101. São crimes de responsabilidade os atos do Governador do Distrito Federal que atentem contra a Constituição Federal, esta Lei Orgânica e, especialmente, contra:
@@ -759,9 +759,9 @@ VII - o cumprimento das leis e decisões judiciais. (Incluído pela Emenda à Le
 § 4º Após admitida a denúncia pela Câmara Legislativa a autoridade será afastada imediatamente de seu cargo. (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 § 5º Aos ex-governadores e aos ex-ocupantes dos cargos referidos no caput, aplica-se o disposto no § 1º quando a convocação referir-se a atos praticados no período de mandato ou gestão dos respectivos cargos. (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 Art. 102. Qualquer cidadão, partido político, associação ou entidade sindical poderá denunciar à Câmara Legislativa o Governador, o Vice-Governador e os Secretário de Estado do Distrito Federal por crime de responsabilidade. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-Art. 103. contra o Governador,, será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns,. (Expressão Declarado(a) Inconstitucional pelo(a) ADI 3466 de 12/04/2005) (Expressão Declarado(a) Inconstitucional pelo(a) ADI 4362 de 24/08/2001)
+Art. 103. [Admitida acusação] contra o Governador, [por dois terços da Câmara Legislativa], será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, [ou perante a própria Câmara Legislativa, nos crimes de responsabilidade]. (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Expressão Declarado inconstitucional pela ADI 4362 de 24/08/2001)
 § 1º O Governador ficará suspenso de suas funções:
-I - (Revogado)
+I - (Declarado inconstitucional pela ADI 4362 de 24/08/2001)
 II - nos crimes de responsabilidade, após a instauração do processo pela Câmara Legislativa.
 § 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Governador, sem prejuízo do regular prosseguimento do processo.
 § 3º Enquanto não sobrevier sentença condenatória nas infrações comuns, o Governador não estará sujeito a prisão.
@@ -799,7 +799,7 @@ Da Procuradoria-Geral do Distrito Federal
 Art. 110. A Procuradoria Geral é o órgão central do sistema jurídico do Poder Executivo, de natureza permanente, na forma do art. 132 da Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 9/1996)
 Art. 111. São funções institucionais da Procuradoria-Geral do Distrito Federal: (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 Nota
-http://portal.stf.jus.br/processos/detalhe.asp?incidente=1658190 (Expressão " no âmbito de Poder Executivo" Declarado(a) Inconstitucional pelo(a) ADI 1557 de 21/01/1997)
+http://portal.stf.jus.br/processos/detalhe.asp?incidente=1658190 (Expressão " no âmbito de Poder Executivo" Declarado inconstitucional pela ADI 1557 de 21/01/1997)
 I - representar o Distrito Federal judicial e extra-judicialmente;
 II - representar a Fazenda Pública perante os Tribunais de Contas da União, do Distrito Federal e Juntas de Recursos Fiscais;
 III - promover a defesa da Administração Pública, requerendo a qualquer órgão, entidade ou tribunal as medidas de interesse da Justiça, da Administração e do Erário;
@@ -850,20 +850,20 @@ Art. 119. À Polícia Civil, órgão permanente dirigido por delegado de políci
 § 1º São princípios institucionais da Polícia Civil unidade, indivisibilidade, legalidade, moralidade, impessoalidade, hierarquia funcional, disciplina e unidade de doutrina e de procedimentos. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 § 2º (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 § 3º (Revogado pela Emenda à Lei Orgânica nº 80/2014)
-§ 4º (Revogado)
+§ 4º (Declarado inconstitucional pela ADI 5579 de 25/08/2016)
 § 5º Os Institutos de Criminalística, de Medicina Legal e de Identificação compõem a estrutura administrativa da Polícia Civil, devendo seus dirigentes ser escolhidos entre os integrantes do quadro funcional do respectivo instituto.
 § 6º A função de policial civil é considerada de natureza técnica.
 § 7º O ingresso na carreira de policial civil do Distrito Federal é feito na forma da lei. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 § 8º As atividades desenvolvidas nos Institutos de Criminalística, de Medicina Legal e de Identificação são consideradas de natureza técnico-científica.
 § 9º Aos integrantes das categorias de perito criminal, médico legista e perito papiloscopista é garantida a independência funcional na elaboração dos laudos periciais. (Redação dada pela Emenda à Lei Orgânica nº 34/2001)
-§ 10. (Revogado)
-§ 11. (Revogado)
+§ 10. (declarado inconstitucional pela ADI 24735-5 de 23/09/2015)
+§ 11. (declarado inconstitucional pela ADI 24735-5 de 23/09/2015)
 § 12. É assegurado, pelo menos 1 vez ao ano ou quando da nomeação por concurso público, o concurso de remoção interno, na hipótese em que o número de interessados seja superior ao número de vagas, com critérios objetivos, pretéritos e determinados na Polícia Civil do Distrito Federal para todos os cargos e carreiras. (Incluído pela Emenda à Lei Orgânica nº 98/2016)
 § 13. O concurso de remoção de que trata o § 12 abrange todas as unidades e seções da Polícia Civil do Distrito Federal, excetuando-se apenas as funções comissionadas. (Incluído pela Emenda à Lei Orgânica nº 98/2016)
 § 14. É obrigatória a comprovação dos pré-requisitos objetivos e determinados exigidos de cada função para lotação pelo concurso de remoção. (Incluído pela Emenda à Lei Orgânica nº 98/2016)
 § 15. Aos integrantes das categorias de agente de polícia, agente policial de custódia e escrivão de polícia é garantida a independência funcional na elaboração e no conteúdo dos atos legais delegados ou próprios sob sua responsabilidade. (Incluído pela Emenda à Lei Orgânica nº 98/2016)
-§ 16. (Revogado)
-Art. 119-A. (Revogado)
+§ 16. (Declarado inconstitucional pela ADI 002979-6 de 08/05/2019)
+Art. 119-A. (declarado inconstitucional pela ADI 24735-5 de 23/09/2015)
 Seção II
 Da Polícia Militar
 Art. 120. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
@@ -884,9 +884,7 @@ Art. 124-A. O Departamento de Trânsito do Distrito Federal e o Departamento de 
 § 2º O Departamento de Estradas de Rodagem do Distrito Federal, entidade autárquica integrante do Sistema Nacional de Trânsito, com personalidade jurídica própria e autonomia administrativa, financeira e técnica, está vinculado à secretaria responsável pelo transporte do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 119/2020)
 § 3º Compete ao Departamento de Trânsito do Distrito Federal e ao Departamento de Estradas e Rodagem do Distrito Federal, no âmbito de suas respectivas esferas de atuação, o exercício do poder de polícia administrativa e a fixação dos preços públicos a serem cobrados pelos serviços administrativos prestados aos usuários, cabendo a lei ordinária a fixação das demais competências das entidades executivas de trânsito e rodoviária do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 119/2020)
 Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 119/2020)
-§ 1º (Revogado pela Emenda à Lei Orgânica nº 64/2013)
-§ 2º (Revogado pela Emenda à Lei Orgânica nº 64/2013)
-Art. 124-B. (Revogado)
+Art. 124-B. (declarado inconstitucional pela ADI 24292-8 de 16/09/2015)
 TÍTULO IV
 DA TRIBUTAÇÃO E DO ORÇAMENTO DO DISTRITO FEDERAL
 CAPÍTULO I
@@ -939,10 +937,10 @@ VII - estabelecer diferença tributária entre bens e serviços de qualquer natu
 § 2º As vedações do inciso VI, a, e as do parágrafo anterior não se aplicam a patrimônio, renda e serviços relacionados com a exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento, de preços ou tarifas pelo usuário, nem exoneram o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
 § 3º As vedações do inciso VI, alíneas b e c, compreendem somente patrimônio, renda e serviços relacionados com as finalidades essenciais das entidades nelas mencionadas.
 § 4º Os projetos de lei que instituam ou majorem tributos só podem ser apreciados pela Câmara Legislativa, no mesmo exercício financeiro, se a ela encaminhados antes de noventa dias de seu encerramento, ressalvados os casos: (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
-I - (Revogado)
-II - (Revogado)
-III - (Revogado)
-IV - (Revogado)
+I - (declarado inconstitucional pela ADI 23947-9 de 14/06/2016)
+II - (declarado inconstitucional pela ADI 23947-9 de 14/06/2016)
+III - (declarado inconstitucional pela ADI 23947-9 de 14/06/2016)
+IV - (declarado inconstitucional pela ADI 23947-9 de 14/06/2016)
 § 5º A vedação prevista no inciso III, b, não se aplica à contribuição previdenciária de que trata o art. 125, V. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 § 6º A vedação prevista no inciso III, c, não se aplica à fixação da base de cálculo: (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 I - do imposto sobre propriedade de veículos automotores; (Incluído pela Emenda à Lei Orgânica nº 80/2014)
@@ -1117,13 +1115,7 @@ b) com os dispositivos do texto do projeto de lei.
 § 11. As receitas próprias de órgãos, fundos, autarquias e fundações instituídas ou mantidas pelo Poder Público, bem como as das empresas públicas e sociedades de economia mista, serão programadas para atender preferencialmente gastos com pessoal e encargos sociais; amortizações, juros e demais encargos da dívida; contrapartida de financiamentos ou outros encargos de sua manutenção e investimentos prioritários; respeitadas as peculiaridades de cada um.
 § 12. Não tendo o Legislativo recebido a proposta de orçamento anual até a data prevista no § 3º, será considerado como projeto a lei orçamentária vigente, com seus valores iniciais, monetariamente atualizados pela aplicação do índice inflacionário oficial.
 § 13. Na oportunidade da apreciação e votação da lei orçamentária anual, o Poder Executivo colocará à disposição do Poder Legislativo todas as informações sobre o endividamento do Distrito Federal, sem prejuízo do disposto no art. 146, § 4º.
-§ 14. (Revogado)
-I - (Revogado)
-II - (Revogado)
-III - (Revogado)
-IV - (Revogado)
-a) (Revogado)
-b) (Revogado)
+§ 14. (declarado inconstitucional pela ADI 23917-7 de 25/09/2014)
 § 15. As emendas individuais dos Deputados Distritais ao projeto de lei orçamentária anual são aprovadas até o limite de 2% da receita corrente líquida nele estimada. (Incluído pela Emenda à Lei Orgânica nº 85/2014)
 § 16. Ressalvado impedimento de ordem técnica ou jurídica, é obrigatória a execução orçamentária e financeira dos programas de trabalho incluídos por emendas individuais dos Deputados Distritais ao projeto de lei orçamentária anual ou aos projetos que modifiquem a lei orçamentária anual: (Incluído pela Emenda à Lei Orgânica nº 85/2014)
 I - quando destinadas a investimentos, manutenção e desenvolvimento do ensino ou a ações e serviços públicos de saúde, infraestrutura urbana e assistência social e destinadas à criança e ao adolescente; (Redação dada pela Emenda à Lei Orgânica nº 118/2020)
@@ -1181,7 +1173,7 @@ VII - redução das desigualdades econômico-sociais;
 VIII - busca do pleno emprego;
 IX - integração com a região do entorno do Distrito Federal;
 X - fomento à inovação, dando-se prioridade à pesquisa em desenvolvimento científico e tecnológico superior e, principalmente, ao ensino técnico profissionalizante. (Incluído pela Emenda à Lei Orgânica nº 72/2014)
-Parágrafo Único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.
+Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.
 Seção II
 Da Disciplina da Atividade Econômica
 Art. 159. O Poder Público só participará diretamente na exploração da atividade econômica nos casos previstos na Constituição Federal e, na forma da lei, como agente indutor do desenvolvimento sócio-econômico do Distrito Federal, em investimentos de caráter estratégico ou para atender relevante interesse coletivo.
@@ -1436,7 +1428,7 @@ III - a promoção regular de estudos e pesquisas sobre saúde do trabalhador;
 IV - a proibição de exigência de atestado de esterilização, de teste de gravidez e de anti-HIV como condição para admissão ou permanência no emprego;
 V - a intervenção com finalidade de interromper as atividades em locais de trabalho comprovadamente insalubres, de risco ou que tenham provocado graves danos à saúde do trabalhador.
 Art. 214. A política de recursos humanos para o SUS será, nos termos da lei federal, organizada e formalizada articuladamente com as instituições governamentais de ensino e de saúde, com aprovação pela Câmara Legislativa.
-Parágrafo Único. O plano de carreira da área de saúde da administração pública direta, indireta e fundacional deverá garantir a admissão por concurso público.
+Parágrafo único. O plano de carreira da área de saúde da administração pública direta, indireta e fundacional deverá garantir a admissão por concurso público.
 Art. 215. O Sistema Único de Saúde do Distrito Federal contará, sem prejuízo das funções do Poder Legislativo, com três instâncias colegiadas e definidas na forma da lei:
 I - a Conferência de Saúde;
 II - o Conselho de Saúde;
@@ -1617,11 +1609,11 @@ Art. 258. A comunicação é bem social a serviço da pessoa humana, dia realiza
 Parágrafo único. Todo cidadão tem direito à liberdade de opinião e de expressão, incluída a liberdade de procurar, receber e transmitir informações e ideias pelos meios disponíveis, observado o disposto na Constituição Federal.
 Art. 259. A atuação dos meios de comunicação estatais e daqueles direta ou indiretamente vinculados ao Poder Público caracterizar-se-á pela independência editorial dos poderes constituídos, assegurada a possibilidade de expressão e confronto de correntes de opinião.
 Art. 260. É responsabilidade do Poder Público a promoção da cultura regional e o estímulo à produção independente que objetive sua divulgação.
-Parágrafo Único. A regionalização da produção cultural, artística e jornalística dar-se-á conforme o estabelecido em lei.
+Parágrafo único. A regionalização da produção cultural, artística e jornalística dar-se-á conforme o estabelecido em lei.
 Art. 261. O Poder Público manterá o Conselho de Comunicação Social do Distrito Federal, integrado por representantes de entidades da sociedade civil e órgãos governamentais vinculados ao Poder Executivo, conforme previsto em legislação complementar.
 Parágrafo único. O Conselho de Comunicação Social do Distrito Federal dará assessoramento ao Poder Executivo na formulação e acompanhamento da política regional de comunicação social.
 Art. 262. As emissoras de televisão pertencentes ao Poder Público terão intérpretes ou legendas para deficientes auditivos sempre que transmitirem noticiários e comunicações oficiais.
-Parágrafo Único. O Poder Público implantará sistemas de aprendizagem e comunicação destinados a portadores de deficiência visual e auditiva, de maneira a atender a suas necessidades educacionais e sociais, em conformidade com o art. 232.
+Parágrafo único. O Poder Público implantará sistemas de aprendizagem e comunicação destinados a portadores de deficiência visual e auditiva, de maneira a atender a suas necessidades educacionais e sociais, em conformidade com o art. 232.
 CAPÍTULO VI
 DA DEFESA DO CONSUMIDOR
 Art. 263. Cabe ao Poder Público, com a participação da comunidade e na forma da lei, promover a defesa do consumidor, mediante:
@@ -1846,19 +1838,19 @@ Art. 316. O Distrito Federal terá, como instrumento básico das políticas de o
 Art. 317. O Plano Diretor de Ordenamento Territorial do Distrito Federal abrangerá todo o espaço físico do território e estabelecerá o macrozoneamento com critérios e diretrizes gerais para uso e ocupação do solo, definirá estratégias de intervenção sobre o território, apontando os programas e projetos prioritários, bem como a utilização dos instrumentos de ordenamento territorial e de desenvolvimento urbano. (Redação dada pela Emenda à Lei Orgânica nº 49/2007)
 § 1º O Plano Diretor de Ordenamento Territorial do Distrito Federal tem como princípio assegurar a função social da propriedade, mediante o atendimento das necessidades dos cidadãos quanto à qualidade de vida, à preservação do meio ambiente, à justiça social e ao desenvolvimento das atividades econômicas. (Redação dada pela Emenda à Lei Orgânica nº 49/2007)
 § 2º O Plano Diretor de Ordenamento Territorial do Distrito Federal deverá conter, no mínimo: (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-I — densidades demográficas para a macrozona urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-II — delimitação das zonas especiais de interesse social; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-III — delimitação das áreas urbanas onde poderão ser aplicados parcelamento, edificação ou utilização compulsórios; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-IV — delimitação das Unidades de Planejamento Territorial; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-V — limites máximos a serem atingidos pelos coeficientes de aproveitamento da macrozona urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-VI — definição de áreas nas quais poderão ser aplicados os seguintes instrumentos: (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+I - densidades demográficas para a macrozona urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+II - delimitação das zonas especiais de interesse social; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+III - delimitação das áreas urbanas onde poderão ser aplicados parcelamento, edificação ou utilização compulsórios; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+IV - delimitação das Unidades de Planejamento Territorial; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+V - limites máximos a serem atingidos pelos coeficientes de aproveitamento da macrozona urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+VI - definição de áreas nas quais poderão ser aplicados os seguintes instrumentos: (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 a) direito de preempção; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 b) outorga onerosa do direito de construir; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 c) outorga onerosa da alteração de uso; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 d) operações urbanas consorciadas; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 e) transferência do direito de construir; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-VII — caracterização da zona que envolve o conjunto urbano tombado em limite compatível com a visibilidade e a ambiência do bem protegido; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-VIII — sistema de gerenciamento, controle, acompanhamento e avaliação do plano. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+VII - caracterização da zona que envolve o conjunto urbano tombado em limite compatível com a visibilidade e a ambiência do bem protegido; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+VIII - sistema de gerenciamento, controle, acompanhamento e avaliação do plano. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 3º O Plano Diretor de Ordenamento Territorial deverá considerar as restrições estabelecidas para as Unidades de Conservação instituídas no território do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 4º O Plano Diretor de Ordenamento Territorial do Distrito Federal obedecerá às demais diretrizes e recomendações da Lei Federal para a Política Urbana Nacional. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 5º O Plano Diretor de Ordenamento Territorial do Distrito Federal terá vigência de 10 (dez) anos, passível de revisão a cada 5 (cinco) anos, observado o disposto no art. 320 desta Lei Orgânica. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
@@ -1870,9 +1862,9 @@ Art. 319. Os Planos de Desenvolvimento Local tratarão das questões específica
 § 1º Os Planos de Desenvolvimento Local serão elaborados por Unidades de Planejamento Territorial, a partir do agrupamento das Regiões Administrativas definidas no Plano Diretor de Ordenamento Territorial, em função da forma e da natureza das relações sociais e suas interações espaciais, além de fatores socioeconômicos, urbanísticos e ambientais. (Redação dada pela Emenda à Lei Orgânica nº 49/2007)
 § 2º Os Planos de Desenvolvimento Local serão elaborados e encaminhados à Câmara Legislativa do Distrito Federal pelo Poder Executivo, no prazo máximo de 3 (três) anos, a partir da data de vigência do Plano Diretor de Ordenamento Territorial. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 3º Os Planos de Desenvolvimento Local terão como conteúdo mínimo: (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-I — projetos especiais de intervenção urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-II — indicação de prioridades e metas das ações a serem executadas; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
-III — previsões orçamentárias relativas aos serviços e às obras a serem realizados. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+I - projetos especiais de intervenção urbana; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+II - indicação de prioridades e metas das ações a serem executadas; (Incluído pela Emenda à Lei Orgânica nº 49/2007)
+III - previsões orçamentárias relativas aos serviços e às obras a serem realizados. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 4º Os Planos de Desenvolvimento Local serão elaborados pelo Poder Executivo, para o período de 5 (cinco) anos, passíveis de revisão a cada ano, por iniciativa do Poder Executivo ou por iniciativa popular, mediante lei complementar específica, desde que comprovado o interesse público. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 § 5º O prazo de vigência do Plano de Desenvolvimento Local poderá ser prorrogado, mediante lei complementar específica de iniciativa do Poder Executivo, por até cinco anos, dentro da vigência do Plano Diretor de Ordenamento Territorial. (Incluído pela Emenda à Lei Orgânica nº 49/2007)
 Art. 320. Só serão admitidas modificações no Plano Diretor de Ordenamento Territorial, em prazo diferente do estabelecido no art. 317, § 5º, para adequação ao zoneamento ecológico econômico, por motivos excepcionais e por interesse público comprovado. (Redação dada pela Emenda à Lei Orgânica nº 49/2007)
@@ -1920,7 +1912,6 @@ Parágrafo único. As cooperativas habitacionais de trabalhadores terão priorid
 Art. 329. Lei disporá sobre contratos de transferência de posse e domínio para os imóveis urbanos em programas habitacionais promovidos pelo Poder Público, observadas as seguintes condições:
 I - o título de transferência de posse e de domínio, conforme o caso, será conferido a homem ou mulher, independentemente do estado civil;
 II - será vedada a transferência de posse àquele que, já beneficiado, a tenha transferido para outrem, sem autorização do Poder Público, ou que seja proprietário de imóvel urbano;
-III - (Revogado pela Emenda à Lei Orgânica nº 55/2009)
 III - O título de domínio somente será concedido após completados trinta meses da concessão, permissão ou autorização do uso. (Redação dada pela Emenda à Lei Orgânica nº 13/1996)
 Art. 330. O plano plurianual, a lei de diretrizes orçamentárias e orçamento anual garantirão o atendimento às necessidades sociais por ocasião da distribuição dos recursos para aplicação em projetos de habitação urbana e rural pelos agentes financeiros oficiais de fomento.
 Art. 331. É vedada a implantação de assentamento populacional sem que sejam observados os pressupostos obrigatórios de infra-estrutura e saneamento básico, bem como o disposto no art. 289.
@@ -1955,7 +1946,7 @@ I - transporte público de passageiros e de cargas;
 II - vias de circulação de bens e pessoas e sua sinalização;
 III - estrutura operacional;
 IV - transporte coletivo complementar
-Parágrafo Único. O sistema de transporte do Distrito Federal deverá ser planejado, estruturado e operado em conformidade com os planos diretores de ordenamento territorial e locais.
+Parágrafo único. O sistema de transporte do Distrito Federal deverá ser planejado, estruturado e operado em conformidade com os planos diretores de ordenamento territorial e locais.
 Art. 339. É assegurada a gratuidade nos transportes públicos coletivos a pessoas portadoras de deficiência, desde que apresentem carteira fornecida por órgãos credenciados, na forma da lei.
 Art. 340. O Poder Público e as empresas operadoras dos serviços de transporte público coletivo do Distrito Federal reconhecerão as convenções e acordos coletivos de trabalho, garantindo aos trabalhadores do setor, além dos direitos previstos no art. 7º da Constituição Federal, outros que visem à melhoria da sua condição social.
 Art. 341. O Poder Público não admitirá ameaça de interrupção ou deficiência grave na prestação do serviço por parte das empresas operadoras de transporte coletivo.
@@ -2008,11 +1999,11 @@ IV - incrementar a produção de alimentos;
 V - fixar o homem ao campo, valorizando o trabalho como instrumento de promoção social;
 VI - preservar áreas que contenham recursos hídricos para irrigação;
 VII - promover o aproveitamento da propriedade em todas as suas potencialidades, em consonância com a vocação e capacidade de uso do solo e a proteção ao meio ambiente.
-Art. 347. É vedada a destinação de terras rurais públicas no Distrito Federal, quando se tratar de interesse social para assentamentos agrários de trabalhadores rurais, previstos em lei: (Artigo alterado(a) pelo(a) EMENDA A LEI ORGÂNICA Nº 17, DE 1997)
-I - a membros e servidores dos Poderes Executivo, Judiciário e Legislativo, incluídos os dos Tribunais de Contas, bem como a dirigentes de órgãos e entidades da administração direta e indireta; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA Nº 17, DE 1997)
-II - a cônjuge ou companheiro, parente consangüíneo ascendente ou descendente até primeiro grau, ou afim das autoridades indicadas no inciso I; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA Nº 17, DE 1997)
-III - a um mesmo beneficiário mais de uma parcela ou lote rural; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA Nº 17, DE 1997)
-IV - a proprietário de imóvel rural e a beneficiário de concessão de uso ou arrendamento, seja pessoa física, seja pessoa jurídica, ainda que por cônjuge, companheiro ou preposto. (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA Nº 17, DE 1997)
+Art. 347. É vedada a destinação de terras rurais públicas no Distrito Federal, quando se tratar de interesse social para assentamentos agrários de trabalhadores rurais, previstos em lei: (Artigo alterado(a) pelo(a) EMENDA A LEI ORGÂNICA nº 17, DE 1997)
+I - a membros e servidores dos Poderes Executivo, Judiciário e Legislativo, incluídos os dos Tribunais de Contas, bem como a dirigentes de órgãos e entidades da administração direta e indireta; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA nº 17, DE 1997)
+II - a cônjuge ou companheiro, parente consangüíneo ascendente ou descendente até primeiro grau, ou afim das autoridades indicadas no inciso I; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA nº 17, DE 1997)
+III - a um mesmo beneficiário mais de uma parcela ou lote rural; (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA nº 17, DE 1997)
+IV - a proprietário de imóvel rural e a beneficiário de concessão de uso ou arrendamento, seja pessoa física, seja pessoa jurídica, ainda que por cônjuge, companheiro ou preposto. (Inciso alterado(a) pelo(a) EMENDA A LEI ORGÂNICA nº 17, DE 1997)
 Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 Art. 348. Somente poderão ser beneficiários da assistência dos órgãos especializados do Distrito Federal e de seus estabelecimentos oficiais de crédito os titulares ou concessionários de imóveis rurais cuja forma ou projeto de exploração atenda ao princípio da função social da propriedade.
 § 1º O Governo do Distrito Federal procederá bienalmente ao levantamento e cadastramento das terras públicas rurais de seu território, com vistas a identificar aquelas que não cumpram sua função social, bem como os concessionários inadimplentes.
@@ -2044,4 +2035,4 @@ Art. 365. A participação em órgão de deliberação coletiva no âmbito da ad
 § 1º Na hipótese de participação em até 2 órgãos de deliberação coletiva, o participante faz jus à gratificação paga em cada órgão. (Redação dada pela Emenda à Lei Orgânica nº 124/2021)
 § 2º A proibição de que trata o art. 19, § 8º, aplica-se à designação para integrar conselho, comissão, comitê, órgão de deliberação coletiva ou assemelhado. (Incluído pela Emenda à Lei Orgânica nº 60/2011)
 § 3º Para a ocupação dos cargos de que trata o caput, devem ser observados, no que couber, os requisitos, os impedimentos e as vedações contidos na legislação federal aplicável ao exercício de cargos nos conselhos de administração e conselhos fiscais dos entes da administração pública, devendo os requisitos ser comprovados previamente por meio documental, inclusive nos casos de recondução, sob pena de nulidade do ato de investidura. (Incluído pela Emenda à Lei Orgânica nº 124/2021)
-Art. 366. (Revogado)
+Art. 366. (declarado inconstitucional pela ADI 980-6 de 26/01/2016)
