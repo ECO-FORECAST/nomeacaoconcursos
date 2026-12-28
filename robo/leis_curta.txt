@@ -19,4 +19,5 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Informativos do STJ: 914 edições guardadas, até a 914
+OK Teses do STF: 1477 temas, até 1477; [('com tese', 819), ('sem repercussão geral', 473), ('ainda sem tese', 164), ('cancelado', 21)]; Direito Administrativo 292, Direito Ambiental 3, Direito Civil 30, Direito Eleitoral 17, Direito Internacional 3, Direito Penal 29, Direito Penal Militar 1, Direito Previdenciário e assistencial 35, Direito Processual Civil e do Trabalho 94, Direito Processual Penal 37, Direito Tributário 242, Direito do Consumidor 11, Direito do Trabalho 25, Temas ainda sem tese 164, Temas sem repercussão geral 473, Temas cancelados 21
+OK Informativos: 31504 julgados em 2144 edições; STF 10718 em 1230, com artigo ligado 7401; matérias Direito Constitucional 4812, Direito Processual Civil 3435, Direito Processual Penal 3175, Direito Administrativo 2974, Direito Penal 2171, Direito Civil 1767, Direito Tributário 1702, Direito Previdenciário 514, Direito Empresarial 461, Direito do Consumidor 446, Direito do Trabalho 252, Direito Militar 231
