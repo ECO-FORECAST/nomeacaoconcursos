@@ -1,28 +1,18 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-##### DF0 200 página https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-federal | 2682 linhas, 441490 letras
-##### RO0 200 pdf 83 páginas | 5736 linhas, 458611 letras
-##### SE0 erro Page.goto: Timeout 35000ms exceeded.
+=== REPROVADA Constituição do Paraná: 273 partes, até 259, faltam [209], ['faltam artigos [209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '46 IV', '60 III']; letras 246672 -> 247656; repetidos 8
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25633 -> 25519; repetidos 1
+=== REPROVADA Constituição da Bahia: 289 partes, até 291, faltam [70, 92, 93, 113, 114, 115], ['faltam artigos [70, 92, 93, 113, 114, 115]'] ['14 VIII', '42 §5', '69 XXIII', '71 XXX', '91 II', '144 §1', '144 §3', '144 §2']; letras 210577 -> 212180; repetidos 7
+=== REPROVADA ADCT da Bahia: 55 partes, até 66, faltam [18, 19, 54, 55, 56, 57, 58, 59, 60, 61, 62], ['faltam artigos [18, 19, 54, 55, 56, 57, 58, 59, 60, 61, 62]'] []; letras 19836 -> 19799; repetidos 0
+=== OK Lei Orgânica do DF: 380 partes, até 366, faltam [], [] ['19 §6', '19 §12', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '75 XII', '82 §10', '82 §8', '124-A §1', '165 VIII', '207 XXVI', '207 XXV']; letras 308480 -> 309968; repetidos 5
+=== OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
+PE: leitura falhou, erro Page.goto: Timeout 35000ms exceeded.
 Call log:
-  - navigating to "https://aleselegis.al.se.leg.br/Arquivo/Documents/legi | 0 linhas, 0 letras
-##### PE0 200 página https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complemento=0&ano=1989&tipo=&url= | 2306 linhas, 418181 letras
-##### RN0 200 pdf 132 páginas | 4323 linhas, 260898 letras
-##### MS0 200 página https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument | 1685 linhas, 312742 letras
-##### PB0 200 pdf 208 páginas | 7950 linhas, 482651 letras
-##### CE0 200 página https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara | 3 linhas, 103 letras
-##### ES0 erro Page.goto: Timeout 35000ms exceeded.
-Call log:
-  - navigating to "https://www3.al.es.gov.br/arquivo/documents/legislacao | 0 linhas, 0 letras
-##### MA0 erro Page.goto: Timeout 35000ms exceeded.
-Call log:
-  - navigating to "https://legislacao.al.ma.leg.br/ged/constituicao-estad | 0 linhas, 0 letras
-##### AM0 200 página https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746 | 3015 linhas, 595482 letras
-##### SC0 200 página https://leis.alesc.sc.gov.br/ato-normativo/52785 | 10 linhas, 169 letras
-##### SC1 504 recusado | 0 linhas, 0 letras
-=== OK Constituição de São Paulo: 308 partes, até 297, faltam [], [] []; letras 235249 -> 236221; repetidos 0
-=== OK ADCT de São Paulo: 65 partes, até 62, faltam [], [] []; letras 30402 -> 30354; repetidos 0
-=== REPROVADA Constituição do Paraná: 271 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '34 XXIII', '46 IV', '60 III', '93 III', '107 §2']; letras 247064 -> 248048; repetidos 1
-=== REPROVADA ADCT do Paraná: 61 partes, até 61, faltam [29, 44], ['faltam artigos [29, 44]'] []; letras 25738 -> 25690; repetidos 0
+  - navigating to "https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&
+=== OK Constituição de Mato Grosso do Sul: 273 partes, até 254, faltam [], [] ['63 XVI']; letras 216336 -> 217735; repetidos 3
+=== REPROVADA ADCT de Mato Grosso do Sul: 59 partes, até 59, faltam [23], ['faltam artigos [23]'] []; letras 27377 -> 27320; repetidos 0
+=== REPROVADA Constituição do Amazonas: 307 partes, até 289, faltam [], ['artigo dentro do art. 16: Art. 16. O Estado exercerá em seu território todas', 'artigo dentro do art. 115: Art. 115. A Polícia Civil, instituída por Lei como', 'artigo dentro do art. 238: Art. 238. Serão destinados à formação de um fundo '] ['54 XXV', '137 VII', '230 XIII']; letras 390604 -> 391565; repetidos 16
+=== OK ADCT do Amazonas: 63 partes, até 63, faltam [], [] []; letras 29309 -> 29261; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

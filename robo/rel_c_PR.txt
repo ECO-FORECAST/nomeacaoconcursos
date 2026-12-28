@@ -1,97 +1,71 @@
 emendas citadas: [55, 56, 57, 58, 59, 61, 62, 63]
-=== REPROVADA Constituição do Paraná: 271 partes, até 259, faltam [103, 104, 209], ['faltam artigos [103, 104, 209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '34 XXIII', '46 IV', '60 III', '93 III', '107 §2']; letras 247064 -> 248048; repetidos 1
+=== REPROVADA Constituição do Paraná: 273 partes, até 259, faltam [209], ['faltam artigos [209]', 'artigo dentro do art. 40: Art. 40. Aos terceiros de boa-fé serão indenizados'] ['13 XVII', '46 IV', '60 III']; letras 246672 -> 247656; repetidos 8
   REP 40: Art. 40. É vedada a participação de servidores públicos no produto da arrecadação de tribu || Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive
-  SEM ROTULO 50: A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalid
-  SEM ROTULO 54: O Supremo Tribunal Federal conferiu interpretação conforme a Constituição Federal e estabeleceu que é permitida apenas uma reeleição ou recondução suc
-  SEM ROTULO 85: Declarar a inconstitucionalidade do art. 85, § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº
-  SEM ROTULO 207: O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF (vide ADI / 6898)
-  notas 499; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## viário, de florestas e de mananciais, além de outras formas e funções definidas em lei. (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## rcerão o cargo por quatro anos, podendo ser reeleitos para um único período subseqüente. (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000) ## I - recursos destinados às vinculações constitucionais; (Incluído pela Emenda Constitucional nº 58, de 10/12/2025)
+  REP 46.§u: Parágrafo único. (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || Parágrafo único. O Corpo de Bombeiros é integrante da Polícia Militar. A Emenda Constituci
+  REP 47.§4: § 4º (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || § 4º O cargo de Delegado de Polícia integra, para todos os fins, as carreiras jurídicas do
+  REP 54.IV: IV - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || IV - aprovar créditos suplementares à sua Secretaria, nos termos desta Constituição;
+  REP 125.§3.II: II - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || II - o exercício de qualquer outra função pública, salvo o magistério.
+  REP 146.§3: § 3º (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || § 3º Os serviços de transporte ferroviário e aquaviário intermunicipais podem ser explorad
+  REP 178.VII: VII - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || VII - asseguramento da pluralidade de oferta de ensino de língua estrangeira na rede públi
+  REP 179.VI: VI - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000) || VI - organização do sistema estadual de ensino;
+  notas 504; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## IV - Polícia Penal. (Incluído pela Emenda Constitucional nº 50, de 25/10/2021) ## II - cinco pela Assembléia Legislativa. (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000) (vide ADIN 2208) ## I - recursos destinados às vinculações constitucionais; (Incluído pela Emenda Constitucional nº 58, de 10/12/2025)
+  FORMA 226x (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000)
+  FORMA 206x (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
+  FORMA 44x (Renumerado pela Emenda Constitucional nº 7, de 24/04/2000)
+  FORMA 28x (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
+  FORMA 1x (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616)
+  FORMA 1x (Decisão judicial do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucion
+  JUIZ § 1º A função policial científica fundamenta-se na hierarquia e disciplina. (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616)
+  JUIZ me a Constituição Federal e estabeleceu que é permitida apenas uma reeleição ou recondução sucessiva ao mesmo cargo da Mesa Diretora, mantida a composição da Mesa de Assembleia Legislativa eleita antes da publicação da ata de julgamento da ADI 6.524 (7.1.2021)
+  JUIZ § 5º (Declarar a inconstitucionalidade do art. 85, § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº 16.656/2010 e do art. 1º da Lei nº 13.246/2002, ADI 4545 STF)
+  JUIZ izadoras de tecnologia nuclear em quaisquer de suas formas, controlando o uso, armazenagem, transporte e destinação de resíduos, garantindo medidas de proteção às populações envolvidas; (O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF)
   JUIZ l do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do §3º do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
   títulos: TÍTULO I – DA ORGANIZAÇÃO DO ESTADO E DOS MUNICÍPIOS / CAPÍTULO I – DA ORGANIZAÇÃO DO ESTADO / SEÇÃO I – DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA COMPETÊNCIA DO ESTADO / CAPÍTULO II – DA ORGANIZAÇÃO MUNICIPAL / SEÇÃO I – DAS DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA CRIAÇÃO, INCORPORAÇÃO, FUSÃO E DESMEMBRAMENTO  / SEÇÃO III – DA INTERVENÇÃO DO ESTADO NOS MUNICÍPIOS / CAPÍTULO III – DAS REGIÕES METROPOLITANAS, AGLOMERAÇÕES URBA / TÍTULO II – DA ADMINISTRAÇÃO PÚBLICA / CAPÍTULO I – DISPOSIÇÕES GERAIS / CAPÍTULO II – DOS SERVIDORES PÚBLICOS CIVIS / CAPÍTULO III – Dos Militares Estaduais / CAPÍTULO IV – DA SEGURANÇA PÚBLICA / TÍTULO III – DA ORGANIZAÇÃO DOS PODERES / CAPÍTULO I – DO PODER LEGISLATIVO / SEÇÃO I – DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO II – DAS ATRIBUIÇÕES DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO III – DOS DEPUTADOS / SEÇÃO IV – DAS REUNIÕES / SEÇÃO V – DAS COMISSÕES / SEÇÃO VI – DO PROCES
-=== REPROVADA ADCT do Paraná: 61 partes, até 61, faltam [29, 44], ['faltam artigos [29, 44]'] []; letras 25738 -> 25690; repetidos 0
-  notas 23; exemplos: ado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## scalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## stitui elemento de integração territorial, econômica e turística do litoral paranaense. (Redação dada pela Emenda Constitucional nº 62, de 08/12/2026) ## do-se, no que couber, as disposições previstas no Estatuto da Procuradoria-Geral do Estado. (Incluído pela Emenda Constitucional nº 59, de 24/03/2026) ## t. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. (Incluído pela Emenda Constitucional nº 21, de 02/08/2007)
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25633 -> 25519; repetidos 1
+  REP 59: Art. 59. (Revogado pela Emenda Constitucional nº 6, de 11/05/1999) || Art. 59. No prazo de noventa dias da promulgação desta Constituição, o Tribunal de Justiça
+  notas 22; exemplos: ado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## scalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## stitui elemento de integração territorial, econômica e turística do litoral paranaense. (Redação dada pela Emenda Constitucional nº 62, de 08/12/2026) ## do-se, no que couber, as disposições previstas no Estatuto da Procuradoria-Geral do Estado. (Incluído pela Emenda Constitucional nº 59, de 24/03/2026) ## Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012)
+  FORMA 10x (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
+  FORMA 8x (Redação dada pela Emenda Constitucional nº 19, de 25/01/2007)
+  FORMA 3x (Revogado pela Emenda Constitucional nº 16, de 26/10/2005)
+  FORMA 1x (Renumerado pela Emenda Constitucional nº 7, de 24/04/2000)
   títulos: 
-  riscado: SEM NOTA n) de seis milhões e um ou mais habitantes, cinqüenta e cinco Vereadores. | 
-  riscado: SEM NOTA § 6º. As Câmaras Municipais elegerão o órgão oficial do Município para publicação das leis. | 
-  riscado: SEM NOTA a) no caso de cargo efetivo conceder-se-á, a cada qüinqüênio de exercício, ao servidor que a requerer, licença especial de três meses, com t | 
-  riscado: SEM NOTA b) se o servidor não quiser gozar do benefício, ficará, para todos os efeitos legais, com o seu acervo de serviço público acrescido do dobro | 
-  riscado: SEM NOTA XXI - creche para os filhos de até seis anos de idade; | 
-  riscado: SEM NOTA XXII - promoção, observando-se rigorosamente os critérios de antiguidade e merecimento. | 
-  riscado: SEM NOTA c) aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionais a esse tempo; | 
-  riscado: SEM NOTA d) aos sessenta e cinco anos de idade, se homem, e sessenta, se mulher, com proventos proporcionais ao tempo de serviço. | 
-  riscado: Art. 39. É vedada a contratação de serviços de terceiros para a realização de atividades que possam ser regularmente exe
-  riscado: Art. 44. O disposto no artigo anterior não se aplica à cessão a órgãos do mesmo Poder, comprovada a necessidade, ou para
-  riscado: § 7º. Aplica-se aos militares estaduais a que se refere este artigo e seus pensionistas o disposto no art. 35, §§ 2º, 3º
-  riscado: § 16. A partir da implantação da remuneração dos militares estaduais na forma do § 15 deste artigo, exigir-se-á, para o 
-  riscado: SEM NOTA Parágrafo único: O Corpo de Bombeiros é integrante da Polícia Militar. | 
-  riscado: SEM NOTA § 4º. Os vencimentos dos delegados de polícia não serão inferiores àqueles atribuídos às carreiras a que se refere o art. 135 da Constituiçã | 
-  riscado: SEM NOTA IV - dispor sobre a criação, transformação ou extinção de cargos, empregos e funções de seus serviços e da administração indireta sob sua vi | 
-  riscado: SEM NOTA Parágrafo único. Importará crime de responsabilidade do Secretário a recusa ou o não-atendimento, no prazo de trinta dias, bem como a presta | 
-  riscado: III - licenciado pela Assembleia Legislativa em razão de nascimento de filho ou adoção. (Incluído pela Emenda Constituci
-  riscado: SEM NOTA § 5º. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido em caráter permanente fará jus, a título de representaçã | 
-  riscado: SEM NOTA II - os Tribunais de Alçada; | 
-  riscado: SEM NOTA X - exercer as demais funções que lhe forem atribuídas por lei. | 
-  riscado: SEM NOTA SEÇÃO III | 
-  riscado: SEM NOTA DO TRIBUNAL DE ALÇADA (Redação dada pela Emenda Constitucional 7 de 24/04/2000) | (Revogado pela Emenda Constitucional 16 de 26/10/2005)
-  riscado: Art. 102. Haverá um Tribunal de Alçada, com sede em Curitiba, com jurisdição territorial em todo o Estado do Paraná, com
-  riscado: SEM NOTA Art. 103. Compete aos Tribunais de Alçada: | 
-  riscado: SEM NOTA I - propor ao Tribunal de Justiça, para encaminhamento à Assembléia Legislativa, a criação e extinção de cargos de suas secretarias e a fixa | 
-  riscado: SEM NOTA II - processar e julgar, originariamente: | 
-  riscado: SEM NOTA a) as ações rescisórias de seus julgados e das sentenças proferidas nos processos de sua competência recursal; | 
-  riscado: SEM NOTA b) as revisões criminais e os "habeas-corpus", nos processos que forem de sua competência recursal; | 
-  riscado: SEM NOTA c) os mandados de segurança contra atos de juiz de primeiro grau praticados nos feitos de sua competência; | 
-  riscado: SEM NOTA d) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais  | 
-  riscado: SEM NOTA e) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões; | 
-  riscado: f) os mandados de segurança contra atos do próprio Tribunal ou de algum de seus órgãos; (Redação dada pela Emenda Consti
-  riscado: SEM NOTA III - julgar em grau de recurso: | 
-  riscado: SEM NOTA a) as ações relativas à locação; | 
-  riscado: SEM NOTA b) as ações possessórias; | 
-  riscado: SEM NOTA c) as ações de usucapião; | 
-  riscado: SEM NOTA d) as ações relativas a matéria fiscal de competência dos Municípios; | 
-  riscado: SEM NOTA e) as ações de acidentes do trabalho; | 
-  riscado: SEM NOTA f) as ações de procedimento sumaríssimo; | 
-  riscado: SEM NOTA g) as execuções por título extrajudicial e ações que lhe forem conexas, exceto as relativas a matéria fiscal de competência do Estado, a fal | 
-  riscado: SEM NOTA h) as ações originárias de contrato de alienação fiduciária; | 
-  riscado: SEM NOTA i) as ações provenientes de contrato de seguro de qualquer natureza; | 
-  riscado: SEM NOTA j) as ações decorrentes de contrato de corretagem; | 
-  riscado: SEM NOTA l) as ações decorrentes de dissolução e liquidação de sociedade civil ou comercial; | 
-  riscado: SEM NOTA m) as ações revocatórias, exceto em matéria falimentar; | 
-  riscado: SEM NOTA n) os crimes ou contravenções relativos a tóxicos ou entorpecentes; | 
-  riscado: SEM NOTA o) os crimes contra o patrimônio, independentemente da natureza da pena cominada; | 
-  riscado: p) os crimes contra a pessoa, excetuados os crimes dolosos contra a vida; (Redação dada pela Emenda Constitucional 7 de 
-  riscado: q) os crimes contra a propriedade imaterial; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
-  riscado: r) os crimes contra o sentimento religioso e contra o respeito aos mortos; (Incluído pela Emenda Constitucional 5 de 09/
-  riscado: s) os crimes contra os costumes; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
-  riscado: t) os crimes contra a incolumidade pública; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
-  riscado: u) os crimes contra a paz pública; (Incluído pela Emenda Constitucional 5 de 09/06/1998)
-  riscado: v) os crimes de corrupção de menores e (Incluído pela Emenda Constitucional 5 de 09/06/1998)
-  riscado: x) as demais infrações a que não seja cominada pena de reclusão, isolada, cumulativa ou alternativamente, exceto as fali
-  riscado: SEM NOTA IV - exercer as demais funções que lhe foram atribuídas por lei. | 
-  riscado: SEM NOTA Art. 104. Nos casos de conexão ou continência entre ações cíveis de competência do Tribunal de Justiça e dos Tribunais de Alçada, prorrogar- | 
-  riscado: SEM NOTA § 1º. Para o efeito previsto neste artigo, considera-se especial a entrância mais alta de primeiro grau. | 
-  riscado: SEM NOTA II - perceber honorários decorrentes da sucumbência, os quais serão recolhidos ao Estado, como renda eventual, à conta da Procuradoria-Geral | 
-  riscado: SEM NOTA Parágrafo único. Cabe ao Estado instituir adicional de até cinco por cento do que for pago à União por pessoas físicas ou jurídicas domicili | 
-  riscado: SEM NOTA § 3º. Às empresas que já prestaram com tradição serviço de transporte coletivo de passageiros, por ato delegatório de qualquer natureza, exp | 
-  riscado: SEM NOTA VII - gestão democrática e colegiada das instituições de ensino mantidas pelo Poder Público estadual, adotando-se sistema eletivo, direto e  | 
-  riscado: SEM NOTA VI - valorização dos profissionais do ensino, garantindo-se, na forma da lei, planos de carreira para todos os cargos do magistério público, | 
-  riscado: SEM NOTA Art. 29. Fica mantida a atual competência dos Tribunais, até que sejam instalados os Tribunais de Alçada criados por esta Constituição. | 
-  riscado: SEM NOTA Art. 44. Os Tribunais de Alçada de Londrina e Cascavel serão instalados, no prazo de cento e oitenta e trezentos e sessenta dias, respectiva | 
-  riscado: SEM NOTA Art. 59. Fica instituída a Fundação Universidade Estadual do Vale do Iguaçu - UNIVALE, reunidas e integradas a Faculdade Estadual de Filosof | 
-  riscado: SEM NOTA Parágrafo único. O Poder Executivo, no prazo de até dois anos da promulgação desta Constituição, enviará à Assembléia Legislativa projeto de | 
-  riscado: Art. 61. A implementação do subsídio previsto nesta Constituição, será gradual e terá início em cento e oitenta dias, co
-  CTX ⟦Art. 39.⟧ ⟦É vedada a contratação de serviços de terceiros para a realização de atividades que possam ser regularmente exercidas por servidores públicos, bem como para cobrança de débitos tributários
+  SEM ROTULO SEÇÃO III
+  SEM ROTULO DO TRIBUNAL DE ALÇADA (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+  REVOGADO SEM NOTA 85.§5 § 5º. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido em car
+  CTX IV - em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para p
+  CTX V - para efeito de benefícios previdenciários, no caso de afastamento, os valores serão determinados como se no exercício estivesse. (Incluído pela Emenda Const
+  CTX Art. 29. Nenhum servidor poderá ser diretor ou integrar conselho de empresa fornecedora, ou que realize qualquer modalidade de contrato com o Estado, sob pena d
+  CTX Art. 30. As empresas, sob controle do Estado, as autarquias e as fundações por ele constituídas terão, no mínimo, um representante dos seus servidores na direto
+  CTX (vide Lei Complementar 92 de 05/07/2002)
+  CTX ⟦Art. 39.⟧ ⟦É vedada a contratação de serviços de terceiros para a realização de atividades que possam ser regularmente exercidas por servidores públicos, bem c
   CTX Art. 40. É vedada a participação de servidores públicos no produto da arrecadação de tributos e multas, inclusive da dívida ativa.
-  CTX Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive perda ou cessação de renda, advindos de ato de exceção ocorrido no período revolucionário, desde que também h
-  CTX Parágrafo único. A verificação do direito e do valor dos prejuizos deverão ser realizados em pleito administrativo, mediante requerimento do interessado, podendo o Poder Executivo pagar o débito atrav
-  CTX Art. 41. É assegurada, nos termos da lei, a participação paritária de servidores públicos na gerência de fundos e entidades para as quais contribuem.
-  CTX ⟦DO TRIBUNAL DE ALÇADA⟧⟦ (Redação dada pela Emenda Constitucional 7 de 24/04/2000)⟧ (Revogado pela Emenda Constitucional 16 de 26/10/2005)
-  CTX ⟦Art. 102.⟧ ⟦Haverá um Tribunal de Alçada, com sede em Curitiba, com jurisdição territorial em todo o Estado do Paraná, composto por um mínimo de vinte e cinco Juízes.⟧⟦ (Redação dada pela Emenda Cons
-  CTX ⟦Art. 103.⟧ ⟦Compete aos Tribunais de Alçada:⟧
+  CTX Art. 40. Aos terceiros de boa-fé serão indenizados todos os prejuízos materiais, inclusive perda ou cessação de renda, advindos de ato de exceção ocorrido no pe
+  CTX Parágrafo único. A verificação do direito e do valor dos prejuizos deverão ser realizados em pleito administrativo, mediante requerimento do interessado, podend
+  CTX § 4º. A inscrição ao órgão de previdência e assistência dos servidores de que trata o § 1° é obrigatória, sendo a contribuição social do Estado e de seus servid
+  CTX Art. 43. É vedada a cessão de servidores públicos da administração direta ou indireta do Estado a empresas ou entidades privadas, salvo, na forma da lei, quando
+  CTX ⟦Art. 44.⟧ ⟦O disposto no artigo anterior não se aplica à cessão a órgãos do mesmo Poder, comprovada a necessidade, ou para o exercício de função de confiança, 
+  CTX CAPÍTULO III
+  CTX I - sem a comprovação de existência de fossa séptica para os imóveis não assistidos por rede coletora de esgoto; (Incluído pela Emenda Constitucional 18 de 08/1
+  CTX II - sem a certificação da responsável pela rede de coleta e afastamento de esgotos sanitários domésticos, da ligação direta na rede coletora, quando esta exist
+  CTX Art. 208. São indisponíveis as terras devolutas ou as arrecadadas pelo Estado, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.
+  CTX CAPÍTULO VI
+  CTX DO SANEAMENTO
+  CTX Art. 210. O Estado, juntamente com os municípios, instituirá, com a participação popular, programa de saneamento urbano e rural, com o objetivo de promover a de
+  CTX (vide Lei Complementar 82 de 24/06/1998)
+  CTX III - drenagem e canalização de águas pluviais;
+  CTX IV - proteção de mananciais potáveis;
+  CTX Art. 210-A. A água é um bem essencial à vida. O acesso à água potável e ao saneamento constitui um direito humano fundamental. (Incluído pela Emenda Constitucio
+  CTX § 1º Nas políticas estaduais de recursos hídricos e de saneamento serão observados os seguintes fundamentos e diretrizes: (Incluído pela Emenda Constitucional 2
+  CTX Art. 27. A lei complementar que disporá sobre o sistema financeiro estadual será elaborada no prazo de seis meses da promulgação da lei complementar federal que
+  CTX Art. 28. O Poder Legislativo regulamentará, através de lei, no prazo de cento e oitenta dias da promulgação desta Constituição, o disposto no seu art. 27, incis
+  CTX ⟦Art. 29.⟧ ⟦Fica mantida a atual competência dos Tribunais, até que sejam instalados os Tribunais de Alçada criados por esta Constituição.⟧
   CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
-  CTX ⟦I -⟧ ⟦propor ao Tribunal de Justiça, para encaminhamento à Assembléia Legislativa, a criação e extinção de cargos de suas secretarias e a fixação dos respectivos vencimentos;⟧
-  CTX ⟦IV -⟧ ⟦exercer as demais funções que lhe foram atribuídas por lei.⟧
-  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
-  CTX ⟦Art. 104.⟧ ⟦Nos casos de conexão ou continência entre ações cíveis de competência do Tribunal de Justiça e dos Tribunais de Alçada, prorrogar-se-á a do primeiro, o mesmo ocorrendo quando, em matéria 
-  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005)
-  CTX SEÇÃO IV
-  fim: Art. 60. A norma instituída pelo caput do art. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. / ('obs', '(Incluído pela Emenda Constitucional 21 de 02/08/2007)') / Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012) / Palácio XIX de Dezembro, em 5 de outubro de 1989. / Anibal Khury / Presidente / José Afonso
+  CTX § 3º. Os servidores públicos civis estaduais e os empregados em todos os níveis do Governo do Estado ou em suas fundações, empresas públicas ou empresas mistas 
+  CTX § 4º. Os benefícios estabelecidos neste artigo são assegurados aos habilitados em concurso, não nomeados em virtude de antecedentes político-sociais.
+  CTX Art. 40. Ficam sem efeito, a partir da data da instalação da Assembléia Constituinte Estadual até a data da promulgação desta Constituição, todos os atos, proce
+  CTX Art. 41. No prazo de cento e vinte dias da promulgação desta Constituição, serão instaladas as comissões das bacias do Iguaçu e do Tibagi, integradas por repres
+  CTX Parágrafo único. A Justiça Eleitoral procederá, no prazo de trinta dias da promulgação desta Constituição, aos novos cálculos do quociente eleitoral de cada Mun
+  CTX Art. 43. O Poder Executivo, no prazo de cento e oitenta dias da promulgação desta Constituição, remeterá à Assembléia Legislativa projeto de lei previsto no art
+  CTX ⟦Art. 44.⟧ ⟦Os Tribunais de Alçada de Londrina e Cascavel serão instalados, no prazo de cento e oitenta e trezentos e sessenta dias, respectivamente, da promulg
+  CTX (Revogado pela Emenda Constitucional 16 de 26/10/2005) (vide ADIN 161)
+  fim: Art. 60. A norma instituída pelo caput do art. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. / ('obs', '(Incluído pela Emenda Constitucional 21 de 02/08/2007)') / Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012) / Palácio XIX de Dezembro, em 05/10/1989. / Anibal Khury / Presidente / José Afonso

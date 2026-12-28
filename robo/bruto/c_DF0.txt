@@ -439,8 +439,8 @@ V - efetuar a cobrança judicial das dívidas para com a Câmara Legislativa. (D
 ⟦§ 3º - A Câmara elaborará resolução específica que disporá sobre a organização e o funcionamento da Procuradoria Geral da Câmara Legislativa do Distrito Federal e da respectiva carreira de Procurador. ⟧⟦(Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 9, DE 1996)⟧
 § 3° A Câmara Legislativa do Distrito Federal regulamentará a organização e o funcionamento da sua Procuradoria-Geral e da respectiva carreira de Procurador da Câmara Legislativa. (Dispositivo alterado(a) pelo(a) EMENDA À LEI ORGÂNICA N° 14, DE 1997)
 § 4° A Câmara Legislativa disporá, ainda, sobre o funcionamento da sua Procuradoria-Geral até que sejam providos por concurso público os respectivos cargos daquele órgão. (Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA N° 14, DE 1997)
-Seção II
 "Art. 57-A. A carreira Legislativa da Câmara Legislativa do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das atividades institucionais do Poder Legislativo." (Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 134, DE 2026)
+Seção II
 Das Atribuições da Câmara Legislativa.
 Art. 58. Cabe à Câmara Legislativa, com a sanção do Governador, não exigida esta para o especificado no art. 60 desta Lei Orgânica, dispor sobre todas as matérias de competência do Distrito Federal, especialmente sobre:
 I - matéria tributária, observado o disposto nos arts. 145, 147, 150, 152, 155, 156 e 162 da Constituição Federal;
@@ -602,10 +602,10 @@ b) posse do governador e vice-governador; (Dispositivo acrescido pelo(a) EMENDA 
 ⟦II – na terceira sessão legislativa, para posse dos membros da Mesa Diretora eleitos no último dia útil da primeira quinzena de dezembro da sessão legislativa anterior, permitida uma única recondução subsequente, na mesma legislatura ou na seguinte. ⟧⟦(Inciso alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 116, DE 2019)⟧
 ⟦II – do terceiro ano da legislatura para posse dos membros da Mesa Diretora eleitos na primeira quinzena de dezembro da segunda sessão legislativa ordinária. ⟧⟦(Inciso alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 131, DE 2024)⟧
 (Inciso revogado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 133, DE 2024)
-⟦Parágrafo único⟧⟦. Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de blocos parlamentares com participação na Câmara Legislativa.⟧
-§ 1º Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de bloco parlamentar com participação na Câmara Legislativa. (Parágrafo alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 131, DE 2024)
 ⟦§ 2º O mandado dos membros da Mesa Diretora é de 2 anos, permitida uma única reeleição para o mesmo cargo, na mesma legislatura ou na seguinte. ⟧⟦(Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 131, DE 2024)⟧
 § 2º O mandato dos membros da Mesa Diretora é de 2 anos. (Dispositivo alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 135, DE 2026)
+⟦Parágrafo único⟧⟦. Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de blocos parlamentares com participação na Câmara Legislativa.⟧
+§ 1º Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de bloco parlamentar com participação na Câmara Legislativa. (Parágrafo alterado(a) pelo(a) EMENDA À LEI ORGÂNICA Nº 131, DE 2024)
 Art. 67. A convocação extraordinária da Câmara Legislativa far-se-á:
 I - pelo Presidente, nos casos de:
 a) decretação de estado de sítio ou estado de defesa que atinja o território do Distrito Federal;
@@ -791,8 +791,8 @@ II – quatro pela Câmara Legislativa. (Inciso alterado(a) pelo(a) EMENDA À LE
 § 5º Os Conselheiros, nas suas faltas e impedimentos, serão substituídos por Auditores, na forma da lei.
 § 6º O Auditor, quando em substituição a Conselheiro, terá as mesmas garantias, prerrogativas e impedimentos do titular e, no exercício das demais atribuições da judicatura, as de Juiz de Direito da Justiça do Distrito Federal e Territórios.
 § 7º Os Conselheiros do Tribunal de Contas do Distrito Federal farão declaração pública de bens, no ato da posse e no término dó exercício do cargo.
-§ 8º Os Conselheiros do Tribunal de Contas do Distrito Federal, nos casos de crime comum e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
 § 10. A carreira de Controle Externo do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das competências constitucionais do Tribunal de Contas do Distrito Federal." (Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 134, DE 2026)
+§ 8º Os Conselheiros do Tribunal de Contas do Distrito Federal, nos casos de crime comum e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
 Art. 83. Os Conselheiros do Tribunal de Contas do Distrito Federal, ainda que em disponibilidade, não poderão exercer outra função pública, nem qualquer profissão remunerada, salvo uma de magistério, nem receber, a qualquer título ou pretexto, participação nos processos, bem como dedicar-se à atividade político-partidária, sob pena de perda do cargo.
 Art. 84. É da competência exclusiva do Tribunal de Contas do Distrito Federal:
 I - elaborar, aprovar e alterar seu regimento interno;
@@ -1747,8 +1747,8 @@ XXI - executar a vigilância alimentar e nutricional, mediante ações destinada
 XXII - promover a educação alimentar e nutricional;
 XXIII - prestar assistência à saúde comunitária mediante acompanhamento do doente em sua realidade familiar, comunitária e social;
 XXIV - prestar assistência farmacêutica e garantir o acesso da população aos medicamentos necessários à recuperação de sua saúde;
-XXV - executar o controle sanitário-fármaco-epidemiológico sobre estabelecimentos de dispensação e manipulação de medicamentos, drogas e insumos farmacêuticos destinados ao uso e consumo humano.
 XXVI – organizar atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras na forma da lei." (Dispositivo acrescido pelo(a) EMENDA À LEI ORGÂNICA Nº 130, DE 2024)
+XXV - executar o controle sanitário-fármaco-epidemiológico sobre estabelecimentos de dispensação e manipulação de medicamentos, drogas e insumos farmacêuticos destinados ao uso e consumo humano.
 Art. 208. É dever do Poder Público garantir ao portador de deficiência os serviços de reabilitação nos hospitais, centros de saúde e centros de atendimento.
 Art. 209. Ao Poder Público, na forma da lei e no limite das disponibilidades orçamentárias, compete:
 I - criar banco de órgãos e tecidos;
