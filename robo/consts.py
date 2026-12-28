@@ -471,7 +471,14 @@ def PDF(uf,fim=r'(?i)^(Pal[aá]cio|Sala das|Sala de|Plen[aá]rio|Mesa da|Este te
         if uf=='AL':M=[l for l in M if not re.search(r'\.{6,}\s*\d*\s*$',l)]
         O=paragrafos(M,f)
         if uf in('AL','MG'):O=tira_antiga(O,f)
-        if uf=='RO':f.dump=[];O=tira_anterior(O,f)
+        if uf=='RO':
+            f.dump=[];O=tira_anterior(O,f);O=[x for x in O if not re.match(r'(?i)^\W*Redação original',x)]
+            for i,x in enumerate(O):
+                x=re.sub(r'\s*[–-]\s*(?:Republicad[ao]|D\.?[Oo]\.?[- ]?[eE]?\b)(?:[^()]|\([^()]*\))*?(?=\))','',x)
+                k=rot(x)
+                if k and re.match(r'\W*REVOGADO\b',k[3]):
+                    n=re.search(r'\((?:Dispositivo )?[Rr]evogad[^()]*\)',x);x=k[2].strip()+' '+(n[0] if n else '(Revogado)')
+                O[i]=x
         O=[x for x in O if not re.match(r'(?i)^\W*(Redação anterior|Dispositivo revogado|\d{1,3} V ?er ADI)\b',x)]
         if uf=='CE':
             O=[re.sub(r'(?<=[.;,a-zà-ú)])\s*\.{0,2}\s?\d{1,3}(?=\s*\((?:Reda|Inser|Inclu|Revog|Supr|Decl|Renum|Subst))','',re.sub(r'^((?:Art\. ?\d+(?:-[A-Z])?\.?|§ ?\d+º?\.?|[IVXLC]+ ?[-–]|[a-z]\))\s*[. ]*)\d{1,3}\.?\s*(?=\()',r'\1 ',re.sub(r'\s*\b\d{1,3} V ?er ADI[^()]*?Anexo II\.?','',x))) for x in O]
@@ -505,8 +512,8 @@ PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
 def AC(L):
     i=next((i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)),None);L=L[i:] if i is not None else ['PREÂMBULO']+L
     L[0]='PREÂMBULO';return corta(vence(limpa(L,AC,JUIZG),AC),r'(?i)^(Pal[aá]cio|Sala das|Rio Branco|Assembleia Legislativa do Estado do Acre, com)|05/10/1989\W*$',f=AC)
-NE=r'((?:Redação dada|Nova redação dada|Dispositivo (?:\w+ )?(?:inclu[ií]do|revogado|renumerado|acrescentado|acrescido|alterado|suprimido|exclu[ií]do)|(?:Artigo|Parágrafo|Inciso|Alínea|Caput|Item|Título|Capítulo|Seção|Subseção|Expressão)[^.()]{0,40}?(?:inclu[ií]d|revogad|renumerad|acrescentad|acrescid|alterad|suprimid)[oa])[^.()]{0,60}?Emendas? Constituciona(?:l|is) n[º°.o]*\s*\d+(?:/\d{4})?(?:\s*,?\s*de\s+\d{1,2}[º°]?(?:\s+de\s+\w+\s+de\s+|[/.]\d{1,2}[/.])\d{2,4})?)\.?'
-DIN=r'(?:(?<=[.;\]⟧):,”"])|(?<=⟧ ))\s*\.?\s*((?:Dispositivo (?:declarado|revigorado)|Declarad[oa] |A express[ãa]o|As express[õo]es|ADI n)(?:[^⟦⟧()]|\([^()]*\))*?(?:inconstitu|revigorad)(?:[^⟦⟧()]|\([^()]*\))*?)(?=\s*(?:\(Suprimido|\(Revogado|\(Inclu|\(Reda|$))'
+NE=r'((?:Redação dada|Nova redação dada|Dispositivo (?:\w+ )?(?:inclu[ií]do|revogado|renumerado|acrescentado|acrescido|alterado|suprimido|inserido|exclu[ií]do)|(?:Artigo|Parágrafo|Inciso|Alínea|Caput|Item|Título|Capítulo|Seção|Subseção|Expressão)[^.()]{0,40}?(?:inclu[ií]d|revogad|renumerad|acrescentad|acrescid|alterad|suprimid)[oa])[^.()]{0,60}?Emendas? Constituciona(?:l|is) n[º°.o]*\s*\d+(?:/\d{4})?(?:\s*,?\s*de\s+\d{1,2}[º°]?(?:\s+de\s+\w+\s+de\s+|[/.]\d{1,2}[/.])\d{2,4})?)\.?'
+DIN=r'(?:(?<=[.;\]⟧):,”"])|(?<=⟧ ))\s*\.?\s*((?:Dispositivo (?:declarado|revigorado|conferido|com )|Declarad[oa] |A express[ãa]o|As express[õo]es|Express[ãa]o:|Express[õo]es:|ADI n)(?:[^⟦⟧()]|\([^()]*\))*?(?:[Ii]nconstitu|revigorad|interpreta)(?:[^⟦⟧()]|\([^()]*\))*?)(?=\s*(?:\(Suprimido|\(Revogado|\(Inclu|\(Reda|$))'
 def ES(L):
     i=next(i for i,l in enumerate(L) if re.match(r'^\W*N[óo]s, ',l));L=['PREÂMBULO']+L[i:];O=[];b=None
     def fecha():
@@ -524,8 +531,9 @@ def ES(L):
         l=re.sub(NE,lambda m:'('+re.sub(r'^Dispositivo (\w)',lambda q:q[1].upper(),m[1]).replace('Excluído','Suprimido').replace('excluído','suprimido')+')',l)
         if '⟦' in l and re.search('(?i)revigorad',l):l=re.sub('[⟦⟧]','',l)
         l=re.sub(DIN,lambda m:' ('+re.sub(r'^Dispositivo d','D',m[1].strip(' .'))+')',l);O.append(l)
-    fecha();O=[re.sub(r'\(\(([^()]*)\)\)',r'(\1)',l) for l in O]
-    return corta(vence(limpa(O,ES,JUIZG),ES),r'(?i)^(Vit[oó]ria,|Sala das|Pal[aá]cio)|05/10/1989',f=ES)
+    fecha();O=[re.sub(r'\(\(([^()]*)\)\)',r'(\1)',l) for l in O if not re.fullmatch(r'[a-zà-ú]{1,6}\.',l.strip())]
+    P=[re.sub(r'^\[(Art\. \d+\S*|§ ?\d+º?(?:-[A-Z])?\.?|Parágrafo único\.|[IVXLC]+ -|[a-z]\)) ',r'\1 [',x) if isinstance(x,str) else x for x in vence(limpa(O,ES,JUIZG),ES)]
+    return corta(P,r'(?i)^(Vit[oó]ria,|Sala das|Pal[aá]cio)|05/10/1989',f=ES)
 def SE(L):
     i=next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l));L=['PREÂMBULO']+[re.sub(r'^(⟦?)/(?=[IVXLC§])',r'\1',l) for l in L[i+1:] if l.strip()!='Texto compilado']
     return corta(vence(limpa(L,SE,JUIZG),SE),r'(?i)^(Aracaju,|Sala das|Pal[aá]cio)|05/10/1989',f=SE)
@@ -554,7 +562,7 @@ def prePA(L):
     return [re.sub(r'(?<=[.;])\s+\.$','',x) for x in O]
 PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN'}      # estados já conferidos: só esses vão para o site
+CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
