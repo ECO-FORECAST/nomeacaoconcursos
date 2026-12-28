@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-28",
  "ultimo": {
   "STF": 1241,
   "STJ": 914
@@ -228,6 +228,525 @@
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
    "purl": "https://consulta-processo.web.stj.jus.br/resultados?cn=AR8003",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2234270",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.234.270-PE",
+   "rel": "Min. Afrânio Vilela",
+   "org": "Primeira Seção",
+   "vot": "unanimidade",
+   "julg": "2026-12-09",
+   "ramo": "Administrativo",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Pensionista de militar não tem direito adquirido ao plano de saúde das Forças Armadas",
+   "tese": "A assistência médico-hospitalar das Forças Armadas é benefício condicional, sem direito adquirido. Quem recebe um salário mínimo ou mais não é dependente econômico, e a Administração pode conferir os requisitos a qualquer tempo. Vale para Aeronáutica, Marinha e Exército.",
+   "oficial": false,
+   "caso": "O Tema 1080 tinha sido julgado em processos sobre o fundo de saúde da Aeronáutica. Ficou a dúvida se a tese também servia para os fundos do Exército e da Marinha. A Primeira Seção manteve a tese e acrescentou um item dizendo que sim.",
+   "porque": [
+    "A assistência médica não faz parte da pensão por morte. É um benefício à parte, que depende de a pessoa continuar preenchendo os requisitos.",
+    "Pensão também é rendimento. Quem ganha um salário mínimo ou mais, de qualquer fonte, não é dependente econômico para esse fim.",
+    "Conferir de tempos em tempos quem ainda tem direito é dever da Administração. O prazo de cinco anos do art. 54 da Lei 9.784/1999 não impede essa conferência, mas o devido processo legal tem que ser respeitado."
+   ],
+   "doutrina": [
+    [
+     "Direito adquirido a regime jurídico",
+     "Ninguém tem direito a que as regras de um benefício continuem iguais para sempre. O que se protege é o direito já incorporado, e não a permanência do regime."
+    ],
+    [
+     "Decadência administrativa",
+     "Em regra, a Administração tem cinco anos para anular ato que favorece o particular, salvo má-fé. Aqui o STJ afastou esse prazo."
+    ],
+    [
+     "Revisão de tese repetitiva",
+     "O CPC permite mudar ou completar a tese, com fundamentação adequada e respeito à segurança jurídica, à confiança e à isonomia."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 6.880/1980, art. 50",
+     "l6880-50"
+    ],
+    [
+     "Lei 9.784/1999, art. 54",
+     "l9784-54"
+    ],
+    [
+     "Lei 8.112/1990, art. 198",
+     "l8112-198"
+    ],
+    [
+     "CPC, art. 927, § 4º",
+     "cpc-927"
+    ]
+   ],
+   "cai": [
+    "Passados cinco anos da inclusão, a Administração Militar não pode mais retirar da assistência médico-hospitalar o pensionista que não preenche os requisitos.",
+    false,
+    "O STJ afastou o prazo do art. 54 da Lei 9.784/1999 e reconheceu o poder-dever de fiscalizar."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2205049",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.205.049-RS",
+   "rel": "Min. Gurgel de Faria",
+   "org": "Primeira Seção",
+   "vot": "maioria",
+   "julg": "2026-12-03",
+   "ramo": "Previdenciário",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Pedir a revisão ao INSS não abre novo prazo de dez anos",
+   "tese": "1. A redação vigente do art. 103 da Lei n. 8.213/1991 é a conferida pela Lei n. 10.839/2004, que disciplina exclusivamente a decadência do direito de revisar o ato de concessão de benefício previdenciário; 2. O prazo decadencial para revisão do ato de concessão de benefício previdenciário é único, de 10 anos, contado do dia primeiro do mês seguinte ao do recebimento da primeira prestação, e não se suspende, não se interrompe, nem se renova pela formulação de pedido de revisão na via administrativa.",
+   "oficial": true,
+   "caso": "A dúvida era se existem dois prazos: um para revisar a concessão do benefício e outro, novo, contado da resposta do INSS ao pedido de revisão. O STJ respondeu que o prazo é um só.",
+   "porque": [
+    "O STF, na ADI 6.096, derrubou a redação que a Lei 13.846/2019 tinha dado ao art. 103. Com isso, voltou a valer a de 2004.",
+    "O texto de 2004 fala apenas em decadência para revisar o ato de concessão. Não cria outro prazo para a negativa do pedido de revisão.",
+    "Decadência não se suspende nem se interrompe, a não ser que a lei diga. O mesmo prazo vale para o pedido ao INSS e para a ação na Justiça."
+   ],
+   "doutrina": [
+    [
+     "Decadência e prescrição",
+     "A decadência atinge o direito de rever a concessão, em dez anos. As parcelas vencidas seguem outra regra: prescrevem em cinco anos."
+    ],
+    [
+     "Benefício nunca concedido",
+     "Para pedir um benefício que ainda não foi concedido não corre esse prazo. A decadência é só para revisar o que já foi concedido."
+    ],
+    [
+     "Efeito repristinatório",
+     "Derrubada a norma por inconstitucionalidade, volta a valer a que ela tinha substituído. Não confunda com a repristinação da LINDB, em que a lei revogada só volta se a nova lei disser isso."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 8.213/1991, art. 103",
+     "l8213-103"
+    ],
+    [
+     "Código Civil, art. 207",
+     "cc-207"
+    ]
+   ],
+   "cai": [
+    "O pedido de revisão apresentado ao INSS dentro dos dez anos suspende o prazo decadencial até a resposta da autarquia.",
+    false,
+    "O prazo não se suspende, não se interrompe e não se renova com o pedido administrativo."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2238885",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.238.885-SP",
+   "rel": "Min. Paulo Sérgio Domingues",
+   "org": "Primeira Seção",
+   "vot": "maioria",
+   "julg": "2026-12-03",
+   "ramo": "Tributário",
+   "trilhas": [],
+   "tit": "Obra feita pela transmissora de energia segue o percentual da transmissão",
+   "tese": "Na apuração do IRPJ e da CSLL pelas concessionárias do serviço de transmissão de energia elétrica, são aplicáveis os coeficientes relativos às atividades de transmissão de energia elétrica, inclusive para a prestação de serviços de construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a contrato de concessão de serviço público, por serem acessórios à atividade de transmissão de energia elétrica.",
+   "oficial": true,
+   "caso": "As transmissoras de energia constroem e reformam a rede para cumprir o contrato de concessão. Discutia-se se a parte da receita ligada às obras deveria ser separada e tributada pelo percentual da construção de infraestrutura, que é maior.",
+   "porque": [
+    "A empresa foi contratada para transmitir energia. A obra é só o meio para prestar esse serviço.",
+    "A regra da construção de infraestrutura mira a empresa que tem a construção como objeto, e não a concessionária que precisa fazer obras.",
+    "A receita da transmissão foi tratada como remuneração de transporte de carga, com percentuais de 8% para o IRPJ e 12% para a CSLL.",
+    "Registrar as receitas em separado na contabilidade não muda a natureza jurídica do contrato."
+   ],
+   "doutrina": [
+    [
+     "Lucro presumido",
+     "A lei aplica um percentual sobre a receita bruta e presume que aquilo é o lucro. O imposto é calculado sobre esse valor."
+    ],
+    [
+     "Atividade-meio e atividade-fim",
+     "A atividade-meio existe para viabilizar a principal. Neste caso, ela seguiu o tratamento tributário da principal."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 9.249/1995, art. 15",
+     "l9249-15"
+    ],
+    [
+     "Lei 9.249/1995, art. 20",
+     "l9249-20"
+    ]
+   ],
+   "cai": [
+    "A receita das obras de infraestrutura da concessionária de transmissão de energia deve ser separada e sujeita ao percentual próprio da construção, segundo o STJ.",
+    false,
+    "As obras são acessórias, e valem os percentuais da transmissão."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2223487",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.223.487-RS",
+   "rel": "Min. Teodoro Silva Santos",
+   "org": "Primeira Seção",
+   "vot": "unanimidade",
+   "julg": "2026-12-09",
+   "ramo": "Tributário",
+   "trilhas": [],
+   "tit": "Cirurgia odontológica conta como serviço hospitalar no IRPJ e na CSLL",
+   "tese": "Os serviços odontológicos que envolvam procedimento cirúrgico enquadram-se no conceito de \"serviços hospitalares\", para fins de aplicação dos percentuais reduzidos do art. 15, § 1º, III, a, e do art. 20, ambos da Lei n. 9.249/1995, na redação da Lei n. 11.727/2008, desde que a prestadora esteja organizada sob a forma de sociedade empresária e atenda às normas da Agência Nacional de Vigilância Sanitária.",
+   "oficial": true,
+   "caso": "Uma prestadora de serviços odontológicos queria recolher o IRPJ e a CSLL com os percentuais reduzidos dos serviços hospitalares, de 8% e 12%, em vez dos 32% da regra geral de serviços.",
+   "porque": [
+    "O que importa é o tipo de serviço, e não o nome ou a estrutura de quem presta. Esse critério já vinha do Tema 217.",
+    "A cirurgia odontológica pede rotina, espaço e equipe próprios de ambiente hospitalar. A simples consulta fica de fora.",
+    "Além do serviço, a lei exige duas coisas: ser sociedade empresária e cumprir as normas da Anvisa."
+   ],
+   "doutrina": [
+    [
+     "Interpretação objetiva",
+     "Olha-se para a atividade prestada, e não para as características do contribuinte."
+    ],
+    [
+     "Requisitos cumulativos",
+     "São os que precisam estar presentes ao mesmo tempo. Faltando um, não há percentual reduzido."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 9.249/1995, art. 15",
+     "l9249-15"
+    ],
+    [
+     "Lei 9.249/1995, art. 20",
+     "l9249-20"
+    ]
+   ],
+   "cai": [
+    "Para ter os percentuais reduzidos de IRPJ e CSLL, basta que a clínica odontológica realize cirurgias, qualquer que seja sua forma de organização.",
+    false,
+    "Também é preciso ser sociedade empresária e atender às normas da Anvisa."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2172434",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "REsp 2.172.434-SP",
+   "rel": "Min. Teodoro Silva Santos",
+   "org": "Primeira Seção",
+   "vot": "unanimidade",
+   "julg": "2026-12-09",
+   "ramo": "Tributário",
+   "trilhas": [],
+   "tit": "Crédito tributário ganho na Justiça: o IRPJ e a CSLL incidem quando a Receita habilita o crédito",
+   "tese": "Em se tratando de crédito tributário ilíquido reconhecido judicialmente e submetido à compensação administrativa, a disponibilidade jurídica da renda, para fins de incidência do IRPJ e da CSLL, aperfeiçoa-se com o deferimento da habilitação do crédito perante a Receita Federal, independentemente da posterior apresentação de declaração de compensação ou de sua ulterior homologação.",
+   "oficial": true,
+   "caso": "Uma empresa ganhou na Justiça o direito de compensar tributos, sem valor definido. Ela queria pagar IRPJ e CSLL sobre esse crédito só quando a Receita homologasse as compensações.",
+   "porque": [
+    "Havia quatro momentos possíveis: o trânsito em julgado, a habilitação do crédito, a primeira declaração de compensação e a homologação. O STJ escolheu o segundo.",
+    "No trânsito em julgado ainda é cedo: o direito existe, mas o contribuinte ainda não consegue usar o crédito.",
+    "Na homologação já é tarde: ela apenas confirma, não cria o direito.",
+    "A declaração de compensação é ato só do contribuinte. A habilitação é o primeiro controle do Estado e torna o crédito utilizável."
+   ],
+   "doutrina": [
+    [
+     "Disponibilidade jurídica da renda",
+     "Não é preciso ter o dinheiro em mãos. Basta uma posição patrimonial que o contribuinte já possa usar."
+    ],
+    [
+     "Crédito ilíquido",
+     "É o crédito que existe, mas cujo valor ainda precisa ser apurado."
+    ],
+    [
+     "Condição resolutória",
+     "O ato produz efeitos desde logo e os perde se a condição acontecer. É o caso da compensação declarada, que pode deixar de ser homologada."
+    ]
+   ],
+   "lei": [
+    [
+     "CTN, art. 43",
+     "ctn-43"
+    ],
+    [
+     "Lei 9.430/1996, art. 74",
+     "l9430-74"
+    ]
+   ],
+   "cai": [
+    "No crédito tributário ilíquido reconhecido em juízo e levado à compensação administrativa, a renda se torna juridicamente disponível com o trânsito em julgado da sentença.",
+    false,
+    "O marco é o deferimento da habilitação do crédito pela Receita Federal."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2231680",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "ProRQF no REsp 2.231.680-PE",
+   "rel": "Min. Nancy Andrighi",
+   "org": "Corte Especial",
+   "vot": "unanimidade",
+   "julg": "2026-11-11",
+   "ramo": "Processo Civil",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Justiça gratuita só vale do pedido para a frente",
+   "tese": "A concessão da gratuidade da justiça produz efeitos futuros (ex nunc) e, portanto, não alcança encargos fixados anteriormente ao requerimento do benefício.",
+   "oficial": true,
+   "caso": "A Corte Especial precisava dizer se a gratuidade concedida no meio do processo apaga custas e honorários fixados antes do pedido. Respondeu que não, reafirmando o que o tribunal já decidia.",
+   "porque": [
+    "A gratuidade pode ser pedida a qualquer tempo e em qualquer grau, mas não volta no tempo.",
+    "Custas e honorários de sucumbência fixados antes do pedido continuam devidos.",
+    "Quem recorre sem pagar as custas e sem pedir a gratuidade tem o recurso inadmitido."
+   ],
+   "doutrina": [
+    [
+     "Ex nunc e ex tunc",
+     "Ex nunc é dali para a frente. Ex tunc retroage ao começo."
+    ],
+    [
+     "Acesso à justiça",
+     "A Constituição garante assistência gratuita a quem comprova falta de recursos. O custo do processo não pode impedir a pessoa de buscar seu direito."
+    ],
+    [
+     "Relevância da questão federal",
+     "É a nova técnica de formação de precedente qualificado no STJ. Este recurso ia ser julgado como repetitivo e passou para esse regime."
+    ]
+   ],
+   "lei": [
+    [
+     "CPC, art. 98",
+     "cpc-98"
+    ],
+    [
+     "CPC, art. 99",
+     "cpc-99"
+    ],
+    [
+     "CPC, art. 82",
+     "cpc-82"
+    ],
+    [
+     "CF, art. 5º, LXXIV",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "A gratuidade da justiça pode ser pedida em grau de recurso e, se deferida, afasta os honorários de sucumbência fixados antes do pedido.",
+    false,
+    "Pode ser pedida no recurso, mas os efeitos são ex nunc e não alcançam o que foi fixado antes."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-resp-2231453",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "ProRQF no REsp 2.231.453-AL",
+   "rel": "Min. Nancy Andrighi",
+   "org": "Corte Especial",
+   "vot": "unanimidade",
+   "julg": "2026-11-11",
+   "ramo": "Processo Civil",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Execução de sentença coletiva: a sede do instituto não define o foro",
+   "tese": "A competência para processar e julgar a ação individual de liquidação ou o cumprimento de sentença coletiva, ajuizada pelo Instituto Nacional de Investidores em Caderneta de Poupança e Previdência (INCPP), na qualidade de substituto processual, é do foro em que proferida a sentença coletiva ou do foro de domicílio dos beneficiários (ou de seus sucessores), enquanto substituídos.",
+   "oficial": true,
+   "caso": "O instituto, que age no lugar dos poupadores, levava as execuções para a comarca da própria sede. A Corte Especial definiu onde essas ações podem correr.",
+   "porque": [
+    "Só há dois foros possíveis: o da sentença coletiva ou o do domicílio do beneficiário ou de seus sucessores.",
+    "Poder escolher entre foros serve para facilitar a vida do lesado. Não autoriza escolher um lugar qualquer, o que fere o juiz natural.",
+    "A sede do instituto só serve se o beneficiário também morar naquela comarca.",
+    "A tese ficou restrita a esse instituto, para não prejudicar beneficiários de outras sentenças coletivas."
+   ],
+   "doutrina": [
+    [
+     "Substituição processual",
+     "Alguém atua em nome próprio defendendo direito de outra pessoa."
+    ],
+    [
+     "Sentença coletiva genérica",
+     "Ela reconhece o dano em geral. Na liquidação se descobre quem tem direito e quanto."
+    ],
+    [
+     "Juiz natural",
+     "A competência vem de regra anterior e geral. A parte não pode escolher o juiz."
+    ]
+   ],
+   "lei": [
+    [
+     "CDC, art. 98",
+     "cdc-98"
+    ],
+    [
+     "CF, art. 5º, LIII",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "O substituto processual pode propor o cumprimento individual da sentença coletiva no foro da própria sede, ainda que os beneficiários morem em outro lugar.",
+    false,
+    "No caso do INCPP, vale o foro da sentença ou o do domicílio dos beneficiários."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-hde-8001",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "HDE 8.001-EX",
+   "rel": "Min. Sebastião Reis Júnior",
+   "org": "Corte Especial",
+   "vot": "maioria",
+   "julg": "2026-10-21",
+   "ramo": "Execução Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Lei da Anistia e prescrição não impedem homologar condenação por grave violação de direitos humanos",
+   "tese": "Em situações de graves violações dos direitos humanos, nos termos da jurisprudência da Corte Interamericana de Direitos Humanos, a Lei da Anistia (Lei n. 6.683/1979) e o instituto da prescrição não são obstáculos para a homologação de sentença estrangeira.",
+   "oficial": true,
+   "caso": "A Itália pediu que o Brasil executasse aqui a pena de um brasileiro nato, condenado por homicídios cometidos na Argentina em 1976, no contexto da Operação Condor. O STJ homologou a sentença.",
+   "porque": [
+    "Brasileiro nato não pode ser extraditado. A transferência da execução da pena é outro instituto, usado justamente quando a extradição não cabe.",
+    "A Corte Interamericana não admite anistia nem prescrição para impedir a punição de graves violações de direitos humanos. O Brasil já foi condenado por isso nos casos Guerrilha do Araguaia e Herzog.",
+    "Não havia outra sentença, no Brasil ou fora, sobre os mesmos fatos. Por isso não houve dupla punição.",
+    "A prisão perpétua foi trocada por 30 anos de reclusão, limite do art. 75 do Código Penal antes do Pacote Anticrime, que é mais favorável ao condenado."
+   ],
+   "doutrina": [
+    [
+     "Controle de convencionalidade",
+     "É a verificação da lei interna diante dos tratados de direitos humanos. O juiz deve fazê-lo de ofício, seguindo também a interpretação da Corte Interamericana."
+    ],
+    [
+     "Homologação de sentença estrangeira",
+     "Em regra, a decisão de outro país só produz efeitos aqui depois da homologação pelo STJ."
+    ],
+    [
+     "Irretroatividade da lei penal mais grave",
+     "O limite de cumprimento passou de 30 para 40 anos em 2019. O novo limite não alcança fatos anteriores."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 13.445/2017, art. 100",
+     "l13445-100"
+    ],
+    [
+     "CP, art. 75",
+     "cp-75"
+    ],
+    [
+     "CF, art. 5º, LI",
+     "cf-5"
+    ],
+    [
+     "CF, art. 105, I, i",
+     "cf-105"
+    ]
+   ],
+   "cai": [
+    "A vedação de extraditar brasileiro nato impede também a transferência, para o Brasil, da execução da pena imposta por outro país.",
+    false,
+    "São institutos diferentes. A transferência é usada quando a extradição não cabe."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-914-cc-209462",
+   "trib": "STJ",
+   "inf": 914,
+   "div": "2026-12-15",
+   "proc": "CC 209.462-MG",
+   "rel": "Min. Herman Benjamin",
+   "org": "Primeira Seção",
+   "vot": "unanimidade",
+   "julg": "2026-12-09",
+   "ramo": "Constitucional",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Recompor a diretoria de sindicato é com a Justiça do Trabalho, mesmo sendo de servidor estatutário",
+   "tese": "A pretensão relacionada à recomposição dos órgãos diretivos da entidade sindical e ao restabelecimento de sua capacidade representativa atrai a incidência do art. 114, III, da Constituição Federal e a competência da Justiça do Trabalho.",
+   "oficial": true,
+   "caso": "Um sindicato de servidores administrativos da Polícia Civil ficou sem dirigentes. Foi pedido ao juiz um administrador provisório, para convocar assembleia e fazer eleição. A dúvida era qual Justiça deveria julgar.",
+   "porque": [
+    "Não se discute a relação do servidor com o Estado, que ficaria na Justiça Comum. Discute-se a vida do sindicato.",
+    "A Constituição dá à Justiça do Trabalho as ações sobre representação sindical.",
+    "O pedido se baseou no Código Civil e falava em registro em cartório, mas isso era só o caminho. O objetivo era devolver ao sindicato quem o represente."
+   ],
+   "doutrina": [
+    [
+     "Servidor estatutário e Justiça do Trabalho",
+     "Pela ADI 3.395, causas entre o Poder Público e o servidor estatutário não vão para a Justiça do Trabalho."
+    ],
+    [
+     "Distinção",
+     "O tribunal deixa de aplicar um precedente porque o caso é diferente. Aqui foram afastados a ADI 3.395 e o Tema 994, que trata de contribuição sindical."
+    ],
+    [
+     "Competência pelo pedido",
+     "Para definir quem julga, olha-se o que a pessoa realmente pede e por quê, e não o nome dado à ação."
+    ]
+   ],
+   "lei": [
+    [
+     "CF, art. 114, III",
+     "cf-114"
+    ],
+    [
+     "Código Civil, art. 49",
+     "cc-49"
+    ]
+   ],
+   "cai": [
+    "Compete à Justiça Comum julgar a ação para recompor a diretoria de sindicato que representa servidores públicos estatutários.",
+    false,
+    "A matéria é representação sindical, da Justiça do Trabalho (CF, art. 114, III)."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
    "rev": false
   },
   {
