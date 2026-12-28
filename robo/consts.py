@@ -5,7 +5,7 @@ const w=(e,r)=>{for(const c of e.childNodes){if(c.nodeType===3){const t=c.data;i
 const x=r||/^(S|DEL|STRIKE)$/.test(t)||/line-through/.test(s.textDecorationLine||s.textDecoration||'');if(t==='SUP'&&/^[oa]s?$/.test(c.textContent.trim())){L+='º';continue}const b=B.test(t)||/^(block|list-item|table|flex)/.test(s.display);if(b)fim();w(c,x);if(b)fim()}};w(document.body,false);fim();return O}"""
 UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-federal'],'RO':['https://www.al.ro.leg.br/downloads/constituicao-do-estado-de-rondonia'],
  'SE':['https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'],'PE':['https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complemento=0&ano=1989&tipo=&url='],
- 'RN':['http://www.al.rn.gov.br/documentos/Constituicao_Estadual_versao_final_2023.pdf'],'MS':['http://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument'],
+ 'RN':['https://www.al.rn.leg.br/documentos/legislacao/Constituicao_Estadual_2026_Dezembro_de_2026.pdf'],'MS':['http://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e590063f1fd/dfde24a4767ddcbf04257e4b006c0233?OpenDocument'],
  'PB':['http://www.al.pb.leg.br/wp-content/uploads/2023/11/Constituic%CC%A7a%CC%83o-Estadual-EC-54-completa.pdf'],'CE':['https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara'],
  'ES':['https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html'],'MA':['https://legislacao.al.ma.leg.br/ged/constituicao-estadual/detalhe.html'],'AM':['https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746'],
 'MT':['https://storage.al.mt.gov.br/api/v1/download/default/1118053'],
@@ -17,7 +17,7 @@ UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-fed
  'RS':['https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359','https://ww3.al.rs.gov.br/dal/LegislaçãoEstadual/ConstituiçãoEstadual/tabid/3683/Default.aspx'],
  'BA':['https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989']}
 # paginas oficiais que so abrem dentro do Brasil: o texto fica guardado em robo/fonte
-ARQ={'ES':'https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html','SE':'https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'}
+ARQ={'PI':'https://sapl.al.pi.leg.br/ta/42/text','ES':'https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html','SE':'https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'}
 def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
@@ -358,7 +358,8 @@ def aplica(P,EM,f):
         if mais or rev:
             while j<len(P) and (isinstance(P[j],tuple) or (q:=rot(P[j])) and q[0]>n):j+=1
         f.fora.append(f'EMENDA {e} {c}: '+(str(P[i:j])[:160] if not mais else ''))
-        if mais:P[j:j]=[t,o] if e else [t]
+        if isinstance(t,list):P[j:j]=[t[0],('obs',o[1].replace('(Incl','(Artigo incl')),*t[1:]]
+        elif mais:P[j:j]=[t,o] if e else [t]
         elif rev:P[i:j]=[txt.strip()+' '+o[1]]
         else:P[i:j]=[t,o]
     return P
@@ -422,6 +423,17 @@ def preSC(L):
     return O
 EMD={'PB':[('59+','Art. 59-A. Em caso de vacância do cargo de Presidente da Assembleia Legislativa ou sendo este afastado por determinação judicial transitada em julgado, a sucessão far-se-á, de forma imediata e permanente, pelo 1º, 2º, 3º e 4º Vice-Presidentes, respectivamente, conforme ordem estabelecida no Regimento Interno da Casa Legislativa.',60,'18/06/2025'),('172+','Art. 172-A. (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)',0,'')]}
 ASS=r'(?i)^\W*[A-ZÀ-Ú][\wÀ-ú .]{2,28}(?:\s?[(/-]\s?\w\w\)?)?,\s*(?:em\s+)?\d+º?\s+de\s+(?:setembro|outubro|dezembro)\s+de\s+(?:1989|1991)'
+EMD['MA']=[('92.II','II - o Procurador-Geral do Estado, o Procurador-Geral da Justiça e o Defensor Público-Geral do Estado;',102,'11/12/2025'),
+ ('109','Art. 109. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º da Constituição Federal.',102,'11/12/2025'),
+ ('111.§u','REV',102,'11/12/2025'),
+ ('111+',['Art. 111-A. À Defensoria Pública é assegurada autonomia funcional e administrativa, bem como a iniciativa de sua proposta orçamentária, dentro dos limites estabelecidos na lei de diretrizes orçamentárias e nos termos do art. 99, § 2º, da Constituição Federal.',
+  '§ 1º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, aplicando-se também, no que couber, o disposto no art. 93 e no inciso II do art. 96 da Constituição Federal.',
+  '§ 2º Caberá à Defensoria Pública, no exercício de sua autonomia:','I - organizar os serviços auxiliares;','II - praticar atos próprios de gestão;','III - compor os seus órgãos de administração superior e de atuação;','IV - elaborar suas folhas de pagamento e expedir os competentes demonstrativos;','V - praticar atos e decidir sobre a situação funcional e administração do pessoal ativo e inativo da carreira e dos serviços auxiliares, organizados em quadros próprios;','VI - exercer outras competências decorrentes de sua autonomia.',
+  '§ 3º Compete privativamente ao Defensor Pública-Geral propor ao Poder Legislativo a criação e a extinção dos cargos da carreira e dos serviços auxiliares, bem como a fixação e revisão dos subsídios dos membros e dos vencimentos dos servidores, além de dispor sobre a organização e o funcionamento da administração da Defensoria Pública, observadas as normas constitucionais aplicáveis.'],102,'11/12/2025'),
+ ('136-B','Art. 136-B. As Emendas Parlamentares individuais ao Projeto de Lei Orçamentária serão aprovadas no limite de 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde.',103,'19/12/2025'),
+ ('136-B.§1','§ 1º É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o caput deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 136 desta Constituição.',103,'19/12/2025'),
+ ('136-B.§1+','§ 1º-B As programações orçamentárias previstas no caput deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica.',103,'19/12/2025'),
+ ('136-B.§1+','§ 1º-A A execução do montante destinado a ações e serviços públicos de saúde previsto no caput deste artigo, inclusive custeio, será computada para fins do cumprimento do inciso II do § 2º do art. 198 da Constituição Federal, vedada a destinação para pagamento de pessoal ou encargos sociais.',103,'19/12/2025')]
 def PDF(uf,fim=r'(?i)^(Pal[aá]cio|Sala das|Sala de|Plen[aá]rio|Mesa da|Este texto|EMENDAS? CONSTITUCION)|^[^.;]{3,40},\s*(?:em )?\d\d/(?:09|10|12)/(?:1989|1991)\b|, (?:em )?\d+º? de (?:outubro|setembro|dezembro) de (?:1989|1991)',pre=None,atoe=r'(ATO DAS DISPOSI|DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS TRANSIT|DISPOSI[CÇ][OÕ]ES TRANSIT)'):
     def f(L):
         if uf=='SC':L=preSC(L)
@@ -487,11 +499,29 @@ def ES(L):
     fecha();O=[re.sub(r'\(\(([^()]*)\)\)',r'(\1)',l) for l in O]
     return corta(vence(limpa(O,ES,JUIZG),ES),r'(?i)^(Vit[oó]ria,|Sala das|Pal[aá]cio)|05/10/1989',f=ES)
 def SE(L):
-    i=next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l));L=['PREÂMBULO']+[l for l in L[i+1:] if l.strip()!='Texto compilado']
+    i=next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l));L=['PREÂMBULO']+[re.sub(r'^(⟦?)/(?=[IVXLC§])',r'\1',l) for l in L[i+1:] if l.strip()!='Texto compilado']
     return corta(vence(limpa(L,SE,JUIZG),SE),r'(?i)^(Aracaju,|Sala das|Pal[aá]cio)|05/10/1989',f=SE)
 ES.primeira=ES.velha_depois=False
-PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x) for x in('AC','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL','PI')})
-CONF={'SP','PR','BA','DF','MS','AM','PE','RR','MT','PB'}      # estados já conferidos: só esses vão para o site
+def PI(L):
+    return corta(limpa([re.sub(r'\s*(?:Altera[çc][ãa]o|Inclus[ãa]o) feita pel[oa] .*$','',l) for l in L],PI,JUIZG),r'(?i)^(Teresina|Sala das)|05/10/1989',f=PI)
+PRONTOS['PI']=PI;PRONTOS['AC']=AC
+def prePA(L):
+    """notas com marcador (▪ ou *) viram parenteses"""
+    O=[];n=None
+    for l in L:
+        c=l.strip()
+        if n is not None:
+            if c and not c.startswith('@@') and not rot(c) and not CB.match(c) and not re.match(r'^[▪•*]',c) and not re.search(r'\d/\d{2,4}\W*$|\d{4}\W*$|\)\W*$',n):n+=' '+c;continue
+            if c.startswith('@@') and not re.search(r'\d/\d{2,4}\W*$|\d{4}\W*$|\)\W*$',n):continue
+            O.append('('+n.strip(' .;')+')');n=None
+        m=re.match(r'^[▪•*\uf0a7\uf0b7]\s*(?=\S)(.*)$',c)
+        if m and re.search(r'(?i)emenda|reda[çc]|inclu|acresc|revog|inser|ADI|suspens|inconst|renumer|suprim',m[1]):n=m[1];continue
+        O.append(l)
+    if n:O.append('('+n.strip(' .;')+')')
+    return O
+PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else None) for x in('PA','AP','MA','MT','PB','RS','SC','RO','RN','CE','MG','AL')})
+UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
+CONF={'SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
@@ -624,6 +654,21 @@ def diarios(g,S,rel,dia):
             I=[m.start() for m in re.finditer(r'(?i)EMENDA\s+CONSTITUCIONAL\s+N[º°.o]*\s*\d+[^\n]{0,20}DE\s+\d',T)];R.append(f'== {uf} {u[-34:]} {len(T)} letras, {len(I)} achados');f=-1
             for i in I[:6]:
                 if i>f:R.append(re.sub(r'\s+',' ',T[i:i+4200]));f=i+4200
+    RNE=set()
+    try:
+        pg=g.context.new_page();pg.goto('https://www.al.rn.leg.br/legislacao/constituicao-estadual',wait_until='domcontentloaded',timeout=60000);pg.wait_for_timeout(2000)
+        for x,h in pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.href])"):
+            m=re.search(r'(?i)emenda.{0,40}?n\D{0,4}(\d{1,2})\b',x)
+            if m and int(m[1])>=19:RNE.add((int(m[1]),h))
+            elif re.search(r'(?i)download|\.pdf$',x+h) and 'legisl' in h:R.append('RN pdf '+h)
+        R.append('RN botao '+str(pg.evaluate("()=>[...document.querySelectorAll('button')].filter(b=>/download/i.test(b.textContent)).map(b=>b.outerHTML+(b.parentElement.outerHTML||'')).join(' ')"))[:500]);pg.close()
+    except Exception as x:R.append('RN lista '+str(x)[:80])
+    UN='https://bancodeleis.unale.org.br/Arquivo/Documents/17/legislacao/image/'
+    for uf,n,h in [('RN',n,h) for n,h in sorted(RNE)]+[(uf,n,UN+f'{uf}/EC/EC{n}{a}.pdf') for uf,n,a in(('MT','120',2025),('MT','121',2025),('MT','122',2025))]+[('MA',n,f'https://arquivos.al.ma.leg.br:8443/ged/legislacao/EC_{n}') for n in range(102,107)]:
+        try:
+            q=requests.get(h,timeout=30,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) NomeacaoConcursos/1.0 (+https://nomeacaoconcursos.com.br)'})
+            R.append(f'{uf} EC {n} {h[-50:]} {q.status_code} '+('PDF '+re.sub(r'\s+',' ','\n'.join(p.extract_text() or '' for p in pypdf.PdfReader(io.BytesIO(q.content)).pages))[:4500] if q.content[:4]==b'%PDF' else 'nao e pdf'))
+        except Exception as x:R.append(f'{uf} EC {n} {str(x)[:70]}')
     V=set()
     for st in(0,14):
         try:
@@ -637,4 +682,9 @@ def diarios(g,S,rel,dia):
         try:
             pg=g.context.new_page();pg.goto(h,wait_until='domcontentloaded',timeout=60000);pg.wait_for_timeout(1500);x=re.sub(r'\s+',' ',pg.evaluate("()=>(document.querySelector('.itemBody,.itemFullText,article,main')||document.body).innerText"));pg.close();k=re.search(r'(?i)Art\.? ?1',x);R.append('CE '+h[-90:]+' :: '+x[(k.start() if k else 0):][:2600])
         except Exception as x:R.append('CE '+h[-60:]+str(x)[:60])
+    import glob
+    AV=[]
+    for fn in sorted(glob.glob('robo/bruto/c_*.txt')+glob.glob('robo/fonte/*.txt')):
+        b=re.sub(r'\s+',' ',open(fn,errors='ignore').read());m=re.search(r'(?i).{0,80}(reprodu[çc][ãa]o (parcial|total|deste|desta|do cont)|fins comerciais|direitos (autorais )?reservados|autoriza[çc][ãa]o escrita|(vedada|proibida) a venda|venda proibida).{0,120}',b);AV.append(fn+' '+str(len(b))+' '+(m[0] if m else 'ok'))
+    open('robo/rel_avisos.txt','w').write('\n'.join(AV))
     open('robo/rel_diarios.txt','w').write('\n'.join(R));rel.append(f'diarios {len(R)}')
