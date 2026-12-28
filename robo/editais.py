@@ -935,6 +935,11 @@ def main():
     add = [x for x in novos if chave(x) not in antes]
     (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Faltando (pista sem confirmação oficial)', *lidos.get('_pista2', {}).get('faltam', []), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
+    try:
+        import paginas
+        print('páginas de concursos:', paginas.gera(True))
+    except Exception as e:
+        print('páginas não geradas:', repr(e))
 
 
 if __name__ == '__main__':
