@@ -207,8 +207,15 @@ def informativos(feitas):
     return X
 
 
+GEN = re.compile(r'(?i)(relev[âa]ncia da quest[ãa]o|t[ée]cnica de forma|revis[ãa]o d[eao] tese|acr[ée]scimo redacional|reafirma[çc][ãa]o de jurisp|recursos? (especial )?repetitivos?|tema (repetitivo )?(n\.? ?)?[\d.]+|art\. 1\.0\d\d)')
+
+
 def titulo(j, n=120):
-    F = re.split(r'(?<=[a-zà-ú)]{2}\.) ', j['t'] or (j['d'] or [''])[0])
+    """as primeiras palavras do assunto dado pelo tribunal, sem as que servem para qualquer julgado"""
+    t = re.sub(r'([A-Za-zà-ú0-9)]{2}\.) (?=[A-ZÀ-Ú"“(])', lambda m: m[0] if re.search(r'(?i)\b(arts?|incs?|al|Min|Rel|Dec|Res|vs)\.$', m.string[:m.end(1)]) else m[1] + '\n', j['t'] or (j['d'] or [''])[0])
+    F = t.split('\n')
+    while len(F) > 1 and GEN.match(F[0]):
+        F.pop(0)
     r = F.pop(0)
     while F and len(r + ' ' + F[0]) <= n:
         r += ' ' + F.pop(0)
