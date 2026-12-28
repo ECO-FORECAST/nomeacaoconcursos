@@ -1,6 +1,22 @@
 {
 "provas": [
 {
+"arq": "pf-2025-delegado",
+"nome": "Cebraspe, 2025, Polícia Federal, Delegado",
+"banca": "Cebraspe",
+"org": "Polícia Federal",
+"ano": 2025,
+"cargo": "Delegado de Polícia Federal",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/pf_25",
+"pdf": "https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/106_PF_001_01.pdf",
+"car": "Delegado de Polícia",
+"uf": "Nacional",
+"total": 120
+},
+{
 "arq": "pf-2021-delegado",
 "nome": "Cebraspe, 2021, Polícia Federal, Delegado",
 "banca": "Cebraspe",
