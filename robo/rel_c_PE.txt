@@ -1,1 +1,22 @@
-leitura falhou erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complement 0
+LIDO DA CÓPIA GUARDADA (erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complement)
+emendas citadas: [64, 65, 66, 67, 68, 69, 70, 71]
+=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] ['98 §1']; letras 260510 -> 261910; repetidos 4
+  REP 14.VII: VII - julgar as contas do Tribunal de Contas do Estado, do Tribunal de Justiça e dos que vierem a se ... /09/2001, no DJ, com trânsito em julgado, no dia 26/09/2001) || VII - B - julgar as contas do Interventor, nos termos do § 7º do art. 91 desta Constituição; (Incluí ... ; (Incluído pela Emenda Constitucional nº 68, de 18/12/2025)
+  REP 82.II: II - (Revogado pela Emenda Constitucional nº 68, de 18/12/2025) ... - (Revogado pela Emenda Constitucional nº 68, de 18/12/2025) || II - (Revogado pela Emenda Constitucional nº 68, de 18/12/2025) ... - (Revogado pela Emenda Constitucional nº 68, de 18/12/2025)
+  REP 98.§1: § 1º (Suprimido pela Emenda Constitucional nº 7, de 28/12/1995) ... º (Suprimido pela Emenda Constitucional nº 7, de 28/12/1995) || § 1º Serão estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provime ... . (Incluído pela Emenda Constitucional nº 16, de 04/06/1999)
+  REP 98.§2: § 2º (Suprimido pela Emenda Constitucional nº 7, de 28/12/1995) ... º (Suprimido pela Emenda Constitucional nº 7, de 28/12/1995) || § 2º O servidor público estável só perderá o cargo: (Incluído pela Emenda Constitucional nº 16, de 0 ... : (Incluído pela Emenda Constitucional nº 16, de 04/06/1999)
+  SEM ROTULO 236: "Prometo manter, defender e cumprir a Constituição da República Federativa do Brasil e a deste Estado, respeitar as leis, promover o bem coletivo e ex
+  notas 484; exemplos: IV - as terras devolutas não compreendidas entre as da União; (Incluído pela Emenda Constitucional nº 9, de 28/12/1995) ## ar e exonerar livremente os Secretários de Estado e os titulares de cargos em comissão; (Redação dada pela Emenda Constitucional nº 16, de 04/06/1999)
+  FORMA 3x (Redação dada pela Emenda Constitucional nº 16)
+  FORMA 2x (Renumerado pela Emenda Constitucional nº 63, de 21/08/2023)
+  JUIZ ferida na ADI nº 1779/1998, no dia 23/04/1998, publicada no dia 22/05/1998, no DJ) (Declarado inconstitucional por decisão do STF, proferida na ADI nº 1779/1998, no dia 01/08/2001, publicada no dia 14/09/2001, no DJ, com trânsito em julgado, no dia 26/09/2001)
+  JUIZ ferida na ADI nº 1779/1998, no dia 23/04/1998, publicada no dia 22/05/1998, no DJ) (Declarado inconstitucional por decisão do STF, proferida na ADI nº 1779/1998, no dia 01/08/2001, publicada no dia 14/09/2001, no DJ, com trânsito em julgado, no dia 26/09/2001)
+  JUIZ íodo governamental será completado de acordo com o disposto no § 1º deste artigo. (Declarado inconstitucional por decisão do STF, proferida na ADI nº 7139/2022, no dia 03/11/2022, publicada no dia 22/11/2022, no DJE, com trânsito em julgado, no dia 29/12/2022)
+=== OK ADCT de Pernambuco: 68 partes, até 68, faltam [], [] []; letras 11613 -> 11565; repetidos 0
+  notas 120; exemplos: Art. 5º (Revogado pela Emenda Constitucional nº 16, de 04/06/1999) ## Art. 24. (Revogado pela Emenda Constitucional nº 16, de 04/06/1999)
+  REVOGADO SEM NOTA 30.I I - a apreciação das contas prestadas anualmente pelo Governador, medi ... ualmente pelo Governador, mediante parecer prévio a ser elaborado em sessenta dias a contar do seu recebimento
+  SUMIU 82.III III - mínimo de quarenta e dois e máximo de cinqüenta e cinco, nos Mun
+  SUMIU 126.I I - dispor sobre o exercício financeiro, a vigência, os prazos, a elab
+  SUMIU 126.II II - estabelecer normas de gestão financeira e patrimonial da administ
+  SUMIU 126.III III - fixar condições para o regular funcionamento do Fundo para Fomen
+  fim: ('obs', '(Acrescido pelo art. 2º da Emenda Constitucional nº 68, de 18/12/2025.)') / II - relativamente aos bens do de cujus, ainda que situados no exterior, ao Estado onde era domiciliado, ou, se domiciliado ou residente no  / ('obs', '(Acrescido pelo art. 2º da Emenda Constitucional nº 68, de 18/12/2025.)') / RECIFE, 05/10/1989. / JOÃO FERREIRA LIMA FILHO – Presidente / FELIPE COELHO - 1º Vice- Presidente / CARLOS ADILSON PINTO LAPA - 2º Vice-Presidente
