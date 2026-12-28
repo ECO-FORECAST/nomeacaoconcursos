@@ -6,7 +6,7 @@ Art. 2º O Estado de Mato Grosso é o instrumento e a mediação da autonomia da
 Art. 3º São princípios fundamentais e constituem objetivos prioritários do Estado:
 I - o respeito à unidade da Federação, à Constituição Federal e à inviolabilidade dos direitos e garantias fundamentais nos termos nela estabelecidos;
 II - a promoção da pessoa humana, com a criação de mecanismos que concretizem suas potencialidades com perspectiva de transformação, sem paternalismo ou privilégios;
-III - propiciar educação, habitação, saúde e assistência pública à maternidade, à infância, à adolescência, ao idoso e às pessoas portadoras de qualquer tipo de deficiência;
+III - propiciar educação, habitação, saúde e assistência pública à maternidade, à infância, à adolescência, à pessoa idosa e à pessoa com deficiência; (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
 IV - o respeito incondicional à moralidade e à probidade administrativa, com a efetivação de mecanismos que oportunizem à coletividade o controle da legalidade de seus atos e da transparência de suas ações;
 V - a eficiência na prestação dos serviços públicos e o estabelecimento de mecanismos de controle pela coletividade da adequação social de seu preço;
 VI - a efetivação da participação popular na elaboração das diretrizes governamentais e no funcionamento dos Poderes;
@@ -514,6 +514,7 @@ Da Polícia Penal (Redação dada pela Emenda Constitucional nº 96)
 Art. 85. A Polícia Penal vinculada ao órgão administrador do sistema penal do Estado é responsável pela segurança dos estabelecimentos penais. (Redação dada pela Emenda Constitucional nº 96)
 § 1º A Polícia Penal será dirigida por policial penal estável na carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado, ao qual se subordina. (Incluído pela Emenda Constitucional nº 96)
 § 2º O preenchimento do quadro de servidores da Polícia Penal será feito, exclusivamente, por meio de concurso público e da transformação dos cargos isolados, dos cargos dos atuais agentes penitenciários e dos cargos públicos equivalentes. (Incluído pela Emenda Constitucional nº 96)
+§ 3º Considera-se como policial penal o cargo de assistente do sistema penitenciário perfil assistente administrativo. (Incluído pela Emenda Constitucional nº 122, de 07/04/2026)
 Art. 86. Nos estabelecimentos penitenciários do Estado será garantido ao preso acesso às informações prestadas pelos meios de comunicação social e a sua situação judiciária.
 Art. 87. O estabelecimento prisional destinado a mulheres terá, como dependência anexa e independente, creche, garantido o disposto no art. 5º, L, da Constituição Federal.
 Art. 88. Todo preso, qualquer que seja sua condição, será submetido pelo órgão competente, semestralmente, a exame completo de saúde, adotando-se imediatamente as medidas necessárias.
@@ -660,7 +661,7 @@ II - elaboração, pelos membros do Ministério Público, de listra tríplice, d
 III - destituição do Procurador-Geral de Justiça por deliberação da maioria absoluta e por voto secreto da Assembleia Legislativa;
 IV - controle externo da atividade policial;
 V - procedimentos administrativos de sua competência;
-VI - exercício da fiscalização dos estabelecimentos prisionais e dos que abrigam idosos, menores, incapazes ou pessoas portadoras de deficiências;
+VI - exercício da fiscalização dos estabelecimentos prisionais e dos que abrigam pessoas idosas, menores, incapazes ou pessoas com deficiências; (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
 VII - aprovação, pela Promotoria de Justiça especializada, do registro e mudanças estatutárias das fundações, inclusive as instituídas e mantidas pelo Poder Público, funcionando em feitos que tratem de seus interesses e exercendo a fiscalização nos termos da lei civil;
 VIII - exercício privativo das funções do Ministério Público junto ao Tribunal de Contas e Justiça Militar Estadual; (Expressão “exercício privativo das funções do Ministério Público junto ao Tribunal de Contas” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 3307-7, julgada em 02/02/2009, publicada no DJE em 29/05/2009)
 IX - conhecimento de representação por violação de direitos humanos e sociais, por abuso de poder econômico e administrativo e apurá-las;
@@ -1368,7 +1369,7 @@ Art. 227. A pessoa jurídica em débito com o sistema da seguridade social, como
 Seção III
 Da Assistência Social
 Art. 228. A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social e tem por objetivo:
-I - a proteção à família, à maternidade, à infância, à adolescência e à velhice;
+I - a proteção à família, à maternidade, à infância, à adolescência e à pessoa idosa; (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
 II - o amparo às crianças e aos adolescentes carentes;
 III - garantir a todo cidadão o acesso ao mercado de trabalho;
 IV - assegurar o exercício dos direitos da mulher, através de programas sociais voltados para as suas necessidades específicas, nas várias etapas evolutivas;
@@ -1389,7 +1390,7 @@ II - a criação de programas de prevenção e atendimento especializado à cria
 III - ao trabalhador adolescente devem ser assegurados os seguintes direitos especiais:
 a) acesso à escola em turno compatível com seus interesses, atendidas as peculiaridades locais;
 b) horário especial de trabalho, compatível com frequência à escola.
-Art. 232. O Estado criará e desenvolverá, na forma da lei, a Política de Assistência Integral ao Idoso, visando a assegurar e a implementar os direitos da pessoa idosa.
+Art. 232. O Estado criará e desenvolverá, na forma da lei, a Política de Assistência Integral à Pessoa Idosa, visando a assegurar e a implementar os direitos da pessoa idosa. (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
 Art. 233. O Estado manterá programas destinados à assistência familiar, incluindo:
 I - criação e manutenção de serviços de prevenção, de recebimento e encaminhamento de denúncias referentes à violência no âmbito das relações familiares;
 II - criação de casas destinadas ao acolhimento de mulheres, crianças e adolescentes vítimas de violência familiar;
@@ -1434,6 +1435,12 @@ Art. 246. (Declarado inconstitucional, em controle concentrado, pelo Supremo Tri
 Seção II
 Da Cultura e do Turismo (Redação dada pela Emenda Constitucional nº 20)
 Art. 247. O Estado de Mato Grosso, através de seus Poderes constituídos, da sociedade e de seu povo, garantirá a todos pleno exercício dos direitos culturais, respeitando o conjunto de valores e símbolos de cada cidadão e o acesso às fontes de cultura, nacional e regional, apoiando e incentivando a produção, a valorização e a difusão das manifestações culturais.
+Parágrafo único. O Plano Estadual de Cultura estabelecido em lei terá duração decenal, sendo revisto periodicamente, e visa ao desenvolvimento cultural do Estado e à integração das ações do Poder Público que conduzem à: (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
+I - defesa e valorização do patrimônio cultural mato-grossense; (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
+II - produção, promoção e difusão de bens culturais; (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
+III - formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões; (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
+IV - democratização do acesso aos bens de cultura; (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
+V - valorização da diversidade étnica e regional. (Incluído pela Emenda Constitucional nº 120, de 17/12/2025)
 Art. 248. Constituem direitos culturais garantidos pelo Estado:
 I - liberdade da criação, expressão e produção artística, sendo vedada toda e qualquer forma de censura;
 II - o amplo acesso a todas as formas de expressão cultural, das populares às eruditas, e das regionais às universais;

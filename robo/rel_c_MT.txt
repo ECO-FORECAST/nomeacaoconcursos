@@ -1,17 +1,30 @@
-MT:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: não é PDF: ['ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'storage.al.mt.gov.br\', p', "TimeoutError('APIRequestContext.get: Timeout 90000ms exceeded.\\nCall log:\\n  - →"] b''
-
-5846 linhas
-  ~243: TÍTULO IX - DISPOSIÇÕES GERAIS FINAIS ........................................163 / Ato das Disposições Constitucionais Transitórias / (arts. 1º a 71) .......................................................................... / @@15
-  ~3772: a) servidores estáveis, assim considerados por força do art. / 19 do Ato das Disposições Constitucionais Transitórias da Consti- / tuição Federal, se houver; (Incluído pela Emenda Constitucional / n° 75, de 22 de dezembro de 2016)
-  ~3777: do não enquadramento no art. 19 do Ato das Disposições Consti- / tucionais Transitórias da Constituição Federal, se houver; (Incluído / pela Emenda Constitucional n° 75, de 22 de dezembro de 2016) / c) servidores admitidos através de concurso público, indican-
-  ~5166: Art. 276. Esta Constituição e o Ato das Disposições Constitu- / cionais Transitórias entrarão em vigor na data de sua publicação. / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1° O Governador do Estado, o Presidente do Tribunal
-  ~5167: cionais Transitórias entrarão em vigor na data de sua publicação. / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1° O Governador do Estado, o Presidente do Tribunal / de Justiça e os membros da Assembleia Legislativa prestarão
-  ~5191: prazo do § 2º do art. 12 do Ato das Disposições Constitucionais / Transitórias da Constituição Federal, promover, mediante acordo / ou arbitramento, a demarcação de suas linhas divisórias, podendo / para isso fazer alteração e compensações de áreas que atendam
-  ~5437: Art. 43. Ao ex-combatente, nas condições previstas no artigo / 53 do Ato das Disposições Constitucionais Transitórias da Cons- / tituição Federal, serão assegurados, pelo Estado, no que couber, / os direitos ali previstos.
-  ~5450: CONSTITUIÇÃO DO ESTADO DO MARANHÃO / 2° do art. 24 do Ato das Disposições Constitucionais Transitórias / da Constituição do Estado, deverá efetuar a retirada dos búfalos / que estejam sendo criados nos campos públicos naturais inundá-
-  ~5477: disposto no § 2° do art. 24 do Ato das Disposições Constitucionais / Transitórias da Constituição do Estado. (Incluído pela Emenda / Constitucional n° 5, de 10 de outubro de 1991) / Art. 47. A imprensa Oficial do Estado promoverá edição
-  ~150: SUMÁRIO / PREÂMBULO ................................................................................ / TÍTULO I - DISPOSIÇÕES PRELIMINARES (arts. 1° a 3°) ......................15 / TÍTULO II - DIREITOS E GARANTIAS FUNDAMENTAIS
-  ~250: Texto Constitucional Promulgado em 5 de outubro de 1989 / PREÂMBULO / A Assembleia Constituinte do Estado do Maranhão, usando / dos poderes que lhe foram conferidos pela Constituição Federal,
-  ~258: DISPOSIÇÕES PRELIMINARES / Art. 1° O Estado do Maranhão e os Municípios integram, / com autonomia político-administrativa, a República Federativa / do Brasil.
-  ~5168: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1° O Governador do Estado, o Presidente do Tribunal / de Justiça e os membros da Assembleia Legislativa prestarão / compromisso de manter, defender e cumprir a Constituição, no
+emendas citadas: [112, 113, 114, 115, 116, 117, 118, 119]
+=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285024 -> 286443; repetidos 0
+  notas 342; exemplos:  Estaduais, desde a expedição do diploma, serão submetidos a julgamento perante o Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 42) ## al, de odontologia legal e os serviços de identificação civil e criminal, em todo o Estado de Mato Grosso. (Incluído pela Emenda Constitucional nº 33)
+  FORMA 4x (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
+  FORMA 4x (Enumerado pela Emenda Constitucional nº 72, D.O. 15/01/2015)
+  FORMA 3x (A Emenda Constitucional nº 01, D.O. 08/01/1992, que alterou a redação deste inciso, foi declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federa
+  FORMA 2x (A Emenda Constitucional nº 71, D.O. 22/12/2014, que acrescentou este artigo, foi declarada inconstitucional, em controle concentrado, pelo Tribunal de Justiça, pela ADI 
+  FORMA 2x (Renumerado pela Emenda Constitucional nº 48)
+  JUIZ , aos índices utilizados para reajustamento dos salários dos compradores; (Expressão “e os Municípios” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+  JUIZ ção Federal, sendo os abusos cometidos responsabilizados na forma da lei. (Expressão “e os Municípios” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+  JUIZ usência exceder a quinze dias, e do país por qualquer tempo; (Expressão “e do país por qualquer tempo” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39988 -> 39940; repetidos 0
+  notas 121; exemplos: § 1º (Revogado pela Emenda Constitucional nº 52) ## ito autorizado no orçamento do ano de 2016, corrigido em 7,5% (sete inteiros e cinco décimos por cento); e (Incluído pela Emenda Constitucional nº 81)
+  JUIZ Art. 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+  JUIZ Art. 22. (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+  JUIZ Art. 35. (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
+  EMENDA 121 3.III: ['III - propiciar educação, habitação, saúde e assistência pública à maternidade, à infância, à adolescência, ao idoso e às pessoas portadoras de qualquer tipo 
+  EMENDA 122 85.§2+: 
+  EMENDA 121 106.VI: ['VI - exercício da fiscalização dos estabelecimentos prisionais e dos que abrigam idosos, menores, incapazes ou pessoas portadoras de deficiências;']
+  EMENDA 121 228.I: ['I - a proteção à família, à maternidade, à infância, à adolescência e à velhice;']
+  EMENDA 121 232: ['Art. 232 O Estado criará e desenvolverá, na forma da lei, a Política de Assistência Integral ao Idoso, visando a assegurar e a implementar os direitos da pess
+  EMENDA 120 247+: 
+  EMENDA 120 247.§u+: 
+  EMENDA 120 247.§u.I+: 
+  EMENDA 120 247.§u.II+: 
+  EMENDA 120 247.§u.III+: 
+  EMENDA 120 247.§u.IV+: 
+  corte: ['II - mesmo após a data da promulgação da Emenda à Constituição Federal nº 20, de 15 de dezembro de 1998, quando houver tido a respectiva contribuição ao Regime Próprio de Previdência Social do Estado de Mato Grosso, com a respectiva emissão de Certidão de Tempo de Contribuição, independentemente de alegação genérica de eventua
+  cab: ---------------------------------------------------------------------------------------------------------------------------------------------------- ## ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO ## SECRETARIA DE SERVIÇOS LEGISLATIVOS ## ____________________________________________________________________________________________________________________________________________________________________________________________
+  fim: ('obs', '(Acrescentado pela Emenda Constitucional nº 114, D.O. 01/11/2023)') / II - mesmo após a data da promulgação da Emenda à Constituição Federal nº 20, de 15/12/1998, quando houver tido a respectiva contribuição ao / ('obs', '(Acrescentado pela Emenda Constitucional nº 114, D.O. 01/11/2023)')

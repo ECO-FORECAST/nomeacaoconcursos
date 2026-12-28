@@ -1,8 +1,10 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Rio Grande do Sul: 275 partes, até 268, faltam [], [] []; letras 213404 -> 214749; repetidos 0
+=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285024 -> 286443; repetidos 0
+=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39988 -> 39940; repetidos 0
+=== OK Constituição do Rio Grande do Sul: 275 partes, até 268, faltam [], [] []; letras 213404 -> 214748; repetidos 0
 === OK ADCT do Rio Grande do Sul: 69 partes, até 68, faltam [], [] []; letras 26454 -> 26406; repetidos 0
-=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['16 XII', '259 IV']; letras 356202 -> 357226; repetidos 0
+=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['256 §2']; letras 355818 -> 356842; repetidos 0
 === OK ADCT do Ceará: 54 partes, até 52, faltam [], [] []; letras 40783 -> 40735; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
