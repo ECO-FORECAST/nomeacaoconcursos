@@ -37,6 +37,13 @@ def linhas(g,u):
     except Exception as x:
         if 'ownload' not in str(x):return 'erro '+str(x)[:120],[]
         st,ct=200,'pdf'
+    if 'sapl.al.al.leg.br/media' in u:      # o livro de Alagoas guarda os pedaços de cada página fora de ordem: lê pela posição na folha
+        import subprocess,sys
+        Z.baixa(g,u)
+        try:import pdfplumber
+        except ImportError:subprocess.run([sys.executable,'-m','pip','install','-q','pdfplumber'],check=True);import pdfplumber
+        with pdfplumber.open(io.BytesIO(Z.baixa.b)) as d:P=[p.extract_text(x_tolerance=2,y_tolerance=3) or '' for p in d.pages]
+        return f'{st} pdf {len(P)} páginas, pela posição',[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')]
     if 'pdf' in ct.lower() or 'octet' in ct.lower() or u.lower().endswith('.pdf'):
         P=Z.paginas(g,u);return f'{st} pdf {len(P)} páginas',[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')]
     if st>=400:return f'{st} recusado',[]
@@ -673,7 +680,7 @@ def consts(g,S,rel,dia,publica=True):
     so=open('robo/uf.txt').read().split() if os.path.exists('robo/uf.txt') else []
     for uf,f in PRONTOS.items():
         if so and uf not in so:continue
-        R=[]
+        R=[];L=[]
         try:
             T=''
             for _ in range(3):
