@@ -914,12 +914,35 @@ def AP(L):
         r=APv(L);AP.__dict__.update(APv.__dict__);return r
     f=AP;O=[re.sub(LETRA,r'\1-\2.',re.sub(r'\s*\((?:NR|AC)\)','',l)) for l in L[1:]];f.log=list(getattr(pdf_risco,'log',[]))
     s=lambda x:re.sub('[⟦⟧]','',x)
+    O=O[:next((i for i,l in enumerate(O) if i>1000 and re.match(r'^Macap[áa]\W.{0,30}1991',l)),len(O))]      # depois da assinatura vêm as emendas, uma a uma
+    O=[re.sub(r'^\.(?=Art)','',re.sub(r'⟧( ?Emenda Constitucional[^()]*\))',r'\1⟧',l)) for l in O if not re.fullmatch(r'TÍTULO X\W*',l)]
+    O=[y for l in O for y in ([l[:-9].strip(),'PREÂMBULO'] if re.search(r'\w PREÂMBULO$',l) else [l])]
+    for i in range(len(O)-1,0,-1):
+        if O[i]=='Substitutos':O[i-1]+=' Substitutos';del O[i]
+        elif O[i].startswith('⟦Art. 82. A Polícia Militar') and 'nomeado pelo Governador' in O[i]:O[i]='⟦'+s(O[i])+'⟧'
+    # a edição de 2025 perdeu, por engano de edição, o § 9º do art. 107 e o art. 108 (sobrou só o ponto antes do art. 109); texto da edição oficial de 2024, sem emenda posterior
+    i=next(i for i,l in enumerate(O) if l.startswith('Art. 109. Além de outros'))
+    if not any(l.startswith('Art. 108.') for l in O):O[i:i]=['§ 9º A matéria constante do projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos Deputados.','Art. 108. As leis delegadas serão elaboradas pelo Governador do Estado, que deverá solicitar a delegação à Assembleia Legislativa.','§ 1º Não serão objeto de delegação os atos de competência exclusiva da Assembleia Legislativa, a matéria reservada à lei complementar, nem a legislação sobre planos plurianuais, diretrizes orçamentárias e orçamentos.','§ 2º A delegação ao Governador do Estado terá forma de resolução da Assembleia Legislativa, que especificará seu conteúdo e os termos do seu exercício.','§ 3º Se a resolução determinar a apreciação do projeto pela Assembleia Legislativa, esta a fará em votação única, vedada qualquer emenda.']
     i1=next(i for i,l in enumerate(O) if (k:=rot(s(l))) and k[0]==0 and k[1]=='1' and len(l)>60);a=next((i for i in range(i1,-1,-1) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',O[i])),None)
     if a is None:a=i1-1;O.insert(a,'PREÂMBULO');f.log.append('SEM PREÂMBULO: '+' / '.join(O[max(0,a-4):a+3])[:300])
     if len(O[a])>14:O[a:a+1]=['PREÂMBULO',re.sub(r'(?i)^\W*PRE[AÂ]MBULO\W*','',O[a])]
     O=O[a:];O[0]='PREÂMBULO'
     P=vence(limpa(O,f,JUIZG),f);aplica(P,EMD['AP'],f)
-    return corta(P,r'(?i)^(Pal[aá]cio|Sala das|Plen[aá]rio|Mesa da|EMENDAS? CONSTITUCION)|^Macap[áa]\W.{0,30}1991',f=f)
+    Q=corta(P,r'(?i)^(Pal[aá]cio|Sala das|Plen[aá]rio|Mesa da|EMENDAS? CONSTITUCION)|^Macap[áa]\W.{0,30}1991',f=f)
+    try:      # confere com a edição anterior (Biblioteca do Senado): o que havia lá e não há aqui
+        def cam(X,sc):
+            esc=[None]*5;D={}
+            for l in X:
+                k=rot(l) if isinstance(l,str) else None
+                if k:esc[k[0]]=k[1];esc[k[0]+1:]=[None]*(4-k[0]);D.setdefault(sc+'.'.join(x for x in esc if x),l)
+            return D
+        W=APv(open('robo/bruto/b_70441.txt').read().split('\n'))
+        for sc,X,Y in(('',W[0],Q[0]),('t',W[1],Q[1])):
+            A,B=cam(X,sc),cam(Y,sc);f.log+=['SÓ NA DE 2024 '+k+': '+A[k][:90] for k in A if k not in B]+['SÓ NA NOVA '+k+': '+B[k][:90] for k in B if k not in A]
+            n=lambda x:re.sub(r'\W+','',re.sub(r'\([^()]*\)','',x)).lower().replace('assembléia','assembleia')
+            f.log+=['TEXTO DIFERE '+k+': '+A[k][:70]+' || '+B[k][:70] for k in A if k in B and n(A[k])[:60]!=n(B[k])[:60]]
+    except Exception as x:f.log.append('SEM COMPARAÇÃO '+repr(x)[:150])
+    return Q
 EMD['AP']=[('117','Art. 117. A eleição do Governador e do Vice-Governador do Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 da Constituição Federal.',72,'27/11/2026'),
  ('176.§8','§ 8º As emendas individuais ao projeto de lei orçamentária serão aprovadas até o limite de 1,55% (um vírgula cinquenta e cinco por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo que 25% (vinte e cinco por cento) do percentual definido serão destinados a ações e serviços públicos de saúde.',72,'27/11/2026'),
  ('176.§9','§ 9º O percentual de que trata o § 8º será previsto e definido na redação do projeto de lei orçamentária encaminhado pelo Poder Executivo.',72,'27/11/2026'),
@@ -983,7 +1006,7 @@ def consts(g,S,rel,dia,publica=True):
             if getattr(f,'risc',0):R.append('  riscados: '+' ## '.join(f.risc))
             if getattr(f,'parte',0):R.append('  riscado em parte: '+' ## '.join(f.parte[:9]))
             if uf=='RJ':R+=['  RISCOS '+' '.join(f.risc)]+['  '+x[:230] for x in f.log]
-            if uf=='AP':R+=['  '+x[:300] for x in getattr(f,'log',[])[:60]]
+            if uf=='AP':R+=['  '+x[:190] for x in getattr(f,'log',[])[:160]]
             if uf=='AL':R+=['  INI '+f.ini]+['  '+x[:230] for x in f.log+f.notas]
             if uf=='SC':R.append('  adi: '+' ## '.join(f.adi))
             if getattr(f,'corte',None):R.append('  corte: '+f.corte)
