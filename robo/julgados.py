@@ -171,6 +171,8 @@ SEGREDO = re.compile(r'(?:^|(?<=[.;)]) )((?:Processo (?:em|sob) segredo|(?:Rel\.
 
 def velha(T, e, d, k, i, L):
     P = [p for p in i['cru'] if p]
+    if i.get('h'):
+        P = [i['h'].upper()] + [p for p in P if p != i['h']]
     t = P[0]
     mai = sum(c.isupper() for c in t)
     if len(P) > 1 and mai > .6 * max(1, sum(c.isalpha() for c in t)):

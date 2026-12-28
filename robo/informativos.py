@@ -96,7 +96,7 @@ def le_stj(b):
     if not t:
         return None
     t = re.sub(r'\s+', ' ', t.get_text(' ')).strip()
-    m = re.search(r'n[º°.o]* *(\d+)\D+?(\d{1,2})º? de (\w+) de (\d{4})', t) or re.search(r'n[º°.o]* *(\d+)\b.*?(\d{1,2})º? de ([a-zç]+)(?: de)? (\d{4})\W*$', t)      # as antigas trazem o período: vale o último dia
+    m = re.search(r'n[º°.o]* *(\d+)\D+?(\d{1,2})º? de (\w+) de (\d{4})', t) or re.search(r'n[º°.o]* *(\d+)\b.*?(\d{1,2})º?(?: de)? ([a-zç]+)(?: de)? (\d{4})\W*$', t)      # as antigas trazem o período: vale o último dia
     if not m:
         return dict(titulo=t, itens=[])
     q = d.select_one('.clsInformativoPaginacaoPesquisaDocumentosValor')
@@ -123,6 +123,9 @@ def le_stj(b):
                 O['campos'][rot] = O['campos'].get(rot, 0) + 1
         if not any(k in I for k in ('processo', 'destaque', 'tema')):
             I['cru'] = paragrafos(e)
+            h = c and c.select_one('.clsInformativoTextoTitulo')      # nas antigas o título fica fora do texto
+            if h:
+                I['h'] = re.sub(r'\s+', ' ', h.get_text(' ')).strip()
         O['itens'].append(I)
     return O
 
@@ -151,6 +154,8 @@ def arruma(O):
             j['x'] = sum(map(len, j['x']))
         if 'cru' in i:
             j['cru'] = i['cru']
+            if i.get('h'):
+                j['h'] = i['h']
         L.append(j)
     return L
 
@@ -168,9 +173,11 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     U = le_stj(b)
     R = [f'última edição: {U and U.get("n")}, {U and U.get("d")}, {U and len(U["itens"])} julgados; já guardadas {len(A)}']
     ult = U['n']
+    refaz = desde is not None      # rodada pedida: relê as antigas guardadas sem o título
     if desde is None:      # rodada da semana: só o que saiu depois da mais nova já guardada
         desde, minutos = max(A, default=ult - 5), 15
-    fila = [ult] + [n for n in range(ult - 1, desde - 1, -1) if n not in A]
+    fila = [ult] + [n for n in range(ult - 1, desde - 1, -1) if n not in A or refaz and n < 594 and not A[n].get('h')]
+    R.append(f'na fila: {len(fila)}')
     ruim = 0
 
     def salva():
@@ -195,6 +202,8 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
         else:
             ruim = 0
             A[n] = dict(d=O['d'], itens=arruma(O))
+            if n < 594:
+                A[n]['h'] = 1
             q = re.search(r'(\d+)\s*$', O['qtd'])
             if q and int(q[1]) != len(O['itens']):
                 R.append(f'{n}: a página diz {O["qtd"]!r} e vieram {len(O["itens"])}')
@@ -207,7 +216,11 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
         ca = A[n].pop('campos', None)
         L = A[n]['itens']
         f = [x for x in ('p', 'r', 't', 'd', 'j') if any(x not in i for i in L)]
-        if ca is not None and f:
+        if ca is not None and n < 594:
+            f = sum('cru' in i and 'h' not in i for i in L)
+            if f:
+                R.append(f'{n}: {f} de {len(L)} sem título')
+        elif ca is not None and f:
             R.append(f'{n}: {len(L)} itens, falta ' + ', '.join(f'{x} em {sum(x not in i for i in L)}' for x in f))
     salva()
     C = Counter(r for e in A.values() for i in e['itens'] for r in i.get('r', []))
