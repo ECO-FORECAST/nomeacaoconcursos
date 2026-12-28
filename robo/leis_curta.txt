@@ -1,9 +1,7 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição de Minas Gerais: 312 partes, até 299, faltam [], [] []; letras 327763 -> 329398; repetidos 2
-=== OK ADCT de Minas Gerais: 164 partes, até 163, faltam [], [] []; letras 120712 -> 120664; repetidos 0
-=== OK Constituição de Santa Catarina: 214 partes, até 196, faltam [], [] ['120 IV', '120 §13', '155 VI']; letras 244357 -> 245465; repetidos 0
-=== OK ADCT de Santa Catarina: 62 partes, até 61, faltam [], [] []; letras 21876 -> 21828; repetidos 0
+=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §6', '177 §4']; letras 215709 -> 216642; repetidos 1
+=== OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] []; letras 27442 -> 27394; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

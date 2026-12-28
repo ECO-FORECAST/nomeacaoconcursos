@@ -1,53 +1,144 @@
 emendas citadas: [47, 48, 49, 50, 51, 52, 53, 95]
-=== REPROVADA Constituição de Alagoas: 292 partes, até 288, faltam [63, 107], ['faltam artigos [63, 107]', 'rubrica longa no art. 45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007: ', 'rubrica longa no art. 64: § 1º As patentes, conferidas pelo Governador do Estado, com ', 'artigo dentro do art. 104: Art. 104. O Vice-Governador substituirá o Governad', 'rubrica longa no art. 108: I - nomear e exonerar os Secretários de Estado; II - exercer', 'rubrica longa no art. 159-A: REDAÇÃO ORIGINAL: “Parágrafo Único. A lei disporá sobre as c'] ['14 V', '97 IX', '104 §1', '12 rubricas (45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007:  | 53: REDAÇÃO ORIGINAL: “Parágrafo Único. É ainda assegurada a pen | 64: § 1º As patentes, conferidas pelo Governador do Estado, com )']; letras 263543 -> 255209; repetidos 10
-  REP 49.XVI: XVI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administraç ... inciso aos subsídios dos Deputados Estaduais e Vereadores. ( || XVI - o valor bruto da remuneração e do subsídio dos ocupantes de cargos, funções e empregos público ... eputado Estadual e ao Desembargador do Tribunal de Justiça.”
-  REP 62.§1: § 1º A participação no lucro de exercício à conta do resultado superavitário dos balanços financeiro ... ministração da empresa, respeitado critério definido em lei. || § 1º As patentes, conferidas pelo Governador do Estado, com as prerrogativas, os direitos e os dever ... rmados, sendo-lhes privativos os títulos e postos militares.
-  REP 62.§2: § 2º Na composição dos órgãos colegiados das Autarquias, Fundações Públicas, Empresas Públicas e Soc ... s de classe, em lista tríplice constituída mediante eleição. || § 2º O militar da ativa que aceitar cargo público civil permanente, ressalvada a hipótese de cargo d ... ara a reserva, com os direitos e deveres definidos em lei. (
-  REP 104: Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá na hipótese ... e impedimento e o sucederá na hipótese de vacância do cargo. || Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá no de vacân ... vernador no caso de impedimento e o sucederá no de vacância.
-  REP 104.§1: § 1º Impedidos o Governador e o Vice-Governador do Estado, serão sucessivamente chamados ao exercíci ... va Estadual e o Presidente do Tribunal de Justiça do Estado. || § 1º Impedidos o Governador e o Vice-Governador do Estado ou vagos os respectivos cargos, serão cham ... ssembleia Legislativa e o Presidente do Tribunal de Justiça.
-  REP 104.§2: § 2º Vagos os cargos de Governador e de Vice-Governador do Estado, proceder-se-á na conformidade do  ... a preenchê-los, noventa dias após a abertura da última vaga. || § 2º Estando vago o cargo de Vice-Governador, far-se-á eleição do seu sucessor, cabendo à Assembleia ... se-á eleição do seu sucessor, cabendo à Assembleia elegê-lo.
-  REP 104.§3: § 3º Ocorrendo a dupla vacância nos últimos dois anos do mandato, dar-se-á a eleição pela Assembleia ... a ocorrência da última vaga, na forma do que dispuser a lei. || § 3º Vagando os cargos de Governador e de Vice-Governador, far-se-á eleição noventa dias após a aber ... ar-se-á eleição noventa dias após a abertura da última vaga.
-  REP 104.§4: § 4º Os eleitos, em qualquer dos casos, deverão complementar o período dos seus antecessores. ... casos, deverão complementar o período dos seus antecessores. || § 4º Ocorrendo a dupla vacância nos dois últimos anos do período governamental, a eleição para ambos ...  a ocorrência da última vaga na forma do que dispuser a Lei.
-  REP 138.II: II - ser graduado em direito; ... II - ser graduado em direito; || II - ter, no máximo, quarenta e cinco anos de idade, salvo se já for ocupante de cargo efetivo no se ... á for ocupante de cargo efetivo no serviço público estadual.
-  FALTA 63: de Alagoas passa a vigorar com a seguinte redação: / "Art. 63 -...................................................................... / (...)
-  FALTA 107: Das Atribuições do Governador e do Vice-Governador / Art. 107. Compete privativamente ao Governador do Estado: / I – nomear e exonerar os Secretários de Estado;
-  FALTA 107: seguintes alterações: / “Art. 107. Compete privativamente ao Governador do Estado: / XV - convocar e presidir o Conselho de Estado e o Conselho
-  FALTA 107: membros; / Art. 107 ....................................................................... / XVII – nomear o Defensor Público-Geral do Estado na forma
-  SEM ROTULO 2: REDAÇÃO ORIGINAL: “I – assegurar a dignidade da pessoa humana, mediante a preservação dos direitos invioláveis a ela inerentes;”
-  SEM ROTULO 12: NOTA: Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e não em ponto e vírgula, como publicado na reprodução, po
-  SEM ROTULO 13: REDAÇÃO ORIGINAL: “Art. 13. A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, obedecidos os requisitos e
-  SEM ROTULO 13: NOTA: Em virtude da nova redação dada ao art. 18, § 4º da Constituição Federal, pela Emenda Constitucional nº 15/96, publicada no dia 13/09/1996, este
-  SEM ROTULO 14: NOTA: Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e nomes de entidades ou órgãos, deve vir com a sua letra 
-  SEM ROTULO 15: NOTA: Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e nomes de entidades ou órgãos, deve vir com a sua letra 
-  SEM ROTULO 29: NOTA: Houve dois erros materiais, pois constata-se que após o trecho cada mês deveria existir uma vírgula, bem como no final do inciso deveria existir
-  SEM ROTULO 29: NOTA: Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e não em ponto e vírgula, como publicado na reprodução, po
-  notas 95; exemplos: empo de serviço, até o limite total de 35% (trinta e cinco por cento) sobre a remuneração do servidor. (Redação dada pela Emenda Constitucional nº 28) ## iva dos membros da carreira e dos servidores dos serviços auxiliares, organizados em quadros próprios; (Redação dada pela Emenda Constitucional nº 32)
-  JUIZ IX - (Declarado inconstitucional, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 276-7, julgada em 19/12/1997)
-  JUIZ I - (Declarado Inconstitucional, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, julgada em 12/06/2017, publicada no Diário de Justiça Eletrônico – DJE nº 126, de 13/06/2017)
-  JUIZ l, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, (em sede de Embargos de Declaração), julgada em 17/10/2017, publicado no Diário de Justiça Eletrônico – DJE nº 239, de 19/10/2017)
-=== OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] ['1 rubricas (13: REDAÇÃO ORIGINAL: “Parágrafo único. Cumprida a ordem definid)']; letras 33704 -> 33546; repetidos 0
-  SEM ROTULO 10: NOTA: Houve um erro material, deve-se entender o delimitados como delimitado.
-  SEM ROTULO 12: REDAÇÃO ORIGINAL: “Art. 12. O preenchimento das quatro vagas de Conselheiros do Tribunal de Contas que ocorrerem após a promulgação desta Constituição
-  SEM ROTULO 12: REDAÇÃO ORIGINAL: “I – indicação pelo Governador do Estado, dentre os membros do Ministério Público junto ao Tribunal de Contas;”
-  SEM ROTULO 12: REDAÇÃO ORIGINAL: “II – escolha pela Assembleia Legislativa;”
-  SEM ROTULO 12: REDAÇÃO ORIGINAL: “III – indicação pelo Governador do Estado, dentre os Auditores do Tribunal de Contas.”
-  SEM ROTULO 16: NOTA: Artigo com eficácia suspensa, por unanimidade, até decisão final da ação, pela ADI nº 362-3-MC, julgada pelo Pleno do STF em 27/09/1990, publica
-  SEM ROTULO 21: NOTA: Artigo com eficácia suspensa, por unanimidade, até decisão final da ação, pela ADI nº 362-3-MC, julgada pelo Pleno do STF em 27/09/1990, publica
-  SEM ROTULO 22: NOTA: Foi ajuizada medida cautelar na ADI nº 1663-3, porém o STF a indeferiu, por unanimidade, pelo Pleno, em 4/09/1997, publicada no DJ, de 08/09/200
-  notas 12; exemplos: or cento) até a integralização de 1,5% (um e meio por cento) a partir do exercício financeiro de 2006. (Redação dada pela Emenda Constitucional nº 25) ## m sua nova redação, e os seus efeitos financeiros escalonados progressivamente, nos seguintes termos:. (Redação dada pela Emenda Constitucional nº 50)
-  DUAS REDACOES ('49', None, 'XVI', None, None) EC 0 0
-  DUAS REDACOES ('62', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('62', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('104', None, None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§3', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§4', None, None, None) EC 0 0
+=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §6', '177 §4']; letras 215709 -> 216642; repetidos 1
+  REP 138.II: II - ser graduado em direito; ... II - ser graduado em direito; || II - ter, no máximo, quarenta e cinco anos de idade, salvo se já for ocupante de cargo efetivo no se ...  se apresenta incompatível com a atual ordem constitucional)
+  notas 153; exemplos: gas no exercício seguinte, sem que haja suficiente disponibilidade de caixa para este efeito. (Redação dada pela Emenda Constitucional nº 36, de 2010) ## a expedição do diploma serão submetidos a julgamento perante o Tribunal de Justiça do Estado. (Redação dada pela Emenda Constitucional nº 26, de 2002)
+  FORMA 2x (Nota da Assembleia Legislativa: Imposto suprimido, desde 01/01/1996, pelo art. 3º da Emenda à Constituição Federal nº 03, de 17/03/1993)
+  FORMA 1x (Revogado pela Emenda à Constituição Federal nº 15/1996)
+  FORMA 1x (A redação proposta pela Emenda Constitucional nº 10/1994 foi suspensa por liminar: ADI nº 999, STF)
+  FORMA 1x (Redação dada pela Emenda Constitucional nº 16, de 04/06/1997)
+  FORMA 1x (Renumerado pela Emenda Constitucional nº 20, de 2000)
+  JUIZ rado inconstitucional, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 276-7, julgada em 19/12/1997) (Inconstitucional a expressão “pela conversão em abono pecuniário ou”: ADI nº 276, STF)
+  JUIZ X - transposição, a pedido, de um para o outro cargo público permanente, para cujo exercício haja obtido qualificação profissional suficiente, desde que, existente a vaga, comprove sua aptidão em exame seletivo interno; (Inconstitucional: ADI nº 362, STF)
+  JUIZ Parágrafo único. Os proventos da inatividade e as pensões previdenciários não serão considerados para efeito de acumulação de cargos. (Inconstitucional: ADI nº 1328, STF)
+=== OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] []; letras 27442 -> 27394; repetidos 0
+  notas 13; exemplos: ão com Palmeira dos Índios. Seguindo-se deste limite até o limite com o Estado de Pernambuco. (Redação dada pela Emenda Constitucional nº 14, de 1996) ##  do Estado de Alagoas, aposentar-se-ão, compulsoriamente, aos 75 (setenta e cinco) anos de idade. (Incluído pela Emenda Constitucional nº 40, de 2015)
+  JUIZ bsorção, pela carreira da Defensoria Pública, dos antigos Advogados de Ofício e Defensores Públicos, originariamente credenciados, desde que não venham a incorrer em acumulação ilegal de cargos, empregos ou funções públicas. (Inconstitucional: ADI nº 362, STF)
+  JUIZ  no real desempenho de atribuições típicas de Procurador Regional da Junta Comercial, é assegurada a transposição para o cargo a que correspondam as funções exercidas, mediante transformação do cargo em que esteja investido. (Inconstitucional: ADI nº 362, STF)
+  JUIZ omulgação desta Constituição, por ato do Chefe do Poder Executivo, do Poder Legislativo e do Poder Judiciário, caso preencha os requisitos para o exercício do cargo para o qual tenha sido desviado, será para este transposto. (Inconstitucional: ADI nº 362, STF)
   DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('203', None, None, None, None) EC 0 0
-  corte: ['IV – a partir de 1º de julho de 2023: 100% (cem por cento) do subsídio mensal, em espécie, do limite fixado no inciso XVI do art. 49 da Constituição do Estado de Alagoas. (Redação acrescentada pela Emenda Constitucional nº 50/2022).', 'Maceió, 5 de outubro de 1989 EMENDAS À CONSTITUIÇÃO DO ESTADO DE ALAGOAS ALTERA A REDAÇÃO DO
-  cab: # ## EMENDA CONSTITUCIONAL Nº #/#
-  longos: REDAÇÃO ORIGINAL: “§ 4º O Município de Estrela de Alagoas terá os segu
+  REDACAO ANTIGA SAIU ('177', '§4', None, None, None) EC 0 < 47: § 4º As emendas ao projeto de lei de diretrizes orçamentária
+  DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
+  REDACAO ANTIGA SAIU ('177', '§5', None, None, None) EC 0 < 47: § 5º O Poder Executivo poderá enviar mensagem à Assembleia L
+  DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
+  textos antigos tirados: 109
+  INI EMENDA CONSTITUCIONAL N° 24, de 2002.......................................................205 / EMENDA CONSTITUCIONAL N° 25, de 2002.......................................................207 / EMENDA CONSTITUCIONAL N° 26, de 2002.......................................................209 / EMENDA CONSTITUCIONAL N° 27, de 2002.......................................................211 / EMENDA CONSTITUCIONAL N° 28, de 2003.......................................................213 / EMENDA CONSTITUCIONAL N° 29, de 2003.......................................................216 / EMENDA CONSTITUCIONAL N° 30, de 2003.......................................................217 / EMENDA CONSTITUCIONAL N° 31, de 2004.......................................................219 / EMENDA CONSTITUCIONAL N° 32, de 2007.......................................................220 / @@14 / EMENDA CONSTITUCIONA
+  BLOCO 18: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL Nº 42/2019: “§ 8º-D. C ... § 9º do art. 176. (Redação dada pela Emenda Constitucional nº 52/2024) >> REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL Nº
+  BLOCO 70: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL Nº 42/2019: “§ 14. É o ... § 3º O município beneficiado da transferência especial a que se refere >> o inciso I do caput deste artigo poderá firmar con
+  FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e nã
+  NOTA Em virtude da nova redação dada ao art. 18, § 4º da Constitu => (Nota da Assembleia Legislativa: Em virtude da nova redação dada ao art. 18, § 4º da Constituição Federal, pela Emenda Constitucional nº 15/96, publicada no dia 
+  FORA Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e n
+  FORA Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e n
+  FORA Houve dois erros materiais, pois constata-se que após o trecho cada mês deveria existir um
+  FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e nã
+  FORA Inciso com pedido de Suspensão liminar indeferido, por maioria, na ADI nº 127-2-MC. Julgad
+  FORA Suspendeu-se a eficácia, por unanimidade, das seguintes expressões deste inciso: “inclusiv
+  NOTA Suspendeu-se a eficácia, por maioria, das seguintes expressõ => (Inconstitucional a expressão “pela conversão em abono pecuniário ou”: ADI nº 276, STF)
+  NOTA Inciso com eficácia suspensa, por unanimidade, até decisão f => (Inconstitucional: ADI nº 362, STF)
+  FORA A redação alterada pela Emenda Constitucional nº. 03/91 veio com erro material, porquanto 
+  FORA A Emenda Constitucional nº 28/03, publicada no Diário Oficial do Estado, edição do dia 26 
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Suspensa a eficácia da expressão “Os proventos da inatividad => (Inconstitucional: ADI nº 1328, STF)
+  FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e nã
+  FORA Houve um erro material, porquanto deve-se interpretar como qualquer natureza o quaisquer n
+  NOTA Inciso com eficácia suspensa, por unanimidade, referendando  => (Inconstitucional: ADI nº 1329, STF)
+  NOTA Inciso com eficácia suspensa, por decisão unânime, pela ADI  => (Eficácia suspensa por liminar: ADI nº 668, STF, 27/03/1992)
+  NOTA Este artigo deve ser interpretado em consonância com as disp => (Nota da Assembleia Legislativa: Este artigo deve ser interpretado em consonância com as disposições trazidas pelas emendas constitucionais nºs. 20, de 15 de dez
+  FORA Houve um erro material, porquanto se entende que o legislador quis falar em decidirá funda
+  FORA Houve um erro material, porquanto se entende que o legislador quis falar em adicionais por
+  FORA Houve um erro material, uma vez que na referência à abreviatura da palavra artigo faltou u
+  NOTA O § 9º acrescentado pela Emenda à Constituição Estadual nº 2 => (Inconstitucional: ADI nº 2393, STF)
+  FORA Houve um erro material, pois a redação originária do inciso III é idêntica à redação propo
+  FORA Artigo com pedido de Suspensão Liminar indeferido, por maioria, na ADI nº 127-2-MC. Julgad
+  FORA § 8º com eficácia suspensa, com efeitos ex nunc, até o final do julgamento da ação direta,
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  NOTA Suspensa a eficácia das seguintes expressões: “do Procurador => (Eficácia suspensa por liminar, quanto à expressão “do Procurador Geral do Estado, do Comandante Geral da Polícia Militar, dos Presidentes e Diretores das Autarq
+  NOTA Suspensa a eficácia das seguintes expressões: “e dos Procura => (Eficácia suspensa por liminar, quanto à expressão “e dos Procuradores Gerais da Justiça e do Estado”: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Caput com eficácia suspensa, por decisão unânime, pela ADI n => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Parágrafo único com eficácia suspensa, por decisão unânime,  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Houve um erro material, uma vez que a Emenda à Constituição Estadual nº 19, publicada no D
+  FORA Houve um erro material, porquanto a palavra prazos deste parágrafo foi grafada no plural, 
+  FORA Houve um erro material, porquanto o inciso II deve ser terminado por ponto e vírgula.
+  FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA A numeração dos incisos deste artigo está errada, ela salta do inciso VII para o inciso IX
+  NOTA A Emenda Constitucional nº 10/1994 que pretendia modificar a => (A redação proposta pela Emenda Constitucional nº 10/1994 foi suspensa por liminar: ADI nº 999, STF)
+  NOTA Este dispositivo se apresenta incompatível com a atual ordem => (Nota da Assembleia Legislativa: Este dispositivo se apresenta incompatível com a atual ordem constitucional, ocasionando a sua revogação. Vide o § 5º, do art. 1
+  NOTA Suspensa a eficácia das seguintes expressões: “o Procurador  => (Eficácia suspensa por liminar, quanto à expressão “o Procurador Geral do Estado, o Comandante Geral da Polícia Militar”: ADI nº 127, STF, 20/11/1989; a ação foi
+  FORA Entende-se que a redação padece de erro, quando fala em convocar a presidir no lugar de co
+  NOTA Suspensa a eficácia das expressões: “Admitida a acusação pel => (Inconstitucional as expressões “Admitida a acusação pela Assembleia Legislativa Estadual” e “ perante a própria Assembleia Legislativa, na hipótese de crime de 
+  NOTA Suspensa a eficácia das expressões: “após a instauração do p => (Inconstitucional a expressão “após a instauração do processo pela Assembleia Legislativa”: ADI nº 4.766, STF)
+  NOTA Parágrafo com eficácia suspensa, por maioria, até a decisão  => (Inconstitucional: ADI nº 1016, STF)
+  FORA Houve um erro material, vez que a palavra Estados deve ser interpretada no singular, e não
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final.
+  FORA Houve um erro material, porquanto este inciso deve ser terminado por ponto e vírgula, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  NOTA Este inciso se apresenta incompatível com a atual ordem cons => (Nota da Assembleia Legislativa: Este inciso se apresenta incompatível com a atual ordem constitucional)
+  FORA Inciso com pedido de Suspensão liminar indeferido, por unanimidade, na ADI nº 127-2-MC. Ju
+  NOTA Suspensa a eficácia das seguintes expressões: “os deste esta => (Eficácia suspensa por liminar, quanto à expressão “os deste estabelecido na forma do art. 79, inciso VII, desta Constituição”: ADI nº 127, STF, 20/11/1989; a aç
+  NOTA Este dispositivo deve ser interpretado em consonância com as => (Nota da Assembleia Legislativa: Este dispositivo deve ser interpretado em consonância com as disposições trazidas pelas emendas constitucionais nºs. 20, de 15 d
+  NOTA Suspensa a eficácia das seguintes expressões: “da última cla => (Eficácia suspensa por liminar, quanto às expressões “da última classe de carreira” e “indicados em lista sêxtupla organizada mediante eleição pelos integrantes 
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Parágrafo com eficácia suspensa, por maioria, pela ADI nº 12 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Inciso com eficácia suspensa, por decisão unânime, pela ADI nº 564-2-MC, julgada pelo Plen
+  FORA Houve um erro material, porquanto o § 1º passa a ser Parágrafo único conforme a Emenda Con
+  FORA Artigo com eficácia suspensa, por decisão unânime, pela ADI nº 564-2-MC, julgada pelo Plen
+  FORA Houve um erro material, porquanto a presente Seção deveria receber o número IV, e não VI, 
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  NOTA Imposto suprimido, desde 1º de janeiro de 1996, pelo art. 3º => (Nota da Assembleia Legislativa: Imposto suprimido, desde 1º de janeiro de 1996, pelo art. 3º da Emenda à Constituição Federal Nº 03, de 17 de março de 1993)
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, deve-se interpretar a palavra anergia como energia.
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  NOTA Imposto suprimido, desde 1º de janeiro de 1996, pelo art. 4º => (Nota da Assembleia Legislativa: Imposto suprimido, desde 1º de janeiro de 1996, pelo art. 4º da Emenda à Constituição Federal Nº 03, de 17 de março de 1993)
+  FORA Houve um erro material, porquanto a última alínea deve ser terminada por ponto final, e nã
+  FORA Houve um erro material, deve-se interpretar como “os” o “ou”, como publicado na reprodução
+  FORA O referido dispositivo está sendo questionado na ADI nº 2593-7, contudo, ocorreu a sua pos
+  NOTA Suspensa a eficácia das seguintes expressões: “sob pena de r => (Eficácia suspensa por liminar, quanto à expressão “sob pena de responsabilidade e demissão, a bem do serviço público, da autoridade que der causa à não transfer
+  FORA Tal dispositivo está sendo questionado pela ADI nº 2593-7, contudo, ocorreu a sua posterio
+  NOTA Artigo e parágrafo único com eficácia suspensa, por decisão  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Houve um erro material, porquanto este inciso deve ser terminado por ponto e vírgula, e nã
+  FORA Parágrafo único com pedido de Suspensão liminar indeferido, por unanimidade, na ADI nº 127
+  NOTA A Emenda 24/02, que modificava a redação deste artigo, teve  => (A redação proposta pela Emenda Constitucional nº 24/02 foi suspensa por liminar: ADI nº 2.654, STF)
+  FORA Houve um erro material, deve-se interpretar como “e restaurar” o “o restaurar”, como publi
+  FORA Houve um erro material, deve-se interpretar a palavra municípios como Municípios, consider
+  FORA Artigo com eficácia suspensa, por decisão unânime, pela ADI nº 564-2-MC, julgada pelo Plen
+  FORA Houve um erro material, deve-se interpretar como “corrigidas” a palavra “corrigidos”, como
+  FORA Houve um erro material, deve-se interpretar a palavra municípios como Municípios, consider
+  NOTA Artigo com eficácia suspensa, por decisão unânime, pela ADI  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Inciso com pedido de Suspensão liminar indeferido, por unanimidade, na ADI nº 127-2-MC. Ju
+  NOTA Inciso com eficácia suspensa, por decisão unânime, pela ADI  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Inciso com eficácia suspensa, por decisão unânime, pela ADI  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Inciso com pedido de Suspensão liminar indeferido, por unanimidade, na ADI nº 127-2-MC. Ju
+  FORA Houve um erro material, deve-se interpretar como “desnecessidade” a palavra “descessidade”
+  FORA Houve um erro material, deve-se interpretar o auditoriais como auditorias.
+  FORA Artigo com eficácia suspensa, efeitos ex nunc, na redação que lhe foi dada pela Emenda Con
+  NOTA Artigo com eficácia suspensa, por unanimidade, até decisão f => (Inconstitucional: ADI nº 362, STF)
+  NOTA Caput com eficácia suspensa, por decisão unânime, pela ADI n => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  NOTA Parágrafo único com eficácia suspensa, por decisão unânime,  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Houve um erro material, deve-se interpretar o trecho sessenta e cinco cento como sessenta 
+  NOTA Artigo com eficácia suspensa, por decisão unânime, pela ADI  => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA Houve um erro material, deve-se entender o delimitados como delimitado.
+  NOTA Artigo com eficácia suspensa, por unanimidade, até decisão f => (Inconstitucional: ADI nº 362, STF)
+  NOTA Artigo com eficácia suspensa, por unanimidade, até decisão f => (Inconstitucional: ADI nº 362, STF)
+  FORA Foi ajuizada medida cautelar na ADI nº 1663-3, porém o STF a indeferiu, por unanimidade, p
+  FORA Artigo e incisos com eficácia suspensa, por unanimidade, até a decisão final da ação, pela
+  FORA Houve um erro material, vez que a palavra “ficam” deve ser interpretada no singular, e não
+  FORA Houve um erro material, deve-se entender como suprimida a frase de direito à nomeação cons
+  FORA Houve um erro material, vez que a palavra “consecutivo” deve ser interpretada no plural, e
+  NOTA Artigo com eficácia suspensa, por unanimidade, até decisão f => (Inconstitucional: ADI nº 362, STF)
+  NOTA Artigo com eficácia suspensa, por maioria, pela ADI nº 127-2 => (Eficácia suspensa por liminar: ADI nº 127, STF, 20/11/1989; a ação foi julgada em 29/11/2021, procedente em parte)
+  FORA A decisão do STF na ADI nº 475-1-MC, julgada pelo Pleno em 12/04/1991, publicada no DJ de 
+  FORA Emenda à Constituição Estadual nº 14/96, data venia, fez referência equivocada ao § 4º, do
+  FORA Houve um erro material, deve-se interpretar o niciam-se como iniciam-se.
+  FORA Artigo com eficácia suspensa, por unanimidade, com efeitos ex nunc, pela ADI nº 475-1-MC, 
   CRU: administração direta e indireta, bem como condições para a instituição e / funcionamento de fundos; e / III – dispor sobre critérios para a execução equitativa, além de / procedimentos que serão adotados quando houver impedimentos legais / e técnicos, cumprimento de restos a pagar e limitação das programações / de caráter obrigatório, para a realização no disposto no § 14 do art. 177. / (Redação dada pela Emenda Constitucional nº 53/2026). / REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCINAL Nº / 42/2019: “III – dispor sobre critérios para a execução equitativa, além de / 112 / @@113 / procedimentos que serão adotados quando houver impedimentos legais e técnicos, / cumprimento de restos a pagar e limitação das programações de caráter obrigatório, / para a realização no disposto no § 11 do art. 177". / § 10. (Revogado pela Emenda Constitucional nº 17/1997). / REDAÇÃO ORIGINAL: “§ 10 Os duodécimos orçamentários dos Poderes Legislativo / e Judiciário serão obrigatoriamente atualizados na mesma proporção da reestimativa / da receita orçamentária.” / § 11. A administração tem o dever de executar as programações / orçamentárias, adotando os meios e as medidas necessários, com o
   INICIO: EMENDA CONSTITUCIONAL N° 52, de 2024...................................................... / EMENDA CONSTITUCIONAL N° 53, de 2024...................................................... / @@15 / TÍTULO I / DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado de Alagoas, constituído de Municípios / autônomos, é unidade político-administrativa da República Federativa / do Brasil. / Parágrafo único. Todo poder emana do povo, que o exerce por / meio de representantes eleitos ou diretamente, nos termos da / Constituição da República e desta Constituição. / Art. 2º É finalidade do Estado de Alagoas, guardadas as diretrizes / estabelecidas na Constituição Federal, promover o bem-estar social,
-  fim: ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)') / IV – a partir de 01/07/2023: 100% (cem por cento) do subsídio mensal, em espécie, do limite fixado no inciso XVI do art. 49 da Constituição  / ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)')
+  fim: ('obs', '(Incluído pela Emenda Constitucional nº 50, de 2022)') / IV – a partir de 01/07/2023: 100% (cem por cento) do subsídio mensal, em espécie, do limite fixado no inciso XVI do art. 49 da Constituição  / ('obs', '(Incluído pela Emenda Constitucional nº 50, de 2022)') / Maceió, 05/10/1989
