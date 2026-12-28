@@ -1,14 +1,16 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245820 -> 246804; repetidos 0
+=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245876 -> 246860; repetidos 0
 === OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25625 -> 25577; repetidos 0
 === OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214718 -> 216332; repetidos 1
 === OK ADCT da Bahia: 66 partes, até 66, faltam [], [] []; letras 24128 -> 24093; repetidos 0
-=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] ['98 §1']; letras 260510 -> 261910; repetidos 4
+=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309350 -> 310837; repetidos 1
+=== OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
+=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] []; letras 259787 -> 261188; repetidos 0
 === OK ADCT de Pernambuco: 68 partes, até 68, faltam [], [] []; letras 11613 -> 11565; repetidos 0
-=== OK Constituição de Mato Grosso do Sul: 273 partes, até 254, faltam [], [] ['63 XVI']; letras 217050 -> 218538; repetidos 3
+=== OK Constituição de Mato Grosso do Sul: 273 partes, até 254, faltam [], [] ['63 XVI']; letras 216923 -> 218392; repetidos 3
 === OK ADCT de Mato Grosso do Sul: 61 partes, até 59, faltam [], [] []; letras 27644 -> 27586; repetidos 0
-=== REPROVADA Constituição do Amazonas: 307 partes, até 289, faltam [], ['artigo dentro do art. 16: Art. 16. O Estado exercerá em seu território todas', 'artigo dentro do art. 115: Art. 115. A Polícia Civil, instituída por Lei como', 'artigo dentro do art. 238: Art. 238. Serão destinados à formação de um fundo '] ['54 XXV', '137 VII', '230 XIII']; letras 390070 -> 391100; repetidos 7
+=== OK Constituição do Amazonas: 307 partes, até 289, faltam [], [] ['54 XXV', '137 VII', '230 XIII']; letras 387852 -> 388882; repetidos 0
 === OK ADCT do Amazonas: 63 partes, até 63, faltam [], [] []; letras 29306 -> 29258; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu

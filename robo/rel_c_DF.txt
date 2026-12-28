@@ -1,8 +1,8 @@
 emendas citadas: [69]
-=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309474 -> 310961; repetidos 1
+=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309350 -> 310837; repetidos 1
   REP 165.VI: VI - a compatibilização do ordenamento de ocupação e uso do solo com a concepção urbanística do Plan ... rea urbana; (Incluído pela Emenda à Lei Orgânica nº 58/2010) || VI - a condição de Brasília como Patrimônio Cultural da Humanidade; (Incluído pela Emenda à Lei Orgâ ... Humanidade; (Incluído pela Emenda à Lei Orgânica nº 58/2010)
-  notas 560; exemplos: io da cidadania em meios digitais e a prestação de serviços públicos por múltiplos canais de acesso; (Incluído pela Emenda à Lei Orgânica nº 115/2019) ##  iniciar o processo legislativo para fixar ou modificar as respectivas remunerações ou subsídios; (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
-  JUIZ e apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Trecho entre colchetes: Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado inconstitucional pela ADI 6585 de 17/05/2021)
+  notas 558; exemplos: io da cidadania em meios digitais e a prestação de serviços públicos por múltiplos canais de acesso; (Incluído pela Emenda à Lei Orgânica nº 115/2019) ## reira típica de Estado e essencial ao exercício das atividades institucionais do Poder Legislativo." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+  JUIZ e apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Trecho entre colchetes: Expressão "pelo menos cinqüenta por cento dos cargos em comissão" declarada inconstitucional pela ADI 6585 de 17/05/2021)
   JUIZ § 5º (Parágrafo declarado inconstitucional pela ADI 6584 de 19/10/2020)
   JUIZ I - (Inciso declarado inconstitucional pela ADI 30649-3 de 13/11/2015)
 === OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
@@ -12,4 +12,6 @@ emendas citadas: [69]
   COLCHETES XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e Secretário de Estado ... ou conexos com aqueles; (Trecho entre colchetes: Expressão Declarado(a) Inconstitucional pelo(a) ADI 3466 de 12/04/
   COLCHETES Art. 103. [Admitida acusação] contra o Governador, [por dois terços da Câmara Legislativa] , será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, [ou pe ... nconstitucional pelo(a) ADI 4362 de 24/08/2001) (Expressão Declarado(a) Inconstitucional pelo(a) ADI 4362 de 24/08/
   REVOGADO SEM NOTA 22.IV IV - no processo administrativo, qualquer que seja o objeto ou procedi ... se-ão, entre outros requisitos de validade, o contraditório, a ampla defesa e o despacho ou decisão motivados;
+  PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 119
+  PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 82/
   fim: ('obs', '(Incluído pela Emenda à Lei Orgânica nº 49/2007)') / Art. 60. As dotações consignadas na lei orçamentária anual para o exercício de 2019 para a Fundação de Apoio à Pesquisa não empenhadas até a / ('obs', '(Incluído pela Emenda à Lei Orgânica nº 117/2019)') / Brasília, 8 de junho da 1993 / ENVIAR FEEDBACK

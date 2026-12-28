@@ -135,7 +135,7 @@ I - os cargos, os empregos e as funções públicas são acessíveis aos brasile
 II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado, em lei, de livre nomeação e exoneração; (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 III - o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;
 IV - durante o prazo improrrogável previsto no edital de convocação, o aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados, para assumir cargo ou emprego na carreira;
-V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e [pelo menos cinqüenta por cento dos cargos em comissão], a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Trecho entre colchetes: Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado inconstitucional pela ADI 6585 de 17/05/2021)
+V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e [pelo menos cinqüenta por cento dos cargos em comissão], a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Trecho entre colchetes: Expressão "pelo menos cinqüenta por cento dos cargos em comissão" declarada inconstitucional pela ADI 6585 de 17/05/2021)
 VI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 VII - a lei reservará percentual de cargos e empregos públicos para portadores de deficiência, garantindo as adaptações necessárias a sua participação em concursos públicos, bem como definirá critérios de sua admissão;
 VIII - a lei estabelecerá os casos de contratação de pessoal por tempo determinado para atender a necessidade temporária de excepcional interesse público;
@@ -194,7 +194,7 @@ II - controles e critérios de avaliação de desempenho, direitos, obrigações
 III - remuneração do pessoal. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 § 14. É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 da Constituição Federal com a remuneração ou subsídio de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Lei Orgânica, os cargos eletivos e os cargos em comissão declarados, em lei, de livre nomeação e exoneração. (Incluído pela Emenda à Lei Orgânica nº 80/2014)
 XXIV - a carreira Políticas Públicas e Gestão Governamental é reconhecida como típica de Estado, de caráter estratégico, integrante do Ciclo de Gestão do Distrito Federal, garantindo aos seus integrantes a transversalidade no exercício das atribuições de planejamento estratégico institucional, formulação, implementação, monitoramento e avaliação das políticas públicas do Distrito Federal; (Incluído pela Emenda à Lei Orgânica nº 134/2026)
-XXV - a carreira Atividades de Defesa do Consumidor do Distrito Federal é reconhecida como carreira típica de Estado, em razão do exercício de atribuições permanentes, essenciais, técnicas e finalísticas relacionadas à proteção e defesa do consumidor, à fiscalização das relações de consumo, ao exercício do poder de polícia administrativa, à instrução de processos administrativos, à mediação de conflitos consumeristas, à orientação e educação para o consumo e à implementação das políticas públicas de defesa do consumidor no Distrito Federal, observado o disposto na legislação específica." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+XXV - a carreira Atividades de Defesa do Consumidor do Distrito Federal é reconhecida como carreira típica de Estado, em razão do exercício de atribuições permanentes, essenciais, técnicas e finalísticas relacionadas à proteção e defesa do consumidor, à fiscalização das relações de consumo, ao exercício do poder de polícia administrativa, à instrução de processos administrativos, à mediação de conflitos consumeristas, à orientação e educação para o consumo e à implementação das políticas públicas de defesa do consumidor no Distrito Federal, observado o disposto na legislação específica. (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 Art. 20. As pessoas jurídicas de direito público e as de direito privado, prestadoras de serviços públicos, responderão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
 Art. 21. É vedado discriminar ou prejudicar qualquer pessoa pelo fato de haver litigado ou estar litigando contra os órgãos públicos do Distrito Federal, nas esferas administrativa ou judicial.
 Parágrafo único. As pessoas físicas ou jurídicas que se considerarem prejudicadas poderão requerer revisão dos atos que derem causa a eventuais prejuízos.
@@ -401,8 +401,8 @@ XIX - suspender, no todo ou em parte, a execução de lei ou ato normativo decla
 XX - aprovar previamente a indicação ou destituição do Procurador-Geral do Distrito Federal;
 XXI - convocar o Procurador-Geral do Distrito Federal e o Defensor Público-Geral do Distrito Federal a prestar informações sobre assuntos previamente determinados, no prazo de trinta dias, sujeitando-se estes às penas da lei por ausência injustificada; (Redação dada pela Emenda à Lei Orgânica nº 61/2012)
 XXII - declarar a perda do mandato do Governador e do Vice-Governador;
-XXIII - autorizar, por dois terços dos seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretário de Estado do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+XXIII - autorizar, por dois terços dos seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretários de Estado do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Trecho entre colchetes: Expressão declarada inconstitucional pela ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 XXV - processar e julgar o Procurador-Geral nos crimes de responsabilidade;
 XXVI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 XXVII - aprovar previamente, em votação ostensiva, após argüição pública, a escolha dos membros do conselho de Governo indicados pelo Governador; (Redação dada pela Emenda à Lei Orgânica nº 47/2006)
@@ -411,7 +411,7 @@ XXIX - apreciar e julgar, anualmente, as contas do Tribunal de Contas do Distrit
 XXX - receber renúncia de Deputado Distrital e declarar a vacância do cargo;
 XXXI - declarar a perda de mandato de Deputado Distrital, como prevê o art. 63, § 2º;
 XXXII - solicitar ao Governador informação sobre atos de sua competência;
-XXXIII - encaminhar, por intermédio da Mesa Diretora, requerimento de informação aos Secretário de Estado do Distrito Federal, implicando crime de responsabilidade, nos termos da legislação pertinente, a recusa ou o não atendimento no prazo de trinta dias, bem como o fornecimento de informação falsa; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+XXXIII - encaminhar, por intermédio da Mesa Diretora, requerimento de informação aos Secretários de Estado do Distrito Federal, implicando crime de responsabilidade, nos termos da legislação pertinente, a recusa ou o não atendimento no prazo de trinta dias, bem como o fornecimento de informação falsa; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 XXXIV - apreciar vetos, observando, no que couber, o disposto nos arts 66 e 67 da Constituição Federal;
 XXXV - aprovar previamente a indicação de presidente de instituições financeiras oficiais do Distrito Federal;
 XXXVI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
@@ -650,7 +650,7 @@ II - quatro pela Câmara Legislativa. (Redação dada pela Emenda à Lei Orgâni
 § 5º Os Conselheiros, nas suas faltas e impedimentos, serão substituídos por Auditores, na forma da lei.
 § 6º O Auditor, quando em substituição a Conselheiro, terá as mesmas garantias, prerrogativas e impedimentos do titular e, no exercício das demais atribuições da judicatura, as de Juiz de Direito da Justiça do Distrito Federal e Territórios.
 § 7º Os Conselheiros do Tribunal de Contas do Distrito Federal farão declaração pública de bens, no ato da posse e no término dó exercício do cargo.
-§ 10. A carreira de Controle Externo do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das competências constitucionais do Tribunal de Contas do Distrito Federal." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+§ 10. A carreira de Controle Externo do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das competências constitucionais do Tribunal de Contas do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 § 8º Os Conselheiros do Tribunal de Contas do Distrito Federal, nos casos de crime comum e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
 Art. 83. Os Conselheiros do Tribunal de Contas do Distrito Federal, ainda que em disponibilidade, não poderão exercer outra função pública, nem qualquer profissão remunerada, salvo uma de magistério, nem receber, a qualquer título ou pretexto, participação nos processos, bem como dedicar-se à atividade político-partidária, sob pena de perda do cargo.
 Art. 84. É da competência exclusiva do Tribunal de Contas do Distrito Federal:
@@ -672,7 +672,7 @@ CAPÍTULO III
 DO PODER EXECUTIVO
 Seção I
 Do Governador e Vice-Governador
-Art. 87. O Poder executivo é exercido pelo Governador do Distrito Federal, auxiliado pelos Secretário de Estado do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Art. 87. O Poder executivo é exercido pelo Governador do Distrito Federal, auxiliado pelos Secretários de Estado do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 Art. 88. A eleição do governador e do vice-governador do Distrito Federal, para mandato de 4 anos, realiza-se no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorre em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 desta Constituição. (Redação dada pela Emenda à Lei Orgânica nº 131/2024)
 § 1º A eleição do Governador do Distrito Federal importará a do Vice-Governador com ele registrado.
 § 2º A eleição do Governador do Distrito Federal é feita por sufrágio universal e por voto direto e secreto.
@@ -709,7 +709,7 @@ Art. 100. Compete privativamente ao Governador do Distrito Federal:
 I - representar o Distrito Federal perante o Governo da União e das Unidades da Federação, bem como em suas relações jurídicas, políticas, sociais e administrativas;
 II - nomear, observado o disposto no caput do art. 244 e em seu parágrafo único, os membros do Conselho de Educação do Distrito Federal;
 III - nomear e exonerar Secretário de Estado do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-IV - exercer, com auxílio dos Secretário de Estado do Distrito Federal, a direção superior da administração do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+IV - exercer, com auxílio dos Secretários de Estado do Distrito Federal, a direção superior da administração do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 V - exercer o comando superior da Polícia Militar e do Corpo de Bombeiros Militar do Distrito Federal, e promover seus oficiais;
 VI - iniciar o processo legislativo, na forma e nos casos previstos nesta Lei Orgânica;
 VII - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
@@ -747,7 +747,7 @@ V - a probidade na administração;
 VI - a lei orçamentária;
 VII - o cumprimento das leis e das decisões judiciais.
 Parágrafo único. Os crimes de que trata este artigo serão definidos em lei especial, que estabelecerá as normas de processo e julgamento.
-Art. 101-A. São crimes de responsabilidade os atos dos Secretário de Estado do Distrito Federal, dos dirigentes e servidores da administração pública direta e indireta, do Procurador-Geral, dos comandantes da Polícia Militar e do Corpo de Bombeiros Militar e do Diretor-Geral da Polícia Civil que atentarem contra a Constituição Federal, esta Lei Orgânica e, especialmente, contra: (Incluído pela Emenda à Lei Orgânica nº 33/2000) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Art. 101-A. São crimes de responsabilidade os atos dos Secretários de Estado do Distrito Federal, dos dirigentes e servidores da administração pública direta e indireta, do Procurador-Geral, dos comandantes da Polícia Militar e do Corpo de Bombeiros Militar e do Diretor-Geral da Polícia Civil que atentarem contra a Constituição Federal, esta Lei Orgânica e, especialmente, contra: (Incluído pela Emenda à Lei Orgânica nº 33/2000) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 I - a existência da União e do Distrito Federal; (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 II - o livre exercício dos Poderes Executivo e Legislativo e das outras autoridades constituídas; (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 III - o exercício dos direitos políticos, individuais e sociais; (Incluído pela Emenda à Lei Orgânica nº 33/2000)
@@ -760,8 +760,8 @@ VII - o cumprimento das leis e decisões judiciais. (Incluído pela Emenda à Le
 § 3º Admitida a acusação constante da denúncia, por maioria absoluta dos deputados distritais, será a autoridade julgada perante a própria Câmara Legislativa. (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 § 4º Após admitida a denúncia pela Câmara Legislativa a autoridade será afastada imediatamente de seu cargo. (Incluído pela Emenda à Lei Orgânica nº 33/2000)
 § 5º Aos ex-governadores e aos ex-ocupantes dos cargos referidos no caput, aplica-se o disposto no § 1º quando a convocação referir-se a atos praticados no período de mandato ou gestão dos respectivos cargos. (Incluído pela Emenda à Lei Orgânica nº 33/2000)
-Art. 102. Qualquer cidadão, partido político, associação ou entidade sindical poderá denunciar à Câmara Legislativa o Governador, o Vice-Governador e os Secretário de Estado do Distrito Federal por crime de responsabilidade. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-Art. 103. [Admitida acusação] contra o Governador, [por dois terços da Câmara Legislativa], será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, [ou perante a própria Câmara Legislativa, nos crimes de responsabilidade]. (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Expressão Declarado inconstitucional pela ADI 4362 de 24/08/2001)
+Art. 102. Qualquer cidadão, partido político, associação ou entidade sindical poderá denunciar à Câmara Legislativa o Governador, o Vice-Governador e os Secretários de Estado do Distrito Federal por crime de responsabilidade. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Art. 103. [Admitida acusação] contra o Governador, [por dois terços da Câmara Legislativa], será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, [ou perante a própria Câmara Legislativa, nos crimes de responsabilidade]. (Trecho entre colchetes: Expressão declarada inconstitucional pela ADI 3466 de 12/04/2005) (Expressão declarada inconstitucional pela ADI 4362 de 24/08/2001)
 § 1º O Governador ficará suspenso de suas funções:
 I - (Declarado inconstitucional pela ADI 4362 de 24/08/2001)
 II - nos crimes de responsabilidade, após a instauração do processo pela Câmara Legislativa.
@@ -770,9 +770,9 @@ II - nos crimes de responsabilidade, após a instauração do processo pela Câm
 § 4º O Governador, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
 Art. 104. A condenação do Governador ou do Vice-Governador do Distrito Federal implica a destituição do cargo, sem prejuízo das demais sanções legais cabíveis.
 Seção IV
-Dos Secretário de Estado do Distrito Federal (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Dos Secretários de Estado do Distrito Federal (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 Art. 105. Os Secretários de Estado serão escolhidos entre brasileiros maiores de vinte e um anos, no exercício dos direitos políticos, aplicando-se-lhes o disposto no art. 19, § 8º. (Redação dada pela Emenda à Lei Orgânica nº 60/2011)
-Parágrafo único. Compete aos Secretário de Estado do Distrito Federal, além de outras atribuições estabelecidas nesta Lei Orgânica e nas demais leis: (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Parágrafo único. Compete aos Secretários de Estado do Distrito Federal, além de outras atribuições estabelecidas nesta Lei Orgânica e nas demais leis: (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 I - exercer a orientação, coordenação e supervisão dos órgãos e entidades da administração do Distrito Federal, na área de sua competência;
 II - referendar os decretos e os atos assinados pelo Governador, referentes à área de sua competência;
 III - expedir instruções para a execução das leis, decretos e regulamentos;
@@ -780,9 +780,9 @@ IV - apresentar ao Governador relatório anual de sua gestão;
 V - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Governador do Distrito Federal;
 VI - comparecer à Câmara Legislativa ou a suas comissões, nos casos e para os fins indicados nesta Lei Orgânica;
 VII - delegar a seus subordinados, por ato expresso, atribuições previstas na legislação.
-Art. 106. Os Secretário de Estado do Distrito Federal poderão comparecer à Câmara Legislativa do Distrito Federal ou a qualquer de suas comissões, por sua iniciativa ou por convocação, para expor assunto relevante de sua secretaria. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-Art. 107. Os Secretário de Estado do Distrito Federal serão, nos crimes comuns e nos de responsabilidade, processados e julgados pelo Tribunal de Justiça do Distrito Federal e Territórios, ressalvada a competência dos órgãos judiciários federais. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-§ 1º São crimes de responsabilidade dos Secretário de Estado do Distrito Federal os referidos nos arts. 60, XII e 101, bem como os demais previstos em lei, incluída a recusa ou o não comparecimento à Câmara Legislativa ou a qualquer de suas comissões quando convocados, além da não prestação de informações no prazo de trinta dias ou o fornecimento de informações falsas. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Art. 106. Os Secretários de Estado do Distrito Federal poderão comparecer à Câmara Legislativa do Distrito Federal ou a qualquer de suas comissões, por sua iniciativa ou por convocação, para expor assunto relevante de sua secretaria. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+Art. 107. Os Secretários de Estado do Distrito Federal serão, nos crimes comuns e nos de responsabilidade, processados e julgados pelo Tribunal de Justiça do Distrito Federal e Territórios, ressalvada a competência dos órgãos judiciários federais. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+§ 1º São crimes de responsabilidade dos Secretários de Estado do Distrito Federal os referidos nos arts. 60, XII e 101, bem como os demais previstos em lei, incluída a recusa ou o não comparecimento à Câmara Legislativa ou a qualquer de suas comissões quando convocados, além da não prestação de informações no prazo de trinta dias ou o fornecimento de informações falsas. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 § 2º O acolhimento da denúncia pela prática de crime de responsabilidade acarreta o afastamento do Secretário de Estado do Distrito Federal do exercício de suas funções. (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 Seção V
 Do Conselho de Governo
@@ -812,7 +812,7 @@ VII - efetuar a cobrança judicial da dívida do Distrito Federal.
 Art. 112. A carreira de Atividades Jurídicas, carreira típica de Estado, com quadro próprio e funções próprias, é vinculada à Procuradoria-Geral do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 134/2026)
 Parágrafo único. Compete ao Procurador-Geral do Distrito Federal definir, por ato próprio: (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 I - as especialidades e as atribuições dos cargos que compõem a carreira de Atividades Jurídicas; (Incluído pela Emenda à Lei Orgânica nº 134/2026)
-II - a forma de cumprimento do regime e da jornada de trabalho dos servidores que compõem os quadros da Procuradoria-Geral do Distrito Federal." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+II - a forma de cumprimento do regime e da jornada de trabalho dos servidores que compõem os quadros da Procuradoria-Geral do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 134/2026)
 Art. 113. Aplicam-se aos Procuradores das Autarquias e Fundações do Distrito Federal e aos Procuradores da Câmara Legislativa do Distrito Federal os mesmos direitos, deveres, garantias, vencimentos, proibições e impedimentos da atividade correicional e de disposições atinentes à carreira de Procurador do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 9/1996)
 Seção II
 Da Defensoria Pública do Distrito Federal (Redação dada pela Emenda à Lei Orgânica nº 61/2012)
@@ -883,7 +883,6 @@ Art. 124-A. O Departamento de Trânsito do Distrito Federal e o Departamento de 
 § 1º O Departamento de Trânsito do Distrito Federal, entidade autárquica integrante do Sistema Nacional de Trânsito, com personalidade jurídica própria e autonomia administrativa, financeira e técnica, está vinculado à secretaria responsável pela segurança pública do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 119/2020)
 § 2º O Departamento de Estradas de Rodagem do Distrito Federal, entidade autárquica integrante do Sistema Nacional de Trânsito, com personalidade jurídica própria e autonomia administrativa, financeira e técnica, está vinculado à secretaria responsável pelo transporte do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 119/2020)
 § 3º Compete ao Departamento de Trânsito do Distrito Federal e ao Departamento de Estradas e Rodagem do Distrito Federal, no âmbito de suas respectivas esferas de atuação, o exercício do poder de polícia administrativa e a fixação dos preços públicos a serem cobrados pelos serviços administrativos prestados aos usuários, cabendo a lei ordinária a fixação das demais competências das entidades executivas de trânsito e rodoviária do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 119/2020)
-Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 119/2020)
 Art. 124-B. (declarado inconstitucional pela ADI 24292-8 de 16/09/2015)
 TÍTULO IV
 DA TRIBUTAÇÃO E DO ORÇAMENTO DO DISTRITO FEDERAL
@@ -1404,7 +1403,7 @@ XXI - executar a vigilância alimentar e nutricional, mediante ações destinada
 XXII - promover a educação alimentar e nutricional;
 XXIII - prestar assistência à saúde comunitária mediante acompanhamento do doente em sua realidade familiar, comunitária e social;
 XXIV - prestar assistência farmacêutica e garantir o acesso da população aos medicamentos necessários à recuperação de sua saúde;
-XXVI - organizar atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras na forma da lei." (Incluído pela Emenda à Lei Orgânica nº 130/2024)
+XXVI - organizar atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras na forma da lei. (Incluído pela Emenda à Lei Orgânica nº 130/2024)
 XXV - executar o controle sanitário-fármaco-epidemiológico sobre estabelecimentos de dispensação e manipulação de medicamentos, drogas e insumos farmacêuticos destinados ao uso e consumo humano.
 Art. 208. É dever do Poder Público garantir ao portador de deficiência os serviços de reabilitação nos hospitais, centros de saúde e centros de atendimento.
 Art. 209. Ao Poder Público, na forma da lei e no limite das disponibilidades orçamentárias, compete:
@@ -1548,7 +1547,6 @@ Art. 244. O Conselho de Educação do Distrito Federal, órgão consultivo-norma
 Art. 245. A lei deve estabelecer o plano de educação do Distrito Federal, de duração decenal, na forma do art. 214 da Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 82/2014)
 § 1º A proposta do plano de educação do Distrito Federal é elaborada pelo Poder Executivo e submetida à apreciação da Câmara Legislativa até 30 de abril do último ano de sua vigência, e é devolvida para sanção até 15 de agosto do mesmo ano. (Incluído pela Emenda à Lei Orgânica nº 82/2014)
 § 2º O plano de educação decenal do Distrito Federal pode ser revisto para se adequar ao Plano Nacional de Educação – PNE em até 1 ano, contado da publicação do PNE. (Incluído pela Emenda à Lei Orgânica nº 82/2014)
-Parágrafo único. (Revogado pela Emenda à Lei Orgânica nº 82/2014)
 Seção II
 Da Cultura
 Art. 246. O Poder Público garantirá a todos o pleno exercício dos direitos culturais e o acesso às fontes da cultura; apoiará e incentivará a valorização e difusão das manifestações culturais, bem como a proteção do patrimônio artístico, cultural e histórico do Distrito Federal.
