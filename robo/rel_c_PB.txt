@@ -1,60 +1,15 @@
 emendas citadas: [53, 54, 55, 56, 57, 59, 103, 132]
-=== OK Constituição da Paraíba: 300 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 268539 -> 269729; repetidos 0
-  SEM ROTULO 77: CAPÍTULOII DO PODER EXECUTIVO
-  notas 378; exemplos: oporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49) ## ior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 30, XV. (Incluído pela Emenda Constitucional nº 18)
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 269063 -> 270267; repetidos 0
+  notas 380; exemplos: oporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49) ## e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional nº 18)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 18)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
-=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 34492 -> 34444; repetidos 0
-  notas 17; exemplos: Art. 58. (VIDE ADI (Revogado pela Emenda Constitucional nº 1) ## Parágrafo único. O Conselho Estadual do Meio Ambiente será composto paritariamente pelo: (Incluído pela Emenda Constitucional nº 38)
-  RETICENCIAS § 2..................................... SEM ANTERIOR
-  RETICENCIAS § 1º ................................... SEM ANTERIOR
-  RETICENCIAS a) ..................................... SEM ANTERIOR
-  RETICENCIAS b) ..................................... SEM ANTERIOR
-  RETICENCIAS c) ..................................... SEM ANTERIOR
-  RETICENCIAS § 1º.................................... SEM ANTERIOR
-  RETICENCIAS I - ........ SEM ANTERIOR
-  RETICENCIAS II - ...... SEM ANTERIOR
-  RETICENCIAS III - ..... SEM ANTERIOR
-  RETICENCIAS IV - ..... SEM ANTERIOR
-  RETICENCIAS V - ...... SEM ANTERIOR
-  RETICENCIAS VI - ..... SEM ANTERIOR
-  RETICENCIAS VII - .... SEM ANTERIOR
-  RETICENCIAS VIII - ... SEM ANTERIOR
-  RETICENCIAS IX - ... SEM ANTERIOR
-  RETICENCIAS XI - ................................... SEM ANTERIOR
-  RETICENCIAS XII - .................................. SEM ANTERIOR
-  RETICENCIAS XIII - ................................. SEM ANTERIOR
-  RETICENCIAS XIV - .................................. SEM ANTERIOR
-  RETICENCIAS XV -.................................... SEM ANTERIOR
-  RETICENCIAS XVI - .................................. SEM ANTERIOR
-  RETICENCIAS XVII - ................................. SEM ANTERIOR
-  RETICENCIAS XIX - .................................. SEM ANTERIOR
-  RETICENCIAS I - .................................... SEM ANTERIOR
-  RETICENCIAS II - ................................... SEM ANTERIOR
-  RETICENCIAS III - .................................. SEM ANTERIOR
-  RETICENCIAS IV -.................................... SEM ANTERIOR
-  RETICENCIAS V - .................................... SEM ANTERIOR
-  RETICENCIAS VI - ................................... SEM ANTERIOR
-  RETICENCIAS VII -................................... SEM ANTERIOR
-  RETICENCIAS VIII - ................................. SEM ANTERIOR
-  RETICENCIAS IX - ................................... SEM ANTERIOR
-  RETICENCIAS X - .................................... SEM ANTERIOR
-  RETICENCIAS XI - ................................... SEM ANTERIOR
-  RETICENCIAS XII - .................................. SEM ANTERIOR
-  RETICENCIAS b) ..................................... SEM ANTERIOR
-  RETICENCIAS c ) .................................... SEM ANTERIOR
-  RETICENCIAS d) ..................................... SEM ANTERIOR
-  RETICENCIAS e ) .................................... SEM ANTERIOR
-  RETICENCIAS f) ..................................... SEM ANTERIOR
-  RETICENCIAS XIV - .................................. SEM ANTERIOR
-  RETICENCIAS “Art. 2 º............................... SEM ANTERIOR
-  RETICENCIAS “Art. 2º (...) SEM ANTERIOR
-  RETICENCIAS § 1º.................................... SEM ANTERIOR
-  RETICENCIAS II - ................................... SEM ANTERIOR
-  RETICENCIAS §1º .................................... SEM ANTERIOR
-  RETICENCIAS § 1º.................................... SEM ANTERIOR
+  FORMA 1x (Incluído pela Emenda Constitucional nº 60, de 18/06/2025)
+  FORMA 1x (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)
+  JUIZ Art. 172-A. (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 34452 -> 34404; repetidos 0
+  notas 17; exemplos: Art. 58. (Revogado pela Emenda Constitucional nº 1) ## Parágrafo único. O Conselho Estadual do Meio Ambiente será composto paritariamente pelo: (Incluído pela Emenda Constitucional nº 38)
+  EMENDA 60 59+: 
+  EMENDA 0 172+: 
   cab: # ## Constituição do Estado da Paraíba - atualizada até a EC n° #/#
-  baixos: da lei. ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## em João Pessoa, 16 de dezembro de 1993. A MESA DA ASSEMBLEIA LEGISLATIVA: - Depu ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen
-  CRU: operações de crédito por antecipação da receita a que se refere o art. 165, § 8° da Constituição / Federal; / VIII - na forma estabelecida em lei complementar federal, a utilização de / recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos / previstos no art. 249 da Constituição Federal, para a realização de despesas distintas do / pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das / despesas necessárias à sua organização e ao seu funcionamento. (Redação dada pela Emenda / Constitucional n° 46, de 2020) / IX - a instituição de fundos de qualquer natureza sem autorização legislativa. / § 1° Nenhum investimento cuja execução ultrapasse um exercício financeiro / poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a / inclusão, sob pena de crime de responsabilidade. / § 2° Os créditos especiais e extraordinários terão vigência no exercício / financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos / últimos quatro meses daquele exercício, caso em que, reabertos nos limites dos seus saldos, / serão incorporados ao orçamento do exercício financeiro subsequente. / 72 / @@87 / Constituição do Estado da Paraíba - atualizada até a EC n° 057/2024 / § 3° A abertura de crédito extraordinário somente será admitida para atender a
-  INICIO: preconceitos, decretamos e promulgamos, invocando a proteção de Deus, a seguinte / Constituição do Estado da Paraíba. / @@16 / TÍTULO I / DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1° O Estado da Paraíba, com autonomia político-administrativa, é parte / integrante da República Federativa do Brasil, ordem jurídica democrática, e tem por / princípios a autonomia, a cidadania, a dignidade da pessoa humana, os valores sociais do / trabalho e da livre iniciativa e o pluralismo político. / § 1° Todo o poder emana do povo, que o exerce por meio de representantes / eleitos ou diretamente, nos termos desta e da Constituição Federal. / § 2° O cidadão exerce os seus direitos políticos participando das eleições, da / iniciativa popular, do referendo, do plebiscito e do voto popular.
+  baixos: da lei. ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## nos termos do § 3° do art. 62 da Constituição Estadual, promulga a seguinte emen ## em João Pessoa, 16 de dezembro de 1993. A MESA DA ASSEMBLEIA LEGISLATIVA: - Depu
   fim: ('obs', '(Redação dada pela Emenda Constitucional nº 53, de 2023)') / Art. 85. Esta Constituição entra em vigor na data de sua promulgação. JOÃO PESSOA, 05/10/1989 - JOÃO FERNANDES DA SILVA, Presidente - PÉRICL / ('obs', '(Renumerado pela Emenda Constitucional nº 53, de 2023)') / EMENDAS CONSTITUCIONAIS EMENDA CONSTITUCIONAL nº 1, DE 17/04/1991 / Revoga os arts. 54, 55, 56, 57, 58 e 59 do / Ato das Disposições Constitucionais Transitórias da Constituição Estadual. / A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA,

@@ -1,8 +1,11 @@
-RN: ceback (most recent call last):
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 423, in consts
-    open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
-                                                         ^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 390, in f
-    i1=next(i for i,l in enumerate(O) if (k:=rot(l)) and k[0]==0 and k[1]=='1' and len(l)>60);a=max([i for i,l in enumerate(O[:i1]) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)] or [None],key=lambda x:x or 0)
+RN: ) and k[0]==0 and k[1]=='1' and len(l)>60);a=max([i for i,l in enumerate(O[:i1]) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)] or [None],key=lambda x:x or 0)
        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 StopIteration
+
+3427 linhas
+  ~3141: Natal, 03 de outubro de 1989. / ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Até a entrada em vigor da lei complementar que fixe normas gerais sobre o exercício financ / se:
+  ~3343: Fiscal do Estado, que vigorará por 8 (oito) exercícios financeiros, nos termos dos arts. 3 / Disposições Constitucionais Transitórias. (Redação acrescida pela Emenda Constitucional nº / Fica estabelecido, para os exercícios de 2020 a 2027, limite individualizado para as despe / correntes, deduzidas as despesas com inativos e pensionistas:
+  ~3388: @@77 / Transitórias. (Redação acrescida pela Emenda Constitucional nº 19/2019) / No caso de descumprimento dos limites individualizados de que tratam os incisos I a VI do  / 33, aplicam-se, além de outras medidas, as vedações estabelecidas no art. 22, parágrafo ún
+  ~4: Dispõe sobre Constituição do Estado do Rio Grande do Norte. / PREÂMBULO / Nós, em nome do Povo, reunidos em Assembleia Estadual Constituinte para organizar o Estado / indissoluvelmente unido aos demais Estados, ao Distrito Federal e aos Municípios, na Repúb
+  ~39: § 2º Na elaboração dos regimentos internos e disciplinares dos estabelecimentos penais do  / Art. 1º / Art. 2º / Art. 3º
+  ~3171: Art. 162-RE / Art. 1º / Art. 2º / Art. 3º

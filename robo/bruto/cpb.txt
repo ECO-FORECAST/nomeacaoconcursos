@@ -631,6 +631,7 @@ II - receber o compromisso do Governador e do Vice-Governador do Estado.
 I - pelo Presidente da Assembleia, em caso de intervenção nos Municípios, e para o compromisso e posse do Governador e Vice-Governador do Estado;
 II - pelo Governador do Estado, ou a requerimento da maioria dos membros da Casa, em caso de urgência ou interesse público relevante.
 § 6º Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada. (Redação dada pela Emenda Constitucional nº 26)
+Art. 59-A. Em caso de vacância do cargo de Presidente da Assembleia Legislativa ou sendo este afastado por determinação judicial transitada em julgado, a sucessão far-se-á, de forma imediata e permanente, pelo 1º, 2º, 3º e 4º Vice-Presidentes, respectivamente, conforme ordem estabelecida no Regimento Interno da Casa Legislativa. (Incluído pela Emenda Constitucional nº 60, de 18/06/2025)
 SEÇÃO V
 DAS COMISSÕES
 Art. 60. A Assembleia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no regimento ou no ato de que resultar sua criação.
@@ -767,7 +768,8 @@ IV - apoiar o controle externo no exercício de sua missão institucional.
 § 1º Os responsáveis pelo controle interno ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária.
 § 2º Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado, que procederá no prazo máximo de sessenta dias à apuração, enviando relatório conclusivo à Assembleia Legislativa e ao denunciante.
 Art. 77. É vedado ao Conselheiro, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função, salvo de um cargo de magistério, e a Chefia do Poder Executivo da capital do Estado, observando-se o disposto no art. 23, § 7º, desta Constituição, bem como receber, a qualquer título, custas ou participação nos processos ou ainda dedicar-se à atividade político-partidária. (Redação dada pela Emenda Constitucional nº 55)
-CAPÍTULOII DO PODER EXECUTIVO
+CAPÍTULO II
+DO PODER EXECUTIVO
 SEÇÃO I
 DO GOVERNADOR E DO VICE-GOVERNADOR DE ESTADO
 Art. 78. O Poder Executivo é exercido pelo Governador, auxiliado pelos Secretários de Estado.
@@ -1301,6 +1303,7 @@ IX - a instituição de fundos de qualquer natureza sem autorização legislativ
 § 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso I deste artigo. (Incluído pela Emenda Constitucional nº 49)
 Art. 171. O numerário correspondente às dotações orçamentárias, inclusive créditos suplementares e especiais, destinados à Assembleia Legislativa, ao Tribunal de Contas do Estado, ao Tribunal de Contas dos Municípios, aos órgãos do Poder Judiciário, ao Ministério Público, à Defensoria Pública e à Procuradoria-Geral do Estado serão entregues até o dia 20 (vinte) de cada mês, em quotas estabelecidas na programação financeira do Estado, com participação nunca inferior à estabelecida pelo Poder Executivo para os seus próprios órgãos, na forma da lei complementar prevista no art. 165, § 9º, da Constituição Federal. (Redação dada pela Emenda Constitucional nº 29)
 Art. 172. As propostas orçamentárias parciais dos Poderes Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e da Procuradoria-Geral do Estado serão entregues ao Poder Executivo até 60 (sessenta) dias antes do prazo estabelecido na lei complementar prevista no art. 165, § 9º, da Constituição Federal, para efeito de compatibilização dos programas das despesas do Estado. (Redação dada pela Emenda Constitucional nº 29)
+Art. 172-A. (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)
 Art. 173. A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal.
 Parágrafo único. A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos ou alteração da estrutura de carreiras, bem como admissão de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, só poderão ser feitas:
 I - se houver dotação orçamentária suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes;

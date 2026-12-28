@@ -1,27 +1,16 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184933 -> 186156; repetidos 0
-=== REPROVADA ADCT de Roraima: 21 partes, até 20, faltam [], ['artigo dentro do art. 10-B: Art. 10. C. Os celetistas efetivos da Companhia En'] ['10-B §2']; letras 13284 -> 13236; repetidos 8
-=== REPROVADA Constituição de Santa Catarina: 10 partes, até 9, faltam [], ['1406 linhas de fora: CAPÍTULO III / DOS BENS Art. 12. São bens do Estado: / I - os que atualmente lhe pertencem, que vier a adquirir ou  / II - as águas superficiais ou subterrâneas, fluentes, emerge'] ['9 §1']; letras 238407 -> 10978; repetidos 993
-=== REPROVADA ADCT de Santa Catarina: 48 partes, até 56, faltam [4, 6, 15, 23, 44, 46, 50, 52], ['faltam artigos [4, 6, 15, 23, 44, 46, 50, 52]'] []; letras 81258 -> 22426; repetidos 0
-##### PA (PA) 200 página https://www.legisweb.com.br/legislacao/?id=463617 361225 letras, 493 artigos, emendas [91, 93, 94, 95, 96, 97, 98, 100, 101, 103], riscado 0
-##### SC (SC) 200 página https://www.legisweb.com.br/legislacao/?id=455652 279446 letras, 372 artigos, emendas [92, 94, 95, 97, 98, 99, 100, 101, 102, 103], riscado 0
-##### SE (SE) 200 página https://www.legisweb.com.br/legislacao/?id=456384 265057 letras, 423 artigos, emendas [51, 52, 53, 54, 55, 56, 57, 58, 59, 60], riscado 0
-##### CE (CE) 200 página https://www.legisweb.com.br/legislacao/?id=461760 395048 letras, 485 artigos, emendas [94, 96, 97, 98, 101, 105, 114, 119, 126, 199], riscado 0
-##### RO (RO) 200 página https://www.legisweb.com.br/legislacao/?id=463155 307692 letras, 438 artigos, emendas [171, 172, 173, 174, 175, 176, 177, 178, 179, 180], riscado 0
-##### RR (RR) 200 página https://www.legisweb.com.br/legislacao/?id=462918 205186 letras, 337 artigos, emendas [90, 91, 92, 93, 94, 99, 100, 101, 106, 107], riscado 0
-##### MG (MG) 200 página https://www.legisweb.com.br/legislacao/?id=455783 479924 letras, 563 artigos, emendas [112, 113, 115, 116, 117, 118, 119, 120, 121, 122], riscado 0
-##### MT (MT) 200 página https://www.legisweb.com.br/legislacao/?id=457544 335003 letras, 531 artigos, emendas [110, 112, 113, 116, 117, 118, 119, 120, 121, 122], riscado 0
-##### MA (MA) 200 página https://www.legisweb.com.br/legislacao/?id=457612 266123 letras, 445 artigos, emendas [89, 94, 95, 96, 98, 99, 100, 101, 102, 103], riscado 0
-##### ES (ES) 200 página https://www.legisweb.com.br/legislacao/?id=455647 317967 letras, 447 artigos, emendas [108, 110, 111, 112, 113, 114, 115, 116, 117, 119], riscado 0
-##### RJ (RJ) 200 página https://www.legisweb.com.br/legislacao/?id=456036 430310 letras, 576 artigos, emendas [88, 89, 90, 91, 92, 93, 95, 96, 97, 99], riscado 0
-##### AC (AC) 200 página https://www.legisweb.com.br/legislacao/?id=456447 197837 letras, 275 artigos, emendas [64, 65, 68, 69, 70, 72, 73, 74, 75, 76], riscado 0
-##### RS (RS) 200 página https://www.legisweb.com.br/legislacao/?id=455749 241192 letras, 415 artigos, emendas [49, 56, 60, 61, 63, 65, 75, 77, 82, 83], riscado 0
-##### PE (X1) 200 página https://www.legisweb.com.br/legislacao/?id=460661 298869 letras, 413 artigos, emendas [54, 55, 56, 60, 66, 67, 68, 69, 70, 71], riscado 0
-##### MS (X2) 200 página https://www.legisweb.com.br/legislacao/?id=456119 248219 letras, 422 artigos, emendas [93, 94, 95, 96, 97, 98, 99, 100, 101, 103], riscado 0
-##### PR (PR) 200 página https://www.legisweb.com.br/legislacao/?id=455786 266433 letras, 408 artigos, emendas [45, 47, 49, 50, 53, 55, 56, 57, 58, 59], riscado 0
-##### BA (BA) 200 página https://www.legisweb.com.br/legislacao/?id=455882 261954 letras, 361 artigos, emendas [19, 20, 21, 22, 23, 26, 33, 34, 35, 37], riscado 0
-##### TO (TO) 200 página https://www.legisweb.com.br/legislacao/?id=462890 215316 letras, 283 artigos, emendas [52, 54, 56, 57, 59, 60, 61, 62, 63, 64], riscado 0
+=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184932 -> 186155; repetidos 0
+=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13472 -> 13424; repetidos 0
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 269063 -> 270267; repetidos 0
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 34452 -> 34404; repetidos 0
+=== OK Constituição do Rio Grande do Sul: 274 partes, até 268, faltam [], [] ['6 §2', '149 §4', '149 §12']; letras 221292 -> 222459; repetidos 1
+=== REPROVADA ADCT do Rio Grande do Sul: 9 partes, até 10, faltam [3], ['faltam artigos [3]', '137 linhas de fora: IX - o art. 130 passa a vigorar com a seguinte redação: "Art / Parágrafo único. São autoridades bombeiros militares o(a) Co / X - o art. 131 passa a vigorar com a seguinte redação: "Art. / § 1º A seleção, o preparo, o aperfeiçoamento, o treinamento ', 'artigo dentro do art. 2: Art. 2º Esta emenda entra em vigor na data de sua ', 'artigo dentro do art. 4: Art. 2º Esta Emenda Constitucional entra em vigor ', 'artigo dentro do art. 8: Art. 2º Esta Emenda Constitucional entra em vigor ', 'rubrica longa no art. 9: § 1º O Instituto-Geral de Perícias, dirigido por Perito, com'] ['4 §11', '4 §4', '4 §12', '4 §4', '4 §1', '4 X', '4 XIV', '4 IV', '4 VIII', '8 XXXI', '8 XXXV', '8 §5', '8 II', '8 IV', '8 III', '8 IV', '8 XIII', '8 V', '8 §2', '8 VI', '8 IV', '8 VII', '1 rubricas (9: § 1º O Instituto-Geral de Perícias, dirigido por Perito, com)']; letras 141773 -> 37692; repetidos 140
+=== REPROVADA Constituição de Santa Catarina: 206 partes, até 196, faltam [41, 42, 52, 73, 74], ['faltam artigos [41, 42, 52, 73, 74]', '51 linhas de fora: § 3º Lei complementar federal poderá definir como sujeito pa / § 5º Lei complementar federal disporá sobre: / I - as regras para a distribuição do produto da arrecadação  / a) a sua forma de cálculo;', 'rubrica longa no art. 43: § 3º Recebida a denúncia contra Deputado, por crime ocorrido'] ['16 §5', '40 XVII', '40 XXI', '45 §2', '57 VI', '105 V', '120 §8', '132 §4', '1 rubricas (43: § 3º Recebida a denúncia contra Deputado, por crime ocorrido)']; letras 220011 -> 212220; repetidos 0
+=== REPROVADA ADCT de Santa Catarina: 51 partes, até 56, faltam [4, 6, 15, 50, 52], ['faltam artigos [4, 6, 15, 50, 52]'] []; letras 80758 -> 22016; repetidos 0
+=== REPROVADA Constituição de Sergipe: 285 partes, até 281, faltam [], ['artigo dentro do art. 51: Art. 51. A Assembleia Legislativa reunir-se-á, anu'] ['83 III', '136 V', '1 rubricas (37: DJE 17/09/2010))']; letras 238897 -> 240205; repetidos 6
+=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 29404 -> 29356; repetidos 0
+diarios 10
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

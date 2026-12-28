@@ -181,8 +181,8 @@ Art. 19. A fiscalização contábil, financeira, operacional e patrimonial de to
 § 4º Findo o prazo de disponibilidade pública das contas, serão elas enviadas ao Tribunal de Contas do Estado, juntamente com os respectivos questionamentos porventura apresentados, o qual emitirá parecer prévio no prazo previsto em lei.
 § 5º Prestarão contas, no prazo máximo de cento e vinte dias, contados a partir do encerramento do exercício financeiro, o Prefeito Municipal, o Presidente da Câmara de Vereadores e qualquer pessoa física, jurídica ou entidades públicas que utilizem, arrecadem, guardem, gerenciem ou administrem bens, dinheiro e valores públicos ou pelos quais o Município responda, ou que em nome deste assuma obrigações de natureza pecuniária.
 Art. 20. O Município poderá ter bloqueadas, por determinação do Tribunal de Contas ao Banco do Estado de Sergipe - BANESE, as parcelas do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS, que lhe são destinadas, quando deixar de recolher, por três meses consecutivos ou alternados, os valores descontados em folha de pagamento dos seus servidores para os órgãos oficiais da Previdência Social.
-§ 1º O bloqueio dos recursos de que trata este artigo também poderá ocorrer quando forem constatadas irregularidades graves na administração municipal, que exijam imediatas providências do Tribunal de Contas, a fim de serem evitados prejuízos ou dilapidação dos recursos públicos.. (Declarado inconstitucional pelo STF. ADI 1.106/SE. Relator Min. Maurício Corrêa. DJE 13/12/2002)
-§ 2º Somente será suspenso o bloqueio depois de sanadas as irregularidades.. (Declarado inconstitucional pelo STF. ADI 1.106/SE. Relator Min. Maurício Corrêa. DJE 13/12/2002)
+§ 1º O bloqueio dos recursos de que trata este artigo também poderá ocorrer quando forem constatadas irregularidades graves na administração municipal, que exijam imediatas providências do Tribunal de Contas, a fim de serem evitados prejuízos ou dilapidação dos recursos públicos. (Declarado inconstitucional pelo STF. ADI 1.106/SE. Relator Min. Maurício Corrêa. DJE 13/12/2002)
+§ 2º Somente será suspenso o bloqueio depois de sanadas as irregularidades. (Declarado inconstitucional pelo STF. ADI 1.106/SE. Relator Min. Maurício Corrêa. DJE 13/12/2002)
 Art. 21. O Poder Executivo Municipal é exercido pelo Prefeito de acordo com o estabelecido nesta Constituição e na Lei Orgânica.
 Art. 22. O Poder Legislativo Municipal é exercido pela Câmara Municipal, composta pelos Vereadores eleitos em pleito direto, com mandato de quatro anos, conforme o disposto no inciso XVIII do art. 13 desta Constituição.
 CAPÍTULO IV
@@ -192,7 +192,7 @@ I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, 
 II - não forem prestadas contas devidas, na forma da lei;
 III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino;
 IV - o Tribunal de Justiça der provimento e representação para assegurar a observância de princípios indicados na Constituição Estadual ou para prover a execução de lei, de ordem ou decisão judicial;
-V - forem praticados atos de corrupção na administração municipal;. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
+V - forem praticados atos de corrupção na administração municipal; (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
 VI - deixar de recolher por seis meses consecutivos ou alternados, aos órgãos oficiais da Previdência Social, os valores descontados em folha de pagamento dos seus servidores, bem como as parcelas devidas pela Prefeitura, conforme o estabelecido em convênios e na legislação específica. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau.
 DJE 17/09/2010).
 Art. 24. A intervenção em Município dar-se-á por decreto do Governador do Estado, observado o seguinte procedimento:
@@ -221,11 +221,9 @@ VIII - a lei fixará o limite e a relação entre a maior e a menor remuneraçã
 IX - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
 X - a revisão geral da remuneração dos servidores públicos, sem distinção de índices entre servidores públicos civis e militares, far-se-á sempre na mesma data;
 XI - é vedada a vinculação ou equiparação de vencimentos, para efeito de remuneração do pessoal do serviço público, ressalvado o disposto no inciso IX deste artigo e no parágrafo único do art. 28;
-XII - é vedada a acumulação remunerada de cargos e empregos públicos, exceto, quando houver compatibilidade de horário:
 XII - é vedada a acumulação remunerada de cargos públicos, exceto quando houver compatibilidade de horário: (Redação dada pela Emenda Constitucional nº 7, de 10/09/1991)
 a) a de dois cargos de professor;
 b) a de um cargo de professor com outro técnico ou científico;
-c) a de dois cargos privativos de médico;
 c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. (Redação dada pela Emenda Constitucional nº 31, de 28/06/2004)
 XIII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações mantidas pelo Poder Público;
 XIV - a criação, transformação, fusão, cisão, incorporação, privatização ou extinção de empresa pública, autarquia, sociedade de economia mista ou fundação pública, assim como de suas subsidiárias, dependerão da lei específica aprovada pela Assembleia Legislativa, após obedecidos os critérios de comprovação de relevante interesse público em parecer fundamentado do órgão estadual de planejamento;
@@ -263,9 +261,7 @@ IV - afastado para o exercício de mandato eletivo, o tempo de serviço do servi
 V - para fins de benefício previdenciário, no caso de afastamento de que trata este artigo, os valores serão determinados como se o servidor no exercício estivesse.
 Seção II
 Dos Servidores Públicos Civis
-Art. 28. O Estado e os Municípios instituirão, no âmbito de sua competência, regime jurídico único e plano uniforme de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas.
 Art. 28. O Estado e os Municípios instituirão, no âmbito de suas competências, conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. (Redação dada pela Emenda Constitucional nº 32, de 29/07/2004)
-Parágrafo único. A lei assegurará aos servidores do Estado e dos Municípios, da administração direta, autarquias e fundações públicas, isonomia de vencimentos para cargos de atribuições iguais ou assemelhados do mesmo Poder ou entre os de servidores dos Poderes Executivo, Legislativo e Judiciário, ressalvadas as vantagens de caráter individual e as relativas à natureza ou ao local de trabalho.
 Parágrafo único. A análise e fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará: (Redação dada pela Emenda Constitucional nº 32, de 29/07/2004)
 I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira; (Incluído pela Emenda Constitucional nº 32, de 29/07/2004)
 II - os requisitos para a investidura; (Incluído pela Emenda Constitucional nº 32, de 29/07/2004)
@@ -281,8 +277,6 @@ VII - duração do trabalho normal não superior a oito horas diárias, quarenta
 VIII - repouso semanal remunerado, preferencialmente nos fins de semana, aos sábados ou domingos;
 IX - remuneração do serviço extraordinário superior, no mínimo, em cinquenta por cento à do normal;
 X - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;
-XI - licença à gestante, sem prejuízo do emprego e do salário, com a duração de cento e vinte dias, inclusive para os casos de adoção de crianças com idade abaixo de doze meses;
-XI - licença-maternidade, sem prejuízo do vínculo estatutário e da remuneração, de 180 (cento e oitenta) dias, estendida referida licença para os casos de adoção de crianças, com prazos de duração fixados em Lei Complementar; (Redação dada pela Emenda Constitucional nº 41, de 11/11/2008)
 XI - licença-maternidade, sem prejuízo do vínculo estatutário e da remuneração, de 180 (cento e oitenta) dias, estendendo-se a referida licença, em igual prazo, para os casos de adoção, ou guarda judicial para fins de adoção, de crianças ou adolescentes; (Redação dada pela Emenda Constitucional nº 58, de 27/06/2024)
 XII - licença-paternidade nos termos fixados em lei;
 XIII - redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança;
@@ -291,25 +285,11 @@ XV - proibição de diferença de salários, de exercício de funções e de cri
 XVI - proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos termos da lei;
 XVII - seguro contra acidentes de trabalho;
 XVIII - estabilidade provisória do servidor sindicalizado, a partir do registro de sua candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave, nos termos da lei.
-Art. 30. Dar-se-á a aposentadoria do servidor público estadual e municipal:
 Art. 30. Dar-se-á a aposentadoria do servidor público estadual: (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-I - com proventos integrais:
-a) por invalidez permanente decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificadas em lei; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
-b) aos trinta e cinco anos de serviço, se homem, e aos trinta, se mulher; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
-c) aos trinta anos de efetivo exercício em funções do magistério, se professor, e aos vinte e cinco anos, se professora; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
 I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma da lei; (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-II - com proventos proporcionais:
-a) aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
-b) aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
-c) nos casos de invalidez permanente decorrente de acidente ou doença grave não especificada em lei; (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
-d) aos ocupantes de cargo de professores que a requeiram, desde que contem com, no mínimo, vinte anos, se homem, ou quinze anos, se mulher, de serviço público estadual efetivamente prestados no exercício de atividades de magistério, observados a necessidade do serviço e o interesse da Administração. (Incluído pela Emenda Constitucional nº 4, de 02/07/1990) (Revogado pela Emenda Constitucional nº 50, de 26/12/2019)
 II - aos 65 (sessenta e cinco) anos de idade, se homem, e 60 (sessenta) anos de idade, se mulher; (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-III - ex-officio, aos setenta anos de idade, com proventos proporcionais, se não estiver em qualquer das hipóteses elencadas nas letras b e c do inciso I.
-III - compulsoriamente, aos 75 (setenta e cinco anos de idade), com proventos proporcionais ao tempo de contribuição, se não estiver em qualquer das hipóteses elencadas nas alíneas “b” e “c” do inciso I. (Redação dada pela Emenda Constitucional nº 46)
 III - compulsoriamente, aos 75 (setenta cinco) anos de idade, com proventos calculados na forma da lei complementar. (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-§ 1º Lei complementar poderá estabelecer exceção ao disposto no inciso I, letras b e c, no caso de atividades consideradas penosas, insalubres ou perigosas.
 § 1º O servidor público com direito a idade mínima ou tempo de contribuição distintos da regra geral para concessão de aposentadoria, poderá se aposentar, observados os seguintes requisitos: (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-I - O policial civil e os ocupantes dos cargos de guarda de segurança do sistema prisional, de agente de segurança penitenciária, de agente auxiliar de segurança penitenciária e de agente socioeducativo, aos 55 (cinquenta e cinco) anos de idade, 30 (trinta) anos de contribuição e 25 (vinte e cinco) anos de efetivo exercício em cargo dessas carreiras, para ambos os sexos; (Incluído pela Emenda Constitucional nº 50, de 26/12/2019)
 I - o policial civil, o policial penal e os ocupantes dos cargos de agente socioeducativo, aos 55 (cinquenta e cinco) anos de idade, 30 (trinta) anos de contribuição e 25 (vinte e cinco) anos de efetivo exercício em cargo dessas carreiras, para ambos os sexos; (Redação dada pela Emenda Constitucional nº 54, de 12/03/2021)
 II - o servidor público cujas atividades sejam exercidas com efetiva exposição a agentes nocivos químicos, físicos e biológicos prejudiciais à saúde, ou associação destes agentes, vedados a caracterização por categoria profissional ou ocupação e o enquadramento por periculosidade, aos 60 (sessenta) anos de idade, 25 (vinte e cinco) anos de efetiva exposição e contribuição, 10 (dez) anos de efetivo exercício de serviço público e 5 (cinco) anos no cargo efetivo em que for concedida a aposentadoria; (Incluído pela Emenda Constitucional nº 50, de 26/12/2019)
 III - o titular do cargo de professor, aos 60 (sessenta) anos de idade, se homem, e aos 55 (cinquenta e cinco) anos de idade, se mulher, e 25 (vinte e cinco) anos de contribuição, desde que exclusivamente em efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio, além de 10 (dez) anos de efetivo exercício de serviço público e 5 (cinco) anos no cargo efetivo em que for concedida a aposentadoria, para ambos os sexos. (Incluído pela Emenda Constitucional nº 50, de 26/12/2019)
@@ -322,12 +302,11 @@ III - o titular do cargo de professor, aos 60 (sessenta) anos de idade, se homem
 § 8º As regras de aposentadoria de que trata este artigo aplicam-se: (Incluído pela Emenda Constitucional nº 46, de 05/11/2015)
 I - aos servidores titulares de cargos efetivos do Estado e dos Municípios, incluídas suas autarquias e fundações; (Incluído pela Emenda Constitucional nº 46, de 05/11/2015)
 I - aos servidores titulares de cargos efetivos do Estado, incluídas suas autarquias e fundações; (Redação dada pela Emenda Constitucional nº 50, de 26/12/2019)
-II - aos servidores e membros do Poder Judiciário;. (Incluído pela Emenda Constitucional nº 46, de 05/11/2015) (Declarado inconstitucional pelo STF. ADI 5.486/SE. Relator Min. Alexandre de Moraes. DJE 14/02/2019)
+II - aos servidores e membros do Poder Judiciário; (Incluído pela Emenda Constitucional nº 46, de 05/11/2015) (Declarado inconstitucional pelo STF. ADI 5.486/SE. Relator Min. Alexandre de Moraes. DJE 14/02/2019)
 III - aos servidores e membros do Ministério Público; (Incluído pela Emenda Constitucional nº 46, de 05/11/2015)
 IV - aos servidores e membros do Tribunal de Contas; (Incluído pela Emenda Constitucional nº 46, de 05/11/2015)
 V - aos servidores e membros da Defensoria Pública. (Incluído pela Emenda Constitucional nº 46, de 05/11/2015)
 § 9º É vedada a utilização de recursos do Regime Próprio de Previdência Social do Estado de Sergipe - RPPS/SE, incluídos os valores integrantes dos fundos previstos no art. 249 da Constituição Federal, para a realização de despesas distintas do pagamento de benefícios previdenciários do respectivo fundo, vinculados àquele regime e das despesas necessárias à sua organização e ao seu funcionamento. (Incluído pela Emenda Constitucional nº 50, de 26/12/2019)
-Art. 31. Os servidores nomeados em virtude de aprovação em concurso público adquirirão estabilidade no serviço após dois anos de efetivo exercício.
 Art. 31. Os servidores nomeados em virtude de aprovação em concurso público adquirirão estabilidade no serviço após três anos de efetivo serviço. (Redação dada pela Emenda Constitucional nº 35, de 01/06/2005)
 § 1º O servidor público estável só perderá o cargo por força de sentença judicial transitada em julgado ou mediante processo administrativo em que se lhe assegure ampla defesa.
 § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga reconduzido à situação de origem, sem direito a qualquer indenização, aproveitado em outro cargo ou colocado em disponibilidade.
@@ -335,7 +314,6 @@ Art. 31. Os servidores nomeados em virtude de aprovação em concurso público a
 Art. 32. A lei reservará percentual dos cargos públicos para pessoas portadoras de deficiência e definirá os critérios de sua admissão.
 Seção III
 Dos Servidores Públicos Militares
-Art. 33. São servidores militares do Estado os integrantes da Polícia Militar.
 Art. 33. São servidores militares do Estado os integrantes da Polícia Militar e do Corpo de Bombeiros Militar. (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
 § 1º A lei disporá sobre os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade.
 § 2º As funções desempenhadas por servidor militar, no interior do Estado, não poderão ser exercidas por mais de trinta e seis meses no mesmo Município.
@@ -357,8 +335,6 @@ Art. 35. São direitos dos servidores militares:
 I - décimo terceiro salário correspondente aos vencimentos ou proventos integrados ao mês de dezembro;
 II - salário-família para seus dependentes;
 III - gozo de férias anuais com direito à percepção, de, pelo menos, um terço a mais do vencimento normal;
-IV - licença à gestante, com duração de cento e vinte dias;
-IV - licença-maternidade, sem prejuízo do vínculo estatutário e da remuneração, de 180 (cento e oitenta) dias, estendida referida licença para os casos de adoção de crianças, com prazos de duração fixados em Lei Complementar; (Redação dada pela Emenda Constitucional nº 42, de 15/12/2011)
 IV - licença-maternidade, sem prejuízo do vínculo estatutário e da remuneração, de 180 (cento e oitenta) dias, estendida a referida licença, em igual prazo, para os casos de adoção, ou guarda judicial para fins de adoção, de crianças ou adolescentes; (Redação dada pela Emenda Constitucional nº 58, de 27/06/2024)
 V - licença-paternidade, nos termos fixados em lei;
 VI - remuneração do serviço extraordinário superior, no mínimo, em cinquenta por cento, à do normal; (Incluído pela Emenda Constitucional nº 33, de 15/12/2004)
@@ -375,9 +351,7 @@ Art. 36. O Poder Legislativo é exercido pela Assembleia Legislativa, constituí
 § 2º Cada Legislatura tem a duração de quatro anos.
 § 3º Ao Poder Legislativo é assegurada autonomia administrativa e financeira.
 § 4º O orçamento do Tribunal de Contas integrará o do Poder Legislativo.
-Art. 37. A Assembleia Legislativa elaborará sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da lei de diretrizes orçamentárias, nunca inferior a três por cento da receita estadual. (Expressão “nunca inferior a três por cento” declarada inconstitucional pelo STF. ADI 336/ SE. Relator Min. Eros Grau.
 DJE 17/09/2010)
-Art. 37. A Assembleia Legislativa elaborará sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias, nunca inferior a cinco por cento da receita estadual, excluída a proveniente de operações de crédito e convênios vinculados a cobertura de despesas de capital e a destinada a transferências tributárias constitucionais obrigatórias para os Municípios. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 Art. 37. A Assembleia Legislativa elaborará sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias, nunca inferior a três por cento e até cinco por cento da receita estadual, excluída a proveniente de operações de créditos e convênios vinculados a cobertura de despesas de capital e a destinada a transferências tributárias constitucionais obrigatórias para os Municípios. (Expressão “nunca inferior a três por cento” declarada inconstitucional pelo STF. ADI 336/ SE. Relator Min. Eros Grau. (Redação dada pela Emenda Constitucional nº 15, de 06/01/1999)
 DJE 17/09/2010)
 Parágrafo único. No decorrer da execução orçamentária, o montante correspondente à Assembleia Legislativa será repassado em duodécimos, no máximo até o dia dez de cada mês, corrigidas as parcelas na mesma proporção do excesso de arrecadação apurado em relação à previsão orçamentária.
@@ -387,23 +361,14 @@ Art. 40. A remuneração dos Deputados será fixada em cada Legislatura para a s
 Art. 41. Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas Comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.
 Seção II
 Dos Deputados
-Art. 42. Os Deputados Estaduais são invioláveis, por suas opiniões, palavras e votos.
 Art. 42. Os deputados são invioláveis, civil e penalmente, por suas opiniões, palavras e votos, proferidos no exercício do mandato ou em função dele. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 1º Desde a expedição do diploma os Deputados não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia autorização da Assembleia Legislativa.
 § 1º Os deputados, desde a expedição do diploma, serão submetidos a julgamento perante o Tribunal de Justiça do Estado de Sergipe. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 2º O indeferimento do pedido de licença ou ausência de deliberação suspende a prescrição enquanto durar o mandato.
 § 2º Desde a expedição do diploma os deputados não poderão ser presos, salvo em flagrante de crime inafiançável. Neste caso, os autos serão remetidos dentro de vinte e quatro horas à Assembleia Legislativa, para que, pelo voto da maioria de seus membros, resolva sobre a prisão. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 3º No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Assembleia Legislativa, para que, pelo voto secreto da maioria de seus membros resolva sobre a prisão e autorize ou não a formação de culpa.
 § 3º Recebida a denúncia contra deputado, por crime ocorrido após a diplomação, o Tribunal de Justiça dará ciência à Assembleia Legislativa, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 4º Os Deputados serão submetidos a julgamento perante o Tribunal de Justiça;
 § 4º O pedido de sustação será apreciado pela Assembleia Legislativa no prazo improrrogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 5º Os deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiarem ou deles receberem informações.
 § 5º A sustação do processo suspende a prescrição, enquanto durar o mandato. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 6º A incorporação de Deputados às Forças Armadas, embora militares e ainda em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa.
 § 6º Os deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiarem ou deles receberem informações. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 7º As imunidades dos Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Assembleia que sejam incompatíveis com a execução da medida.
 § 7º A incorporação às Forças Armadas de deputados, embora militares e ainda em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
-§ 8º Os deputados estaduais somente poderão ser inquiridos em sua residência, ou onde exerçam a sua função, em dia e hora determinados pelos mesmos. (Incluído pela Emenda Constitucional nº 26, de 01/11/2000)
 § 8º A imunidade dos deputados subsistirão durante o estado de sítio, só podendo ser suspensa mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Assembleia, que sejam incompatíveis com a execução da medida. (Redação dada pela Emenda Constitucional nº 29, de 14/05/2003)
 § 9º Os deputados somente poderão ser inquiridos em sua residência, ou onde exerçam a sua função, em dia e hora determinados pelos mesmos. (Incluído pela Emenda Constitucional nº 29, de 14/05/2003)
 Art. 43. O Deputado não poderá:
@@ -421,7 +386,6 @@ II - cujo procedimento for declarado incompatível com o decoro parlamentar;
 III - que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias da Assembleia, salvo licença ou missão autorizada;
 IV - que perder ou tiver suspensos os direitos políticos;
 V - quando o decretar a Justiça Eleitoral, nos casos previstos na Constituição Federal;
-VI - que sofrer condenação criminal, em sentença passada em julgado;
 VI - que sofrer condenação criminal, em Sentença Transitada em Julgado: (Redação dada pela Emenda Constitucional nº 30, de 28/10/2003)
 a) quando aplicada pena privativa de liberdade por tempo igual ou superior a 01 (um) ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública; (Incluído pela Emenda Constitucional nº 30, de 28/10/2003)
 b) quando for aplicada pena privativa de liberdade por tempo superior a 04 (quatro) anos, nos demais casos. (Incluído pela Emenda Constitucional nº 30, de 28/10/2003)
@@ -441,7 +405,6 @@ I - tributos, arrecadação e distribuição de rendas;
 II - plano plurianual, diretrizes orçamentárias, orçamento anual, operações de crédito e da dívida pública;
 III - fixação do efetivo da Polícia Militar;
 IV - planos e programas estaduais, regionais e setoriais de desenvolvimento;
-V - a criação, a incorporação, a fusão e o desmembramento de Municípios ou alteração de seus limites, obedecidos os requisitos previstos em lei complementar estadual, dependendo de consulta prévia, mediante plebiscito, às populações diretamente interessadas;
 V - a criação, incorporação, a fusão e o desmembramento de municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei; (Redação dada pela Emenda Constitucional nº 37, de 05/06/2006)
 VI - organização do Ministério Público, da administração do Estado, da Defensoria Pública e do Tribunal de Contas;
 VII - organização e divisão judiciárias;
@@ -455,16 +418,11 @@ XIII - normas gerais para a exploração, concessão ou permissão, assim como p
 XIV - normas de direito financeiro; (Renumerado pela Emenda Constitucional nº 7, de 10/09/1991)
 XV - servidores públicos do Estado, seu regime jurídico único, provimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a reserva. (Renumerado pela Emenda Constitucional nº 7, de 10/09/1991)
 Art. 47. É da competência privativa da Assembleia Legislativa:
-I - eleger sua Mesa e constituir suas Comissões;
 I - eleger a Mesa e constituir suas Comissões; (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997)
-II - elaborar seu regimento interno;
 II - elaborar e votar o seu Regimento Interno; (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997)
-III - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção de cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 III - dispor sobre sua organização, funcionamento, polícia, sistema de previdência social de seus membros, quadro dos seus funcionários, criação, transformação ou extinção de cargos, empregos e funções dos seus serviços e fixação da respectiva remuneração, observados os princípios estabelecidos na Lei de Diretrizes Orçamentárias; (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997)
-IV - dispor sobre o quadro dos seus funcionários;
 IV - propor projetos que criem, transformem ou extingam cargos, empregos ou funções nos seus serviços e fixem a respectiva remuneração; (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997)
-V - criar, transformar ou extinguir cargos, empregos e funções de seus serviços e fixar sua respectiva remuneração;
-V - julgar as contas do Poder Legislativo apresentadas obrigatoriamente pela Mesa;. (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997) (Declarado inconstitucional pelo STF. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
+V - julgar as contas do Poder Legislativo apresentadas obrigatoriamente pela Mesa; (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997) (Declarado inconstitucional pelo STF. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
 VI - conhecer do veto do Governador e sobre ele deliberar;
 VII - autorizar o Governador e o Vice-Governador do Estado a se ausentarem do País, por qualquer prazo, ou do Estado, quando a ausência exceder a quinze dias;
 VIII - receber o compromisso do Governador e do Vice-Governador;
@@ -480,19 +438,14 @@ XVII - mudar temporariamente a sua sede;
 XVIII - solicitar a intervenção federal no Estado para garantir o livre exercício de suas funções e prerrogativas, assim como o cumprimento da Constituição Federal e da Constituição Estadual;
 XIX - autorizar, aprovar ou rejeitar convênios, acordos ou contratos firmados pelos Poderes do Estado com os Governos Federal, Estadual e Municipal, com entidades de direito público ou privado ou com particulares de que resultem para o Estado quaisquer encargos não estabelecidos na lei orçamentária estadual;
 XX - autorizar referendo e convocar plebiscito;
-XXI - autorizar previamente alienação, cessão, permuta, arrendamento;
 XXI - autorizar previamente alienação, cessão, permuta ou arrendamento de bens imóveis do Estado; (Redação dada pela Emenda Constitucional nº 1, de 22/03/1990)
 XXII - receber a renúncia de Deputado, de Governador e de Vice- Governador do Estado;
-XXIII - escolher, por maioria absoluta dos seus membros, cinco dos sete Conselheiros do Tribunal de Contas do Estado;
-XXIII - escolher, por maioria absoluta dos seus membros, quatro dos sete Conselheiros do Tribunal de Contas do Estado; (Redação dada pela Emenda Constitucional nº 27, de 01/11/2000)
 XXIII - escolher, por maioria de votos, presente a maioria absoluta de seus membros, quatro dos sete Conselheiros do Tribunal de Contas do Estado; (Redação dada pela Emenda Constitucional nº 44, de 02/05/2013)
 XXIV - aprovar, previamente, por voto secreto, após arguição pública, a escolha:
-a) dos dois Conselheiros do Tribunal de Contas do Estado, indicados pelo Governador;
-a) dos três Conselheiros do Tribunal de Contas do Estado, indicados pelo Governador; (Redação dada pela Emenda Constitucional nº 27, de 01/11/2000)
 a) dos três Conselheiros do Tribunal de Contas do Estado, indicados pelo Governador do Estado, assim como dos quatros Conselheiros do mesmo Tribunal indicados pela Assembleia Legislativa; (Redação dada pela Emenda Constitucional nº 45, de 14/05/2013)
 b) do Procurador Geral de Justiça;
 c) dos titulares de outros cargos que a lei determinar;
-XXV - processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade e os Secretários de Estado nos crimes da mesma natureza conexos com aqueles;. (Expressões declaradas inconstitucionais pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 17/05/2017)
+XXV - processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade e os Secretários de Estado nos crimes da mesma natureza conexos com aqueles; (Expressões declaradas inconstitucionais pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 17/05/2017)
 XXVI - processar e julgar o Procurador Geral de Justiça nos crimes de responsabilidade;
 XXVII - aprovar, por maioria absoluta e por voto secreto, a destituição do Procurador Geral de Justiça antes do término do seu mandato;
 XXVIII - autorizar operações externas de natureza financeira de interesse do Estado;
@@ -527,9 +480,6 @@ I - inaugurar a sessão legislativa;
 II - receber o compromisso de posse do Governador e Vice -Governador eleitos;
 III - dar posse aos Deputados eleitos.
 § 4º A Assembleia Legislativa reunir-se-á em sessão preparatória, no início da legislatura, a 1º de fevereiro, para a posse de seus membros e eleição da Mesa.
-§ 5º O mandato dos membros da Mesa será de dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
-§ 5º O mandato dos membros da Mesa será de dois anos, sendo permitida a reeleição para qualquer dos cargos. (Redação dada pela Emenda Constitucional nº 17, de 30/06/1999)
-§ 5º O mandato dos membros da Mesa será de dois anos, sendo vedada a recondução para o mesmo cargo na mesma Legislatura (Redação dada pela Emenda Constitucional nº 36, de 31/10/2005)
 § 5º O mandato dos membros da Mesa será de dois anos, sendo permitida a reeleição para qualquer dos cargos. (Redação dada pela Emenda Constitucional nº 39, de 26/06/2007)
 § 6º A convocação extraordinária da Assembleia Legislativa far-se-á:
 I - pelo Presidente da Assembleia Legislativa, no prazo de vinte e quatro horas, em caso de decretação de intervenção federal no Estado ou estadual em Município;
@@ -598,9 +548,8 @@ V - o Estatuto do Magistério.
 § 2º Submetem-se ao processo legislativo da lei complementar as suas alterações.
 Art. 61. São de iniciativa privativa do Governador do Estado as leis que disponham sobre:
 I - criação de cargos, funções ou empregos na administração direta, autarquias estaduais e fundações públicas ou aumento de sua remuneração;
-II - fixação ou alteração dos efetivos da Polícia Militar;
 II - fixação ou alteração dos efetivos da Polícia Militar e do Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
-III - organização administrativa e judiciária, matéria tributária e orçamentária;. (Expressão “e judiciária” declarada inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
+III - organização administrativa e judiciária, matéria tributária e orçamentária; (Expressão “e judiciária” declarada inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
 IV - servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a inatividade;
 V - organização do Ministério Público, da Procuradoria Geral do Estado e da Defensoria Pública Estadual;
 VI - criação, estruturação e atribuições das Secretarias de Estado e Órgãos do Poder Executivo.
@@ -628,7 +577,6 @@ II - planos plurianuais, diretrizes orçamentárias, orçamento e abertura de cr
 Seção VII
 Da Fiscalização Contábil, Financeira, Orçamentária, Operacional e Patrimonial
 Art. 67. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e de todas as entidades da Administração direta e indireta quanto à legalidade, legitimidade, economicidade e razoabilidade, assim como a aplicação das subvenções e renúncias de receitas serão exercidas pela Assembleia Legislativa, mediante controle externo, e pelo sistema de controle interno de cada um dos Poderes.
-Parágrafo único. Prestará contas ao Tribunal de Contas qualquer pessoa física ou entidade pública que utilize, arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária, no prazo máximo de cento e vinte dias, contados a partir do encerramento do exercício financeiro.
 Parágrafo único. Prestará contas qualquer pessoa física ou entidade pública que utilize, arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária, no prazo máximo de cento e vinte dias, contados a partir do encerramento do exercício financeiro. (Redação dada pela Emenda Constitucional nº 14, de 25/03/1997)
 Art. 68. A Assembleia Legislativa exercerá o controle externo com o auxílio do Tribunal de Contas do Estado, ao qual compete:
 I - apreciar as contas prestadas anualmente pelo Governador do Estado, mediante parecer prévio, que deverá ser elaborado em sessenta dias a contar do seu recebimento;
@@ -641,9 +589,8 @@ VII - aplicar aos responsáveis em casos de ilegalidade de despesa ou irregulari
 VIII - estabelecer prazo para que o responsável pela ilegalidade adote as providências necessárias ao exato cumprimento da lei;
 IX - promover, na hipótese do inciso anterior, se não ocorrer a sanatória, a sustação da execução do ato impugnado, comunicando a decisão à Assembleia Legislativa;
 X - representar ao Poder competente sobre irregularidade ou abusos apurados, cientificando o Ministério Público sempre que, da prática irregular ou abusiva, resultar, em tese, ilícito penal;
-XI - executar suas próprias decisões que impliquem imputação de débito ou multa;. (Suspensa a execução pela Resolução nº 11, de 2006, do Senado Federal, DOU 08/03/2006, em virtude de declaração de inconstitucionalidade pelo STF. RE 223.037/SE. Relator Min. Maurício Corrêa. DJE 02/08/2002)
-XII - emitir parecer prévio, no prazo de cento e oitenta dias do seu recebimento, sobre as contas que os Prefeitos devem apresentar anualmente;
-XII - apreciar as contas prestadas anualmente pelos Prefeitos Municipais, emitindo parecer prévio que deverá ser elaborado em cento e oitenta dias a contar do seu recebimento, independente de diligências e notificações. Decorrido o tempo previsto sem oferecimento do parecer, serão os autos remetidos no prazo de cinco dias às respectivas Câmaras Municipais.. (Redação dada pela Emenda Constitucional nº 11, de 23/05/1996) (Expressão declarada inconstitucional pelo STF. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
+XI - executar suas próprias decisões que impliquem imputação de débito ou multa; (Suspensa a execução pela Resolução nº 11, de 2006, do Senado Federal, DOU 08/03/2006, em virtude de declaração de inconstitucionalidade pelo STF. RE 223.037/SE. Relator Min. Maurício Corrêa. DJE 02/08/2002)
+XII - apreciar as contas prestadas anualmente pelos Prefeitos Municipais, emitindo parecer prévio que deverá ser elaborado em cento e oitenta dias a contar do seu recebimento, independente de diligências e notificações. Decorrido o tempo previsto sem oferecimento do parecer, serão os autos remetidos no prazo de cinco dias às respectivas Câmaras Municipais. (Redação dada pela Emenda Constitucional nº 11, de 23/05/1996) (Expressão declarada inconstitucional pelo STF. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
 XIII - fiscalizar os cálculos das quotas do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS, devidas aos Municípios;
 XIV - acompanhar, fiscalizar e emitir parecer para apreciação da Assembleia Legislativa, sobre a aplicação das disponibilidades de caixa do Tesouro Estadual no mercado financeiro nacional de títulos públicos e privados de renda fixa;
 XV - fiscalizar as contas de empresas de cujo capital social o Estado participe, de forma direta ou indireta, nos termos do documento constitutivo.
@@ -673,7 +620,6 @@ III - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros 
 IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso III.
 § 1º Os Conselheiros do Tribunal de Contas serão escolhidos:
 I - dois pelo Governador do Estado, com aprovação da Assembleia Legislativa, sendo os dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, por este indicados em lista tríplice, segundo os critérios de antiguidade e merecimento I - três pelo Governador do Estado, com aprovação da Assembleia Legislativa, sendo os dois alternadamente dentre Auditores e Procuradores do Ministério Público Especial junto ao Tribunal de Contas do Estado, por este indicado em lista tríplice, segundo os critérios de antiguidade e merecimento, e uma de sua livre escolha; (Redação dada pela Emenda Constitucional nº 25, de 23/08/2000)
-II - cinco pela Assembleia Legislativa.
 II - quatro pela Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 25, de 23/08/2000)
 § 2º Os Conselheiros do Tribunal de Contas terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça, ressalvadas as peculiaridades funcionais, e somente poderão aposentar-se com as vantagens do cargo, quando o tenham exercido efetivamente por mais de cinco anos.
 § 3º Os auditores do Tribunal de Contas serão nomeados com base em concurso público de provas e títulos, observada a classificação, cumpridos, ainda, os seguintes requisitos:
@@ -703,17 +649,15 @@ Art. 75. Será considerado eleito Governador o candidato que, registrado por par
 § 4º A eleição do Governador do Estado importará a do Vice-Governador com ele registrado.
 Art. 76. O Governador e o Vice-Governador do Estado tomarão posse no dia 1º de janeiro do ano subsequente ao da eleição, em sessão solene da Assembleia Legislativa ou, se esta não se reunir, perante o Tribunal de Justiça do Estado, prestando o seguinte compromisso: “Prometo manter, defender e cumprir as Constituições da República Federativa do Brasil e do Estado de Sergipe, as leis vigentes no País, servindo com honra, lealdade e dedicação ao povo, promovendo o bem geral do Estado, defendendo sua integridade e autonomia dentro do regime democrático e federativo”.
 Parágrafo único. Se, decorridos dez dias da data fixada para a posse, o Governador ou o Vice-Governador do Estado, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
-Art. 77. O mandato do Governador é de quatro anos, vedada a reeleição para o período subsequente.
 Art. 77. O mandato do Governador é de quatro anos, permitida uma só reeleição, para o período subsequente. (Redação dada pela Emenda Constitucional nº 28, de 13/03/2002)
 Parágrafo único. Substituirá o Governador do Estado, no caso de impedimento ou de licença autorizada, e suceder-lhe-á no de vaga, o Vice- Governador, que o auxiliará sempre que por ele convocado para missões especiais nos casos e formas previstas em lei complementar.
 Art. 78. Em caso de impedimento do Governador e do Vice-Governador do Estado, ou de vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Governadoria o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça.
 Art. 79. Vagando os cargos de Governador e Vice-Governador do Estado, far-se-á eleição noventa dias depois de aberta a última vaga.
 § 1º Ocorrendo a vacância nos últimos dois anos do mandato governamental, a eleição para ambos os cargos será feita, em até trinta dias depois da última vaga, pela Assembleia Legislativa, na forma da lei.
-§ 2º Ocorrendo a vacância no último ano do período governamental, serão sucessivamente chamados o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça, para exercer o cargo de Governador.. (Incluído pela Emenda Constitucional nº 28, de 13/03/2002) (Declarado inconstitucional pelo STF. ADI 2.709/SE. Relator Min. Gilmar Mendes. DJE 16/05/2008)
+§ 2º Ocorrendo a vacância no último ano do período governamental, serão sucessivamente chamados o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça, para exercer o cargo de Governador. (Incluído pela Emenda Constitucional nº 28, de 13/03/2002) (Declarado inconstitucional pelo STF. ADI 2.709/SE. Relator Min. Gilmar Mendes. DJE 16/05/2008)
 § 3º Em qualquer das hipóteses previstas neste artigo, os que assumirem o governo apenas completarão o período de seus antecessores. (Renumerado pela Emenda Constitucional nº 28, de 13/03/2002)
 Art. 80. O Governador do Estado e o Vice-Governador, quando em exercício da Governadoria, não poderão ausentar-se do Estado por mais de quinze dias consecutivos, sem prévia autorização da Assembleia Legislativa, sob pena de perda do cargo.
 Parágrafo único. O Governador do Estado e o Vice-Governador não poderão ausentar-se do País por qualquer prazo sem prévia licença da Assembleia Legislativa, sob pena de perda do cargo.
-Art. 81. Sob pena de perda do cargo, o Governador e o Vice-Governador do Estado não poderão assumir outro cargo ou função na administração pública direta, indireta ou fundacional, ressalvada a posse em virtude de aprovação em concurso público realizado antes de sua eleição.
 Art. 81. Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso e observado no disposto no art. 27, I, IV e V. (Redação dada pela Emenda Constitucional nº 12, de 23/05/1996)
 Parágrafo único. Não perderá o cargo o Vice-Governador do Estado, quando investido no cargo de Secretário de Estado ou Secretário Municipal da Capital, devendo, nessa hipótese, optar pela remuneração de um dos cargos. (Incluído pela Emenda Constitucional nº 8, de 07/12/1992) (Revogado pela Emenda Constitucional nº 12, de 23/05/1996)
 Art. 82. A renúncia do Governador ou do Vice-Governador é ato unilateral e tornar-se-á efetiva após o recebimento da mensagem do renunciante pela Assembleia Legislativa.
@@ -737,21 +681,18 @@ VI - vetar projetos de lei, parcial ou totalmente;
 VII - dispor, na forma da lei, sobre a organização e o funcionamento da administração pública estadual;
 VIII - prover e extinguir os cargos públicos estaduais, na forma prevista nesta Constituição e nas leis;
 IX - remeter mensagem e plano de governo à Assembleia Legislativa, por ocasião da abertura da sessão legislativa, expondo a situação do Estado e solicitando as providências que julgar necessárias;
-X - exercer a chefia da Polícia Militar;
 X - exercer a chefia da Polícia Militar e do Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
 XI - decretar e fazer executar a intervenção nos Municípios nos casos e forma previstos nesta Constituição;
 XII - celebrar ou autorizar convênios ou acordos com entidades públicas;
 XIII - conferir condecorações e distinções honoríficas do Poder Executivo;
 XIV - prestar, por escrito, informações aos Poderes Legislativo e Judiciário, no prazo que for estabelecido, importando em crime de responsabilidade a sua recusa ou o fornecimento de informações falsas;
 XV - enviar à Assembleia Legislativa o plano plurianual de investimentos, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição;
-XVI - prestar à Assembleia, no prazo de sessenta dias contados da abertura da sessão legislativa, as contas relativas ao exercício anterior;
 XVI - prestar à Assembleia, no prazo de cento e vinte dias contados da abertura da sessão legislativa, as contas relativas ao exercício anterior; (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 XVII - decretar situação de emergência e estado de calamidade pública;
 XVIII - expedir leis delegadas, na forma prevista nesta Constituição;
 XIX - delegar, na forma da lei, atribuições aos Secretários de Estado e ao Procurador Geral do Estado, que observarão os limites traçados nas respectivas delegações;
 XX - contrair empréstimos e realizar outras operações de crédito, com precedente autorização do Poder Legislativo, e do Senado Federal, nos empréstimos externos;
 XXI - praticar todos os atos necessários ao desempenho do serviço público, quando implícita ou explicitamente não estejam reservados ao Poder Legislativo ou Judiciário;
-XXII - nomear os Desembargadores e Conselheiros do Tribunal de Contas, nos casos previstos nesta Constituição.
 XXII - nomear os Desembargadores e Conselheiros do Tribunal de Contas, nos casos previstos nesta Constituição, nos vinte dias subsequentes, respectivamente, ao recebimento da decisão de indicações pelo Tribunal de Justiça e à publicação do ato de escolha pela Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 45, de 14/05/2013)
 Seção III
 Da Responsabilidade do Governador do Estado
@@ -764,20 +705,19 @@ V - a probidade na administração;
 VI - a lei orçamentária;
 VII - o cumprimento das leis e das decisões judiciais.
 Parágrafo único. Esses crimes serão definidos em lei especial, que estabelecerá as normas de processo e julgamento.
-Art. 86. Admitida a acusação contra o Governador do Estado, por dois terços da Assembleia Legislativa, será ele submetido a julgamento perante o Superior Tribunal de Justiça nas infrações penais comuns, ou perante a Assembleia Legislativa nos crimes de responsabilidade.. (Expressões declaradas inconstitucionais pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 17/05/2017)
+Art. 86. Admitida a acusação contra o Governador do Estado, por dois terços da Assembleia Legislativa, será ele submetido a julgamento perante o Superior Tribunal de Justiça nas infrações penais comuns, ou perante a Assembleia Legislativa nos crimes de responsabilidade. (Expressões declaradas inconstitucionais pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 17/05/2017)
 § 1º O Governador ficará suspenso de suas funções:
-I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Superior Tribunal de Justiça;. (Declarado inconstitucional pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 27/06/2017)
+I - nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Superior Tribunal de Justiça; (Declarado inconstitucional pelo STF. ADI 4.806/SE. Relator Min. Alexandre de Moraes. DJE 27/06/2017)
 II - nos crimes de responsabilidade, após a instauração do processo pela Assembleia Legislativa.
 § 2º Se decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento do Governador, sem prejuízo do regular prosseguimento do processo.
-§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Governador do Estado não estará sujeito a prisão.. (Declarado inconstitucional pelo STF. ADI 1.026/SE. Relator Min. Ilmar Galvão. DJE 18/10/2002)
-§ 4º O Governador do Estado, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.. (Declarado inconstitucional pelo STF. ADI 1.026/SE. Relator Min. Ilmar Galvão. DJE 18/10/2002)
+§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Governador do Estado não estará sujeito a prisão. (Declarado inconstitucional pelo STF. ADI 1.026/SE. Relator Min. Ilmar Galvão. DJE 18/10/2002)
+§ 4º O Governador do Estado, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções. (Declarado inconstitucional pelo STF. ADI 1.026/SE. Relator Min. Ilmar Galvão. DJE 18/10/2002)
 Art. 87. O Governador do Estado ficará afastado do cargo enquanto durar a intervenção decretada nos termos da Constituição Federal.
 § 1º O afastamento do Governador implicará o do Vice, enquanto durar a intervenção.
 § 2º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal.
 Seção IV
 Dos Secretários de Estado
 Art. 88. Os Secretários de Estado serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos.
-Parágrafo único. O Secretário de Estado está sujeito aos mesmos impedimentos relativos ao Deputado Estadual.
 Parágrafo único. O Secretário de Estado está sujeito aos mesmos impedimentos relativos ao Deputado Estadual, ressalvados o desempenho e a respectiva percepção de jeton de presença, honorários ou pró-labore, na forma legal, do mandato de membro de Conselho de Administração, Administrativo, Deliberativo ou similar, de Órgão ou Entidade da Administração Estadual. (Redação dada pela Emenda Constitucional nº 9, de 27/01/1993)
 Art. 89. A criação, estruturação e atribuições das Secretarias de Estado serão definidas em lei.
 Art. 90. Compete ao Secretário de Estado, além das atribuições que esta Constituição e as leis estabelecem:
@@ -809,8 +749,6 @@ I - receber, a qualquer título ou pretexto, participação ou custas em qualque
 II - dedicar-se a atividade político-partidária;
 III - exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério.
 Art. 95. É assegurada ao Poder Judiciário autonomia administrativa e financeira.
-§ 1º O Poder Judiciário elaborará sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias, nunca inferior a três por cento da receita estadual. (Expressão “nunca inferior a três por cento” declarada inconstitucional pelo STF. ADI 336/ SE. Relator Min. Eros Grau. DJE 17/09/2010)
-§ 1º O Poder Judiciário elaborará sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias, nunca inferior a cinco por cento da receita estadual, excluída a proveniente de operações de crédito e convênios vinculados a cobertura de despesas de capital e a destinada a transferências tributárias constitucionais obrigatórias para os Municípios. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 § 1º O Poder Judiciário elaborará a sua proposta orçamentária dentro dos limites estipulados conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias, nunca inferior a cinco por cento e até sete por cento da receita estadual, excluída a proveniente de operações de créditos e convênios vinculados a cobertura de despesas de capital e a destinada a transferências tributárias constitucionais obrigatórias para os Municípios. (Redação dada pela Emenda Constitucional nº 15, de 06/01/1999)
 § 2º O encaminhamento da proposta devidamente aprovada pelo Tribunal de Justiça compete a seu Presidente.
 Art. 96. À exceção dos créditos de natureza alimentícia, os pagamentos devidos pela Fazenda Estadual ou Municipal, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios, e à conta dos créditos respectivos, proibida a designação de casos ou pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
@@ -826,7 +764,6 @@ d) na apuração da antiguidade, o Tribunal somente poderá recusar o juiz mais 
 III - o acesso ao Tribunal de Justiça far-se-á por antiguidade e merecimento, alternadamente, apurados na última entrância, observadas as regras estabelecidas no inciso II;
 IV - previsão de cursos oficiais de preparação e aperfeiçoamento de magistrados como requisito indispensável para a promoção na carreira;
 V - na fixação dos vencimentos dos magistrados, não se permitirá diferença superior a dez por cento de uma para a outra das categorias da carreira, não podendo, a qualquer título, exceder os dos Ministros do Supremo Tribunal Federal;
-VI - a aposentadoria com proventos integrais é compulsória, quando fundada em invalidez ou aos setenta anos de idade e será facultativa aos trinta anos de serviço, após cinco anos de efetivo exercício na judicatura;
 VI - a aposentadoria com proventos integrais é compulsória, quando fundada em invalidez ou aos setenta e cinco anos de idade, e será facultativa aos trinta anos de serviço, após cinco anos de efetivo exercício na judicatura; (Redação dada pela Emenda Constitucional nº 46, de 05/11/2015)
 VII - o ato de remoção, disponibilidade e aposentadoria do magistrado, por interesse público, fundar-se-á em decisão por voto de dois terços do Tribunal de Justiça, assegurada ampla defesa;
 VIII - todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei, se o interesse público o exigir, limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes;
@@ -834,15 +771,13 @@ IX - as decisões administrativas do Tribunal serão motivadas, sendo as discipl
 X - o juiz titular residirá na respectiva comarca.
 Art. 98. Será atribuída aos oficiais de justiça, no exercício de suas funções e na forma da lei, uma gratificação a título de periculosidade.
 Art. 99. Aos oficiais de justiça e avaliadores judiciais é garantida a gratuidade nos transportes coletivos urbanos e suburbanos, quando no exercício de suas funções.
-Art. 100. O reajuste da remuneração dos servidores do Poder Judiciário far-se-á sempre na mesma data do reajuste dos magistrados.. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
+Art. 100. O reajuste da remuneração dos servidores do Poder Judiciário far-se-á sempre na mesma data do reajuste dos magistrados. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
 Art. 101. O cargo de oficial de justiça é de provimento efetivo, observada a forma prescrita no art. 25, II e III, desta Constituição.
 Art. 102. Os juízes enviarão, bimestralmente, à Corregedoria de Justiça, relatório circunstanciado de suas atividades, de que constarão, em especial, as decisões de mérito proferidas.
 Parágrafo único. O desempenho dos juízes, conforme atestado nos relatórios, será considerado, na forma da lei, para fins de promoção por merecimento.
 Art. 103. Para os fins de plantão forense diuturno nas Comarcas com mais de uma vara, fora do horário de funcionamento externo do foro, o Presidente do Tribunal de Justiça designará juiz, na forma da lei de organização e divisão judiciárias.
 Seção II
 Do Tribunal de Justiça
-Art. 104. O Tribunal de Justiça, com sede na Capital, tem jurisdição em todo o território estadual e se compõe de dez Desembargadores, escolhidos dentre juízes de direito, membros do Ministério Público e advogados, com observância do disposto no art. 109 desta Constituição.
-Art. 104. O Tribunal de Justiça, com sede na Capital do Estado, tem jurisdição em todo o território estadual e se compõe de treze Desembargadores, escolhidos dentre juízes de direito, membros do Ministério Público e advogados, com observância do disposto no art. 109 desta Constituição. (Redação dada pela Emenda Constitucional nº 24, de 10/08/2000)
 Art. 104. O Tribunal de Justiça, com sede na Capital do Estado, tem jurisdição em todo o território estadual e compõe-se de Desembargadores em número fixado por lei de iniciativa do Poder Judiciário, escolhidos dentre juízes de direito, membros do Ministério Público e advogados, com observância do disposto no art. 109 desta Constituição. (Redação dada pela Emenda Constitucional nº 55, de 25/05/2022)
 Art. 105. Compete ao Tribunal de Justiça, privativamente, além das atribuições que lhe forem conferidas por lei:
 I - eleger o seu Presidente e os demais órgãos diretivos e elaborar seu regimento interno com observância das normas de processo e das garantias processuais das partes, dispondo sobre a competência e o funcionamento dos respectivos órgãos jurisdicionais e administrativos;
@@ -898,18 +833,16 @@ II - a justiça de paz, remunerada, composta de cidadãos eleitos pelo voto dire
 Art. 112. A competência e a jurisdição dos juízes de direito serão definidas na lei de organização judiciária e nas normas processuais.
 Art. 113. Em cada comarca, haverá um tribunal do júri, provido de soberania em suas decisões, com a competência e organização dada pela Constituição Federal, pelas leis do processo e de organização judiciária.
 Art. 114. A Justiça Militar é constituída, em primeiro grau, pelo Conselho de Justiça Militar e, em segundo, pelo Tribunal de Justiça.
-Parágrafo único. Ao Conselho de Justiça Militar compete o processo e julgamento dos policiais militares nos crimes militares definidos em lei, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.
 Parágrafo único. Ao Conselho de Justiça Militar compete o processo e julgamento dos policiais militares e bombeiros militares nos crimes militares definidos em Lei, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças. (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
 Seção IV
 Do Conselho Estadual de Justiça
-Art. 115. O Conselho Estadual de Justiça é o órgão de controle externo da atividade administrativa e do desempenho dos deveres funcionais do Poder Judiciário e do Ministério Público.. (Declarado inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
-Parágrafo único. Lei complementar definirá a organização e funcionamento do Conselho Estadual de Justiça, em cuja composição haverá membros indicados pela Assembleia Legislativa, Poder Judiciário, Ministério Público e Conselho Seccional da Ordem dos Advogados do Brasil.. (Declarado inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
+Art. 115. O Conselho Estadual de Justiça é o órgão de controle externo da atividade administrativa e do desempenho dos deveres funcionais do Poder Judiciário e do Ministério Público. (Declarado inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
+Parágrafo único. Lei complementar definirá a organização e funcionamento do Conselho Estadual de Justiça, em cuja composição haverá membros indicados pela Assembleia Legislativa, Poder Judiciário, Ministério Público e Conselho Seccional da Ordem dos Advogados do Brasil. (Declarado inconstitucional pelo STF. ADI 197/SE. Relator Min. Gilmar Mendes. DJE 22/05/2014)
 CAPÍTULO IV
 DAS FUNÇÕES ESSENCIAIS À ADMINISTRAÇÃO DA JUSTIÇA
 Seção I
 Do Ministério Público
 Art. 116. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
-§ 1º O Ministério Público tem por chefe o Procurador Geral de Justiça, nomeado pelo Governador do Estado dentre integrantes da carreira, maiores de trinta e cinco anos, indicados em lista tríplice organizada pelo Colégio de Procuradores de Justiça, após a aprovação de seu nome pela maioria absoluta da Assembleia Legislativa, para um mandato de dois anos, permitida a recondução.. (A expressão “após a aprovação de seu nome pela maioria absoluta da Assembleia Legislativa” foi declarada inconstitucional pelo STF. ADI 1.506/SE. Relator Min. Ilmar Galvão. DJE 12/11/1999)
 § 1º O Ministério Público tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador do Estado dentre integrantes da carreira, maiores de trinta e cinco anos, indicados em lista tríplice organizada pelo Colégio de Procuradores de Justiça, para um mandato de dois anos, permitida a recondução. (Redação dada pela Emenda Constitucional nº 19, de 09/12/1999) (O STF conferiu interpretação conforme à Constituição para que a expressão “permitida a recondução” seja entendida como “permitida uma recondução”. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
 § 2º A destituição do Procurador Geral de Justiça, por iniciativa do Governador do Estado, deverá ser precedida de autorização da maioria absoluta dos membros da Assembleia Legislativa.
 § 3º Poderá ainda a Assembleia Legislativa, por deliberação da maioria absoluta, destituir o Procurador Geral de Justiça, nos casos e formas estabelecidos na lei complementar respectiva.
@@ -935,7 +868,6 @@ c) a aferição do merecimento pelos critérios de presteza e segurança no exer
 d) na apuração de antiguidade, o Colégio de Procuradores de Justiça somente poderá recusar o promotor de justiça mais antigo pelo voto de dois terços de seus membros, conforme procedimento próprio, repetindo-se a votação até fixar-se a indicação;
 II - o acesso a instância superior far-se-á por antiguidade e merecimento, alternadamente, apurados na última entrância, observando-se as normas do inciso anterior;
 III - vencimentos fixados com diferença não superior a dez por cento de uma para outra das categorias da carreira, não podendo, a título nenhum, exceder os dos magistrados da mesma entrância;
-IV - aposentadoria com proventos integrais por invalidez, compulsoriamente, aos setenta anos de idade e, voluntariamente, após trinta anos de serviço, desde que tenha mais de cinco anos de efetivo exercício no Ministério Público, aplicando-se o disposto no art. 30, § 4º, desta Constituição.
 IV - aposentadoria com proventos integrais por invalidez, compulsoriamente, aos setenta e cinco anos de idade, e, voluntariamente, após trinta anos de serviço, desde que tenha mais de cinco anos de efetivo exercício no Ministério Público, aplicando-se o disposto no art. 30, § 4º, desta Constituição. (Redação dada pela Emenda Constitucional nº 46, de 05/11/2015)
 Art. 118. São funções institucionais do Ministério Público:
 I - promover, privativamente, a ação penal pública, na forma da lei;
@@ -979,12 +911,6 @@ Art. 125. A segurança pública, dever do Estado, direito e responsabilidade de 
 I - Polícia Militar I - Polícia Militar e Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
 II - Polícia Civil;
 III - Polícia Penal. (Incluído pela Emenda Constitucional nº 54, de 12/03/2021)
-Art. 126. A Polícia Militar, força auxiliar e reserva do Exército, é uma instituição permanente e regular, organizada com base na hierarquia e disciplina militares, competindo-lhe:
-I - planejar, dirigir, coordenar e fiscalizar, através de seus órgãos próprios, dentre outras, as atividades de polícia ostensiva de segurança, de trânsito urbano e rodoviário, de mananciais de prevenção e controle de incêndio, de busca e salvamento;
-II - executar atividades de polícia ostensiva, relacionadas com a prevenção criminal, preservação, restauração da ordem pública e defesa civil;
-III - garantir o exercício do poder de polícia dos órgãos públicos, especialmente os das áreas fazendária, sanitária, de proteção ambiental, de uso e ocupação do solo e de outras cujas atividades interessem à segurança pública;
-IV - atuar de maneira preventiva, como força de dissuasão em locais ou áreas específicas;
-V - atuar de maneira repressiva em casos de perturbação da ordem pública.
 Art. 126. A Polícia Militar e o Corpo de Bombeiros Militar, são forças auxiliares e reserva do Exército, são instituições permanentes e regulares organizadas com base na hierarquia e disciplina militares, competindo-lhes, respectivamente: (Redação dada pela Emenda Constitucional nº 13, de 12/12/1996)
 Parágrafo único. A Polícia Militar será comandada por oficial da ativa do último posto da corporação, possuidor do curso superior de Polícia e, excepcionalmente, a critério do Governador do Estado, por oficial superior do Exército.
 § 1º Polícia Militar: (Parágrafo único convertido em § 1º pela Emenda Constitucional nº 13, de 12/12/1996)
@@ -1001,14 +927,11 @@ IV - elaborar e encaminhar, através de seus órgãos técnicos, normas regulado
 § 3º A Polícia Militar será comandada por oficial da ativa do último posto da corporação, possuidor do Curso Superior de Polícia (CSPM) e, excepcionalmente, a critério do Governador do Estado, por oficial superior do Exército com o posto de Coronel. (Incluído pela Emenda Constitucional nº 13, de 12/12/1996)
 § 4º O Corpo de Bombeiros Militar será comandado por oficial da ativa do último posto, possuidor do Curso Superior de Bombeiros (CSBM), e, excepcionalmente, a critério do Governador do Estado, por oficial superior do Exército no posto de Coronel. (Incluído pela Emenda Constitucional nº 13, de 12/12/1996)
 Art. 127. A Polícia Civil, a quem incumbe exercer as funções de polícia judiciária e promover a apuração das infrações penais, exceto as militares, será dirigida por delegados de polícia de carreira, cujo ingresso se fará mediante concurso público de provas e títulos, observada, nas nomeações, a ordem de classificação.
-§ 1º A Superintendência da Polícia Civil será exercida, preferencialmente, por delegado de polícia, integrante da classe final da respectiva carreira, nomeado, em comissão, pelo Governador do Estado.
-§ 1º A Superintendência da Polícia Civil será exercida, privativamente, por delegado de polícia, integrante da classe final da respectiva carreira, nomeado, em comissão, pelo Governador do Estado.. (Redação dada pela Emenda Constitucional nº 18, de 30/06/1999) (O STF conferiu interpretação conforme à Constituição, para circunscrever a escolha do Superintendente da Polícia Civil, pelo Governador do Estado, a delegados ou delegadas de polícia da carreira, independentemente do estágio de sua progressão funcional. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
+§ 1º A Superintendência da Polícia Civil será exercida, privativamente, por delegado de polícia, integrante da classe final da respectiva carreira, nomeado, em comissão, pelo Governador do Estado. (Redação dada pela Emenda Constitucional nº 18, de 30/06/1999) (O STF conferiu interpretação conforme à Constituição, para circunscrever a escolha do Superintendente da Polícia Civil, pelo Governador do Estado, a delegados ou delegadas de polícia da carreira, independentemente do estágio de sua progressão funcional. ADI 3.077/SE. Relatora Min. Cármen Lúcia. DJE 01/08/2017)
 § 2º O cargo de delegado de polícia, privativo de bacharel em Direito, será estruturado em carreira, dependendo a primeira investidura de concurso público de provas e títulos, de cuja realização participarão representantes do Ministério Público e da Ordem dos Advogados do Brasil.
 § 3º A organização e funcionamento dos órgãos encarregados da segurança pública serão estabelecidos em lei.
 § 4º Os Órgãos incumbidos da promoção da segurança pública serão subordinados diretamente ao Governador do Estado.
 Art. 127-A. À Polícia Penal, vinculada ao órgão administrador do sistema penal, cabe a segurança dos estabelecimentos penais, além de outras atribuições compatíveis previstas em lei. (Incluído pela Emenda Constitucional nº 54, de 12/03/2021)
-Art. 128. Os Municípios com população acima de duzentos mil habitantes poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei estadual.
-Art. 128. Os Municípios com população acima de cinquenta mil habitantes poderão constituir guardas municipais destinados à proteção de seus bens, serviços e instalações, conforme dispuser a Lei Estadual. (Redação dada pela Emenda Constitucional nº 34, de 23/03/2005)
 Art. 128. Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. (Redação dada pela Emenda Constitucional nº 43, de 15/12/2011)
 Art. 129. É assegurada a preservação da intimidade, da vida privada, da honra e da imagem das pessoas envolvidas e das testemunhas, sempre que as entidades policiais divulgarem aos órgãos de comunicação social fatos pertinentes à apuração de infrações penais.
 Art. 130. Os conselhos de defesa e segurança da comunidade serão criados por lei, com o objetivo de encaminhamento e solução dos problemas atinentes à segurança pública.
@@ -1081,7 +1004,6 @@ III - poderá ser seletivo em função da essencialidade das mercadorias e dos s
 § 4º Nas operações e prestações que destinem bens e serviços a consumidor final localizado em outro Estado ou no Distrito Federal, adotar-se-á:
 a) a alíquota interestadual, quando o destinatário for contribuinte do imposto;
 b) a alíquota interna, quando o destinatário não for contribuinte dele.
-§ 5º Caberá ao Estado da localização do destinatário o imposto que resultar da diferença entre as alíquotas interna e interestadual, na hipótese da letra “a” do parágrafo anterior.
 § 5º Caberá ao Estado da localização do destinatário o imposto que resultar da diferença entre as alíquotas interna e interestadual, na hipótese da letra “a” do § 4º deste artigo. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 I - todos os equipamentos e máquinas adquiridos no exterior para integrar o ativo fixo das empresas terão alíquota zero na sua taxação. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 § 6º O imposto de que trata o inciso I, b do caput deste artigo incidirá também:
@@ -1128,7 +1050,6 @@ IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado so
 § 1º As parcelas de receita pertencentes aos Municípios, mencionadas no inciso IV, serão creditadas conforme os seguintes critérios:
 I - três quartos, no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios;
 II - até um quarto, de acordo com o que dispuser lei estadual.
-§ 2º O Tribunal de Contas efetuará mensalmente o cálculo das quotas referentes ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS para cada Município.
 § 2º A Secretaria de Estado da Fazenda efetuará mensalmente o cálculo das quotas referentes ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações – ICMS para cada Município, sem prejuízo do disposto no inciso XIII do “caput” do art. 68 desta Constituição. (Redação dada pela Emenda Constitucional nº 57, de 21/12/2022)
 Art. 144. O Estado e os Municípios divulgarão, até o último dia do mês subsequente ao da arrecadação, os montantes de cada tributo arrecadado, devendo, ainda, o Estado divulgar os recursos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.
 § 1º Os dados divulgados pelo Estado, além do total que a ele cabe, serão discriminados por Município.
@@ -1188,7 +1109,6 @@ b) com os dispositivos do texto do projeto de lei.
 § 6º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 § 7º Podem ser apresentadas, pelos Deputados Estaduais, emendas individuais de caráter impositivo ao projeto de lei do orçamento anual, a serem aprovadas no total indicado na respectiva lei de diretrizes orçamentárias, observado o seguinte: (Incluído pela Emenda Constitucional nº 48, de 26/06/2019)
 I - no mínimo o equivalente a 0,35% (zero vírgula trinta e cinco por cento) da receita corrente líquida estimada, a partir do exercício de 2020; (Incluído pela Emenda Constitucional nº 48, de 26/06/2019)
-II - no mínimo o equivalente a 1% (um por cento) da receita corrente líquida estimada, a partir do exercício de 2023. (Incluído pela Emenda Constitucional nº 48, de 26/06/2019)
 II - no mínimo o equivalente a 0,40% (zero vírgula quarenta por cento) da receita corrente líquida estimada, a partir do exercício de 2023; (Redação dada pela Emenda Constitucional nº 56)
 III - no mínimo o equivalente a 0,45% (zero vírgula quarenta e cinco por cento) da receita corrente líquida estimada, a partir do exercício de 2024; (Incluído pela Emenda Constitucional nº 56, de 14/12/2022)
 IV - no mínimo o equivalente a 0,50% (zero vírgula cinquenta por cento) da receita corrente líquida estimada, a partir do exercício de 2025. (Incluído pela Emenda Constitucional nº 56, de 14/12/2022)
@@ -1200,7 +1120,6 @@ IV - assistência social – 10% (dez por cento); (Incluído pela Emenda Constit
 V - áreas não abrangidas pelos incisos I a IV deste parágrafo – 20% (vinte por cento). (Incluído pela Emenda Constitucional nº 48, de 26/06/2019) (Revogado pela Emenda Constitucional nº 53, de 10/12/2020)
 § 8º Ressalvado impedimento de ordem técnica ou jurídica, é obrigatória a execução orçamentária e financeira dos programas de trabalho incluídos pelas emendas individuais de caráter impositivo, a que se refere o § 7º deste artigo, ao projeto de lei do orçamento anual, ou, se for o caso, a projetos de lei que modifiquem a lei do orçamento anual. (Redação dada pela Emenda Constitucional nº 53, de 10/12/2020)
 § 9º Além da obrigatoriedade de execução prevista no § 8º deste artigo, eventuais remanejamentos referentes a emendas individuais de caráter impositivo somente podem ocorrer por manifestação expressa do autor, se ainda detentor do mandato de Deputado Estadual, ou, em não sendo, por deliberação do Plenário da Assembleia Legislativa. (Incluído pela Emenda Constitucional nº 48, de 26/06/2019)
-§ 10. Do total de recursos destinados a emendas individuais de caráter impositivo, referidos no § 7º deste artigo, pelo menos 1/3 (um terço) deve ser destinado a ações e serviços públicos de saúde, e a sua execução, inclusive referente a custeio, deve ser computada para fins do cumprimento do inciso II do § 2º do art. 198 da Constituição Federal, vedada a destinação para pagamento de pessoal ou de encargos sociais. (Incluído pela Emenda Constitucional nº 53, de 10/12/2020)
 § 10. Do total de recursos destinados a emendas individuais de caráter impositivo, referidos no § 7º deste artigo, pelo menos metade deve ser destinado a ações e serviços públicos de saúde, e a sua execução, inclusive referente a custeio, deve ser computada para fins de cumprimento do inciso II do § 2º do art. 198 da Constituição Federal, vedada a destinação para pagamento de pessoal ou de encargos sociais. (Redação dada pela Emenda Constitucional nº 56, de 14/12/2022)
 § 11. Quando a transferência obrigatória do Estado para a execução orçamentária e financeira da programação prevista no § 8º deste artigo for destinada a Municípios, independe da adimplência do ente federativo destinatário e não integra a base de cálculo da sua receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o "caput" do art. 169 da Constituição Federal. (Incluído pela Emenda Constitucional nº 53, de 10/12/2020)
 § 12. A execução orçamentária e financeira obrigatória prevista no § 8º deste artigo deve ocorrer dentro do exercício financeiro da respectiva Lei Orçamentária Anual, sendo vedado, para o cumprimento da referida execução orçamentária e financeira obrigatória, o cômputo de qualquer percentual de restos a pagar das programações orçamentárias. (Incluído pela Emenda Constitucional nº 53, de 10/12/2020)
@@ -1239,9 +1158,7 @@ Parágrafo único. A concessão de qualquer vantagem ou aumento de remuneração
 I - se houver prévia dotação orçamentária suficiente para atender às projeções de despesas com pessoal e aos acréscimos dela decorrentes;
 II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista;
 III - se houver aprovação prévia do Poder Legislativo. (Revogado pela Emenda Constitucional nº 7, de 10/09/1991)
-Art. 155. O Executivo Estadual e os Executivos Municipais que tiverem órgãos da administração indireta deverão apresentar trimestralmente aos respectivos Legislativos a caracterização do estado das finanças públicas de cada um de seus órgãos, evidenciando individualmente as principais receitas e despesas.
 Art. 155. O Executivo Estadual e os Executivos Municipais que tiverem entidades da administração autárquica ou fundacional deverão apresentar trimestralmente aos respectivos Legislativos a caracterização do estado das finanças públicas de cada uma de suas entidades, evidenciando individualmente as principais receitas e despesas. (Redação dada pela Emenda Constitucional nº 7, de 10/09/1991)
-Art. 156. Deverão ser apresentados ao Legislativo os orçamentos de cada órgão da administração indireta na mesma ocasião da proposta orçamentária.
 Art. 156. Deverão ser apresentados ao Legislativo os orçamentos de cada entidade da administração autárquica ou fundacional na mesma ocasião da proposta orçamentária. (Redação dada pela Emenda Constitucional nº 7, de 10/09/1991)
 TÍTULO VI
 DA ORDEM ECONÔMICA
@@ -1553,7 +1470,7 @@ XIX - promover a conscientização pública para a preservação do meio ambient
 § 5º Fica criado um fundo de defesa do meio ambiente com recursos obtidos através de recursos do Estado, de multas administrativas e de condenações judiciais por atos lesivos ao meio ambiente.
 § 6º Os recursos do fundo de defesa do meio ambiente serão aplicados no desenvolvimento de tecnologias e na implementação de projetos de recuperação do meio ambiente, bem como no custeio de ações de responsabilidade civil por danos ao meio ambiente.
 § 7º Lei criará o Conselho Estadual do Meio Ambiente e disporá sobre sua composição, assegurando-se a participação da comunidade científica e associações civis.
-§ 8º Ficam proibidos a construção de usinas nucleares e depósito de lixo atômico no território estadual, bem como o transporte de cargas radioativas, exceto quando destinadas a fins terapêuticos, técnicos e científicos, obedecidas as especificações de segurança em vigor.. (Declarado inconstitucional pelo STF. ADI 4.973/SE. Relator Min. Celso de Mello. DJE 19/10/2020)
+§ 8º Ficam proibidos a construção de usinas nucleares e depósito de lixo atômico no território estadual, bem como o transporte de cargas radioativas, exceto quando destinadas a fins terapêuticos, técnicos e científicos, obedecidas as especificações de segurança em vigor. (Declarado inconstitucional pelo STF. ADI 4.973/SE. Relator Min. Celso de Mello. DJE 19/10/2020)
 § 9º O Estado e os Municípios sergipanos costeiros darão absoluta prioridade:
 I - ao combate à poluição das praias sergipanas e dos rios que deságuam no litoral correspondente à faixa marítima estadual;
 II - à preservação das dunas que servem de contenção ao avanço do mar por toda a orla urbana dos municípios sergipanos e seu imediato prolongamento.
@@ -1625,19 +1542,13 @@ CAPÍTULO V
 DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE E DO IDOSO
 CAPÍTULO V
 DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO JOVEM E DO IDOSO (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
-Art. 253. É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 Art. 253. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
-Art. 254. O Estado e os Municípios promoverão, conjuntamente com entidades não governamentais, programas de assistência integral à criança e ao adolescente, obedecendo aos seguintes preceitos:
 Art. 254. O Estado e os Municípios promoverão, conjuntamente com entidades não governamentais, programas de assistência integral à criança, ao adolescente e ao jovem, obedecendo aos seguintes preceitos: (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
 I - aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
-II - estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob forma de guarda, de criança ou adolescente órfão ou abandonado;
 II - estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob forma de guarda, de criança, adolescente ou jovem órfão ou abandonado; (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
-III - criação de programas de prevenção e atendimento especializado para os portadores de deficiência física, sensorial ou mental, bem como de integração social do adolescente portador de deficiência, mediante o treinamento para o trabalho e a convivência, e a facilitação do acesso aos bens e serviços coletivos, com a eliminação de preconceitos e obstáculos arquitetônicos.
 III - criação de programas de prevenção e atendimento especializado para os portadores de deficiência física, sensorial ou mental, bem como de integração social do adolescente ou do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência, e a facilitação do acesso aos bens e serviços coletivos, com a eliminação de preconceitos e obstáculos arquitetônicos. (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
 § 1º A adoção será assistida pelo Poder Público, na forma da lei, que estabelecerá casos e condições de sua efetivação por parte de estrangeiros.
-§ 2º Fica garantida à funcionária pública que fizer adoção licença sem prejuízo dos vencimentos, de sessenta dias quando a adoção se referir a criança de até dois anos de idade, e de trinta dias para a adoção de criança com sete anos incompletos.
 § 2º Fica garantido à servidora pública que adotar, ou obtiver guarda judicial para fins de adoção, de criança ou adolescente, o direito à licença, sem prejuízo do vínculo estatutário e da remuneração, observadas as disposições contidas nos artigos 29, inciso XI, e 35, inciso IV, desta Constituição. (Redação dada pela Emenda Constitucional nº 58, de 27/06/2024)
-§ 3º A coordenação e a execução dos programas de assistência social pelo Estado darão especial atenção às crianças e aos adolescentes em estado de miserabilidade, explorados sexualmente, doentes mentais, órfãos abandonados e vítimas da violência.
 § 3º A coordenação e a execução dos programas de assistência social pelo Estado darão especial atenção às crianças, aos adolescentes e aos jovens em estado de miserabilidade, explorados sexualmente, doentes mentais, órfãos abandonados e vítimas da violência. (Redação dada pela Emenda Constitucional nº 47, de 28/06/2017)
 § 4º O Estado prestará assistência especial às vítimas da violência de âmbito familiar, através de atendimento judiciário e assistência social junto à família.
 Art. 255. A lei disporá sobre normas de construção dos logradouros e dos edifícios de uso público, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
@@ -1663,13 +1574,12 @@ TÍTULO VIII
 DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
 Art. 261. É vedado ao Estado, direta ou indiretamente, assumir, em decorrência da criação de Municípios, encargos referentes a despesas com pessoal ativo ou inativo e com encargos e amortizações da dívida interna ou externa da administração pública, inclusive da indireta.
 Art. 262. A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo atualmente existentes, a fim de garantir acesso adequado às pessoas portadoras de deficiência, conforme o disposto nos arts. 254, III e 255 desta Constituição.
-Art. 263. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido em caráter permanente e por prazo não inferior a seis meses fará jus, a título de representação, a um subsídio mensal e vitalício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça.. (Declarado inconstitucional pelo STF. ADI 4.544/SE. Relator Min. Roberto Barroso. DJE 10/09/2018)
+Art. 263. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido em caráter permanente e por prazo não inferior a seis meses fará jus, a título de representação, a um subsídio mensal e vitalício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça. (Declarado inconstitucional pelo STF. ADI 4.544/SE. Relator Min. Roberto Barroso. DJE 10/09/2018)
 Art. 264. É assegurado aos ministros de confissão religiosa, devidamente identificados, o livre acesso às instituições civis e militares de internação coletiva, para prestação de assistência espiritual.
 Art. 265. É assegurado aos bacharéis em Teologia, aos bacharéis em Educação Religiosa e aos portadores do título de Licenciatura Plena em Educação Religiosa, emitido por Seminários e Faculdades, o ingresso no magistério público para a cadeira de ensino religioso, nível superior, obedecendo-se ao que preceitua o art. 25, inciso II, bem como o acesso dos que com esta titulação exercem atualmente o magistério público.
 Art. 266. As serventias do foro judicial constituem serviço público, sujeito a administração, controle e fiscalização do Poder Judiciário.
 Art. 267. O Estado poderá celebrar convênios com Municípios para fins de arrecadação de impostos de competência destes.
 Art. 268. O provimento dos cargos das unidades policiais especializadas relativas à mulher dar-se-á, preferencialmente, por servidores do sexo feminino.
-Art. 269. Será feriado estadual o dia 08 de julho e 24 de outubro, datas consagradas à Independência de Sergipe e à comemoração popular e tradicional da mesma independência.
 Art. 269. Será feriado estadual o dia 08 de julho, data consagrada à Independência de Sergipe. (Redação dada pela Emenda Constitucional nº 20, de 31/05/2000)
 Art. 270. É proibida a construção de rodovias estaduais com passagem pelos perímetros urbanos das sedes municipais.
 Parágrafo único. Nas sedes municipais onde já existem rodovias estaduais com passagem pelos perímetros urbanos, caberá ao Estado promover o seu deslocamento no prazo máximo de dez anos, dando-se prioridade aos Municípios onde haja o fluxo de cargas pesadas ou perigosas, que atentem contra a segurança da população.
@@ -1678,15 +1588,12 @@ Parágrafo único. Os que apresentarem declarações falsas ficam sujeitos às p
 Art. 272. Nos Municípios sedes de comarca, o comando de unidade ou fração da Polícia Militar será exercido, no mínimo, por oficial subalterno do seu quadro.
 Art. 273. A Assembleia Legislativa e o Tribunal de Justiça terão, em suas respectivas estruturas organizacionais, assistência militar exercida por oficial superior da Polícia Militar, por indicação de seus órgãos diretivos.
 Parágrafo único. Os ocupantes da assistência militar de que trata o “caput” deste artigo serão considerados no exercício de função de interesse militar.
-Art. 274. Após a promulgação desta Constituição, serão enquadrados no nível IV-S os professores estatutários que tenham qualquer curso de nível superior.. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
+Art. 274. Após a promulgação desta Constituição, serão enquadrados no nível IV-S os professores estatutários que tenham qualquer curso de nível superior. (Declarado inconstitucional pelo STF. ADI 336/SE. Relator Min. Eros Grau. DJE 17/09/2010)
 Art. 275. O Estado priorizará, quando da concessão de subsídios, as micros, pequenas e médias empresas.
 Art. 276. Fica proibida qualquer vinculação à remuneração do Deputado Estadual, extintas as existentes.
 Art. 277. Esta Constituição será interpretada de modo que os seus dispositivos tenham, só por si, a maior eficácia possível.
-Art. 278. É assegurada a liberação, com ônus para o órgão ou entidade de origem, de servidores membros da diretoria de sindicato de sua categoria, garantidos os direitos e vantagens pessoais.
-Art. 278. É assegurada a liberação, com ônus para o órgão ou entidade de origem, de servidores públicos membros titulares da Diretoria Executiva de Sindicatos representativos das categorias de servidores públicos, até o limite de 03 (três), garantidos os direitos e vantagens pessoais. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 Art. 278. É assegurada a liberação, com ônus para o órgão ou entidade de origem, de servidores públicos membros titulares da Diretoria de Sindicatos representativos das categorias de servidores públicos, até o limite de 03 (três), em tempo integral, ou 06 (seis) em termos de 50% (cinquenta por cento) da jornada de trabalho, garantidos os direitos e vantagens pessoais. (Redação dada pela Emenda Constitucional nº 22, de 13/06/2000)
 Art. 279. Para efeito de aposentadoria, é assegurada a contagem recíproca do tempo de contribuição na administração pública e na atividade privada, rural e urbana, hipótese em que os diversos sistemas de previdência social se compensarão financeiramente, segundo critérios estabelecidos em lei.
-Art. 280. É vedada na administração pública direta indireta do Estado a contratação de serviços de terceiros e de empresas prestadoras de serviço para execução de atividades permanentes que possam ser exercidas por servidores ou funcionários públicos, desde que exista no quadro de pessoal do órgão ou entidade o cargo objeto da contratação.
 Art. 280. Na Administração Pública Direta e Indireta do Estado, somente será permitida a contratação de serviços de terceiros ou de empresas prestadoras de serviço, para execução de atividades permanentes que possam ser exercidas por servidores públicos, se não existir no órgão ou entidade o cargo cujas atribuições forem o objeto da contratação, ou se, existindo esse cargo, a quantidade de seus ocupantes, expressamente justificado, não seja suficiente para executar as atividades necessárias. (Redação dada pela Emenda Constitucional nº 3, de 24/05/1990)
 Art. 281. Fica proibida a realização de concursos públicos e vestibulares aos sábados. (Incluído pela Emenda Constitucional nº 21, de 13/06/2000)
 Aracaju, 05/10/1989. Guido Azevedo Presidente Reinaldo Moura Ferreira Vice-Presidente Carlos Alberto de Oliveira 1º Secretário Antônio Arimatéa Rosa 2º Secretário Dilson Cavalcante Batista 3º Secretário Aroaldo Alves de Santana 4º Secretário Nicodemos Correia Falcão Relator Laonte Gama da Silva Sub-Relator Abel Jacó dos Santos Djalma Teixeira Lôbo Djenal Tavares Queiroz Eliziário Silveira Sobral Francisco Modesto dos Passos Francisco Teles de Mendonça Hildebrando Dias Costa Jerônimo de Oliveira Reis Joaldo Vieira Barbosa José Carlos Machado Luciano Andrade Prado Luiz Antônio Mitidieri Marcelo da Silva Ribeiro Marcelo Déda Chagas Nivaldo Silva Carvalho Rosendo Ribeiro Filho PARTICIPANTE: Nelson Araújo

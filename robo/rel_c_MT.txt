@@ -1,12 +1,9 @@
-MT: join(L);pg.close()
-                                 ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 37, in linhas
-    P=Z.paginas(g,u);return f'{st} pdf {len(P)} páginas',[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')]
-      ^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/sumulas.py", line 65, in paginas
-    baixa(g,u);import pypdf
-    ^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/sumulas.py", line 19, in baixa
-    if b[:4]!=b'%PDF':raise RuntimeError(f'não é PDF: {er} {b[:60]!r}')
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MT:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 RuntimeError: não é PDF: ['ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host=\'storage.al.mt.gov.br\', p', "TimeoutError('APIRequestContext.get: Timeout 90000ms exceeded.\\nCall log:\\n  - →"] b''
+
+3406 linhas
+  ~128: TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS 339 a 357 / TÍTULO X - ato DAS DISPOSIÇÕES CONSTITUCIONAIS transitórias 1° a 63 / TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta 
+  ~3174: § 2º A concessão do benefício far-se-á nos termos de lei a ser proposta pelo Poder Executi / TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação.
+  ~3232: votados dentro de, no máximo, trinta dias. / Art. 13. A revisão desta Constituição será realizada imediatamente após concluída a revisã / Constituição Federal / Art. 14. A Assembléia Legislativa, através de comissão, com auxílio do Tribunal de Contas 
+  ~130: TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / Federal , nos limites de sua autonomia e no território sob sua jurisdição. (Redação do art / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta
+  ~3175: TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação. / Art. 2º As Câmaras Municipais votarão sua Lei Orgânica respectiva até seis meses após a pr

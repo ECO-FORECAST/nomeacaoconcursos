@@ -1,9 +1,10 @@
-AP: re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
-                                                         ^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 397, in f
-    aplica(P,EMD.get(uf,[]),f);return corta(P,fim,f=f)
-                                      ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 206, in corta
-    a=next(i for i,l in enumerate(P) if s(l) and l.strip(' .').upper()==ini);b=next(i for i,l in enumerate(P) if i>a and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
+AP:  and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 StopIteration
+
+3406 linhas
+  ~128: TÍTULO IX - DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS 339 a 357 / TÍTULO X - ato DAS DISPOSIÇÕES CONSTITUCIONAIS transitórias 1° a 63 / TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta 
+  ~3174: § 2º A concessão do benefício far-se-á nos termos de lei a ser proposta pelo Poder Executi / TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação.
+  ~3232: votados dentro de, no máximo, trinta dias. / Art. 13. A revisão desta Constituição será realizada imediatamente após concluída a revisã / Constituição Federal / Art. 14. A Assembléia Legislativa, através de comissão, com auxílio do Tribunal de Contas 
+  ~130: TÍTULO I - DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / Federal , nos limites de sua autonomia e no território sob sua jurisdição. (Redação do art / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta
+  ~3175: TÍTULO X - ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS / Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e os Deputad / Constituição, no ato e na data de sua promulgação. / Art. 2º As Câmaras Municipais votarão sua Lei Orgânica respectiva até seis meses após a pr

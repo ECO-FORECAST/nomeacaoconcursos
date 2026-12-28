@@ -1,9 +1,13 @@
-RO: re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
-                                                         ^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 397, in f
-    aplica(P,EMD.get(uf,[]),f);return corta(P,fim,f=f)
-                                      ^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 206, in corta
-    a=next(i for i,l in enumerate(P) if s(l) and l.strip(' .').upper()==ini);b=next(i for i,l in enumerate(P) if i>a and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
+RO:  and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 StopIteration
+
+5119 linhas
+  ~4436: DAS DISPOSIÇÕES CONSTITUCIONAIS / TRANSITÓRIAS / Art. 1° O Governador do Estado, o Presidente do Tribunal de Justiça e os membros da Assemb / prestarão compromissos de manter, defender e cumprir esta Constituição, no ato e na data d
+  ~4446: Constituição, vedada a remuneração de qualquer espécie em caráter retroativo. / Art. 4º No encaminhamento da reforma administrativa de que trata o art. 40 destas Disposiç / estabelecerá a política salarial, assegurando a reposição das perdas salariais dos servido / Disposições Constitucionais Transitórias da Constituição Federal. (Adin 97-7. - Inconstitu
+  ~4448: estabelecerá a política salarial, assegurando a reposição das perdas salariais dos servido / Disposições Constitucionais Transitórias da Constituição Federal. (Adin 97-7. - Inconstitu / Art. 5° No prazo de doze meses, a contar da data de promulgação da Constituição, a Assembl / promoverá, através de uma comissão constituída por três Deputados e três Auditores do Trib
+  ~5099: IV - o art. 268; e / V - o art. 11 das Disposições Constitucionais Transitórias. / @@83 / Art. 12. Ficam integralmente referendadas, nos termos do inciso II do art. 36 da Emenda à 
+  ~18: @@2 / PREÂMBULO / Os Deputados Constituintes do Estado de Rondônia, afirmando o propósito de / assegurar os princípios de liberdade e justiça, de favorecer o progresso socioeconômico e
+  ~31: DISPOSIÇÕES PRELIMINARES / Art. 1° O Estado de Rondônia, parte integrante e autônoma da República Federativa do Brasi / Constituição e pelas leis que adotar, observados os princípios estabelecidos pela Constitu / Parágrafo único. Todo o poder emana do povo, que o exerce diretamente ou por meio de repre
+  ~4437: TRANSITÓRIAS / Art. 1° O Governador do Estado, o Presidente do Tribunal de Justiça e os membros da Assemb / prestarão compromissos de manter, defender e cumprir esta Constituição, no ato e na data d / Art. 2° A revisão constitucional será realizada pelo voto da maioria absoluta dos membros 
+  ~4860: 38 da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional: / Art. 1º O inciso VI do art. 80, a alínea “e” do inciso I do art. 105-A e o art. 250, todos / Rondônia, passam a vigorar com as seguintes alterações: / “Art. 80. ................................................................................

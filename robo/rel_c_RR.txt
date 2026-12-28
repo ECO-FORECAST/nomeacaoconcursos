@@ -1,26 +1,20 @@
 emendas citadas: [100, 101, 102, 103, 104, 105, 106, 107]
-=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184933 -> 186156; repetidos 0
+=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184932 -> 186155; repetidos 0
   notas 452; exemplos: I - da dignidade da pessoa humana; (Redação dada pela Emenda Constitucional nº 26) ## antagens, obrigações, tempo de serviço e requisitos de inatividade dos militares estaduais de Roraima. (Redação dada pela Emenda Constitucional nº 93)
   FORMA 1x (Redeção dada pela Emenda Constitucional nº 16, de 2005)
   FORMA 1x (Restabelecido pela Emenda Constitucional 66, de 2019)
   FORMA 1x (Restabelecida pela Emenda Constitucional 66, de 2019)
-=== REPROVADA ADCT de Roraima: 21 partes, até 20, faltam [], ['artigo dentro do art. 10-B: Art. 10. C. Os celetistas efetivos da Companhia En'] ['10-B §2']; letras 13284 -> 13236; repetidos 8
-  REP 10: Art. 10. C. Os celetistas efetivos da Companhia Energética de Roraima – CERR – por ocasião de sua ex ... ão dada pela Emenda Constitucional nº 57) (Vide ADI nº 7832) || Art. 10. D. Lei posterior disporá sobre instituição de Agência Reguladora de Produção e Distribuição ...  de Roraima. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10: Art. 10. D. Lei posterior disporá sobre instituição de Agência Reguladora de Produção e Distribuição ...  de Roraima. (Redação dada pela Emenda Constitucional nº 57) || Art. 10. E. Em caso de extinção da Companhia Energética de Roraima – CERR, ficam anistiadas as dívid ... ano de 2016. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10: Art. 10. E. Em caso de extinção da Companhia Energética de Roraima – CERR, ficam anistiadas as dívid ... ano de 2016. (Redação dada pela Emenda Constitucional nº 57) || Art. 10. F. A operadora que passará a operar o sistema pagará aluguel pela utilização das redes elét ... ede própria. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10: Art. 10. F. A operadora que passará a operar o sistema pagará aluguel pela utilização das redes elét ... ede própria. (Redação dada pela Emenda Constitucional nº 57) || Art. 10. G. Constitui bens estaduais às redes de transmissão de energia elétrica intermunicipais, co ...  empréstimo. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10.§u: Parágrafo único. O Poder Executivo deverá instituir a Agência Reguladora de Produção e Distribuição, ... tenta) dias. (Redação dada pela Emenda Constitucional nº 57) || Parágrafo único. São consideradas bens municipais as redes de distribuição de energia elétrica const ... rlamentares. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10: Art. 10. G. Constitui bens estaduais às redes de transmissão de energia elétrica intermunicipais, co ...  empréstimo. (Redação dada pela Emenda Constitucional nº 57) || Art. 10. H. Os municípios, mediante lei, instituirão, onde não houver, tarifa de iluminação pública  ... cessionária. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10.§u: Parágrafo único. São consideradas bens municipais as redes de distribuição de energia elétrica const ... rlamentares. (Redação dada pela Emenda Constitucional nº 57) || Parágrafo único. A concessionária, após arrecadação mensal, poderá efetuar o encontro de contas com  ... se positivo. (Redação dada pela Emenda Constitucional nº 57)
-  REP 10: Art. 10. H. Os municípios, mediante lei, instituirão, onde não houver, tarifa de iluminação pública  ... cessionária. (Redação dada pela Emenda Constitucional nº 57) || Art. 10. I. O patrimônio remanescente quando da extinção ou federalização das empresas cujo capital  ...  servidores. (Redação dada pela Emenda Constitucional nº 57)
-  notas 33; exemplos:  integral, mantendo-se as gratificações percebidas no mês anterior à licença, nas seguintes condições: (Redação dada pela Emenda Constitucional nº 89) ## os ocupantes das terras existentes em seu território, quando não tituladas, após a devida arrecadação. (Redação dada pela Emenda Constitucional nº 16)
-  REDACAO ANTIGA SAIU ('t10', None, None, None, None) EC 5 < 57: Art. 10. Fica o Poder executivo autorizado a transformar o B / ('obs', '(Redação dada pela Emenda Constitucional nº 5, de 1
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
-  DUAS REDACOES ('t10', '§u', None, None, None) EC 57 57
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
-  DUAS REDACOES ('t10', '§u', None, None, None) EC 57 57
-  DUAS REDACOES ('t10', None, None, None, None) EC 57 57
+=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13472 -> 13424; repetidos 0
+  notas 34; exemplos:  integral, mantendo-se as gratificações percebidas no mês anterior à licença, nas seguintes condições: (Redação dada pela Emenda Constitucional nº 89) ## as necessárias à incorporação dos bens do Estado constantes do art. 12 ao Patrimônio Público Estadual. (Redação dada pela Emenda Constitucional nº 16)
+  RR10 'Art. 10. O Estado adotará como símbolos o hino, a bandeira, '
+  RR10 'Art. 10. Fica o Poder executivo autorizado a transformar o B'
+  RR10 'Art. 10-A. O Poder Executivo tomará as providencias legais e'
+  RR10 'Art. 10-B. O Poder Executivo, através do órgão competente, t'
+  RR10 'Art. 10 - C. Os celetistas efetivos da Companhia Energética '
+  RR10 'Art. 10 - D. Lei posterior disporá sobre instituição de Agên'
+  RR10 'Art. 10 - E. Em caso de extinção da Companhia Energética de '
+  RR10 'Art. 10 - F. A operadora que passará a operar o sistema paga'
+  RR10 'Art. 10 - G. Constitui bens estaduais às redes de transmissã'
+  RR10 'Art. 10 - H. Os municípios, mediante lei, instituirão, onde '
+  RR10 'Art. 10 - I. O patrimônio remanescente quando da extinção ou'
   fim: ('obs', '(Redação dada pela Emenda Constitucional nº 81, de 2022)') / Parágrafo único. A lei de iniciativa privativa de cada poder determinará as condições, os benefícios, o período de contagem em dobro e as ca / ('obs', '(Redação dada pela Emenda Constitucional nº 81, de 2022)') / Palácio Antônio Martins, em 31/12/1991. / Deputado Flávio dos Santos Chaves / Presidente / Deputado Francisco de Sales Guerra Neto
