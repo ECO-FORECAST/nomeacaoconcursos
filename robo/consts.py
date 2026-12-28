@@ -963,7 +963,9 @@ def RS(L):
         l=re.sub(r'⟧(\s*)⟦',r'\1',l);m=re.match(r'^((?:Art\. ?\d+[.º]*(?:-[A-Z])?\.?|§ ?\d+[.º]*|Parágrafo único\.?|[IVXLC]+ ?-|[a-z]\))\s*)⟦([^⟧]*)⟧(\W*)$',l)
         if m:f.log.append('RISCADO INTEIRO '+l[:80]);l='⟦'+m[1]+m[2]+'⟧'
         if l:O.append(l)
-    O[0]='PREÂMBULO'
+    O[0]='PREÂMBULO';j=next((i for i,l in enumerate(O) if l.startswith('para o Desenvolvimento Econômico e Social') and O[i-1].endswith('Fiscal Setorial')),None)
+    if j:O[j-1:j+1]=[O[j-1]+' '+O[j]]
+    O=[l.replace('atribuições .a elab','atribuições a elab') for l in O];f.log.append(f'TITULO JUNTO {bool(j)}')
     return corta(limpa(O,f,JUIZG),r'(?i)^Porto Alegre, ',f=f)
 NCE=r'\((?:Reda|Inser|Inclu|Acres|Revog|Supr|Renum|Alter|Decl|Parágrafo|Decis)'
 def preCE(L,f):
@@ -973,12 +975,14 @@ def preCE(L,f):
         l=L[i].rstrip()
         if i>700 and re.match(rf'^{n}\s+(?=[A-Z(])',l):
             x=[l];i+=1
-            while i<len(L) and len(x)<7 and (not fim(x[-1]) or re.match(r'^\s*(?:V ?er |Posteriormente)',L[i])):x.append(L[i].rstrip());i+=1
+            while i<len(L) and len(x)<7 and (not fim(x[-1]) or re.match(r'^\s*(?:V ?er |Posteriormente|Contudo|No entanto|Al ?ém d)',L[i])):x.append(L[i].rstrip());i+=1
             f.notas.append(f'{n}: '+' '.join(x)[-150:]) if len(x)>2 or not re.search('[Aa]nexo I|Belt',x[-1]) else None
             n+=1;continue
+        if O and re.search(r'\b(?:arts?|[Ll]ei|nº)\.?$',O[-1]) and re.match(r'^\d',l):O[-1]+=' '+l;i+=1;continue
         O.append(l);i+=1
     def ch(l):
         def g(m):f.ch.append(m[0]);return ''
+        l=re.sub(r'(?<=[;:.)”])(?<!art\.)(?<!rts\.)\s+(?:[4-9]|\d\d|1[0-7]\d)$',g,l);l=re.sub(r'(?<=[a-zà-ú]{5})\d{1,3}(?=[.,;:])',g,l)
         return re.sub(r'(?:(?<=[A-Za-zà-ú)”"][.;,:])|(?<=[a-zà-ú)”"]))(?<!art\.)(?<!arts\.)(?<!nº\.)\d{1,3}(?=\s*$|\s+[A-ZÀ-Ú(–])',g,l)
     O=[ch(l) if not l.startswith('@@') and not re.match(r'^\d+\s+\|',l) else l for l in O];f.nn=n-1;return O
 def CE(L):
@@ -1001,7 +1005,7 @@ def CE(L):
         if not k or CB.match(l):P.append([None,l]);continue
         esc[k[0]]=k[1] if k[0] else sc+k[1];esc[k[0]+1:]=[None]*(4-k[0]);c=tuple(esc);r=k[3].strip(' .–-')
         m=re.match(r'(?i)^\(\s*(?:revogad|suprimid)[oa]s?\s*\)[\s.]*(\(.*\))?',r)
-        if m:l=k[2].strip()+' '+(m[1] or '(Revogado)')
+        if m:l=k[2].strip()+' '+re.sub('Redação dada','Suprimido' if 'uprim' in r[:12] else 'Revogado',m[1] or '(Revogado)')
         m=re.match(r'(?i)^\(\s*declarad[oa] inconstitucional.*?\)[\s.]*\(Decisão[^()]*?ADI (nº [\d.,/-]+?),? (?:no|na|em|do) .*?(?:dia )?(\d.*? de \d{4})',r)
         if m:l=k[2].strip()+f' (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI {m[1].strip(",")}, decisão de {dt(m[2])})'
         elif re.match(r'(?i)^\(\s*declarad',r):f.log.append('DECLARADO SEM DECISÃO '+l[:160])
@@ -1021,7 +1025,10 @@ def CE(L):
             if c[1]=='§1' and not any(c[2:]):
                 v=[j for j in range(A,len(P)) if P[j][0] and P[j][0][0]==c[0] and P[j][0][1]=='§u']
                 if v:f.log.append(f'PARÁGRAFO ÚNICO SAIU {c[0]}: '+P[v[0]][1][:60]);P=[p for j,p in enumerate(P) if j not in v]
-            if c[1]=='§u' and not any(c[2:]) and any(P[j][0] and P[j][0][0]==c[0] and P[j][0][1]=='§1' for j in range(A,len(P))):f.log.append(f'§ 1º E PARÁGRAFO ÚNICO {c[0]}')
+            if c[1]=='§u' and not any(c[2:]) and any(P[j][0] and P[j][0][0]==c[0] and P[j][0][1]=='§1' for j in range(A,len(P))):
+                v=[j for j in range(A,len(P)) if dentro(P[j][0],(c[0],'§1',None,None,None))];igual=lambda x:rot(x)[3].strip()[:40]
+                if igual(P[v[0]][1])==igual(l):f.log.append(f'§ 1º VIROU PARÁGRAFO ÚNICO {c[0]}');P=[p for j,p in enumerate(P) if j not in v]
+                else:f.log.append(f'§ 1º E PARÁGRAFO ÚNICO {c[0]}')
         else:f.log.append('SEM ARTIGO '+l[:60])
         P.append([c,l])
     R=[];mor=None
@@ -1032,7 +1039,15 @@ def CE(L):
         mor=c if c and re.match(r'(?i)^\W*\((?:revogad|suprimid|declarado incons)',rot(l)[3]) else None if c else mor
         R.append(l)
     f.longos=[l[:70] for l in R if len(l)>1700][:12]
-    P=limpa(R,f,JUIZG);aplica(P,EMD['CE'],f)
+    R=[re.sub(r'\bde(?=\d\d de )','de ',l.replace('dezembrlo','dezembro').replace('Procurador--Geral','Procurador-Geral').replace('órgãos, do, do ','órgãos, do ').replace('nº do processo (0622098-92.2017.8.06.0000).','nº do processo 0622098-92.2017.8.06.0000)')) for l in R]
+    P=limpa(R,f,JUIZG);n=0
+    for i,x in enumerate(P):
+        if isinstance(x,tuple):
+            t=re.sub(r'(?i)emenda constitucional n[º°]? ?(?=\d)','Emenda Constitucional nº ',x[1])
+            if re.search(r'(?i)suprimida a express|suprimida a palavra',t):t='inconstitu@ '+dt(t).strip('() .');n+=1
+            P[i]=(x[0],t)
+        else:P[i]=re.sub(r'^§ (\d+)º ?([A-H])\.',r'§ \1º-\2.',x)
+    f.log.append(f'EXPRESSÕES SUPRIMIDAS {n}');aplica(P,EMD['CE'],f)
     return corta(P,r'(?i)^Fortaleza, ',f=f)
 _7,_8='15/12/2026',137
 EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Previdência Social os titulares de mandato eletivo estadual ou municipal, salvo se vinculados a regime próprio de previdência social, na forma da legislação específica.',127,'07/05/2025'),
@@ -1081,7 +1096,7 @@ EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Pr
 PRONTOS['RS']=RS;PRONTOS['CE']=CE
 ARQ['RS']='https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359';UF['RS']=[ARQ['RS']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
+CONF={'RS','AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
