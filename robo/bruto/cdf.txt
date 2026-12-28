@@ -135,7 +135,7 @@ I - os cargos, os empregos e as funções públicas são acessíveis aos brasile
 II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado, em lei, de livre nomeação e exoneração; (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 III - o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período;
 IV - durante o prazo improrrogável previsto no edital de convocação, o aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados, para assumir cargo ou emprego na carreira;
-V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e [pelo menos cinqüenta por cento dos cargos em comissão], a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado inconstitucional pela ADI 6585 de 17/05/2021)
+V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e [pelo menos cinqüenta por cento dos cargos em comissão], a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; (Redação dada pela Emenda à Lei Orgânica nº 50/2007) (Trecho entre colchetes: Expressão "pelo menos cinqüenta por cento dos cargos em comissão" Declarado inconstitucional pela ADI 6585 de 17/05/2021)
 VI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 VII - a lei reservará percentual de cargos e empregos públicos para portadores de deficiência, garantindo as adaptações necessárias a sua participação em concursos públicos, bem como definirá critérios de sua admissão;
 VIII - a lei estabelecerá os casos de contratação de pessoal por tempo determinado para atender a necessidade temporária de excepcional interesse público;
@@ -205,8 +205,8 @@ III - é garantida a gratuidade da expedição da primeira via da cédula de ide
 IV - (Revogado ou sem efeito, conforme a publicação oficial)
 VI - a todos são assegurados a razoável duração do processo administrativo e os meios que garantam a celeridade de sua tramitação. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 V - a publicidade dos atos, programas, obras, serviços e as campanhas dos órgãos e entidades da administração pública, ainda que não custeada diretamente pelo erário, obedecerá ao seguinte:
-ter caráter educativo, informativo ou de orientação social, dela não podendo constar símbolos, expressões, nomes ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
-ser suspensa noventa dias antes das eleições, ressalvadas aquelas essenciais ao interesse público.
+a) ter caráter educativo, informativo ou de orientação social, dela não podendo constar símbolos, expressões, nomes ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
+b) ser suspensa noventa dias antes das eleições, ressalvadas aquelas essenciais ao interesse público.
 § 1º Os Poderes do Distrito Federal, com base no plano anual de publicidade, ficam obrigados a publicar, nos seus órgãos oficiais, quadros demonstrativos de despesas realizadas com publicidade e propaganda, conforme dispuser a lei.
 § 2º Os Poderes do Distrito Federal mandarão publicar, trimestralmente, no Diário Oficial demonstrativo das despesas realizadas com propaganda e publicidade de todos os seus órgãos, inclusive os da administração indireta, empresas públicas, sociedades de economia mista e fundações mantidas pelo Poder Público, com a discriminação de beneficiário, valor e finalidade, conforme dispuser a lei.
 § 3º Os Poderes do Distrito Federal mandarão publicar, mensalmente, nos respectivos sítios oficiais na internet, demonstrativo de todas as despesas realizadas por todos os seus órgãos, de forma clara e compreensível ao cidadão, inclusive os da administração indireta, empresas públicas, sociedades de economia mista e fundações mantidas pelo Poder Público, com a discriminação do beneficiário, do valor e da finalidade, conforme dispuser a lei. (Incluído pela Emenda à Lei Orgânica nº 68/2013)
@@ -227,6 +227,7 @@ Art. 25. Os serviços públicos constituem dever do Distrito Federal e serão pr
 Art. 26. Observada a legislação federal, as obras, compras, alienações e serviços da administração serão contratados mediante processo de licitação pública, nos termos da lei.
 Art. 27. Os atos de improbidade administrativa importarão suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
 Art. 28. É vedada a contratação de obras e serviços públicos sem prévia aprovação do respectivo projeto, sob pena de nulidade do ato de contratação.
+Art. 29. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 Art. 30. Lei disporá sobre participação popular na fiscalização da prestação dos serviços públicos do Distrito Federal.
 Seção III
 Da Administração Tributária
@@ -258,8 +259,8 @@ II - duração do trabalho normal não superior a oito horas diárias e quarenta
 III - proteção especial à servidora gestante ou lactante, inclusive mediante a adequação ou mudança temporária de suas funções, quando for recomendável a sua saúde ou á do nascituro, sem prejuízo de seus vencimentos e demais vantagens;
 IV - atendimento em creche e pré-escola a seus dependentes, nos termos da lei, bem como amamentação durante o horário do expediente, nos 12 primeiros meses de vida da criança; (Redação dada pela Emenda à Lei Orgânica nº 108/2018)
 V - vedação do desvio de função, ressalvada, sem prejuízo de seus vencimentos, salários e demais vantagens do cargo, emprego ou função:
-a mudança de função concedida a servidora gestante, sob recomendação medica;
-a transferência concedida a servidor que tiver sua capacidade de trabalho reduzida em decorrência de acidente ou doença de trabalho, para locais ou atividades compatíveis com sua situação.
+a) a mudança de função concedida a servidora gestante, sob recomendação medica;
+b) a transferência concedida a servidor que tiver sua capacidade de trabalho reduzida em decorrência de acidente ou doença de trabalho, para locais ou atividades compatíveis com sua situação.
 VI - recebimento de vale-transporte, nos casos previstos em lei;
 VII - participação na elaboração e alteração dos planos de carreira;
 VIII - promoções por merecimento ou antiguidade, no serviço público, nos termos da lei;
@@ -306,7 +307,8 @@ II - contagem, para todos os efeitos legais, do período em que o servidor estiv
 III - contagem recíproca, para efeito de aposentadoria, do tempo de contribuição na administração pública e na atividade privada, rural e urbana, na forma prevista no art. 201, § 9º, da Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
 Parágrafo único. Ficam assegurados os benefícios constantes do art. 35, III, IV e V, e do art. 43 desta Lei Orgânica aos servidores das empresas públicas e das sociedades de economia mista do Distrito Federal. (Redação dada pela Emenda à Lei Orgânica nº 96/2016)
 CAPÍTULO VII
-DOS SERVIDORES PÚBLICOS MILITARES (Revogado pela Emenda à Lei Orgânica nº 80/2014)
+DOS SERVIDORES PÚBLICOS MILITARES
+Art. 45. (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 CAPÍTULO VIII
 DOS BENS DO DISTRITO FEDERAL
 Art. 46. São bens do Distrito Federal:
@@ -400,7 +402,7 @@ XX - aprovar previamente a indicação ou destituição do Procurador-Geral do D
 XXI - convocar o Procurador-Geral do Distrito Federal e o Defensor Público-Geral do Distrito Federal a prestar informações sobre assuntos previamente determinados, no prazo de trinta dias, sujeitando-se estes às penas da lei por ausência injustificada; (Redação dada pela Emenda à Lei Orgânica nº 61/2012)
 XXII - declarar a perda do mandato do Governador e do Vice-Governador;
 XXIII - autorizar, por dois terços dos seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretário de Estado do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
-XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e [Secretários de Governo] Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
+XXIV - processar [e julgar] o Governador nos crimes de responsabilidade, bem como adotar as providências pertinentes, nos termos da legislação federal, quanto ao Vice-Governador e Secretário de Estado do Distrito Federal, nos crimes da mesma natureza ou conexos com aqueles; (Trecho entre colchetes: Expressão Declarado inconstitucional pela ADI 3466 de 12/04/2005) (Redação dada pela Emenda à Lei Orgânica nº 44/2005)
 XXV - processar e julgar o Procurador-Geral nos crimes de responsabilidade;
 XXVI - (Revogado pela Emenda à Lei Orgânica nº 80/2014)
 XXVII - aprovar previamente, em votação ostensiva, após argüição pública, a escolha dos membros do conselho de Governo indicados pelo Governador; (Redação dada pela Emenda à Lei Orgânica nº 47/2006)
@@ -798,8 +800,6 @@ Seção I
 Da Procuradoria-Geral do Distrito Federal
 Art. 110. A Procuradoria Geral é o órgão central do sistema jurídico do Poder Executivo, de natureza permanente, na forma do art. 132 da Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 9/1996)
 Art. 111. São funções institucionais da Procuradoria-Geral do Distrito Federal: (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
-Nota
-http://portal.stf.jus.br/processos/detalhe.asp?incidente=1658190 (Expressão " no âmbito de Poder Executivo" Declarado inconstitucional pela ADI 1557 de 21/01/1997)
 I - representar o Distrito Federal judicial e extra-judicialmente;
 II - representar a Fazenda Pública perante os Tribunais de Contas da União, do Distrito Federal e Juntas de Recursos Fiscais;
 III - promover a defesa da Administração Pública, requerendo a qualquer órgão, entidade ou tribunal as medidas de interesse da Justiça, da Administração e do Erário;

@@ -1,41 +1,13 @@
 emendas citadas: [55, 56, 57, 58, 59, 61, 62, 63]
-=== REPROVADA Constituição do Paraná: 272 partes, até 259, faltam [39, 44], ['faltam artigos [39, 44]'] ['13 XVII', '46 IV', '60 III']; letras 245810 -> 246794; repetidos 0
-  notas 495; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## XI e XV do art. 27 e dos §§ 4º, 5º e 6º do art. 33 da Constituição do Estado do Paraná. (Redação dada pela Emenda Constitucional nº 30, de 22/05/2012) ## no Tribunal de Contas no prazo máximo de 30 (trinta) dias, a contar da data de sua escolha. (Incluído pela Emenda Constitucional nº 23, de 17/12/2007) ## tes da Federação e seus respectivos Conselhos ou Fundo Nacionais com destinação específica; (Incluído pela Emenda Constitucional nº 58, de 10/12/2025)
-  FORMA 226x (Redação dada pela Emenda Constitucional nº 7, de 24/04/2000)
-  FORMA 204x (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
-  FORMA 44x (Renumerado pela Emenda Constitucional nº 7, de 24/04/2000)
-  FORMA 19x (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
+=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245820 -> 246804; repetidos 0
+  notas 496; exemplos: óveis do Estado não podem ser objeto de doação ou de uso gratuito, exceto nos casos de: (Redação dada pela Emenda Constitucional nº 53, de 14/12/2022) ## o será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração; (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
   FORMA 1x (Outro art. 40, da Emenda Constitucional nº 14/2001, sobre indenização por ato de exceção, foi declarado inconstitucional pelo Supremo Tribunal Federal em 08/02/2006)
-  FORMA 1x (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616. (Incl
-  FORMA 1x (Revogado pela Emenda Constitucional 43 de 29/05/2019)
+  FORMA 1x (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616)
   FORMA 1x (Decisão judicial do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucion
   JUIZ ervidores públicos no produto da arrecadação de tributos e multas, inclusive da dívida ativa. (Outro art. 40, da Emenda Constitucional nº 14/2001, sobre indenização por ato de exceção, foi declarado inconstitucional pelo Supremo Tribunal Federal em 08/02/2006)
-  JUIZ ndamenta-se na hierarquia e disciplina. (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616. (Incluído pela Emenda Constitucional 10 de 16/10/2001))
-  JUIZ  § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº 16.656/2010 e do art. 1º da Lei nº 13.246/2002, ADI 4545 STF. (Revogado pela Emenda Constitucional 43 de 29/05/2019) (vide ADI - 4545) (vide ADI / 4545))
-  JUIZ ogia nuclear em quaisquer de suas formas, controlando o uso, armazenagem, transporte e destinação de resíduos, garantindo medidas de proteção às populações envolvidas; (O inc. XVI do Art. 207 foi declarada inconstitucional pela ADI 6898/ STF (vide ADI / 6898))
-  JUIZ Art. 209. (Declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.076, em 24/06/2022)
-  JUIZ l do Supremo Tribunal Federal que julgou procedente a Ação Direta de Inconstitucionalidade – ADI nº 4454/PR e declarou, por consequência, a inconstitucionalidade do §3º do artigo 210-A da Constitucional Estadual, incluído pela Emenda Constitucional nº 24/2008)
-  títulos: TÍTULO I – DA ORGANIZAÇÃO DO ESTADO E DOS MUNICÍPIOS / CAPÍTULO I – DA ORGANIZAÇÃO DO ESTADO / SEÇÃO I – DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA COMPETÊNCIA DO ESTADO / CAPÍTULO II – DA ORGANIZAÇÃO MUNICIPAL / SEÇÃO I – DAS DISPOSIÇÕES PRELIMINARES / SEÇÃO II – DA CRIAÇÃO, INCORPORAÇÃO, FUSÃO E DESMEMBRAMENTO  / SEÇÃO III – DA INTERVENÇÃO DO ESTADO NOS MUNICÍPIOS / CAPÍTULO III – DAS REGIÕES METROPOLITANAS, AGLOMERAÇÕES URBA / TÍTULO II – DA ADMINISTRAÇÃO PÚBLICA / CAPÍTULO I – DISPOSIÇÕES GERAIS / CAPÍTULO II – DOS SERVIDORES PÚBLICOS CIVIS / CAPÍTULO III – Dos Militares Estaduais / CAPÍTULO IV – DA SEGURANÇA PÚBLICA / TÍTULO III – DA ORGANIZAÇÃO DOS PODERES / CAPÍTULO I – DO PODER LEGISLATIVO / SEÇÃO I – DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO II – DAS ATRIBUIÇÕES DA ASSEMBLÉIA LEGISLATIVA / SEÇÃO III – DOS DEPUTADOS / SEÇÃO IV – DAS REUNIÕES / SEÇÃO V – DAS COMISSÕES / SEÇÃO VI – DO PROCES
-=== REPROVADA ADCT do Paraná: 61 partes, até 60, faltam [29], ['faltam artigos [29]'] []; letras 25491 -> 25443; repetidos 0
-  notas 21; exemplos: ado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## scalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## Parágrafo único. ... (Redação dada pela Emenda Constitucional nº 47, de 15/12/2020) ##  de proventos e pensões na mesma proporção e na mesma data em que se modificar o parâmetro. (Incluído pela Emenda Constitucional nº 59, de 24/03/2026)
-  FORMA 10x (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
-  FORMA 8x (Redação dada pela Emenda Constitucional nº 19, de 25/01/2007)
-  FORMA 2x (Revogado pela Emenda Constitucional nº 16, de 26/10/2005)
-  FORMA 1x (Renumerado pela Emenda Constitucional nº 7, de 24/04/2000)
-  títulos: 
-  SEM ROTULO SEÇÃO III
-  SEM ROTULO DO TRIBUNAL DE ALÇADA (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
-  VIVA VENCE Art. 39. (Revogado pela Emenda Constitucional nº 53, de 14/12/2022)
-  VIVA VENCE Art. 44. (Revogado pela Emenda Constitucional nº 13, de 10/12/2001)
-  VIVA VENCE Parágrafo único. (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE § 4º (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE IV - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  REVOGADO SEM NOTA 85.§5 § 5º. Cessada a investidura no cargo de Governador do Estado, quem o t ... m subsídio mensal e vitalício, igual ao vencimento do cargo de desembargador do Tribunal de Justiça do Estado.
-  VIVA VENCE II - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE § 3º (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE VII - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE VI - (Revogado pela Emenda Constitucional nº 7, de 24/04/2000)
-  VIVA VENCE Art. 29. (Revogado pela Emenda Constitucional nº 16, de 26/10/2005)
-  VIVA VENCE Art. 59. (Revogado pela Emenda Constitucional nº 6, de 11/05/1999)
-  VIVA VENCE Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012)
-  fim: ('obs', '(Renumerado pela Emenda Constitucional 7 de 24/04/2000)') / Art. 60. A norma instituída pelo caput do art. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. / ('obs', '(Incluído pela Emenda Constitucional 21 de 02/08/2007)') / Palácio XIX de Dezembro, em 05/10/1989. / Anibal Khury / Presidente / José Afonso
+  JUIZ § 1º A função policial científica fundamenta-se na hierarquia e disciplina. (A Emenda Constitucional 10, de 16/10/2001, foi declarada inconstitucional pelo Supremo Tribunal Federal nos autos da Ação Direta de Inconstitucionalidade nº 2.616)
+  JUIZ inconstitucionalidade do art. 85, § 5º, da Constituição do Estado do Paraná e, por arrastamento, declarar a inconstitucionalidade da Lei nº 16.656/2010 e do art. 1º da Lei nº 13.246/2002, ADI 4545 STF) (Revogado pela Emenda Constitucional nº 43, de 29/05/2019)
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25625 -> 25577; repetidos 0
+  notas 23; exemplos: ado e no Distrito Federal, seu valor por aluno não alcançar o mínimo definido nacionalmente. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000) ## scalização e controle, bem como sobre a forma de cálculo do valor mínimo nacional por aluno. (Incluído pela Emenda Constitucional nº 7, de 24/04/2000)
+  RETICENCIAS Parágrafo único. ... SEM ANTERIOR
+  fim: Art. 60. A norma instituída pelo caput do art. 185, da Constituição Estadual, passa a vigorar a partir do exercício financeiro de 2007. / ('obs', '(Incluído pela Emenda Constitucional 21 de 02/08/2007)') / Art. 61. (Revogado pela Emenda Constitucional nº 30, de 22/05/2012) / Palácio XIX de Dezembro, em 05/10/1989. / Anibal Khury / Presidente / José Afonso

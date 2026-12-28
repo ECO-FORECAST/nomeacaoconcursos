@@ -1,18 +1,14 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== REPROVADA Constituição do Paraná: 272 partes, até 259, faltam [39, 44], ['faltam artigos [39, 44]'] ['13 XVII', '46 IV', '60 III']; letras 245810 -> 246794; repetidos 0
-=== REPROVADA ADCT do Paraná: 61 partes, até 60, faltam [29], ['faltam artigos [29]'] []; letras 25491 -> 25443; repetidos 0
-=== REPROVADA Constituição da Bahia: 289 partes, até 291, faltam [70, 92, 93, 113, 114, 115], ['faltam artigos [70, 92, 93, 113, 114, 115]'] ['14 VIII', '42 §5', '69 XXIII', '71 XXX', '91 II']; letras 210359 -> 211962; repetidos 2
-=== REPROVADA ADCT da Bahia: 55 partes, até 66, faltam [18, 19, 54, 55, 56, 57, 58, 59, 60, 61, 62], ['faltam artigos [18, 19, 54, 55, 56, 57, 58, 59, 60, 61, 62]'] []; letras 19836 -> 19799; repetidos 0
-=== REPROVADA Lei Orgânica do DF: 380 partes, até 366, faltam [29], ['faltam artigos [29]'] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309565 -> 311060; repetidos 1
-=== REPROVADA ADCT do Distrito Federal: 58 partes, até 60, faltam [46, 51, 53], ['faltam artigos [46, 51, 53]'] ['45 §2']; letras 26183 -> 26151; repetidos 0
-PE: leitura falhou, erro Page.goto: Timeout 35000ms exceeded.
-Call log:
-  - navigating to "https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&
-=== REPROVADA Constituição de Mato Grosso do Sul: 270 partes, até 254, faltam [32, 33], ['faltam artigos [32, 33]'] ['63 XVI']; letras 216716 -> 218204; repetidos 3
-=== REPROVADA ADCT de Mato Grosso do Sul: 59 partes, até 59, faltam [23], ['faltam artigos [23]'] []; letras 27455 -> 27397; repetidos 0
-=== REPROVADA Constituição do Amazonas: 307 partes, até 289, faltam [], ['artigo dentro do art. 16: Art. 16. O Estado exercerá em seu território todas', 'artigo dentro do art. 115: Art. 115. A Polícia Civil, instituída por Lei como', 'artigo dentro do art. 238: Art. 238. Serão destinados à formação de um fundo '] ['54 XXV', '137 VII', '230 XIII']; letras 390070 -> 391100; repetidos 7
-=== REPROVADA ADCT do Amazonas: 59 partes, até 63, faltam [3, 23, 38, 40], ['faltam artigos [3, 23, 38, 40]'] []; letras 29039 -> 28991; repetidos 0
+=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245820 -> 246804; repetidos 0
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25625 -> 25577; repetidos 0
+=== OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214718 -> 216332; repetidos 1
+=== REPROVADA ADCT da Bahia: 66 partes, até 66, faltam [], ['artigo dentro do art. 11: Art. 11., do Ato das Disposições Constitucionais T'] []; letras 24207 -> 24171; repetidos 1
+=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309474 -> 310961; repetidos 1
+=== OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
+PE: leitura falhou, erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complement
+MS: leitura falhou, erro Page.goto: Navigation to "http://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/0a67c456bc566b8a04257e59006
+AM: leitura falhou, erro Page.goto: Navigation to "https://legisla.imprensaoficial.am.gov.br/diario_am/12/1989/10/746" is interrupted by another 
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

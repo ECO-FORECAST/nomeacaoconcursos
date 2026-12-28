@@ -1,0 +1,1 @@
+leitura falhou erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complement 0

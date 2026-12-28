@@ -236,13 +236,14 @@ a) sessenta anos de idade e trinta e cinco de contribuição, se homem, e cinqü
 b) sessenta e cinco anos de idade, se homem, e sessenta anos de idade, se mulher, com proventos proporcionais ao tempo de contribuição; (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 c) para o professor que comprove exclusivamente tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio, cinqüenta e cinco anos de idade e trinta de contribuição, se homem, e cinqüenta anos de idade e vinte e cinco de contribuição, se mulher. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 § 1º O tempo de contribuição federal, estadual, distrital ou municipal será contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201 da Constituição Federal, e o tempo de serviço correspondente será contado para fins de disponibilidade. (Redação dada pela Emenda Constitucional nº 26, de 31/01/2020)
-§ 1º-A. O servidor público abrangido por Regime Próprio de Previdência Social será aposentado:
+§ 1º-A. O servidor público abrangido por Regime Próprio de Previdência Social será aposentado: (Incluído pela Emenda Constitucional nº 26, de 31/01/2020)
 I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria;
 II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar;
 III - aos 61 (sessenta e um) anos de idade, se mulher, e aos 64 (sessenta e quatro) anos de idade, se homem, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar;
-IV - aos 56 (cinquenta e seis) anos de idade, se mulher, e 59 (cinquenta e nove) anos de idade, se homem, o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar. (Incluído pela Emenda Constitucional nº 26, de 31/01/2020)
+IV - aos 56 (cinquenta e seis) anos de idade, se mulher, e 59 (cinquenta e nove) anos de idade, se homem, o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar.
 § 2º (Revogado pela Emenda Constitucional nº 26, de 31/01/2020)
 § 3º O benefício de pensão por morte será concedido nos termos da lei, a qual tratará de forma diferenciada a hipótese de óbito decorrente de agressão sofrida no exercício ou em razão da função de agentes penitenciários e policiais civis, sendo vedada a sua concessão em valor inferior a que se refere o § 2º do art. 201 da Constituição Federal quando se tratar da única fonte de renda formal auferida pelo dependente. (Redação dada pela Emenda Constitucional nº 26, de 31/01/2020)
+§ 4º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 26, de 31/01/2020)
 § 5º (Revogado pela Emenda Constitucional nº 26, de 31/01/2020)
 § 6º Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 26, de 31/01/2020)
 § 7º Para o cálculo dos proventos de aposentadoria do Regime de Previdência de que trata o caput deste artigo, será utilizada a média aritmética simples das maiores remunerações, subsídios e salários de contribuição adotados como base para contribuições a Regime Próprio de Previdência Social e ao Regime Geral de Previdência Social, ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 90% (noventa por cento) do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior àquela competência.
@@ -384,7 +385,32 @@ I - pelo seu Presidente, em caso de decretação de intervenção federal no Est
 II - Pelo Governador do Estado, pelo Presidente da Assembléia ou a requerimento da maioria dos Deputados, em caso de urgência ou interesse público relevante.
 § 6º Não poderá ser realizada mais de uma sessão ordinária por dia.
 Art. 68. Salvo disposição constitucional em contrário, a Assembléia Legislativa funcionará em sessões públicas, com a presença de um terço, no mínimo, de seus membros e suas deliberações serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.
-Art. 69. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999) (Redação dada pela Emenda Constitucional nº 31, de 29/05/2023)
+Art. 69. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999)
+SEÇÃO II
+DAS COMPETÊNCIAS DA ASSEMBLÉIA LEGISLATIVA
+Art. 70. Cabe à Assembléia Legislativa, com a sanção do Governador, legislar sobre todas as matérias de competência do Estado, especialmente sobre:
+I - plano plurianual, diretrizes orçamentárias e orçamentos anuais;
+II - planos e programas estaduais e setoriais de desenvolvimento econômico e social;
+III - transferência temporária da sede de Governo;
+IV - limites do território estadual e bens do domínio do Estado, bem como criação, fusão, incorporação, desmembramento e extinção de Municípios e fixação de seus limites;
+V - operações de crédito, dívida pública e emissão de títulos do Tesouro;
+VI - criação, transformação e extinção de cargos, empregos e funções públicas e fixação dos respectivos vencimentos ou remunerações;
+VII - organização administrativa, judiciária, do Ministério Público, das Procuradorias, da Defensoria Pública e dos Tribunais de Contas;
+VIII - organização, fixação e modificação do efetivo da Polícia Militar e do Corpo de Bombeiros Militar, observadas as diretrizes estabelecidas em lei federal;
+IX - criação, estruturação e competência das Secretarias de Estado e demais órgãos e entidades da Administração Pública direta e indireta;
+X - autorização para alienar ou gravar bens imóveis do Estado;
+XI - concessão para exploração de serviços públicos;
+XII - direito tributário, financeiro, penitenciário, econômico e urbanístico;
+XIII - juntas comerciais;
+XIV - custas dos serviços forenses;
+XV - produção e consumo;
+XVI - proteção ao patrimônio natural, histórico, cultural, artístico, turístico e paisagístico;
+XVII - educação, cultura, ensino e desporto;
+XVIII - criação, funcionamento e processo de Juizados de Pequenas Causas;
+XIX - procedimentos em matéria processual;
+XX - previdência social, proteção e defesa à saúde;
+XXI - proteção e integração social das pessoas portadoras de deficiência;
+XXII - Organização, garantias, direitos e deveres das Polícias Civil e Penal; (Redação dada pela Emenda Constitucional nº 31, de 29/05/2023)
 XXIII - direitos da infância, da juventude e da mulher;
 XXIV - concessão de auxílios aos Municípios e autorização para o Estado garantir-lhes empréstimos.
 Art. 71. Além de outros casos previstos nesta Constituição, compete privativamente à Assembléia Legislativa:
@@ -416,7 +442,8 @@ XXV - apreciar em votação secreta a indicação de integrantes de órgãos col
 XXVI - promover periodicamente a consolidação dos textos legislativos, com a finalidade de tornar acessível ao cidadão a consulta às leis;
 XXVII - suspender a eficácia de ato normativo estadual ou municipal declarado inconstitucional em face desta Constituição, por decisão definitiva do Tribunal de Justiça do Estado;
 XXVIII - (Revogado pela Emenda Constitucional nº 7, de 18/01/1999)
-XXX - aprovar previamente contratos a serem firmados pelo Poder Executivo, destinados a concessão e permissão para exploração de serviços públicos, na forma da lei; (Declarado inconstitucional no julgamento da ADIn no 462-0)
+XXIX - deliberar sobre censura a Secretário de Estado, por maioria absoluta de votos; (Declarado inconstitucional no julgamento da ADIn nº 462-0)
+XXX - aprovar previamente contratos a serem firmados pelo Poder Executivo, destinados a concessão e permissão para exploração de serviços públicos, na forma da lei; (Declarado inconstitucional no julgamento da ADIn nº 462-0)
 SEÇÃO III
 DO PROCESSO LEGISLATIVO
 Art. 72. O processo legislativo compreende a elaboração de:
@@ -515,7 +542,7 @@ II - licenciado pela Assembléia Legislativa, por motivo de doença ou para trat
 § 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição, se faltarem mais de quinze meses para o término do mandato.
 § 3º Na hipótese do inciso I, o Deputado poderá optar pelo subsídio do mandato. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 Art. 88. O subsídio dos Deputados Estaduais será fixado por Lei de inciativa da Assembléia Legislativa, observado o que dispõe a Constituição Federal. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
-§ 1º A ajuda de custo, correspondente ao valor do subsídio, é devida ao deputado no início e no fim do mandato, não sendo devida ao suplente reconvocado dentro do mesmo mandato. (Redação de acordo com a Emenda à Constiuição Estadual nº 15, de 06/03/2013)
+§ 1º A ajuda de custo, correspondente ao valor do subsídio, é devida ao deputado no início e no fim do mandato, não sendo devida ao suplente reconvocado dentro do mesmo mandato. (Redação dada pela Emenda Constitucional nº 15, de 06/03/2013)
 § 2º O Deputado que, sem motivo justo, deixar de comparecer à sessão do dia ou ausentar-se no momento da votação das matérias da ordem do dia, deixará de perceber um trinta-avos do subsídio e da representação.
 SEÇÃO VII
 DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA, ORÇAMENTÁRIA, OPERACIONAL E PATRIMONIAL
@@ -539,7 +566,20 @@ VI - apreciar a legalidade, legitimidade, economicidade e razoabilidade dos proc
 VII - realizar inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, inclusive quando requeridas pelo Legislativo e por iniciativa de comissão técnica ou de inquérito;
 VIII - representar ao Poder Legislativo competente sobre irregularidades e abusos apurados;
 IX - prestar informações solicitadas pela Casa Legislativa ou pelos demais Poderes, relativamente à sua área de atuação;
-X - (Revogado pela Emenda Constitucional nº 7, de 18/01/1999) (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
+X - (Revogado pela Emenda Constitucional nº 7, de 18/01/1999)
+XI - fiscalizar a aplicação de qualquer recurso repassado pelo Estado e pelos Municípios, mediante convênio, acordo, ajuste ou outros instrumentos congêneres;
+XII - fiscalizar as contas das empresas ou consórcios interestaduais de cujo capital o Estado ou Município participe, de forma direta ou indireta, nos termos do acordo, convênio ou ato constitutivo;
+XIII - aplicar aos responsáveis, em caso de ilegalidade de despesa, irregularidade de contas ou descumprimento de suas decisões, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao vulto do dano causado ao Erário;
+XIV - assinar prazo para que o órgão ou entidade adote as providências apontadas para o exato cumprimento da lei ou correção de irregularidades.
+XV - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Assembléia Legislativa ou à Câmara Municipal, que solicitará, de imediato, as medidas cabíveis;
+XVI - oferecer parecer conclusivo, no prazo de trinta dias, a respeito da solicitação feita pela comissão competente da Casa Legislativa, em vista de indícios de despesa não autorizada, ainda que sob a forma de investimento não programado, quando a autoridade governamental responsável não prestar os esclarecimentos reclamados ou, se prestados, forem considerados insuficientes.
+§ 1º As decisões do Tribunal, de que resulte imputação de débito ou multa, terão eficácia de título executivo.
+§ 2º No caso de contrato, o ato de sustação será adotado diretamente pela Assembléia Legislativa ou Câmara Municipal que solicitará, de imediato, ao Poder Executivo, as medidas cabíveis.
+§ 3º Os Tribunais prestarão suas próprias contas à Assembléia Legislativa, bem como a ela encaminharão, trimestral e anualmente, relatório de suas atividades.
+§ 4º As inspeções e auditorias em obras públicas serão realizadas na própria obra e nos órgãos e entidades da administração pública por ela responsáveis, por equipe técnica designada para este fim, que fiscalizará o cumprimento do cronograma físico-financeiro, da estimativa dos quantitativos e custos da obra, a exatidão dos serviços medidos, pagos ou a pagar, os cálculos dos reajustamentos, garantias, fianças e demais cláusulas contratuais.
+Art. 92. Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades ao Tribunal de Contas do Estado ou dos Municípios.
+Art. 93. Compete privativamente aos Tribunais de Contas:
+I - propor ao Poder Legislativo a criação, transformação e extinção dos cargos do seu quadro e a fixação de remuneração, inclusive dos subsídios de seus membros, bem como a elaboração e modificação de seu regimento, observados os critérios estabelecidos na lei de diretrizes orçamentárias; (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 II - eleger seu órgão diretivo e dispor sobre seu funcionamento e organização, bem como de suas secretarias e serviços auxiliares, provendo os respectivos cargos.
 Art. 94. Os Tribunais de Contas têm sede na Capital do Estado, integrando-se cada um deles de sete Conselheiros, escolhidos, após aprovação pela Assembléia Legislativa, na seguinte ordem: (Redação dada pela Emenda Constitucional nº 4, de 03/06/1994)
 I - um terço pelo Governador do Estado, com aprovação da Assembléia Legislativa, sendo um de sua livre escolha e os demais membros, alternadamente, dentre auditores e integrantes do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento; (Redação dada pela Emenda Constitucional nº 4, de 03/06/1994)
@@ -565,8 +605,7 @@ I - número total dos servidores públicos e empregados nomeados e contratados, 
 II - despesa total com pessoal, confrontada com o valor das receitas no semestre e no período vencido do ano;
 III - despesa total com noticiário, propaganda ou promoção, qualquer que tenha sido o veículo.
 Parágrafo único. O Tribunal, dentro do prazo de trinta dias, divulgará, em órgão oficial de imprensa, os dados referidos neste artigo.
-Art. 97. Os atos de improbidade administrativa importarão em representação pela suspensão dos direitos políticos, em perda da função pública, em indisponibilidade dos bens e ressarcimento ao Erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
-Objeto da ADIn nº 463-8. Liminar indeferida.
+Art. 97. Os atos de improbidade administrativa importarão em representação pela suspensão dos direitos políticos, em perda da função pública, em indisponibilidade dos bens e ressarcimento ao Erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível. (Objeto da ADIn nº 463-8. Liminar indeferida)
 Art. 98. As atividades dos Tribunais de Contas só serão interrompidas, para férias coletivas, após o cumprimento do disposto nos incisos I e II do Art. 91, em relação às contas do exercício anterior.
 CAPÍTULO II
 DO PODER EXECUTIVO
@@ -593,9 +632,9 @@ II - não tomar posse, salvo motivo de força maior, na data fixada ou dentro da
 III - for condenado por crime comum ou de responsabilidade;
 IV - perder ou tiver suspensos os direitos políticos;
 V - não reassumir, salvo motivo de força maior, o exercício do cargo, até trinta dias depois de esgotado o prazo da licença concedida.
-Art. 104-A. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido pelo tempo mínimo de 4 (quatro) anos ininterruptos ou 5 (cinco) intercalados fará jus, a título de pensão especial, a um subsídio mensal e vitalício igual à remuneração do cargo, desde que tenha contribuído para a previdência oficial por, no mínimo, 30 (trinta) anos.
+Art. 104-A. Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido pelo tempo mínimo de 4 (quatro) anos ininterruptos ou 5 (cinco) intercalados fará jus, a título de pensão especial, a um subsídio mensal e vitalício igual à remuneração do cargo, desde que tenha contribuído para a previdência oficial por, no mínimo, 30 (trinta) anos. (Incluído pela Emenda Constitucional nº 21, de 25/11/2014)
 § 1º Caso o beneficiário venha a exercer mandato eletivo, ser-lhe-á assegurado, durante o exercício, o direito de opção pela percepção da pensão especial ou do subsídio do mandato.
-§ 2º Lei de iniciativa da Assembleia Legislativa estabelecerá uma estrutura de apoio para os ex-Governadores que façam jus ao benefício previsto no caput deste artigo. (Incluído pela Emenda Constitucional nº 21, de 25/11/2014)
+§ 2º Lei de iniciativa da Assembleia Legislativa estabelecerá uma estrutura de apoio para os ex-Governadores que façam jus ao benefício previsto no caput deste artigo.
 SEÇÃO II
 DAS ATRIBUIÇÕES DO GOVERNADOR DO ESTADO
 Art. 105. Compete privativamente ao Governador do Estado:
@@ -668,7 +707,10 @@ Art. 111. o Poder Judiciário goza de autonomia administrativa e financeira.
 § 3º Os pagamentos devidos pela Fazenda Estadual ou Municipal, em virtude de condenação judicial, serão feitos exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos respectivos créditos, proibida a designação de casos ou pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim, à exceção dos de natureza alimentar.
 § 4º É obrigatória a inclusão, no orçamento das entidades de direito público, de verba necessária ao pagamento de seus débitos constantes de precatórios judiciários, apresentados até 1º de julho, data em que terão atualizados seus valores, fazendo-se o pagamento até o final do exercício seguinte.
 § 5º As dotações orçamentárias e os créditos abertos serão consignados ao Poder Judiciário, recolhendo-se as importâncias respectivas à repartição competente, cabendo ao Presidente do Tribunal, que proferir a decisão exeqüenda, determinar o pagamento segundo as possibilidades do depósito e autorizar, a requerimento do credor e exclusivamente para o caso de preterição do seu direito de precedência, o seqüestro da quantia necessária à satisfação do débito, assegurando-se à atualização monetária indexador oficial, pré-estabelecido, a ser apurado na época do pagamento.
-Art. 112. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999) (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
+Art. 112. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999)
+Art. 113. O Tribunal de Justiça poderá constituir órgão especial, com o mínimo de onze e o máximo de vinte e cinco membros, para o exercício das atribuições administrativas e jurisdicionais do Tribunal Pleno.
+Art. 114. Os julgamentos, em todos os órgãos do Poder Judiciário, serão públicos e fundamentadas as suas decisões, sob pena de nulidade, podendo a lei, somente se o interesse público o exigir, limitar a presença, em determinados atos, às partes e seus advogados, ou somente a estes.
+Art. 115. Os subsídios dos Magistrados serão fixados mediante lei de iniciativa do Poder Judiciário, não podendo ser superior a noventa e cinco por cento do subsídio mensal dos Ministros dos Tribunais Superiores, observando a diferença entre uma e outra categoria, que não pode ser superior a dez por cento ou inferior a cinco por cento, obedecido, em qualquer caso, o que dispõe o art. 93, V, da Constituição Federal. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 § 1º Os Magistrados sujeitam-se aos impostos gerais, incluindo o de renda, e aos impostos extraordinários, bem como aos descontos fixados em lei.
 § 2º A aposentadoria dos magistrados e a pensão de seus dependentes serão revistas segundo os mesmos índices dos subsídios daqueles em atividade, observado o que dispõe a Constituição Federal. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 Art. 116. O Estado organizará sua Justiça, segundo o disposto na Constituição Federal, observados os seguintes princípios:
@@ -854,7 +896,7 @@ Art. 145. Lei Complementar organizará a Defensoria Pública em cargos de carrei
 SEÇÃO IV
 DA SEGURANÇA PÚBLICA
 Art. 146. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para preservação da ordem pública e da incolumidade das pessoas e do patrimônio. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
-§ 1º Lei disciplinará a organização e funcionamento dos órgãos responsáveis pela segurança pública cujas atividades serão concentradas em órgão único de administração, a nível de Secretaria de Estado, exceto quanto à Polícia Penal, que será vinculada ao órgão administrador do sistema penal estadual. (Redação de acordo com a Emenda Consitucional nº 31 de 29/05/2023)
+§ 1º Lei disciplinará a organização e funcionamento dos órgãos responsáveis pela segurança pública cujas atividades serão concentradas em órgão único de administração, a nível de Secretaria de Estado, exceto quanto à Polícia Penal, que será vinculada ao órgão administrador do sistema penal estadual. (Redação dada pela Emenda Constitucional nº 31, de 29/05/2023)
 § 2º Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, na forma da lei.
 § 3º Os órgãos de segurança pública, além dos cursos de formação, realizarão periódica reciclagem para aperfeiçoamento, avaliação e progressão funcional dos seus servidores.
 § 4º Os órgãos de segurança pública serão assessorados e fiscalizados pelo Conselho de Segurança Pública, estruturado na forma da lei, guardando-se proporcionalidade relativa à respectiva representação.
@@ -869,13 +911,13 @@ III - a instrução e orientação das guardas municipais, onde houver;
 IV - a polícia judiciária militar, a ser exercida em relação a seus integrantes, na forma da lei federal; (Redação dada pela Emenda Constitucional nº 20, de 30/06/2014)
 V - a garantia ao exercício do poder de polícia dos órgãos públicos, especialmente os da área fazendária, sanitária, de proteção ambiental, de uso e ocupação do solo e do patrimônio cultural.
 Parágrafo único. A Polícia Militar, força auxiliar e reserva do Exército, será comandada por oficial da ativa da Corporação, do último posto do Quadro de Oficiais Policiais Militares, nomeado pelo Governador.
-Art. 148-A. O Corpo de Bombeiros Militar da Bahia, força auxiliar e reserva do Exército, organizado com base na hierarquia e disciplina, é órgão integrante do sistema de segurança pública, ao qual compete as seguintes atividades:
+Art. 148-A. O Corpo de Bombeiros Militar da Bahia, força auxiliar e reserva do Exército, organizado com base na hierarquia e disciplina, é órgão integrante do sistema de segurança pública, ao qual compete as seguintes atividades: (Incluído pela Emenda Constitucional nº 20, de 30/06/2014)
 I - defesa civil;
 II - prevenção e combate a incêndios e a situações de pânico;
 III - busca, resgate e salvamento de pessoas e bens a cargo do Corpo de Bombeiros Militar;
 IV - instrução e orientação de bombeiros voluntários, onde houver;
 V - polícia judiciária militar, a ser exercida em relação a seus integrantes, na forma da lei federal.
-Parágrafo único. O Corpo de Bombeiros Militar da Bahia será comandado por oficial da ativa da Corporação, do último posto do Quadro de Oficiais Bombeiros Militares, nomeado pelo Governador. (Incluído pela Emenda Constitucional nº 20, de 30/06/2014)
+Parágrafo único. O Corpo de Bombeiros Militar da Bahia será comandado por oficial da ativa da Corporação, do último posto do Quadro de Oficiais Bombeiros Militares, nomeado pelo Governador.
 Art. 148-B. À polícia penal, vinculada ao órgão administrador do sistema penal estadual, dirigida por policial penal de carreira, cabe a segurança dos estabelecimentos penais. (Incluído pela Emenda Constitucional nº 31, de 29/05/2023)
 Parágrafo único. A Polícia Penal é estruturada em carreira, cujoingresso se dará através de concurso público. (Incluído pela Emenda Constitucional nº 31, de 29/05/2023)
 TÍTULO V
@@ -904,8 +946,7 @@ SEÇÃO IV
 DA REPARTIÇÃO DAS RECEITAS TRIBUTÁRIAS
 Art. 153. Pertencem aos Municípios, além dos tributos de sua competência:
 I - cinqüenta por cento do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios, inclusive as multas, juros e correções incidentes sobre o referido imposto;
-II - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, inclusive as multas, juros e correções incidentes sobre o referido imposto;
-Inciso II regulamentado pela Lei Complementar nº 13, de 30/12/1997.
+II - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, inclusive as multas, juros e correções incidentes sobre o referido imposto; (Inciso II regulamentado pela Lei Complementar nº 13, de 30/12/1997)
 III - vinte e cinco por cento dos recursos recebidos pelo Estado, oriundos da arrecadação do imposto sobre produtos industrializados nos termos do inciso II do Art.159 da Constituição Federal, observados os critérios de rateio estabelecidos no §3º do referido artigo.
 Parágrafo único. As parcelas de receita pertencentes aos Municípios, mencionadas no inciso II, serão creditadas conforme os seguintes critérios:
 I - 65% (sessenta e cinco por cento), na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios; (Redação dada pela Emenda Constitucional nº 29, de 26/08/2022)
@@ -917,7 +958,7 @@ Art. 155. Lei Estadual disporá, segundo os princípios da lei complementar fede
 I - fiscalização financeira;
 II - normas orçamentárias e de contabilidade pública;
 III - crédito público.
-Art. 156. A administração financeira do Estado, inclusive a arrecadação dos tributos, será exercida pelo Poder Executivo, através de seus órgãos da administração direta, estruturados em lei, ressalvadas as taxas judiciárias, custas judiciais e emolumentos remuneratórios, cuja arrecadação é atribuída ao Poder Judiciário. (Redação dada pela Emenda à Constituição Esadual nº 14, de 17/06/2010)
+Art. 156. A administração financeira do Estado, inclusive a arrecadação dos tributos, será exercida pelo Poder Executivo, através de seus órgãos da administração direta, estruturados em lei, ressalvadas as taxas judiciárias, custas judiciais e emolumentos remuneratórios, cuja arrecadação é atribuída ao Poder Judiciário. (Redação dada pela Emenda Constitucional nº 14, de 17/06/2010)
 Art. 157. As disponibilidades de caixa do Estado, de suas autarquias, fundações, empresas públicas e sociedades de economia mista serão depositadas em banco oficial, ressalvados os casos previstos em lei. (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
 Art. 158. (Revogado pela Emenda Constitucional nº 32, de 28/11/2023)
 CAPÍTULO III
@@ -1473,6 +1514,3 @@ Art. 291. É dever do Estado colaborar com a União em benefício dos índios se
 § 6º O Estado facilitará a relocação de posseiros não-índios em suas terras devolutas, quando a União os retirar das terras indígenas que ocupem ilegalmente.
 § 7º Serão beneficiados, pelo disposto no parágrafo anterior, os posseiros não-índios qualificáveis para receber área de terra do processo de reforma agrária.
 § 8º A relocação, prevista no §6º, destinará aos posseiros retirados terras qualitativa e quantitativamente equivalentes ou superiores às que tenham desocupado.
-Salvador - Bahia, 05/10/1989 – Coriolano Sales (Presidente da Constituinte), Antonio Menezes (1º vice-presidente), Gerbaldo Avena (2º vice-presidente), Osvaldo Souza (3º vice-presidente), Sebastião Castro (Secretário Geral), Jurandy Oliveira (1º secretário), Paulo Renato (3º secretário), Sérgio Gaudenzi (Relator geral), José Ronaldo (Relator adjunto), Luiz Braga (Relator adjunto), Henrique Sampaio (Relator adjunto), José Amando (Presidente do Legislativo), Edval Lucas (1º vice-presidente), Jayro Sento-Sé (2º vice-presidente), Antônio Honorato (3º vice-presidente), Galdino Leite (1º secretário), Nobelino Dourado (2º secretário), Jayme Vieira Lima (3º secretário), Filadelfo Neto (Suplente da Mesa), Edgar Dourado (Suplente da Mesa), Fernando Bastos (Suplente da Mesa), Alcides Modesto (Líder do PT), Eliel Martins (Líder do PFL), Eujácio Simões (Líder do PL), João Almeida (Líder do PMDB), José Ramos Neto (Líder do PDT), Miguel Abrão (Líder do PDC), Paulo Maracajá (Líder do PTB), Roberto Cunha (Líder do PDS), Vandilson Costa (Líder do PCdoB), Alcindo da Anunciação, Amabília Almeida, Almir Araújo, Carlos Alberto Simões, César Borges, Clodoaldo Campos, Cristóvão Ferreira, Edson Quinteiro Bastos, Euvaldo Maia, Ewerton Almeida, Fernando Daltro, Florisvaldo Carneiro, Galvão Filho, Gastão Pedreira, Gérson Gomes, Horácio Matos, Jayme Mascarenhas, José Rocha, Leônidas Cardoso, Luciano Simões, Luiz Leal, Luiz Nova, Luís Pedro Irujo, Luiz Umberto, Marcos Medrado, Maurício Cotrim, Misael Ferreira, Otto Alencar, Pedro Alcântara, Raimundo Cayres, Raimundo Sobreira, Reinaldo Braga, Ribeiro Tavares.
-Participantes: – Colbert Martins, Daniel Gomes, Emiliano José, Ernani Rocha, João Lyrio, Luciano Santana, Paulo Fábio Dantas, Rubem Carneiro.
-In memorian: – Luís Cabral
