@@ -268,6 +268,19 @@ def velha(T, e, d, k, i, L):
     return o, x
 
 
+def curto(x, lei=None):
+    """nas listas por matéria e por lei vai só o começo do texto; o resto está no arquivo do ano"""
+    o = {c: y for c, y in x.items() if c not in ('P', 'l')}
+    d = ' '.join(x['d'])
+    if len(d) > 420:
+        o['d'] = [re.sub(r'\s\S*$', '', d[:400]) + '…']
+    if d:
+        o.pop('b', None)
+    if lei:
+        o['l'] = [y for y in x['l'] if y[0] == lei]
+    return o
+
+
 def monta():
     S = json.load(open('leis.json'))
     L = Leis(S)
@@ -292,6 +305,12 @@ def monta():
                 continue
             ED.append([A['tribunal'], int(n), e['d'], len(X), sum('s' in x for x in X)])
             I += X
+    import supremo
+    for n, e in supremo.itens().items():
+        X = [supremo.julgado(L, int(n), e['d'], k, x) for k, x in enumerate(e['itens'])]
+        INT[f'i-stf-{n}'] = {o['k']: F for o, F in X if F}
+        ED.append(['STF', int(n), e['d'], len(X), sum('s' in o for o, _ in X)])
+        I += [o for o, _ in X]
     vis = Counter(x['k'] for x in I)
     for x in I:
         if vis[x['k']] > 1:
@@ -307,13 +326,13 @@ def monta():
         g('a-' + a, [x for x in I if x['D'][:4] == a])
     M = Counter(r for x in I for r in x['r'])
     for r in M:
-        g('m-' + slug(r), [x for x in I if r in x['r']])
+        g('m-' + slug(r), [curto(x) for x in I if r in x['r']])
     LE = {}
     for x in I:
         for l, a in x.get('l', []):
             LE.setdefault(l, Counter())[a] += 1
     for l in LE:
-        g('l-' + l, [x for x in I if any(y[0] == l for y in x.get('l', []))])
+        g('l-' + l, [curto(x, l) for x in I if any(y[0] == l for y in x.get('l', []))])
     g('recentes', I[:80])
     g('indice', dict(atualizado=max(e[2] for e in ED), total=len(I), edicoes=ED, materias=[[slug(r), r, n] for r, n in M.most_common()], leis={l: dict(c) for l, c in LE.items()}))
     return I, ED, M, LE

@@ -505,3 +505,82 @@ def stf_ver(g, S, rel, dia):
             R.append(f'{k}: falhou {str(e)[:160]}')
     open('robo/rel_stf.txt', 'w').write('\n'.join(R))
     rel.append('STF: ' + ' | '.join(x[:60] for x in R))
+
+
+def stf_oficial(g, S, rel, dia, conferido='2026-12-28'):
+    """Repercussão geral com a tese da lista oficial do STF (robo/stf-teses.json, trazida da página de teses do tribunal).
+
+    A questão discutida e a matéria vêm das planilhas dos tribunais já guardadas em robo/bruto; a tese, só do STF.
+    """
+    import sumulas as Z, supremo
+    T = json.load(open('robo/stf-teses.json'))
+    com, neg = ({int(k): v for k, v in T[c].items()} for c in ('com', 'sem'))
+    le_b = lambda n: {int(k): v for k, v in json.load(open(f'robo/bruto/{n}.json')).items()} if os.path.exists(f'robo/bruto/{n}.json') else {}
+    O, B = le_b('stf_tjsc'), le_b('stf_tjba')
+    I = {}
+    for e in supremo.itens().values():      # planilha dos informativos: matéria e assunto dos temas mais novos
+        for x in e['itens']:
+            m = x['m'].replace('.', '')
+            if m.isdigit() and x['r']:
+                I[int(m)] = (x['r'][0], x['t'], x['p'])
+    G, C, R = {}, Counter(), []
+    # na página do STF os itens da tese vêm colados: 'caso.2. É constitucional', 'ação:(a) negativa'
+    junto = lambda t: re.sub(r'\s+', ' ', re.sub(r'(?<=[a-zà-ú)\]”"][.;:])(?=\d{1,2}(?:\.\d{1,2})?[.)] ?[A-ZÀ-Ú]|\([a-hivxIVX]{1,4}\) ?\w|[a-h]\) ?\w|[IVX]{1,4} ?[-–.)] ?[A-ZÀ-Ú])|(?<=[a-zà-ú]{3}\.)(?=[A-ZÀ-Ú][a-zà-ú]+ )', ' ', supremo.arruma(t))).strip()
+    CURTO = {'Direito Administrativo e outras matérias de Direito Público': 'Direito Administrativo', 'Direito Processual Civil': 'Direito Processual Civil e do Trabalho', 'Direito Previdenciário': 'Direito Previdenciário e assistencial', 'Direito Processual do Trabalho': 'Direito Processual Civil e do Trabalho'}
+    ult = max(set(com) | set(neg) | set(O))
+    for n in range(1, ult + 1):
+        o, b, i = O.get(n) or {}, B.get(n) or {}, I.get(n)
+        ramo = b.get('ramo') or (o.get('mat') or [''])[0] or (i[0] if i else '')
+        ramo = RAMO.get(ramo) or RAMO.get(ramo.upper()) or MAT.get(ramo) or (' '.join(w if w in ('de', 'do', 'da', 'e') else w.capitalize() for w in ramo.lower().split()) or 'Outras matérias')
+        ramo = CURTO.get(ramo, ramo)
+        desc = une(b.get('desc') or '') or o.get('desc') or ''
+        if (not desc or 'Sem descrição' in desc) and i:
+            desc = i[1]
+        proc = dt = ''
+        if n in com:
+            te, proc, dt = com[n]
+            te = tira_aspas(junto(te))
+            r, P, gr = '', ['#Tese firmada'] + paragr_stf(te), ramo
+        elif n in neg:
+            te, proc, dt = neg[n]
+            r, P, gr = 'sem repercussão geral', ['O STF não reconheceu a repercussão geral deste tema.', '#O que o STF disse'] + paragr_stf(junto(te)), 'Temas sem repercussão geral'
+        elif o.get('sit') == 'Cancelado' or 'ancelad' in b.get('rg', ''):
+            r, P, gr = 'cancelado', ['Tema cancelado pelo STF, sem tese em vigor.'], 'Temas cancelados'
+        elif not o and not b and not i:
+            R.append(f'sem nenhum dado: {n}')
+            continue
+        else:
+            r, P, gr = 'ainda sem tese', [f'A lista de teses do STF, conferida em {"/".join(reversed(conferido.split("-")))}, ainda não traz tese para este tema.'], 'Temas ainda sem tese'
+            if o.get('tese'):
+                R.append(f'só nas planilhas dos tribunais: {n} [{o["sit"]}] {une(o["tese"])[:200]}')
+        C[r or 'com tese'] += 1
+        if desc and 'Sem descrição' not in desc:
+            P += ['#Questão discutida'] + paragr_stf(desc)
+        else:
+            R.append(f'sem questão: {n} {r}')
+        proc = proc or o.get('proc') or (i[2] if i else '')
+        d = [f'Matéria: {ramo}.'] + ([f'Recurso: {proc}.'] if proc else []) + ([f'Andamento no STF em {dt}.'] if dt else [])
+        P += ['#Dados do julgamento', ' '.join(d)]
+        G.setdefault(gr, []).append(dict(n=str(n), r=r, t=P))
+    fim = ['Outras matérias', 'Temas ainda sem tese', 'Temas sem repercussão geral', 'Temas cancelados']
+    ordem = sorted(x for x in G if x not in fim) + [x for x in fim if x in G]
+    it = []
+    for r in ordem:
+        it.append(dict(h=3, t=r))
+        it += sorted(G[r], key=lambda y: -int(y['n']))
+    q = sum(C.values())
+    es = [f"{i['n']}: {y[max(0, m.start() - 25):m.end() + 15]}" for x in G.values() for i in x for y in i['t'] for m in [re.search(ESTR + r'|\(cid', y)] if m]
+    rel.append(f'OK Teses do STF: {q} temas, até {ult}; {C.most_common()}; ' + ', '.join(f'{r} {len(G[r])}' for r in ordem))
+    open('robo/rel_tstf.txt', 'w').write('\n'.join([rel[-1], f'estranhos {len(es)} {es[:60]}'] + R))
+    Z.grava(S, rel, 'tstf', 'Tema STF', 'Teses do STF em repercussão geral', 'https://portal.stf.jus.br/repercussaogeral/teses.asp', it, 'Teses do STF e do STJ', 'Supremo Tribunal Federal, 1 a ' + f'{ult:,}'.replace(',', '.'), dia, 'sum')
+
+
+def informativos_stf(g, S, rel, dia):
+    """remonta a área de jurisprudência com a planilha dos informativos do STF"""
+    import julgados, subprocess
+    json.dump(S, open('leis.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    I, ED, M, LE = julgados.monta()
+    X = [i for i in I if i['T'] == 'STF']
+    subprocess.run(['git', 'add', '-A', '--', 'julgados'])
+    rel.append(f'OK Informativos: {len(I)} julgados em {len(ED)} edições; STF {len(X)} em {sum(e[0] == "STF" for e in ED)}, com artigo ligado {sum(bool(i.get("l")) for i in X)}; matérias ' + ', '.join(f'{k} {v}' for k, v in M.most_common(12)))
+

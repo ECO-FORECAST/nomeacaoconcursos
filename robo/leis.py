@@ -436,3 +436,4 @@ if __name__=='__main__':
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
 # rodada de 28/12/2026, 17h30: edição 275 do STJ e resumo sem cortar em abreviação
+# rodada: informativos e teses do STF (28/12/2026)

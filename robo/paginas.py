@@ -191,7 +191,7 @@ def informativos(feitas):
             A[a] = json.loads((RAIZ / 'julgados' / f'a-{a}.json').read_text(encoding='utf-8'))
         c = f'informativos/{T.lower()}-{n}'
         por.setdefault(T, {}).setdefault(a, []).append((n, d, q, c))
-        corpo = f'<h1>Informativo {n} do {T}</h1><p class="lead">{extenso[T]}, {data(d)}. {q} {"julgado" if q == 1 else "julgados"}, com o texto que o tribunal publicou.</p>{'' if n > 593 or T != 'STJ' else '<p class="aviso">Edição de ' + a + '. A lei ou o entendimento do tribunal pode ter mudado depois.</p>'}<p><a class="go" href="/#i-{T.lower()}-{n}">Pesquisar e ver por matéria</a></p>'
+        corpo = f'<h1>Informativo {n} do {T}</h1><p class="lead">{extenso[T]}, {"julgados até " if T == "STF" else ""}{data(d)}. {q} {"julgado" if q == 1 else "julgados"}, com o texto que o tribunal publicou.</p>{'' if a >= '2017' else '<p class="aviso">Edição de ' + a + '. A lei ou o entendimento do tribunal pode ter mudado depois.</p>'}<p><a class="go" href="/#i-{T.lower()}-{n}">Pesquisar e ver por matéria</a></p>'
         mats, G = [], {}
         for j in A[a]:
             if j['T'] != T or j['e'] != n:
