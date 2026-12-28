@@ -1,7 +1,11 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '135 IV']; letras 230623 -> 231668; repetidos 0
-=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 17919 -> 17871; repetidos 0
+consts:                                                                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 722, in consts
+    Q=[lig(l) for l in L if lig(l)];R.append(f'{len(Q)} linhas')
+                       ^
+UnboundLocalError: cannot access local variable 'L' where it is not associated with a value
+
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
