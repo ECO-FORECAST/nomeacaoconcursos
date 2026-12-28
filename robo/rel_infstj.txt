@@ -1,0 +1,99 @@
+última edição: 914, 2026-12-15, 17 julgados; já guardadas 0
+800: 18 itens, falta d em 3
+801: 11 itens, falta d em 4, j em 2
+802: 12 itens, falta d em 2
+803: 16 itens, falta d em 4
+804: 17 itens, falta d em 2
+805: 17 itens, falta d em 3, j em 2
+806: 16 itens, falta d em 2, j em 1
+807: 19 itens, falta d em 4
+808: 21 itens, falta p em 4, r em 4, t em 4, d em 6, j em 4
+809: 9 itens, falta r em 1, d em 1
+810: 17 itens, falta d em 4, j em 2
+811: 19 itens, falta d em 3
+812: 13 itens, falta d em 1
+813: 14 itens, falta r em 1, d em 1
+814: 17 itens, falta d em 5
+815: 15 itens, falta d em 2
+816: 15 itens, falta d em 3
+817: 18 itens, falta p em 3, r em 3, t em 3, d em 5, j em 3
+820: 14 itens, falta d em 1, j em 1
+821: 15 itens, falta d em 4
+822: 22 itens, falta d em 6, j em 1
+824: 15 itens, falta d em 2, j em 2
+825: 25 itens, falta p em 2, r em 2, t em 2, d em 5, j em 2
+826: 18 itens, falta d em 3
+827: 19 itens, falta d em 2
+828: 14 itens, falta d em 3, j em 5
+829: 15 itens, falta d em 1
+830: 14 itens, falta d em 1
+832: 19 itens, falta d em 1
+833: 13 itens, falta d em 4
+834: 19 itens, falta d em 2
+835: 18 itens, falta p em 3, r em 3, t em 3, d em 4, j em 3
+836: 17 itens, falta d em 1, j em 1
+837: 19 itens, falta p em 1, r em 1, t em 1, d em 6, j em 2
+838: 18 itens, falta d em 4
+839: 14 itens, falta d em 2
+840: 18 itens, falta d em 5
+841: 18 itens, falta d em 4
+842: 35 itens, falta d em 1
+844: 20 itens, falta d em 1
+845: 18 itens, falta d em 4
+846: 20 itens, falta d em 8, j em 6
+847: 22 itens, falta d em 5, j em 5
+848: 19 itens, falta d em 7, j em 2
+849: 21 itens, falta d em 9, j em 1
+850: 19 itens, falta d em 4
+851: 13 itens, falta d em 2
+852: 19 itens, falta d em 1, j em 1
+854: 19 itens, falta d em 9
+855: 17 itens, falta d em 6
+856: 19 itens, falta d em 1, j em 2
+857: 15 itens, falta d em 1
+858: 20 itens, falta d em 5
+859: 16 itens, falta d em 1
+860: 19 itens, falta d em 2
+861: 15 itens, falta d em 1
+862: 15 itens, falta p em 2, r em 2, t em 2, d em 4, j em 2
+863: 17 itens, falta d em 5, j em 1
+864: 20 itens, falta d em 2, j em 2
+867: 14 itens, falta d em 1
+868: 13 itens, falta d em 2
+869: 11 itens, falta d em 2
+870: 24 itens, falta d em 3, j em 1
+871: 14 itens, falta d em 1
+872: 20 itens, falta d em 3
+874: 13 itens, falta d em 1, j em 1
+875: 33 itens, falta d em 8
+877: 12 itens, falta d em 1
+878: 18 itens, falta d em 4
+880: 16 itens, falta d em 2
+881: 18 itens, falta d em 3
+882: 13 itens, falta d em 2
+883: 18 itens, falta d em 3
+884: 21 itens, falta d em 4, j em 1
+885: 20 itens, falta d em 1
+886: 18 itens, falta d em 2
+887: 18 itens, falta d em 2
+889: 20 itens, falta d em 5
+890: 16 itens, falta d em 2
+891: 16 itens, falta d em 6
+892: 19 itens, falta d em 6
+893: 20 itens, falta d em 7
+894: 13 itens, falta d em 5
+895: 15 itens, falta d em 3
+899: 24 itens, falta d em 11
+903: 10 itens, falta j em 1
+904: 15 itens, falta d em 1, j em 1
+906: 15 itens, falta d em 5, j em 1
+908: 10 itens, falta j em 1
+910: 17 itens, falta r em 1, d em 5
+911: 12 itens, falta d em 2
+912: 14 itens, falta d em 3
+914: 17 itens, falta d em 5
+guardadas 115, de 800 a 914; faltam []; julgados 1879
+ramos [('DIREITO PROCESSUAL CIVIL', 530), ('DIREITO CIVIL', 321), ('DIREITO PROCESSUAL PENAL', 292), ('DIREITO ADMINISTRATIVO', 263), ('DIREITO PENAL', 237), ('DIREITO TRIBUTÁRIO', 228), ('DIREITO DO CONSUMIDOR', 86), ('EXECUÇÃO PENAL', 68), ('DIREITO CONSTITUCIONAL', 58), ('DIREITO PREVIDENCIÁRIO', 55), ('DIREITO EMPRESARIAL', 41), ('DIREITO AMBIENTAL', 38), ('DIREITO DA CRIANÇA E DO ADOLESCENTE', 34), ('DIREITO DA SAÚDE', 30), ('RECUPERAÇÃO JUDICIAL', 28), ('DIREITO INTERNACIONAL', 20), ('DIREITO FALIMENTAR', 20), ('DIREITO DIGITAL', 19), ('DIREITOS HUMANOS', 13), ('DIREITO BANCÁRIO', 12), ('DIREITO DOS GRUPOS VULNERÁVEIS', 12), ('DIREITO NOTARIAL E REGISTRAL', 11), ('DIREITO DO TRABALHO', 10), ('DIREITO ADMINISTRATIVO MILITAR', 9), ('DIREITO PROCESSUAL TRABALHISTA', 8), ('DIREITO AUTORAL', 7), ('DIREITO PROCESSUAL PENAL MILITAR', 7), ('DIREITO URBANÍSTICO', 5), ('DIREITO MARCÁRIO', 4), ('DIREITO ELEITORAL', 4), ('DIREITO ECONÔMICO', 4), ('DIREITO DA PESSOA COM DEFICIÊNCIA', 4), ('DIREITO AGRÁRIO', 3), ('DIREITO PENAL MILITAR', 3), ('DIREITO DOS POVOS ORIGINÁRIOS', 2), ('DIREITO COMERCIAL', 2), ('DIREITO DESPORTIVO', 1), ('DIREITO DA PESSOA IDOSA', 1)]
+órgãos [('TERCEIRA TURMA', 259), ('RECURSOS REPETITIVOS - AFETAÇÃO', 249), ('QUARTA TURMA', 236), ('RECURSOS REPETITIVOS', 214), ('QUINTA TURMA', 192), ('SEXTA TURMA', 175), ('PRIMEIRA TURMA', 168), ('SEGUNDA TURMA', 167), ('CORTE ESPECIAL', 55), ('PRIMEIRA SEÇÃO', 35), ('SEGUNDA SEÇÃO', 35), ('TERCEIRA SEÇÃO', 25), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO FEDERAL', 15), ('SÚMULAS', 15), ('CORTE ESPECIAL - JULGAMENTO NÃO CONCLUÍDO', 10), ('RELEVÂNCIA DA QUESTÃO FEDERAL', 6), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA - AFETAÇÃO', 6), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA', 6), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO DE DIREITO FEDERAL INFRACONSTITUCIONAL', 4), ('RECURSOS REPETITIVOS - CANCELAMENTO DE AFETAÇÃO', 4), ('RECURSOS REPETITIVOS - CANCELAMENTOS DE AFETAÇÃO', 2), ('PROPOSTA DE REVISÃO DE ENTENDIMENTO FIRMADO EM TEMA REPETITIVO', 1)]
+{"e": 914, "o": "RECURSOS REPETITIVOS", "c": "023254", "p": ["REsp 2.234.270-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 9/12/2026 (Revisão do Tema Repetitivo 1080).", "REsp 1.880.238-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.871.942-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.246-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.241-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080)."], "r": ["DIREITO ADMINISTRATIVO", "DIREITO ADMINISTRATIVO MILITAR"], "t": "Revisão de tese repetitiva alusiva ao Tema 1080. Acréscimo redacional. Extensão do entendimento firmado no Tema Repetitivo 1080/STJ ao Fundo de Saúde do Exército - FUSEX e ao Fundo de Saúde da Marinha - FUSMA. Militar. Pensionista. Direito à assistência médico-hospitalar. Aplicação do art. 50, § 2°, III, §§ 3° e 4°, da Lei n. 6.880/1980, antes da alteração promovida pela Lei n. 13.954/2019. Demonstração de dependência. Necessidade. Tese aplicada quando o instituidor faleceu antes da vigência da lei 13.954/2019. Revisão do Tema Repetitivo 1080.", "d": ["1. Não há direito adquirido a regime jurídico relativo à Assistência Médico-Hospitalar própria das Forças Armadas - benefício condicional, de natureza não previdenciária, diverso da pensão por morte e não vinculado a esta - aos pensionistas ou dependentes de militares falecidos antes ou depois da vigência da Lei n. 13.954/2019;", "2. A definição legal de \"rendimentos do trabalho assalariado\", referida no § 4º do art. 50 da Lei 6.880/1980, na sua redação original, inclui as \"pensões, civis ou militares de qualquer natureza\", conforme expressamente estabelecido no art. 16, inciso XI, da Lei n. 4.506/1964;", "3. A Administração Militar tem o poder-dever de realizar a fiscalização e verificação periódica da manutenção dos requisitos à Assistência Médico-Hospitalar, nos termos da legislação e do regulamento, respeitando o devido processo legal, não se aplicando o prazo decadencial do artigo 54 da Lei n. 9.784/1999, ante a contrariedade à lei e afronta direta aos princípios da legalidade, moralidade e eficiência, previstos no art. 37, caput, bem como o princípio da probi
+{"e": 800, "o": "PRIMEIRA TURMA", "c": "020482", "p": ["AgInt no AREsp 2.380.545-SP, Rel. Ministro Gurgel de Faria, Primeira Turma, por unanimidade, julgado em 6/2/2024."], "r": ["DIREITO ADMINISTRATIVO"], "t": "Improbidade administrativa. Interpretação do Tema 1199/STF. Alteração do art. 11 da LIA pela Lei n. 14.230/2021. Aplicação aos processos em curso.", "d": ["O entendimento firmado no Tema 1.199/STF aplica-se ao caso de ato de improbidade administrativa fundado no revogado art. 11, I, da Lei n. 8.429/1992, desde que não haja condenação com trânsito em julgado."], "a": ["Lei n. 8.429/1992 (LIA), art. 11, I (com redação dada pela Lei n. 14.230/2021)", "Tema 1199/STF"], "x": 4029, "j": "2024-02-06"}

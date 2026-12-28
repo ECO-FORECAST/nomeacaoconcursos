@@ -1,6 +1,6 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-INF: STF planilha 403 text/plain 39 bytes b'<html>\n  <h1>403 Forbidden</h1 | stj html ultima 200 text/html;charset=ISO-8859-1 464978 b'\r\n\r\n\r\n | stj html 700 200 text/html;charset=ISO-8859-1 233150 b'\r\n\r\n\r\n\r\
+STF: TJSC: 368 temas, até 368, faltam [] [('igual', 192), ('só na Bahia', 109), ('DIFERENTE', 41), ('tem suspensão', 8), ('só em SC', 7), ('sem tese Afetado', 6), ('sem tese Cancelado', 3), ('sem tese ', 2)]
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -20,4 +20,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-
+OK Informativos do STJ: 115 edições guardadas, até a 914
