@@ -138,19 +138,40 @@ def le(p):
             if j is not None:D+=[f'== {x}']+[f'{f[0]}|{f[1]}|{f[2]}|{f[3]}' for f in F[max(0,j-(1 if ME else 9)):j+(24 if ME else 4)]]
         open('robo/diag.txt','a').write('\n### '+p['arq']+'\n'+'\n'.join(D[:130]))
     diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e[:9] or 'nenhum',len(e))
-    if not e and not C:
-        os.makedirs('robo/espera',exist_ok=True);json.dump(I,open(f"robo/espera/{p['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'));diz('   espera os comentários');return None
     x=f"robo/espera/{p['arq']}.json";os.path.exists(x) and os.remove(x)
     return None if e else I
+VER='3'   # mude quando a leitura mudar: refaz todas as provas
 if __name__=='__main__':
-    os.makedirs('questoes',exist_ok=True);ix=[]
-    subprocess.run('rm -rf robo/provas_txt robo/diag.txt',shell=True)
-    for p in json.load(open('robo/provas_lista.json')):
-        s=f"questoes/{p['arq']}.json"
+    import hashlib,materia
+    os.makedirs('questoes',exist_ok=True);ix=[];subprocess.run('rm -rf robo/provas_txt robo/diag.txt',shell=True)
+    FE=json.load(open('robo/feitas.json')) if os.path.exists('robo/feitas.json') else {};NV={}
+    L=json.load(open('robo/provas_lista.json'))
+    for p in L:
+        s=f"questoes/{p['arq']}.json";c=f"robo/com-{p['arq']}.json"
+        h=hashlib.sha1((VER+json.dumps(p,sort_keys=True)+(open(c).read() if os.path.exists(c) else '')).encode()).hexdigest()[:12]
+        if FE.get(p['arq'])==h and os.path.exists(s):diz(p['arq'],'sem mudança');continue
         try:
             I=le(p)
-            if I:json.dump({'itens':I},open(s,'w'),ensure_ascii=False,separators=(',',':'))
+            if I:NV[p['arq']]=(I,h)
         except Exception as e:diz('ERRO',p['arq'],repr(e)[:300])
+    sem=[a for a,(I,_) in NV.items() if any(not q.get('m') for q in I)]
+    # primeiro grava as comentadas: elas também servem de treino
+    for a,(I,h) in NV.items():
+        if a not in sem:json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'));FE[a]=h
+    if sem:
+        try:
+            LIM,M=materia.treina(diz)
+            for a in sem:
+                I,h=NV[a];d=0
+                for q,(m,c) in zip(I,M.diz([materia.txt(q) for q in I])):
+                    if not q.get('m'):q['m']=m if c>=LIM else materia.DUV;d+=c<LIM
+                diz(a,'| disciplina dada pelo robô;',d,'em conferência de',len(I));diz('   ',' '.join(f"{q['n']}:{''.join(w[0] for w in q['m'].replace('Direito ','').split()) if q['m']!=materia.DUV else '?'}" for q in I))
+                json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'));FE[a]=h
+        except Exception as e:
+            import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
+    for p in L:
+        s=f"questoes/{p['arq']}.json"
         if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':p['n']})
-    json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0)
+    json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0);json.dump(FE,open('robo/feitas.json','w'),indent=0)
+    diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas')
     open('robo/rel_provas.txt','w').write('\n'.join(R))
