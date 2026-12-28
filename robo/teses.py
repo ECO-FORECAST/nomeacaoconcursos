@@ -22,18 +22,18 @@ def limpo(t):
 
 
 def le(g):
-    import requests
+    import urllib.request
     er = []
     for u in CSVS:
         try:
-            q = requests.get(u, timeout=120, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) NomeacaoConcursos/1.0 (+https://nomeacaoconcursos.com.br)'})
-            er.append(q.status_code)
-            b = q.content
-            if q.ok and b'numeroPrecedente' in b[:3000]:
+            q = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) NomeacaoConcursos/1.0 (+https://nomeacaoconcursos.com.br)'}), timeout=120)
+            b = q.read()
+            er.append(q.status)
+            if b'numeroPrecedente' in b[:3000]:
                 yield u, b
         except Exception as e:
             er.append(repr(e)[:90])
-    if not any(e == 200 for e in er):
+    if 200 not in er:
         raise RuntimeError(f'STJ não abriu: {er}')
 
 
@@ -84,7 +84,7 @@ def stf_ver(g, S, rel, dia):
         try:
             P = Z.paginas(g, u)
             open(f'robo/bruto/stf_{k}.txt', 'w').write('\n'.join(f'@@{i + 1}\n{p}' for i, p in enumerate(P)))
-            R.append(f'{k}: {len(P)} páginas, {sum(map(len, P))} letras; ' + ' / '.join(P[0].split('\n')[:14])[:600])
+            R.append(f'{k}: {len(P)} páginas, {sum(map(len, P))} letras; ' + ' / '.join(P[0].split('\n')[:14])[:300] + ' ...... ' + ' / '.join(P[-1].split('\n')[:60])[:1800])
         except Exception as e:
             R.append(f'{k}: falhou {str(e)[:160]}')
     open('robo/rel_stf.txt', 'w').write('\n'.join(R))
