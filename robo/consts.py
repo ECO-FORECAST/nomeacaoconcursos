@@ -19,6 +19,15 @@ UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-fed
 def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
+    if '/bdsf/bitstream' in u:
+        n=re.search(r'/id/(\d+)/',u)[1];c=f'robo/bruto/b_{n}.txt'
+        if os.path.exists(c) and os.path.getsize(c)>100000:return f'200 pdf (cópia de {n})',open(c).read().split('\n')
+        for k in range(3):   # abre a ficha do livro, como qualquer visitante, e só depois o arquivo
+            try:
+                g.goto(f'https://www2.senado.leg.br/bdsf/handle/id/{n}',wait_until='load',timeout=90000);g.wait_for_timeout(4000)
+                P=Z.paginas(g,u);L=[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')];open(c,'w').write('\n'.join(L));return f'200 pdf {len(P)} páginas',L
+            except Exception as x:st='erro '+str(x)[:200];g.wait_for_timeout(8000)
+        return st,[]
     try:
         r=g.goto(u,wait_until='domcontentloaded',timeout=50000);st=r.status if r else 0;ct=(r.headers.get('content-type','') if r else '')
     except Exception as x:
@@ -389,8 +398,11 @@ def PDF(uf,fim=r'(?i)^(Pal[aá]cio|Sala das|Sala de|Plen[aá]rio|Mesa da|Este te
     f.__name__=uf;return f
 BD='https://www2.senado.leg.br/bdsf/bitstream/handle/id/'
 UF.update({'RR':[BD+'70439/Constituicao_Estado_RR.pdf?sequence=8&isAllowed=y'],'AP':[BD+'70441/Constituicao_Estado_AP.pdf?sequence=8&isAllowed=y'],'MA':[BD+'70443/Constituicao_Estado_MA.pdf?sequence=15&isAllowed=y'],'MT':[BD+'70444/Constituicao_Estado_MT.pdf?sequence=5&isAllowed=y'],'PB':[BD+'70448/Constituicao_Estado_PB.pdf?sequence=8&isAllowed=y'],'RS':[BD+'70451/Constituicao_Estado_RS.pdf?sequence=13&isAllowed=y'],'SC':[BD+'70453/Constituicao_Estado_SC.pdf?sequence=9&isAllowed=y'],'SE':[BD+'70454/Constituicao_Estado_SE.pdf?sequence=12&isAllowed=y']})
+UF.update({'ES':[BD+'70429/Constituicao_Estado_ES.pdf?sequence=8&isAllowed=y'],'CE':[BD+'70432/Constituicao_Estado_CE.pdf?sequence=9&isAllowed=y'],'MG':[BD+'70446/Constituicao_Estado_MG.pdf?sequence=11&isAllowed=y'],'AL':[BD+'70455/Constituicao_Estado_AL.pdf?sequence=5&isAllowed=y'],'RN':[BD+'70437/Constituicao_Estado_RN.pdf?sequence=11&isAllowed=y'],'RR':['https://atos.tjrr.jus.br/atos/detalhar/11'],
+ 'PI':['https://www.tcepi.tc.br/wp-content/uploads/2025/09/Constituicao-do-Estado-do-Piaui-de-1989.pdf']})
+def RR(L):return corta(vence(limpa(L[next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)):],RR,JUIZG),RR),r'(?i)^(Pal[aá]cio|Sala das|Boa Vista)|^Este texto|05/10/1989\W*$|31/12/1991\W*$',f=RR)
 PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
-PRONTOS.update({x:PDF(x) for x in('RR','AP','MA','MT','PB','RS','SC','SE','RO','RN')})
+PRONTOS['RR']=RR;PRONTOS.update({x:PDF(x) for x in('AP','MA','MT','PB','RS','SC','SE','RO','RN','ES','CE','MG','AL','PI')})
 CONF={'SP','PR','BA','DF','MS','AM','PE'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
@@ -463,7 +475,7 @@ def fontes(g,S,rel,dia):
         except Exception as x:R.append(f'- {t[:60]} | {h} falhou {str(x)[:70]}')
     open('robo/rel_fontes.txt','w').write('\n'.join(R));rel.append(f'fontes: {len(K)}')
 
-OUT={'RO':'https://www.al.ro.leg.br/downloads/constituicao-do-estado-de-rondonia'}
+OUT={}
 def amostra(P):
     T='\n'.join(P);E=[int(x) for x in re.findall(r'(?i)(?:Emendas? (?:Constituciona(?:l|is)|à Constituição)(?: Estadual)?|\bE\.?C\.?)[\s,]*(?:n[.º°o˚ ]*)?0*(\d{1,3})\b(?!\d*\.\d)',T) if int(x)<200]
     L=T.split('\n');N=[l for l in L if re.search(r'(?i)emenda const|\bEC\b',l)]
@@ -472,15 +484,18 @@ def senado(g,S,rel,dia):
     """catálogo da Biblioteca do Senado: uma página por constituição estadual"""
     import sumulas as Z
     os.makedirs('robo/bruto',exist_ok=True);R=[]
-    for n in [*range(70424,70439),70440,*range(70445,70448),70449,70450,70455,70456]:
+    for n in [70430,70431,70440,70447,70449,70424,70432,70438,70450,70455]:
         try:
-            pg=g.context.new_page();r=pg.goto(f'https://www2.senado.leg.br/bdsf/handle/id/{n}',wait_until='load',timeout=60000);pg.wait_for_timeout(2500)
-            t=pg.evaluate("()=>document.body.innerText");h=pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>/bitstream/.test(h)&&/pdf/i.test(h))");pg.close()
+            pg=g.context.new_page();r=pg.goto(f'https://www2.senado.leg.br/bdsf/handle/id/{n}',wait_until='load',timeout=120000);pg.wait_for_timeout(2500)
+            t=pg.evaluate("()=>document.body.innerText");h=sorted({*pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>/bitstream/.test(h)&&/pdf/i.test(h))")},key=lambda z:('Constituicao' not in z,z));pg.close()
             m=re.search(r'(?i)constitui[cç][aã]o do estado[^\n]{0,60}|lei org[aâ]nica[^\n]{0,60}',t);a=re.search(r'(?i)[^\n.]{0,60}(?:atualizad|at[eé] a emenda)[^\n]{0,120}',t)
-            R.append(f'## {n} {r.status} {m[0] if m else t[:80]!r} | {a[0] if a else "?"} | {sorted(set(h))}')
+            R.append(f'## {n} {r.status} {m[0] if m else t[:80]!r} | {a[0] if a else "?"} | {h}')
             if h and m:
                 try:P=Z.paginas(g,h[0]);open(f'robo/bruto/s_{n}.txt','w').write('\n'.join(P));R.append('   '+amostra(P))
                 except Exception as x:R.append('   pdf falhou '+str(x)[:150])
+                for w in h[1:]:
+                    try:R.append('   EMENDAS '+w.split('/')[-1]+': '+re.sub(r'\s+',' ',' '.join(Z.paginas(g,w)))[:14000])
+                    except Exception as x:R.append('   emenda falhou '+str(x)[:150])
         except Exception as x:R.append(f'## {n} erro {str(x)[:90]}')
     for k,u in OUT.items():
         try:
