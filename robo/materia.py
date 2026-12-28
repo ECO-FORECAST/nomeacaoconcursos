@@ -52,7 +52,9 @@ class Mod:
 def treina(diz):
     X,Y,W=corpus();N=nossas();diz('disciplinas: corpus',len(X),'textos; questões conferidas',sum(len(q) for _,q in N))
     R=[];lim=1.01
-    if len(N)>2:
+    ch=str(sum(len(q) for _,q in N))+'/'+str(len(X)//500);FL='robo/materia.json';ja=json.load(open(FL)) if os.path.exists(FL) else {}
+    if ja.get('ch')==ch:lim=ja['lim'];diz('   certeza mínima já medida:',lim)
+    elif len(N)>2:
         from collections import Counter
         er=Counter()
         for a,q in N:
@@ -61,4 +63,5 @@ def treina(diz):
         diz('   teste (cada prova conferida fora do treino): acerto',f'{sum(o for _,o in R)/len(R):.1%}','|',' '.join(f'certeza>={k}: {sum(o for c,o in R if c>=k)/max(1,sum(c>=k for c,_ in R)):.1%} em {sum(c>=k for c,_ in R)/len(R):.0%};' for k in(.6,.8,.9,.95,.99)));diz('   trocas:',er.most_common(14))
     if R:lim=next((k for k in(.5,.6,.7,.8,.9,.95,.98,.99,.995) if sum(c>=k for c,_ in R)>30 and sum(o for c,o in R if c>=k)/sum(c>=k for c,_ in R)>=.93),1.01)
     diz('   certeza mínima para dar a disciplina:',lim)
+    if R:json.dump({'ch':ch,'lim':lim},open(FL,'w'))
     O=[x for _,r in N for x in r];return lim,Mod(X+[t for t,_ in O],Y+[y for _,y in O],W+[2.]*len(O))

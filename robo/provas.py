@@ -21,7 +21,7 @@ def linhas(P):
         else:o.append([y,[w]])
     return [(y,sorted(l)) for y,l in o]
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
-TIT=re.compile(r'^\W*(PROVAS? (ESCRITAS? )?OBJETIVAS?( PRELIMINAR| P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES))\W*$')
+TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
@@ -128,10 +128,21 @@ def le(p):
         if len(G)!=P['n']:e.append(f'gabarito com {len(G)} de {P["n"]}')
         if not df:e.append('gabarito não é o definitivo')
         I+=K;g.update(G);n0=N
+    ruim={}
     for q in I:
-        if len(q['q'])<(15 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
-        if not ME and len(q['tx'])<25:e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
-        if ME and (len(q['o'])!=NA[0] or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
+        if re.fullmatch(r'\W*\d{0,3}\W*',q['tx']):q['tx']=''   # número de página
+        if not ME:q['q']=re.sub(r'(?<=[.?!”"]) (?:[A-ZÀ-Ý]{2,}[ ,–-]*){1,9}$','',q['q'])   # nome da matéria seguinte
+        if len(q['q'])<(8 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):ruim[q['n']]=repr(q['q'][-60:])
+        if not ME and 0<len(q['tx'])<25:ruim[q['n']]='comando '+repr(q['tx'][-60:])
+        if ME and (len(q['o'])!=NA[0] or not all(q['o'])):ruim[q['n']]=f"{len(q['o'])} alternativas: {q['q'][-40:]!r}"
+    if ruim and len(ruim)<=max(2,len(I)//25) and not e:
+        # poucas questões mal lidas: ficam de fora, junto com as que dependem do mesmo trecho, e o resto da prova entra
+        fora=set(ruim)
+        for n in ruim:
+            v=next((q for q in I if q['n']==n+1),None)
+            if v:fora|={q['n'] for q in I if q['n']>n and q['n']<=n+12 and (q['tx']==v['tx'] and v['tx'] or q is v)}
+        diz('   deixadas de fora:',sorted(fora),ruim);I=[q for q in I if q['n'] not in fora]
+    else:e+=[f'item {n}: {t}' for n,t in ruim.items()]
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
         x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c='ABCDE'.index(x) if ME and x else {'C':0,'E':1}.get(x))

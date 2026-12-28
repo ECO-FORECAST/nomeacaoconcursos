@@ -1082,22 +1082,6 @@
   "uf": "Espírito Santo"
  },
  {
-  "arq": "tc-df-24-procurador",
-  "nome": "Cebraspe, 2024, Tribunal de Contas do Distrito Federal, Procurador do Ministério Público de Contas",
-  "banca": "Cebraspe",
-  "org": "Tribunal de Contas do Distrito Federal",
-  "ano": 2024,
-  "cargo": "Procurador do Ministério Público de Contas",
-  "nivel": "Superior",
-  "form": "Direito",
-  "at": "Ministério Público",
-  "pag": "https://www.cebraspe.org.br/concursos/TC_DF_24_PROCURADOR",
-  "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_24_PROCURADOR/arquivos/013_TCDF_PROCURADOR_001_01.PDF",
-  "gab": "https://cdn.cebraspe.org.br/concursos/TC_DF_24_PROCURADOR/arquivos/GAB_DEFINITIVO_013_TCDF_PROCURADOR_001_01.PDF",
-  "car": "Ministério Público de Contas",
-  "uf": "Distrito Federal"
- },
- {
   "arq": "tc-df-20-procurador-p1",
   "nome": "Cebraspe, 2020, Tribunal de Contas do Distrito Federal, Procurador do Ministério Público de Contas (P1)",
   "banca": "Cebraspe",
@@ -1352,22 +1336,6 @@
   "gab": "https://cdn.cebraspe.org.br/concursos/TRF5_17_JUIZ/arquivos/Gab_Definitivo_350_TRF5_001_01.pdf",
   "car": "Magistratura",
   "uf": "Nacional"
- },
- {
-  "arq": "dp-df-19-defensor",
-  "nome": "Cebraspe, 2019, Defensoria Pública do Distrito Federal, Defensor",
-  "banca": "Cebraspe",
-  "org": "Defensoria Pública do Distrito Federal",
-  "ano": 2019,
-  "cargo": "Defensor Público",
-  "nivel": "Superior",
-  "form": "Direito",
-  "at": "Defensoria",
-  "pag": "https://www.cebraspe.org.br/concursos/DP_DF_19_DEFENSOR",
-  "pdf": "https://cdn.cebraspe.org.br/concursos/DP_DF_19_DEFENSOR/arquivos/459_DPDF_001_00_MATRIZ_C_JUST.PDF",
-  "gab": "https://cdn.cebraspe.org.br/concursos/DP_DF_19_DEFENSOR/arquivos/GAB_DEFINITIVO_459_DPDF_001_MATRIZ_VF.PDF",
-  "car": "Defensoria Pública",
-  "uf": "Distrito Federal"
  },
  {
   "arq": "mp-ap-21-promotor",
