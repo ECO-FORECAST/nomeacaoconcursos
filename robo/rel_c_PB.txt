@@ -1,15 +1,6 @@
 emendas citadas: [53, 54, 55, 56, 57, 59, 103, 132]
-=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['59-A §5', '87 IV', '89 §2', '201 VI']; letras 268169 -> 269386; repetidos 0
-  SEM ROTULO 7: 49, de 2021)
-  SEM ROTULO 7: 2021)
-  SEM ROTULO 13: 05, de 1994)
-  SEM ROTULO 30: 18, de 2003)
-  SEM ROTULO 30: 2003)
-  SEM ROTULO 30: 18, de 2003)
-  SEM ROTULO 30: 2003)
-  SEM ROTULO 34: 2020)
-  notas 381; exemplos: rcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49, de ## e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional nº 18)
-  FORMA 2x (Incluído pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 267871 -> 269075; repetidos 0
+  notas 380; exemplos: oporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49) ## e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional nº 18)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 18)
   FORMA 1x (Renumerado pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
   FORMA 1x (Incluído pela Emenda Constitucional nº 60, de 18/06/2025)
@@ -21,5 +12,5 @@ emendas citadas: [53, 54, 55, 56, 57, 59, 103, 132]
   EMENDA 0 172+: 
   corte: ['Art. 85. Esta Constituição entra em vigor na data de sua promulgação. (Renumerado pela Emenda Constitucional n° 53, de 2023) JOÃO PESSOA, 05 de outubro de 1989 - JOÃO FERNANDES DA SILVA, Presidente - PÉRICLES CARNEIRO VILHENA, 1°. Vice-Presidente - CARLOS CANDEIA PEREIRA, 2°. Vice-Presidente - ANTÔNIO AUGUSTO ARROXELAS MACEDO,
   cab: # ## Constituição do Estado da Paraíba - atualizada até a EC n° #/#
-  baixos: n° 18, de 2003) ## n° 18, de 2003) ## de 2003) ## n° 24, de 2007) ## de 2002)
+  baixos: da lei.
   fim: ('obs', '(Redação dada pela Emenda Constitucional nº 53, de 2023)') / Art. 85. Esta Constituição entra em vigor na data de sua promulgação. JOÃO PESSOA, 05/10/1989 - JOÃO FERNANDES DA SILVA, Presidente - PÉRICL / ('obs', '(Renumerado pela Emenda Constitucional nº 53, de 2023)')

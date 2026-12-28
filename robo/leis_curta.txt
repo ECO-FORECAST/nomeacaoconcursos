@@ -1,26 +1,9 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287042 -> 288463; repetidos 5
-=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69504 -> 69456; repetidos 1
-=== OK Constituição do Acre: 229 partes, até 223, faltam [], [] ['137 III']; letras 181727 -> 182481; repetidos 1
-=== OK ADCT do Acre: 44 partes, até 43, faltam [], [] []; letras 21199 -> 21151; repetidos 0
 === OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184932 -> 186155; repetidos 0
 === OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13472 -> 13424; repetidos 0
-=== REPROVADA Constituição do Espírito Santo: 296 partes, até 283, faltam [95, 273, 279, 280], ['faltam artigos [95, 273, 279, 280]', 'rubrica longa no art. 281: [Parágrafo único. As Prefeituras Municipais deverão manifest'] ['56 XXVI', '91 XVIX', '91 XX', '100-A VII', '122 §5', '128 §5', '146 §2', '186 §3', '216 §2', '32 com 18509 letras', '1 rubricas (281: [Parágrafo único. As Prefeituras Municipais deverão manifest)']; letras 301713 -> 302126; repetidos 1
-=== REPROVADA ADCT do Espírito Santo: 62 partes, até 65, faltam [33, 34, 41], ['faltam artigos [33, 34, 41]', 'rubrica longa no art. 14: [Parágrafo único. Aos juízes de paz é estendido o benefício '] ['1 rubricas (14: [Parágrafo único. Aos juízes de paz é estendido o benefício )']; letras 27090 -> 26512; repetidos 0
-=== OK Constituição de Sergipe: 285 partes, até 281, faltam [], [] []; letras 230427 -> 231800; repetidos 0
-=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 28743 -> 28695; repetidos 0
-=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '204 II', '270 XV', '285 VII']; letras 319375 -> 321673; repetidos 2
-=== OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
-=== REPROVADA Constituição do Maranhão: 292 partes, até 276, faltam [160], ['faltam artigos [160]', 'rubrica longa no art. 136-A: I - plano plurianual; II - as diretrizes orçamentárias; III '] ['22 §4', '1 rubricas (136-A: I - plano plurianual; II - as diretrizes orçamentárias; III )']; letras 229813 -> 226461; repetidos 0
-=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31925 -> 31805; repetidos 0
-=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['59-A §5', '87 IV', '89 §2', '201 VI']; letras 268169 -> 269386; repetidos 0
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 267871 -> 269075; repetidos 0
 === OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33260 -> 33212; repetidos 0
-=== REPROVADA Constituição do Rio Grande do Norte: 148 partes, até 140, faltam [32, 38], ['faltam artigos [32, 38]', '130 linhas de fora: § 6º A incorporação de Deputado às Forças Armadas, embora mi / § 8º Os Deputados que forem demandados judicialmente podem r / Da Cultura Art. 143. O Estado garante a todos o pleno exercí / § 1º O Estado protege as manifestações das culturas populare', 'rubrica longa no art. 39: § 1º Desde a expedição do diploma, os Deputados Estaduais nã'] ['19 VIII', '26 II', '29 II', '73 V', '95 V', '98 II', '99 III', '135 IV', '140 §1', '2 rubricas (33: Parágrafo único. Ao Poder Legislativo é assegurada autonomia | 39: § 1º Desde a expedição do diploma, os Deputados Estaduais nã)']; letras 230233 -> 206169; repetidos 55
-=== REPROVADA ADCT do Rio Grande do Norte: 35 partes, até 36, faltam [34], ['faltam artigos [34]'] []; letras 17617 -> 17569; repetidos 0
-=== REPROVADA Constituição de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 195293 -> 0; repetidos 283
-=== REPROVADA ADCT de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 19233 -> 0; repetidos 0
-diarios 39
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
