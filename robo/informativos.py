@@ -218,8 +218,8 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
         R.append(json.dumps(A[n]['itens'][0], ensure_ascii=False)[:2500])
     open('robo/rel_infstj.txt', 'w').write('\n'.join(R))
     import julgados
-    I, ED, M, LE = julgados.monta()
-    R.append(f'montado: {len(I)} julgados, {len(ED)} informativos; matérias ' + ', '.join(f'{k} {v}' for k, v in M.most_common()))
+    I, EE, M, LE = julgados.monta()
+    R.append(f'montado: {len(I)} julgados, {len(EE)} informativos; matérias ' + ', '.join(f'{k} {v}' for k, v in M.most_common()))
     R.append('leis ' + ', '.join(f'{k} {sum(v.values())}' for k, v in sorted(LE.items(), key=lambda x: -sum(x[1].values()))))
     R.append('sem artigo ligado: ' + str(sum(not i.get('l') for i in I)))
     subprocess.run(['git', 'add', '-A', '--', 'julgados'])

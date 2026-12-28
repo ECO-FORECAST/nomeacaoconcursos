@@ -230,7 +230,7 @@ def paragr_stf(t):
 MAT = {'administrativo': 'Direito Administrativo', 'tributário': 'Direito Tributário', 'processual civil': 'Direito Processual Civil', 'civil': 'Direito Civil', 'consumidor': 'Direito do Consumidor', 'previdenciário': 'Direito Previdenciário', 'penal': 'Direito Penal', 'processual penal': 'Direito Processual Penal', 'eleitoral': 'Direito Eleitoral', 'trabalho': 'Direito do Trabalho', 'internacional': 'Direito Internacional', 'ambiental': 'Direito Ambiental', 'constitucional': 'Direito Constitucional'}
 
 
-SIT = r'(?:Trânsito em julgado|Transitado em julgado|Sem repercussão\s+geral|Cancelado|Afetado|Em julgamento|Mérito julgado|Julgado(?: o)? mérito|Acórdão(?: de mérito)? publicado|Tese (?:firmada|fixada)|Reconhecida(?: a)? repercussão geral|Suspenso|Sobrestado|Aguarda[^\n]{0,40}|Julgado)'
+SIT = r'(?:[Tt]rânsito\s+em\s+julgado|Transitado\s+em\s+julgado|Sem\s+repercussão\s+geral|Cancelado|Afetado|Em\s+julgamento|Mérito\s+julgado|Julgado(?:\s+o)?\s+mérito|Acórdão(?:\s+de\s+mérito)?\s+publicado|Tese\s+(?:firmada|fixada)|Reconhecida(?:\s+a)?\s+repercussão\s+geral|Suspenso|Sobrestado|Aguarda[^\n]{0,40}|Julgado)'
 MA = '(?:' + '|'.join(sorted(MAT, key=len, reverse=True)) + ')'
 
 
@@ -303,7 +303,7 @@ def stf(g, S, rel, dia, publica=False):
             R.append(f'{k} {inf[:200]} linhas {len(A)}, temas {q}')
         except Exception as e:
             R.append(f'{k} falhou {e!r}'[:300])
-    lig = lambda t: t.replace('(cid:415)', 'ti')
+    lig = lambda t: t.replace('(cid:415)', 'ti').replace('(cid:417)', 'tí').replace('(cid:304)', 'fí')
     for b in B.values():
         for k in b:
             b[k] = lig(b[k])
