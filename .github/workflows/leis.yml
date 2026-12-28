@@ -22,5 +22,5 @@ jobs:
       - run: |
           git config user.name robo-leis
           git config user.email robo@users.noreply.github.com
-          git add leis.json lei-*.json robo
-          git diff --cached --quiet || (git commit -m "Leis atualizadas" && git pull --rebase && git push)
+          git add -A leis.json lei-*.json robo
+          git diff --cached --quiet || (git commit -m "Leis atualizadas" && for i in 1 2 3 4 5 6; do git pull --rebase && git push && exit 0; sleep 10; done; exit 1)
