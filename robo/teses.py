@@ -243,10 +243,11 @@ def le_tjsc(P):
     X = {}
     for x in L:
         u = max(X, default=0)
+        x = re.sub(r'^(\d{1,4}) (RE|ARE|AI)(?=\d)', r'\1 \2 ', x)
         m = re.match(r'^(\d{1,4}|\d\.\d{3})(?: +(.*))?$', x)
         v = int(m[1].replace('.', '')) if m else 0
-        if m and v == u + 1 and (not m[2] or re.match(r'(?:RE|ARE|AI|HC|TEMA|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]) or v > 1):
-            if m[2] is None or re.match(r'(?:RE|ARE|AI|HC|TEMA|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]):
+        if m and (v == u + 1 or v == u + 2 and re.match(r'(?:RE|ARE|AI) \d', m[2] or '')) and (not m[2] or re.match(r'(?:RE|ARE|AI|HC|TEMA|Vinculado|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]) or v > 1):
+            if m[2] is None or re.match(r'(?:RE|ARE|AI|HC|TEMA|Vinculado|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]):
                 X[v] = [m[2] or '']
                 continue
         if u:
@@ -261,12 +262,16 @@ def le_tjsc(P):
         d['proc'] = m[1].replace('RE-', 'RE ').replace('ARE-', 'ARE ') if m else ''
         r = t[m.end():].strip() if m else t
         k = [x for x in re.finditer(r'(?:(?<=^)|(?<=\n)|(?<=[.?)”"] )|(?<= ))' + SIT + r'(?=\s|$)', r)]
+        k0 = k
         k = [x for x in k if x.start() == 0 or r[x.start() - 1] == '\n' or r[:x.start()].rstrip()[-1:] in '.?)”";']
-        if k:
+        k = k or [x for x in k0 if re.match(r'\s*\n', r[x.end():x.end() + 3])][:1]
+        if re.match(r'(?:TEMA )?(?:CANCELADO|Cancelado|Vinculado)', r):
+            d.update(desc='' if r.startswith('TEMA') else une(r.split('Cancelado')[0]), sit='Cancelado', tese='')
+        elif k:
             d['desc'] = une(r[:k[0].start()])
             d['sit'] = une(k[0][0])
             c = r[k[0].end():].strip()
-            mm = re.search(r'(?:(?<=\n)|^)((?:' + MA + r'(?:\s*-\s*|\s+|$))+)$', c)
+            mm = re.search(r'(?:(?<=\n)|(?<=[.;”"] )|^)((?:' + MA + r'(?:\s*-\s*|\s+|$))+)$', c)
             if mm:
                 d['mat'] = re.findall(MA, mm[1])
                 c = c[:mm.start()].strip()
@@ -298,41 +303,57 @@ def stf(g, S, rel, dia, publica=False):
             R.append(f'{k} {inf[:200]} linhas {len(A)}, temas {q}')
         except Exception as e:
             R.append(f'{k} falhou {e!r}'[:300])
+    lig = lambda t: t.replace('(cid:415)', 'ti')
+    for b in B.values():
+        for k in b:
+            b[k] = lig(b[k])
+    R.append('letras perdidas BA ' + str(Counter(x for b in B.values() for x in re.findall(r'.{0,12}\(cid:\d+\).{0,8}', ' '.join(b.values()))).most_common(12)))
     nz = lambda t: re.sub(r'[^a-z0-9]', '', une(t).lower())
+    import difflib
     C = Counter()
     D = []
-    for n in ns:
-        o = O[n]
-        b = B.get(n)
-        t = o['tese']
-        nt, nb = nz(t), nz(b['tese']) if b else ''
-        if not o['sit']:
-            D.append(f'  SEM SITUAÇÃO {n}: {une(o["cru"])[:250]}')
-        if nb and nt and nb == nt:
-            o['v'] = 'igual'
-        elif nb and nt and nt.endswith(nb):
-            o['v'] = 'tem suspensão'
-            o['susp'] = 1
-        elif nb and nt:
-            o['v'] = 'DIFERENTE'
-            D.append(f'  DIFERENTE {n} [{o["sit"]} / {b["rg"]}]\n     SC: {une(t)[:700]}\n     BA: {une(b["tese"])[:700]}')
-        elif nb:
-            o['v'] = 'só na Bahia'
-            D.append(f'  SÓ BA {n} [{o["sit"]} / {b["rg"]}]: {une(b["tese"])[:300]}')
-        elif nt:
-            o['v'] = 'só em SC'
-            D.append(f'  SÓ SC {n} [{o["sit"]}] {"(BA: " + b["rg"] + ")" if b else ""}: {une(t)[:500]}')
+    for n in range(1, max(max(O), max(B)) + 1):
+        o, b = O.get(n), B.get(n)
+        if not o or not b:
+            C['só ' + ('TJBA' if b else 'TJSC' if o else 'nenhum') + ' ' + (o['sit'] if o else '')] += 1
+            if not o and b:
+                D.append(f'  FALTA EM SC {n}: {b["sit"]} {une(b["tese"])[:80]}')
+            elif not o:
+                D.append(f'  EM NENHUMA {n}')
+            elif une(o['tese']):
+                D.append(f'  NOVA {n} [{o["sit"]}] {o.get("mat")}: {une(o["tese"])[:900]}')
+            continue
+        t, u = une(o['tese']), une(b['tese'])
+        sem_rg = 'negada' in b['rg'] or 'ancelad' in b['rg']
+        if sem_rg != (o['sit'] in ('Sem repercussão geral', 'Cancelado')):
+            D.append(f'  SITUAÇÃO {n}: SC {o["sit"]} / BA {b["rg"]} {b["sit"]} | {t[:200]} | {u[:200]}')
+        if sem_rg:
+            C['sem RG ou cancelado'] += 1
+            continue
+        a1, b1 = nz(t), nz(u)
+        if a1 == b1:
+            C['igual'] += 1
+        elif not a1:
+            C['só BA tem tese'] += 1
+            D.append(f'  SC SEM TESE {n} [{o["sit"]}]: {u[:160]}')
+        elif not b1:
+            C['só SC tem tese'] += 1
+            D.append(f'  BA SEM TESE {n} [{b["rg"]}]: {t[:500]}')
+        elif a1.endswith(b1) and re.search(r'suspen|1\.035', t[:len(t) - len(u) + 5]):
+            C['igual, com suspensão'] += 1
         else:
-            o['v'] = 'sem tese ' + o['sit']
-        C[o['v']] += 1
+            q = difflib.SequenceMatcher(None, a1, b1, autojunk=False).ratio()
+            if q > .985 and re.findall(r'\d+', a1) == re.findall(r'\d+', b1):
+                C['quase igual'] += 1
+            else:
+                C['diferente'] += 1
+                M = [x for x in difflib.SequenceMatcher(None, t, u, autojunk=False).get_opcodes() if x[0] != 'equal' and max(x[2] - x[1], x[4] - x[3]) > 3]
+                D.append(f'  DIF {n} {q:.3f}: ' + ' ¦ '.join(f'SC«{t[x[1]:x[2]][:260]}» BA«{u[x[3]:x[4]][:260]}»' for x in M[:4]))
     R.append('conferência ' + str(C.most_common()))
     R.append('situações SC ' + str(Counter(o['sit'] for o in O.values()).most_common(30)))
-    R.append('matérias SC ' + str(Counter(' + '.join(o.get('mat', ['?'])) for o in O.values()).most_common(60)))
-    R.append('ramos BA ' + str(Counter(b['ramo'] for b in B.values()).most_common(40)))
-    R.append('RG BA ' + str(Counter(b['rg'] for b in B.values()).most_common(40)))
-    R.append('situações BA ' + str(Counter(b['sit'] for b in B.values()).most_common(20)))
-    R.append('sem matéria ' + str([(n, une(O[n]['cru'])[-80:]) for n in ns if not O[n].get('mat')][:40]))
-    R.append('maiores ' + str(sorted(((len(o['cru']), n) for n, o in O.items()), reverse=True)[:25]))
+    R.append('sem matéria ' + str([(n, une(O[n]['cru'])[-60:]) for n in ns if not O[n].get('mat') and O[n]['sit'] != 'Cancelado'][:40]))
+    R.append('sem situação ' + str([(n, une(O[n]['cru'])[:200]) for n in ns if not O[n]['sit']][:30]))
+    R.append('maiores ' + str(sorted(((len(o['cru']), n) for n, o in O.items()), reverse=True)[:12]))
     R += D
     json.dump(O, open('robo/bruto/stf_tjsc.json', 'w'), ensure_ascii=False, indent=0)
     json.dump(B, open('robo/bruto/stf_tjba.json', 'w'), ensure_ascii=False, indent=0)

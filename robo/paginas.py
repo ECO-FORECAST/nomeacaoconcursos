@@ -176,6 +176,45 @@ def teses(l, sl, itens, dia):
     return feitas
 
 
+def informativos(feitas):
+    """uma página para cada informativo, com o que o tribunal destacou"""
+    f = RAIZ / 'julgados' / 'indice.json'
+    if not f.exists():
+        return None
+    X = json.loads(f.read_text(encoding='utf-8'))
+    extenso = {'STF': 'Supremo Tribunal Federal', 'STJ': 'Superior Tribunal de Justiça'}
+    A = {}
+    por = {}
+    for T, n, d, q, *_ in X['edicoes']:
+        a = d[:4]
+        if a not in A:
+            A[a] = json.loads((RAIZ / 'julgados' / f'a-{a}.json').read_text(encoding='utf-8'))
+        c = f'informativos/{T.lower()}-{n}'
+        por.setdefault(T, {}).setdefault(a, []).append((n, d, q, c))
+        corpo = f'<h1>Informativo {n} do {T}</h1><p class="lead">{extenso[T]}, {data(d)}. {q} {"julgado" if q == 1 else "julgados"}, com o texto que o tribunal publicou.</p><p><a class="go" href="/#i-{T.lower()}-{n}">Pesquisar e ver por matéria</a></p>'
+        mats = []
+        for j in A[a]:
+            if j['T'] != T or j['e'] != n:
+                continue
+            mats += [m for m in j['r'] if m not in mats]
+            corpo += f'<div class="art"><h2 style="font-size:21px;margin:0"><a href="/#j-{E(j["k"])}" style="color:inherit;text-decoration:none">{E(titulo(j))}</a></h2>' + (f'<p><b>{E(j["s"])}</b></p>' if j.get('s') else '') + ''.join(f'<p>{E(x)}</p>' for x in (j['d'] or [j['t']])) + f'<p class="mi">{E(" / ".join(j.get("P") or [j["p"]]))}</p><p class="mi">{E(", ".join(j["r"]))}</p></div>'
+        feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia'))
+    co = f'<h1>Informativos do STF e do STJ</h1><p class="lead">{mil(X["total"])} julgados em {mil(len(X["edicoes"]))} informativos, separados por ano. Texto dos tribunais, grátis e sem cadastro.</p><p><a class="go" href="/#juris">Pesquisar nos julgados</a></p><h2>Por matéria</h2><ul class="li">' + ''.join(f'<li><a href="/#m-{s}"><b>{E(n)}</b><span>{mil(q)} julgados</span></a></li>' for s, n, q in X['materias']) + '</ul>'
+    for T in sorted(por, reverse=True):
+        for a in sorted(por[T], reverse=True):
+            co += f'<h2>{T}, {a}</h2><ul class="li">' + ''.join(f'<li><a href="/{c}"><b>Informativo {n} do {T}</b><span>{data(d)}, {q} julgados</span></a></li>' for n, d, q, c in por[T][a]) + '</ul>'
+    feitas['informativos/'] = (None, pagina('informativos/', 'Informativos do STF e do STJ: todos por data e matéria', 'Informativos do STF e do STJ para concursos, por data, matéria e artigo de lei, com a tese de cada julgado. Grátis e sem cadastro.', co, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/')], 'jurisprudencia'))
+    return X
+
+
+def titulo(j, n=120):
+    F = re.split(r'(?<=[a-zà-ú)]{2}\.) ', j['t'] or (j['d'] or [''])[0])
+    r = F.pop(0)
+    while F and len(r + ' ' + F[0]) <= n:
+        r += ' ' + F.pop(0)
+    return re.sub(r'\s\S*$', '', r[:n]) + '…' if len(r) > n + 40 else r.rstrip('.')
+
+
 def edital(e):
     cab = E(e['org']) + (f" ({e['uf']})" if e.get('uf') and e['uf'] != 'BR' and e['uf'] not in e['org'] else '')
     p = [x for x in (e.get('cargos') and E(str(e['cargos'])), e.get('vagas') and f"Vagas: {E(str(e['vagas']))}", e.get('sal') and f"Salário: até R$ {E(str(e['sal']))}", e.get('banca') and f"Banca: {E(str(e['banca']))}") if x]
@@ -248,9 +287,11 @@ def gera(so_concursos=False):
         su, te = ([i for g in S['grupos'] if g['nome'] == n for i in g['itens'] if i[3] in L] for n in ('Súmulas', 'Teses do STF e do STJ'))
         lis = lambda X: '<ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{quantos(L[i[3]])}</span></a></li>' for i in X) + '</ul>'
         J = json.loads((RAIZ / 'juris.json').read_text(encoding='utf-8')) if (RAIZ / 'juris.json').exists() else dict(itens=[], atualizado=dia)
-        cj = '<h1>Jurisprudência do STF e do STJ para concursos</h1><p class="lead">Teses por matéria, súmulas completas, inclusive as canceladas, e julgados recentes explicados: o caso, os motivos da decisão e o artigo de lei.</p>' + ('<h2>Teses</h2>' + lis(te) if te else '') + '<h2>Súmulas</h2>' + lis(su) + '<h2>Julgados recentes</h2>' + ''.join(f'<div class="ed"><h3>{E(j["tit"])}</h3><p>{E(j["trib"])}, {E(j["proc"])}, Informativo {j["inf"]}, de {data(j["div"])}. {E(j["ramo"])}.</p><p><a href="/#j-{E(j["id"])}">Ver o julgado</a></p></div>' for j in J['itens'])
-        feitas['jurisprudencia'] = (J['atualizado'], pagina('jurisprudencia', 'Jurisprudência STF e STJ para concursos: súmulas e julgados', 'Jurisprudência para concursos: teses por matéria, súmulas do STF, STJ, TST, TSE e STM, súmulas vinculantes e julgados recentes explicados.', cj, [('Jurisprudência', 'jurisprudencia')], 'jurisprudencia'))
-        for p in ('vade-mecum', 'teses'):      # tira a página de lei que saiu do site
+        X = informativos(feitas)
+        inf = '<h2>Informativos</h2><ul class="li">' + ''.join(f'<li><a href="/informativos/{T.lower()}-{n}"><b>Informativo {n} do {T}</b><span>{data(d)}, {q} julgados</span></a></li>' for T, n, d, q, *_ in X['edicoes'][:8]) + f'<li><a href="/informativos/"><b>Todos os informativos</b><span>{mil(len(X["edicoes"]))} edições</span></a></li></ul>' if X else ''
+        cj = '<h1>Jurisprudência do STF e do STJ para concursos</h1><p class="lead">Informativos por data e matéria, teses, súmulas completas, inclusive as canceladas, e julgados explicados.</p><p><a class="go" href="/#juris">Pesquisar na jurisprudência</a></p>' + inf + ('<h2>Teses</h2>' + lis(te) if te else '') + '<h2>Súmulas</h2>' + lis(su) + '<h2>Julgados recentes</h2>' + ''.join(f'<div class="ed"><h3>{E(j["tit"])}</h3><p>{E(j["trib"])}, {E(j["proc"])}, Informativo {j["inf"]}, de {data(j["div"])}. {E(j["ramo"])}.</p><p><a href="/#j-{E(j["id"])}">Ver o julgado</a></p></div>' for j in J['itens'])
+        feitas['jurisprudencia'] = (J['atualizado'], pagina('jurisprudencia', 'Jurisprudência STF e STJ para concursos: súmulas e julgados', 'Jurisprudência para concursos: informativos por data e matéria, teses, súmulas do STF, STJ, TST, TSE e STM, súmulas vinculantes e julgados recentes explicados.', cj, [('Jurisprudência', 'jurisprudencia')], 'jurisprudencia'))
+        for p in ('vade-mecum', 'teses') + (('informativos',) if X else ()):      # tira a página de lei que saiu do site
             (RAIZ / p).mkdir(exist_ok=True)
             for x in (RAIZ / p).glob('*.html'):
                 if x.stem != 'index' and f'{p}/{x.stem}' not in feitas:
@@ -267,7 +308,7 @@ def gera(so_concursos=False):
     fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
     M = [('', dia)] + sorted(D.items(), key=lambda x: (x[0].count('/') and not x[0].endswith('/'), x[0]))
     (RAIZ / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{d}</lastmod></url>' for c, d in M) + '\n</urlset>\n', encoding='utf-8')
-    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'teses', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'], capture_output=True)
+    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'teses', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'] + [x for x in ('informativos', 'julgados') if (RAIZ / x).exists()], capture_output=True)
     return len(feitas)
 
 

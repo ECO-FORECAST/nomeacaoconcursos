@@ -168,6 +168,8 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     U = le_stj(b)
     R = [f'última edição: {U and U.get("n")}, {U and U.get("d")}, {U and len(U["itens"])} julgados; já guardadas {len(A)}']
     ult = U['n']
+    if desde is None:      # rodada da semana: só o que saiu depois da mais nova já guardada
+        desde, minutos = max(A, default=ult - 5), 15
     fila = [ult] + [n for n in range(ult - 1, desde - 1, -1) if n not in A]
     ruim = 0
 
@@ -215,5 +217,11 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     for n in (max(A), min(A)):
         R.append(json.dumps(A[n]['itens'][0], ensure_ascii=False)[:2500])
     open('robo/rel_infstj.txt', 'w').write('\n'.join(R))
+    import julgados
+    I, ED, M, LE = julgados.monta()
+    R.append(f'montado: {len(I)} julgados, {len(ED)} informativos; matérias ' + ', '.join(f'{k} {v}' for k, v in M.most_common()))
+    R.append('leis ' + ', '.join(f'{k} {sum(v.values())}' for k, v in sorted(LE.items(), key=lambda x: -sum(x[1].values()))))
+    R.append('sem artigo ligado: ' + str(sum(not i.get('l') for i in I)))
     subprocess.run(['git', 'add', '-A', '--', 'julgados'])
+    open('robo/rel_infstj.txt', 'w').write('\n'.join(R))
     rel.append(f'OK Informativos do STJ: {len(A)} edições guardadas, até a {max(A)}')
