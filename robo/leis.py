@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 28/12/2026: PA, PI e AC liberadas; notas quebradas arrumadas; ES, RN, MA, AL e RO de novo
+# rodada de 28/12/2026: PB e RR de novo, notas inteiras

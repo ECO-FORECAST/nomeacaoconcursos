@@ -550,6 +550,7 @@ def consts(g,S,rel,dia,publica=True):
             if len(T)<100000 and False:pass
             if len(T)<100000:rel.append(f'{uf}: leitura falhou, {st}');open(f'robo/rel_c_{uf}.txt','w').write(f'leitura falhou {st} {len(T)}');continue
             open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
+            PUB=[]
             for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}' if uf!='DF' else 'Lei Orgânica do DF',f'Constituição do Estado {d} {nm}' if uf!='DF' else 'Lei Orgânica do Distrito Federal',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
                 V,rep=junta(P);V=[acerta(w) for w in V];open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
                 if not lid.endswith('dt') and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
@@ -565,7 +566,9 @@ def consts(g,S,rel,dia,publica=True):
                     for q in re.findall(r'\((?:[^()]|\([^()]*\))*(?:Emenda|EC )(?:[^()]|\([^()]*\))*\)',w):F.setdefault(re.sub(r'\d+','9',q)[:120],[]).append(q)
                 R+=[f'  FORMA {len(v)}x {v[0][:170]}' for k,v in sorted(F.items(),key=lambda x:-len(x[1]))[4:9]]
                 R+=['  JUIZ '+w[-260:] for z in it or [] for w in z.get('t',[]) if re.search(r'(?i)\([^()]*inconstitu',w)][:3]
-                if publica and uf in CONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,no,UF[uf][0],it,'Constituições estaduais',nm if uf!='DF' and not lid.endswith('dt') else 'Distrito Federal' if uf=='DF' and not lid.endswith('dt') else nm if not lid.endswith('dt') else nm+', transitórias',dia,'norma',av)
+                PUB.append((it and not pr and not fal,(lid,sg,no,UF[uf][0],it,'Constituições estaduais',nm if uf!='DF' and not lid.endswith('dt') else 'Distrito Federal' if uf=='DF' and not lid.endswith('dt') else nm if not lid.endswith('dt') else nm+', transitórias',dia,'norma',av)))
+            if publica and uf in CONF and len(PUB)==2 and all(x[0] for x in PUB):      # só entra inteira: corpo e transitórias
+                for x in PUB:Z.grava(S,rel,*x[1])
             if hasattr(f,'fora'):R+=['  '+x[:240] for x in f.fora if not x.startswith(('VIVA VENCE','PARTE','SEM ROTULO','NOTA DO','VER ','RETICENCIAS')) or 'EMENDA' in x][:25]
             R+=ctx(uf,L)
             if uf=='RR':R+=['  RR10 '+repr(l[:60]) for l in L if re.match(r'\W*Art\W*10\W',l)][:14]
