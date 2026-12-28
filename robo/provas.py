@@ -28,8 +28,8 @@ def colunas(pdf):
         L=linhas(P);y0=0
         for y,l in L:
             t=' '.join(w[4] for w in l)
-            if CAB.search(t):P=[w for w in P if w not in l]
-            if not ok and re.search(r'^\W*PROVA OBJETIVA\W*$',t) and re.search(r'--',t):ok=True;y0=y+3
+            if CAB.search(t) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
+            if not ok and re.search(r'^\W*(PROVAS? OBJETIVAS?|CONHECIMENTOS ESPEC[ÍI]FICOS)\W*$',t) and re.search(r'--',t):ok=True;y0=y+3
         if not ok:continue
         P=[w for w in P if (w[1]+w[3])/2>y0]
         for c in(0,1):
@@ -59,7 +59,7 @@ def gabarito(pdf):
 def le(p):
     for k in('pdf','gab'):open(f'/tmp/{k}.pdf','wb').write(baixa(p[k]))
     t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
-    av=re.search(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
+    av=next((m for m in re.finditer(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t) if re.search(r'material|caderno|didátic|citada|desta prova|total ou parcial',m[0],re.I)),None);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
     if av and re.search(r'proibid|vedad',av[0],re.I):diz('  A BANCA PROÍBE A REPRODUÇÃO: não publicada');return None
     I=itens_ce('/tmp/pdf.pdf',p['n']);g,df=gabarito('/tmp/gab.pdf');e=[]
     if len(I)!=p['n']:e.append(f"{len(I)} itens de {p['n']}")
@@ -67,7 +67,7 @@ def le(p):
     if not df:e.append('gabarito não é o definitivo')
     for q in I:
         if len(q['q'])<30 or not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
-        if not re.search(r'julgue|assinale',q['tx']):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
+        if not re.search(r'julgue|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
         x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c={'C':0,'E':1}[x])
