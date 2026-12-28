@@ -1,4 +1,4 @@
-Rodou em 28/12/2026 12:57
+Rodou em 28/12/2026 15:58
 148 editais, 0 novos, 99 com link direto
 
 == Bancas
@@ -9,8 +9,10 @@ Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 13 edições com concurso, 0 para ler
 Diários municipais: 4
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 7 edições com concurso, 0 para ler
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 8
@@ -22,7 +24,7 @@ Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 0 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 1
-GL Consultoria: 11
+GL Consultoria: 10
 IBDO: 1
 ICAP: 2
 IESES: 1 endereços, 1 lidos, 0 aproveitados
@@ -33,7 +35,7 @@ Instituto DOM: 8
 Instituto Mais: 46 endereços, 35 lidos, 17 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 9
-MB Gestão Pública: 1
+MB Gestão Pública: 0
 MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0

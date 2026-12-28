@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-28",
- "hora": "12:57",
+ "hora": "15:58",
  "itens": [
   {
    "esf": "mun",
@@ -103,21 +103,6 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-uniao-paulista"
-  },
-  {
-   "esf": "fed",
-   "uf": "PR",
-   "org": "CRO-PR (Conselho de Odontologia)",
-   "cargos": "Procurador jurídico, contador, analista e fiscal",
-   "vagas": "12",
-   "de": "2026-11-30",
-   "ate": "2026-12-29",
-   "banca": "FGV",
-   "pag": "https://conhecimento.fgv.br/concursos/cropr",
-   "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-1-retificacao.pdf",
-   "tipo": "c",
-   "jur": 1,
-   "id": "pr-cro-pr-conselho-de-odontologia"
   },
   {
    "esf": "mun",
@@ -1222,6 +1207,21 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "sp-cirsop-consorcio-intermunicipal-de-residuos-solidos-do-oeste-paulis"
+  },
+  {
+   "esf": "fed",
+   "uf": "PR",
+   "org": "CRO-PR (Conselho de Odontologia)",
+   "cargos": "Procurador jurídico, contador, analista e fiscal",
+   "vagas": "12",
+   "de": "2026-11-30",
+   "ate": "2027-01-14",
+   "banca": "FGV",
+   "pag": "https://conhecimento.fgv.br/concursos/cropr",
+   "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-2-retificacao.pdf",
+   "tipo": "c",
+   "jur": 1,
+   "id": "pr-cro-pr-conselho-de-odontologia"
   },
   {
    "esf": "mun",
