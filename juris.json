@@ -498,9 +498,9 @@
     ]
    ],
    "cai": [
-    "No crédito tributário ilíquido reconhecido em juízo e levado à compensação administrativa, a renda se torna juridicamente disponível com o trânsito em julgado da sentença.",
-    false,
-    "O marco é o deferimento da habilitação do crédito pela Receita Federal."
+    "No crédito tributário ilíquido reconhecido em juízo, a renda fica juridicamente disponível com o deferimento da habilitação do crédito, antes mesmo da homologação da compensação.",
+    true,
+    "O marco é o deferimento da habilitação pela Receita Federal."
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
    "purl": "",
@@ -562,9 +562,9 @@
     ]
    ],
    "cai": [
-    "A gratuidade da justiça pode ser pedida em grau de recurso e, se deferida, afasta os honorários de sucumbência fixados antes do pedido.",
-    false,
-    "Pode ser pedida no recurso, mas os efeitos são ex nunc e não alcançam o que foi fixado antes."
+    "A gratuidade da justiça pode ser pedida em grau de recurso, mas não alcança os honorários de sucumbência fixados antes do pedido.",
+    true,
+    "Os efeitos são ex nunc: valem do pedido para a frente."
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
    "purl": "",
@@ -685,8 +685,8 @@
     ]
    ],
    "cai": [
-    "A vedação de extraditar brasileiro nato impede também a transferência, para o Brasil, da execução da pena imposta por outro país.",
-    false,
+    "O brasileiro nato não pode ser extraditado, mas a execução da pena imposta a ele por outro país pode ser transferida para o Brasil.",
+    true,
     "São institutos diferentes. A transferência é usada quando a extradição não cabe."
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
@@ -741,9 +741,9 @@
     ]
    ],
    "cai": [
-    "Compete à Justiça Comum julgar a ação para recompor a diretoria de sindicato que representa servidores públicos estatutários.",
-    false,
-    "A matéria é representação sindical, da Justiça do Trabalho (CF, art. 114, III)."
+    "Compete à Justiça do Trabalho julgar a ação para recompor a diretoria de sindicato, ainda que ele represente servidores públicos estatutários.",
+    true,
+    "A matéria é representação sindical (CF, art. 114, III)."
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
    "purl": "",
@@ -929,6 +929,605 @@
    ],
    "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1240.htm",
    "purl": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=5537399",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2081493",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.081.493-SP",
+   "rel": "Min. Mauro Campbell Marques",
+   "org": "Corte Especial",
+   "vot": "unanimidade",
+   "julg": "2026-10-28",
+   "ramo": "Tributário",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Fisco pode entrar na execução de outro credor mesmo sem execução fiscal",
+   "tese": "Em se tratando de concurso singular de credores ou concurso particular de preferência, é legítima a habilitação do crédito da Fazenda Pública em relação ao produto decorrente da alienação de bens do devedor, em execução movida por terceiro, independentemente de prévio ajuizamento do executivo fiscal ou da concretização da penhora. Não obstante, o levantamento do valor correspondente condiciona-se ao ajuizamento do respectivo executivo fiscal.",
+   "oficial": true,
+   "caso": "Um credor particular executa o devedor e um bem é vendido. A Fazenda, que também tem crédito, quer receber desse dinheiro. Discutia-se se ela precisava antes ter execução fiscal ou penhora sobre o bem.",
+   "porque": [
+    "A preferência do crédito tributário vem da lei material, o CTN. Falta de penhora é questão processual e não derruba essa preferência.",
+    "Sem execução fiscal, o dinheiro fica reservado para a Fazenda, no todo ou em parte.",
+    "Para levantar o valor, ela tem que ajuizar a execução fiscal e mostrar crédito certo, líquido e exigível."
+   ],
+   "doutrina": [
+    [
+     "Concurso singular e concurso universal",
+     "No singular, credores disputam o dinheiro de um bem vendido. No universal, disputam todo o patrimônio, como na falência e na insolvência civil."
+    ],
+    [
+     "Ordem de preferência",
+     "O crédito tributário passa à frente dos demais, mas fica atrás dos créditos trabalhistas e de acidente de trabalho. Aqui o STJ também ressalvou a garantia real, no limite do bem gravado."
+    ]
+   ],
+   "lei": [
+    [
+     "CTN, art. 186",
+     "ctn-186"
+    ],
+    [
+     "CPC, art. 908",
+     "cpc-908"
+    ]
+   ],
+   "cai": [
+    "A Fazenda Pública pode habilitar seu crédito na execução movida por terceiro e levantar o valor sem ajuizar execução fiscal.",
+    false,
+    "A habilitação é possível, mas o levantamento depende do ajuizamento da execução fiscal."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-rms-78960",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "RMS 78.960-RJ",
+   "rel": "Min. Gurgel de Faria",
+   "org": "Primeira Turma",
+   "vot": "unanimidade",
+   "julg": "2026-11-03",
+   "ramo": "Constitucional",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Sindicato geral não pode agir no lugar do sindicato específico que ficou parado",
+   "tese": "1) A legitimidade extraordinária sindical em mandado de segurança coletivo exige pertinência categorial entre a entidade e os integrantes da categoria representada. 2) A inércia da entidade sindical específica não transfere nem cria, por si só, legitimidade ativa concorrente para entidade genérica representar coletivamente segmento profissional distinto.",
+   "oficial": true,
+   "caso": "Um sindicato que, pelo estatuto, abrange todos os servidores do município impetrou mandado de segurança coletivo em favor de um grupo que já tinha sindicato próprio. Alegou que esse sindicato não tinha agido.",
+   "porque": [
+    "A Constituição proíbe dois sindicatos para a mesma categoria na mesma base territorial, mas não impede sindicato próprio para uma categoria com identidade própria.",
+    "Estatuto amplo não dá direito de representar todo mundo. Vale a ligação real entre o sindicato e a categoria.",
+    "Sindicato parado não é o mesmo que categoria sem sindicato."
+   ],
+   "doutrina": [
+    [
+     "Unicidade sindical",
+     "É um sindicato por categoria em cada base territorial, que não pode ser menor que um município."
+    ],
+    [
+     "Legitimidade extraordinária",
+     "É agir em juízo, em nome próprio, na defesa de direito de outras pessoas. Precisa de autorização do ordenamento."
+    ],
+    [
+     "Categoria profissional",
+     "A CLT olha para a semelhança das condições de vida que vem da profissão ou do trabalho em comum."
+    ]
+   ],
+   "lei": [
+    [
+     "CF, art. 8º, II",
+     "cf-8"
+    ],
+    [
+     "CLT, art. 511",
+     "clt-511"
+    ],
+    [
+     "CF, art. 5º, LXX",
+     "cf-5"
+    ]
+   ],
+   "cai": [
+    "A existência de sindicato específico, ainda que inerte no caso concreto, afasta a legitimidade do sindicato genérico para representar aquela categoria em mandado de segurança coletivo.",
+    true,
+    "A inércia não transfere nem cria legitimidade para a entidade genérica."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2265605",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.265.605-DF",
+   "rel": "Min. Marco Aurélio Bellizze",
+   "org": "Segunda Turma",
+   "vot": "unanimidade",
+   "julg": "2026-11-03",
+   "ramo": "Tributário",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Certidão positiva com efeito de negativa basta para concluir o arrolamento sumário",
+   "tese": "A prova da quitação dos tributos relativos aos bens e às rendas do espólio, mediante certidão positiva com efeito de negativa, é suficiente para a homologação da partilha em processo de arrolamento sumário e para a expedição do formal de partilha, respondendo os sucessores por eventual inadimplemento do crédito tributário objeto da respectiva certidão.",
+   "oficial": true,
+   "caso": "Os herdeiros queriam encerrar o inventário por arrolamento sumário. Havia débito tributário, mas com exigibilidade suspensa. A dúvida era se a certidão positiva com efeito de negativa provava a quitação exigida em lei.",
+   "porque": [
+    "O CTN dá a essa certidão os mesmos efeitos da negativa. Recusá-la seria negar vigência à lei.",
+    "Ela sai em três casos: crédito ainda não vencido, em cobrança com o juízo garantido ou com a exigibilidade suspensa.",
+    "O Fisco não fica desprotegido. Se o tributo não for pago, os sucessores respondem."
+   ],
+   "doutrina": [
+    [
+     "Arrolamento sumário",
+     "É a forma simplificada de inventário, para partilha amigável entre herdeiros capazes."
+    ],
+    [
+     "Certidão positiva com efeito de negativa",
+     "Mostra que existe débito, mas que ele não impede a regularidade fiscal naquele momento."
+    ],
+    [
+     "Sucessão tributária",
+     "Os sucessores respondem pelos tributos devidos pelo falecido e pelo espólio, nos termos do art. 131 do CTN."
+    ]
+   ],
+   "lei": [
+    [
+     "CTN, art. 206",
+     "ctn-206"
+    ],
+    [
+     "CTN, art. 192",
+     "ctn-192"
+    ],
+    [
+     "CTN, art. 131",
+     "ctn-131"
+    ],
+    [
+     "CPC, art. 659, § 2º",
+     "cpc-659"
+    ],
+    [
+     "CPC, art. 664, § 5º",
+     "cpc-664"
+    ]
+   ],
+   "cai": [
+    "Só a certidão negativa de débitos prova a quitação dos tributos do espólio para homologar a partilha no arrolamento sumário.",
+    false,
+    "A certidão positiva com efeito de negativa também serve."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2294561",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.294.561-MG",
+   "rel": "Min. Nancy Andrighi",
+   "org": "Terceira Turma",
+   "vot": "unanimidade",
+   "julg": "2026-12-01",
+   "ramo": "Consumidor",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Plataforma não pode excluir perfil sem motivo, sem aviso e sem defesa",
+   "tese": "A exclusão de perfil de usuário de aplicação de internet pela plataforma digital, quando imotivada, não notificada e realizada sem possibilidade de defesa do usuário, caracteriza ato ilícito, devendo a decisão de exclusão ser devidamente motivada, pautada em motivos razoáveis e comprovada pela plataforma, a quem recai o ônus da prova.",
+   "oficial": true,
+   "caso": "O YouTube excluiu um canal de humor alegando conteúdo sexual com menor de idade. Não houve aviso nem defesa, e a acusação não foi provada.",
+   "porque": [
+    "Excluir o perfil é a punição mais severa. Por isso pede motivo grave e razoável.",
+    "O usuário tem direito de saber qual regra violou, qual foi a conduta e como se defender. Dizer apenas que violou as políticas não basta.",
+    "A plataforma é quem tem que provar o motivo. O usuário não consegue provar que não fez.",
+    "O conteúdo alegado justificaria a exclusão, se fosse provado. Não havia prova nem indício."
+   ],
+   "doutrina": [
+    [
+     "Desplataformização",
+     "É a exclusão do usuário pela própria plataforma. É diferente de remover um conteúdo isolado."
+    ],
+    [
+     "Abuso de direito",
+     "Também é ilícito exercer um direito passando dos limites da boa-fé, dos bons costumes ou do seu fim econômico ou social."
+    ],
+    [
+     "Dano moral por descumprimento de contrato",
+     "Em regra, não vem sozinho. É preciso mostrar consequências concretas."
+    ]
+   ],
+   "lei": [
+    [
+     "Código Civil, art. 187",
+     "cc-187"
+    ],
+    [
+     "CDC, art. 6º",
+     "cdc-6"
+    ]
+   ],
+   "cai": [
+    "Na exclusão de perfil em plataforma digital, cabe ao usuário provar que não violou os termos de uso.",
+    false,
+    "O ônus é da plataforma, que deve provar a conduta e o respeito à informação e à defesa."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2244180",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.244.180-SP",
+   "rel": "Min. Nancy Andrighi",
+   "org": "Terceira Turma",
+   "vot": "unanimidade",
+   "julg": "2026-12-01",
+   "ramo": "Processo Civil",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Laudo de outro processo pode ser juntado já na fase de recurso",
+   "tese": "É possível a juntada, na fase recursal, de laudo pericial produzido em outro processo (prova emprestada), como documento novo, quando tal elemento probatório só se tornou conhecido depois da interposição da apelação e visa a corroborar os argumentos deduzidos pelo recorrente e as informações contidas nos documentos por ele acostados à petição inicial, desde que não seja considerado indispensável ao ajuizamento da ação, não altere a causa de pedir ou o pedido e tenha sido juntado de boa-fé e submetido ao contraditório.",
+   "oficial": true,
+   "caso": "Em ação sobre plano de saúde coletivo, a parte apelou e depois soube de um laudo feito no processo de outro beneficiário do mesmo contrato. O tribunal recusou o laudo porque ela não tinha pedido perícia antes. O STJ admitiu.",
+   "porque": [
+    "Os fatos eram antigos, mas o laudo só ficou conhecido depois da apelação. Por isso conta como documento novo.",
+    "O laudo reforça o que já estava na petição inicial. Não muda o pedido nem a causa de pedir.",
+    "Foi juntado de boa-fé e a outra parte pôde se manifestar."
+   ],
+   "doutrina": [
+    [
+     "Prova emprestada",
+     "É a prova feita em um processo e usada em outro. Entra como documento e exige contraditório."
+    ],
+    [
+     "Documento novo",
+     "Também é novo o documento que só ficou acessível depois. A parte deve explicar por que não o juntou antes."
+    ],
+    [
+     "Preclusão lógica",
+     "É a perda de uma faculdade por ter praticado ato incompatível com ela."
+    ]
+   ],
+   "lei": [
+    [
+     "CPC, art. 372",
+     "cpc-372"
+    ],
+    [
+     "CPC, art. 435",
+     "cpc-435"
+    ]
+   ],
+   "cai": [
+    "É possível juntar laudo pericial de outro processo depois da apelação, desde que haja boa-fé e contraditório e que ele não seja indispensável à propositura da ação.",
+    true,
+    "O laudo entra como documento novo, sem alterar o pedido nem a causa de pedir."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2106293",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.106.293-RS",
+   "rel": "Min. Ricardo Villas Bôas Cueva",
+   "org": "Terceira Turma",
+   "vot": "unanimidade",
+   "julg": "2026-12-01",
+   "ramo": "Consumidor",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Milhas entram na herança, e a cláusula que as cancela com a morte é abusiva",
+   "tese": "É abusiva, por colocar o consumidor em desvantagem exagerada, à luz do art. 51, inciso IV, do CDC, a cláusula de regulamento de programa de fidelidade que determina o encerramento da conta e o cancelamento das milhas com o falecimento do participante, vedando a transmissão dos pontos aos herdeiros.",
+   "oficial": true,
+   "caso": "O regulamento de um programa de fidelidade mandava encerrar a conta e cancelar as milhas quando o participante morresse. Discutia-se se os herdeiros tinham direito aos pontos.",
+   "porque": [
+    "Ponto que vira passagem ou produto tem valor econômico. É crédito e faz parte do patrimônio, tanto faz se foi comprado ou ganho.",
+    "O que é patrimônio passa aos herdeiros com a morte. Só não passa o que é personalíssimo.",
+    "Vantagem sem valor econômico próprio, como embarque prioritário, sala de espera e nível no programa, pode acabar com a morte.",
+    "A Turma confirmou que está superado o entendimento de 2022, que aceitava essa cláusula."
+   ],
+   "doutrina": [
+    [
+     "Saisine",
+     "Com a morte, a herança se transmite na hora aos herdeiros."
+    ],
+    [
+     "Cláusula abusiva",
+     "No CDC, é nula a cláusula que põe o consumidor em desvantagem exagerada."
+    ],
+    [
+     "Vender não é herdar",
+     "Continua valendo a decisão que aceitou proibir o titular de vender as milhas a terceiros."
+    ]
+   ],
+   "lei": [
+    [
+     "CDC, art. 51, IV",
+     "cdc-51"
+    ],
+    [
+     "Código Civil, art. 1.784",
+     "cc-1784"
+    ],
+    [
+     "Código Civil, art. 83, III",
+     "cc-83"
+    ],
+    [
+     "Código Civil, art. 1.791",
+     "cc-1791"
+    ]
+   ],
+   "cai": [
+    "Milhas conversíveis em passagens ou produtos transmitem-se aos herdeiros, mas pode ser extinta com a morte a vantagem de embarque prioritário.",
+    true,
+    "O critério é ter valor econômico próprio: as milhas têm, o embarque prioritário não."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-1728623",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 1.728.623-SP",
+   "rel": "Min. Luís Carlos Gambogi (desembargador convocado)",
+   "org": "Quarta Turma",
+   "vot": "maioria",
+   "julg": "2026-12-01",
+   "ramo": "Consumidor",
+   "trilhas": [
+    "oab"
+   ],
+   "tit": "Propaganda de comida voltada para criança é abusiva",
+   "tese": "A publicidade de alimentos dirigida, de forma explícita ou implícita, ao público infantil, aproveitando-se do desenvolvimento incompleto e da falta de senso crítico das crianças para induzi-las ao consumo, configura publicidade abusiva, nos termos do art. 37, § 2º, do Código de Defesa do Consumidor.",
+   "oficial": true,
+   "caso": "O Procon multou uma empresa por campanhas de alimentos com personagens, bonecos e atores mirins, ligando o produto a diversão e amizade. O STJ manteve a multa.",
+   "porque": [
+    "O CDC proíbe a publicidade que se aproveita da falta de julgamento e de experiência da criança.",
+    "Quem decide a compra de alimentos são os pais. Falar direto com a criança passa por cima deles.",
+    "Usar o universo lúdico infantil para vender é o que torna a propaganda abusiva, mesmo que de forma disfarçada."
+   ],
+   "doutrina": [
+    [
+     "Publicidade abusiva e enganosa",
+     "A enganosa leva a erro sobre o produto. A abusiva fere valores que a lei protege, como a condição da criança."
+    ],
+    [
+     "Publicidade como oferta",
+     "Na relação de consumo, a propaganda prepara o contrato. A criança não contrata sozinha e, por isso, não deve ser o alvo."
+    ]
+   ],
+   "lei": [
+    [
+     "CDC, art. 37, § 2º",
+     "cdc-37"
+    ],
+    [
+     "Código Civil, art. 104",
+     "cc-104"
+    ]
+   ],
+   "cai": [
+    "A publicidade de alimentos dirigida a crianças só é abusiva quando traz informação falsa sobre o produto.",
+    false,
+    "Informação falsa é caso de publicidade enganosa. A abusiva se aproveita da falta de julgamento da criança."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-aresp-3293625",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "AgRg no AREsp 3.293.625-DF",
+   "rel": "Min. Maria Marluce Caldas",
+   "org": "Quinta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-11-10",
+   "ramo": "Ambiental",
+   "trilhas": [
+    "pol"
+   ],
+   "tit": "Impedir a regeneração da mata é crime separado do de construir em área proibida",
+   "tese": "O delito do art. 48 da Lei n. 9.605/1998 é autônomo e permanente e não é absorvido por consunção pelo art. 64 da mesma Lei quando não constitui meio necessário ou fase normal do crime de construção em área não edificável.",
+   "oficial": true,
+   "caso": "A pessoa construiu em área de preservação permanente, descumpriu o embargo e ampliou a obra. A dúvida era se impedir a regeneração da vegetação ficava absorvido pelo crime de construir.",
+   "porque": [
+    "Dá para construir em área proibida sem impedir regeneração, e o impedimento pode atingir área muito maior que a da obra. São condutas diferentes.",
+    "O art. 48 é crime permanente: dura enquanto a regeneração é impedida. O do art. 64 se consuma com a construção.",
+    "O STJ já tinha decidido que era pós-fato impunível. A Turma seguiu agora a orientação da Primeira Turma do STF.",
+    "Se houvesse absorção, prescrito o crime de construir, a ocupação ilegal ficaria sem resposta penal."
+   ],
+   "doutrina": [
+    [
+     "Consunção",
+     "O crime-meio é absorvido pelo crime-fim quando é etapa necessária ou normal dele. Não basta acontecerem juntos."
+    ],
+    [
+     "Crime permanente",
+     "A consumação se prolonga no tempo. A prescrição só começa a correr quando a conduta cessa."
+    ],
+    [
+     "Proibição de proteção deficiente",
+     "O Estado também erra quando protege de menos um bem importante, como o meio ambiente."
+    ]
+   ],
+   "lei": [
+    [
+     "Lei 9.605/1998, art. 48",
+     "l9605-48"
+    ],
+    [
+     "Lei 9.605/1998, art. 64",
+     "l9605-64"
+    ],
+    [
+     "CF, art. 225",
+     "cf-225"
+    ],
+    [
+     "CP, art. 111",
+     "cp-111"
+    ]
+   ],
+   "cai": [
+    "Impedir a regeneração natural da vegetação é crime permanente e não fica automaticamente absorvido pelo crime de construir em solo não edificável.",
+    true,
+    "O art. 48 é autônomo quando não é meio necessário nem fase normal do art. 64."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2251935",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.251.935-DF",
+   "rel": "Min. Ribeiro Dantas",
+   "org": "Quinta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-10-06",
+   "ramo": "Processo Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Os 40 salários mínimos do CPC não protegem dinheiro com indício de crime",
+   "tese": "I. A impenhorabilidade de até 40 salários-mínimos prevista no art. 833, X, do CPC não incide automaticamente, por analogia, sobre valores submetidos a medida assecuratória penal quando existem indícios concretos de que constituem produto ou proveito de crime. II. A proteção do art. 833, X, do CPC pressupõe patrimônio legitimamente constituído e não estabelece reserva intangível em favor de valores cuja origem ilícita integra o objeto da persecução penal.",
+   "oficial": true,
+   "caso": "Em investigação de desvio de dinheiro público, valores foram bloqueados. A defesa pediu a liberação de até 40 salários mínimos, usando a regra do CPC que protege a poupança do devedor.",
+   "porque": [
+    "A regra do CPC protege o devedor contra o credor. Não protege o investigado quanto ao que pode ter vindo do crime.",
+    "Analogia pede falta de lei e a mesma razão. Aqui a lei penal tem regra própria, e a razão é outra.",
+    "Primeiro, a acusação mostra indícios suficientes da origem ilícita. Sem isso, o bloqueio cai.",
+    "Mostrados os indícios, a defesa traz elementos mínimos de origem lícita ou de que o dinheiro é para a subsistência."
+   ],
+   "doutrina": [
+    [
+     "Medidas assecuratórias",
+     "São sequestro, arresto e hipoteca legal. Garantem a perda do produto do crime e a reparação do dano."
+    ],
+    [
+     "Analogia no processo penal",
+     "O CPP admite, mas ela serve para preencher lacuna, e não para trocar uma regra que já existe."
+    ],
+    [
+     "Contraprova",
+     "Exigir da defesa um mínimo de demonstração não inverte o ônus da prova, que continua com a acusação."
+    ]
+   ],
+   "lei": [
+    [
+     "CPC, art. 833, X",
+     "cpc-833"
+    ],
+    [
+     "CPP, art. 3º",
+     "cpp-3"
+    ],
+    [
+     "CPP, art. 126",
+     "cpp-126"
+    ],
+    [
+     "Lei 9.613/1998, art. 4º, § 4º",
+     "l9613-4"
+    ]
+   ],
+   "cai": [
+    "Havendo indícios concretos de origem ilícita, a impenhorabilidade de até 40 salários mínimos do CPC não impede automaticamente o bloqueio de valores no processo penal.",
+    true,
+    "A proteção pressupõe patrimônio lícito."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
+   "rev": false
+  },
+  {
+   "id": "stj-913-resp-2269318",
+   "trib": "STJ",
+   "inf": 913,
+   "div": "2026-12-09",
+   "proc": "REsp 2.269.318-RS",
+   "rel": "Min. Sebastião Reis Júnior",
+   "org": "Sexta Turma",
+   "vot": "unanimidade",
+   "julg": "2026-12-01",
+   "ramo": "Processo Penal",
+   "trilhas": [
+    "oab",
+    "pol"
+   ],
+   "tit": "Reconhecer o suspeito em rede social não é prova independente",
+   "tese": "A identificação do suspeito pela vítima em fotografia visualizada em rede social anteriormente ao reconhecimento formal não constitui prova autônoma de autoria, por integrar a mesma cadeia cognitiva e identificatória que culminou no ato posteriormente realizado em desconformidade com as exigências do art. 226 do CPP.",
+   "oficial": true,
+   "caso": "A vítima viu a foto do suspeito em rede social e depois o reconheceu na delegacia, sem as formalidades do CPP. O tribunal local manteve a condenação dizendo que a foto da rede social era prova à parte. O STJ absolveu.",
+   "porque": [
+    "As formalidades do art. 226 do CPP são obrigatórias. É o que diz o Tema 1258.",
+    "Ver a foto antes influencia a memória. O reconhecimento seguinte apenas confirma a imagem já vista.",
+    "A foto e o reconhecimento são a mesma cadeia. Uma não confirma o outro.",
+    "Não havia flagrante, objeto apreendido, arma nem outra prova que ligasse o réu ao crime."
+   ],
+   "doutrina": [
+    [
+     "Prova independente",
+     "É a que se sustenta sozinha, sem depender do ato inválido."
+    ],
+    [
+     "Falsas memórias",
+     "A vítima pode errar com sinceridade. Por isso o procedimento importa tanto quanto a certeza dela."
+    ]
+   ],
+   "lei": [
+    [
+     "CPP, art. 226",
+     "cpp-226"
+    ],
+    [
+     "CPP, art. 157",
+     "cpp-157"
+    ],
+    [
+     "CPP, art. 386",
+     "cpp-386"
+    ]
+   ],
+   "cai": [
+    "A vítima que identifica o suspeito em rede social antes do reconhecimento irregular na delegacia fornece prova autônoma, suficiente para condenar.",
+    false,
+    "As duas identificações fazem parte da mesma cadeia. É preciso prova independente."
+   ],
+   "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
+   "purl": "",
    "rev": false
   },
   {
