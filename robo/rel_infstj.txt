@@ -1,10 +1,83 @@
 última edição: 914, 2026-12-15, 17 julgados; já guardadas 232
+593: não veio, resposta 200, 226227 letras,  Informativo nº 593 Período: 9 a 24 de novembro de 2016., 0 itens
+592: não veio, resposta 200, 273816 letras,  Informativo nº 592 Período: 19 de outubro a 8 de novembro de 2016., 0 itens
+591: não veio, resposta 200, 257509 letras,  Informativo nº 591 Período: 4 a 18 de outubro de 2016., 0 itens
+590: não veio, resposta 200, 287216 letras,  Informativo nº 590 Período: 16 de setembro a 3 de outubro de 2016., 0 itens
+589: não veio, resposta 200, 267852 letras,  Informativo nº 589 Período: 1º a 15 de setembro de 2016., 0 itens
+588: não veio, resposta 200, 257133 letras,  Informativo nº 588 Período: 17 a 31 de agosto de 2016., 0 itens
+587: não veio, resposta 200, 240420 letras,  Informativo nº 587 Período: 1º a 16 de agosto de 2016., 0 itens
+parou na 586: 499 s, 7 falhas seguidas
+594: 23 itens, falta d em 3, j em 3
+595: 20 itens, falta p em 4, r em 4, t em 4, d em 4, j em 4
+596: 16 itens, falta d em 1, j em 1
+597: 16 itens, falta d em 1, j em 1
+598: 17 itens, falta d em 1, j em 1
+599: 16 itens, falta d em 1, j em 1
+600: 16 itens, falta d em 1, j em 1
+602: 18 itens, falta d em 6, j em 6
+603: 16 itens, falta d em 2, j em 2
+604: 15 itens, falta d em 1, j em 1
+605: 16 itens, falta d em 2, j em 2
+606: 17 itens, falta d em 2, j em 2
+607: 13 itens, falta d em 1, j em 1
+609: 19 itens, falta d em 4, j em 4
+610: 21 itens, falta p em 6, r em 6, t em 6, d em 6, j em 6
+612: 20 itens, falta d em 2
+614: 21 itens, falta p em 6, r em 6, t em 6, d em 9, j em 6
+615: 17 itens, falta p em 2, r em 2, t em 2, d em 2, j em 2
+616: 14 itens, falta d em 2
+617: 16 itens, falta d em 2
+618: 16 itens, falta p em 1, r em 1, t em 1, d em 1, j em 1
+619: 16 itens, falta p em 3, r em 3, t em 3, d em 3, j em 3
+620: 18 itens, falta p em 1, r em 1, t em 1, d em 4, j em 1
+621: 11 itens, falta d em 1
+622: 20 itens, falta p em 4, r em 4, t em 4, d em 7, j em 4
+624: 21 itens, falta p em 6, r em 6, t em 6, d em 8, j em 6
+625: 15 itens, falta p em 1, r em 1, t em 1, d em 1, j em 1
+626: 15 itens, falta d em 2
+629: 11 itens, falta d em 1
+631: 16 itens, falta d em 1
+633: 15 itens, falta p em 1, r em 1, t em 1, d em 3, j em 1
+635: 19 itens, falta p em 2, r em 2, t em 2, d em 4, j em 2
+637: 16 itens, falta d em 2
+638: 25 itens, falta p em 10, r em 10, t em 10, d em 11, j em 10
+639: 18 itens, falta d em 3
+640: 18 itens, falta d em 1
+645: 18 itens, falta d em 2
+646: 14 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
+647: 14 itens, falta p em 1, r em 1, t em 1, d em 2, j em 1
+648: 16 itens, falta d em 1
+649: 24 itens, falta p em 3, r em 3, t em 3, d em 7, j em 3
+650: 18 itens, falta p em 1, r em 1, t em 1, d em 4, j em 1
+651: 17 itens, falta d em 2
+652: 14 itens, falta d em 1
+653: 17 itens, falta d em 2
+654: 16 itens, falta d em 1
+656: 19 itens, falta d em 1
+657: 24 itens, falta d em 4
+658: 26 itens, falta d em 6
+659: 23 itens, falta p em 1, r em 1, t em 1, d em 3, j em 1
+660: 21 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
+661: 16 itens, falta d em 1
+662: 24 itens, falta d em 4
+664: 17 itens, falta d em 3
+665: 23 itens, falta p em 2, r em 2, t em 2, d em 3, j em 2
+669: 12 itens, falta d em 1
+671: 25 itens, falta d em 1
+672: 25 itens, falta d em 1
+674: 16 itens, falta d em 4
+675: 12 itens, falta d em 1
+678: 25 itens, falta d em 3
+679: 27 itens, falta d em 2
+680: 22 itens, falta d em 2
+681: 27 itens, falta d em 4
+682: 22 itens, falta p em 1, r em 1, t em 2, d em 1, j em 1
 914: 17 itens, falta d em 5
-guardadas 232, de 683 a 914; faltam []; julgados 3710
-ramos [('DIREITO PROCESSUAL CIVIL', 1067), ('DIREITO CIVIL', 690), ('DIREITO PROCESSUAL PENAL', 597), ('DIREITO ADMINISTRATIVO', 482), ('DIREITO PENAL', 434), ('DIREITO TRIBUTÁRIO', 383), ('DIREITO DO CONSUMIDOR', 182), ('DIREITO CONSTITUCIONAL', 136), ('DIREITO PREVIDENCIÁRIO', 123), ('DIREITO EMPRESARIAL', 109), ('EXECUÇÃO PENAL', 102), ('DIREITO DA CRIANÇA E DO ADOLESCENTE', 68), ('DIREITO AMBIENTAL', 59), ('DIREITO FALIMENTAR', 58), ('RECUPERAÇÃO JUDICIAL', 49), ('DIREITO DA SAÚDE', 38), ('DIREITO CIVIL E PROCESSUAL CIVIL', 35), ('DIREITO BANCÁRIO', 30), ('DIREITO INTERNACIONAL', 29), ('DIREITO DIGITAL', 26), ('DIREITOS HUMANOS', 22), ('DIREITO MARCÁRIO', 21), ('DIREITO AUTORAL', 17), ('DIREITO DO TRABALHO', 15), ('DIREITO REGISTRAL', 14), ('DIREITO PROCESSUAL TRABALHISTA', 13), ('DIREITO URBANÍSTICO', 13), ('DIREITO DOS GRUPOS VULNERÁVEIS', 12), ('DIREITO NOTARIAL E REGISTRAL', 11), ('DIREITO AGRÁRIO', 11), ('DIREITO PROCESSUAL PENAL MILITAR', 10), ('DIREITO FINANCEIRO', 10), ('DIREITO ADMINISTRATIVO MILITAR', 9), ('DIREITO COMERCIAL', 9), ('DIREITO ECONÔMICO', 7), ('DIREITO ELEITORAL', 6), ('DIREITO PENAL MILITAR', 5), ('DIREITO DA PESSOA COM DEFICIÊNCIA', 4), ('DIREITO DOS POVOS ORIGINÁRIOS', 2), ('DIREITO DESPORTIVO', 2), ('DIREITO DA PESSOA IDOSA', 1), ('DIREITO DO IDOSO', 1), ('DIREITO DO CONSUMIDOR E PROCESSUAL CIVIL', 1), ('DIREITO PROCESSUAL CIVIL E DO TRABALHO', 1), ('DIREITO DO TRABALHO E PROCESSUAL TRABALHISTA', 1)]
-órgãos [('TERCEIRA TURMA', 654), ('QUARTA TURMA', 494), ('QUINTA TURMA', 356), ('RECURSOS REPETITIVOS - AFETAÇÃO', 348), ('SEGUNDA TURMA', 348), ('SEXTA TURMA', 341), ('RECURSOS REPETITIVOS', 334), ('PRIMEIRA TURMA', 333), ('CORTE ESPECIAL', 110), ('PRIMEIRA SEÇÃO', 90), ('SEGUNDA SEÇÃO', 83), ('TERCEIRA SEÇÃO', 82), ('CORTE ESPECIAL - JULGAMENTO NÃO CONCLUÍDO', 39), ('SÚMULAS', 35), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA', 16), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO FEDERAL', 15), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA - AFETAÇÃO', 8), ('PROPOSTA DE REVISÃO DE ENTENDIMENTO FIRMADO EM TEMA REPETITIVO', 7), ('RELEVÂNCIA DA QUESTÃO FEDERAL', 6), ('RECURSOS REPETITIVOS - CANCELAMENTO DE AFETAÇÃO', 4), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO DE DIREITO FEDERAL INFRACONSTITUCIONAL', 4), ('RECURSOS REPETITIVOS - CANCELAMENTOS DE AFETAÇÃO', 3)]
+guardadas 321, de 594 a 914; faltam []; julgados 5270
+ramos [('DIREITO PROCESSUAL CIVIL', 1437), ('DIREITO CIVIL', 1002), ('DIREITO PROCESSUAL PENAL', 754), ('DIREITO ADMINISTRATIVO', 653), ('DIREITO PENAL', 583), ('DIREITO TRIBUTÁRIO', 517), ('DIREITO DO CONSUMIDOR', 294), ('DIREITO CONSTITUCIONAL', 201), ('DIREITO EMPRESARIAL', 199), ('DIREITO PREVIDENCIÁRIO', 194), ('DIREITO CIVIL E PROCESSUAL CIVIL', 127), ('DIREITO FALIMENTAR', 108), ('EXECUÇÃO PENAL', 102), ('DIREITO DA CRIANÇA E DO ADOLESCENTE', 100), ('DIREITO AMBIENTAL', 80), ('DIREITO BANCÁRIO', 54), ('RECUPERAÇÃO JUDICIAL', 49), ('DIREITO INTERNACIONAL', 41), ('DIREITO DA SAÚDE', 38), ('DIREITO MARCÁRIO', 35), ('DIREITO DO TRABALHO', 26), ('DIREITO DIGITAL', 26), ('DIREITO AUTORAL', 26), ('DIREITO REGISTRAL', 26), ('DIREITOS HUMANOS', 22), ('DIREITO URBANÍSTICO', 15), ('DIREITO AGRÁRIO', 14), ('DIREITO PROCESSUAL TRABALHISTA', 13), ('DIREITO PROCESSUAL PENAL MILITAR', 13), ('DIREITO PROCESSUAL CIVIL E DO TRABALHO', 13), ('DIREITO DOS GRUPOS VULNERÁVEIS', 12), ('DIREITO FINANCEIRO', 12), ('DIREITO NOTARIAL E REGISTRAL', 11), ('DIREITO COMERCIAL', 11), ('DIREITO PENAL MILITAR', 10), ('DIREITO ADMINISTRATIVO MILITAR', 9), ('DIREITO DO CONSUMIDOR E PROCESSUAL CIVIL', 8), ('DIREITO ECONÔMICO', 7), ('DIREITO ELEITORAL', 7), ('DIREITO DA PESSOA COM DEFICIÊNCIA', 4), ('DIREITO DO IDOSO', 3), ('DIREITO DO TRABALHO E PROCESSUAL TRABALHISTA', 3), ('DIREITO MARÍTIMO', 3), ('DIREITO DOS POVOS ORIGINÁRIOS', 2), ('DIREITO DESPORTIVO', 2), ('DIREITO DA PESSOA IDOSA', 1)]
+órgãos [('TERCEIRA TURMA', 1168), ('QUARTA TURMA', 627), ('SEXTA TURMA', 459), ('RECURSOS REPETITIVOS - AFETAÇÃO', 456), ('RECURSOS REPETITIVOS', 455), ('PRIMEIRA TURMA', 454), ('SEGUNDA TURMA', 434), ('QUINTA TURMA', 415), ('CORTE ESPECIAL', 169), ('PRIMEIRA SEÇÃO', 149), ('TERCEIRA SEÇÃO', 138), ('SEGUNDA SEÇÃO', 138), ('SÚMULAS', 95), ('CORTE ESPECIAL - JULGAMENTO NÃO CONCLUÍDO', 39), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA', 16), ('INCIDENTE DE ASSUNÇÃO DE COMPETÊNCIA - AFETAÇÃO', 16), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO FEDERAL', 15), ('PROPOSTA DE REVISÃO DE ENTENDIMENTO FIRMADO EM TEMA REPETITIVO', 9), ('RELEVÂNCIA DA QUESTÃO FEDERAL', 6), ('RECURSOS REPETITIVOS - CANCELAMENTO DE AFETAÇÃO', 4), ('PROPOSTA DE RELEVÂNCIA DA QUESTÃO DE DIREITO FEDERAL INFRACONSTITUCIONAL', 4), ('RECURSOS REPETITIVOS - CANCELAMENTOS DE AFETAÇÃO', 3), ('SUSPENSÃO EM INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS - SIRDR', 1)]
 {"e": 914, "o": "RECURSOS REPETITIVOS", "c": "023254", "p": ["REsp 2.234.270-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 9/12/2026 (Revisão do Tema Repetitivo 1080).", "REsp 1.880.238-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.871.942-PE, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.246-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080).", "REsp 1.880.241-RJ, Rel. Ministro Afrânio Vilela, Primeira Seção, por unanimidade, julgado em 6/2/2025, DJEN 13/2/2025 (Tema Repetitivo 1080)."], "r": ["DIREITO ADMINISTRATIVO", "DIREITO ADMINISTRATIVO MILITAR"], "t": "Revisão de tese repetitiva alusiva ao Tema 1080. Acréscimo redacional. Extensão do entendimento firmado no Tema Repetitivo 1080/STJ ao Fundo de Saúde do Exército - FUSEX e ao Fundo de Saúde da Marinha - FUSMA. Militar. Pensionista. Direito à assistência médico-hospitalar. Aplicação do art. 50, § 2°, III, §§ 3° e 4°, da Lei n. 6.880/1980, antes da alteração promovida pela Lei n. 13.954/2019. Demonstração de dependência. Necessidade. Tese aplicada quando o instituidor faleceu antes da vigência da lei 13.954/2019. Revisão do Tema Repetitivo 1080.", "d": ["1. Não há direito adquirido a regime jurídico relativo à Assistência Médico-Hospitalar própria das Forças Armadas - benefício condicional, de natureza não previdenciária, diverso da pensão por morte e não vinculado a esta - aos pensionistas ou dependentes de militares falecidos antes ou depois da vigência da Lei n. 13.954/2019;", "2. A definição legal de \"rendimentos do trabalho assalariado\", referida no § 4º do art. 50 da Lei 6.880/1980, na sua redação original, inclui as \"pensões, civis ou militares de qualquer natureza\", conforme expressamente estabelecido no art. 16, inciso XI, da Lei n. 4.506/1964;", "3. A Administração Militar tem o poder-dever de realizar a fiscalização e verificação periódica da manutenção dos requisitos à Assistência Médico-Hospitalar, nos termos da legislação e do regulamento, respeitando o devido processo legal, não se aplicando o prazo decadencial do artigo 54 da Lei n. 9.784/1999, ante a contrariedade à lei e afronta direta aos princípios da legalidade, moralidade e eficiência, previstos no art. 37, caput, bem como o princípio da probi
-{"e": 683, "o": "RECURSOS REPETITIVOS", "c": "017942", "p": ["REsp 1.840.113-CE, Rel. Min. Og Fernandes, Primeira Seção, por maioria, julgado em 23/09/2020, DJe 23/10/2020 (Tema 1038)"], "r": ["DIREITO ADMINISTRATIVO"], "t": "Licitação/pregão. Cláusula editalícia. Taxa de administração. Fixação de percentual mínimo. Descabimento. Tema 1038.", "d": ["Os editais de licitação ou pregão não podem conter cláusula prevendo percentual mínimo referente à taxa de administração, sob pena de ofensa ao artigo 40, inciso X, da Lei n. 8.666/1993."], "x": 2058, "j": "2020-09-23"}
-montado: 3671 julgados, 232 informativos; matérias Direito Processual Civil 1104, Direito Civil 725, Direito Processual Penal 597, Direito Administrativo 488, Direito Penal 434, Direito Tributário 382, Direito Empresarial 201, Direito do Consumidor 183, Direito Constitucional 136, Direito Previdenciário 123, Execução Penal 102, Direito da Criança e do Adolescente 68, Direito Ambiental 59, Direito da Saúde 38, Direito da Propriedade Intelectual 36, Direito Internacional 29, Direito do Trabalho 29, Direito Digital 26, Direito Notarial e Registral 25, Direitos Humanos 22, Direito dos Grupos Vulneráveis 19, Direito Urbanístico 13, Direito Agrário 11, Direito Militar 11, Direito Financeiro 10, Direito Econômico 7, Direito Eleitoral 6, Direito Desportivo 2
-leis cpc 842, cc 443, cf 400, cpp 384, cp 338, ctn 138, cdc 123, l11101 95, l8069 67, l11343 66, l7210 57, l8213 51, l8429 47, l11340 42, l9656 35, ctb 35, l7347 27, l8906 26, l8112 25, l9605 25, l8212 25, l9610 23, d20910 22, l6830 21, bf 21, dl4657 20, l12850 20, l9430 19, clt 19, l8137 17, l6404 16, l9249 15, l9279 15, l9784 14, l10522 14, l8245 14, lc87 14, l6015 14, l9514 14, l8987 13, cfl 13, dl911 12, dl3365 12, l10833 11, l11419 11, cppm 11, l9307 11, l10637 10, l9718 10, l12016 10, l6880 9, l9613 9, lc80 9, l12965 9, l7713 9, adct 9, l9494 8, lc109 8, l12414 8, l13431 8, l6766 7, l8036 7, l8080 7, desarm 7, l9873 7, l6938 7, l5764 7, l9099 7, l4717 7, l12594 6, l4591 6, l15040 6, d6514 6, l4595 6, lc116 6, lc123 6, d70235 6, dl3240 5, lc101 5, l8625 5, lc75 5, l10741 5, l9296 5, l7716 5, l8072 5, cpm 5, l8176 5, l10259 5, l12846 5, l7492 5, l10559 5, l13303 5, l14113 4, l8742 4, l9504 4, d99710 4, l9985 4, l14133 4, l12153 4, l11445 4, l11941 4, hd 3, dl3688 3, lc76 3, l14597 3, l11671 3, d678 3, dl37 3, l9469 3, l13874 3, l9250 3, l6385 3, l8629 3, l13869 3, l13709 3, l9492 3, l8038 3, l4886 3, l9474 3, l13445 2, l8059 2, l7418 2, l12527 2, l9455 2, d3413 2, l8935 2, l9868 2, dl201 2, l4504 2, l9096 2, l11416 2, d3048 2, l6001 2, l4320 2, l13146 2, l9394 2, l9074 2, l13465 2, ce 2, l8437 2, l6729 2, d7508 2, dl167 2, lc160 2, l6024 2, lc150 1, l4728 1, l12813 1, d592 1, lc192 1, l8443 1, d4410 1, d5687 1, l15211 1, l8560 1, l13675 1, l7783 1, l8745 1, l14601 1, l13988 1, dl288 1, dl4597 1, d1775 1, d6306 1, l11126 1, d22626 1, l10931 1, dl200 1, d8945 1, l12529 1, l9636 1, l10684 1, l1079 1, lc64 1, l12608 1, l12852 1, d10854 1, l1060 1, l8934 1, d1973 1, dl58 1, l7998 1, l5474 1, l7689 1, dl271 1, lc35 1, l12037 1, l9527 1, l10650 1, l8929 1, l10887 1
-sem artigo ligado: 1561
+{"e": 594, "o": "RECURSOS REPETITIVOS", "c": "016124", "p": ["REsp 1.426.210-RS, Rel. Min. Gurgel de Faria, Primeira Seção, por unanimidade, julgado em 23/11/2016, DJe 09/12/2016."], "r": ["DIREITO ADMINISTRATIVO"], "t": "Piso salarial nacional para os professores da educação básica. Vencimento básico. Reflexo sobre gratificações e demais vantagens. Incidência sobre toda a carreira. Tema 911.", "d": ["A Lei n. 11.738/2008, em seu art. 2º, § 1º, ordena que o vencimento inicial das carreiras do magistério público da educação básica deve corresponder ao piso salarial profissional nacional, sendo vedada a fixação do vencimento básico em valor inferior, não havendo determinação de incidência automática em toda a carreira e reflexo imediato sobre as demais vantagens e gratificações, o que somente ocorrerá se estas determinações estiverem previstas nas legislações locais."], "x": 3250, "j": "2016-11-23"}
+montado: 5171 julgados, 321 informativos; matérias Direito Processual Civil 1585, Direito Civil 1129, Direito Processual Penal 754, Direito Administrativo 659, Direito Penal 583, Direito Tributário 516, Direito Empresarial 334, Direito do Consumidor 302, Direito Constitucional 201, Direito Previdenciário 194, Execução Penal 102, Direito da Criança e do Adolescente 100, Direito Ambiental 80, Direito da Propriedade Intelectual 59, Direito do Trabalho 54, Direito Internacional 41, Direito da Saúde 38, Direito Notarial e Registral 37, Direito Digital 26, Direitos Humanos 22, Direito dos Grupos Vulneráveis 21, Direito Militar 17, Direito Urbanístico 15, Direito Agrário 14, Direito Financeiro 12, Direito Eleitoral 7, Direito Econômico 7, Direito Marítimo 3, Direito Desportivo 2
+leis cpc 935, cc 503, cf 414, cpp 408, cp 370, ctn 154, cdc 143, l11101 114, l11343 83, l8069 83, l8213 71, l7210 62, l8429 49, l9656 43, l11340 43, ctb 41, l9605 32, l6830 31, l8112 29, l8212 29, l8906 28, l7347 27, bf 24, l9610 24, d20910 23, l12850 22, l8137 22, l9430 20, clt 20, dl4657 20, l8245 19, l9279 19, l6404 18, l9249 16, l9494 16, lc87 16, l9514 16, l9784 15, dl911 15, l10522 15, cfl 15, l8987 14, l6015 14, l10833 12, l11419 12, desarm 12, dl3365 12, lc80 11, adct 11, l9718 11, cppm 11, l9307 11, l9613 10, l10637 10, l7713 10, l12016 10, l4717 10, l6880 9, l12965 9, cpm 9, l6766 8, l8036 8, lc109 8, l9099 8, l7492 8, l12414 8, l13431 8, l8625 7, l8080 7, l4591 7, l9873 7, l6938 7, l5764 7, l4595 7, lc123 7, l12594 6, l15040 6, l10741 6, d6514 6, lc116 6, l10259 6, d70235 6, l11941 6, dl3240 5, lc101 5, lc75 5, l9296 5, l7716 5, l8072 5, l8176 5, l12846 5, l10559 5, l13303 5, l1060 5, dl3688 4, l14113 4, l8742 4, lc76 4, l9504 4, d99710 4, dl201 4, l9985 4, l14133 4, l12153 4, l11445 4, l9492 4, l8038 4, l4886 4, hd 3, l8059 3, l14597 3, l9455 3, l11671 3, d678 3, dl37 3, l9469 3, l13874 3, l9250 3, d3048 3, l6385 3, l8629 3, l13869 3, l13709 3, l9474 3, dl167 3, l13445 2, l7418 2, l12527 2, d3413 2, l8935 2, l9868 2, l4504 2, l9096 2, l11416 2, l6001 2, l4320 2, l13146 2, l9394 2, l9074 2, l13465 2, ce 2, l8437 2, l6729 2, d7508 2, lc160 2, l6024 2, lc35 2, lc150 1, l4728 1, l12813 1, d592 1, lc192 1, l8443 1, d4410 1, d5687 1, l15211 1, l8560 1, l13675 1, l7783 1, l8745 1, l14601 1, l13988 1, dl288 1, dl4597 1, d1775 1, d6306 1, l11126 1, d22626 1, l10931 1, dl200 1, d8945 1, l12529 1, l9636 1, l10684 1, l1079 1, lc64 1, l12608 1, l12852 1, d10854 1, l8934 1, d1973 1, dl58 1, l7998 1, l5474 1, l7689 1, dl271 1, l12037 1, l9527 1, l10650 1, l8929 1, l10887 1, l5478 1, l13260 1, l8397 1, l7357 1
+sem artigo ligado: 2643
