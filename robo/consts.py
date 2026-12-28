@@ -71,7 +71,7 @@ def rot(l):
 def obs(l):
     """observação de emenda em forma curta; decisões judiciais ficam inteiras"""
     from estados import notas2
-    l=l.strip(' -–')
+    l=dt(l.strip(' -–'))
     if re.search(r'(?i)inconstitu|restaurad|suspens|liminar|\bADIN?\b|repristin',l):return '('+l.strip('() .')+')'
     return notas2(l)
 def junta(P):
@@ -104,44 +104,160 @@ def SP(L):
         elif l:P.append(l)
     b=next(i for i,l in enumerate(P) if isinstance(l,str) and l.startswith('ATO DAS DISPOSI'))
     return P[2:b],P[b:],P[1]
-def PR(L):
-    a=next(i for i,l in enumerate(L) if l.strip()=='PREÂMBULO');b=next(i for i,l in enumerate(L) if i>a and re.match('ATO DAS DISPOSI',l))
-    P=[];fora=[];pend=None
-    for l in L[a:]:
-        l=lig(l).replace('°','º')
-        l=re.sub(r'\s*\((?:vide|Vide)(?![^()]*\bADI)[^()]*(?:\([^()]*\)[^()]*)*\)','',l)
+MES={m:f'{i+1:02d}' for i,m in enumerate('janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split())}
+def dt(l):
+    """datas por extenso viram 21/08/2023; EC vira Emenda Constitucional"""
+    l=re.sub(r'(?i)\b(\d{1,2})[º°]?\s*de\s*(janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s*de\s*(\d{4})',lambda m:f"{int(m[1]):02d}/{MES[m[2].lower().replace('marco','março')]}/{m[3]}",l)
+    l=re.sub(r'\bn\s?[˚°º.]+\s*','nº ',l);return re.sub(r'\bE\.?C\.?(?=\s*(?:nº|\d))','Emenda Constitucional',l)
+def lodf(n):
+    m=re.search(r'(?i)(acrescid|inclu[ií]d|alterad|revogad|renumerad|suprimid|reda)[^()]*(?:\([^()]*\)[^()]*)*?emenda[s]? à lei orgânica\s*(?:nº\s*)?(\d+)(?:,? de (\d{4})|,? de \d\d/\d\d/(\d{4}))?',n)
+    if not m:return None
+    k=m[1].lower()[:3];return '('+{'acr':'Incluído','inc':'Incluído','rev':'Revogado','ren':'Renumerado','sup':'Suprimido'}.get(k,'Redação dada')+f" pela Emenda à Lei Orgânica nº {int(m[2])}"+(f"/{m[3] or m[4]}" if m[3] or m[4] else '')+')'
+NOT=r'\((?:[^()]|\((?:[^()]|\([^()]*\))*\))*(?:(?i:Emendas? (?:Const|à|n|\d))|\bADI|inconstitu|(?i:revogad|suprimid))(?:[^()]|\((?:[^()]|\([^()]*\))*\))*\)'
+def limpa(L,f,juiz=None,correl=r'(?i)\((?:vide|ver|legisla[cç][aã]o correlata)\b(?![^()]*\bADI)(?:[^()]|\([^()]*\))*\)'):
+    """páginas com o texto antigo riscado: fica só o que vale, e o que foi revogado aparece como revogado"""
+    P=[];fora=[];pend=None;rev=None;esc=[None]*5;viva=set();trocado=set()
+    def cam(k):
+        e=list(esc);e[k[0]]=k[1];e[k[0]+1:]=[None]*(4-k[0]);return tuple(e)
+    for l in L:
+        l=dt(lig(l).replace('°','º'));l=re.sub(correl,'',l)
         S=re.sub(r'\s+',' ',' '.join(re.findall(r'⟦([^⟧]*)⟧',l))).strip();V=re.sub(r'\s+',' ',re.sub(r'⟦[^⟧]*⟧','',l)).strip()
-        N=re.findall(r'\((?:[^()]|\([^()]*\))*(?:Emenda Constitucional|ADI|inconstitu)(?:[^()]|\([^()]*\))*\)',V);t=V
+        N=re.findall(NOT,V);N=[n for n in N if len(n)>12 or re.search('(?i)revogad|suprimid',n)];t=V
         for n in N:t=t.replace(n,'')
-        t=re.sub(r'\s+',' ',t).strip()
+        t=re.sub(r'\s+([.;,])(?=\s|$)',r'\1',re.sub(r'\s*\(NR\)\s*',' ',re.sub(r'\s+',' ',t))).strip()
+        if len(N)>1:N=[n for n in N if len(n)>14] or N[:1]
         if S and not re.search(r'\w{2}',t):
             k=rot(S)
-            if k and any(re.search('(?i)revogad',n) for n in N):P.append(k[2].strip()+' '+obs(next(n for n in N if re.search('(?i)revogad',n))));fora.append(S[:120])
-            else:fora.append('SEM NOTA '+S[:140]+' | '+V[:60])
+            if not k:fora.append('SEM ROTULO '+S[:90]);continue
+            if rev is not None and k[0]>rev:fora.append('FILHO '+S[:50]);continue
+            r=[n for n in N if re.search('(?i)revogad|suprimid',n)]
+            if r:P.append(('rot',k[2].strip()+' '+(lodf(r[0]) or obs(r[0])),cam(k)));esc[:]=cam(k);rev=k[0];pend=None
+            else:
+                P.append(('pend',k,cam(k),S))
+                if k[0]==0:trocado.add(k[1]);esc[:]=cam(k)
+                if pend is None or k[0]<=pend[1][0]:pend=P[-1]
             continue
         if S:fora.append('PARTE '+S[:90]+' || '+t[:90])
-        if not t:
-            P+=[('obs',n) for n in N];continue
-        P.append(t);P+=[('obs',n) for n in N]
-    PR.fora=fora
-    PR.ctx=[lig(x)[:200] for i,x in enumerate(L) if any(re.search(r'Art\. ?(103|104|209)\b|Aos terceiros de boa',L[j]) for j in range(max(0,i-2),min(len(L),i+3)))]
-    b=next(i for i,l in enumerate(P) if isinstance(l,str) and l.startswith('ATO DAS DISPOSI'))
-    c=next((i for i in range(b+5,len(P)) if isinstance(P[i],str) and re.search(r'(?i)5 de outubro de 1989\W*$|^Curitiba,|^topo$|^Anexos?\b',P[i])),len(P))
-    PR.fim=[str(x)[:140] for x in P[c-3:c+4]]
-    return P[2:b],P[b:c],P[1]
-PRONTOS={'SP':SP,'PR':PR}
+        if not re.search(r'\w',t):
+            r=[n for n in N if re.search('(?i)revogad|suprimid',n)]
+            if pend and r:
+                x=P.index(pend);k=pend[1];P[x]=('rot',k[2].strip()+' '+(lodf(r[0]) or obs(r[0])),pend[2]);P[x+1:]=[y for y in P[x+1:] if y[0]!='pend'];rev=k[0];pend=None
+            elif pend:fora.append('NOTA DO RISCADO '+' '.join(N)[:120])
+            else:P+=[('obs',lodf(n) or n) for n in N]
+            continue
+        if juiz and re.search(juiz,t) and not rot(t):P.append(('obs','inconstitucionalidade: '+t if not re.search('inconstitu',t) else t));continue
+        k=rot(t)
+        if k:
+            if t.rstrip()==k[2].strip() and N and all(re.search('(?i)revogad|suprimid',n) for n in N):pass
+            esc[:]=cam(k);viva.add(tuple(esc));rev=k[0] if N and not re.search(r'\w{3}',k[3]) and re.search('(?i)revogad|suprimid',' '.join(N)) else None
+        elif not CB.match(t) and rev is not None:pass
+        pend=None;P.append(('txt',t));P+=[('obs',lodf(n) or n) for n in N]
+    viva|={x[2] for x in P if x[0]=='rot'};O=[];vis=set()
+    for x in P:
+        if x[0]=='pend':
+            c=x[2]
+            if c in viva or c in vis:continue
+            if c[1]=='§u' and (c[0],'§1',None,None,None) in viva:continue
+            pai=[c[:i]+(None,)*(5-i) for i in range(1,5) if any(c[i:])]
+            if x[1][0] and (c[0] in trocado or any(q in vis for q in pai)):fora.append('SUMIU '+'.'.join(z for z in c if z)+' '+x[3][:70]);continue
+            vis.add(c);O.append(x[1][2].strip()+' (Revogado)');fora.append('REVOGADO SEM NOTA '+'.'.join(z for z in c if z)+' '+x[3][:90])
+        elif x[0]=='obs':O.append(x)
+        else:O.append(x[1])
+    f.fora=[x for x in fora if x[:5]!='FILHO'];return O
+def corta(P,fim,ini='PREÂMBULO',f=None,atoe=r'ATO DAS DISPOSI'):
+    """separa preâmbulo, corpo e disposições transitórias"""
+    s=lambda x:isinstance(x,str)
+    a=next(i for i,l in enumerate(P) if s(l) and l.strip(' .').upper()==ini);b=next(i for i,l in enumerate(P) if i>a and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
+    p1=next(i for i in range(a+1,b) if s(P[i]) and CB.match(P[i]) or s(P[i]) and (k:=rot(P[i])) and k[0]==0)
+    q=next(i for i in range(b,len(P)) if s(P[i]) and (k:=rot(P[i])) and k[0]==0)
+    c=next((i for i in range(q,len(P)) if s(P[i]) and re.search(fim,P[i])),len(P))
+    if f:f.fim=[str(x)[:140] for x in P[c-3:c+4]]
+    # assinaturas do corpo antes do ato das disposições transitórias
+    z=next((i for i in range(b-1,a,-1) if s(P[i]) and rot(P[i])),b);u=next((i for i in range(z+1,b) if s(P[i]) and not rot(P[i]) and re.search(fim,P[i])),b)
+    return P[p1:u],[P[b]]+P[q:c],' '.join(x for x in P[a+1:p1] if s(x))
+JUIZPR=r'^(A Emenda Constitucional \d+|O Supremo Tribunal|Declarar a inconst|O inc\. )'
+def PR(L):
+    L=L[next(i for i,l in enumerate(L) if l.strip()=='PREÂMBULO'):]
+    PR.ctx=[lig(x)[:160] for i,x in enumerate(L) if any(re.search(r'^\W*Art\.? ?(40|208|210|29|44)\W|Aos terceiros de boa',L[j]) for j in range(max(0,i-1),min(len(L),i+3)))]
+    return corta(limpa(L,PR,JUIZPR),r'(?i)5 de outubro de 1989\W*$|05/10/1989\W*$|^Curitiba,|^topo$|^Anexos?\b',f=PR)
+def DF(L):
+    L=[re.sub(r'\((?:Legislação [Cc]orrelata|Vide)[^)]*\)?$','',l) for l in L]
+    return corta(limpa(L,DF),r'(?i)^Bras[ií]lia, |^ENVIAR',f=DF)
+def PE(L):return corta(limpa(L,PE),r'(?i)^(Recife,|Sala das|Assembl[eé]ia Legislativa|JO[AÃ]O FERREIRA)|05/10/1989',f=PE)
+def MS(L):return corta(limpa(L,MS),r'(?i)^Campo Grande|05/10/1989\W*$|^Deputad[oa] ',f=MS)
+def AM(L):return corta(limpa(L,AM),r'(?i)^Manaus, |05/10/1989\W*$|^Sala das|^Este texto',f=AM)
+BAE=[('13',"Art. 13. A Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios deverá pautar-se pela governança pública, e obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",34,'18/11/2025'),
+ ('13+',"Parágrafo único. A lei disporá sobre os princípios, diretrizes, mecanismos e instrumentos da política de governança da administração pública estadual direta e indireta.",34,'18/11/2025'),
+ ('94.§1',"§ 1º Só poderão ser investidos no cargo de Conselheiro brasileiros, maiores de trinta e cinco anos e com menos de setenta anos de idade, de idoneidade moral e reputação ilibada e de notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública, com mais de dez anos de exercício de função ou atividade profissional que exija os conhecimentos mencionados.",35,'18/11/2025'),
+ ('122.II',"II - um quinto reservado, alternadamente, a membros do Ministério Público e a advogados, com mais de dez anos de carreira ou de efetiva atividade profissional, e menos de setenta anos de idade, indicados em lista sêxtupla pelos órgãos representativos das respectivas classes.",35,'18/11/2025'),
+ ('100.§3',"§ 3º O Governador e o Vice-Governador tomarão posse no dia 6 de janeiro do ano subsequente ao de sua eleição.",37,'26/05/2026')]
+def BA(L):
+    L=L[next(i for i,l in enumerate(L) if l.strip()=='PREÂMBULO'):];P=[];fora=[];vel=False;ult='vivo';n=0;nrev=None
+    for l in L:
+        l=dt(lig(l).replace('°','º'))
+        nota=re.match(r'^\W*(?:(§ ?\d+º?|Inciso [IVXLC]+|Par[aá]grafo [uú]nico|Al[ií]nea .{1,4}|Art\. ?\d+\S*)\s+)?(Alterad|Inserid|Revogad|Acr[eé]scid|Acrescentad|Supress|Suprimid|Reda[cç][aã]o|Renumerad|Declarad|Inclu[ií]d)',l,re.I) and not re.match(r'^(revogado|<Revogado>)\W{0,3}(§|Art|Par|[IVXLC]+ ?-|[a-z]\))',l,re.I) and re.search(r'(?i)emenda|original|ADI|anterior',l)
+        ant=re.match(r'(?i)^\W*Reda[cç][aã]o (?:original|anterior|(?:de acordo com|dada)[^:"“]*\d\s*:)[^:"“]*:?(.*)$',l)
+        if ant:
+            r=ant[1].strip();vel=not re.search(r'["”]\W*$',r) if re.search(r'["“]',r) or not r else (not r);n=0;ult='velho'
+            if r and not re.search(r'["“”]',r):vel=False
+            continue
+        if vel:
+            n+=1
+            if not nota:
+                if re.search(r'["”]\W{0,3}(\(.*\)\W*)?$',l):vel=False
+                if n>25:fora.append('ASPAS ABERTAS '+l[:100]);vel=False
+                continue
+            vel=False
+        if re.match(r'(?i)^\W*ver tamb[eé]m',l):ult='ver';continue
+        if ult=='ver' and re.match(r'(?i)^\W*(Lei|Decreto|Resolu|Emenda|Portaria|Constitui|LC|Instru)',l):fora.append('VER '+l[:80]);continue
+        if re.match(r'^\(?\W*(D|d)eclarad.{0,4}inconst',l):
+            if ult!='velho':P.append(('obs',l))
+            else:fora.append('JUIZ DO VELHO '+l[:120])
+            continue
+        if nota:
+            m=re.match(r'^\W*(§ ?(\d+)º?|Inciso ([IVXLC]+)|Par[aá]grafo [uú]nico)\s+acr',l,re.I);x=('obs',re.sub(r'(?i)Inserido|Acr[eé]scido','Incluído',re.sub('Supresso','Suprimido',re.sub(r'(?i)Emenda à Constituição Estadual','Emenda Constitucional',re.sub(r'(?i)^Alterad[oa]','Redação dada',re.sub(r'^\W*(§ ?\d+º?|Inciso [IVXLC]+|Par[aá]grafo [uú]nico|Al[ií]nea .{1,4}) acrescid[oa].*?(?=pela Emenda)','Incluído ',l))))))
+            if nrev is not None and not re.search('(?i)revogad|supr',l):continue
+            if m:
+                q='§'+m[2] if m[2] else m[3] or '§u';j=next((j for j in range(len(P)-1,-1,-1) if isinstance(P[j],str) and (k:=rot(P[j])) and k[1]==q),None)
+                if j is not None:P.insert(j+1,x);continue
+            P.append(x);continue
+        ult='vivo';m=re.match(r'^(?:<?revogado>?)\W{0,3}(?=(?:§|Art|Par|[IVXLC]+ ?-|[a-z] ?\)))',l,re.I)
+        if m:
+            k=rot(l[m.end():])
+            if nrev is not None and k[0]>nrev:continue
+            nrev=k[0];P.append(k[2].strip()+' revogado');continue
+        k=rot(l);nrev=None
+        if k and (z:=re.match(r'(?i)^(revogad|supress|suprimid)\w*.*emenda',k[3])):P.append(k[2].strip()+' '+obs(re.sub(r'(?i)Emenda à Constituição Estadual','Emenda Constitucional',re.sub('Supresso','Suprimido',k[3]))));nrev=k[0];continue
+        P.append(re.sub(r'\s*[–-]$','',re.sub(r'\.\.$','.',l)) if CB.match(l) else re.sub(r'\.\.$','.',l))
+    # emendas 34, 35 e 37, que a página oficial ainda não traz (textos do Diário Oficial)
+    esc=[None]*5;pos={}
+    for i,l in enumerate(P):
+        if isinstance(l,str) and re.match('ATO DAS DISPOSI',l,re.I):break
+        if isinstance(l,str) and (k:=rot(l)):esc[k[0]]=k[1];esc[k[0]+1:]=[None]*(4-k[0]);pos['.'.join(x for x in esc if x)]=i
+    for c,t,e,d in sorted(BAE,key=lambda x:-pos[x[0].strip('+')]*2-('+' in x[0])):
+        i=pos[c.strip('+')];o=('obs',f'(Redação dada pela Emenda Constitucional nº {e}, de {d})' if '+' not in c else f'(Incluído pela Emenda Constitucional nº {e}, de {d})')
+        j=i+1
+        while j<len(P) and isinstance(P[j],tuple):j+=1
+        fora.append(f'EMENDA {e} {c}: '+str(P[i:j])[:300])
+        if '+' in c:P[j:j]=[t,o]
+        else:P[i:j]=[t,o]
+    BA.fora=fora
+    return corta(P,r'(?i)^Salvador, |05/10/1989\W*$|^Sala das|^(Coriolano|Mesa da Assembl)|^Voltar',f=BA)
+PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
 CONF={'SP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import leis,sumulas as Z
     os.makedirs('robo/bruto',exist_ok=True)
+    so=open('robo/uf.txt').read().split() if os.path.exists('robo/uf.txt') else []
     for uf,f in PRONTOS.items():
+        if so and uf not in so:continue
         R=[]
         try:
             st,L=linhas(g,UF[uf][0]);T='\n'.join(L)
             if len(T)<100000:rel.append(f'{uf}: leitura falhou, {st}');continue
-            open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES[uf];d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
-            for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}',f'Constituição do Estado {d} {nm}',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
+            open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
+            for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}' if uf!='DF' else 'Lei Orgânica do DF',f'Constituição do Estado {d} {nm}' if uf!='DF' else 'Lei Orgânica do Distrito Federal',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
                 V,rep=junta(P);open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
                 if not lid.endswith('dt') and it:it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
                 na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
@@ -150,10 +266,14 @@ def consts(g,S,rel,dia,publica=True):
                 R+=[f'  REP {k}: {x} || {y}' for k,x,y in rep[:40]]
                 R+=[f"  SEM ROTULO {z['n']}: {w[:150]}" for z in it or [] if 'n' in z and z['n']!='preambulo' for w in z['t'] if not rot(w)][:40]
                 ns=[w for z in it or [] for w in z.get('t',[]) if re.search(r'\((?:Redação|Incluíd|Revogad|Renumer|Suprim)',w)];R.append(f'  notas {len(ns)}; exemplos: '+' ## '.join(w[-150:] for w in ns[5::max(1,len(ns)//5)][:5]))
-                R+=['  JUIZ '+w[-260:] for z in it or [] for w in z.get('t',[]) if re.search(r'(?i)\([^()]*inconstitu',w)][:12]
+                F={}
+                for w in (w for z in it or [] for w in z.get('t',[])):
+                    for q in re.findall(r'\((?:[^()]|\([^()]*\))*(?:Emenda|EC )(?:[^()]|\([^()]*\))*\)',w):F.setdefault(re.sub(r'\d+','9',q)[:120],[]).append(q)
+                R+=[f'  FORMA {len(v)}x {v[0][:170]}' for k,v in sorted(F.items(),key=lambda x:-len(x[1]))[:22]]
+                R+=['  JUIZ '+w[-260:] for z in it or [] for w in z.get('t',[]) if re.search(r'(?i)\([^()]*inconstitu',w)][:8]
                 R.append('  títulos: '+' / '.join(str(z.get('t') or z['h'])[:60] for z in it or [] if 'h' in z)[:900])
                 if publica and uf in CONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,no,UF[uf][0],it,'Constituições estaduais',nm if not lid.endswith('dt') else nm+', transitórias',dia,'norma',av)
-            if hasattr(f,'fora'):R+=['  riscado: '+x for x in f.fora if not x.startswith('§') or 1][:200]
+            if hasattr(f,'fora'):R+=['  '+x for x in f.fora][:110]
             if hasattr(f,'ctx'):R+=['  CTX '+x for x in f.ctx][:40]
             if hasattr(f,'fim'):R.append('  fim: '+' / '.join(f.fim))
         except Exception:
