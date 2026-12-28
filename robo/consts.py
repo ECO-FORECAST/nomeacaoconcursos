@@ -18,6 +18,40 @@ UF={'DF':['https://dflegis.df.gov.br/ato.php?p=lei-org%C3%A2nica-do-distrito-fed
  'BA':['https://www.legislabahia.ba.gov.br/documentos/constituicao-do-estado-da-bahia-de-05-de-outubro-de-1989']}
 # paginas oficiais que so abrem dentro do Brasil: o texto fica guardado em robo/fonte
 ARQ={'RJ':'https://alerjln1.alerj.rj.gov.br/constest.nsf/PageConsEst?OpenPage','SC':'https://leis.alesc.sc.gov.br/ato-normativo/52785','MG':'https://www.almg.gov.br/legislacao-mineira/texto/CON/1989/1989/atualizado','PI':'https://sapl.al.pi.leg.br/ta/42/text','ES':'https://www3.al.es.gov.br/arquivo/documents/legislacao/html/coe11989.html','SE':'https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/CE11989.html'}
+def pdf_risco(b):
+    """PDF em que o texto antigo vem riscado: um parágrafo por linha (pelo recuo) e o riscado entre ⟦ ⟧"""
+    import io,pdfplumber
+    from collections import Counter
+    G=[]
+    with pdfplumber.open(io.BytesIO(b)) as d:
+        for n,p in enumerate(d.pages):
+            H=[(o['x0'],o['x1'],(o['top']+o['bottom'])/2) for o in p.rects+p.lines+p.curves if o['bottom']-o['top']<2.5 and o['x1']-o['x0']>2]
+            W=[]
+            for w in p.extract_words(x_tolerance=2,y_tolerance=3,return_chars=True):
+                c=[x for x in w['chars'] if x['text'].strip()] or w['chars'];h=lambda x:x['bottom']-x['top']
+                k=sum(any(a-1<=(x['x0']+x['x1'])/2<=z+1 and x['top']+.3*h(x)<=y<=x['top']+.76*h(x) for a,z,y in H) for x in c)
+                W.append((w['bottom'],w['x0'],w['x1'],w['text'],k*2>len(c)))
+            W.sort();R=[]
+            for w in W:
+                if R and abs(R[-1][0][0]-w[0])<=4:R[-1].append(w)
+                else:R.append([w])
+            for l in R:
+                l.sort(key=lambda w:w[1]);t='';on=False
+                for w in l:
+                    if w[4]!=on:t+=' ⟦' if w[4] else '⟧';on=w[4]
+                    t+=('' if t.endswith('⟦') else ' ')+w[3]
+                t=(t+('⟧' if on else '')).strip()
+                if not re.search(r'P[áa]gina \d+$',t):G.append((n+1,l[0][1],l[-1][2],t))
+    U=[x for x in G if x[0]>G[-1][0]*.2] if len(G)>2000 else G
+    M=min(k for k,v in Counter(round(x[1]) for x in U).items() if v>len(U)*(.03 if len(G)<500 else .15));D=max(k for k,v in Counter(round(x[2]) for x in U).items() if v>len(U)*.05);O=[];sub=lambda x:re.sub('[⟦⟧]','',x);pdf_risco.log=[f'margens {M} {D}'];ant=None
+    for n,x0,x1,t in G:
+        novo=x0>M+12 or not O
+        if not novo and ant and ant[2]<D-45 and rot(sub(t)):novo=True;pdf_risco.log.append(f'p{n} rótulo sem recuo: '+t[:70])
+        if novo and O and x0>M+60 and ant[1]>M+60 and sub(t).isupper() and sub(O[-1]).isupper() and not CB.match(sub(t)) and not CB.match(sub(O[-1])):novo=False
+        if novo:O.append(t)
+        else:O[-1]=(O[-1][:-1] if re.search(r'[a-zà-ú]-$',O[-1]) and t[:1].islower() else O[-1]+' ')+t
+        ant=(n,x0,x1)
+    return ['@@RISCO']+[re.sub(r'⟧(\s*)⟦',r'\1',l) for l in O]
 def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
@@ -42,6 +76,7 @@ def linhas(g,u):
         Z.baixa(g,u)
         try:import pdfplumber
         except ImportError:subprocess.run([sys.executable,'-m','pip','install','-q','pdfplumber'],check=True);import pdfplumber
+        if 'silegis' in u:return f'{st} pdf lido com os riscos',pdf_risco(Z.baixa.b)
         with pdfplumber.open(io.BytesIO(Z.baixa.b)) as d:P=[p.extract_text(x_tolerance=2,y_tolerance=3) or '' for p in d.pages]
         return f'{st} pdf {len(P)} páginas, pela posição',[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')]
     if 'pdf' in ct.lower() or 'octet' in ct.lower() or u.lower().endswith('.pdf'):
@@ -621,8 +656,32 @@ RJN={'13.V':'(Inconstitucional: ADI nº 1.221, STF)','69':'(Interpretação do S
  '349':'(Inconstitucional: ADI nº 558, STF)','355.§u':'(Inconstitucional: ADI nº 558, STF)','357.§u':'(Inconstitucional: ADI nº 1.841, STF)','t51.§u':'P:ADI nº 3.463, STF','t92':'(Inconstitucional: ADI nº 237, STF)','90.§4':'(Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','91.§13':'(Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','102.§9':'(Inconstitucional: TJRJ, ADI nº 0044492-72.2023.8.19.0000)',
  '183.§4.b':'(Inconstitucional: ADI nº 244, STF)','128.§6':'(Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)','128.§7':'(Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)'}
 RJP={'238','234','243','2931','227','4782','3848','3478','858','3208','244','3644','245','138','237','553','240','1348','552','233','551','242','248','1448','249','231','250','308','139','222','247','230','241','4102','4609'}
+def RJ100(L):
+    """Emenda Constitucional nº 100, de 17/12/2026 (texto do banco de leis da ALERJ), posterior à página consolidada"""
+    if any('Constitucional nº 100/2026' in l or re.search(r'Emenda Constitucional nº 100, de 17',l) for l in L):return L
+    L=list(L);N='¤* Nova redação dada pela Emenda Constitucional nº 100, de 17 de dezembro de 2026';A=N.replace('Nova redação dada','Acrescentado');R=N.replace('Nova redação dada','Parágrafo renumerado')
+    def acha(r,a=0):return next(i for i in range(a,len(L)) if re.match(r,L[i]))
+    FIM=r'^[¤* ]*(?:Art\.|@@@|TÍTULO|CAP[IÍ]TULO|Cap[ií]tulo|Seção|Subseção)'
+    i=acha(r'^\* *Parágrafo único\. Cada Poder e cada Instituição Constitucional instituirá');L[i]=re.sub(r'^\* *Parágrafo único\.','§ 1º',L[i])
+    j=acha(r'^[¤* ]*II - o Fundo Público Especial será submetido',i);k=j+1
+    while not re.match(FIM,L[k]):k+=1
+    L[k:k]=['III - Lei específica, de iniciativa do respectivo órgão dirigente, poderá autorizar a utilização de receitas próprias e disponibilidades financeiras dos fundos públicos especiais para o financiamento de despesas de pessoal e encargos sociais dos respectivos Poderes e instituições constitucionais, inclusive despesas de exercícios anteriores e obrigações decorrentes de decisões judiciais, desde que observadas as vinculações constitucionais e federais, as finalidades legalmente estabelecidas e as normas de responsabilidade fiscal.',A,
+     '§ 2º É vedada a transferência aos fundos públicos especiais de recursos financeiros provenientes dos repasses duodecimais de que trata o caput deste artigo, inclusive dos respectivos rendimentos de aplicação financeira, observado o disposto no § 1º do art. 168 da Constituição Federal.',A,
+     '§ 3º Os saldos financeiros decorrentes dos recursos entregues na forma do caput deste artigo, inclusive os respectivos rendimentos de aplicação financeira, deverão ser restituídos ao caixa único do Tesouro Estadual ou terão seus valores deduzidos das primeiras parcelas duodecimais do exercício seguinte, nos termos do § 2º do art. 168 da Constituição Federal.',A]
+    L.insert(i+1,R)
+    i=acha(r'^[¤* ]*Parágrafo único\. Excetuam-se da transferência ao Tesouro');k=i+1
+    while not re.match(FIM,L[k]):k+=1
+    I=['I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, os incisos II e III do § 2º do art. 198 e o art. 212 da Constituição Federal;','II - receitas de contribuições previdenciárias;','III - receitas de contribuições dos servidores para assistência à saúde;','IV - receitas que pertencem aos Municípios ou à União;','V - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei;','VI - recursos de convênios, acordos judiciais, e ajustes com Ministério Público e Tribunal de Contas, bem como operações de crédito, quando houver;','VII - fundos dos Poderes Legislativo e Judiciário, do Ministério Público, Defensoria Pública e da Procuradoria Geral do Estado do Rio de Janeiro;','VIII - recursos públicos provenientes da exploração do petróleo e do gás natural, com a finalidade de constituir uma poupança pública para gerações futuras.']
+    L[i:k]=['Parágrafo único. Excetuam-se da transferência ao Tesouro de que trata o caput deste artigo:',N]+[y for x in I for y in(x,N)]
+    i=acha(r'^Art\. 333\.')
+    L[i:i]=['§ 1º Os passivos não liquidados, cuja competência tenha ocorrido a partir do ano de 2015 até 31 de dezembro de 2020, serão extintos, salvo se for o caso de despesas de exercícios anteriores, nos termos da Lei Federal nº 4.320, de 17 de março de 1964.',A,'§ 2º Os valores correspondentes aos percentuais não destinados à Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro – FAPERJ –, nos exercícios financeiros de 2015 a 2020, não constituirão obrigação de compensação ou de aplicação pelo Estado em exercícios financeiros subsequentes.',A]
+    i=acha(r'^[¤* ]*Art\. 96\. Enquanto perdurar o Estado de Calamidade');k=i+1
+    while not re.match(FIM,L[k]):k+=1
+    L[i:k]=['Art. 96. Durante a vigência da participação do Estado do Rio de Janeiro no Programa de Pleno Pagamento de Dívidas dos Estados – PROPAG –, instituído pela Lei Complementar Federal nº 212, de 13 de janeiro de 2025, além do percentual disposto no art. 94 deste Ato das Disposições Constitucionais Transitórias, o Poder Executivo poderá desvincular e utilizar o percentual adicional de 20% (vinte por cento) da disponibilidade financeira do Fundo Estadual de Conservação Ambiental e Desenvolvimento Urbano – FECAM –, observadas as vinculações e restrições estabelecidas pela Constituição Federal e pela legislação federal aplicável.',N]
+    return L
 def RJ(L):
     """seções da Constituição na página da ALERJ: ¤ = letra pequena (notas e decisões), ⟦⟧ = riscado"""
+    L=RJ100(L) if len(L)>2000 or 'EC100' in L[0] else L
     f=RJ;f.log=[];f.usou=set();f.risc=[];O=[];K=[];esc=[None]*5;sc='';pula=True;titulo=False;p156=False;grupo=[]
     LAB=r'^(?:Art\. ?\d|§ ?\d|Parágrafo único\b|[IVXLC]+(?:-[A-Z])? ?[-–]|[a-z]\)|\d{1,2} ?[-–.] )';TIT=r'^(TÍTULO|CAPÍTULO|Capítulo|Seção|Subseção)\b'
     fmt=lambda n:f'{int(n):,}'.replace(',','.')
@@ -647,6 +706,11 @@ def RJ(L):
         if re.match(r'^(§ 1º Ficam diferidos para|§ 2º O montante nominal dos valores não pagos|§§ 1º e 2º acrescentados pela Emenda Constitucional nº 67)',l):continue      # regra da própria EC 58, transcrita em nota
         if re.match(r'^199\d(?: a 199\d)? - \d',l) and O and re.search(r'(?:redução:|\))\.?$',O[-1]):O[-1]+=' '+l;continue
         if not l or re.fullmatch(r'[_\W]+',l) or l=='FIM DO TEXTO':continue
+        if re.match(r'^Art\. (?:163 -|13\.) ⟦(?:Os Tribunais de Alçada|Ficam elevadas)',l):      # suprimidos inteiros pela EC 7/1998
+            esc[:]=[sc+re.search(r'\d+',l)[0]]+[None]*4;O.append('⟦'+re.sub('[⟦⟧]','',l)+'⟧ (Suprimido pela Emenda Constitucional nº 7, de 27/05/1998)')
+            while '⟦' in L[i]:i+=1
+            if re.search(r'nº 0?7, de 27 de maio de 1998',L[i]):i+=1
+            continue
         if re.match(r'^NOTA DE CONSOLIDAÇÃO - REDAÇÃO ORIGINAL DO ARTIGO 156',l):p156=False;continue
         s1=re.sub(r'\s*\(arts?\.? [^()]*\)?\s*$','',l).strip()
         if re.match(TIT,l) and len(l)<60:O.append(re.sub(r'^Capítulo','CAPÍTULO',s1));titulo=True;continue
@@ -706,6 +770,7 @@ def RJ(L):
         m=re.match(r'^((?:Art\. ?\d+º?(?:-[A-Z])?\.?|§ ?\d+º?\.?|Parágrafo único\.?|[IVXLC]+(?:-[A-Z])?|[a-z]\)|\d{1,2})\s*[-–.]*\s*)⟦([^⟧]*)⟧([\s.;,:”"]*)((?:\([^()]*\))?)$',l)
         if m:l='⟦'+m[1]+m[2]+'⟧ '+m[4]
         elif l.startswith('⟦') and l.count('⟧')==1 and re.fullmatch(r'[\s.;,:”"]*',l[l.index('⟧')+1:]):l=l[:l.index('⟧')+1]
+        l=re.sub(r'(?<=\d)de (?=[a-z]+bro|março|abril|maio|julho|junho|agosto|janeiro)',' de ',re.sub(r'\*+$','',re.sub(r' ?\*+ ?(?=\w)',' ',l)))
         ch=cheio(l);k=cam(l);k='161.IV.d.'+k[-1] if k in('161.IV.2','161.IV.3') and re.match(r'^(2 - os juízes|3 - os Prefeitos)',l) else k;n=RJN.get(k)
         if k in('128.§6','128.§7') and not ch:n=None
         if x and ch:l+=' (Declarado inconstitucional, conforme a publicação oficial da Assembleia)'
@@ -837,9 +902,28 @@ def SC(L):
     SC.parte=[l[:200]+' ... '+l[-90:] for l in O if '⟦' in l and not cheio(l)]
     return corta(vence(limpa(O,SC,JUIZG),SC),r'(?i)^(Florian[óo]polis,|Sala das|Pal[aá]cio)|05/10/1989',f=SC)
 PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','RO','RN','CE','AL')})
-PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']];UF['AP']=['http://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf']
+APv=PRONTOS['AP']
+def AP(L):
+    """texto consolidado pela Assembleia do Amapá, com o antigo riscado"""
+    if L[0]!='@@RISCO':
+        r=APv(L);AP.__dict__.update(APv.__dict__);return r
+    f=AP;O=[re.sub(LETRA,r'\1-\2.',re.sub(r'\s*\((?:NR|AC)\)','',l)) for l in L[1:]];f.log=list(getattr(pdf_risco,'log',[]))
+    s=lambda x:re.sub('[⟦⟧]','',x)
+    i1=next(i for i,l in enumerate(O) if (k:=rot(s(l))) and k[0]==0 and k[1]=='1' and len(l)>60);a=next((i for i in range(i1,-1,-1) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',O[i])),None)
+    if a is None:a=i1-1;O.insert(a,'PREÂMBULO');f.log.append('SEM PREÂMBULO: '+' / '.join(O[max(0,a-4):a+3])[:300])
+    if len(O[a])>14:O[a:a+1]=['PREÂMBULO',re.sub(r'(?i)^\W*PRE[AÂ]MBULO\W*','',O[a])]
+    O=O[a:];O[0]='PREÂMBULO'
+    P=vence(limpa(O,f,JUIZG),f);aplica(P,EMD['AP'],f)
+    return corta(P,r'(?i)^(Pal[aá]cio|Sala das|Plen[aá]rio|Mesa da|EMENDAS? CONSTITUCION)|^Macap[áa]\W.{0,30}1991',f=f)
+EMD['AP']=[('117','Art. 117. A eleição do Governador e do Vice-Governador do Estado, para mandato de 4 (quatro) anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 da Constituição Federal.',72,'27/11/2026'),
+ ('176.§8','§ 8º As emendas individuais ao projeto de lei orçamentária serão aprovadas até o limite de 1,55% (um vírgula cinquenta e cinco por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, sendo que 25% (vinte e cinco por cento) do percentual definido serão destinados a ações e serviços públicos de saúde.',72,'27/11/2026'),
+ ('176.§9','§ 9º O percentual de que trata o § 8º será previsto e definido na redação do projeto de lei orçamentária encaminhado pelo Poder Executivo.',72,'27/11/2026'),
+ ('176.§10','§ 10. É obrigatória a execução orçamentária e financeira das emendas previstas no § 8º deste artigo, até o limite definido na forma do § 9º, respeitado o fluxo de caixa do Tesouro Estadual.',72,'27/11/2026'),
+ ('176.§11','§ 11. As programações orçamentárias previstas nos §§ 8º e 8º-A deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica.',72,'27/11/2026'),
+ ('176.§12','§ 12. Para fins de cumprimento do disposto nos §§ 8º, 9º, 10 e 11 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes.',72,'27/11/2026')]
+PRONTOS['AP']=AP;PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']];UF['AP']=['https://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf']
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
+CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
