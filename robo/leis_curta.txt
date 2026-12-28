@@ -1,7 +1,5 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-teses STJ: 1576 precedentes
-STF: tjba_julgado: 9 páginas, 48834 letras;       /               | tjba_transito: 104 páginas, 1016903 letras; Tema Ramo do Dir | tjsc: 402 páginas, 696207 letras; TEMA RECURSO PARADIGMA DES
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -21,4 +19,6 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-
+OK Teses do STJ em recursos repetitivos: 1513, até 1513, faltam []; Direito Administrativo 187, Direito Ambiental 8, Direito Civil 154, Direito Penal 65, Direito Previdenciário 77, Direito Processual Civil 316, Direito Processual Penal 41, Direito Tributário 255, Direito da Criança e do Adolescente 1, Direito do Consumidor 49, Outras matérias 27, Temas ainda sem tese 136, Temas cancelados 197
+OK Teses do STJ em assunção de competência (IAC): 22, até 22, faltam []; Direito Administrativo 6, Direito Ambiental 1, Direito Civil 2, Direito Processual Civil 8, Temas ainda sem tese 4, Temas cancelados 1
+OK Teses do STJ em uniformização de interpretação de lei (PUIL): 27, até 27, faltam []; Direito Administrativo 6, Direito Previdenciário 8, Direito Processual Civil 2, Direito Tributário 3, Temas ainda sem tese 7, Temas cancelados 1

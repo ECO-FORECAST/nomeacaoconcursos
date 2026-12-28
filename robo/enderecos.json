@@ -190,6 +190,7 @@
 "goadct": "disposicoes-transitorias-da-constituicao-de-goias",
 "goce": "constituicao-do-estado-de-goias",
 "hd": "habeas-data",
+"iacstj": "teses-do-stj-em-assuncao-de-competencia-iac",
 "l10028": "crimes-contra-as-financas-publicas",
 "l10048": "atendimento-prioritario",
 "l10098": "acessibilidade",
@@ -580,6 +581,7 @@
 "ojtp": "ojs-do-tribunal-pleno-do-tst",
 "pac": "estatuto-dos-direitos-do-paciente",
 "pntst": "precedentes-normativos-do-tst",
+"puilstj": "teses-do-stj-em-uniformizacao-de-interpretacao-de-lei-puil",
 "rgoab": "regulamento-geral-do-estatuto-da-advocacia",
 "sstf": "sumulas-do-stf",
 "sstj": "sumulas-do-stj",
@@ -592,5 +594,6 @@
 "to3461": "estatuto-dos-servidores-da-policia-civil-do-tocantins",
 "to4948": "classe-de-substituto-e-subsidios-da-policia-civil-do-tocantins",
 "toadct": "disposicoes-transitorias-da-constituicao-do-tocantins",
-"tocons": "constituicao-do-estado-do-tocantins"
+"tocons": "constituicao-do-estado-do-tocantins",
+"tstj": "teses-do-stj-em-recursos-repetitivos"
 }
