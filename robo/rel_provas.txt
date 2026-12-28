@@ -9,246 +9,194 @@ pc-pb-2021-delegado sem mudança
 pc-pe-2016-delegado sem mudança
 pc-rj-2021-delegado sem mudança
 pc-se-2018-delegado sem mudança
-agu-22-advogado | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-agu-22-procurador-fazenda | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
-agu-22-procurador-federal | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+agu-22-advogado sem mudança
+agu-22-procurador-fazenda sem mudança
+agu-22-procurador-federal sem mudança
 agu-15-adv | aviso da banca: nenhum
-   200 itens; 8 anulados; 0 comentados; problemas: ["item 4: 'u sanção administrativa para o caso de seu descumprimento. I'", "item 73: 'r dispositivo legal expresso, a obrigação de recolhimento de'"] 2
-dpe-ro-22-defensor | aviso da banca: nenhum
-   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
-dpe-se-21 | aviso da banca: nenhum
-   100 itens; 8 anulados; 0 comentados; problemas: nenhum 0
-dpe-to-21-defensor | aviso da banca: nenhum
-   100 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-dpe-ac-24-defensor | aviso da banca: nenhum
-   100 itens; 9 anulados; 0 comentados; problemas: nenhum 0
-dpe-ac-17-defensor | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
+   deixadas de fora: [4, 5, 6, 73, 74, 75] {4: "'u sanção administrativa para o caso de seu descumprimento. I'", 73: "'r dispositivo legal expresso, a obrigação de recolhimento de'"}
+   194 itens; 8 anulados; 0 comentados; problemas: nenhum 0
+dpe-ro-22-defensor sem mudança
+dpe-se-21 sem mudança
+dpe-to-21-defensor sem mudança
+dpe-ac-24-defensor sem mudança
+dpe-ac-17-defensor sem mudança
 dpe-al-17-defensor | aviso da banca: nenhum
    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA – P1 / QUESTÃO 1                                                    / QUESTÃO 4 / QUESTÃO 2 / QUESTÃO 6                                                    / QUESTÃO 10 / QUESTÃO 7 / QUESTÃO 11 / QUESTÃO 12 / QUESTÃO 8 / QUESTÃO 14                                                   / QUESTÃO 20                                                   / QUESTÃO 25                             '] 2
-dpe-pa-21-defensor | aviso da banca: nenhum
-   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
-dpe-pe-17-defensor | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
-dpu-17-defensor | aviso da banca: nenhum
-   200 itens; 5 anulados; 0 comentados; problemas: nenhum 0
-mp-pa-22-promotor | aviso da banca: nenhum
-   100 itens; 8 anulados; 0 comentados; problemas: nenhum 0
+dpe-pa-21-defensor sem mudança
+dpe-pe-17-defensor sem mudança
+dpu-17-defensor sem mudança
+mp-pa-22-promotor sem mudança
 mp-ba-23-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA PREAMBULAR-- / GRUPO III / B CSMP.'] 2
-mp-ce-19-promotor | aviso da banca: • É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+   100 itens; 10 anulados; 0 comentados; problemas: nenhum 0
+mp-ce-19-promotor sem mudança
 mp-pi-18-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA PREAMBULAR / GRUPO I                                          QUESTÃO 4 / QUESTÃO 2 / QUESTÃO 6 / QUESTÃO 8                                                    / QUESTÃO 9 / QUESTÃO 10 / QUESTÃO 14                                                   / QUESTÃO 15 / QUESTÃO 19 / QUESTÃO 20 / QUESTÃO 16 / QUESTÃO 21                                                   / QUESTÃO 23 / QUESTÃO 26 / GRUP'] 2
+   100 itens; 0 anulados; 0 comentados; problemas: nenhum 0
 mp-rr-17-promotor | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: ["item 70: 'O MP eleitoral'"] 1
+   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
 mp-sc-20-promotor-p1 | aviso da banca: nenhum
-   200 itens; 18 anulados; 0 comentados; problemas: ["item 44: 'procedimento administrativo. DIREITO TRIBUTÁRIO E FINANCEIRO'", "item 124: 'recurso em sentido estrito. CRIMINOLOGIA E POLÍTICA CRIMINAL'"] 2
+   deixadas de fora: [44, 45, 46, 47, 48, 49, 124, 125, 126, 127] {44: "'procedimento administrativo. DIREITO TRIBUTÁRIO E FINANCEIRO'", 124: "'recurso em sentido estrito. CRIMINOLOGIA E POLÍTICA CRIMINAL'"}
+   190 itens; 17 anulados; 0 comentados; problemas: nenhum 0
 mp-sc-20-promotor-p2 | aviso da banca: nenhum
-   200 itens; 13 anulados; 0 comentados; problemas: ["item 8: comando '2'", "item 9: comando '2'", "item 10: comando '2'"] 3
+   200 itens; 13 anulados; 0 comentados; problemas: nenhum 0
 mp-se-22-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR -- / INSS.'] 2
-mpc-sc-22-procurador | aviso da banca: nenhum
-   200 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-mpc-pa-19-procurador | aviso da banca: nenhum
-   100 itens; 3 anulados; 0 comentados; problemas: nenhum 0
-mpcm-pa-21-subprocurador | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+   100 itens; 12 anulados; 0 comentados; problemas: nenhum 0
+mpc-sc-22-procurador sem mudança
+mpc-pa-19-procurador sem mudança
+mpcm-pa-21-subprocurador sem mudança
 mpe-am-22-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR P1 --'] 2
+   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
 mpe-ac-22-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR -- / XLVI).'] 2
+   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
 mpe-to-21-promotor | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR --'] 2
+   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
 mpsc-23-promotor-p1 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 200; último: ; colunas 0; início: ', 'títulos: -- FASE MATUTINA OBJETIVA P1 --'] 2
+   200 itens; 11 anulados; 0 comentados; problemas: nenhum 0
 mpsc-23-promotor-p2 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 200; último: ; colunas 0; início: ', 'títulos: -- FASE VESPERTINA OBJETIVA P2 -- / 2A1-I.'] 2
-pge-ce-21 | aviso da banca: nenhum
-   100 itens; 3 anulados; 0 comentados; problemas: nenhum 0
+   200 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+pge-ce-21 sem mudança
 pge-es-22-procurador | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR OBJETIVA -- / (TRF). / PIS/PASEP.'] 2
-pge-ms-21-procurador | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA PREAMBULAR (OBJETIVA) --'] 2
-pge-pi-25 | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pge-pr-24-procurador | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pge-rn-23-procurador | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pge-ro-21 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA ESCRITA PREAMBULAR -- / R$ 110.000,00. / PROCESSUAL CIVIL'] 2
-pge-se-23-procurador | aviso da banca: nenhum
-   100 itens; 3 anulados; 0 comentados; problemas: ["item 52: 'As gueltas são'"] 1
-pge-al-21-procurador | aviso da banca: nenhum
    100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
-pge-am-16-procurador | aviso da banca: nenhum
-   150 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pge-pa-22-procurador | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
-pge-pa-23-procurador | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+pge-ms-21-procurador | aviso da banca: nenhum
+   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
+pge-pi-25 sem mudança
+pge-pr-24-procurador sem mudança
+pge-rn-23-procurador sem mudança
+pge-ro-21 | aviso da banca: nenhum
+   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
+pge-se-23-procurador | aviso da banca: nenhum
+   100 itens; 3 anulados; 0 comentados; problemas: nenhum 0
+pge-al-21-procurador sem mudança
+pge-am-16-procurador sem mudança
+pge-pa-22-procurador sem mudança
+pge-pa-23-procurador sem mudança
 pge-rr-23-procurador | aviso da banca: nenhum
-   150 itens; 11 anulados; 0 comentados; problemas: ["item 133: 'medida. Determinada sociedade empresária impetrou mandado de'"] 1
+   deixadas de fora: [133, 134, 135] {133: "'medida. Determinada sociedade empresária impetrou mandado de'"}
+   147 itens; 11 anulados; 0 comentados; problemas: nenhum 0
 pge-se-17-procurador | aviso da banca: nenhum
    77 itens; 5 anulados; 0 comentados; problemas: ['77 itens de 100; último: ção correta de acordo com a legislação pertinente.; colunas 35; início: QUESTÃO 1[35] / Considerando os princípios constitucionais e legais, implíci[28] / e explícitos, que regem a atividade da administração pública[28] / assinale a opção correta.[28] / A Os princípios da legalidade e da indisponibilidade do inte[28] / público guiam a atuação do administrador, de modo que[47] / apenas o juízo discricionário excepciona-se ao controle[47]'] 1
-pgm-aracaju-24-procurador | aviso da banca: nenhum
-   150 itens; 10 anulados; 0 comentados; problemas: nenhum 0
-pref-bh-16-procurador | aviso da banca: nenhum
-   85 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pgm-rr-19-procurador | aviso da banca: nenhum
-   90 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+pgm-aracaju-24-procurador sem mudança
+pref-bh-16-procurador sem mudança
+pgm-rr-19-procurador sem mudança
 pgm-ms-19-procurador | aviso da banca: nenhum
-   150 itens; 8 anulados; 0 comentados; problemas: ["item 1: 'Nunca os litígios estruturais estiveram tão em voga no'", "item 1: comando ''"] 2
-pgm-fortaleza-16-procurador | aviso da banca: nenhum
-   200 itens; 5 anulados; 0 comentados; problemas: nenhum 0
-pgm-jp-18-procurador | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-pgm-manaus-18-procurador | aviso da banca: nenhum
-   150 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-pgm-recife-22-procurador | aviso da banca: nenhum
-   100 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-pgm-sp-23-procurador | aviso da banca: nenhum
-   100 itens; 13 anulados; 0 comentados; problemas: nenhum 0
-pgm-rn-23-procurador | aviso da banca: nenhum
-   100 itens; 8 anulados; 0 comentados; problemas: nenhum 0
-pgm-cuiaba-24-procurador | aviso da banca: nenhum
-   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
-pref-cachoeiro-24-procurador | aviso da banca: nenhum
-   80 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-tc-df-24-procurador | aviso da banca: nenhum
-   200 itens; 6 anulados; 0 comentados; problemas: ["item 1: 'co DJe-s/n, divulgado em 31/10/2023, publicado em 3/11/2023)'"] 1
+   deixadas de fora: [1, 2, 3, 4, 5, 6, 7] {1: "'Nunca os litígios estruturais estiveram tão em voga no'"}
+   143 itens; 8 anulados; 0 comentados; problemas: nenhum 0
+pgm-fortaleza-16-procurador sem mudança
+pgm-jp-18-procurador sem mudança
+pgm-manaus-18-procurador sem mudança
+pgm-recife-22-procurador sem mudança
+pgm-sp-23-procurador sem mudança
+pgm-rn-23-procurador sem mudança
+pgm-cuiaba-24-procurador sem mudança
+pref-cachoeiro-24-procurador sem mudança
 tc-df-20-procurador-p1 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 70; último: ; colunas 0; início: ', 'títulos: -- CONHECIMENTOS I --'] 2
+   70 itens; 3 anulados; 0 comentados; problemas: nenhum 0
 tc-df-20-procurador-p2 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 130; último: ; colunas 0; início: ', 'títulos: -- CONHECIMENTOS II --'] 2
-tce-ms-23-procurador | aviso da banca: nenhum
-   100 itens; 3 anulados; 0 comentados; problemas: nenhum 0
-tce-rj-22-procurador | aviso da banca: nenhum
-   200 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-tce-ro-19-procurador | aviso da banca: nenhum
-   100 itens; 1 anulados; 0 comentados; problemas: nenhum 0
-tcu-15-procurador | aviso da banca: nenhum
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+   130 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+tce-ms-23-procurador sem mudança
+tce-rj-22-procurador sem mudança
+tce-ro-19-procurador sem mudança
+tcu-15-procurador sem mudança
 tj-pe-24-notarios-provimento | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA DE SELEÇÃO -- / DIREITO CONSTITUCIONAL / DIREITO PENAL / C 70%. / D 80%. / STJ.'] 2
+   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
 tj-pe-24-notarios-remocao | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA DE SELEÇÃO -- / DIREITO TRIBUTÁRIO / DIREITO PENAL / DIREITO EMPRESARIAL'] 2
+   100 itens; 0 anulados; 0 comentados; problemas: nenhum 0
 tj-sc-22-notarios-provimento | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA DE SELEÇÃO-- / C 13 / D 14 / E 15 / A 4,5% / D 12% / A 7,8%.'] 2
+   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
 tj-ce-18-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA / BLOCO I                                      QUESTÃO 3 / QUESTÃO 1 / QUESTÃO 2 / QUESTÃO 4 / QUESTÃO 6                                                    / QUESTÃO 7                                                    / QUESTÃO 8 / QUESTÃO 9 / QUESTÃO 13                                                   / QUESTÃO 20                                                   / QUEST'] 2
+   100 itens; 10 anulados; 0 comentados; problemas: nenhum 0
 tj-pa-19-juiz | aviso da banca: • É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: TRIBUNAL DE JUSTIÇA DO ESTADO DO PARÁ / CONCURSO PÚBLICO / CADERNO DE / PROVA OBJETIVA SELETIVA / LEIA COM ATENÇÃO AS INSTRUÇÕES ABAIXO. / OBSERVAÇÕES                           INFORMAÇÕES ADICIONAIS / PROVA OBJETIVA SELETIVA / BLOCO I                                       QUESTÃO 4 / QUESTÃO 1 / QUESTÃO 2 / QUESTÃO 5                                                    / QUESTÃO 8 / QUESTÃO 6 / QUE'] 2
+   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
 tj-pr-16-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA / BLOCO I                                       QUESTÃO 3 / QUESTÃO 1 / QUESTÃO 2 / QUESTÃO 5                                                    / QUESTÃO 6 / QUESTÃO 11                                                   / QUESTÃO 12 / QUESTÃO 14 / QUESTÃO 15                                                   / QUESTÃO 16 / QUESTÃO 20                                          '] 2
+   100 itens; 9 anulados; 0 comentados; problemas: nenhum 0
 tj-sc-19-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA / BLOCO I                                          QUESTÃO 6 / QUESTÃO 1 / QUESTÃO 4 / QUESTÃO 8 / QUESTÃO 5 / QUESTÃO 9                                                    / QUESTÃO 10 / QUESTÃO 11 / QUESTÃO 14                                                   / QUESTÃO 15 / QUESTÃO 17                                                   / QUESTÃO 19 / QUESTÃO 20 / QUESTÃO 21 '] 2
+   100 itens; 9 anulados; 0 comentados; problemas: nenhum 0
 tjdft-22-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA SELETIVA P1 --'] 2
+   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
 tj-ma-22-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: -- PROVA OBJETIVA SELETIVA -- / A 2'] 2
+   100 itens; 10 anulados; 0 comentados; problemas: nenhum 0
 trf5-17-juiz | aviso da banca: nenhum
    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA – P1 / BLOCO I                                         QUESTÃO 3 / QUESTÃO 1 / QUESTÃO 5 / QUESTÃO 6                                                    / QUESTÃO 7 / QUESTÃO 8 / QUESTÃO 11 / QUESTÃO 12                                                   / QUESTÃO 15 / QUESTÃO 16                                                   / QUESTÃO 17 / QUESTÃO 19                       '] 2
-dp-df-19-defensor | aviso da banca: nenhum
-   200 itens; 8 anulados; 0 comentados; problemas: ["item 32: 'xige apenas a apresentação de documento de identidade. (...)'", "item 36: 'bservadas as hipóteses em que ambos responderão pela dívida;'", "item 37: 'xistir descrição precisa do endereço do local do nascimento;'", "item 39: 'is e para os prazos para devolução de valores ao adquirente;'", "item 45: ' e fora da sede do loteador ou do estabelecimento comercial;'", "item 46: 'mitado a um desconto de 10% do valor atualizado do contrato;'", "item 52: 'ENJAMIN, SEGUNDA TURMA, julgado em 15/8/2013, DJe 13/9/2013)'", "item 57: 'OSTA, PRIMEIRA TURMA, julgado em 25/10/2016, DJe 10/11/2016)'", "item 58: 'OSTA, PRIMEIRA TURMA, julgado em 08/06/2017, DJe 19/06/2017)'"] 21
 mp-ap-21-promotor | aviso da banca: • É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: CONCURSO PÚBLICO / EDITAL: 2021 | TARDE / MINISTÉRIO PÚBLICO / DO ESTADO DO AMAPÁ / CADERNO DE PROVA PREAMBULAR / LEIA COM ATENÇÃO AS INSTRUÇÕES ABAIXO. / OBSERVAÇÕES / O CEBRASPE TRABALHA PARA OFERECER O MELHOR! / -- PROVA PREAMBULAR --'] 2
-pge-pb-21-procurador | aviso da banca: É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
-   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
+   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
+pge-pb-21-procurador sem mudança
 tj-ba-18-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA / BLOCO I                                         QUESTÃO 2 / QUESTÃO 3 / QUESTÃO 4                                                    / QUESTÃO 5 / QUESTÃO 8 / QUESTÃO 10                                                   / QUESTÃO 11 / QUESTÃO 15 / QUESTÃO 12 / QUESTÃO 17                                                   / QUESTÃO 21                                        '] 2
+   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
 tj-pr-18-juiz | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA SELETIVA / BLOCO I                                         QUESTÃO 4 / QUESTÃO 1 / QUESTÃO 2                                                    / QUESTÃO 6 / QUESTÃO 7                                                    / QUESTÃO 9 / QUESTÃO 10 / QUESTÃO 13                                                   / QUESTÃO 17 / QUESTÃO 14 / QUESTÃO 20                                        '] 2
+   100 itens; 4 anulados; 0 comentados; problemas: nenhum 0
 tjdft-19-notarios-provimento | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA DE SELEÇÃO / QUESTÃO 1                                                    / QUESTÃO 7                                                    / QUESTÃO 8 / QUESTÃO 9 / QUESTÃO 13                                                   / QUESTÃO 17 / QUESTÃO 14 / QUESTÃO 19                                                   / QUESTÃO 20                                                   / QUESTÃO'] 2
+   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
 tjdft-19-notarios-remocao | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 0; início: ', 'títulos: PROVA OBJETIVA DE SELEÇÃO / QUESTÃO 1                                                    / QUESTÃO 5 / QUESTÃO 2 / QUESTÃO 6 / QUESTÃO 3 / QUESTÃO 7                                                    / QUESTÃO 12 / QUESTÃO 8 / QUESTÃO 13 / QUESTÃO 14 / QUESTÃO 15                                                   / QUESTÃO 16 / QUESTÃO 20 / QUESTÃO 17 / QUESTÃO 22                                   '] 2
+   100 itens; 1 anulados; 0 comentados; problemas: nenhum 0
 disciplinas: corpus 17958 textos; questões conferidas 550
-   teste (cada prova conferida fora do treino): acerto 84.7% | certeza>=0.6: 88.2% em 95%; certeza>=0.8: 92.0% em 86%; certeza>=0.9: 94.1% em 81%; certeza>=0.95: 94.6% em 77%; certeza>=0.99: 94.5% em 66%;
+   teste (cada prova conferida fora do treino): acerto 84.7% | certeza>=0.6: 88.0% em 95%; certeza>=0.8: 92.2% em 86%; certeza>=0.9: 94.1% em 81%; certeza>=0.95: 94.6% em 77%; certeza>=0.99: 94.5% em 66%;
    trocas: [('Legislação Penal Especial > Direito Penal', 28), ('Medicina Legal > Legislação Penal Especial', 13), ('Criminologia > Direito Processual Penal', 8), ('Medicina Legal > Direito Processual Penal', 7), ('Direito Civil > Direito Constitucional', 3), ('Direito Financeiro > Direito Tributário', 3), ('Direito Processual Civil > Direito Processual Penal', 3), ('Legislação Penal Especial > Direito Processual Penal', 3), ('Direito Administrativo > Legislação Penal Especial', 2), ('Direito Civil > Direito Administrativo', 2), ('Direito Penal > Direito Previdenciário', 2), ('Direitos Humanos > Direito Civil', 2), ('Direitos Humanos > Legislação Penal Especial', 1), ('Direito Internacional e Cooperação Penal > Direito Constitucional', 1)]
    certeza mínima para dar a disciplina: 0.9
-agu-22-advogado | disciplina dada pelo robô; 13 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:? 27:T 28:T 29:T 30:T 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:? 40:? 41:? 42:? 43:A 44:A 45:A 46:A 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:? 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:PC 68:PC 69:PC 70:PC 71:PC 72:PC 73:PC 74:E 75:E 76:E 77:IeCP 78:IeCP 79:IeCP 80:IeCP 81:? 82:? 83:? 84:? 85:? 86:? 87:dT 88:dT 89:dT 90:dT 91:P 92:P 93:P 94:P 95:P 96:E 97:E 98:E 99:E 100:E
-agu-22-procurador-fazenda | disciplina dada pelo robô; 15 em conferência de 100
-    1:T 2:T 3:T 4:T 5:T 6:T 7:T 8:T 9:T 10:T 11:T 12:T 13:T 14:T 15:T 16:T 17:T 18:T 19:T 20:T 21:? 22:? 23:? 24:? 25:A 26:A 27:A 28:A 29:A 30:? 31:? 32:P 33:P 34:P 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:PC 44:PC 45:PC 46:PC 47:PC 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:? 59:? 60:E 61:E 62:E 63:E 64:E 65:? 66:? 67:? 68:? 69:? 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:C 81:C 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:? 100:?
-agu-22-procurador-federal | disciplina dada pelo robô; 25 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:? 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:? 34:? 35:? 36:? 37:T 38:T 39:T 40:T 41:T 42:T 43:P 44:P 45:P 46:P 47:P 48:P 49:P 50:P 51:P 52:P 53:A 54:A 55:A 56:A 57:? 58:? 59:? 60:? 61:C 62:C 63:C 64:C 65:? 66:? 67:PC 68:PC 69:PC 70:PC 71:PC 72:PC 73:PC 74:PC 75:PC 76:PC 77:PC 78:PC 79:PC 80:? 81:E 82:E 83:? 84:IeCP 85:IeCP 86:IeCP 87:? 88:LPE 89:? 90:? 91:PC 92:PC 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
-dpe-ro-22-defensor | disciplina dada pelo robô; 41 em conferência de 100
-    1:DH 2:DH 3:DH 4:? 5:? 6:C 7:C 8:? 9:? 10:? 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:? 21:? 22:T 23:T 24:T 25:T 26:? 27:P 28:P 29:P 30:P 31:P 32:? 33:? 34:? 35:? 36:? 37:? 38:? 39:? 40:? 41:? 42:? 43:? 44:? 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:C 52:C 53:C 54:C 55:C 56:C 57:? 58:dC 59:dC 60:dC 61:dC 62:dC 63:PC 64:PC 65:PC 66:PC 67:PC 68:PC 69:PC 70:? 71:? 72:? 73:? 74:? 75:? 76:LPE 77:LPE 78:LPE 79:LPE 80:? 81:? 82:? 83:? 84:? 85:? 86:LPE 87:LPE 88:LPE 89:LPE 90:LPE 91:LPE 92:LPE 93:LPE 94:? 95:? 96:? 97:? 98:? 99:? 100:?
-dpe-se-21 | disciplina dada pelo robô; 18 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:? 9:? 10:PC 11:PC 12:PC 13:PC 14:PC 15:PC 16:PC 17:P 18:P 19:P 20:P 21:P 22:P 23:? 24:? 25:? 26:PP 27:PP 28:PP 29:PP 30:PP 31:PP 32:PP 33:? 34:? 35:LPE 36:LPE 37:LPE 38:LPE 39:LPE 40:LPE 41:? 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:A 50:A 51:A 52:A 53:A 54:A 55:A 56:A 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:LPE 64:LPE 65:LPE 66:LPE 67:LPE 68:LPE 69:LPE 70:LPE 71:dC 72:dC 73:dC 74:dC 75:dC 76:dC 77:dC 78:? 79:DH 80:DH 81:DH 82:DH 83:DH 84:DH 85:DH 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:PC 96:PC 97:PC 98:PC 99:PC 100:PC
-dpe-to-21-defensor | disciplina dada pelo robô; 45 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:? 8:? 9:DH 10:DH 11:DH 12:DH 13:? 14:A 15:A 16:A 17:A 18:A 19:A 20:T 21:T 22:T 23:T 24:T 25:? 26:? 27:C 28:C 29:C 30:C 31:C 32:C 33:? 34:? 35:E 36:E 37:E 38:E 39:? 40:PC 41:PC 42:PC 43:? 44:? 45:? 46:? 47:? 48:? 49:? 50:? 51:LPE 52:LPE 53:LPE 54:LPE 55:LPE 56:? 57:? 58:? 59:? 60:? 61:A 62:A 63:? 64:? 65:? 66:? 67:? 68:? 69:? 70:? 71:? 72:? 73:? 74:? 75:LPE 76:LPE 77:LPE 78:LPE 79:LPE 80:LPE 81:? 82:PP 83:PP 84:PP 85:? 86:LPE 87:LPE 88:LPE 89:LPE 90:? 91:? 92:? 93:? 94:? 95:? 96:P 97:? 98:? 99:? 100:?
-dpe-ac-24-defensor | disciplina dada pelo robô; 31 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:? 7:? 8:PC 9:PC 10:PC 11:PC 12:PC 13:? 14:P 15:P 16:P 17:P 18:P 19:P 20:P 21:P 22:? 23:? 24:PP 25:PP 26:PP 27:PP 28:PP 29:PP 30:PP 31:PP 32:? 33:C 34:C 35:C 36:C 37:C 38:C 39:? 40:? 41:A 42:A 43:A 44:A 45:A 46:A 47:A 48:? 49:LPE 50:LPE 51:LPE 52:LPE 53:LPE 54:LPE 55:LPE 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:? 64:dC 65:dC 66:dC 67:dC 68:dC 69:dC 70:? 71:IeCP 72:? 73:? 74:? 75:? 76:? 77:? 78:? 79:? 80:PC 81:PC 82:PC 83:PC 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:A 97:A 98:A 99:A 100:A
-dpe-ac-17-defensor | disciplina dada pelo robô; 20 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:? 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:PC 22:PC 23:P 24:P 25:P 26:P 27:P 28:P 29:P 30:P 31:P 32:P 33:P 34:? 35:PP 36:PP 37:PP 38:PP 39:PP 40:PP 41:PP 42:PP 43:PP 44:PP 45:PP 46:PP 47:? 48:? 49:? 50:? 51:? 52:? 53:? 54:? 55:? 56:? 57:A 58:A 59:A 60:A 61:A 62:A 63:A 64:A 65:A 66:? 67:LPE 68:LPE 69:LPE 70:LPE 71:LPE 72:LPE 73:LPE 74:LPE 75:LPE 76:? 77:? 78:? 79:A 80:? 81:? 82:dC 83:dC 84:dC 85:? 86:DH 87:DH 88:DH 89:DH 90:DH 91:DH 92:DH 93:DH 94:DH 95:? 96:PC 97:PC 98:PC 99:PC 100:PC
-dpe-pa-21-defensor | disciplina dada pelo robô; 36 em conferência de 100
-    1:? 2:? 3:? 4:? 5:? 6:? 7:C 8:C 9:C 10:C 11:C 12:C 13:? 14:? 15:? 16:? 17:? 18:? 19:PC 20:PC 21:PC 22:PC 23:PC 24:? 25:PP 26:PP 27:PP 28:PP 29:PP 30:PP 31:? 32:? 33:LPE 34:LPE 35:LPE 36:LPE 37:? 38:? 39:? 40:? 41:? 42:A 43:A 44:A 45:A 46:A 47:? 48:P 49:P 50:P 51:P 52:P 53:LPE 54:LPE 55:LPE 56:LPE 57:LPE 58:LPE 59:? 60:T 61:T 62:T 63:? 64:? 65:? 66:? 67:? 68:? 69:? 70:? 71:? 72:? 73:? 74:A 75:A 76:A 77:DH 78:DH 79:DH 80:DH 81:DH 82:DH 83:PC 84:PC 85:PC 86:PC 87:PC 88:? 89:? 90:dC 91:dC 92:dC 93:dC 94:dC 95:dC 96:? 97:PC 98:PC 99:PC 100:PC
-dpe-pe-17-defensor | disciplina dada pelo robô; 18 em conferência de 100
-    1:A 2:A 3:A 4:A 5:? 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:? 27:LPE 28:LPE 29:LPE 30:LPE 31:LPE 32:LPE 33:LPE 34:LPE 35:LPE 36:LPE 37:LPE 38:LPE 39:LPE 40:LPE 41:dC 42:dC 43:dC 44:dC 45:dC 46:dC 47:dC 48:dC 49:dC 50:dC 51:? 52:? 53:? 54:? 55:? 56:? 57:? 58:? 59:? 60:? 61:? 62:? 63:? 64:? 65:? 66:P 67:P 68:P 69:P 70:P 71:P 72:P 73:P 74:P 75:? 76:PC 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PP 87:PP 88:PP 89:PP 90:PP 91:PP 92:PP 93:PP 94:PP 95:PP 96:T 97:T 98:T 99:T 100:T
-dpu-17-defensor | disciplina dada pelo robô; 53 em conferência de 200
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:E 17:E 18:E 19:? 20:dC 21:dC 22:dC 23:dC 24:dC 25:A 26:A 27:A 28:A 29:A 30:? 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:? 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:LPE 54:LPE 55:LPE 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:? 63:? 64:PP 65:PP 66:PP 67:PP 68:PP 69:PP 70:PP 71:PP 72:PP 73:PP 74:PP 75:? 76:P 77:P 78:P 79:P 80:P 81:P 82:P 83:P 84:P 85:? 86:? 87:PP 88:PP 89:PP 90:PP 91:PP 92:PP 93:PP 94:PP 95:C 96:C 97:C 98:? 99:? 100:? 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT 121:dT 122:dT 123:dT 124:dT 125:dT 126:dT 127:dT 128:dT 129:dT 130:dT 131:dT 132:? 133:P 134:P 135:P 136:P 137:P 138:P 139:P 140:P 141:P 142:P 143:C 144:C 145:C 146:C 147:C 148:C 149:C 150:C 151:C 152:C 153:C 154:C 155:C 156:C 157:C 158:C 159:C 160:C 161:? 162:? 163:? 164:? 165:? 166:? 167:? 168:? 169:? 170:? 171:? 172:? 173:? 174:? 175:? 176:? 177:? 178:? 179:? 180:? 181:? 182:? 183:? 184:? 185:? 186:? 187:? 188:? 189:? 190:? 191:? 192:? 193:? 194:? 195:? 196:? 197:? 198:? 199:? 200:?
-mp-pa-22-promotor | disciplina dada pelo robô; 42 em conferência de 100
-    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:? 9:? 10:? 11:? 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:? 20:C 21:C 22:C 23:C 24:? 25:? 26:? 27:? 28:PC 29:PC 30:PC 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:P 39:P 40:P 41:P 42:P 43:P 44:P 45:P 46:? 47:? 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:PP 57:PP 58:E 59:E 60:E 61:E 62:? 63:A 64:A 65:A 66:A 67:A 68:A 69:A 70:? 71:? 72:? 73:T 74:T 75:T 76:T 77:T 78:? 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:A 87:A 88:A 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
-mp-ce-19-promotor | disciplina dada pelo robô; 35 em conferência de 100
-    1:P 2:P 3:P 4:P 5:P 6:P 7:P 8:P 9:? 10:? 11:? 12:? 13:PP 14:PP 15:PP 16:PP 17:PP 18:PP 19:LPE 20:LPE 21:LPE 22:LPE 23:LPE 24:LPE 25:LPE 26:? 27:? 28:A 29:A 30:A 31:A 32:A 33:A 34:? 35:? 36:? 37:? 38:? 39:? 40:? 41:? 42:? 43:? 44:A 45:A 46:A 47:A 48:? 49:? 50:? 51:C 52:C 53:C 54:C 55:C 56:C 57:? 58:? 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:E 68:E 69:E 70:E 71:? 72:T 73:T 74:T 75:T 76:A 77:A 78:A 79:A 80:A 81:LPE 82:LPE 83:LPE 84:LPE 85:? 86:? 87:? 88:dC 89:dC 90:dC 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
-mpc-sc-22-procurador | disciplina dada pelo robô; 49 em conferência de 200
-    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:? 30:? 31:? 32:? 33:? 34:? 35:? 36:? 37:? 38:? 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:? 52:? 53:LPE 54:LPE 55:LPE 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:? 81:IeCP 82:IeCP 83:IeCP 84:IeCP 85:IeCP 86:IeCP 87:IeCP 88:IeCP 89:? 90:P 91:P 92:P 93:P 94:P 95:P 96:P 97:P 98:P 99:P 100:? 101:? 102:? 103:? 104:? 105:? 106:P 107:P 108:P 109:P 110:P 111:P 112:P 113:P 114:PC 115:PC 116:PC 117:PC 118:PC 119:PC 120:PC 121:PC 122:PC 123:PC 124:? 125:? 126:? 127:? 128:A 129:A 130:A 131:A 132:A 133:A 134:A 135:A 136:A 137:A 138:A 139:A 140:A 141:A 142:A 143:? 144:? 145:PP 146:PP 147:PP 148:PP 149:PP 150:PP 151:PP 152:PP 153:PP 154:A 155:A 156:A 157:A 158:A 159:? 160:? 161:C 162:C 163:C 164:C 165:C 166:C 167:C 168:C 169:C 170:C 171:C 172:C 173:C 174:C 175:C 176:C 177:C 178:C 179:? 180:? 181:? 182:? 183:? 184:? 185:? 186:? 187:? 188:? 189:? 190:? 191:? 192:? 193:C 194:C 195:C 196:C 197:C 198:C 199:C 200:C
-mpc-pa-19-procurador | disciplina dada pelo robô; 10 em conferência de 100
-    1:? 2:F 3:F 4:F 5:F 6:F 7:F 8:? 9:? 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:? 47:? 48:F 49:F 50:F 51:F 52:F 53:F 54:? 55:P 56:P 57:P 58:P 59:P 60:P 61:P 62:P 63:P 64:P 65:A 66:A 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:? 75:? 76:? 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:PC 89:? 90:T 91:T 92:T 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
-mpcm-pa-21-subprocurador | disciplina dada pelo robô; 10 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:? 35:? 36:? 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:? 47:? 48:? 49:F 50:F 51:F 52:F 53:F 54:F 55:F 56:F 57:? 58:P 59:P 60:P 61:P 62:P 63:P 64:P 65:P 66:P 67:P 68:P 69:? 70:A 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:? 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:? 88:T 89:T 90:T 91:T 92:T 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
-pge-ce-21 | disciplina dada pelo robô; 17 em conferência de 100
-    1:? 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:? 10:? 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:? 22:F 23:F 24:F 25:F 26:F 27:F 28:? 29:T 30:T 31:T 32:T 33:T 34:T 35:? 36:P 37:P 38:P 39:P 40:P 41:P 42:P 43:P 44:P 45:P 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:A 57:A 58:A 59:A 60:? 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:C 70:C 71:PC 72:PC 73:PC 74:PC 75:PC 76:PC 77:PC 78:PC 79:PC 80:PC 81:? 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:PC 90:PC 91:? 92:E 93:E 94:E 95:? 96:P 97:P 98:P 99:P 100:P
-pge-pi-25 | disciplina dada pelo robô; 19 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:? 8:? 9:? 10:? 11:? 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:C 26:C 27:C 28:C 29:C 30:C 31:? 32:E 33:E 34:E 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:PC 44:PC 45:PC 46:PC 47:? 48:A 49:A 50:A 51:A 52:A 53:? 54:? 55:? 56:? 57:dT 58:dT 59:dT 60:dT 61:dT 62:dT 63:? 64:? 65:? 66:T 67:T 68:T 69:T 70:T 71:T 72:T 73:T 74:T 75:T 76:? 77:? 78:C 79:C 80:C 81:C 82:? 83:? 84:? 85:P 86:P 87:P 88:P 89:P 90:P 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
-pge-pr-24-procurador | disciplina dada pelo robô; 14 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:? 8:? 9:? 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:P 20:P 21:P 22:P 23:P 24:P 25:P 26:? 27:T 28:T 29:T 30:T 31:T 32:T 33:T 34:T 35:T 36:T 37:T 38:T 39:T 40:T 41:T 42:T 43:F 44:F 45:F 46:F 47:F 48:? 49:? 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:? 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:? 67:E 68:E 69:E 70:E 71:E 72:dT 73:dT 74:dT 75:dT 76:dT 77:dT 78:dT 79:? 80:? 81:PC 82:PC 83:PC 84:PC 85:? 86:A 87:A 88:A 89:A 90:A 91:A 92:? 93:? 94:A 95:A 96:A 97:A 98:A 99:A 100:?
-pge-rn-23-procurador | disciplina dada pelo robô; 10 em conferência de 100
-    1:C 2:C 3:? 4:? 5:? 6:? 7:? 8:? 9:? 10:? 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:? 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:A 42:A 43:A 44:A 45:A 46:A 47:A 48:A 49:A 50:A 51:dT 52:dT 53:dT 54:dT 55:dT 56:dT 57:dT 58:dT 59:dT 60:P 61:P 62:P 63:P 64:P 65:P 66:P 67:P 68:? 69:PP 70:F 71:F 72:F 73:F 74:F 75:F 76:F 77:F 78:F 79:F 80:T 81:T 82:T 83:T 84:T 85:T 86:T 87:T 88:T 89:T 90:T 91:P 92:P 93:P 94:P 95:P 96:P 97:P 98:P 99:P 100:P
-pge-al-21-procurador | disciplina dada pelo robô; 8 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:dT 27:dT 28:dT 29:dT 30:dT 31:dT 32:dT 33:dT 34:dT 35:dT 36:dT 37:? 38:F 39:F 40:F 41:F 42:F 43:F 44:F 45:F 46:F 47:? 48:C 49:C 50:C 51:C 52:C 53:C 54:? 55:? 56:? 57:? 58:? 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:PC 68:PC 69:? 70:T 71:T 72:T 73:T 74:T 75:T 76:T 77:T 78:T 79:A 80:A 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:P 91:P 92:P 93:P 94:P 95:P 96:P 97:P 98:P 99:P 100:P
-pge-am-16-procurador | disciplina dada pelo robô; 17 em conferência de 150
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:? 17:? 18:? 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:? 34:C 35:C 36:C 37:C 38:? 39:? 40:? 41:? 42:? 43:F 44:F 45:F 46:F 47:? 48:? 49:T 50:T 51:T 52:T 53:T 54:T 55:T 56:T 57:T 58:T 59:T 60:T 61:T 62:T 63:? 64:? 65:? 66:? 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:? 77:? 78:C 79:C 80:C 81:C 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:PC 94:PC 95:PC 96:PC 97:PC 98:PC 99:PC 100:PC 101:PC 102:PC 103:PC 104:PC 105:PC 106:PC 107:PC 108:PC 109:dT 110:dT 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT 121:dT 122:dT 123:dT 124:dT 125:dT 126:dT 127:dT 128:dT 129:dT 130:E 131:E 132:E 133:E 134:E 135:E 136:E 137:E 138:E 139:E 140:P 141:P 142:P 143:P 144:P 145:P 146:P 147:P 148:P 149:P 150:P
-pge-pa-22-procurador | disciplina dada pelo robô; 19 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:? 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:? 26:T 27:T 28:T 29:T 30:T 31:T 32:T 33:T 34:T 35:T 36:T 37:dC 38:dC 39:? 40:? 41:C 42:C 43:C 44:C 45:C 46:C 47:? 48:? 49:? 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:A 77:? 78:? 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:dT 87:dT 88:dT 89:dT 90:dT 91:? 92:? 93:? 94:PP 95:PP 96:PP 97:DH 98:DH 99:DH 100:DH
-pge-pa-23-procurador | disciplina dada pelo robô; 20 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:T 26:T 27:T 28:T 29:T 30:T 31:T 32:T 33:T 34:T 35:T 36:T 37:E 38:E 39:? 40:? 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:? 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:? 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:DH 96:DH 97:DH 98:DH 99:DH 100:DH
-pgm-aracaju-24-procurador | disciplina dada pelo robô; 39 em conferência de 150
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:T 32:T 33:T 34:T 35:T 36:T 37:T 38:T 39:T 40:T 41:T 42:T 43:T 44:T 45:F 46:F 47:F 48:F 49:F 50:F 51:F 52:F 53:F 54:? 55:? 56:? 57:? 58:? 59:? 60:? 61:? 62:? 63:? 64:? 65:? 66:? 67:? 68:? 69:? 70:? 71:? 72:? 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:A 82:A 83:A 84:A 85:A 86:A 87:PC 88:PC 89:PC 90:PC 91:PC 92:PC 93:PC 94:PC 95:PC 96:PC 97:PC 98:PC 99:? 100:? 101:C 102:C 103:C 104:C 105:C 106:C 107:C 108:C 109:C 110:C 111:PC 112:PC 113:PC 114:PC 115:PC 116:? 117:E 118:? 119:? 120:? 121:? 122:? 123:? 124:? 125:? 126:? 127:? 128:A 129:A 130:A 131:? 132:? 133:? 134:? 135:? 136:? 137:dT 138:dT 139:dT 140:dT 141:dT 142:dT 143:dT 144:dT 145:dT 146:P 147:P 148:P 149:P 150:P
-pref-bh-16-procurador | disciplina dada pelo robô; 13 em conferência de 85
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:? 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:PC 44:PC 45:PC 46:T 47:T 48:T 49:T 50:T 51:T 52:T 53:T 54:F 55:F 56:F 57:F 58:F 59:F 60:F 61:P 62:P 63:P 64:PP 65:PP 66:? 67:? 68:? 69:? 70:? 71:C 72:C 73:C 74:? 75:? 76:? 77:? 78:? 79:? 80:? 81:A 82:A 83:A 84:A 85:A
-pgm-rr-19-procurador | disciplina dada pelo robô; 18 em conferência de 90
-    31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:PC 47:PC 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:? 55:? 56:? 57:C 58:C 59:C 60:? 61:? 62:dT 63:dT 64:dT 65:dT 66:dT 67:dT 68:dT 69:dT 70:dT 71:dT 72:dT 73:dT 74:? 75:F 76:F 77:F 78:F 79:F 80:? 81:? 82:? 83:? 84:? 85:? 86:PP 87:PP 88:PP 89:PP 90:PP 91:PP 92:PP 93:? 94:T 95:T 96:T 97:T 98:T 99:T 100:T 101:P 102:P 103:P 104:P 105:P 106:P 107:P 108:P 109:A 110:A 111:A 112:A 113:A 114:A 115:A 116:? 117:? 118:? 119:? 120:?
-pgm-fortaleza-16-procurador | disciplina dada pelo robô; 15 em conferência de 200
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:? 31:? 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:? 58:? 59:? 60:? 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:PC 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:PC 89:PC 90:PC 91:PC 92:PC 93:PC 94:PC 95:PC 96:PC 97:PC 98:PC 99:PC 100:PC 101:PC 102:PC 103:PC 104:PC 105:? 106:dT 107:dT 108:dT 109:dT 110:dT 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT 121:dT 122:? 123:? 124:? 125:? 126:? 127:F 128:F 129:F 130:F 131:F 132:F 133:F 134:F 135:F 136:F 137:F 138:F 139:F 140:F 141:? 142:T 143:T 144:T 145:T 146:T 147:T 148:T 149:T 150:T 151:T 152:T 153:T 154:T 155:T 156:T 157:T 158:T 159:T 160:T 161:T 162:T 163:T 164:T 165:T 166:T 167:T 168:T 169:T 170:T 171:T 172:T 173:T 174:T 175:T 176:A 177:A 178:A 179:A 180:A 181:A 182:A 183:A 184:A 185:A 186:A 187:? 188:? 189:C 190:C 191:C 192:C 193:C 194:C 195:C 196:C 197:C 198:C 199:C 200:C
-pgm-jp-18-procurador | disciplina dada pelo robô; 13 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:? 29:? 30:? 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:PC 44:PC 45:? 46:? 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:dT 62:dT 63:dT 64:dT 65:dT 66:? 67:F 68:F 69:F 70:F 71:F 72:F 73:F 74:F 75:? 76:P 77:P 78:P 79:P 80:P 81:T 82:T 83:T 84:T 85:T 86:T 87:T 88:T 89:T 90:T 91:T 92:T 93:T 94:T 95:? 96:? 97:? 98:? 99:? 100:?
-pgm-manaus-18-procurador | disciplina dada pelo robô; 27 em conferência de 150
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:? 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:? 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:? 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:? 64:? 65:? 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:dT 80:dT 81:dT 82:dT 83:dT 84:dT 85:dT 86:dT 87:dT 88:dT 89:dT 90:dT 91:dT 92:dT 93:dT 94:dT 95:dT 96:dT 97:dT 98:dT 99:dT 100:dT 101:dT 102:? 103:F 104:F 105:F 106:F 107:F 108:F 109:? 110:? 111:? 112:? 113:? 114:? 115:? 116:P 117:P 118:P 119:P 120:P 121:P 122:P 123:P 124:P 125:P 126:? 127:T 128:T 129:T 130:T 131:T 132:T 133:T 134:T 135:T 136:T 137:T 138:T 139:? 140:? 141:? 142:? 143:? 144:? 145:? 146:? 147:? 148:? 149:? 150:?
-pgm-recife-22-procurador | disciplina dada pelo robô; 14 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:? 8:? 9:? 10:? 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:? 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:? 42:? 43:PC 44:PC 45:PC 46:PC 47:PC 48:PC 49:PC 50:PC 51:PC 52:PC 53:A 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:A 62:A 63:A 64:? 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:T 73:T 74:T 75:T 76:T 77:T 78:T 79:? 80:? 81:? 82:? 83:? 84:? 85:C 86:C 87:C 88:C 89:C 90:C 91:P 92:P 93:P 94:P 95:P 96:dT 97:dT 98:dT 99:dT 100:dT
-pgm-sp-23-procurador | disciplina dada pelo robô; 17 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:? 32:? 33:A 34:A 35:A 36:? 37:? 38:? 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:? 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:T 62:T 63:T 64:T 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:? 73:? 74:? 75:? 76:P 77:P 78:P 79:P 80:P 81:dT 82:dT 83:dT 84:dT 85:dT 86:P 87:P 88:P 89:P 90:? 91:LPE 92:LPE 93:? 94:? 95:? 96:? 97:? 98:C 99:C 100:C
-pgm-rn-23-procurador | disciplina dada pelo robô; 18 em conferência de 100
-    1:C 2:C 3:C 4:C 5:? 6:? 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:P 20:P 21:P 22:P 23:P 24:P 25:P 26:P 27:T 28:T 29:T 30:T 31:T 32:T 33:T 34:T 35:T 36:F 37:F 38:F 39:F 40:F 41:F 42:F 43:F 44:F 45:A 46:A 47:A 48:A 49:A 50:A 51:A 52:A 53:? 54:? 55:? 56:? 57:? 58:? 59:? 60:? 61:? 62:? 63:? 64:? 65:? 66:? 67:? 68:? 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:dT 86:dT 87:dT 88:dT 89:dT 90:dT 91:dT 92:dT 93:P 94:P 95:P 96:P 97:P 98:P 99:P 100:P
-pgm-cuiaba-24-procurador | disciplina dada pelo robô; 16 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:? 9:? 10:? 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:T 22:T 23:T 24:T 25:T 26:T 27:T 28:T 29:T 30:T 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:PC 42:PC 43:PC 44:PC 45:PC 46:PC 47:PC 48:PC 49:PC 50:PC 51:dT 52:dT 53:dT 54:dT 55:dT 56:dT 57:dT 58:? 59:? 60:? 61:P 62:P 63:P 64:P 65:P 66:P 67:P 68:P 69:P 70:? 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:? 80:? 81:? 82:F 83:F 84:F 85:F 86:F 87:F 88:F 89:F 90:? 91:? 92:A 93:A 94:A 95:? 96:? 97:? 98:? 99:A 100:A
-pref-cachoeiro-24-procurador | disciplina dada pelo robô; 27 em conferência de 80
-    41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:? 51:A 52:A 53:A 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:T 62:T 63:T 64:T 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:? 73:? 74:? 75:? 76:? 77:? 78:? 79:? 80:? 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:dT 96:dT 97:dT 98:dT 99:dT 100:dT 101:dT 102:dT 103:dT 104:? 105:? 106:? 107:? 108:? 109:? 110:? 111:P 112:P 113:P 114:P 115:P 116:P 117:P 118:? 119:? 120:?
-tce-ms-23-procurador | disciplina dada pelo robô; 17 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:? 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:? 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:? 30:? 31:? 32:? 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:? 41:? 42:PC 43:PC 44:PC 45:PC 46:PC 47:PC 48:PC 49:PC 50:PC 51:PC 52:PC 53:? 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:A 62:A 63:A 64:? 65:P 66:P 67:P 68:P 69:? 70:? 71:? 72:? 73:? 74:? 75:E 76:E 77:E 78:E 79:E 80:E 81:P 82:P 83:P 84:P 85:P 86:T 87:T 88:T 89:T 90:T 91:T 92:T 93:T 94:F 95:F 96:F 97:F 98:F 99:F 100:?
-tce-rj-22-procurador | disciplina dada pelo robô; 44 em conferência de 200
-    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:? 9:? 10:? 11:? 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:? 38:? 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:? 63:? 64:? 65:C 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:PC 89:PC 90:? 91:? 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:? 101:P 102:P 103:P 104:P 105:P 106:P 107:P 108:P 109:P 110:P 111:P 112:? 113:? 114:? 115:? 116:C 117:C 118:C 119:C 120:C 121:C 122:C 123:C 124:C 125:C 126:C 127:C 128:? 129:? 130:? 131:? 132:? 133:? 134:E 135:E 136:E 137:E 138:E 139:E 140:? 141:? 142:? 143:E 144:E 145:E 146:E 147:E 148:C 149:C 150:C 151:C 152:C 153:C 154:C 155:C 156:C 157:C 158:C 159:? 160:? 161:? 162:? 163:? 164:? 165:? 166:? 167:? 168:P 169:P 170:P 171:P 172:P 173:P 174:P 175:P 176:P 177:P 178:P 179:P 180:P 181:P 182:P 183:C 184:C 185:C 186:C 187:? 188:? 189:? 190:T 191:T 192:T 193:T 194:T 195:T 196:T 197:T 198:T 199:T 200:T
-tce-ro-19-procurador | disciplina dada pelo robô; 4 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:? 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:P 59:P 60:P 61:P 62:P 63:? 64:A 65:A 66:A 67:A 68:? 69:E 70:E 71:E 72:E 73:E 74:? 75:F 76:F 77:F 78:F 79:F 80:F 81:F 82:F 83:F 84:F 85:F 86:F 87:F 88:F 89:P 90:P 91:P 92:P 93:P 94:P 95:T 96:T 97:T 98:T 99:T 100:T
-tcu-15-procurador | disciplina dada pelo robô; 6 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:? 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:? 26:? 27:F 28:F 29:F 30:F 31:F 32:F 33:F 34:F 35:F 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:A 45:A 46:A 47:A 48:A 49:A 50:? 51:C 52:C 53:C 54:C 55:C 56:C 57:? 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:A 73:A 74:A 75:A 76:A 77:A 78:E 79:E 80:E 81:E 82:E 83:E 84:P 85:P 86:P 87:P 88:P 89:P 90:? 91:dT 92:dT 93:dT 94:dT 95:P 96:P 97:P 98:P 99:P 100:P
-pge-pb-21-procurador | disciplina dada pelo robô; 10 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:? 18:? 19:? 20:? 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:T 42:T 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:T 52:T 53:T 54:T 55:T 56:PC 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:PC 68:PC 69:PC 70:PC 71:PC 72:PC 73:PC 74:PC 75:? 76:? 77:C 78:C 79:C 80:C 81:C 82:C 83:C 84:C 85:? 86:? 87:dT 88:dT 89:dT 90:? 91:? 92:A 93:A 94:A 95:A 96:F 97:F 98:F 99:F 100:F
-TOTAL 5555 questões em 51 provas
+agu-15-adv | disciplina dada pelo robô; 33 em conferência de 194
+    1:A 2:A 3:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:? 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:? 55:? 56:? 57:? 58:? 59:? 60:? 61:F 62:F 63:F 64:F 65:F 66:F 67:? 68:? 69:? 70:? 71:T 72:T 76:T 77:T 78:T 79:T 80:T 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:? 92:C 93:C 94:C 95:C 96:C 97:C 98:C 99:C 100:C 101:C 102:C 103:C 104:? 105:PC 106:PC 107:PC 108:PC 109:PC 110:PC 111:PC 112:PC 113:PC 114:PC 115:PC 116:PC 117:PC 118:? 119:? 120:E 121:E 122:E 123:E 124:E 125:E 126:E 127:E 128:E 129:? 130:? 131:? 132:? 133:? 134:? 135:? 136:? 137:? 138:DH 139:DH 140:DH 141:IeCP 142:IeCP 143:IeCP 144:IeCP 145:IeCP 146:IeCP 147:IeCP 148:IeCP 149:IeCP 150:? 151:P 152:P 153:P 154:P 155:P 156:P 157:P 158:P 159:P 160:? 161:? 162:? 163:PP 164:PP 165:PP 166:PP 167:PP 168:? 169:? 170:? 171:dT 172:dT 173:dT 174:dT 175:dT 176:dT 177:dT 178:dT 179:dT 180:dT 181:dT 182:dT 183:dT 184:dT 185:? 186:P 187:P 188:P 189:P 190:P 191:P 192:P 193:P 194:P 195:P 196:P 197:P 198:P 199:P 200:P
+mp-ba-23-promotor | disciplina dada pelo robô; 23 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:? 10:A 11:A 12:A 13:A 14:A 15:A 16:? 17:? 18:E 19:E 20:E 21:E 22:E 23:E 24:E 25:E 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:? 38:PC 39:PC 40:PC 41:PC 42:PC 43:PC 44:PC 45:PC 46:PC 47:PC 48:PC 49:PC 50:PC 51:P 52:P 53:P 54:P 55:P 56:P 57:P 58:P 59:P 60:P 61:P 62:? 63:PP 64:PP 65:PP 66:PP 67:PP 68:PP 69:PP 70:PP 71:PP 72:PP 73:PP 74:? 75:? 76:LPE 77:LPE 78:LPE 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:? 87:A 88:A 89:A 90:A 91:A 92:A 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mp-pi-18-promotor | disciplina dada pelo robô; 25 em conferência de 100
+    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:E 9:E 10:E 11:E 12:E 13:? 14:? 15:? 16:P 17:P 18:P 19:? 20:PP 21:PP 22:PP 23:PP 24:PP 25:PP 26:PP 27:C 28:C 29:C 30:C 31:C 32:C 33:? 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:? 42:LPE 43:LPE 44:LPE 45:LPE 46:LPE 47:dC 48:dC 49:dC 50:dC 51:dC 52:dC 53:A 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:A 62:A 63:A 64:A 65:A 66:F 67:F 68:? 69:? 70:? 71:T 72:T 73:T 74:T 75:T 76:? 77:? 78:? 79:? 80:? 81:? 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:PC 89:PC 90:PC 91:PC 92:PC 93:PC 94:PC 95:PC 96:PC 97:PC 98:? 99:? 100:?
+mp-rr-17-promotor | disciplina dada pelo robô; 27 em conferência de 100
+    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:? 24:? 25:PC 26:PC 27:PC 28:PC 29:PC 30:PC 31:PC 32:PC 33:? 34:P 35:P 36:P 37:P 38:P 39:P 40:? 41:PP 42:PP 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:? 50:T 51:T 52:T 53:T 54:T 55:T 56:T 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:dC 64:dC 65:dC 66:dC 67:dC 68:? 69:E 70:E 71:E 72:E 73:E 74:E 75:? 76:A 77:A 78:A 79:A 80:A 81:? 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mp-sc-20-promotor-p1 | disciplina dada pelo robô; 38 em conferência de 190
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 50:? 51:? 52:? 53:? 54:? 55:? 56:? 57:E 58:E 59:E 60:? 61:? 62:? 63:? 64:? 65:? 66:? 67:? 68:? 69:? 70:? 71:P 72:P 73:P 74:P 75:P 76:P 77:P 78:P 79:P 80:P 81:P 82:P 83:P 84:P 85:P 86:P 87:P 88:P 89:P 90:? 91:? 92:? 93:? 94:? 95:? 96:PP 97:PP 98:PP 99:PP 100:PP 101:PP 102:PP 103:PP 104:PP 105:PP 106:PP 107:PP 108:PP 109:PP 110:PP 111:PP 112:PP 113:PP 114:PP 115:PP 116:PP 117:PP 118:PP 119:PP 120:PP 121:PP 122:PP 123:PP 128:? 129:? 130:? 131:? 132:? 133:? 134:? 135:? 136:? 137:C 138:C 139:C 140:C 141:C 142:C 143:C 144:C 145:C 146:C 147:C 148:C 149:C 150:C 151:C 152:C 153:C 154:C 155:C 156:C 157:C 158:C 159:C 160:C 161:C 162:C 163:C 164:C 165:C 166:C 167:? 168:? 169:? 170:PC 171:PC 172:PC 173:PC 174:PC 175:PC 176:PC 177:PC 178:PC 179:PC 180:PC 181:PC 182:PC 183:PC 184:PC 185:PC 186:PC 187:PC 188:PC 189:PC 190:PC 191:PC 192:PC 193:PC 194:? 195:? 196:C 197:C 198:C 199:C 200:C
+mp-sc-20-promotor-p2 | disciplina dada pelo robô; 52 em conferência de 200
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:? 11:? 12:? 13:? 14:? 15:? 16:? 17:? 18:? 19:? 20:? 21:? 22:? 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:? 39:? 40:? 41:? 42:? 43:? 44:? 45:? 46:? 47:? 48:? 49:? 50:? 51:? 52:? 53:? 54:? 55:? 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:LPE 64:? 65:? 66:A 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:A 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:A 113:A 114:dC 115:dC 116:dC 117:dC 118:dC 119:dC 120:dC 121:dC 122:dC 123:dC 124:dC 125:dC 126:dC 127:dC 128:dC 129:dC 130:dC 131:dC 132:dC 133:dC 134:dC 135:? 136:? 137:LPE 138:LPE 139:LPE 140:LPE 141:LPE 142:LPE 143:LPE 144:LPE 145:LPE 146:LPE 147:LPE 148:LPE 149:LPE 150:LPE 151:LPE 152:LPE 153:LPE 154:LPE 155:LPE 156:LPE 157:LPE 158:LPE 159:LPE 160:LPE 161:LPE 162:LPE 163:LPE 164:LPE 165:LPE 166:LPE 167:LPE 168:LPE 169:LPE 170:LPE 171:LPE 172:LPE 173:? 174:? 175:? 176:? 177:? 178:? 179:? 180:? 181:A 182:A 183:A 184:A 185:A 186:A 187:A 188:A 189:A 190:A 191:A 192:A 193:A 194:A 195:A 196:A 197:A 198:A 199:A 200:A
+mp-se-22-promotor | disciplina dada pelo robô; 34 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:? 12:? 13:P 14:P 15:P 16:P 17:P 18:P 19:P 20:P 21:? 22:? 23:LPE 24:LPE 25:LPE 26:LPE 27:? 28:PP 29:PP 30:PP 31:PP 32:PP 33:PP 34:PP 35:PP 36:PP 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:A 45:A 46:A 47:? 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:? 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:E 68:E 69:E 70:E 71:E 72:E 73:E 74:? 75:? 76:? 77:? 78:? 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mpe-am-22-promotor | disciplina dada pelo robô; 21 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:? 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:? 27:E 28:E 29:E 30:E 31:E 32:E 33:E 34:E 35:E 36:E 37:E 38:? 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:? 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:PC 62:? 63:P 64:P 65:P 66:P 67:P 68:P 69:P 70:P 71:P 72:P 73:? 74:PP 75:PP 76:PP 77:PP 78:PP 79:PP 80:PP 81:PP 82:PP 83:PP 84:PP 85:PP 86:? 87:? 88:? 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mpe-ac-22-promotor | disciplina dada pelo robô; 29 em conferência de 100
+    1:P 2:P 3:P 4:P 5:P 6:P 7:P 8:? 9:PP 10:PP 11:PP 12:PP 13:PP 14:PP 15:PP 16:? 17:LPE 18:LPE 19:LPE 20:LPE 21:LPE 22:LPE 23:LPE 24:LPE 25:LPE 26:C 27:C 28:C 29:C 30:? 31:? 32:? 33:? 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:A 45:A 46:A 47:A 48:A 49:A 50:A 51:? 52:C 53:C 54:C 55:C 56:C 57:? 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:E 66:E 67:E 68:E 69:T 70:T 71:T 72:T 73:T 74:T 75:T 76:? 77:? 78:? 79:? 80:? 81:? 82:? 83:? 84:? 85:LPE 86:LPE 87:LPE 88:LPE 89:? 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mpe-to-21-promotor | disciplina dada pelo robô; 16 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:? 8:A 9:A 10:A 11:A 12:A 13:A 14:? 15:E 16:E 17:E 18:E 19:E 20:E 21:E 22:T 23:T 24:T 25:T 26:T 27:T 28:T 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:P 44:P 45:P 46:P 47:P 48:P 49:P 50:P 51:? 52:PP 53:PP 54:PP 55:PP 56:PP 57:PP 58:? 59:LPE 60:LPE 61:LPE 62:LPE 63:LPE 64:LPE 65:A 66:A 67:A 68:? 69:? 70:? 71:? 72:? 73:LPE 74:LPE 75:LPE 76:LPE 77:LPE 78:LPE 79:LPE 80:dC 81:dC 82:dC 83:dC 84:dC 85:dC 86:dC 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+mpsc-23-promotor-p1 | disciplina dada pelo robô; 14 em conferência de 200
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:? 45:T 46:T 47:T 48:T 49:T 50:T 51:T 52:? 53:? 54:? 55:E 56:E 57:E 58:E 59:E 60:E 61:E 62:E 63:E 64:E 65:P 66:P 67:P 68:P 69:P 70:P 71:P 72:P 73:P 74:P 75:P 76:P 77:? 78:? 79:? 80:LPE 81:LPE 82:LPE 83:LPE 84:LPE 85:LPE 86:LPE 87:LPE 88:LPE 89:LPE 90:LPE 91:LPE 92:LPE 93:LPE 94:LPE 95:PP 96:PP 97:PP 98:PP 99:PP 100:PP 101:PP 102:PP 103:PP 104:PP 105:PP 106:PP 107:PP 108:PP 109:PP 110:PP 111:PP 112:PP 113:PP 114:PP 115:PP 116:PP 117:PP 118:PP 119:PP 120:PP 121:PP 122:PP 123:PP 124:PP 125:PP 126:PP 127:PP 128:PP 129:PP 130:PP 131:PP 132:PP 133:PP 134:PP 135:PP 136:PP 137:C 138:C 139:C 140:C 141:C 142:C 143:C 144:C 145:C 146:C 147:C 148:C 149:C 150:C 151:C 152:C 153:C 154:C 155:C 156:C 157:C 158:C 159:C 160:C 161:C 162:C 163:C 164:C 165:C 166:? 167:? 168:PC 169:PC 170:PC 171:PC 172:PC 173:PC 174:PC 175:PC 176:PC 177:PC 178:PC 179:PC 180:PC 181:PC 182:PC 183:PC 184:PC 185:PC 186:PC 187:PC 188:PC 189:PC 190:PC 191:PC 192:PC 193:PC 194:PC 195:PC 196:? 197:? 198:? 199:? 200:?
+mpsc-23-promotor-p2 | disciplina dada pelo robô; 48 em conferência de 200
+    1:C 2:C 3:C 4:C 5:? 6:? 7:? 8:? 9:? 10:? 11:? 12:? 13:? 14:? 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:? 44:? 45:? 46:E 47:E 48:E 49:E 50:PC 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:? 60:? 61:? 62:? 63:? 64:? 65:? 66:A 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:A 82:A 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:A 113:A 114:dC 115:dC 116:dC 117:dC 118:dC 119:dC 120:dC 121:dC 122:dC 123:dC 124:dC 125:dC 126:dC 127:dC 128:dC 129:dC 130:dC 131:dC 132:dC 133:dC 134:dC 135:dC 136:dC 137:dC 138:LPE 139:LPE 140:LPE 141:LPE 142:LPE 143:LPE 144:LPE 145:LPE 146:LPE 147:LPE 148:LPE 149:LPE 150:LPE 151:LPE 152:LPE 153:LPE 154:LPE 155:LPE 156:LPE 157:LPE 158:LPE 159:LPE 160:? 161:? 162:? 163:C 164:C 165:C 166:C 167:C 168:C 169:C 170:C 171:C 172:C 173:C 174:C 175:C 176:C 177:C 178:? 179:LPE 180:LPE 181:LPE 182:LPE 183:LPE 184:? 185:? 186:? 187:? 188:? 189:? 190:? 191:? 192:? 193:? 194:? 195:? 196:? 197:? 198:? 199:? 200:?
+pge-es-22-procurador | disciplina dada pelo robô; 25 em conferência de 100
+    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:? 9:? 10:? 11:? 12:? 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:T 26:T 27:T 28:T 29:T 30:T 31:T 32:T 33:T 34:T 35:P 36:P 37:P 38:P 39:P 40:P 41:P 42:P 43:P 44:P 45:C 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:? 57:? 58:? 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:PC 67:PC 68:PC 69:dT 70:dT 71:dT 72:dT 73:dT 74:dT 75:dT 76:dT 77:dT 78:dT 79:dT 80:dT 81:? 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:? 90:? 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
+pge-ms-21-procurador | disciplina dada pelo robô; 14 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:P 17:P 18:P 19:? 20:? 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:? 44:? 45:? 46:T 47:T 48:T 49:T 50:T 51:T 52:T 53:T 54:T 55:T 56:T 57:T 58:T 59:T 60:T 61:? 62:? 63:? 64:? 65:? 66:dT 67:dT 68:dT 69:? 70:? 71:PC 72:PC 73:PC 74:PC 75:PC 76:PC 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:? 88:? 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:E 98:E 99:E 100:E
+pge-ro-21 | disciplina dada pelo robô; 24 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:? 10:DH 11:DH 12:DH 13:DH 14:DH 15:? 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:? 31:T 32:T 33:T 34:T 35:T 36:T 37:T 38:T 39:? 40:? 41:? 42:? 43:? 44:? 45:? 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:? 56:PC 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:A 67:A 68:A 69:A 70:A 71:P 72:P 73:P 74:? 75:? 76:dT 77:dT 78:dT 79:dT 80:dT 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:? 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+pge-se-23-procurador | disciplina dada pelo robô; 16 em conferência de 100
+    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:? 42:P 43:P 44:P 45:? 46:PP 47:PP 48:PP 49:PP 50:? 51:dT 52:dT 53:dT 54:dT 55:dT 56:? 57:? 58:? 59:? 60:? 61:A 62:A 63:A 64:A 65:A 66:A 67:A 68:? 69:? 70:? 71:? 72:E 73:E 74:E 75:E 76:? 77:F 78:? 79:? 80:? 81:P 82:P 83:P 84:P 85:P 86:P 87:P 88:P 89:P 90:P 91:T 92:T 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
+pge-rr-23-procurador | disciplina dada pelo robô; 43 em conferência de 147
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:? 22:? 23:? 24:? 25:? 26:? 27:? 28:? 29:? 30:? 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:P 42:P 43:? 44:? 45:? 46:? 47:? 48:P 49:P 50:P 51:? 52:? 53:? 54:? 55:? 56:? 57:? 58:? 59:? 60:? 61:? 62:? 63:? 64:T 65:T 66:T 67:T 68:? 69:? 70:? 71:C 72:C 73:C 74:C 75:C 76:C 77:? 78:? 79:? 80:? 81:? 82:? 83:? 84:? 85:? 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:C 99:C 100:C 101:C 102:C 103:C 104:C 105:C 106:? 107:? 108:C 109:C 110:C 111:C 112:? 113:LPE 114:LPE 115:LPE 116:PC 117:PC 118:PC 119:PC 120:PC 121:PC 122:PC 123:PC 124:PC 125:PC 126:PC 127:PC 128:PC 129:PC 130:PC 131:PC 132:PC 136:dT 137:dT 138:dT 139:dT 140:dT 141:dT 142:dT 143:dT 144:dT 145:dT 146:dT 147:dT 148:dT 149:dT 150:dT
+pgm-ms-19-procurador | disciplina dada pelo robô; 14 em conferência de 143
+    8:C 9:C 10:C 11:C 12:C 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:? 37:? 38:? 39:dC 40:dC 41:dC 42:dC 43:? 44:LPE 45:LPE 46:LPE 47:LPE 48:LPE 49:LPE 50:? 51:PC 52:PC 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:PC 62:PC 63:PC 64:PC 65:PC 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:? 78:dT 79:dT 80:dT 81:dT 82:dT 83:dT 84:dT 85:dT 86:dT 87:dT 88:dT 89:dT 90:dT 91:dT 92:dT 93:dT 94:dT 95:dT 96:dT 97:dT 98:dT 99:dT 100:dT 101:dT 102:dT 103:dT 104:dT 105:F 106:F 107:F 108:F 109:F 110:F 111:F 112:F 113:F 114:F 115:F 116:F 117:? 118:? 119:P 120:P 121:P 122:P 123:P 124:P 125:P 126:P 127:P 128:P 129:T 130:T 131:T 132:T 133:T 134:T 135:T 136:T 137:T 138:T 139:T 140:T 141:PP 142:PP 143:PP 144:PP 145:? 146:? 147:? 148:? 149:? 150:?
+tc-df-20-procurador-p1 | disciplina dada pelo robô; 15 em conferência de 70
+    1:A 2:A 3:A 4:A 5:A 6:A 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:? 17:? 18:P 19:P 20:P 21:P 22:P 23:P 24:P 25:? 26:? 27:? 28:? 29:? 30:? 31:P 32:P 33:P 34:P 35:P 36:P 37:P 38:P 39:P 40:P 41:dT 42:dT 43:dT 44:dT 45:dT 46:dT 47:dT 48:dT 49:dT 50:? 51:A 52:A 53:T 54:T 55:T 56:T 57:T 58:T 59:T 60:T 61:T 62:T 63:T 64:T 65:? 66:? 67:? 68:? 69:? 70:?
+tc-df-20-procurador-p2 | disciplina dada pelo robô; 15 em conferência de 130
+    71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:? 118:? 119:C 120:C 121:C 122:C 123:C 124:C 125:C 126:C 127:C 128:C 129:C 130:C 131:C 132:C 133:C 134:C 135:C 136:C 137:C 138:C 139:C 140:C 141:C 142:C 143:E 144:E 145:E 146:E 147:E 148:E 149:E 150:E 151:E 152:E 153:E 154:E 155:? 156:F 157:F 158:F 159:F 160:? 161:? 162:C 163:C 164:C 165:C 166:C 167:C 168:C 169:C 170:? 171:? 172:? 173:? 174:? 175:? 176:? 177:A 178:A 179:A 180:A 181:A 182:A 183:A 184:A 185:? 186:? 187:? 188:PC 189:PC 190:PC 191:PC 192:PC 193:PC 194:PC 195:PC 196:PC 197:PC 198:PC 199:PC 200:PC
+tj-pe-24-notarios-provimento | disciplina dada pelo robô; 16 em conferência de 100
+    1:? 2:? 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:? 21:? 22:C 23:C 24:C 25:C 26:C 27:C 28:? 29:A 30:A 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:T 42:T 43:T 44:T 45:T 46:T 47:T 48:T 49:? 50:? 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:? 70:? 71:PC 72:PC 73:PC 74:PC 75:PC 76:P 77:P 78:P 79:P 80:? 81:PP 82:PP 83:PP 84:PP 85:? 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:? 97:? 98:? 99:? 100:?
+tj-pe-24-notarios-remocao | disciplina dada pelo robô; 14 em conferência de 100
+    1:? 2:? 3:? 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:? 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:? 41:? 42:T 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:C 70:? 71:PC 72:PC 73:PC 74:PC 75:? 76:? 77:P 78:P 79:P 80:P 81:PP 82:PP 83:PP 84:PP 85:PP 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:? 97:? 98:? 99:? 100:?
+tj-sc-22-notarios-provimento | disciplina dada pelo robô; 24 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:? 10:? 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:? 32:T 33:T 34:T 35:T 36:T 37:T 38:T 39:T 40:T 41:? 42:C 43:C 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:? 52:? 53:PC 54:PC 55:PC 56:PC 57:PC 58:PC 59:PC 60:PC 61:? 62:P 63:P 64:P 65:P 66:P 67:P 68:P 69:? 70:? 71:? 72:? 73:PP 74:PP 75:PP 76:PP 77:PP 78:PP 79:? 80:? 81:? 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+tj-ce-18-juiz | disciplina dada pelo robô; 7 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:? 10:? 11:PC 12:PC 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:dC 22:dC 23:dC 24:dC 25:dC 26:? 27:LPE 28:LPE 29:LPE 30:LPE 31:P 32:P 33:P 34:P 35:P 36:P 37:P 38:P 39:P 40:P 41:P 42:? 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:? 67:E 68:E 69:E 70:E 71:E 72:E 73:E 74:E 75:E 76:T 77:T 78:T 79:T 80:T 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:? 100:?
+tj-pa-19-juiz | disciplina dada pelo robô; 27 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:? 12:? 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:dC 22:dC 23:dC 24:dC 25:dC 26:LPE 27:LPE 28:LPE 29:LPE 30:LPE 31:? 32:? 33:? 34:? 35:? 36:? 37:? 38:P 39:? 40:P 41:? 42:? 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:? 56:? 57:? 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:? 66:? 67:? 68:? 69:? 70:? 71:? 72:? 73:? 74:E 75:E 76:E 77:T 78:T 79:T 80:T 81:T 82:T 83:T 84:? 85:A 86:A 87:A 88:A 89:? 90:? 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
+tj-pr-16-juiz | disciplina dada pelo robô; 16 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:PC 22:PC 23:dC 24:dC 25:dC 26:dC 27:dC 28:LPE 29:LPE 30:LPE 31:? 32:? 33:? 34:? 35:P 36:P 37:P 38:P 39:PP 40:PP 41:PP 42:PP 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:E 59:E 60:E 61:E 62:E 63:E 64:E 65:E 66:? 67:T 68:T 69:T 70:T 71:T 72:T 73:A 74:A 75:A 76:A 77:A 78:? 79:A 80:A 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:? 92:? 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
+tj-sc-19-juiz | disciplina dada pelo robô; 7 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:? 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:dC 22:dC 23:dC 24:dC 25:dC 26:? 27:LPE 28:LPE 29:LPE 30:LPE 31:P 32:P 33:P 34:P 35:P 36:P 37:P 38:P 39:P 40:P 41:P 42:P 43:? 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:E 66:E 67:E 68:E 69:E 70:E 71:? 72:E 73:E 74:E 75:E 76:E 77:E 78:E 79:? 80:T 81:T 82:T 83:T 84:? 85:? 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
+tjdft-22-juiz | disciplina dada pelo robô; 16 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:? 16:PC 17:PC 18:PC 19:PC 20:PC 21:PC 22:PC 23:PC 24:PC 25:PC 26:PC 27:PC 28:PC 29:PC 30:PC 31:dC 32:dC 33:dC 34:dC 35:dC 36:LPE 37:LPE 38:LPE 39:LPE 40:LPE 41:? 42:P 43:P 44:P 45:P 46:P 47:P 48:P 49:P 50:? 51:PP 52:PP 53:PP 54:PP 55:PP 56:PP 57:PP 58:PP 59:PP 60:PP 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:? 70:? 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:A 82:? 83:? 84:? 85:? 86:? 87:? 88:T 89:T 90:T 91:T 92:T 93:? 94:? 95:A 96:A 97:A 98:? 99:? 100:?
+tj-ma-22-juiz | disciplina dada pelo robô; 18 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:? 9:PC 10:PC 11:PC 12:PC 13:PC 14:PC 15:PC 16:PC 17:dC 18:dC 19:dC 20:dC 21:dC 22:dC 23:dC 24:dC 25:LPE 26:LPE 27:LPE 28:LPE 29:LPE 30:LPE 31:LPE 32:LPE 33:? 34:? 35:? 36:? 37:? 38:? 39:? 40:? 41:? 42:P 43:P 44:P 45:P 46:P 47:P 48:? 49:? 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:E 65:E 66:E 67:E 68:E 69:E 70:E 71:? 72:E 73:E 74:E 75:E 76:E 77:? 78:T 79:T 80:T 81:T 82:T 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:? 98:? 99:? 100:?
+mp-ap-21-promotor | disciplina dada pelo robô; 22 em conferência de 100
+    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:? 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:? 17:P 18:P 19:P 20:P 21:P 22:P 23:P 24:P 25:P 26:P 27:P 28:? 29:PP 30:PP 31:PP 32:PP 33:PP 34:PP 35:PP 36:PP 37:? 38:? 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:PC 47:PC 48:PC 49:PC 50:PC 51:PC 52:PC 53:PC 54:PC 55:E 56:E 57:E 58:E 59:E 60:E 61:T 62:T 63:T 64:T 65:T 66:? 67:? 68:? 69:? 70:? 71:PC 72:PC 73:PC 74:PC 75:PC 76:? 77:LPE 78:LPE 79:LPE 80:LPE 81:LPE 82:LPE 83:LPE 84:LPE 85:? 86:? 87:dC 88:dC 89:dC 90:dC 91:dC 92:A 93:A 94:A 95:A 96:? 97:? 98:A 99:A 100:A
+tj-ba-18-juiz | disciplina dada pelo robô; 15 em conferência de 100
+    1:C 2:C 3:C 4:C 5:? 6:C 7:C 8:C 9:? 10:PC 11:PC 12:PC 13:PC 14:PC 15:PC 16:PC 17:dC 18:dC 19:dC 20:dC 21:dC 22:LPE 23:LPE 24:LPE 25:LPE 26:LPE 27:LPE 28:LPE 29:? 30:? 31:? 32:P 33:P 34:P 35:P 36:P 37:P 38:P 39:P 40:P 41:? 42:PP 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:E 67:E 68:E 69:E 70:E 71:? 72:? 73:? 74:? 75:? 76:? 77:? 78:T 79:T 80:T 81:T 82:T 83:A 84:A 85:A 86:A 87:? 88:? 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
+tj-pr-18-juiz | disciplina dada pelo robô; 8 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:? 11:PC 12:PC 13:PC 14:PC 15:PC 16:PC 17:PC 18:PC 19:PC 20:PC 21:dC 22:dC 23:dC 24:dC 25:dC 26:LPE 27:LPE 28:LPE 29:LPE 30:LPE 31:LPE 32:LPE 33:LPE 34:? 35:P 36:P 37:P 38:P 39:P 40:P 41:PP 42:PP 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:C 52:C 53:C 54:C 55:C 56:C 57:? 58:? 59:? 60:E 61:E 62:E 63:E 64:PC 65:PC 66:PC 67:PC 68:PC 69:PC 70:? 71:? 72:E 73:E 74:E 75:E 76:E 77:? 78:T 79:T 80:T 81:T 82:T 83:T 84:T 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A
+tjdft-19-notarios-provimento | disciplina dada pelo robô; 7 em conferência de 100
+    1:? 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:? 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:PC 43:P 44:P 45:P 46:P 47:P 48:P 49:P 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:PP 57:PP 58:E 59:E 60:E 61:E 62:E 63:? 64:? 65:? 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:C 81:C 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:C 98:C 99:? 100:?
+tjdft-19-notarios-remocao | disciplina dada pelo robô; 24 em conferência de 100
+    1:? 2:? 3:? 4:? 5:? 6:? 7:? 8:? 9:? 10:? 11:? 12:? 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:? 21:? 22:? 23:? 24:? 25:? 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:? 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:PC 41:PC 42:? 43:? 44:P 45:P 46:P 47:P 48:P 49:P 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:PP 57:PP 58:E 59:E 60:E 61:E 62:E 63:E 64:C 65:C 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:C 81:C 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:C 98:? 99:? 100:?
+TOTAL 9529 questões em 85 provas
