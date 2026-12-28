@@ -225,7 +225,7 @@ def tocons(g,S,rel,dia,publica=True):
         tx=' '.join(' '.join(z['t']) for z in it or []);R.append('  palavras: '+str(sorted({w for w in re.findall(r'[A-Za-zÀ-ú]+',tx) if len(w)>17 or re.search('[a-zà-ú][A-ZÀ-Ú]',w)})))
         R+=[f"  > {z['n']}: "+' | '.join(z['t'])[:2600] for z in it or [] if z.get('n') in(('9','15','24','35','41','56','114','116','117') if lid=='tocons' else ('3','19','20'))]
         R+=[f"  VER {z['n']}: {w[:140]}" for z in it or [] if 'n' in z and z['n']!='preambulo' for w in z['t'] if not ROT.match(w) or re.search(r'[a-zà-ú,] \*|\*$|§ ?\d+º? [a-z]{3}',w[4:]) and '*' in w]
-        if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,TOC,it,'Leis do Tocantins','1989' if lid=='tocons' else 'ADCT, 1989',dia,'norma',av)
+        if publica and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,TOC,it,'Constituições estaduais','Tocantins' if lid=='tocons' else 'Tocantins, transitórias',dia,'norma',av)
     # prova: o texto que cada emenda mandou escrever tem de estar no corpo, salvo se outra emenda mudou depois
     E=re.split(r'(?m)^\s*\*?EMENDA CONSTITUCIONAL N[º°.oO ]*',"\n".join(L[b:]));R.append(f'=== prova: {len(E)-1} emendas')
     for e in E[1:]:
@@ -390,7 +390,7 @@ def goias(g,S,rel,dia,publica=True):
                 R+=[f"  > {a['n']} [{a['r']}] "+' | '.join(a['t'])[:1500] for a in it or [] if a.get('n') in {'goce':('59','61','65','69'),'goadct':('45',),'go8033':('3','6','11','40','41','47','48','49','90','139')}.get(lid,())]
                 R+=[f"  VER {a['n']}: {x[:130]}" for a in it or [] if 'n' in a and a['n']!='anexo' for x in a['t'] if re.search(r'[:;] [IVXL]+ (?!d[aeo]s? |e |ou )[a-zà-ú]|^[ºª]',x) or not ROT.match(x) and len(x)<400 and lid!='go20756']
                 R.append('  fim: '+' / '.join(x[:80] for x in W[-6:]))
-                if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Leis de Goiás',rot or sg.replace(' (GO)',''),dia,'norma',av)
+                if publica and lid in GOCONF and it and not pr and not fal:Z.grava(S,rel,lid,sg,nome,u,it,'Constituições estaduais' if lid in('goce','goadct') else 'Leis de Goiás',{'goce':'Goiás','goadct':'Goiás, transitórias'}.get(lid) or rot or sg.replace(' (GO)',''),dia,'norma',av)
         except Exception:
             import traceback;R.append(f'{lid}: '+traceback.format_exc()[-700:])
     open('robo/rel_goias.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]

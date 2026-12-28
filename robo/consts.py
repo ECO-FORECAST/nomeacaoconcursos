@@ -360,6 +360,10 @@ def consts(g,S,rel,dia,publica=True):
             import traceback;R.append(uf+': '+traceback.format_exc()[-900:])
         open(f'robo/rel_c_{uf}.txt','w').write('\n'.join(R));rel+=[x for x in R if x.startswith('===')]
     import unicodedata
+    muda={'goce':'Goiás','goadct':'Goiás, transitórias','tocons':'Tocantins','toadct':'Tocantins, transitórias'};CE=next((G for G in S['grupos'] if G['nome']=='Constituições estaduais'),None)
+    for G in S['grupos']:
+        if CE and G is not CE:
+            for i in [i for i in G['itens'] if len(i)>3 and i[3] in muda]:G['itens'].remove(i);CE['itens'].append([i[0],muda[i[3]],i[2],i[3]])
     for G in S['grupos']:
         if G['nome']=='Constituições estaduais':G['itens'].sort(key=lambda i:unicodedata.normalize('NFD',i[1]).encode('ascii','ignore').decode().lower())
 
@@ -382,3 +386,30 @@ def fontes(g,S,rel,dia):
             else:R.append(f'- {t[:60]} | {h}')
         except Exception as x:R.append(f'- {t[:60]} | {h} falhou {str(x)[:70]}')
     open('robo/rel_fontes.txt','w').write('\n'.join(R));rel.append(f'fontes: {len(K)}')
+
+OUT={'MA':'https://www.al.ma.leg.br//arquivos/ConstituicaoEstadual.pdf','RR':'https://atos.tjrr.jus.br/files/compilado15180520240626667c696d89649.pdf','SC':'https://leis.alesc.sc.gov.br/anexo-documento/101','PA':'https://alepa.pa.gov.br/Content/Docs/constituicao-estado-do-para.pdf','PA2':'https://alepa.pa.gov.br/Servicos/Download?Id=28','RJ':'https://portal2.fazenda.rj.gov.br/wp-content/uploads/2022/09/constituicao-do-estado-do-rio-de-janeiro.pdf','RS':'https://tramandai.rs.gov.br/conteudos_documentos/277d4a4adea0733e86e1c7a3240a44c3.pdf','PI':'https://www.tcepi.tc.br/wp-content/uploads/2025/09/Constituicao-do-Estado-do-Piaui-de-1989.pdf','CE':'https://www.al.ce.gov.br/paginas/constituicao-do-estado-do-ceara'}
+def amostra(P):
+    T='\n'.join(P);E=[int(x) for x in re.findall(r'(?i)(?:Emendas? (?:Constituciona(?:l|is)|à Constituição)(?: Estadual)?|\bE\.?C\.?)[\s,]*(?:n[.º°o˚ ]*)?0*(\d{1,3})\b(?!\d*\.\d)',T) if int(x)<200]
+    L=T.split('\n');N=[l for l in L if re.search(r'(?i)emenda const|\bEC\b',l)]
+    return f'{len(P)} páginas, {len(T)} letras, emendas até {sorted(set(E))[-6:]}, artigos {len(re.findall(r"(?m)^ *Art(?:igo|[.]) ?[0-9]",T))}; notas: '+' ## '.join(x.strip()[:140] for x in N[len(N)//2:len(N)//2+3])
+def senado(g,S,rel,dia):
+    """catálogo da Biblioteca do Senado: uma página por constituição estadual"""
+    import sumulas as Z
+    os.makedirs('robo/bruto',exist_ok=True);R=[]
+    for n in range(70438,70470):
+        try:
+            pg=g.context.new_page();r=pg.goto(f'https://www2.senado.leg.br/bdsf/handle/id/{n}',wait_until='domcontentloaded',timeout=40000);pg.wait_for_timeout(700)
+            t=pg.evaluate("()=>document.body.innerText");h=pg.evaluate("()=>[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>/bitstream/.test(h)&&/pdf/i.test(h))");pg.close()
+            m=re.search(r'(?i)constitui[cç][aã]o do estado[^\n]{0,60}|lei org[aâ]nica[^\n]{0,60}',t);a=re.search(r'(?i)[^\n.]{0,60}(?:atualizad|at[eé] a emenda)[^\n]{0,120}',t)
+            R.append(f'## {n} {r.status} {m[0] if m else t[:80]!r} | {a[0] if a else "?"} | {h[:2]}')
+            if h and m:
+                try:P=Z.paginas(g,h[0]);open(f'robo/bruto/s_{n}.txt','w').write('\n'.join(P));R.append('   '+amostra(P))
+                except Exception as x:R.append('   pdf falhou '+str(x)[:150])
+        except Exception as x:R.append(f'## {n} erro {str(x)[:90]}')
+    for k,u in OUT.items():
+        try:
+            if 'paginas/' in u:
+                pg=g.context.new_page();pg.goto(u,wait_until='domcontentloaded',timeout=40000);pg.wait_for_timeout(5000);R.append(f'== {k} links '+str(pg.evaluate("()=>[...document.querySelectorAll('a,iframe,embed')].map(a=>a.href||a.src).filter(h=>/pdf|constitui|drive|docx/i.test(h))")[:8]));pg.close();continue
+            P=Z.paginas(g,u);open(f'robo/bruto/o_{k}.txt','w').write('\n'.join(P));R.append(f'== {k} '+amostra(P))
+        except Exception as x:R.append(f'== {k} falhou {str(x)[:150]}')
+    open('robo/rel_senado.txt','w').write('\n'.join(R));rel.append('senado: '+str(len(R)))
