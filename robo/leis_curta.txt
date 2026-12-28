@@ -1,7 +1,9 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §6', '177 §4']; letras 215709 -> 216642; repetidos 1
+=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §14', '177 §20']; letras 220507 -> 221440; repetidos 2
 === OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] []; letras 27442 -> 27394; repetidos 0
+=== REPROVADA Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], ['rubrica longa no art. 92: [§ 13. O servidor público militar estadual demitido por ato '] ['77 XIV', '77 §1', '102 §10', '128 §7', '145 XVI', '163 IV', '166 §2', '1 rubricas (92: [§ 13. O servidor público militar estadual demitido por ato )']; letras 335419 -> 337034; repetidos 5
+=== REPROVADA ADCT do Rio de Janeiro: 103 partes, até 101, faltam [92], ['faltam artigos [92]'] ['10 III']; letras 41168 -> 41120; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
