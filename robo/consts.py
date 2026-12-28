@@ -617,8 +617,8 @@ RJN={'13.V':'(Inconstitucional: ADI nº 1.221, STF)','69':'(Interpretação do S
  '99.XX':'(Inconstitucional: ADI nº 676, STF)','99.XXXI':'(Inconstitucional: ADI nº 676, STF)','99.XXXIII':'(Inconstitucional: ADI nº 234, STF)','100':'(Inconstitucional a expressão “e Procuradores Gerais”: ADI nº 558, STF)','101':'P:ADI nº 4.700, STF','143.§1':'P:ADI nº 678, STF','147':'P:ADI nº 4.772, STF','147.§1.I':'(Inconstitucional: ADI nº 4.772, STF)','147.§1.II':'P:ADI nº 4.772, STF',
  '147.§3':'(Inconstitucional: ADI nº 1.022, STF)','147.§4':'(Inconstitucional: ADI nº 1.022, STF)','156':'(Redação original, restabelecida pela ADI nº 2.700, STF)','161.IV.d.2':'(Inconstitucional quanto aos membros das Procuradorias Gerais do Estado, da Assembleia Legislativa e da Defensoria Pública e aos Delegados de Polícia: ADI nº 558, STF)','161.IV.d.3':'(Inconstitucional quanto aos Vice-Prefeitos e Vereadores: ADI nº 558, STF)',
  '171.§1':'(Inconstitucional quanto à eleição por voto secreto e universal e à exigência de mais de dois anos de atividade: ADI nº 558, STF)','179.§2':'(Declarado inconstitucional quando era o § 3º: ADI nº 558, STF)','182.§u':'(Inconstitucional: ADI nº 138, STF)','196.VI.d':'L:ADI nº 773, STF','218':'P:ADI nº 238, STF','248.I':'P:ADI nº 241, STF',
- '308.XII':'(Inconstitucional: ADI nº 2.997, STF)','309':'(Inconstitucional: ADI nº 4.102, STF)','309.§1':'(Inconstitucional: ADI nº 4.102, STF)','314':'(Inconstitucional: ADI nº 4.102, STF)','314.§2':'P:ADI nº 4.102, STF','314.§5':'(Inconstitucional: ADI nº 4.102, STF)','345.VI':'(Inconstitucional quanto ao Vice-Prefeito: ADI nº 558, STF)','347':'P:conforme a publicação oficial da Assembleia',
- '349':'(Inconstitucional: ADI nº 558, STF)','355.§u':'(Inconstitucional: ADI nº 558, STF)','357.§u':'(Inconstitucional: ADI nº 1.841, STF)','t51.§u':'P:ADI nº 3.463, STF','t92':'(Inconstitucional: ADI nº 237, STF)','90.§4':'(Inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','91.§13':'(Inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','102.§9':'(Inconstitucional: TJRJ, ADI nº 0044492-72.2023.8.19.0000)',
+ '308.XII':'(Inconstitucional: ADI nº 2.997, STF)','309':'(Inconstitucional: ADI nº 4.102, STF)','309.§1':'(Inconstitucional: ADI nº 4.102, STF)','314':'(Inconstitucional: ADI nº 4.102, STF)','314.§2':'P:ADI nº 4.102, STF','314.§5':'(Inconstitucional: ADI nº 4.102, STF)','345.VI':'(Inconstitucional quanto ao Vice-Prefeito: ADI nº 558, STF)',
+ '349':'(Inconstitucional: ADI nº 558, STF)','355.§u':'(Inconstitucional: ADI nº 558, STF)','357.§u':'(Inconstitucional: ADI nº 1.841, STF)','t51.§u':'P:ADI nº 3.463, STF','t92':'(Inconstitucional: ADI nº 237, STF)','90.§4':'(Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','91.§13':'(Declarado inconstitucional: TJRJ, representação nº 0031439-78.2010.8.19.0000)','102.§9':'(Inconstitucional: TJRJ, ADI nº 0044492-72.2023.8.19.0000)',
  '183.§4.b':'(Inconstitucional: ADI nº 244, STF)','128.§6':'(Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)','128.§7':'(Eficácia suspensa: ADI nº 4.190, STF, medida cautelar)'}
 RJP={'238','234','243','2931','227','4782','3848','3478','858','3208','244','3644','245','138','237','553','240','1348','552','233','551','242','248','1448','249','231','250','308','139','222','247','230','241','4102','4609'}
 def RJ(L):
@@ -643,6 +643,9 @@ def RJ(L):
             if re.match(r'^Texto d[ao]\b',c.strip('¤ ')):pula=False
             continue
         p=c.startswith('¤');l=lig(c.lstrip('¤')).replace('°','º');l=re.sub(r'⟧(\s*)⟦',r'\1',l);l=re.sub(r'⟦([\s.,;:º*()]*)⟧',r'\1',l);l=re.sub(r'^[\s*]+','',l)
+        l=re.sub(r'^\**\s*SUSPENSA A EFICÁCIA DO \* ⟦§ \dº⟧ (§ \dº)\.? ⟦',r'⟦\1 ',l);l=re.sub(r'^⟦[\s*]+','⟦',l);l=re.sub(r'⟧(\w)([.;]?)\s*$',r'\1\2⟧',l);l=re.sub(r'(?<= )(\w)⟦(?=\w)',r'⟦\1',l);l=re.sub(r'^(⟦?)Il(?=\.? ?[-–])',r'\1II',l);l=re.sub(r'^II\. -','II -',l)
+        if re.match(r'^(§ 1º Ficam diferidos para|§ 2º O montante nominal dos valores não pagos|§§ 1º e 2º acrescentados pela Emenda Constitucional nº 67)',l):continue      # regra da própria EC 58, transcrita em nota
+        if re.match(r'^199\d(?: a 199\d)? - \d',l) and O and re.search(r'(?:redução:|\))\.?$',O[-1]):O[-1]+=' '+l;continue
         if not l or re.fullmatch(r'[_\W]+',l) or l=='FIM DO TEXTO':continue
         if re.match(r'^NOTA DE CONSOLIDAÇÃO - REDAÇÃO ORIGINAL DO ARTIGO 156',l):p156=False;continue
         s1=re.sub(r'\s*\(arts?\.? [^()]*\)?\s*$','',l).strip()
@@ -668,9 +671,9 @@ def RJ(L):
             elif n not in O[j]:O[j]+=' '+n
             continue
         # decisões
-        if re.match(r'(?i)^(STF|ADI|ADIN|AÇÃO DIRETA|Declarado Incons)\b',l) or re.match(r'^STF - ',l):
+        if re.match(r'(?i)^(STF|ADI|ADIN|AÇÃO DIRETA|Declarado Inconst\w*|Norma submetida)\b',l) or re.match(r'^STF - ',l):
             t=l
-            while i<len(L) and L[i].startswith('¤') and '⟦' not in L[i] and not re.match(r'^[\s*]*(Nova|Acresc|Revog|STF|ADI|Regul|Suprim|Inclu|Renum|Par[aá]grafo|Inciso|Artigo|AÇÃO DIRETA)|'+LAB,L[i][1:].strip()):t+=' '+L[i][1:];i+=1
+            while i<len(L) and L[i].startswith('¤') and '⟦' not in L[i] and not re.match(r'^[\s*]*(Nova|Acresc|Revog|STF|ADI|Regul|Suprim|Inclu|Renum|Par[aá]grafo|Inciso|Artigo|AÇÃO DIRETA)|'+LAB,L[i].lstrip('¤* ')):t+=' '+L[i][1:];i+=1
             m=re.search(r'(?:ADIN?|INCONSTITUCIONALIDADE[^\d]{0,30})\D{0,14}(\d[\d.]*)',t);nu=m[1].replace('.','') if m else ''
             if nu in RJP and not p156:
                 G=[]
@@ -703,7 +706,8 @@ def RJ(L):
         m=re.match(r'^((?:Art\. ?\d+º?(?:-[A-Z])?\.?|§ ?\d+º?\.?|Parágrafo único\.?|[IVXLC]+(?:-[A-Z])?|[a-z]\)|\d{1,2})\s*[-–.]*\s*)⟦([^⟧]*)⟧([\s.;,:”"]*)((?:\([^()]*\))?)$',l)
         if m:l='⟦'+m[1]+m[2]+'⟧ '+m[4]
         elif l.startswith('⟦') and l.count('⟧')==1 and re.fullmatch(r'[\s.;,:”"]*',l[l.index('⟧')+1:]):l=l[:l.index('⟧')+1]
-        ch=cheio(l);k=cam(l);n=RJN.get(k)
+        ch=cheio(l);k=cam(l);k='161.IV.d.'+k[-1] if k in('161.IV.2','161.IV.3') and re.match(r'^(2 - os juízes|3 - os Prefeitos)',l) else k;n=RJN.get(k)
+        if k in('128.§6','128.§7') and not ch:n=None
         if x and ch:l+=' (Declarado inconstitucional, conforme a publicação oficial da Assembleia)'
         if n:
             if n[:2] in('P:','L:'):
