@@ -1,7 +1,5 @@
 emendas citadas: [64, 65, 66, 67, 68, 69, 70, 71]
-=== REPROVADA Constituição do Amapá: 370 partes, até 357, faltam [108], ['faltam artigos [108]', '1 linhas de fora: TÍTULO X'] ['5 XV', '26 VIII', '67 §3', '67 §1', '176 §15']; letras 303721 -> 304770; repetidos 0
-  SEM ROTULO 109: .Art. 109. Além de outros casos previstos nesta Constituição serão complementares as leis que dispuserem sobre:
-  SEM ROTULO 176: Emenda Constitucional nº 59, de 29/10/2019) (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
+=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304446 -> 305895; repetidos 0
   notas 482; exemplos: lei, sem distinção de qualquer natureza, nos termos do art. 5º da Constituição Federal: (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006) ##  os direitos e vantagens concedidos aos Oficiais já transferidos para a reserva remunerada. (Incluído pela Emenda Constitucional nº 54, de 12/04/2017)
   FORMA 4x (Incluído pela Emenda Constitucional nº 5, de 1996)
   FORMA 3x (Redação dada pela Emenda Constitucional nº 53)
@@ -10,18 +8,10 @@ emendas citadas: [64, 65, 66, 67, 68, 69, 70, 71]
   JUIZ sociedades de economia mista e empresas públicas. (Redação dada pela Emenda Constitucional nº 53) (Trecho entre colchetes: expressão tachada foi declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, no julgamento da ADIN nº 6.608)
   JUIZ ade a recusa ou não atendimento, no prazo de trinta dias, e o fornecimento de informações falsas; (Trecho entre colchetes: expressão tachada foi declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, no julgamento da ADIN nº 5.300)
   JUIZ § 3º (dispositivo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, no julgamento da ADIN nº 887)
-=== REPROVADA ADCT do Amapá: 62 partes, até 65, faltam [2, 29, 55], ['faltam artigos [2, 29, 55]'] []; letras 23793 -> 23745; repetidos 0
-  FALTA 2: § 3º Salvo as exceções previstas nesta Constituição é vedado a qualquer dos Pode / Art. 2º São princípios fundamentais do Estado, dentre outros constantes, express / I - o respeito à unidade da Federação, a esta Constituição, à Constituição Feder
-  FALTA 2: Art. 1º O Governador do Estado, o presidente do Tribunal de Justiça do Estado e  / Art. 2º As Câmaras Municipais votarão sua Lei Orgânica respectiva até seis meses / Parágrafo único. As Câmaras Municipais dos novos Municípios votarão sua Lei Orgâ
-  FALTA 2: Município.” / Art. 2º Esta emenda à constituição entra em vigor na data de sua publicação, rev / Macapá – AP, 29 de março de 1994. A Mesa da Assembleia Legislativa: Júlio Mirand
-  FALTA 29: Art. 28. O Poder Executivo Municipal é exercido pelo Prefeito e Vice- Prefeito,  / Art. 29. O Prefeito e o Vice-Prefeito tomarão posse perante a Câmara Municipal e / § 1º Se a Câmara não estiver instalada ou deixar de reunir-se para esse efeito, 
-  FALTA 29: Art. 28. Fica o Poder Executivo autorizado a construir, na Capital do Estado, a  / ⟦Art. 29. Os assistentes jurídicos pertencentes ao quadro do extinto Território  / Art. 30. Até a promulgação da lei de que trata o art. 244 desta Constituição, po
-  FALTA 29: necessário à organização da Justiça de Paz.” / “Art. 29. (Dispositivo declarado inconstitucional, em / controle concentrado, pelo Supremo Tribunal Federal, no
-  FALTA 55: Art. 54. O tempo de contribuição federal, estadual ou municipal será contado par / ⟦Art. 55. O servidor será aposentado:⟧ / ⟦I - por invalidez permanente, percebendo proventos integrais, se ela for decorr
-  FALTA 55: ⟦§ 3º O benefício da pensão por morte corresponderá à totalidade dos vencimentos / ⟦Art. 55. Aplicam-se aos servidores estaduais, para efeito do regime de previdên / Art. 55. Aplica-se aos servidores públicos estaduais, titulares de cargos de pro
-  FALTA 55: ⟦Art. 55. Aplicam-se aos servidores estaduais, para efeito do regime de previdên / Art. 55. Aplica-se aos servidores públicos estaduais, titulares de cargos de pro / Art. 56. O exercício de mandato eletivo por parte do servidor público obedecerá 
-  notas 33; exemplos: Art. 52. (Revogado pela Emenda Constitucional nº 35, de 21/03/2006) ## ão preenchidas pela Assembleia Legislativa, observados os requisitos do § 1º do mencionado artigo. (Incluído pela Emenda Constitucional nº 5, de 1996)
+=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24117 -> 24069; repetidos 0
+  notas 34; exemplos: Art. 52. (Revogado pela Emenda Constitucional nº 35, de 21/03/2006) ## ão preenchidas pela Assembleia Legislativa, observados os requisitos do § 1º do mencionado artigo. (Incluído pela Emenda Constitucional nº 5, de 1996)
   FORMA 1x (anteriormente parágrafo único, transformado em § 2º pela Emenda Constitucional nº 13, de 1999)
+  JUIZ Art. 29. (Dispositivo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, no julgamento da ADIN nº 1267-3)
   COLCHETES XXIV - aprovar, após arguição, pela maioria de seus membros, os nomes [dos Procuradores Gerais de Justiça,] dos presidentes de fundações estaduais, agências de fomento, sociedades de economia mista e  ... foi declarada inconstituc
   COLCHETES XXVI - requisitar informações dos Secretários de Estados [e do Procurador-Geral de justiça] sobre assuntos relacionados com suas pastas ou instituições, importando crime de responsabilidade a recusa o ...  foi declarada inconstitu
   COLCHETES § 5º [O subsídio da última classe dos Procuradores do Estado do Amapá corresponderá a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, fixado para os Ministros do Supremo Trib ...  foi declarada inconstitu
@@ -48,7 +38,165 @@ emendas citadas: [64, 65, 66, 67, 68, 69, 70, 71]
   SUMIU 120.I I - a existência da União, Estado ou Município;
   SUMIU 120.II II - o livre exercício do Poder Legislativo, do Poder Judiciário, do M
   margens 85 539
-  SEM PREÂMBULO: (Salmo 33, versículo 12) / CONSTITUIÇÃO DO ESTADO DO AMAPÁ PREÂMBULO / Nós, os primeiros Deputados Estaduais, representantes do povo amapaense, reunidos em Assembleia Estadual Constituinte para instituir o ordenamento básico e reafirmar os valores que fundamentam os objetivos e princí
+  SÓ NA DE 2024 3.I: I - plebiscito;
+  SÓ NA DE 2024 3.II: II - referendo;
+  SÓ NA DE 2024 3.III: III - iniciativa popular.
+  SÓ NA DE 2024 4.I: I - ninguém será privado do exercício de direito à saúde e à educação, ou por ele prejudic
+  SÓ NA DE 2024 4.II: II - as autoridades competentes são obrigadas a tomar providências imediatas a pedido de q
+  SÓ NA DE 2024 4.III: III - as autoridade competentes garantirão a livre reunião e as manifestações pacíficas, i
+  SÓ NA DE 2024 4.IV: IV - ninguém será prejudicado, discriminado ou sofrerá restrição ao exercício de atividade
+  SÓ NA DE 2024 4.V: V - a proteção do consumidor será promovida pelo Estado, através da implantação de sistema
+  SÓ NA DE 2024 4.VI: VI - serão gratuitos para os comprovadamente pobres, na forma da lei:
+  SÓ NA DE 2024 4.VI.a: a) os registros civis de nascimento e óbito, bem como as respectivas certidões;
+  SÓ NA DE 2024 4.VI.b: b) a expedição de carteira de identidade.
+  SÓ NA DE 2024 4.VII: VII - cabe ao Estado propiciar assistência jurídica gratuita e defensor aos necessitados, 
+  SÓ NA DE 2024 4.VIII: VIII - constitui infração disciplinar, punível com a pena de demissão a bem do serviço púb
+  SÓ NA DE 2024 4.IX: IX - qualquer cidadão poderá apresentar queixa à autoridade policial civil, penal ou milit
+  SÓ NA DE 2024 4.X: X - as delegacias, penitenciárias, estabelecimentos prisionais e casas de recolhimento com
+  SÓ NA DE 2024 4.XI: XI - qualquer pessoa processada ou submetida à prisão terá o direito de:
+  SÓ NA DE 2024 4.XI.a: a) comunicar-se com a família ou pessoa que indicar;
+  SÓ NA DE 2024 4.XI.b: b) permanecer calado;
+  SÓ NA DE 2024 4.XI.c: c) ter assistência da família e de advogado;
+  SÓ NA DE 2024 4.XI.d: d) identificar os responsáveis pela sua condução.
+  SÓ NA DE 2024 4.XII: XII - é livre a expressão da atividade intelectual, artística, científica e de comunicação
+  SÓ NA DE 2024 4.XIII: XIII - ninguém será internado compulsoriamente, em razão de doença mental, salvo em casos 
+  SÓ NA DE 2024 4.XV: XV - é assegurado o livre exercício dos cultos religiosos e garantida a proteção aos locai
+  SÓ NA DE 2024 4.XVI: XVI - é livre o acesso de Ministros e de membros de confissão religiosa para a prestação d
+  SÓ NA DE 2024 5.§u: Parágrafo único. O orçamento do Estado alocará para cada Secretaria Estadual os recursos n
+  SÓ NA DE 2024 5.§1: § 1º O orçamento do Estado alocará para cada Secretaria Estadual os recursos necessários p
+  SÓ NA DE 2024 5.§2: § 2º O disposto no parágrafo anterior não se aplica:
+  SÓ NA DE 2024 5.§2.I: I - Ao Conselho Estadual de Educação que, na forma da lei, será entidade autônoma e se con
+  SÓ NA DE 2024 5.§2.II: II - Aos conselhos vinculados à Secretaria de Estado da Educação que, na forma da lei, pod
+  SÓ NA DE 2024 34.§u.I: I - a existência do Município;
+  SÓ NA DE 2024 34.§u.II: II - o livre exercício do Poder Legislativo estadual ou municipal, do Poder Judiciário e d
+  SÓ NA DE 2024 34.§u.III: III - o livre exercício dos direitos políticos, individuais e sociais.
+  SÓ NA DE 2024 34.§u.IV: IV - a segurança interna do Município;
+  SÓ NA DE 2024 34.§u.V: V - a probidade na administração;
+  SÓ NA DE 2024 34.§u.VI: VI - a lei orçamentária;
+  SÓ NA DE 2024 34.§u.VII: VII - o cumprimento das leis e das decisões judiciais.
+  SÓ NA DE 2024 68.§1: § 1º Os integrantes dos Quadros Oficiais Combatentes, de Saúde, Complementares, Oficiais d
+  SÓ NA DE 2024 68.§2: § 2º Não poderá haver distinção de idade para o ingresso nos Quadros de Praças e Oficiais 
+  SÓ NA DE 2024 79.§u: Parágrafo único. Os vencimentos dos Delegados de Polícia Civil não serão inferiores aos pe
+  SÓ NA DE 2024 112.§5.I: I - eleger seus órgãos diretivos 30 (trinta) dias antes do término dos respectivos mandato
+  SÓ NA DE 2024 112.§5.II: II - elaborar seu Regimento Interno, com observância às normas desta Constituição, às leis
+  SÓ NA DE 2024 113.§4.I: I - cinco dos conselheiros serão escolhidos pela Assembléia Legislativa;
+  SÓ NA DE 2024 113.§4.II: II - dois dos conselheiros serão escolhidos pelo Governador do Estado, com aprovação da As
+  SÓ NA DE 2024 113.§8.I: I - No período compreendido entre o término do mandato da atual administração do Tribunal 
+  SÓ NA DE 2024 113.§8.II: II - idoneidade moral e reputação ilibada..
+  SÓ NA DE 2024 120.§u.I: I - a existência da União, Estado ou Município;
+  SÓ NA DE 2024 120.§u.II: II - o livre exercício do Poder Legislativo, do Poder Judiciário, do Ministério Público e 
+  SÓ NA DE 2024 120.§u.III: III - o exercício dos direitos políticos individuais e sociais;
+  SÓ NA DE 2024 120.§u.IV: IV - a segurança interna do Estado e do País;
+  SÓ NA DE 2024 120.§u.V: V - a probidade na administração;
+  SÓ NA DE 2024 120.§u.VI: VI - a lei orçamentária;
+  SÓ NA DE 2024 120.§u.VII: VII - o cumprimento das leis e das decisões judiciais;
+  SÓ NA DE 2024 130.§1: § 1º - Os vencimentos dos membros do Tribunal de Justiça do Estado manterão sempre a equiv
+  SÓ NA DE 2024 130.§2: § 2º - Alterada a remuneração dos membros e servidores dos demais poderes, o Tribunal de J
+  SÓ NA DE 2024 130.§3: § 3º - Os magistrados se sujeitam aos impostos gerais, inclusive ao de renda, aos extraord
+  SÓ NA DE 2024 130.§4: § 4º - Os proventos dos magistrados na inatividade serão pagos na mesma data e revistos se
+  SÓ NA DE 2024 137.§1: § 1º - A designação prevista neste artigo só poderá ser revogada a pedido do juiz ou por d
+  SÓ NA DE 2024 137.§2: § 2º - Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente
+  SÓ NA DE 2024 137.§3: "§ 3º - A Lei de Organização e Divisão Judiciária definirá a competência do juiz referido 
+  SÓ NA DE 2024 149.§1.I: I - promoção de entrância a entrância, alternadamente, por antiguidade e merecimento, aten
+  SÓ NA DE 2024 149.§1.I.a: a), é obrigatória a promoção do membro do Ministério Público que figure por três vezes con
+  SÓ NA DE 2024 149.§1.I.b: b) a promoção por merecimento pressupõe dois anos de exercício ha respectiva entrância e i
+  SÓ NA DE 2024 149.§1.I.c: c) aferição do merecimento pelos critérios de presteza e segurança no exercício do cargo e
+  SÓ NA DE 2024 149.§1.I.d: d) na apuração da antiguidade, o Colégio de Procuradores de Justiça somente poderá recusar
+  SÓ NA DE 2024 149.§1.II: II - o acesso à entrância superior far-se-á por antiguidade e merecimento, alternadamente,
+  SÓ NA DE 2024 149.§1.III: III - vencimentos fixados com diferença não superior a dez por cento de uma para outra das
+  SÓ NA DE 2024 149.§1.IV: IV - o ato de remoção, disponibilidade e aposentadoria do membro do Ministério Público ser
+  SÓ NA DE 2024 151.§u: Parágrafo único - O Ministério Público junto ao Tribunal de Contas será exercido pelo Proc
+  SÓ NA DE 2024 153.§7: § 7º Lei complementar estadual cuja iniciativa é facultada ao Procurador Geral do Estado e
+  SÓ NA DE 2024 153.§8: § 8º Nos processos judiciais que versarem sobre atos praticados pelo Poder Legislativo ou 
+  SÓ NA DE 2024 253.§1: § 1º As receitas do Estado e dos Municípios destinadas à seguridade social constarão dos r
+  SÓ NA DE 2024 253.§2: § 2º Nenhuma prestação de benefício ou serviço de seguridade poderá ser criada, majorada o
+  SÓ NA DE 2024 253.§3: § 3º Contribuições sociais só poderão ser exigidas após decorridos noventa dias da data da
+  SÓ NA DE 2024 253.§4: § 4º A proposta de orçamento, no tocante à seguridade social, será elaborada de forma inte
+  SÓ NA DE 2024 253.§5: § 5º A pessoa jurídica em débito com os órgãos da seguridade social não poderá contratar c
+  SÓ NA DE 2024 253.§6: § 6º Para efeito 'de aposentadoria, é assegurada a contagem recíproca do tempo de contribu
+  SÓ NA DE 2024 289.§u: Parágrafo único - É vedado ao Estado auxiliar com recursos financeiros e humanos o Municíp
+  SÓ NA DE 2024 348.§1: § 1º - A pensão será devidamente atualizada, na mesma proporção e data, sempre que se modi
+  SÓ NA DE 2024 348.§2: § 2º - Contraído novo matrimônio, a pensão será transferida automaticamente do cônjuge par
+  SÓ NA DE 2024 348.§3: § 3º - Ocorrendo o afastamento da função, por força de invalidez permanente, do cargo de G
+  SÓ NA DE 2024 349.§u: Parágrafo único - Se o falecido não tiver dependentes e for arrimo de família, a pensão se
+  SÓ NA DE 2024 356.§1: § 1º Investido em cargo eletivo, o ex-governador não perceberá o beneficio enquanto durar 
+  SÓ NA DE 2024 356.§2: § 2º O benefício previsto neste artigo estende-se aos ex-governadores do extinto Territóri
+  SÓ NA NOVA 5.I: I - ninguém será privado do exercício de direito à saúde e à educação, ou por ele prejudic
+  SÓ NA NOVA 5.II: II - as autoridades competentes são obrigadas a tomar providências imediatas a pedido de q
+  SÓ NA NOVA 5.III: III - as autoridade competentes garantirão a livre reunião e as manifestações pacíficas, i
+  SÓ NA NOVA 5.IV: IV - ninguém será prejudicado, discriminado ou sofrerá restrição ao exercício de atividade
+  SÓ NA NOVA 5.V: V - a proteção do consumidor será promovida pelo Estado, através da implantação de sistema
+  SÓ NA NOVA 5.VI: VI - serão gratuitos para os comprovadamente pobres, na forma da lei:
+  SÓ NA NOVA 5.VI.a: a) os registros civis de nascimento e óbito, bem como as respectivas certidões;
+  SÓ NA NOVA 5.VI.b: b) a expedição de carteira de identidade.
+  SÓ NA NOVA 5.VII: VII - cabe ao Estado propiciar assistência jurídica gratuita e defensor aos necessitados, 
+  SÓ NA NOVA 5.VIII: VIII - constitui infração disciplinar, punível com a pena de demissão a bem do serviço púb
+  SÓ NA NOVA 5.IX: IX - qualquer cidadão poderá apresentar queixa à autoridade policial civil, penal ou milit
+  SÓ NA NOVA 5.X: X - as delegacias, penitenciárias, estabelecimentos prisionais e casas de recolhimento com
+  SÓ NA NOVA 5.XI: XI - qualquer pessoa processada ou submetida à prisão terá o direito de:
+  SÓ NA NOVA 5.XI.a: a) comunicar-se com a família ou pessoa que indicar;
+  SÓ NA NOVA 5.XI.b: b) permanecer calado;
+  SÓ NA NOVA 5.XI.c: c) ter assistência da família e de advogado;
+  SÓ NA NOVA 5.XI.d: d) identificar os responsáveis pela sua condução.
+  SÓ NA NOVA 5.XII: XII - é livre a expressão da atividade intelectual, artística, científica e de comunicação
+  SÓ NA NOVA 5.XIII: XIII - ninguém será internado compulsoriamente, em razão de doença mental, salvo em casos 
+  SÓ NA NOVA 5.XV: XV - é assegurado o livre exercício dos cultos religiosos e garantida à proteção aos locai
+  SÓ NA NOVA 5.XVI: XVI - é livre o acesso de Ministros e de membros de confissão religiosa para a prestação d
+  SÓ NA NOVA 5-E: Art. 5º-E Fica assegurada a presença da sociedade civil, na forma da lei, por meio de suas
+  SÓ NA NOVA 5-E.§1: § 1º O orçamento do Estado alocará para cada Secretaria Estadual os recursos necessários p
+  SÓ NA NOVA 5-E.§2: § 2º O disposto no parágrafo anterior não se aplica:
+  SÓ NA NOVA 5-E.§2.I: I - Ao Conselho Estadual de Educação que, na forma da lei, será entidade autônoma e se con
+  SÓ NA NOVA 5-E.§2.II: II - Aos conselhos vinculados à Secretaria de Estado da Educação que, na forma da lei, pod
+  SÓ NA NOVA 26.§2.VIII: VIII - acima de um milhão de habitantes, trinta e três vereadores.
+  SÓ NA NOVA 43.§1: § 1º Os atos não normativos poderão ter reduzida sua publicação.
+  SÓ NA NOVA 43.§2: § 2º Os Poderes Legislativo e Judiciário poderão instituir, mediante Resolução, o Diário L
+  SÓ NA NOVA 44: Art. 44. Os serviços públicos serão remunerados por tarifa previamente fixada pelo órgão e
+  SÓ NA NOVA 47.§1.I: I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada
+  SÓ NA NOVA 47.§1.II: II - os requisitos para investidura;
+  SÓ NA NOVA 47.§1.III: III - a peculiaridade dos cargos.
+  SÓ NA NOVA 75.§u: Parágrafo único. A remuneração dos servidores policiais integrantes dos órgãos relacionado
+  SÓ NA NOVA 95.II: II - Dispor através de Lei, sobre sua organização, funcionamento, polícia, criação, transf
+  SÓ NA NOVA 95.III: III - elaborar seu Regimento Interno;
+  SÓ NA NOVA 95.XI.a: a) o Governador e o Vice-Governador do Estado nos crimes de responsabilidade, bem como os 
+  SÓ NA NOVA 95.XII.b: b) dos deputados estaduais, observado o que dispõe os art. 42, XI, e 47, § 4º desta Consti
+  SÓ NA NOVA 138.§u: Parágrafo único. (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  SÓ NA NOVA 156: Art. 156. Lei complementar organizará a Defensoria Pública, observadas as normas gerais a 
+  SÓ NA NOVA 156.§u: Parágrafo único. O ingresso nos cargos iniciais da carreira de defensor público dar-se-á a
+  SÓ NA NOVA 169.XI: XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos indust
+  SÓ NA NOVA 266.§1.II: II - estejam em conformidade com objetivos e metas explicitados nos Planos de Saúde do Est
+  SÓ NA NOVA 266.§3.II: II - pessoal ativo da área de saúde quando em atividade alheia à referida área;
+  SÓ NA NOVA 309: Art. 309. Lei estadual disporá sobre a criação, organização composição e competência do Co
+  TEXTO DIFERE 2.V: V - separação e livre exercícios dos Poderes; || V - separação e livre exercício dos Poderes;
+  TEXTO DIFERE 3: Art. 3º - A soberania popular será exercida pelo sufrágio universal e  || Art. 3º (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 5: Art. 5º -E Fica assegurada a presença da sociedade civil, na forma da  || Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natu
+  TEXTO DIFERE 27.V: V - de cinqüenta mil e um a cem mil habitantes, dezessete Vereadores;. || V - de cinquenta mil e um a cem mil habitantes, dezessete Vereadores;
+  TEXTO DIFERE 27.VI: VI - de cem mil e um a duzentos e cinqüenta mil habitantes, dezenove V || VI - de cem mil e um a duzentos e cinquenta mil habitantes, dezenove V
+  TEXTO DIFERE 27.VII: VII - de duzentos e cinqüenta mil e um a um milhão de habitantes, vint || VII - de duzentos e cinquenta mil e um a um milhão de habitantes, vint
+  TEXTO DIFERE 42.§2: § 2º Os Poderes Legislativo e Judiciário poderão instituir, mediante R || § 2º A inobservância do disposto nos incisos II, III e IV deste artigo
+  TEXTO DIFERE 43: Art. 43. As leis e os atos administrativos de efeitos externos, do Pod || Art. 43. As leis, os atos normativos e administrativos dos Poderes Exe
+  TEXTO DIFERE 47.§1: § 1º O regime jurídico único, de que trata este artigo, poderá ser o e || § 1º A fixação dos padrões de vencimentos e dos demais componentes do 
+  TEXTO DIFERE 67.§1: § 1º Aplica-se, no que couber, aos servidores a que se refere este art || § 1º (Revogado pela Emenda Constitucional nº 68, de 11/04/2024)
+  TEXTO DIFERE 67.§2: § 2º No que não colidir com a legislação específica, aplica-se aos ser || § 2º (Revogado pela Emenda Constitucional nº 68, de 11/04/2024)
+  TEXTO DIFERE 67.§7: § 7º Serão transferidos para reserva remunerada o Comandante Geral da  || § 7º (Revogado pela Emenda Constitucional nº 54, de 12/04/2017)
+  TEXTO DIFERE 67.§11: § 11. O soldado, cabo, sargento ou subtenente da Polícia Militar e do  || § 11. (Revogado pela Emenda Constitucional nº 64, de 31/03/2022)
+  TEXTO DIFERE 76.§4: § 4º - Fica assegurada isonomia de remuneração dos peritos e médicos l || § 4º (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 76.§6: § 6º A Superintendência de Administração Penitenciária do Estado do Am || § 6º (Revogado pela Emenda Constitucional nº 61, de 04/03/2020)
+  TEXTO DIFERE 95.XIII: XIII - autorizar referendo e convocar l, na forma da lei; || XIII - autorizar referendo e convocar plebiscito, na forma da lei;
+  TEXTO DIFERE 95.XXIX: XXIX - aprovar, previamente, em escrutínio secreto, após argüição em s || XXIX - aprovar, previamente, em escrutínio secreto, após arguição em s
+  TEXTO DIFERE 112.XIII: XIII - adotar as medidas legais cabíveis, se, no prazo de trinta dias, || XIII - (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 112.§5: § 5º Compete, ainda, ao Tribunal de Contas: || § 5º (Revogado pela Emenda Constitucional nº 22, de 18/01/2001)
+  TEXTO DIFERE 118.§4: § 4º Em caso de impedimento simultâneo do Governador e do Vice-Governa || § 4º Em caso de impedimento simultâneo do Governador e do Vice- Govena
+  TEXTO DIFERE 126.II.a: a) na apuração da antiguidade, o Tribunal de Justiça poderá recusar o  || a) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 126.II.b: b) preexistência de dois anos de exercício na respectiva entrância e i || b) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 126.II.c: c) a promoção por merecimento, atendido o disposto na alínea anterior, || c) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 126.II.d: d) adotar-se-ão, como critério de aferição do merecimento, a presteza  || d) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 126.II.e: e) obrigatoriedade da promoção do juiz de direito que figurar, por trê || e) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 126.II.f: f) nenhum juiz de direito poderá ser promovido ou removido enquanto ex || f) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 129.I.a: a) pelos desembargadores, a partir da posse; : || a) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 129.I.b: b) pelos juízes de direito, após dois anos de efetivo exercício do car || b) (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 129.III: III - irredutibilidade de subsídio, ressalvado o disposto nos arts. 37 || III - irredutibilidade de subsídio, ressalvado o disposto nos artigos 
+  TEXTO DIFERE 130: Art. 130 - Os vencimentos dos magistrados serão fixados com diferença  || Art. 130. (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
+  TEXTO DIFERE 148.II.e: e) exercer atividade político partidária;. "e) exercer atividade polít || e) exercer atividade político partidária;
   CRU: Interno da Assembleia Legislativa.” / Macapá - AP, 04 de julho de 2000. A Mesa da Assembleia Legislativa: Fran Júnior – Presidente; Alexandre Torrin / Vice-Presidente; Jorge Salomão - 2º Vice-Presidente; Alexandre Barcellos - / Secretário Geral; Manoel Brasil - 1º Secretário; Hildo Fonseca - 2º Secretário. EMENDA À CONSTITUIÇÃO Nº 0019, / (Publicada no Diário Oficial da Assembleia Legislativa nº 71, de 12.12.00; / Republicada no Diário Oficial da Assembleia Legislativa nº 77, de 20.12.00; / Revogada pela Emenda à Constituição nº 0022, de 18 de janeiro de 2001) / Autor: Mesa Diretora / Acrescenta o § 8º ao art. 113, com a / redação dada pela Emenda à Constituição / nº 0005, de 21 de março de 1996, e o art. / 57 ao Ato das Disposições Constitucionais / da Constituição do Estado do Amapá. / A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a Assembleia Legislativa do Estado  / Art. 1º Fica acrescentado o § 8º ao art. 113, com a redação dada pela Emenda à Constituição nº 0005, de 21 de  / “Art. 113. .............................................................. / § 8º O Tribunal de Contas do Estado do Amapá será / administrado pelo Presidente e Vice-Presidente, com / mandato de dois anos, eleitos pelos Conselheiros, a ter / início em 1º de março, cuja escolha dar-se-á dez dias antes
   INICIO: CONSTITUIÇÃO DO ESTADO DO AMAPÁ PREÂMBULO / Nós, os primeiros Deputados Estaduais, representantes do povo amapaense, reunidos em Assem / TÍTULO I / Dos Princípios Fundamentais / ⟦Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta / Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta  / § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou direta / § 2º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executiv / § 3º Salvo as exceções previstas nesta Constituição é vedado a qualquer dos Poderes delega / Art. 2º São princípios fundamentais do Estado, dentre outros constantes, expressa ou impli / I - o respeito à unidade da Federação, a esta Constituição, à Constituição Federal e à inv / II - a defesa dos direitos humanos; / III - defesa da igualdade;
-  fim: ('obs', '(incluído pela Emenda Constitucional nº 68, de 11/04/2024)') / Art. 65. Até que seja criado o Quadro de Oficiais Especialistas (QOE) nas respectivas Corporações por meio de lei complementar, permanecem v / ('obs', '(incluído pela Emenda Constitucional nº 68, de 11/04/2024)') / Macapá – AP, 20/12/1991. / Deputado Nelson Salomão - Presidente / Deputado Nilde Santiago - 1º Vice-Presidente / Deputado Luis Barreto - 2º Vice-Presidente
+  fim: ('obs', '(incluído pela Emenda Constitucional nº 68, de 11/04/2024)') / Art. 65. Até que seja criado o Quadro de Oficiais Especialistas (QOE) nas respectivas Corporações por meio de lei complementar, permanecem v / ('obs', '(incluído pela Emenda Constitucional nº 68, de 11/04/2024)')

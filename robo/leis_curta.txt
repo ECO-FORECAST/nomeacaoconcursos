@@ -1,7 +1,7 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== REPROVADA Constituição do Amapá: 370 partes, até 357, faltam [108], ['faltam artigos [108]', '1 linhas de fora: TÍTULO X'] ['5 XV', '26 VIII', '67 §3', '67 §1', '176 §15']; letras 303721 -> 304770; repetidos 0
-=== REPROVADA ADCT do Amapá: 62 partes, até 65, faltam [2, 29, 55], ['faltam artigos [2, 29, 55]'] []; letras 23793 -> 23745; repetidos 0
+=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304446 -> 305895; repetidos 0
+=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24117 -> 24069; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

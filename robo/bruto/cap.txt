@@ -1,3 +1,5 @@
+TÍTULO I
+Dos Princípios Fundamentais
 Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta Constituição e pelas Leis que adotar, observado os princípios da Constituição Federal, nos limites de sua autonomia e no território sob sua jurisdição. (Redação dada pela Emenda Constitucional nº 14, de 20/12/1999)
 § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou diretamente, nos termos da Constituição Federal e desta Constituição.
 § 2º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.
@@ -397,7 +399,6 @@ Art. 80. Lei Orgânica e estatuto disciplinarão a organização, o funcionament
 Art. 81. O policial civil condenado à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será imediatamente demitido do serviço público.
 CAPÍTULO III
 Da Polícia Militar
-nomeado pelo Governador do Estado, dentre oficiais da Corporação, do último posto.
 Art. 82. A Polícia Militar, órgão permanente e regular, força auxiliar e reserva do Exército, é dirigida por Comandante-Geral, nomeado pelo Governador do Estado, dentre os oficiais da ativa do Quadro de Oficiais de Estado-Maior (ǪOEM) pertencente ao último posto da corporação. (Redação dada pela Emenda Constitucional nº 68, de 11/04/2024)
 Art. 83. À Polícia Militar incumbe, além de outras atribuições que a lei estabelecer, o policiamento ostensivo fardado e preservação da ordem pública.
 Art. 84. Lei complementar de organização básica da Polícia Militar, estatuto, leis ordinárias e demais normas disciplinarão a organização, funcionamento, direitos, deveres e vantagens da corporação e de seus integrantes, respeitadas as leis federais concernentes.
@@ -613,7 +614,12 @@ Art. 107. Concluída a votação e aprovação do projeto de lei na forma regime
 § 6º Esgotado, sem deliberação, o prazo estabelecido no § 5º, o veto será colocado na Ordem do Dia da sessão imediata, sobrestadas as demais proposições até sua votação final.
 § 7º Se o veto não for mantido, será o projeto enviado para promulgação, ao Governador do Estado.
 § 8º Se a lei não for promulgada dentro de quarenta e oito horas pelo Governador do Estado, nos casos dos §§ 4º e 7º, o Presidente da Assembleia Legislativa a promulgará, e, se este, não o fizer em igual prazo, caberá ao Vice- Presidente fazê-lo. (Redação dada pela Emenda Constitucional nº 35, de 21/03/2006)
-.Art. 109. Além de outros casos previstos nesta Constituição serão complementares as leis que dispuserem sobre:
+§ 9º A matéria constante do projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos Deputados.
+Art. 108. As leis delegadas serão elaboradas pelo Governador do Estado, que deverá solicitar a delegação à Assembleia Legislativa.
+§ 1º Não serão objeto de delegação os atos de competência exclusiva da Assembleia Legislativa, a matéria reservada à lei complementar, nem a legislação sobre planos plurianuais, diretrizes orçamentárias e orçamentos.
+§ 2º A delegação ao Governador do Estado terá forma de resolução da Assembleia Legislativa, que especificará seu conteúdo e os termos do seu exercício.
+§ 3º Se a resolução determinar a apreciação do projeto pela Assembleia Legislativa, esta a fará em votação única, vedada qualquer emenda.
+Art. 109. Além de outros casos previstos nesta Constituição serão complementares as leis que dispuserem sobre:
 I - organização e divisão judiciária;
 II - organização do Ministério Público, da Procuradoria-Geral do Estado, da Defensoria Pública e da Polícia Militar; (Redação dada pela Emenda Constitucional nº 22, de 18/01/2001)
 III - atribuições de Vice-Governador do Estado;
@@ -883,8 +889,7 @@ SEÇÃO III
 Dos Tribunais do Júri
 Art. 134. O Tribunal do Júri, que terá competência para o julgamento dos crimes dolosos contra a vida, na forma da legislação processual penal, tem funcionamento na sede de cada comarca, com a composição que a lei determinar, assegurados o sigilo das votações, a plenitude de defesa e a soberania dos veredictos.
 SEÇÃO IV
-Do Juiz de Direito, dos Juízes de Direito Auxiliares e dos Juízes de Direito
-Substitutos
+Do Juiz de Direito, dos Juízes de Direito Auxiliares e dos Juízes de Direito Substitutos
 Art. 135. Os juízes de direito, os juízes de direito auxiliares e os juízes de direitos substitutos exercerão jurisdição comum de primeiro grau e integração a carreira da magistratura, com a competência que a Lei de Organização e Divisão Judiciárias estabelecer.
 § 1º Compete ao juiz de direito julgar mandado de injunção quando a forma regulamentadora for atribuição do Prefeito, da Câmara Municipal ou de sua Mesa Diretora, ou ainda de autarquia ou fundação pública municipal.
 § 2º O Tribunal de Justiça poderá designar juízes de direito auxiliares e juízes de direito substitutos, para auxiliarem na comarca ou vara cujo número de processos tenha ultrapassado o limite que vier a ser fixado na lei de organização e divisão judiciárias.
@@ -1166,7 +1171,7 @@ b) com os dispositivos do texto do projeto de lei.
 § 11. As programações orçamentárias previstas nos §§ 8º e 8º-A deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. (Redação dada pela Emenda Constitucional nº 72, de 27/11/2026)
 § 12. Para fins de cumprimento do disposto nos §§ 8º, 9º, 10 e 11 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes. (Redação dada pela Emenda Constitucional nº 72, de 27/11/2026)
 § 13. Para fins de cumprimento do disposto nos §§ 8º, 11 e 12 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes. (Incluído pela Emenda Constitucional nº 59, de 29/10/2019)
-Emenda Constitucional nº 59, de 29/10/2019) (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
+§ 14. (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
 § 15. (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
 § 16. (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
 § 17. (Revogado pela Emenda Constitucional nº 60, de 19/12/2019)
@@ -1950,4 +1955,3 @@ Art. 356. (Revogado pela Emenda Constitucional nº 35, de 21/03/2006)
 Art. 357. Os ex-integrantes da extinta Guarda Territorial do Amapá farão jus, quando carentes, ao recebimento de pensão especial vitalícia não inferior a dois salários mínimos, sendo a mesma inacumulável com quaisquer outros rendimentos recebidos dos cofres públicos, exceto os benefícios previdenciários, garantido o direito de opção. (Incluído pela Emenda Constitucional nº 35, de 21/03/2006)
 § 1º O benefício estabelecido neste artigo é transferível aos dependentes reconhecidamente carentes. (Incluído pela Emenda Constitucional nº 35, de 21/03/2006)
 § 2º A concessão do benefício far-se-á nos termos de lei a ser proposta pelo Poder Executivo. (Incluído pela Emenda Constitucional nº 35, de 21/03/2006)
-TÍTULO X
