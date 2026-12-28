@@ -30,7 +30,7 @@ def estilo():
         raise SystemExit('estilo do site mudou: ' + str(len(pega)))
     return '\n'.join(pega) + '''
 main{padding-block:28px 60px}h1{font-size:clamp(32px,5vw,46px);margin:10px 0 12px}h2{font-size:27px;margin:38px 0 10px}h3{font-size:20px}
-.mi{font-size:14px;color:var(--mut)}.mi a{display:inline-block;padding:8px 0}.lead{margin-bottom:18px}
+main p:has(>.go){margin-bottom:24px}.mi{font-size:14px;color:var(--mut)}.mi a{display:inline-block;padding:8px 0}.lead{margin-bottom:18px}
 .art{padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:80px}.art h3 a{color:inherit;text-decoration:none}.art h3 a:hover{text-decoration:underline}
 .art p{margin:7px 0;overflow-wrap:anywhere}.nt{color:var(--mut);font-size:.88em}.sub{font-weight:700}
 .tb{overflow-x:auto}.tb table{border-collapse:collapse;font-size:.92em}.tb td{border-bottom:1px solid var(--line);padding:7px 10px 7px 0;vertical-align:top}
@@ -110,10 +110,13 @@ def rotulo(l, a):
     return f'Art. {ordi(n)}' + (f': {r}' if r else '')
 
 
+tese = lambda l: re.match(r'(Tema|IAC|PUIL) ', l['sigla'])
+
+
 def quantos(l):
     n = l['n']
     if l.get('tipo') == 'sum':
-        s = ('súmula', 'súmulas') if re.search('s[uú]mula', l['nome'], re.I) else ('precedente', 'precedentes') if l['sigla'].startswith('PN') else ('orientação', 'orientações')
+        s = ('tese', 'teses') if tese(l) else ('súmula', 'súmulas') if re.search('s[uú]mula', l['nome'], re.I) else ('precedente', 'precedentes') if l['sigla'].startswith('PN') else ('orientação', 'orientações')
     else:
         s = ('artigo', 'artigos')
     return f'{mil(n)} {s[n != 1]}'
@@ -129,7 +132,7 @@ def lei(l, num, sl, itens, dia):
     tit = next((t for t in (f'{nome} atualizado {ano}: texto completo grátis', f'{nome}: texto atualizado {ano}', f'{nome} | Vade-mécum', nome) if len(t) <= 66), nome)
     tit = tit.replace(' atualizado ' + ano + ': texto completo', f': texto atualizado {ano},')
     q = quantos(l)
-    desc = (f"{l['nome']}: {q} com o texto atualizado, inclusive as canceladas, para ler grátis. " if sumu else f"{nome}: texto atualizado e completo, {q}, para ler grátis e sem cadastro. ") + 'Pesquise, grife e anote no vade-mécum do Nomeação Concursos.'
+    desc = (f"{l['nome']}: {q} com o texto atualizado, {'' if tese(l) else 'inclusive as canceladas, '}para ler grátis. " if sumu else f"{nome}: texto atualizado e completo, {q}, para ler grátis e sem cadastro. ") + 'Pesquise, grife e anote no vade-mécum do Nomeação Concursos.'
     tits = [(i, x) for i, x in enumerate(itens) if x.get('h')]
     c = [f"<h1>{E(l['nome'])}</h1>", '<p class="lead">' + (f'{E(num)}. ' if num else '') + f"{q[0].upper() + q[1:]}, com o texto atualizado. Conferido em {data(l.get('conf') or dia)}.</p>",
          f'<p><a class="go" href="/#v-{l["id"]}">Pesquisar, grifar e anotar</a></p>']
@@ -145,6 +148,32 @@ def lei(l, num, sl, itens, dia):
         a = x['n'].lower()
         c.append(f'<div class="art" id="a-{E(a)}"><h3><a href="/#v-{l["id"]}-{E(a)}">{E(rotulo(l, x))}</a></h3>' + (f'<p class="mi">{E(x["parte"])}</p>' if x.get('parte') else '') + linhas(x['t']) + (f'<p class="aviso">{E(x["novo"])}</p>' if x.get('novo') else '') + (f'<p class="mi">{E(x["nota"])}</p>' if x.get('nota') else '') + '</div>')
     return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)])
+
+
+def teses(l, sl, itens, dia):
+    """teses por matéria: uma página para cada matéria e uma de entrada"""
+    trib = 'STF' if 'STF' in l['sigla'] else 'STJ'
+    G, h = [], None
+    for x in itens:
+        if x.get('h'):
+            h = (x['t'], [])
+            G.append(h)
+        elif h:
+            h[1].append(x)
+    base, feitas, ano = 'vade-mecum/' + sl, {}, dia[:4]
+    lk = ''
+    for t, I in G:
+        c = f'teses/{trib.lower()}-{slug(t)}'
+        q = f'{mil(len(I))} {"tema" if len(I) == 1 else "temas"}'
+        lk += f'<li><a href="/{c}"><b>{E(t)}</b><span>{q}</span></a></li>'
+        corpo = f'<h1>Teses do {trib}: {E(t)}</h1><p class="lead">{q} de {"repercussão geral" if trib == "STF" else "recursos repetitivos"}, do mais novo para o mais antigo. Texto do tribunal, conferido em {data(l.get("conf") or dia)}.</p><p><a class="go" href="/#v-{l["id"]}">Pesquisar, grifar e anotar</a></p>'
+        for x in I:
+            a = x['n'].lower()
+            corpo += f'<div class="art" id="a-{E(a)}"><h2 style="font-size:20px;margin:0"><a href="/#v-{l["id"]}-{E(a)}" style="color:inherit;text-decoration:none">{E(rotulo(l, x))}</a></h2>' + linhas(x['t']) + '</div>'
+        feitas[c] = (None, pagina(c, f'Teses do {trib} em {t} {ano}: {"repercussão geral" if trib == "STF" else "recursos repetitivos"}', f'{t} no {trib}: {q} de {"repercussão geral" if trib == "STF" else "recursos repetitivos"} com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base), (t, c)], 'jurisprudencia'))
+    corpo = f'<h1>{E(l["nome"])}</h1><p class="lead">{mil(l["n"])} temas separados por matéria, com a tese firmada, a questão julgada e a situação de cada um. Conferido em {data(l.get("conf") or dia)}.</p><p><a class="go" href="/#v-{l["id"]}">Pesquisar, grifar e anotar</a></p><h2>Por matéria</h2><ul class="li">{lk}</ul>'
+    feitas[base] = (None, pagina(base, f'{l["nome"]} {ano}: lista por matéria', f'{l["nome"]}: {mil(l["n"])} temas separados por matéria, com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base)], 'jurisprudencia'))
+    return feitas
 
 
 def edital(e):
@@ -202,7 +231,11 @@ def gera(so_concursos=False):
             f = RAIZ / f"lei-{l['id']}.json"
             if not f.exists():
                 continue
-            c, h = lei(l, num.get(l['id'], ''), N[l['id']], json.loads(f.read_text(encoding='utf-8'))['itens'], dia)
+            it = json.loads(f.read_text(encoding='utf-8'))['itens']
+            if tese(l) and any(x.get('h') for x in it):
+                feitas.update(teses(l, N[l['id']], it, dia))
+                continue
+            c, h = lei(l, num.get(l['id'], ''), N[l['id']], it, dia)
             feitas[c] = (None, h)
         tot = sum(l['n'] for l in S['leis'])
         gr = ''
@@ -212,11 +245,12 @@ def gera(so_concursos=False):
                 gr += f'<h2 id="{slug(g["nome"])}">{E(g["nome"])}</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{E(i[1])}, {quantos(L[i[3]])}</span></a></li>' for i in it) + '</ul>'
         corpo = f'<h1>Vade-mécum online grátis</h1><p class="lead">{len(L)} leis, códigos, constituições e súmulas com o texto atualizado, em {mil(tot)} artigos e enunciados. Para qualquer concurso, da OAB à magistratura, sem cadastro.</p><p><a class="go" href="/#vade">Pesquisar, grifar e anotar</a></p><details><summary>Assuntos</summary><ul>' + ''.join(f'<li><a href="#{slug(g["nome"])}">{E(g["nome"])}</a></li>' for g in S['grupos']) + '</ul></details>' + gr
         feitas['vade-mecum/'] = (None, pagina('vade-mecum/', f'Vade-mécum online grátis {dia[:4]}: leis, códigos e súmulas', f'Vade mecum online, grátis e atualizado: Constituição, códigos, {len(L)} leis e súmulas do STF, STJ, TST, TSE e STM. Pesquise, grife e anote, sem cadastro.', corpo, [('Vade-mécum', 'vade-mecum/')], 'vade-mecum/'))
-        su = [i for g in S['grupos'] if g['nome'] == 'Súmulas' for i in g['itens'] if i[3] in L]
+        su, te = ([i for g in S['grupos'] if g['nome'] == n for i in g['itens'] if i[3] in L] for n in ('Súmulas', 'Teses do STF e do STJ'))
+        lis = lambda X: '<ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{quantos(L[i[3]])}</span></a></li>' for i in X) + '</ul>'
         J = json.loads((RAIZ / 'juris.json').read_text(encoding='utf-8')) if (RAIZ / 'juris.json').exists() else dict(itens=[], atualizado=dia)
-        cj = '<h1>Jurisprudência do STF e do STJ para concursos</h1><p class="lead">Súmulas completas, inclusive as canceladas, e julgados recentes explicados: o caso, os motivos da decisão e o artigo de lei.</p><h2>Súmulas</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{quantos(L[i[3]])}</span></a></li>' for i in su) + '</ul><h2>Julgados recentes</h2>' + ''.join(f'<div class="ed"><h3>{E(j["tit"])}</h3><p>{E(j["trib"])}, {E(j["proc"])}, Informativo {j["inf"]}, de {data(j["div"])}. {E(j["ramo"])}.</p><p><a href="/#j-{E(j["id"])}">Ver o julgado</a></p></div>' for j in J['itens'])
-        feitas['jurisprudencia'] = (J['atualizado'], pagina('jurisprudencia', 'Jurisprudência STF e STJ para concursos: súmulas e julgados', 'Jurisprudência para concursos: súmulas do STF, STJ, TST, TSE e STM, súmulas vinculantes e julgados recentes do STF e do STJ explicados.', cj, [('Jurisprudência', 'jurisprudencia')], 'jurisprudencia'))
-        for p in ('vade-mecum',):      # tira a página de lei que saiu do site
+        cj = '<h1>Jurisprudência do STF e do STJ para concursos</h1><p class="lead">Teses por matéria, súmulas completas, inclusive as canceladas, e julgados recentes explicados: o caso, os motivos da decisão e o artigo de lei.</p>' + ('<h2>Teses</h2>' + lis(te) if te else '') + '<h2>Súmulas</h2>' + lis(su) + '<h2>Julgados recentes</h2>' + ''.join(f'<div class="ed"><h3>{E(j["tit"])}</h3><p>{E(j["trib"])}, {E(j["proc"])}, Informativo {j["inf"]}, de {data(j["div"])}. {E(j["ramo"])}.</p><p><a href="/#j-{E(j["id"])}">Ver o julgado</a></p></div>' for j in J['itens'])
+        feitas['jurisprudencia'] = (J['atualizado'], pagina('jurisprudencia', 'Jurisprudência STF e STJ para concursos: súmulas e julgados', 'Jurisprudência para concursos: teses por matéria, súmulas do STF, STJ, TST, TSE e STM, súmulas vinculantes e julgados recentes explicados.', cj, [('Jurisprudência', 'jurisprudencia')], 'jurisprudencia'))
+        for p in ('vade-mecum', 'teses'):      # tira a página de lei que saiu do site
             (RAIZ / p).mkdir(exist_ok=True)
             for x in (RAIZ / p).glob('*.html'):
                 if x.stem != 'index' and f'{p}/{x.stem}' not in feitas:
@@ -233,7 +267,7 @@ def gera(so_concursos=False):
     fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
     M = [('', dia)] + sorted(D.items(), key=lambda x: (x[0].count('/') and not x[0].endswith('/'), x[0]))
     (RAIZ / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{d}</lastmod></url>' for c, d in M) + '\n</urlset>\n', encoding='utf-8')
-    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'], capture_output=True)
+    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'teses', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'], capture_output=True)
     return len(feitas)
 
 

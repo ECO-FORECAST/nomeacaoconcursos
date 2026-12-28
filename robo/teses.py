@@ -48,32 +48,136 @@ def tabela(b):
     return list(csv.DictReader(io.StringIO(t, newline=''), delimiter=sep))
 
 
+ORG = {'CE': 'pela Corte Especial', 'S1': 'pela Primeira Seção', 'S2': 'pela Segunda Seção', 'S3': 'pela Terceira Seção'}
+RAMO = [('PROCESSUAL PENAL MILITAR', 'Direito Processual Penal'), ('PENAL MILITAR', 'Direito Penal'), ('PROCESSUAL PENAL', 'Direito Processual Penal'), ('PENAL', 'Direito Penal'), ('PROCESSUAL CIVIL', 'Direito Processual Civil'), ('CONSUMIDOR', 'Direito do Consumidor'), ('PREVIDENCI', 'Direito Previdenciário'), ('TRIBUT', 'Direito Tributário'), ('ADMINISTRATIVO', 'Direito Administrativo'), ('SAÚDE', 'Direito da Saúde'), ('CRIANÇA', 'Direito da Criança e do Adolescente'), ('AMBIENTAL', 'Direito Ambiental'), ('ELEITORAL', 'Direito Eleitoral'), ('ASSISTENCIAL', 'Direito Assistencial'), ('TRABALHO', 'Direito do Trabalho'), ('INTERNACIONAL', 'Direito Internacional'), ('EDUCA', 'Direito à Educação'), ('MARÍTIMO', 'Direito Marítimo'), ('CIVIL', 'Direito Civil')]
+
+
+def ramo_de(nome):
+    n = nome.upper()
+    return next((r for c, r in RAMO if c in n), None) if n.startswith('DIREITO') or n.startswith('REGISTROS') else None
+
+
+def partes(a):
+    """'287- DIREITO PENAL, 3603- Crimes Previstos...' -> [('287', 'DIREITO PENAL'), ...]"""
+    return [(m[1], m[2].strip(' ,')) for m in re.finditer(r'(?:^|, )(\d{1,6})- (.*?)(?=, \d{1,6}- |$)', a)]
+
+
+def ramos(T):
+    """matéria de cada precedente: a do próprio assunto; se faltar, a que mais acompanha aquele assunto no arquivo"""
+    par = {}
+    for x in T:
+        P = partes((x.get('Assuntos') or '').replace('\n', ' '))
+        r = [ramo_de(n) for c, n in P if ramo_de(n)]
+        for c, n in P:
+            if r and not ramo_de(n):
+                par.setdefault(c, Counter())[r[0]] += 1
+
+    def f(assuntos, org):
+        P = [p for a in assuntos for p in partes(a.replace('\n', ' '))]
+        for c, n in P:
+            if ramo_de(n):
+                return ramo_de(n)
+        v = Counter()
+        for c, n in P:
+            v += par.get(c, Counter())
+        return v.most_common(1)[0][0] if v else {'S3': 'Direito Penal'}.get(org, 'Outras matérias')
+    return f
+
+
+def paragr(t):
+    t = re.sub(r'([^\s.\d]|\d{3})([.;:])(?=(?:\d{1,2}\.){1,3} ?[A-ZÀ-Ú])', r'\1\2\n', t or '')
+    t = re.sub(r'(?<=[.;:])(?=\d{1,2}\) ?[A-ZÀ-Ú]|[a-h]\) ?\w)', '\n', t)
+    o = []
+    for x in limpo(t):
+        x = re.sub(r'\s+([,.;:])(?=\s|$)', r'\1', x).strip()
+        if len(x) > 1 and x[0] in '"“' and x[-1] in '"”' and not re.search('["“”]', x[1:-1]):
+            x = x[1:-1].strip()
+        o.append(x)
+    return o
+
+
+num = lambda v, m: int(v) if re.fullmatch(r'\d{1,4}', (v or '').strip()) and 0 < int(v) <= m else 0
+dbr = lambda d, dia: '/'.join(reversed(d.split('-'))) if re.fullmatch(r'20\d\d-\d\d-\d\d', d or '') and '2008' < d <= dia else ''
+
+
+def item(v, dia, ramo):
+    te, qu = paragr(v.get('teseFirmada')), paragr(v.get('questaoSubmetidaAJulgamento'))
+    s = v['situacao'].strip()
+    r = 'cancelado' if s.startswith('Cancelad') else 'revisado' if s == 'Revisado' else '' if te else 'ainda sem tese'
+    t = []
+    if te:
+        t += ['#Tese firmada'] + te
+    elif r == 'cancelado':
+        t += ['Tema cancelado pelo STJ, sem tese em vigor.']
+    else:
+        t += ['O STJ ainda não firmou a tese deste tema.']
+    if qu:
+        t += ['#Questão submetida a julgamento'] + qu
+    for c, n in (('delimitacaoJulgado', 'Delimitação do julgado'), ('entendimentoAnterior', 'Entendimento anterior')):
+        x = paragr(v.get(c))
+        if x and x != te:
+            t += ['#' + n] + x
+    j, p = dbr(v.get('dataJulgamento'), dia), dbr(v.get('dataPublicacaoAcordao'), dia)
+    o = ORG.get((v.get('orgaoJulgador') or '').strip(), '')
+    S = {'Trânsito em Julgado': 'trânsito em julgado', 'Acórdão Publicado': 'acórdão publicado', 'Acórdão Publicado - RE Pendente': 'acórdão publicado, com recurso extraordinário pendente no STF', 'Mérito Julgado': 'mérito julgado'}.get(s, s[:1].lower() + s[1:])
+    f = [f'Matéria: {ramo}.', f'Situação: {S}.']
+    if j and te:
+        f.append(f'Julgado em {j}' + (f' {o}' if o else '') + (f', acórdão publicado em {p}' if p else '') + '.')
+    su, rg = num(v.get('sumulaOriginada'), 700), num(v.get('numeroRepercussaoGeralSTF'), 1700)
+    if su:
+        f.append(f'Deu origem à Súmula {su} do STJ.')
+    if rg and (v.get('descricaoRepercussaoGeral') or '').strip():
+        f.append(f'Tema {rg:,} de repercussão geral do STF relacionado.'.replace(',', '.'))
+    t += ['#Dados do julgamento', ' '.join(f)]
+    return dict(n=str(int(re.sub(r'\D', '', v['numeroPrecedente']))), r=r, t=t), bool(te)
+
+
 def stj(g, S, rel, dia, publica=True):
-    R, V = [], {}
+    import sumulas as Z
+    R, V, T0 = [], {}, []
     for u, b in le(g):
         T = tabela(b)
-        R.append(f'## {u[-60:]} {len(b)} letras, {len(T)} linhas, colunas {list(T[0])}')
-        R.append(str(Counter(x['tipoPrecedente'] for x in T).most_common(12)))
+        T0 += T
+        if V:      # o primeiro arquivo é o mais novo; o segundo só ajuda a descobrir a matéria
+            continue
+        R.append(f'## {u[-60:]} {len(b)} letras, {len(T)} linhas')
         for x in T:
-            k = (x['tipoPrecedente'].strip(), x['numeroPrecedente'].strip())
+            k = ((x['tipoPrecedente'] or '').strip() or 'Tema', int(re.sub(r'\D', '', x['numeroPrecedente']) or 0))      # tema de relevância (desde 2026) vem sem o tipo e segue a numeração
             v = V.setdefault(k, dict(x, assuntos=[]))
             for c, y in x.items():
                 if c and isinstance(y, str) and y.strip() and not (v.get(c) or '').strip():
                     v[c] = y
-            a = (x.get('Assuntos') or x.get('assuntos') or '').strip()
+            a = (x.get('Assuntos') or '').strip()
             if a and a not in v['assuntos']:
                 v['assuntos'].append(a)
-    R.append('tipos: ' + str(Counter(k[0] for k in V).most_common(12)))
-    for t in {k[0] for k in V}:
-        R.append(f'{t}: ' + str(Counter(v['situacao'] for k, v in V.items() if k[0] == t).most_common(25)))
-    R.append('ramos: ' + str(Counter(re.split(r'[|>/;]', a)[0].strip()[:50] for v in V.values() for a in v['assuntos']).most_common(40)))
-    os.makedirs('robo/bruto', exist_ok=True)
-    A = sorted((v for k, v in V.items() if not k[0].lower().startswith('controv')), key=lambda v: int(re.sub(r'\D', '', v['numeroPrecedente']) or 0))
-    for v in A[:6] + A[600:604] + A[-6:]:
-        R.append(json.dumps({c: (y[:420] if isinstance(y, str) else y[:4]) for c, y in v.items() if y}, ensure_ascii=False))
+    rm = ramos(T0)
+    for tipo, lid, sg, nome in (('Tema', 'tstj', 'Tema STJ', 'Teses do STJ em recursos repetitivos'), ('IAC', 'iacstj', 'IAC STJ', 'Teses do STJ em assunção de competência (IAC)'), ('PUIL', 'puilstj', 'PUIL STJ', 'Teses do STJ em uniformização de interpretação de lei (PUIL)')):
+        A = sorted((k[1], v) for k, v in ((k, v) for k, v in V.items() if k[0] == tipo) if k[1])
+        G, C = {}, Counter()
+        for n, v in A:
+            r = rm(v['assuntos'], (v.get('orgaoJulgador') or '').strip())
+            it, tem = item(v, dia, r)
+            G.setdefault(r if tem else 'Temas cancelados' if it['r'] == 'cancelado' else 'Temas ainda sem tese', []).append(it)
+            C[v['situacao'], tem] += 1
+        ordem = sorted(x for x in G if not x.startswith('Temas') and x != 'Outras matérias') + [x for x in ('Outras matérias', 'Temas ainda sem tese', 'Temas cancelados') if x in G]
+        I = []
+        for r in ordem:
+            if len(A) > 60:
+                I.append(dict(h=3, t=r))
+            I += sorted(G[r], key=lambda i: -int(i['n']))
+        ns = [n for n, v in A]
+        fal = [n for n in range(1, max(ns) + 1) if n not in ns]
+        R.append(f'{"OK" if len(ns) == len(set(ns)) and len(fal) < 40 else "REPROVADA"} {nome}: {len(A)}, até {max(ns)}, faltam {fal}; ' + ', '.join(f'{r} {len(G[r])}' for r in ordem))
+        R.append('   situações: ' + str(C.most_common(30)))
+        cu = [i['n'] for x in G.values() for i in x if any(len(y) < 12 and y[0] != '#' for y in i['t'])]
+        es = [f"{i['n']}: {y[:60]}" for x in G.values() for i in x for y in i['t'] if re.search(r'[<>�]|&\w+;|\s[,.;]\s|[a-zà-ú]\.[A-ZÀ-Ú][a-zà-ú]', y)]
+        R.append(f'   curtos {cu[:20]}; estranhos {len(es)} {es[:25]}')
+        for i in [i for x in G.values() for i in x][:3]:
+            R.append('   ' + json.dumps(i, ensure_ascii=False)[:1500])
+        if publica and len(ns) == len(set(ns)) and len(fal) < 40:
+            Z.grava(S, rel, lid, sg, nome, BASE, I, 'Teses do STF e do STJ', 'Superior Tribunal de Justiça, 1 a ' + f'{max(ns):,}'.replace(',', '.'), dia, 'sum')
     open('robo/rel_teses.txt', 'w').write('\n'.join(R))
-    json.dump(A, open('robo/bruto/stj_temas.json', 'w'), ensure_ascii=False, indent=0)
-    rel.append(f'teses STJ: {len(A)} precedentes')
+    rel += [x for x in R if x.startswith(('OK', 'REPROVADA'))]
 
 
 def stf_ver(g, S, rel, dia):
