@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 27/12/2026: conferindo PR BA DF PE MS AM
+# rodada de 27/12/2026: segunda conferencia PR BA DF MS AM PE
