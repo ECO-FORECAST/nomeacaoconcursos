@@ -1,0 +1,9 @@
+RO: re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
+                                                         ^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 388, in f
+    aplica(P,EMD.get(uf,[]),f);return corta(P,fim,f=f)
+                                      ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 197, in corta
+    a=next(i for i,l in enumerate(P) if s(l) and l.strip(' .').upper()==ini);b=next(i for i,l in enumerate(P) if i>a and s(l) and re.match(atoe,l,re.I) and not re.search(r'\d$',l))
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

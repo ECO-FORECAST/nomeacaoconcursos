@@ -1,8 +1,13 @@
 2026-12-27: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '82 §10', '84-A II', '165 VIII']; letras 309350 -> 310834; repetidos 1
-=== OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
-senado: 52
+=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245876 -> 246860; repetidos 0
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25542 -> 25494; repetidos 0
+MA: leitura falhou, 200 página https://www2.senado.leg.br/bdsf/bitstream/handle/id/70443/Constituicao_Estado_MA.pdf?sequence=15&isAllowed=y
+=== OK Constituição da Paraíba: 300 partes, até 286, faltam [], [] ['89 §2', '201 VI']; letras 267259 -> 268449; repetidos 0
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 34539 -> 34491; repetidos 0
+=== OK Constituição do Rio Grande do Norte: 174 partes, até 162, faltam [], [] ['26 II', '29 II', '73 V', '95 V', '98 II', '99 III', '144-A IX']; letras 226653 -> 227694; repetidos 0
+=== REPROVADA ADCT do Rio Grande do Norte: 35 partes, até 36, faltam [34], ['faltam artigos [34]'] []; letras 18324 -> 18276; repetidos 0
+senado: 35
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu

@@ -1,0 +1,13 @@
+RS: os/robo/consts.py", line 407, in consts
+    pg=g.context.new_page();st,L=linhas(pg,UF[uf][0]);T='\n'.join(L);pg.close()
+                                 ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/consts.py", line 28, in linhas
+    P=Z.paginas(g,u);return f'{st} pdf {len(P)} páginas',[l for i,p in enumerate(P) for l in [f'@@{i+1}']+p.split('\n')]
+      ^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/sumulas.py", line 65, in paginas
+    baixa(g,u);import pypdf
+    ^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/sumulas.py", line 19, in baixa
+    if b[:4]!=b'%PDF':raise RuntimeError(f'não é PDF: {er} {b[:60]!r}')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: não é PDF: [200, 200] b'<!DOCTYPE html>\n<meta name="viewport" content="width=device-'
