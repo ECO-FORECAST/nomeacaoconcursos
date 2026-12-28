@@ -57,6 +57,11 @@ def linhas(g,u):
     import io,sumulas as Z
     a=next((k for k,v in ARQ.items() if v==u),None)
     if a and os.path.exists(f'robo/fonte/{a}.txt'):return '200 texto oficial guardado em robo/fonte',open(f'robo/fonte/{a}.txt').read().replace('\r','').split('\n')
+    if 'silegis.al.ap.leg.br' in u and os.path.exists('robo/fonte/AP.pdf'):      # o servidor do Amapá não atende o robô: o PDF oficial fica guardado
+        import subprocess,sys
+        try:import pdfplumber
+        except ImportError:subprocess.run([sys.executable,'-m','pip','install','-q','pdfplumber'],check=True)
+        return '200 PDF oficial guardado em robo/fonte',pdf_risco(open('robo/fonte/AP.pdf','rb').read())
     if '/bdsf/bitstream' in u:
         n=re.search(r'/id/(\d+)/',u)[1];c=f'robo/bruto/b_{n}.txt'
         if os.path.exists(c) and os.path.getsize(c)>100000:return f'200 pdf (cópia de {n})',open(c).read().split('\n')
@@ -978,6 +983,7 @@ def consts(g,S,rel,dia,publica=True):
             if getattr(f,'risc',0):R.append('  riscados: '+' ## '.join(f.risc))
             if getattr(f,'parte',0):R.append('  riscado em parte: '+' ## '.join(f.parte[:9]))
             if uf=='RJ':R+=['  RISCOS '+' '.join(f.risc)]+['  '+x[:230] for x in f.log]
+            if uf=='AP':R+=['  '+x[:300] for x in getattr(f,'log',[])[:60]]
             if uf=='AL':R+=['  INI '+f.ini]+['  '+x[:230] for x in f.log+f.notas]
             if uf=='SC':R.append('  adi: '+' ## '.join(f.adi))
             if getattr(f,'corte',None):R.append('  corte: '+f.corte)
