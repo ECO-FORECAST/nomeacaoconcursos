@@ -221,6 +221,12 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     I, EE, M, LE = julgados.monta()
     R.append(f'montado: {len(I)} julgados, {len(EE)} informativos; matérias ' + ', '.join(f'{k} {v}' for k, v in M.most_common()))
     R.append('leis ' + ', '.join(f'{k} {sum(v.values())}' for k, v in sorted(LE.items(), key=lambda x: -sum(x[1].values()))))
+    V = [i for i in I if i.get('v')]
+    if V:
+        falta = lambda c: [i['k'] for i in V if not i.get(c)]
+        R.append(f'antigas: {len(V)}; sem processo {len(falta("P"))} {falta("P")[:25]}; sem data {len(falta("j"))} {falta("j")[:25]}; sem título {len(falta("t"))} {falta("t")[:25]}; sem matéria {len(falta("r"))}')
+        R.append('títulos ' + ' ¦ '.join(f"{i['k']} {i['t'][:110]} [{i['p'][:30]}]" for i in V[::max(1, len(V) // 60)]))
+        R.append('processos longos ' + ' ¦ '.join(i['k'] + ' ' + i['P'][0][:140] for i in V if i.get('P') and (len(i['p']) > 45 or len(i['P'][0]) > 420))[:3000])
     R.append('sem artigo ligado: ' + str(sum(not i.get('l') for i in I)))
     subprocess.run(['git', 'add', '-A', '--', 'julgados'])
     open('robo/rel_infstj.txt', 'w').write('\n'.join(R))

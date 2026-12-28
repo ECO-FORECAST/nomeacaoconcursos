@@ -191,13 +191,20 @@ def informativos(feitas):
             A[a] = json.loads((RAIZ / 'julgados' / f'a-{a}.json').read_text(encoding='utf-8'))
         c = f'informativos/{T.lower()}-{n}'
         por.setdefault(T, {}).setdefault(a, []).append((n, d, q, c))
-        corpo = f'<h1>Informativo {n} do {T}</h1><p class="lead">{extenso[T]}, {data(d)}. {q} {"julgado" if q == 1 else "julgados"}, com o texto que o tribunal publicou.</p><p><a class="go" href="/#i-{T.lower()}-{n}">Pesquisar e ver por matéria</a></p>'
-        mats = []
+        corpo = f'<h1>Informativo {n} do {T}</h1><p class="lead">{extenso[T]}, {data(d)}. {q} {"julgado" if q == 1 else "julgados"}, com o texto que o tribunal publicou.</p>{'' if n > 593 or T != 'STJ' else '<p class="aviso">Edição de ' + a + '. A lei ou o entendimento do tribunal pode ter mudado depois.</p>'}<p><a class="go" href="/#i-{T.lower()}-{n}">Pesquisar e ver por matéria</a></p>'
+        mats, G = [], {}
         for j in A[a]:
             if j['T'] != T or j['e'] != n:
                 continue
             mats += [m for m in j['r'] if m not in mats]
-            corpo += f'<div class="art"><h2 style="font-size:21px;margin:0"><a href="/#j-{E(j["k"])}" style="color:inherit;text-decoration:none">{E(titulo(j))}</a></h2>' + (f'<p><b>{E(j["s"])}</b></p>' if j.get('s') else '') + ''.join(f'<p>{E(x)}</p>' for x in (j['d'] or [j['t']])) + f'<p class="mi">{E(" / ".join(j.get("P") or [j["p"]]))}</p><p class="mi">{E(", ".join(j["r"]))}</p></div>'
+            G.setdefault('Ainda sem decisão' if j.get('s') else (j['r'] or [j.get('o') or 'Outros'])[0], []).append(j)
+        if 'Ainda sem decisão' in G:
+            G['Ainda sem decisão'] = G.pop('Ainda sem decisão')      # vai para o fim
+        for m, L in G.items():
+            corpo += f'<h2>{E(m)}</h2>'
+            for j in L:
+                P = j.get('P') or [j['p']]
+                corpo += f'<div class="art"><h3 style="font-size:21px;margin:0"><a href="/#j-{E(j["k"])}" style="color:inherit;text-decoration:none">{E(titulo(j))}</a></h3>' + (f'<p><b>{E(j["s"])}</b></p>' if j.get('s') else '') + ''.join(f'<p>{E(x)}</p>' for x in (j['d'] or [j.get('b') or j['t']])) + f'<p class="mi">{E(P[0])}' + (f' E mais {len(P) - 1} {"processo" if len(P) == 2 else "processos"}.' if len(P) > 1 else '') + '</p></div>'
         feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia'))
     co = f'<h1>Informativos do STF e do STJ</h1><p class="lead">{mil(X["total"])} julgados em {mil(len(X["edicoes"]))} informativos, separados por ano. Texto dos tribunais, grátis e sem cadastro.</p><p><a class="go" href="/#juris">Pesquisar nos julgados</a></p><h2>Por matéria</h2><ul class="li">' + ''.join(f'<li><a href="/#m-{s}"><b>{E(n)}</b><span>{mil(q)} julgados</span></a></li>' for s, n, q in X['materias']) + '</ul>'
     for T in sorted(por, reverse=True):
@@ -212,7 +219,7 @@ GEN = re.compile(r'(?i)(relev[âa]ncia da quest[ãa]o|t[ée]cnica de forma|revis
 
 def titulo(j, n=120):
     """as primeiras palavras do assunto dado pelo tribunal, sem as que servem para qualquer julgado"""
-    t = re.sub(r'([A-Za-zà-ú0-9)]{2}\.) (?=[A-ZÀ-Ú"“(])', lambda m: m[0] if re.search(r'(?i)\b(arts?|incs?|al|Min|Rel|Dec|Res|vs)\.$', m.string[:m.end(1)]) else m[1] + '\n', j['t'] or (j['d'] or [''])[0])
+    t = re.sub(r'([A-Za-zà-ú0-9)]{2}\.) (?=[A-ZÀ-Ú"“(])', lambda m: m[0] if re.search(r'(?i)\b(arts?|incs?|al|Min|Rel|Dec|Res|vs)\.$', m.string[:m.end(1)]) else m[1] + '\n', j['t'] or (j['d'] or [j.get('b', '')])[0])
     F = t.split('\n')
     while len(F) > 1 and GEN.match(F[0]):
         F.pop(0)

@@ -144,15 +144,141 @@ def compacta(T, e, d, k, i, L):
     return o
 
 
+# --------------------------------------------- edições antigas (1998 a novembro de 2016)
+# Não têm campos separados: título em maiúsculas, um texto corrido e, no fim, o processo.
+SIGLA = set('CDC CPC CPP CPPM CPM CP CC CTN CTB CF CLT CLPS ECA ADCT MP MPF MPE MPT MS HC RHC RMS MC AR AG AI RESP CR ICMS ICM IPI ISS ISSQN IPTU IPVA ITR ITBI ITCMD ITCD IR IRPJ IRPF IRRF CSLL CSSL PIS PASEP COFINS CPMF IOF IPMF FINSOCIAL FGTS INSS INPS OAB STJ STF TST TSE TCU TFR TRF TJ TRT SUS SFH SFI SAT DPVAT CADE ANS ANP ANATEL ANEEL ANVISA IBAMA INPI INCRA INMETRO CNJ LEP LEF LINDB LICC LOMAN LOAS LC EC DL UTI AIDS HIV ECAD CEF BNDES BNH FCVS PES SINASE JEF JECRIM ACP APP CDA CND CNH CVM BACEN SERASA SPC PROCON REFIS PAES TR TRD UFIR IPC INPC IGPM TDA CTPS PM RJU RISTJ PAD EUA CADIN DNER DNIT FUNRURAL SENAI SESI SESC SENAC SEBRAE SIMPLES LTDA CNPJ CPF GATT FIES ENEM MEC UF CDB LRP LPI LRF LGPD TAC FUNAI CREA CRM CRF CFM ICMBIO ZFM RPV TEC DJ URV PSS'.split())
+NOMES = [(r'ministério público', 'Ministério Público'), (r'fazenda (pública|nacional|estadual|municipal)', lambda m: 'Fazenda ' + m[1].capitalize()), (r'justiça (federal|estadual|militar|do trabalho|eleitoral|comum)', lambda m: 'Justiça ' + (m[1] if m[1].startswith('do ') else m[1].capitalize()).replace('trabalho', 'Trabalho')), (r'defensoria pública', 'Defensoria Pública'), (r'tribunal do júri', 'Tribunal do Júri'), (r'receita federal', 'Receita Federal'), (r'código (penal|civil|florestal|eleitoral)\b', lambda m: 'Código ' + m[1].capitalize()), (r'constituição federal', 'Constituição Federal'), (r'lei maria da penha', 'Lei Maria da Penha'), (r'\blei (n\.|complementar|\d)', lambda m: 'Lei ' + m[1].replace('comp', 'Comp')), (r'(\d[º°]?-)([a-z])\b', lambda m: m[1] + m[2].upper()), (r'\bconstituição(?= (?:de 19|federal|da república)|[.,;)]|$)', 'Constituição'), (r'\bdecreto(-lei)? n\.', lambda m: 'Decreto' + (m[1] or '').replace('lei', 'Lei') + ' n.'), (r'\b[Ss]úm(ula)?\.? (n\. )?(\d+)([-/]st[fj])?', lambda m: f"Súmula {m[2] or ''}{m[3]}{(m[4] or '').upper()}"), (r'\bdistrito federal', 'Distrito Federal'), (r'ordem dos advogados', 'Ordem dos Advogados')]
+
+
+def frase(t):
+    """título em maiúsculas -> escrita comum, sem trocar nenhuma palavra"""
+    def p(m):
+        w = m[0]
+        k = sem(w)
+        if k in SIGLA or k in 'IVX' or re.fullmatch(r'(?=[IVXLC]{2})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})', k) or (2 <= len(k) <= 5 and not re.search('[AEIOU]', k)):
+            return 'REsp' if k == 'RESP' else w
+        return w.lower()
+    t = re.sub(r'[A-ZÀ-Ú]+', p, t)
+    for a, b in NOMES:
+        t = re.sub(a, b, t)
+    t = re.sub(r'\bn\. ?(?=\d)', 'n. ', t)
+    return re.sub(r'(^|(?<![Nn])\. |[?!] )([a-zà-ú])', lambda m: m[1] + m[2].upper(), t)
+
+
+PROC = re.compile(r'(?:^|(?<=[.;)”"]) |(?<=; e )|(?<=, e ))((?:[A-Z][\w\[\]]*\.?(?: (?:n[oa]s?|em|de|do|e|para)(?= [A-Z]))? ?){1,9}(?:n\. )?\d[\d.]*(?:/?-?[A-Z]{2})?(?:[^.]|\.(?=\d)){0,140}?,? ?(?:\(?[Rr]el(?:ator|atora|\.)|[Mm]in\.))')
+SEGREDO = re.compile(r'(?:^|(?<=[.;)]) )((?:Processo (?:em|sob) segredo|(?:Rel\.|Relator)).{0,40})')
+
+
+def velha(T, e, d, k, i, L):
+    P = [p for p in i['cru'] if p]
+    t = P[0]
+    mai = sum(c.isupper() for c in t)
+    if len(P) > 1 and mai > .6 * max(1, sum(c.isalpha() for c in t)):
+        P = P[1:]
+        while len(P) > 1 and sum(c.isupper() for c in P[0]) > .6 * max(1, sum(c.isalpha() for c in P[0])):      # título em duas linhas
+            t += ' ' + P.pop(0)
+    else:
+        t = ''
+    if re.match(r'SÚMULAS? ', t) or re.match(r'S[úÚ]mulas? n', P[0]):
+        return None
+    o = dict(k=f"{T.lower()}-{e}-{i.get('c') or k + 1}", T=T, e=e, D=d)
+    u = next((q for q in range(len(P) - 1, -1, -1) if re.search('julgad', P[q]) and PROC.search(P[q])), None)
+    if u is not None:      # depois do processo só vêm os atalhos 'Saiba mais'
+        P = P[:u + 1]
+    else:
+        P = [p for p in P if not re.match(r'(Saiba mais|Informativo N|Jurisprudência em Teses|Legislação Aplicada|Recursos? Repetitivos?:|Pesquisa Pronta|Súmulas Anotadas)', p)] or P
+    x = P[-1]
+    js = re.findall(r'julgad[oa]s? (?:em|no dia|na sessão de)? ?(\d{1,2})[ºo°]?[/.](\d{1,2})[/.](\d{2,4})', x)
+    if js:
+        a, m, y = js[-1]
+        y = y if len(y) == 4 else ('19' if y > '50' else '20') + y
+        if 1 <= int(m) <= 12 and y + m.zfill(2) <= d[:4] + d[5:7]:
+            o['j'] = f'{y}-{int(m):02d}-{int(a):02d}'
+    pr = list(PROC.finditer(x))
+    ini = None
+    if pr:
+        ini = pr[-1].start(1)
+        for q in reversed(pr[:-1]):      # dois processos no fim, separados por "; e"
+            if re.fullmatch(r'[^.]*?(?:\.(?! [A-Z]{2,}|$)[^.]*?)*julgad[oa]s?[^;]*;? ?e? ?', x[q.end(1):ini] or 'n') and len(x[q.start(1):ini]) < 260 and 'recedent' not in x[q.start(1):ini]:
+                ini = q.start(1)
+            else:
+                break
+    if ini is None:
+        g = [m.start(1) for m in SEGREDO.finditer(x)]
+        ini = g[-1] if g and len(x) - g[-1] < 400 else None
+    if ini is not None and len(x) - ini < 900:
+        o['P'] = [x[ini:].strip()]
+        P[-1] = x[:ini].strip()
+        P = [p for p in P if p]
+        n = re.match(r'(.{3,90}?\d(?:/?-?[A-Z]{2})?)(?=[,; (]|$)', o['P'][0])
+        o['p'] = n[1] if n else 'Processo em segredo de justiça' if 'segredo' in o['P'][0] else o['P'][0][:80]
+    else:
+        o['p'] = ''
+    # matéria: só a que o próprio tribunal escreveu no começo do título
+    R = []
+    m = re.match(r'((?:DIREITOS? |EXECUÇÃO PENAL)[^.]{0,80})\. ', t + ' ')
+    if m:
+        t = t[m.end():].strip()
+        for y in re.split(r',| E (?!DO ADOLESCENTE|DO COMPROMISSO)', m[1]):
+            y = y.strip()
+            if y:
+                R.append(materia(y if re.match('DIREITO|EXECU', y) else 'DIREITO ' + re.sub(r'^D[OA]S? (?=TRABALHO)', 'DO ', y)))
+    o['r'] = list(dict.fromkeys(R))
+    if not R:
+        o['o'] = ' '.join(w if w in MIN else w.capitalize() for w in (i.get('o') or '').lower().split())
+    if 'REPETITIVO' in t or 'REPETITIVO' in (i.get('o') or '').upper() or re.search(r'543-C', t):
+        o['R'] = 1
+    m = re.search(r'TEMAS? (?:N\. )?(\d{1,2}\.\d{3}|\d{1,4})\b(?!/STF)', t)
+    if m and o.get('R'):
+        o['m'] = m[1].replace('.', '')
+    o['t'] = frase(t) if t else ''
+    o['d'] = []
+    o['v'] = 1
+    x = P or i['cru'][-1:]
+    b = ''
+    for f in re.split(r'(?<=[a-zà-ú)\d”"]{2}\.) (?=[A-ZÀ-Ú"“(])', ' '.join(x)):
+        if b and len(b) + len(f) > 340:
+            break
+        b += (' ' if b else '') + f
+    o['b'] = b if len(b) < 460 else re.sub(r'\s\S*$', '', b[:440]) + '…'
+    c = L.cita('\n'.join([t] + x))
+    q = o.get('j', d)
+    txt = ' '.join([t] + x)
+    fora = set()      # o número do artigo é de código que já foi trocado
+    if not re.search(r'CPC/2015|CPC/15|[Nn]ovo (?:CPC|Código de Processo Civil)|Código de Processo Civil de 2015', txt):
+        fora.add('cpc')
+    if q < '2003-01-11' or re.search(r'CC/(?:19)?16|Código Civil de 1916', txt):
+        fora.add('cc')
+    if q < '2012-05-28':
+        fora.add('cfl')
+    c = [y for y in c if y[0] not in fora]
+    if c:
+        o['l'] = c[:14]
+    return o, x
+
+
 def monta():
     S = json.load(open('leis.json'))
     L = Leis(S)
-    I, ED = [], []
+    I, ED, INT = [], [], {}
     for f in sorted(glob.glob('julgados/st[fj]-*.json')):
         A = json.load(open(f))
         for n, e in A['edicoes'].items():
-            X = [compacta(A['tribunal'], int(n), e['d'], k, i, L) for k, i in enumerate(e['itens']) if not i.get('cru')]      # súmula nova já está em Súmulas do STJ
-            X = [x for x in X if x['d'] or x['t']]
+            X = []
+            F = {}
+            for k, i in enumerate(e['itens']):
+                if not i.get('cru'):
+                    X.append(compacta(A['tribunal'], int(n), e['d'], k, i, L))
+                elif int(n) < 594:
+                    v = velha(A['tribunal'], int(n), e['d'], k, i, L)      # súmula já está em Súmulas do STJ
+                    if v:
+                        X.append(v[0])
+                        F[v[0]['k']] = v[1]
+            X = [x for x in X if x['d'] or x['t'] or x.get('b')]
+            if F:
+                INT[f"i-{A['tribunal'].lower()}-{n}"] = F
+            if not X:
+                continue
             ED.append([A['tribunal'], int(n), e['d'], len(X), sum('s' in x for x in X)])
             I += X
     vis = Counter(x['k'] for x in I)
@@ -161,9 +287,11 @@ def monta():
             x['k'] += f"-{x['e']}"
     I.sort(key=lambda x: (x['D'], x['e']), reverse=True)
     ED.sort(key=lambda x: (x[2], x[1]), reverse=True)
-    for f in glob.glob('julgados/[mla]-*.json') + glob.glob('julgados/recentes.json'):
+    for f in glob.glob('julgados/[mlai]-*.json') + glob.glob('julgados/recentes.json'):
         os.remove(f)
     g = lambda n, o: json.dump(o, open(f'julgados/{n}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    for n, F in INT.items():      # texto inteiro das antigas, uma edição por arquivo
+        g(n, F)
     for a in sorted({x['D'][:4] for x in I}):
         g('a-' + a, [x for x in I if x['D'][:4] == a])
     M = Counter(r for x in I for r in x['r'])
