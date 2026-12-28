@@ -31,6 +31,22 @@
 "car": "Delegado de Polícia",
 "uf": "Nacional",
 "total": 120
+},
+{
+"arq": "pf-2018-delegado",
+"nome": "Cebraspe, 2018, Polícia Federal, Delegado",
+"banca": "Cebraspe",
+"org": "Polícia Federal",
+"ano": 2018,
+"cargo": "Delegado de Polícia Federal",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PF_18",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPF001__PAG_8.PDF",
+"car": "Delegado de Polícia",
+"uf": "Nacional",
+"total": 120
 }
 ]
 }
