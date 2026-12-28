@@ -25,7 +25,7 @@ TIT=re.compile(r'^\W*(PROVAS? (ESCRITAS? )?OBJETIVAS?( PRELIMINAR| P ?\d)?|CONHE
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
-    PG=[(W,[w for w in P if not COD.match(w[4])]) for W,P in palavras(pdf)]
+    PG=[(W,[w for w in P if not COD.match(w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
     for traco in(1,0):
         o=[];ok=False
         for W,P in PG:
@@ -37,6 +37,11 @@ def colunas(pdf):
                 if not ok and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
             if not ok:continue
             P=[w for w in P if (w[1]+w[3])/2>y0]
+            V=[]
+            for _,l in linhas(P):
+                a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2]
+                if a and b:V.append(min(b)-max(a))
+            if V and sorted(V)[len(V)//2]<7:o.append(linhas(P));continue   # página de uma coluna só
             for c in(0,1):
                 C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
                 if C:o.append(linhas(C))
@@ -69,6 +74,8 @@ def itens_me(pdf,N,n=0):
             if m and int(m[1])==n+1 and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;continue
             f=l[0][4].strip('()')
+            if t.isupper() and len(t)<90 and x>14 and not re.search(r'\d',t):continue   # nome da matéria
+            if cur is not None and len(cur['o'])==1 and x<8 and f!='B':cur['q']+='\nA '+cur['o'].pop();alt=None   # não era a alternativa A, era parágrafo do enunciado
             if cur is not None and len(cur['o'])<5 and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
                 cur['o'].append('');ant=l[0]
                 for w in l[1:]:
@@ -111,7 +118,7 @@ def le(p):
         I+=K;g.update(G);n0=N
     for q in I:
         if len(q['q'])<(15 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
-        if not ME and not re.search(r'julg|assinale',q['tx'],re.I):e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
+        if not ME and len(q['tx'])<25:e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
         if ME and (len(q['o'])!=5 or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
