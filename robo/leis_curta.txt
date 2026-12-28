@@ -1,9 +1,12 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18509 letras']; letras 295684 -> 296825; repetidos 1
-=== OK ADCT do Espírito Santo: 65 partes, até 65, faltam [], [] []; letras 26112 -> 26064; repetidos 0
+=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18487 letras']; letras 296263 -> 297404; repetidos 1
+=== OK ADCT do Espírito Santo: 65 partes, até 65, faltam [], [] []; letras 26129 -> 26081; repetidos 0
 === OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286702 -> 288130; repetidos 0
 === OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38211 -> 38163; repetidos 0
+=== OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '70 VI', '135 IV', '144-A VI']; letras 230669 -> 231714; repetidos 0
+=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 17928 -> 17880; repetidos 0
+diarios 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
