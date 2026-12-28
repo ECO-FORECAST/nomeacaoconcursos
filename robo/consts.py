@@ -49,9 +49,9 @@ def pdf_risco(b):
         if not novo and ant and ant[2]<D-45 and rot(sub(t)):novo=True;pdf_risco.log.append(f'p{n} rótulo sem recuo: '+t[:70])
         if novo and O and x0>M+60 and ant[1]>M+60 and sub(t).isupper() and sub(O[-1]).isupper() and not CB.match(sub(t)) and not CB.match(sub(O[-1])):novo=False
         if novo:O.append(t)
-        else:O[-1]=(O[-1][:-1] if re.search(r'[a-zà-ú]-$',O[-1]) and t[:1].islower() else O[-1]+' ')+t
+        else:O[-1]+=('' if re.search(r'\w-⟧?$',O[-1]) else ' ')+t      # no texto do Word, hífen no fim da linha é hífen mesmo
         ant=(n,x0,x1)
-    return ['@@RISCO']+[re.sub(r'⟧(\s*)⟦',r'\1',l) for l in O]
+    return ['@@RISCO']+[re.sub(r'⟧(\s*)⟦',r'\1',l).replace('Ǫ','Q') for l in O]
 def linhas(g,u):
     """abre a página ou o PDF e devolve as linhas do texto, com o riscado entre colchetes duplos"""
     import io,sumulas as Z
@@ -951,7 +951,7 @@ EMD['AP']=[('117','Art. 117. A eleição do Governador e do Vice-Governador do E
  ('176.§12','§ 12. Para fins de cumprimento do disposto nos §§ 8º, 9º, 10 e 11 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes.',72,'27/11/2026')]
 PRONTOS['AP']=AP;PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']];UF['AP']=['https://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf']
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
-CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ'}      # estados já conferidos: só esses vão para o site
+CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
     """monta, confere e publica as constituições dos estados"""
     import glob
