@@ -96,7 +96,7 @@ def le_stj(b):
     if not t:
         return None
     t = re.sub(r'\s+', ' ', t.get_text(' ')).strip()
-    m = re.search(r'n[º°.o]* *(\d+)\D+?(\d{1,2})º? de (\w+) de (\d{4})', t)
+    m = re.search(r'n[º°.o]* *(\d+)\D+?(\d{1,2})º? de (\w+) de (\d{4})', t) or re.search(r'n[º°.o]* *(\d+)\b.*?(\d{1,2})º? de ([a-zç]+)(?: de)? (\d{4})\W*$', t)      # as antigas trazem o período: vale o último dia
     if not m:
         return dict(titulo=t, itens=[])
     q = d.select_one('.clsInformativoPaginacaoPesquisaDocumentosValor')
