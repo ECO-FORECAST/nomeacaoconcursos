@@ -1,11 +1,12 @@
 emendas citadas: [100, 101, 102, 103, 104, 105, 106, 107]
-=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 184932 -> 186155; repetidos 0
-  notas 452; exemplos: I - da dignidade da pessoa humana; (Redação dada pela Emenda Constitucional nº 26) ## antagens, obrigações, tempo de serviço e requisitos de inatividade dos militares estaduais de Roraima. (Redação dada pela Emenda Constitucional nº 93)
+=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 189046 -> 190242; repetidos 0
+  notas 452; exemplos: I - da dignidade da pessoa humana; (Redação dada pela Emenda Constitucional nº 26, de 2010) ##  obrigações, tempo de serviço e requisitos de inatividade dos militares estaduais de Roraima. (Redação dada pela Emenda Constitucional nº 93, de 2024)
+  FORMA 2x (Restabelecido pela Emenda Constitucional nº 66, de 2019)
   FORMA 1x (Redeção dada pela Emenda Constitucional nº 16, de 2005)
   FORMA 1x (Restabelecido pela Emenda Constitucional 66, de 2019)
   FORMA 1x (Restabelecida pela Emenda Constitucional 66, de 2019)
-=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13472 -> 13424; repetidos 0
-  notas 34; exemplos:  integral, mantendo-se as gratificações percebidas no mês anterior à licença, nas seguintes condições: (Redação dada pela Emenda Constitucional nº 89) ## as necessárias à incorporação dos bens do Estado constantes do art. 12 ao Patrimônio Público Estadual. (Redação dada pela Emenda Constitucional nº 16)
+=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13778 -> 13730; repetidos 0
+  notas 34; exemplos: , mantendo-se as gratificações percebidas no mês anterior à licença, nas seguintes condições: (Redação dada pela Emenda Constitucional nº 89, de 2023) ## árias à incorporação dos bens do Estado constantes do art. 12 ao Patrimônio Público Estadual. (Redação dada pela Emenda Constitucional nº 16, de 2005)
   RR10 'Art. 10. O Estado adotará como símbolos o hino, a bandeira, '
   RR10 'Art. 10. Fica o Poder executivo autorizado a transformar o B'
   RR10 'Art. 10-A. O Poder Executivo tomará as providencias legais e'

@@ -1,6 +1,6 @@
 LIDO DA CÓPIA GUARDADA (erro Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://legis.alepe.pe.gov.br/texto.aspx?tiponorma=12&numero=1989&complement)
 emendas citadas: [64, 65, 66, 67, 68, 69, 70, 71]
-=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] []; letras 259787 -> 261188; repetidos 0
+=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] []; letras 259786 -> 261187; repetidos 0
   SEM ROTULO 236: "Prometo manter, defender e cumprir a Constituição da República Federativa do Brasil e a deste Estado, respeitar as leis, promover o bem coletivo e ex
   notas 474; exemplos: V - os bens que atualmente lhe pertencem e aqueles que lhe vierem a ser atribuídos. (Incluído pela Emenda Constitucional nº 9, de 28/12/1995) ##  5º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores. (Redação dada pela Emenda Constitucional nº 68, de 18/12/2025)
   FORMA 3x (Redação dada pela Emenda Constitucional nº 16)

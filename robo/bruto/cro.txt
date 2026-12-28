@@ -825,7 +825,7 @@ d) o Tribunal de Justiça der provimento à representação para assegurar a obs
 e) não forem cumpridos os prazos estabelecidos nesta Constituição. (Dispositivo declarado inconstitucional – ADI 6619/RO –Acórdão publicado no DJE nº 219 de 03/11/2022)
 Art. 114. Compete ao Governador do Estado decretar a intervenção nos Municípios, nos casos previstos no artigo anterior, obedecido o disposto nos §§ 1º, 2º, 3º e 4º do art. 36 da Constituição Federal.
 § 1º O pedido de intervenção, referente a assunto de fiscalização financeira ou orçamentária, será encaminhado pelo Tribunal de Contas do Estado ou por representação da maioria dos membros da Câmara Municipal ao Governador do Estado, sendo anexada documentação que justifique o pedido em questão.
-§ 2º Quando o Tribunal de Justiça der provimento à representação do Procurador-Geral do Estado, com a finalidade de assegurar a observância dos princípios indicados nesta Constituição, o ato do Governador limitarse-á ao cumprimento da resolução do Poder Judiciário, sendo posteriormente submetido ao Poder Legislativo, de acordo com as prescrições contidas nos §§ 1º e 2º do art. 36 da Constituição Federal.
+§ 2º Quando o Tribunal de Justiça der provimento à representação do Procurador-Geral do Estado, com a finalidade de assegurar a observância dos princípios indicados nesta Constituição, o ato do Governador limitar-se-á ao cumprimento da resolução do Poder Judiciário, sendo posteriormente submetido ao Poder Legislativo, de acordo com as prescrições contidas nos §§ 1º e 2º do art. 36 da Constituição Federal.
 § 3º No caso do parágrafo anterior, se o decreto do Governador, suspensivo do ato impugnado, bastar ao restabelecimento da normalidade, ficará dispensada a apreciação por parte da Assembleia Legislativa.
 SEÇÃO IV
 DA AUTONOMIA DOS MUNICÍPIOS
@@ -971,7 +971,7 @@ III - a destinação do excedente de repasse duodecimal do Poder Legislativo é 
 § 7º Ao saldo financeiro decorrente dos repasses duodecimais destinados aos órgãos dos Poderes Legislativo e Judiciário, Ministério Público, Tribunal de Contas e Defensoria Pública do Estado, aplica-se o previsto no caput e no § 4º deste artigo. (Redação dada pela Emenda Constitucional nº 176, de 12/09/2025)
 § 8º Os repasses de que tratam este artigo deixarão de ser obrigatórios quando não for identificado déficit financeiro e atuarial no regime próprio de previdência social estadual. (Incluído pela Emenda Constitucional nº 147, de 22/09/2021)
 § 9º A fiscalização do cumprimento das regras dispostas neste artigo será de responsabilidade do Tribunal de Contas do Estado, conforme regulamentação exarada pela Corte. (Incluído pela Emenda Constitucional nº 147, de 22/09/2021)
-§ 10. Para os fins deste artigo, consideram-se receitas próprias, inclusive as provenientes de aplicações financeiras de recursos orçamentários ou extraorçamentários, aquelas realizadas diretamente pelos Poderes e Órgãos Autônomos referidos no § 7º, estejam ou não previstas na Lei Orçamentária Anual, compreendendo, entre outras: (Incluído pela Emenda Constitucional nº 176, de 12/09/2025)
+§ 10. Para os fins deste artigo, consideram-se receitas próprias, inclusive as provenientes de aplicações financeiras de recursos orçamentários ou extra-orçamentários, aquelas realizadas diretamente pelos Poderes e Órgãos Autônomos referidos no § 7º, estejam ou não previstas na Lei Orçamentária Anual, compreendendo, entre outras: (Incluído pela Emenda Constitucional nº 176, de 12/09/2025)
 I - rendimentos de aplicações financeiras; (Incluído pela Emenda Constitucional nº 176, de 12/09/2025)
 II - receitas de alienações; (Incluído pela Emenda Constitucional nº 176, de 12/09/2025)
 III - indenizações, restituições e ressarcimentos; (Incluído pela Emenda Constitucional nº 176, de 12/09/2025)
@@ -986,7 +986,7 @@ TÍTULO V
 DOS DIREITOS INDIVIDUAIS E COLETIVOS
 CAPÍTULO I
 DA LIBERDADE DE CONSCIÊNCIA
-Art. 139. É inviolável, nos termos da Constituição Federal, a liberdade de consciência e de crença, assegurandose o livre exercício dos cultos religiosos de qualquer natureza e garantia, na forma da lei, a proteção aos locais de culto e liturgia.
+Art. 139. É inviolável, nos termos da Constituição Federal, a liberdade de consciência e de crença, assegurando-se o livre exercício dos cultos religiosos de qualquer natureza e garantia, na forma da lei, a proteção aos locais de culto e liturgia.
 § 1º Será prestada, nos termos da lei, assistência religiosa nas entidades civis e militares de internação coletiva.
 § 2º A autoridade policial garantirá a proteção de que trata o “caput” deste artigo.
 § 3º Ninguém será prejudicado funcional ou socialmente por suas convicções religiosas, filosóficas ou políticas, devendo o Poder Público prover meios que evitem essa ocorrência e garantir o cumprimento deste princípio constitucional.
@@ -1212,7 +1212,7 @@ Parágrafo único. Serão compatibilizadas na ação do Poder Executivo Estadual
 SEÇÃO IV
 DA POLÍTICA FUNDIÁRIA
 Art. 167. O Estado promoverá a justa distribuição da propriedade, atendendo ao interesse social, mediante a destinação de suas terras, respeitada a legislação federal, de modo a assegurar às famílias o acesso à terra e aos meios de produção.
-Art. 168. O Estado promoverá a fixação do homem ao campo, a fim de evitar o êxodo rural, estabelecendo plano de colonização, com o aproveitamento de terras públicas e particulares, nos termos da legislação federal, levandose em conta:
+Art. 168. O Estado promoverá a fixação do homem ao campo, a fim de evitar o êxodo rural, estabelecendo plano de colonização, com o aproveitamento de terras públicas e particulares, nos termos da legislação federal, levando-se em conta:
 I - a democratização da propriedade rural;
 II - a cobertura dos riscos e das calamidades;
 III - o planejamento da utilização da terra, permitindo a criação da propriedade agrária estatal, da propriedade agrária coletiva sob o regime cooperativo, e da propriedade familiar;
@@ -1230,7 +1230,7 @@ Art. 172. O Estado adotará plano de reforma agrária, visando a estabilizar o p
 § 1º Os beneficiários da distribuição, dispostos no caput deste artigo, receberão títulos de domínio ou de concessão real de uso, inegociáveis pelo prazo de dez anos, exceto “causa mortis”.
 § 2º O Estado estabelecerá planos de financiamento a médio e longo prazos, com juros módicos, para facilitar a aquisição pelos beneficiários a que se refere este artigo de implementos e insumos agrícolas e construção de benfeitorias.
 § 3º O Estado facilitará a formação de cooperativas de pequenos e médios proprietários e de trabalhadores rurais.
-Art. 173. As terras devolvidas ao patrimônio público estadual, de conformidade com a legislação federal, destinarse-ão ao Plano Estadual de Reforma Agrária.
+Art. 173. As terras devolvidas ao patrimônio público estadual, de conformidade com a legislação federal, destinar-se-ão ao Plano Estadual de Reforma Agrária.
 Art. 174. Na escolha e aprovação da área com vistas ao assentamento de colonos, para implantação de projetos de colonização e do Plano Regional de Reforma Agrária, será obrigatória a comprovação de níveis de fertilidade que garantam boa produtividade pela execução de levantamento socioeconômico e a respectiva análise e pesquisa do solo.
 Art. 175. Serão subvencionadas as terras para trabalhadores carentes e sem terras, emitindo-se título de propriedade inegociável e intransferível durante dez anos de uso contínuo e produtivo da terra.
 Parágrafo único. O Estado, após o cadastramento previsto no art. 161 desta Constituição, promoverá a regularização das propriedades com modalidade de exploração hortifrutigranjeira, até o limite de trinta hectares, através do órgão competente.
@@ -1321,7 +1321,7 @@ II - garantia de repasse de recursos técnicos e financeiros;
 Parágrafo único. A cessão de pessoal do magistério para os sistemas municipais de ensino, quando houver, dar-se-á com todos os direitos e vantagens funcionais do cargo.
 Art. 193. As empresas comerciais, industriais e agrícolas com mais de cem empregados deverão garantir ensino gratuito para os seus empregados e filhos destes, entre seis e catorze anos de idade, ou concorrer para este fim, nos termos da Constituição Federal.
 Art. 194. O Estado poderá criar entidades de ensino superior com autonomia didático-científica, administrativa, financeira e patrimonial, obedecendo ao princípio da indissociabilidade entre ensino, pesquisa e extensão de seus serviços à comunidade.
-Art. 195. As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária e didáticopedagógica, nesta compreendida, a criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados, além da formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação, com observância das normas emanadas pelo Conselho Estadual de Educação. (NR dada pela Emenda Constitucional nº 134, de 05/06/2019)
+Art. 195. As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária e didático-pedagógica, nesta compreendida, a criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados, além da formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação, com observância das normas emanadas pelo Conselho Estadual de Educação. (NR dada pela Emenda Constitucional nº 134, de 05/06/2019)
 § 1º (Revogado pela Emenda Constitucional nº 134, de 05/06/2019)
 Parágrafo único. Os planos regionais de desenvolvimento contemplarão a instalação e manutenção das instituições referidas no caput deste artigo. (Redação dada pela Emenda Constitucional nº 134, de 05/06/2019)
 § 3º (Revogado pela Emenda Constitucional nº 134, de 05/06/2019)
@@ -1383,7 +1383,7 @@ Art. 206. Constituem patrimônio cultural do povo de Rondônia os bens de nature
 I - as formas de expressão;
 II - os modos de criar, fazer e viver;
 III - as criações científicas, tecnológicas e artísticas;
-IV - as obras, objetos, documentos, edificações e demais espaços destinados a manifestações artísticoculturais;
+IV - as obras, objetos, documentos, edificações e demais espaços destinados a manifestações artístico-culturais;
 V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico.
 § 1º Os bens mencionados nos incisos IV e V deste artigo são considerados integrantes do patrimônio público, devendo, para sua proteção e preservação, a administração pública incentivar a colaboração da comunidade.
 § 2º Os danos e ameaças ao patrimônio cultural serão punidos na forma da lei.

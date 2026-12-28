@@ -342,7 +342,7 @@ DO PREFEITO E DO VICE-PREFEITO
 Art. 76. O Prefeito, eleito pelo povo, é o chefe do Poder Executivo Municipal.
 Art. 77. O Prefeito e o Vice-prefeito tomarão posse perante a Câmara Municipal e prestarão o compromisso de defender, cumprir e fazer cumprir a Constituição Federal, esta Constituição e as leis.
 § 1º Se a Câmara não estiver instalada ou se deixar de reunir para dar posse, o Prefeito e o Vice-prefeito tomarão posse, dentro de quinze dias da data fixada para esta, perante o Juiz de Direito da Comarca ou seu substituto legal.
-§ 2º Se, decorridos quinze dias da data fixada para a posse, o Prefeito ou o Viceprefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pela Câmara Municipal.
+§ 2º Se, decorridos quinze dias da data fixada para a posse, o Prefeito ou o Vice-prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pela Câmara Municipal.
 Art. 78. O Prefeito será substituído, no caso de ausência do Município ou de impedimento, e sucedido, no de vaga, pelo Vice-Prefeito.
 § 1º Para os casos de ausência ou de impedimento, do Prefeito e do Vice-Prefeito, ou vacância dos respectivos cargos, competirá à Câmara de Vereadores de cada Município, normatizar estas substituições, em Lei Orgânica Municipal. (Redação dada pela Emenda Constitucional nº 1)
 § 2º Implica responsabilidade a não transmissão de cargo nos casos de ausência ou impedimento. (Inconstitucional) (Parágrafo declarado inconstitucional pelo STF, no julgamento da ADI nº 687-8/PA)
@@ -361,7 +361,7 @@ VI - a lei orçamentária;
 VII - o cumprimento das leis e das decisões judiciais.
 Capítulo V
 DA CRIAÇÃO DE MUNICÍPIOS
-Art. 83. A criação, a incorporação, a fusão e o desmembramento de Municípios farse-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. (Redação dada pela Emenda Constitucional nº 15)
+Art. 83. A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. (Redação dada pela Emenda Constitucional nº 15)
 § 1º É vedada a criação de Município inviabilizando economicamente o Município de origem.
 § 2º Nenhum Município será criado com denominação igual à de outro já existente no País.
 Capítulo VI
@@ -784,7 +784,7 @@ IV - o Secretário de Estado de Governo; (Redação dada pela Emenda Constitucio
 V - o Secretário de Estado de Segurança Pública; (Redação dada pela Emenda Constitucional nº 38)
 VI - O Procurador Geral de Justiça; (Redação dada pela Emenda Constitucional nº 15)
 VII - quatro cidadãos brasileiros, com mais de vinte e um anos de idade, pertencentes a entidades representativas da comunidade paraense, sendo dois nomeados pelo Governador e dois eleitos pela Assembleia Legislativa, todos com mandato de dois anos, vedada a recondução.
-§ 1º Compete ao Conselho do Estado, se o Governador achar conveniente convocálo, pronunciar-se sobre:
+§ 1º Compete ao Conselho do Estado, se o Governador achar conveniente convocá-lo, pronunciar-se sobre:
 I - intervenção do Estado nos Municípios;
 II - solicitação de intervenção federal no Estado, no caso de sua formulação pelo Poder Executivo coacto ou impedido;
 III - questões relevantes relacionadas com a preservação da autonomia estadual;
@@ -1226,7 +1226,7 @@ II - (Revogado pela Emenda Constitucional nº 15)
 § 1º Relativamente ao imposto de que trata o inciso I, a, deste artigo, é competente o Estado para exigir o tributo sobre os bens imóveis e respectivos direitos, quando situados em seu território e sobre bens móveis, dinheiro, títulos e créditos, quando neste Estado se processar o inventário ou arrolamento, ou tiver o doador o seu domicílio.
 § 2º Se o doador tiver domicílio ou residência no exterior, ou se, aí, o de cujus possuía bens, era residente ou domiciliado ou teve o seu inventário processado, a competência para instituir o tributo de que trata o inciso I, a, deste artigo, observará o disposto em lei complementar federal.
 § 3º As alíquotas do imposto de que trata o inciso I, a, deste artigo, não excederão os limites estabelecidos pelo Senado Federal.
-§ 4º O imposto de que trata o inciso I, b, deste artigo, será não-cumulativo, admitido sua seletividade em função da essencialidade das mercadorias e dos serviços, compensando-se o que for devido, em cada operação relativa à circulação de mercadorias ou prestação de serviços, com o montante cobrado nas operações anteriores realizadas neste Estado, noutro, ou no Distrito Federal. A isenção ou nãoincidência, salvo determinação em contrário da legislação, não implicará crédito de imposto para compensação daquele devido nas operações ou prestações seguintes e acarretará a anulação do crédito do imposto relativo às operações anteriores.
+§ 4º O imposto de que trata o inciso I, b, deste artigo, será não-cumulativo, admitido sua seletividade em função da essencialidade das mercadorias e dos serviços, compensando-se o que for devido, em cada operação relativa à circulação de mercadorias ou prestação de serviços, com o montante cobrado nas operações anteriores realizadas neste Estado, noutro, ou no Distrito Federal. A isenção ou não-incidência, salvo determinação em contrário da legislação, não implicará crédito de imposto para compensação daquele devido nas operações ou prestações seguintes e acarretará a anulação do crédito do imposto relativo às operações anteriores.
 § 5º As alíquotas aplicáveis às operações e prestações interestaduais e de exportação do imposto de que trata o inciso I, b, deste artigo, serão as fixadas em resolução do Senado Federal, na forma do art. 155, § 2º, IV, da Constituição Federal.
 § 6º As alíquotas mínimas e máximas, das operações internas do imposto de que trata o inciso I, b, deste artigo, obedecerão ao que possa vir a ser determinado pelo Senado Federal, na forma do disposto na Constituição Federal.
 § 7º Salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto na Constituição Federal, as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às prevista para as operações interestaduais.
@@ -1514,7 +1514,7 @@ Capítulo VI
 DO MEIO AMBIENTE
 Art. 252. A proteção e a melhoria do meio ambiente serão, prioritariamente, consideradas na definição de qualquer política, programa ou projeto, público ou privado, nas áreas do Estado.
 Art. 253. É assegurada a participação popular em todas as decisões relacionadas ao meio ambiente e o direito à informação sobre essa matéria, na forma da lei.
-Art. 254. O Poder Público Estadual realizará o zoneamento ecológico-econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com as tendências e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológicoeconômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
+Art. 254. O Poder Público Estadual realizará o zoneamento ecológico-econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com as tendências e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológico-econômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
 Art. 255. Competem ao Estado a defesa, conservação, preservação e controle do meio ambiente, cabendo-lhe:
 I - zelar pela conservação das florestas e reservas extrativistas, fomentando a restauração das áreas já degradadas ou exauridas, de acordo com as técnicas adequadas, bem como elaborar política específica para o setor;
 II - zelar pelas áreas de preservação dos corpos aquáticos, principalmente, as nascentes, inclusive os “olhos d’água”, cuja ocupação só se fará na forma da lei, mediante estudos de impactos ambientais;
@@ -1560,7 +1560,7 @@ TÍTULO IX
 DA ORDEM SOCIAL
 Capítulo I
 DISPOSIÇÃO GERAL
-Art. 260. A ordem social tem como base o primado do trabalho e objetiva o bemestar e a justiça sociais.
+Art. 260. A ordem social tem como base o primado do trabalho e objetiva o bem-estar e a justiça sociais.
 Capítulo II
 DA SEGURIDADE SOCIAL
 Seção I
@@ -1678,7 +1678,7 @@ Art. 274. O ensino fundamental é obrigatório e gratuito, assegurada, inclusive
 § 1º Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil e o Estado atuará prioritariamente no ensino fundamental e médio.
 § 2º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
 § 3º O não oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa em responsabilidade da autoridade competente.
-§ 4º Compete ao Poder Público recensear os educandos no ensino fundamental, promover anualmente o levantamento da população que alcança a idade escolar, fazerlhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+§ 4º Compete ao Poder Público recensear os educandos no ensino fundamental, promover anualmente o levantamento da população que alcança a idade escolar, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 § 5º É garantida a progressiva universalização do ensino médio gratuito.
 § 6º Na organização de seus sistemas de ensino, o Estado e os Municípios definirão formas de colaboração, de modo a assegurar a universalização do ensino obrigatório. (Redação dada pela Emenda Constitucional nº 15)
 Art. 275. Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos, em caráter suplementar, conforme planos e programas aprovados pelo Poder Legislativo competente, a escolas comunitárias, confessionais ou filantrópicas, definidas em lei e reconhecidas como de utilidade pública, desde que:
@@ -1696,7 +1696,7 @@ IV - conhecimento do contexto sócio-político-econômico da Amazônia;
 V - educação para o trânsito;
 VI - noções de estudos constitucionais;
 VII - noções de direitos humanos. (Incluído pela Emenda Constitucional nº 22)
-§ 1º O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas, podendo versar sobre quaisquer religiões, inclusive afrobrasileiras, estrangeiras ou indígenas.
+§ 1º O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas, podendo versar sobre quaisquer religiões, inclusive afro-brasileiras, estrangeiras ou indígenas.
 § 2º Os alunos que se encontrem em atraso quanto à idade regular de matrícula merecerão tratamento especial em cursos regulares, diurnos ou noturnos, ou em cursos especiais.
 § 3º O Poder Público oferecerá ensino regular noturno adequado às condições do educando, cujos currículos, qualquer que seja a escola, deverão se adequar às necessidades do aluno trabalhador, respeitados os conteúdos e a carga horária mínimos dispostos em lei.
 § 4º O ensino de história levará em conta, prioritariamente, as contribuições das diversas culturas e etnias para a formação do povo paraense, e o de geografia, as peculiaridades locais e regionais, respeitados os conteúdos e a carga horária mínimos dispostos em lei.
@@ -1719,7 +1719,7 @@ Art. 279. Os Municípios instituirão seus sistemas próprios de ensino, que int
 Parágrafo único. O Estado prestará assistência técnica e financeira aos Municípios na organização de seus respectivos sistemas.
 Art. 280. O ensino público será organizado em redes estadual e municipais, em regime de colaboração, obedecendo aos princípios desta Constituição e visando:
 I - ao atendimento prioritário à escolaridade obrigatória;
-II - à responsabilização progressiva do Município no atendimento em creches, préescolas e ensino fundamental;
+II - à responsabilização progressiva do Município no atendimento em creches, pré-escolas e ensino fundamental;
 III - ao desenvolvimento de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde, financiados com recursos provenientes de contribuições sociais e outros previstos nos orçamentos.
 § 1º A responsabilidade progressiva referida no inciso II, far-se-á a partir da educação infantil e do primeiro ciclo do ensino fundamental e, à medida que os Municípios assumam as escolas fundamentais, o Estado será obrigado a, concomitantemente, expandir o ensino médio, através da criação de escolas técnicas, agrícolas ou industriais e de escolas de formação de professores para o primeiro grau, priorizando, em qualquer caso, o interior do Estado. (Redação dada pela Emenda Constitucional nº 15)
 § 2º O Estado e os Municípios desenvolverão esforços para a atualização, capacitação e qualificação docente, visando à gradual extinção de quadro de professores leigos.
@@ -1934,7 +1934,7 @@ b) livre acesso aos estádios, cinemas, teatros e estabelecimentos de lazer ou c
 c) prioridade na matrícula em escolas públicas ou oficializadas de ensino fundamental ou médio, para seus filhos ou dependentes.
 Art. 318. O Estado concederá auxílio mensal, que for estabelecido em lei, aos hansenianos reconhecidamente pobres e incapacitados para o trabalho.
 § 1º Ficam excluídos deste auxílio os hansenianos que recebam ajuda financeira de qualquer instituição.
-§ 2º Para habilitar-se ao recebimento do auxílio, o interessado deverá comprovar que reside no Estado do Pará a um ano, no mínimo, e submeter-se a exame médicosocial, sob a responsabilidade do Estado, com a participação de entidade representativa dos hansenianos. (Redação dada pela Emenda Constitucional nº 14)
+§ 2º Para habilitar-se ao recebimento do auxílio, o interessado deverá comprovar que reside no Estado do Pará a um ano, no mínimo, e submeter-se a exame médico-social, sob a responsabilidade do Estado, com a participação de entidade representativa dos hansenianos. (Redação dada pela Emenda Constitucional nº 14)
 § 3º O cadastramento dos beneficiários deverá começar a partir da promulgação desta Constituição, com atualização permanente do cadastro.
 § 4º O pagamento do auxílio será efetuado, preferencialmente, através do banco oficial do Estado, sem interferência ou intermediação de quaisquer pessoas, físicas ou jurídicas, salvo a hipótese de mandatário do beneficiado.
 § 5º Anualmente, e para continuar a receber o auxílio, o beneficiário deverá apresentar comprovante, emitido por órgão oficial de saúde, de que está cumprindo suas obrigações no tratamento da doença.
@@ -1945,7 +1945,7 @@ Art. 321. Todos os conselhos e órgãos colegiados afins, criados nos Títulos V
 I - Composição paritária entre Poder Público e sociedade civil, na forma da lei; (Redação dada pela Emenda Constitucional nº 15)
 II - renovação bienal, à razão de um terço de dois terços de cada vez, mantida a proporcionalidade do inciso I, acima, na forma da lei;
 III - eletividade dos representantes da sociedade civil, através de suas entidades, inclusive sindicais, nos termos da lei.
-Art. 322. Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras, é reconhecida a propriedade definitiva, devendo o Estado emitirlhes títulos respectivos no prazo de um ano, após promulgada esta Constituição.
+Art. 322. Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras, é reconhecida a propriedade definitiva, devendo o Estado emitir-lhes títulos respectivos no prazo de um ano, após promulgada esta Constituição.
 Art. 323. Aos servidores civis e militares fica assegurado o direito de não comparecer ao trabalho a partir do nonagésimo primeiro dia subsequente ao do protocolo do requerimento de aposentadoria ou de transferência para a reserva, sem prejuízo da percepção de sua remuneração, caso não sejam antes cientificados do indeferimento, na forma da lei.
 Art. 324. São gratuitos para os reconhecidamente pobres, na forma da lei:
 a) o registro civil de nascimento e a respectiva certidão; b) o registro e a certidão de óbito;

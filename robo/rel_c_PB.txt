@@ -1,15 +1,19 @@
 emendas citadas: [53, 54, 55, 56, 57, 59, 103, 132]
-=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 267865 -> 269069; repetidos 0
-  notas 380; exemplos: oporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49) ## e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional nº 18)
-  FORMA 1x (Renumerado pela Emenda Constitucional nº 18)
-  FORMA 1x (Renumerado pela Emenda Constitucional nº 25; redação dada pela Emenda Constitucional nº 38)
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 271410 -> 272533; repetidos 0
+  notas 380; exemplos: r os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; (Redação dada pela Emenda Constitucional nº 49, de 2021) ## rio publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional nº 18, de 2003)
+  FORMA 1x (Renumerado pela Emenda Constitucional nº 18, de 2003)
+  FORMA 1x (Renumerado pela Emenda Constitucional nº 25, de 2007; redação dada pela Emenda Constitucional nº 38, de 2014)
   FORMA 1x (Incluído pela Emenda Constitucional nº 60, de 18/06/2025)
+  FORMA 1x (Redação dada pela Emenda Constitucional nº 25)
   FORMA 1x (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)
   JUIZ Art. 172-A. (Incluído pela Emenda Constitucional nº 61, de 18/06/2025, e declarado inconstitucional pelo Supremo Tribunal Federal na ADI nº 7.868)
-=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33228 -> 33180; repetidos 0
-  notas 17; exemplos: Art. 58. (Revogado pela Emenda Constitucional nº 1) ## Parágrafo único. O Conselho Estadual do Meio Ambiente será composto paritariamente pelo: (Incluído pela Emenda Constitucional nº 38)
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33381 -> 33333; repetidos 0
+  notas 17; exemplos: Art. 58. (Revogado pela Emenda Constitucional nº 1, de 1991) ## Parágrafo único. O Conselho Estadual do Meio Ambiente será composto paritariamente pelo: (Incluído pela Emenda Constitucional nº 38, de 2014)
   EMENDA 60 59+: 
   EMENDA 0 172+: 
+  HÍFEN embaraçarlhes -> embaraçar-lhes
+  HÍFEN farse -> far-se
+  HÍFEN farse -> far-se
   corte: ['Art. 85. Esta Constituição entra em vigor na data de sua promulgação. (Renumerado pela Emenda Constitucional n° 53, de 2023) JOÃO PESSOA, 05 de outubro de 1989 - JOÃO FERNANDES DA SILVA, Presidente - PÉRICLES CARNEIRO VILHENA, 1°. Vice-Presidente - CARLOS CANDEIA PEREIRA, 2°. Vice-Presidente - ANTÔNIO AUGUSTO ARROXELAS MACEDO,
   cab: # ## Constituição do Estado da Paraíba - atualizada até a EC n° #/#
   baixos: da lei.

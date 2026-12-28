@@ -1,12 +1,12 @@
 emendas citadas: [70, 71, 72, 73, 74, 75, 76, 103]
-=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287042 -> 288463; repetidos 5
+=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287048 -> 288469; repetidos 5
   REP 123.III.1: 1 - os Secretários de Estado, o Procurador-Geral do Estado e o Defensor Público-Geral do Estado, sal ... edação dada pela Emenda Constitucional nº 27, de 17/12/2008) || 1 - do Governador ou do Vice-Governador; ... 1 - do Governador ou do Vice-Governador;
   REP 123.III.2: 2 - os juízes de direito, os juízes substitutos e os membros do Ministério Público, ressalvada a com ... ério Público, ressalvada a competência da Justiça Eleitoral; || 2 - dos Secretários de Estado, do Comandante-Geral da Polícia Militar e do Comandante-Geral do Corpo ... edação dada pela Emenda Constitucional nº 27, de 17/12/2008)
   REP 123.III.3: 3 - o Comandante-Geral da Polícia Militar, o Comandante-Geral do Corpo de Bombeiros Militar, o Deleg ... edação dada pela Emenda Constitucional nº 27, de 17/12/2008) || 3 - da Assembleia Legislativa, da sua Mesa Diretora, de seu Presidente ou de qualquer Deputado Estad ... iretora, de seu Presidente ou de qualquer Deputado Estadual;
   REP 123.III.4: 4 - os Prefeitos, Vice-Prefeitos e Vereadores. ... 4 - os Prefeitos, Vice-Prefeitos e Vereadores. || 4 - do Tribunal de Contas do Estado, de seu Presidente ou de qualquer Conselheiro; ... tas do Estado, de seu Presidente ou de qualquer Conselheiro;
   REP 226.§1: § 1º Será obrigatório, nas escolas públicas e particulares, o ensino de literatura piauiense e a pro ... o. (Incluído pela Emenda Constitucional nº 9, de 17/12/1999) || § 1º Compete à Secretaria de Educação do Estado do Piauí, fazer constar dos programas de ensino fund ... i. (Incluído pela Emenda Constitucional nº 9, de 17/12/1999)
   notas 682; exemplos:  e assistência públicas, da proteção e garantia das pessoas portadoras de deficiências; (Redação dada pela Emenda Constitucional nº 65, de 04/04/2024) ## I - em virtude de sentença judicial transitada em julgado; (Incluído pela Emenda Constitucional nº 10, de 17/12/1999)
-=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69504 -> 69456; repetidos 1
+=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69507 -> 69459; repetidos 1
   REP 38.§6: § 6º Para o exercício de 2017, o limite individualizado a que trata o § 1º corresponderá à despesa p ... . (Incluído pela Emenda Constitucional nº 47, de 26/12/2016) || § 6º (Revogado pela Emenda Constitucional nº 66, de 16/04/2024) ... º (Revogado pela Emenda Constitucional nº 66, de 16/04/2024)
   notas 180; exemplos: conforme a Lei nº 10.267, de 28/08/2001, e o cadastro do imóvel esteja atualizada no INCRA; (Incluído pela Emenda Constitucional nº 53, de 26/11/2019) ## V - do Ministério Público do Estado; e (Incluído pela Emenda Constitucional nº 69, de 28/05/2025)
   PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 35,
@@ -20,4 +20,5 @@ emendas citadas: [70, 71, 72, 73, 74, 75, 76, 103]
   PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 27,
   PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 27,
   PAR UNICO VIROU § 1º Parágrafo único. (Revogado pela Emenda Constitucional nº 54,
+  HÍFEN obedecendose -> obedecendo-se
   fim: ('obs', '(Incluído pela Emenda Constitucional nº 54, de 18/12/2019)') / § 7º Os benefícios calculados nos termos do disposto neste artigo serão reajustados nos termos estabelecidos para o regime geral de previdên / ('obs', '(Incluído pela Emenda Constitucional nº 54, de 18/12/2019)')

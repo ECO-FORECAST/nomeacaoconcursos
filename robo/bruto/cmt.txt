@@ -2,7 +2,7 @@ TÍTULO I
 DOS PRINCÍPIOS CONSTITUCIONAIS FUNDAMENTAIS
 Art. 1º O Estado de Mato Grosso, integrante, com seus Municípios e Distritos, da República Federativa do Brasil, proclama e compromete-se nos limites de sua autonomia e competência a assegurar em seu território os valores que fundamentam a existência e a organização do Estado brasileiro, além da soberania da nação e de seu povo, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa, o pluralismo político, tudo em prol do regime democrático, de uma sociedade justa e solidária, livre do arbítrio e de preconceitos de qualquer espécie.
 Parágrafo único. Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição Federal e desta Constituição.
-Art. 2º O Estado de Mato Grosso é o instrumento e a mediação da autonomia da população matogrossense e de sua forma de expressão individual que é a cidadania.
+Art. 2º O Estado de Mato Grosso é o instrumento e a mediação da autonomia da população mato-grossense e de sua forma de expressão individual que é a cidadania.
 Art. 3º São princípios fundamentais e constituem objetivos prioritários do Estado:
 I - o respeito à unidade da Federação, à Constituição Federal e à inviolabilidade dos direitos e garantias fundamentais nos termos nela estabelecidos;
 II - a promoção da pessoa humana, com a criação de mecanismos que concretizem suas potencialidades com perspectiva de transformação, sem paternalismo ou privilégios;
@@ -30,7 +30,7 @@ II - por um terço dos deputados.
 § 5º O Estado, por qualquer de seus Poderes, atenderá ao resultado de consulta plebiscitária sempre que pretender implantar grandes obras, assim definidas em lei.
 § 6º Serão assegurados ao Tribunal Regional Eleitoral os recursos necessários à realização das consultas plebiscitárias.
 Art. 7º O referendo popular é condição de eficácia de norma jurídica nos casos previstos em lei complementar.
-Art. 8º A iniciativa popular consiste no exercício direto do poder político pela população matogrossense, podendo ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito, no mínimo, por um por cento dos eleitores inscritos no Estado, distribuído, pelo menos, por cinco Municípios.
+Art. 8º A iniciativa popular consiste no exercício direto do poder político pela população mato-grossense, podendo ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito, no mínimo, por um por cento dos eleitores inscritos no Estado, distribuído, pelo menos, por cinco Municípios.
 Art. 9º São Poderes do Estado, independentes, democráticos, harmônicos entre si e sujeitos aos princípios estabelecidos nesta Constituição e na Constituição Federal, o Legislativo, o Executivo e o Judiciário.
 Parágrafo único. É vedada a qualquer dos Poderes a delegação de competência.
 TÍTULO II
@@ -72,7 +72,7 @@ DOS DIREITOS E DEVERES SOCIAIS
 Art. 11. O Estado e os Municípios garantirão e assegurarão o pleno exercício dos direitos sociais consagrados na Constituição Federal, sendo os abusos cometidos responsabilizados na forma da lei. (Expressão “e os Municípios” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
 Art. 12. A liberdade de associação profissional ou sindical e o direito de greve são assegurados aos agentes estaduais e municipais nos termos estabelecidos na Constituição Federal.
 Parágrafo único. A inviolabilidade do domicílio é extensiva às sedes das entidades associativas, obedecidas as exceções previstas em lei.
-Art. 13. É dever do Estado assegurar à criança e ao adolescente, com prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à convivência familiar e comunitária, bem como colocálos a salvo de toda forma de negligência, discriminação, exploração, violência e maus tratos.
+Art. 13. É dever do Estado assegurar à criança e ao adolescente, com prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à convivência familiar e comunitária, bem como colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência e maus tratos.
 Art. 14. Os meios de comunicação comungam com o Estado de Mato Grosso no dever de prestar e socializar a informação.
 Art. 15. O Estado garante a participação dos servidores públicos estaduais e municipais nos organismos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação, na forma da lei.
 Parágrafo único. Os representantes, a que se referem este artigo, serão eleitos pelas respectivas categorias.
@@ -216,7 +216,7 @@ Art. 34. A Assembleia Legislativa reunir-se-á, anualmente, na Capital do Estado
 § 5º Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada e que deverá constar, expressamente, no ato convocatório.
 § 6º Para o segundo biênio, a eleição da Mesa Diretora deve acontecer na última sessão plenária ordinária do mês de novembro do segundo ano da legislatura, tomando posse os eleitos em 1º de fevereiro do terceiro ano da legislatura. (Redação dada pela Emenda Constitucional nº 118)
 § 7º Excepcionalmente ao disposto no § 6º, a eleição da Mesa Diretora, para o segundo biênio da 19ª legislatura, dar-se-á em data e hora previamente designadas por Resolução Administrativa publicada com antecedência mínima de trinta dias do referido pleito, devendo ocorrer até a Ordem do Dia da primeira sessão do mês de setembro do segundo ano legislativo, sob a direção da Mesa Diretora, tomando posse os eleitos em 1º de fevereiro do ano subsequente. (Incluído pela Emenda Constitucional nº 88)
-Art. 35. A Assembleia Legislativa funcionará, ordinariamente, todos os dias úteis, à exceção de segundafeira e sábado, com a presença de, pelo menos, um terço de seus membros, em sessões públicas, consoante o seu Regimento Interno.
+Art. 35. A Assembleia Legislativa funcionará, ordinariamente, todos os dias úteis, à exceção de segunda-feira e sábado, com a presença de, pelo menos, um terço de seus membros, em sessões públicas, consoante o seu Regimento Interno.
 Seção V
 Das Comissões
 Art. 36. A Assembleia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no Regimento Interno ou no ato de que resultar sua criação.
@@ -348,7 +348,7 @@ IV - mais de 10 (dez) anos de exercício de função ou de efetiva atividade pro
 § 2º Os Conselheiros do Tribunal de Contas do Estado, serão escolhidos:
 I - três, pelo Governador do Estado, com a aprovação da Assembleia Legislativa, sendo dois indicados em lista tríplice pelo Tribunal de Contas, alternadamente, primeiro entre Procuradores do Ministério Público junto ao Tribunal, segundo entre Auditores Substitutos de Conselheiro, conforme critérios de antiguidade e merecimento, nesta ordem, e um terceiro de livre escolha; (Redação dada pela Emenda Constitucional nº 105)
 II - quatro pela Assembleia Legislativa. (Redação dada pela Emenda Constitucional nº 6)
-§ 3º O auditor, quando em substituição a Conselheiro, não poderá exercer a presidência, a vicepresidência e a corregedoria-geral do Tribunal de Contas e terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Entrância Especial. (Redação dada pela Emenda Constitucional nº 94)
+§ 3º O auditor, quando em substituição a Conselheiro, não poderá exercer a presidência, a vice-presidência e a corregedoria-geral do Tribunal de Contas e terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Entrância Especial. (Redação dada pela Emenda Constitucional nº 94)
 § 4º É vedado aos Conselheiros, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função pública, salvo de um cargo de magistério, bem como receber, a qualquer título ou pretexto, custas ou participações nos processos, ou ainda, dedicar-se a atividades político-partidárias. (Incluído pela Emenda Constitucional nº 39)
 § 5º Na eleição da Mesa Diretora do Tribunal de Contas, somente os Conselheiros poderão votar e ser votados, ainda que em gozo de licença, férias ou afastamento legal. (Incluído pela Emenda Constitucional nº 85)
 § 6º Fica permitida uma recondução do Presidente do Tribunal de Contas do Estado de Mato Grosso. (Incluído pela Emenda Constitucional nº 94)
@@ -445,7 +445,7 @@ IV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou 
 V - comparecer à Assembleia Legislativa ou a qualquer de suas Comissões, quando convocado, no prazo máximo de dez dias após a sua convocação;
 VI - comparecer perante a Assembleia Legislativa e a qualquer de suas Comissões, por sua iniciativa e mediante entendimento prévio com a Mesa Diretora, para expor assunto de relevância de sua Secretaria;
 VII - propor ao Governador, anualmente, o orçamento de sua pasta;
-VIII - delegar suas próprias atribuições, por ato expresso, aos seus subordinados, sem eximirse, todavia, da responsabilidade administrativa, civil ou penal, ocasionada por prática de irregularidade que venha ocorrer em decorrência do exercício da delegação.
+VIII - delegar suas próprias atribuições, por ato expresso, aos seus subordinados, sem eximir-se, todavia, da responsabilidade administrativa, civil ou penal, ocasionada por prática de irregularidade que venha ocorrer em decorrência do exercício da delegação.
 Art. 72. Os Secretários de Estado, nos crimes comuns, são julgados pelo Tribunal de Justiça.
 Parágrafo único. Nos crimes de responsabilidade, o processo e o julgamento serão efetuados pela Assembleia Legislativa.
 Seção V
@@ -1334,7 +1334,7 @@ Art. 217. A saúde é direito de todos e dever do Estado, assegurada mediante po
 Art. 218. As ações e serviços de saúde do Estado são de natureza pública, cabendo aos Poderes Públicos Estadual e Municipal disporem, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita, preferencialmente, através de serviços públicos e, supletivamente, através de serviços de terceiros, contratados ou conveniados com estes.
 § 1º A regulamentação referida no caput deste artigo deverá prever, expressamente, critérios objetivos, qualitativos e quantitativos, de eficiência na gestão dos recursos orçamentários aplicados na saúde, além de métodos de verificação periódica, a qual deverá contar com a avaliação dos usuários quanto à qualidade dos serviços prestados. (Incluído pela Emenda Constitucional nº 111)
 § 2º Os resultados das avaliações periódicas de eficiência na gestão dos recursos orçamentários deverão ser publicados e passarão a constituir um dos critérios para definição das políticas de saúde pública. (Incluído pela Emenda Constitucional nº 111)
-Art. 219. As ações e os serviços de saúde integram uma rede regionalizada e hierarquizada, constituindose em um Sistema único de Saúde, organizado de acordo com as seguintes diretrizes:
+Art. 219. As ações e os serviços de saúde integram uma rede regionalizada e hierarquizada, constituindo-se em um Sistema único de Saúde, organizado de acordo com as seguintes diretrizes:
 I - descentralização, com direção única em cada esfera do governo;
 II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais;
 III - participação da comunidade.
@@ -1516,7 +1516,7 @@ CAPÍTULO III
 DOS RECURSOS NATURAIS
 Seção I
 Do Meio Ambiente
-Art. 263. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Estado, aos Municípios e à coletividade o dever de defendê-lo e preserválo para as presentes e futuras gerações.
+Art. 263. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Estado, aos Municípios e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 § 1º Para assegurar a efetividade desse direito, incumbe ao Estado e aos Municípios: (Redação dada pela Emenda Constitucional nº 112)
 I - zelar pela utilização racional e sustentada dos recursos naturais de modo a assegurar-lhe a perpetuação e a minimização do impacto ambiental;
 II - preservar a diversidade e a integridade do patrimônio genético e fiscalizar as entidades dedicadas à pesquisa e à manipulação do material genético, condicionando tal manejo à autorização emitida pelo órgão competente;
@@ -1533,7 +1533,7 @@ XII - vincular a participação em licitações, acesso a benefícios fiscais e 
 XIII - definir, criar e manter, na forma da lei, áreas necessárias à proteção das cavidades naturais, sítios arqueológicos, paisagens naturais notáveis, outros bens de valor histórico, turístico, científico e cultural;
 XIV - definir espaços territoriais e seus componentes, a serem especialmente projetados pela criação de unidades de conservação ambiental e tombamento dos bens de valor cultural;
 XV - promover o zoneamento antrópico-ambiental do seu território, estabelecendo políticas consistentes e diferenciadas para a preservação de ambientes naturais, paisagens notáveis, mananciais d’água, áreas de relevante interesse ecológico no contexto estadual, do ponto de vista fisiográfico, ecológico, hídrico e biológico;
-XVI - promover estudos técnico-científicos visando à reciclagem de resíduos de matériasprimas, bem como incentivar sua aplicação nas atividades econômicas;
+XVI - promover estudos técnico-científicos visando à reciclagem de resíduos de matérias-primas, bem como incentivar sua aplicação nas atividades econômicas;
 XVII - estimular a pesquisa, o desenvolvimento e a utilização de fontes de energia alternativas, não poluentes, bem como de tecnologias poupadoras de energia.
 XVIII - assegurar, na forma da lei, o livre acesso às informações básicas sobre o meio ambiente. (Incluído pela Emenda Constitucional nº 47)
 § 2º Para fins do disposto na parte final do inciso IX do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o inciso III do art. 248 desta Constituição, registradas como bem de natureza imaterial integrante do patrimônio cultural mato-grossense, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos. (Incluído pela Emenda Constitucional nº 104)
@@ -1560,7 +1560,7 @@ II - auto-monitorar suas atividades de acordo com o requerido pelo órgão ambie
 Art. 273. O Pantanal, o Cerrado e a Floresta Amazônica Mato-grossense constituirão polos prioritários da proteção ambiental e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais.
 Parágrafo único. O Estado criará e manterá mecanismos de ação conjunta com o Estado de Mato Grosso do Sul, com o objetivo de preservar o Pantanal Mato-grossense e seus recursos naturais.
 Art. 274. A Chapada dos Guimarães e as porções situadas em território mato-grossense das bacias hidrográficas dos rios Paraguai, Araguaia e Guaporé são patrimônio estadual e a sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso de seus recursos naturais.
-Art. 275. Ficam vedadas, na forma da lei, a pesca no período de desova e a pesca predatória em qualquer período, bem como a caça amadora e profissional, apreensão e comercialização de animais silvestres no território matogrossense, não provenientes de criatórios autorizados pelo órgão competente.
+Art. 275. Ficam vedadas, na forma da lei, a pesca no período de desova e a pesca predatória em qualquer período, bem como a caça amadora e profissional, apreensão e comercialização de animais silvestres no território mato-grossense, não provenientes de criatórios autorizados pelo órgão competente.
 Art. 276. O apreendido da caça, pesca ou captura proibidas de espécies da fauna terá destinação social e não será mutilado, incinerado ou sob qualquer forma, destruído.
 Art. 277. O Estado assegurará a formação de consórcios entre Municípios, objetivando a solução de problemas comuns relativos ao saneamento básico e preservação dos recursos hídricos.
 Art. 278. O Estado e os Municípios exercerão poder de polícia com reciprocidade de informações e colaboração efetiva, impedindo toda a atividade que possa degradar o meio ambiente e exigir estudo prévio de impacto ambiental para licenciar aquelas que potencialmente possam causar risco ou prejuízo ao ambiente ou à qualidade de vida.

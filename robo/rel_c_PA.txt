@@ -1,5 +1,5 @@
 emendas citadas: [95, 96, 97, 98, 99, 100, 101, 102]
-=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317901 -> 320199; repetidos 2
+=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317912 -> 320210; repetidos 2
   REP 99.§11: § 11. A Assembleia Legislativa poderá realizar, com a dispensa de prazos e interstícios regimentais, ... ve de forma remota, mediante regulamentação por Ato da Mesa. || § 11. acrescido pela Emenda Constitucional nº 81/2020 ... § 11. acrescido pela Emenda Constitucional nº 81/2020
   REP 285.§5: § 5º A lei estabelecerá o Plano Estadual de Cultura, de duração plurianual, visando o desenvolviment ... rá e à integração das ações do poder público que conduzem a: || § 5º Valorização da diversidade étnica e regional. ... § 5º Valorização da diversidade étnica e regional.
   SEM ROTULO 128: PROMETO MANTER, DEFENDER, CUMPRIR E FAZER CUMPRIR AS CONSTITUIÇÕES DO BRASIL E DO ESTADO DO PARÁ, OBSERVAR E FAZER OBSERVAR AS LEIS, PROMOVER O BEM GE
@@ -15,6 +15,9 @@ emendas citadas: [95, 96, 97, 98, 99, 100, 101, 102]
 === OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
   notas 3; exemplos: 
   JUIZ stência de título legítimo são consideradas propriedades, devendo a sua regularização, no órgão fundiário do Estado, ocorrer sem nenhum pagamento por parte do interessado. (Artigo declarado Inconstitucional em Sessão do STF realizada em 19/12/2005 (ADIn 3438))
+  HÍFEN farse -> far-se
+  HÍFEN fazerlhes -> fazer-lhes
+  HÍFEN emitirlhes -> emitir-lhes
   corte: ['§ 2º. Na medida em que vagarem os atuais cargos de Procurador Fiscal, os mesmos serão transformados em cargos de Procurador do Estado, devendo serem providos na forma do art. 187, § 2º, da Constituição Estadual. (Artigo e parágrafos acrescidos pela Emenda Constitucional nº 07/96)', 'Belém, 5 de outubro de 1989 Mário Chermont P
   cab: #
   fim: § 1º. Os valores recebidos em decorrência de vantagens pecuniárias pelos atuais ocupantes do cargo de Procurador Fiscal do Estado, que exced / § 2º. Na medida em que vagarem os atuais cargos de Procurador Fiscal, os mesmos serão transformados em cargos de Procurador do Estado, deven / ('obs', '(Artigo e parágrafos acrescidos pela Emenda Constitucional nº 07/96)')

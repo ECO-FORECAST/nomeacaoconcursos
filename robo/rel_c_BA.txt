@@ -1,12 +1,12 @@
 emendas citadas: [26, 27, 28, 29, 30, 31, 32, 33]
-=== OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214718 -> 216332; repetidos 1
+=== OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214719 -> 216333; repetidos 1
   REP 14.§3.VIII: VIII - que não tenha sido excluído do exercício da profissão, por decisão sancionatória do órgão pro ... o ato houver sido anulado ou suspenso pelo Poder Judiciário; || VIII - no caso de Magistrado e de membro do Ministério Público, que não tenha sido aposentado compul ... sso administrativo disciplinar, pelo prazo de 08(oito anos).
   notas 186; exemplos: instrumentos da política de governança da administração pública estadual direta e indireta. (Incluído pela Emenda Constitucional nº 34, de 18/11/2025) ## o de extinção ou declaração de desnecessidade do cargo, até seu adequado aproveitamento; (Redação dada pela Emenda Constitucional nº 7, de 18/01/1999)
   FORMA 2x (Renumerado pela Emenda Constitucional nº 11, de 28/06/2005)
   JUIZ XVI - reconhecimento das convenções e acordos coletivos de trabalho; (Declarado inconstitucional pelo S.T.F. no julgamento da ADIn nº 112-4)
   JUIZ o ou privado e aprovar, sob pena de nulidade, os que, por motivo de urgência ou de interesse público, forem efetivados sem autorização, a serem encaminhados nos dez dias subseqüentes à sua celebração; (Declarado inconstitucional no julgamento da ADIn nº 462-0)
   JUIZ XXIX - deliberar sobre censura a Secretário de Estado, por maioria absoluta de votos; (Declarado inconstitucional no julgamento da ADIn nº 462-0)
-=== OK ADCT da Bahia: 66 partes, até 66, faltam [], [] []; letras 24128 -> 24093; repetidos 0
+=== OK ADCT da Bahia: 66 partes, até 66, faltam [], [] []; letras 24130 -> 24095; repetidos 0
   SEM ROTULO 62: - Com Caturana: começa na foz do córrego do Pedro Antonio, no Rio Paramirim, descendo por este até a foz do Riachão dos Novatos;
   SEM ROTULO 62: - Com Macaúbas: começa na foz do Riachão dos Novatos, no Rio Paramirim, pelo qual desce até a foz do Rio da Caixa.
   notas 13; exemplos: Art. 17. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999) ## Parágrafo único. (Revogado pela Emenda Constitucional nº 7, de 18/01/1999)
@@ -16,9 +16,9 @@ emendas citadas: [26, 27, 28, 29, 30, 31, 32, 33]
   JUIZ DO VELHO Declarado inconstitucional, em parte, pelo S.T.F. no julgamento da ADIn nº 202-3.
   JUIZ DO VELHO Declarado inconstitucional, em parte, pelo S.T.F. no julgamento da ADIn nº 202-3.
   FIM DO VELHO Art. 18 - Aplica-se aos delegados de polícia, bacharéis em d
-  EMENDA 35 122.II: ['II - um quinto reservado, alternadamente, a membros do Ministério Público e a advogados, com mais de dez anos de carreira ou de efetiva atividade profissional, e menos de sessenta e cinco anos, indicados em lista sêxtupla pelos órgãos representativos das respectivas classes.']
+  EMENDA 35 122.II: ['II - um quinto reservado, alternadamente, a membros do Ministério Público e a advogados, com mais de dez anos de carreira ou de efetiva atividade profissional, e menos de sessenta e cinco anos, indicados em lista sêxtupl
   EMENDA 37 100.§3: ['§ 3º - O Governador e Vice-Governador eleitos tomarão posse em 1º de janeiro do ano subseqüente ao de sua eleição.']
-  EMENDA 35 94.§1: ['§ 1º - Só poderão ser investidos no cargo de Conselheiro brasileiros, maiores de trinta e cinco anos e com menos de sessenta e cinco anos de idade, de idoneidade moral e reputação ilibada e de notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública, com mai
-  EMENDA 34 13+: ['Art. 13 -A Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.', ('obs', 'Redação dada pela Emenda Constitucional nº 07, de 18/01/1999.')]
-  EMENDA 34 13: ['Art. 13 -A Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.', ('obs', 'Redação dada pela Emenda Constitucional nº 07, de 18/01/1999.')]
+  EMENDA 35 94.§1: ['§ 1º - Só poderão ser investidos no cargo de Conselheiro brasileiros, maiores de trinta e cinco anos e com menos de sessenta e cinco anos de idade, de idoneidade moral e reputação ilibada e de notórios conhecimentos juríd
+  EMENDA 34 13+: ['Art. 13 -A Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.', ('obs', 'Redação dada pel
+  EMENDA 34 13: ['Art. 13 -A Administração Pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.', ('obs', 'Redação dada pela
   fim: Art. 64 - Lei disporá sobre a criação, pelo Estado, de Centros de Recuperação de Toxicômanos. / Art. 65 - A revisão constitucional será realizada até um ano após a revisão da Constituição Federal, pelo voto da maioria absoluta dos membr / Art. 66 - O Poder Executivo mandará imprimir a presente Constituição para distribuí-la, ampla e gratuitamente, a todos os organismos público / Salvador - Bahia, 05/10/1989 – Coriolano Sales (Presidente da Constituinte), Antonio Menezes (1º vice-presidente), Gerbaldo Avena (2º vice-p / Participantes: – Colbert Martins, Daniel Gomes, Emiliano José, Ernani Rocha, João Lyrio, Luciano Santana, Paulo Fábio Dantas, Rubem Carneiro / In memorian: – Luís Cabral / 1

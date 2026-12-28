@@ -1,6 +1,30 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['256 §2']; letras 355813 -> 356837; repetidos 0
+=== OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214719 -> 216333; repetidos 1
+=== OK ADCT da Bahia: 66 partes, até 66, faltam [], [] []; letras 24130 -> 24095; repetidos 0
+=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] []; letras 259786 -> 261187; repetidos 0
+=== OK ADCT de Pernambuco: 68 partes, até 68, faltam [], [] []; letras 11613 -> 11565; repetidos 0
+=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287048 -> 288469; repetidos 5
+=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69507 -> 69459; repetidos 1
+=== OK Constituição do Acre: 229 partes, até 223, faltam [], [] ['137 III']; letras 181727 -> 182481; repetidos 1
+=== OK ADCT do Acre: 44 partes, até 43, faltam [], [] []; letras 19578 -> 19530; repetidos 0
+=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 189046 -> 190242; repetidos 0
+=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13778 -> 13730; repetidos 0
+=== OK Constituição de Sergipe: 285 partes, até 281, faltam [], [] []; letras 230428 -> 231801; repetidos 0
+=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 28743 -> 28695; repetidos 0
+=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317912 -> 320210; repetidos 2
+=== OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
+=== OK Constituição do Maranhão: 294 partes, até 276, faltam [], [] ['22 §4']; letras 229338 -> 230433; repetidos 0
+=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31817 -> 31769; repetidos 0
+=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285034 -> 286453; repetidos 0
+=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39989 -> 39941; repetidos 0
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 271410 -> 272533; repetidos 0
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33381 -> 33333; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286709 -> 288137; repetidos 0
+=== OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38211 -> 38163; repetidos 0
+=== OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '135 IV']; letras 235580 -> 236598; repetidos 0
+=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 18198 -> 18150; repetidos 0
+=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['256 §2']; letras 355815 -> 356839; repetidos 0
 === OK ADCT do Ceará: 54 partes, até 52, faltam [], [] []; letras 40783 -> 40735; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu

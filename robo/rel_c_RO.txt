@@ -1,5 +1,5 @@
 emendas citadas: [67, 103, 146, 151, 152, 162, 166, 179]
-=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286702 -> 288130; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286709 -> 288137; repetidos 0
   notas 409; exemplos: vos, garantias, direitos e deveres da Polícia Militar e do Corpo de Bombeiros Militar; (Redação dada pela Emenda Constitucional nº 112, de 13/10/2016) ## XXXII - fixar, nos termos da Constituição Federal, o subsídio de seus Membros; (Redação dada pela Emenda Constitucional nº 71, de 10/11/2010)
   FORMA 20x (Revogado pela Emenda Constitucional nº 154, de 29/06/2022)
   FORMA 14x (Redação dada pela Emenda Constitucional nº 169)
@@ -40,5 +40,9 @@ emendas citadas: [67, 103, 146, 151, 152, 162, 166, 179]
   REDACAO ANTIGA (DEPOIS) SAIU ('252', '§1', None, None, None) EC 77 > 0: § 1º - Os Procuradores da Assembleia Legislativa oficiarão o
   EMENDA 0 99.§u: ['Parágrafo único. Compete, exclusivamente, ao Procurador-Geral de Justiça promover o inquérito civil público e a ação civil pública para proteção do patrimônio
   EMENDA 180 16.§4+: 
+  HÍFEN limitarse -> limitar-se
+  HÍFEN assegurandose -> assegurando-se
+  HÍFEN levandose -> levando-se
+  HÍFEN destinarse -> destinar-se
   corte: ['Art. 51. As receitas próprias de que trata o § 10 do art. 137-A, inclusive os rendimentos de aplicações financeiras, integrantes de superávit financeiro, independentemente da fonte de recurso em que tenham sido classificadas, e cujos valores ainda não tenham sido destinados ao Regime Próprio de Previdência Social do Estado, po
   fim: ('obs', '(Acrescentado pela Emenda Constitucional nº 175, de 18/06/2025)') / Art. 51. As receitas próprias de que trata o § 10 do art. 137-A, inclusive os rendimentos de aplicações financeiras, integrantes de superávi / ('obs', '(Dispositivo acrescentado pela Emenda Constitucional nº 176, de 12/09/2025)')

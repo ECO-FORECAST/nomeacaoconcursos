@@ -1,5 +1,5 @@
 emendas citadas: [112, 113, 114, 115, 116, 117, 118, 119]
-=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285024 -> 286443; repetidos 0
+=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285034 -> 286453; repetidos 0
   notas 342; exemplos:  Estaduais, desde a expedição do diploma, serão submetidos a julgamento perante o Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 42) ## al, de odontologia legal e os serviços de identificação civil e criminal, em todo o Estado de Mato Grosso. (Incluído pela Emenda Constitucional nº 33)
   FORMA 4x (Redação dada pela Emenda Constitucional nº 121, de 17/12/2025)
   FORMA 4x (Enumerado pela Emenda Constitucional nº 72, D.O. 15/01/2015)
@@ -9,7 +9,7 @@ emendas citadas: [112, 113, 114, 115, 116, 117, 118, 119]
   JUIZ , aos índices utilizados para reajustamento dos salários dos compradores; (Expressão “e os Municípios” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
   JUIZ ção Federal, sendo os abusos cometidos responsabilizados na forma da lei. (Expressão “e os Municípios” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
   JUIZ usência exceder a quinze dias, e do país por qualquer tempo; (Expressão “e do país por qualquer tempo” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
-=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39988 -> 39940; repetidos 0
+=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39989 -> 39941; repetidos 0
   notas 121; exemplos: § 1º (Revogado pela Emenda Constitucional nº 52) ## ito autorizado no orçamento do ano de 2016, corrigido em 7,5% (sete inteiros e cinco décimos por cento); e (Incluído pela Emenda Constitucional nº 81)
   JUIZ Art. 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
   JUIZ Art. 22. (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
@@ -25,6 +25,9 @@ emendas citadas: [112, 113, 114, 115, 116, 117, 118, 119]
   EMENDA 120 247.§u.II+: 
   EMENDA 120 247.§u.III+: 
   EMENDA 120 247.§u.IV+: 
+  HÍFEN eximirse -> eximir-se
+  HÍFEN constituindose -> constituindo-se
+  HÍFEN destinandose -> destinando-se
   corte: ['II - mesmo após a data da promulgação da Emenda à Constituição Federal nº 20, de 15 de dezembro de 1998, quando houver tido a respectiva contribuição ao Regime Próprio de Previdência Social do Estado de Mato Grosso, com a respectiva emissão de Certidão de Tempo de Contribuição, independentemente de alegação genérica de eventua
   cab: ---------------------------------------------------------------------------------------------------------------------------------------------------- ## ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO ## SECRETARIA DE SERVIÇOS LEGISLATIVOS ## ____________________________________________________________________________________________________________________________________________________________________________________________
   fim: ('obs', '(Acrescentado pela Emenda Constitucional nº 114, D.O. 01/11/2023)') / II - mesmo após a data da promulgação da Emenda à Constituição Federal nº 20, de 15/12/1998, quando houver tido a respectiva contribuição ao / ('obs', '(Acrescentado pela Emenda Constitucional nº 114, D.O. 01/11/2023)')
