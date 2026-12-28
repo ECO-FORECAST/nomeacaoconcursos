@@ -916,6 +916,12 @@ def main():
         else:
             unicos[q if not y else (*q, chave(x))] = x
     novos = [{a1: v for a1, v in x.items() if v not in ('', None)} for x in unicos.values()]
+    novos = [x for x in novos if not re.match(r'(?i)área de ', x['org'])]      # título de cargo lido no lugar do órgão
+    for x in novos:
+        x['org'] = re.sub(r'\s*/\s*[A-Za-z]{2}$', '', x['org'])
+        v = re.sub(r'[^\d,]', '', str(x.get('sal', ''))).replace(',', '.')
+        if v and v.count('.') < 2 and float(v.strip('.') or 0) < 900:      # taxa de inscrição lida como salário
+            x.pop('sal')
     ids = set()
     for x in novos:
         x['id'] = ident(x['org'], x['uf'], x['banca'], ids)
