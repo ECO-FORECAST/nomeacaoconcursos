@@ -230,54 +230,114 @@ def paragr_stf(t):
 MAT = {'administrativo': 'Direito Administrativo', 'tributário': 'Direito Tributário', 'processual civil': 'Direito Processual Civil', 'civil': 'Direito Civil', 'consumidor': 'Direito do Consumidor', 'previdenciário': 'Direito Previdenciário', 'penal': 'Direito Penal', 'processual penal': 'Direito Processual Penal', 'eleitoral': 'Direito Eleitoral', 'trabalho': 'Direito do Trabalho', 'internacional': 'Direito Internacional', 'ambiental': 'Direito Ambiental', 'constitucional': 'Direito Constitucional'}
 
 
+SIT = r'(?:Trânsito em julgado|Transitado em julgado|Sem repercussão\s+geral|Cancelado|Afetado|Em julgamento|Mérito julgado|Julgado(?: o)? mérito|Acórdão(?: de mérito)? publicado|Tese (?:firmada|fixada)|Reconhecida(?: a)? repercussão geral|Suspenso|Sobrestado|Aguarda[^\n]{0,40}|Julgado)'
+MA = '(?:' + '|'.join(sorted(MAT, key=len, reverse=True)) + ')'
+
+
+def le_tjsc(P):
+    """a planilha em texto corrido: número e recurso, assunto, situação, suspensão, tese, matéria"""
+    L = []
+    for p in P:
+        l = [re.sub(r'[ \t]+', ' ', x).strip() for x in p.split('\n')]
+        L += [x for x in l if x and not re.match(r'^(TEMA RECURSO PARADIGMA|TESE FIRMADA Mat|Repercussão Geral \(STF\)$|Página \d+$|SUSPENSÃO$|Matéria 01)', x)]
+    X = {}
+    for x in L:
+        u = max(X, default=0)
+        m = re.match(r'^(\d{1,4}|\d\.\d{3})(?: +(.*))?$', x)
+        v = int(m[1].replace('.', '')) if m else 0
+        if m and v == u + 1 and (not m[2] or re.match(r'(?:RE|ARE|AI|HC|TEMA|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]) or v > 1):
+            if m[2] is None or re.match(r'(?:RE|ARE|AI|HC|TEMA|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)\b', m[2]):
+                X[v] = [m[2] or '']
+                continue
+        if u:
+            X[u].append(x)
+    O = {}
+    for n, l in X.items():
+        t = '\n'.join(l).strip()
+        if not t:
+            continue
+        d = dict(cru=t)
+        m = re.match(r'^((?:RE|ARE|AI|HC|MS|RMS|ACO|ADI|Rcl|RHC|SL|SS|Pet|AO)[- ]?[\d.]+(?: ?(?:e|,|/) ?(?:RE|ARE|AI)?[- ]?[\d.]{5,})*)', t)
+        d['proc'] = m[1].replace('RE-', 'RE ').replace('ARE-', 'ARE ') if m else ''
+        r = t[m.end():].strip() if m else t
+        k = [x for x in re.finditer(r'(?:(?<=^)|(?<=\n)|(?<=[.?)”"] )|(?<= ))' + SIT + r'(?=\s|$)', r)]
+        k = [x for x in k if x.start() == 0 or r[x.start() - 1] == '\n' or r[:x.start()].rstrip()[-1:] in '.?)”";']
+        if k:
+            d['desc'] = une(r[:k[0].start()])
+            d['sit'] = une(k[0][0])
+            c = r[k[0].end():].strip()
+            mm = re.search(r'(?:(?<=\n)|^)((?:' + MA + r'(?:\s*-\s*|\s+|$))+)$', c)
+            if mm:
+                d['mat'] = re.findall(MA, mm[1])
+                c = c[:mm.start()].strip()
+            d['tese'] = c
+        else:
+            d['desc'], d['sit'], d['tese'] = une(r), '', ''
+        O[n] = d
+    return O
+
+
 def stf(g, S, rel, dia, publica=False):
+    import sumulas as Z
     R = []
-    A, inf = tab_pdf(g, PDFS['tjsc'])
-    R.append(f'tjsc {inf} {len(A)} linhas, colunas {Counter(map(len, A)).most_common(4)}')
-    B = []
+    O = le_tjsc(Z.paginas(g, PDFS['tjsc']))
+    ns = sorted(O)
+    R.append(f'TJSC: {len(ns)} temas, até {ns[-1]}, faltam {[n for n in range(1, ns[-1] + 1) if n not in O]}')
+    B = {}
     for k in ('tjba_transito', 'tjba_julgado'):
         try:
-            b, i2 = tab_pdf(g, PDFS[k])
-            B += b
-            R.append(f'{k} {i2} {len(b)} linhas, colunas {Counter(map(len, b)).most_common(4)}; ex.: {b[0]}')
+            A, inf = tab_pdf(g, PDFS[k])
+            q = 0
+            for l in A:
+                n = l[0].replace('.', '')
+                if n.isdigit() and len(l) >= 6:
+                    B[int(n)] = dict(ramo=une(l[1]), desc=une(l[2]), sit=une(l[3]), rg=une(l[4]), tese=l[5])
+                    q += 1
+                elif not n.isdigit():
+                    R.append(f'  {k} sem número: {str(l)[:160]}')
+            R.append(f'{k} {inf[:200]} linhas {len(A)}, temas {q}')
         except Exception as e:
-            R.append(f'{k} falhou {e!r}'[:200])
-    X = {}
-    for l in A:
-        n = l[0].replace('.', '')
-        if n.isdigit() and len(l) >= 7:
-            X.setdefault(int(n), []).append(l)
-        else:
-            R.append(f'  SEM NÚMERO {str(l)[:200]}')
-    ns = sorted(X)
-    R.append(f'temas {len(ns)}, até {ns[-1]}, faltam {[n for n in range(1, ns[-1] + 1) if n not in X]}, repetidos {[n for n in ns if len(X[n]) > 1]}')
-    R.append('situações ' + str(Counter(une(X[n][0][3]) for n in ns).most_common(30)))
-    R.append('matérias ' + str(Counter(une(c) for n in ns for c in X[n][0][6:8]).most_common(60)))
+            R.append(f'{k} falhou {e!r}'[:300])
     nz = lambda t: re.sub(r'[^a-z0-9]', '', une(t).lower())
-    Y = {}
-    for l in B:
-        n = l[0].replace('.', '')
-        if n.isdigit():
-            Y[int(n)] = l
-    ig = dif = 0
+    C = Counter()
     D = []
     for n in ns:
-        a = une(X[n][0][5])
-        b = une(Y[n][5]) if n in Y and len(Y[n]) > 5 else ''
-        if a and b and 'http' not in a:
-            if nz(a) == nz(b):
-                ig += 1
-            else:
-                dif += 1
-                D.append(f'  DIF {n}: {a[:170]} || {b[:170]}')
-        elif not a or 'http' in a:
-            D.append(f'  SEM TESE {n} [{une(X[n][0][3])}] {a[:60]} || tjba: {b[:120]}')
-    R.append(f'comparadas: iguais {ig}, diferentes {dif}')
+        o = O[n]
+        b = B.get(n)
+        t = o['tese']
+        nt, nb = nz(t), nz(b['tese']) if b else ''
+        if not o['sit']:
+            D.append(f'  SEM SITUAÇÃO {n}: {une(o["cru"])[:250]}')
+        if nb and nt and nb == nt:
+            o['v'] = 'igual'
+        elif nb and nt and nt.endswith(nb):
+            o['v'] = 'tem suspensão'
+            o['susp'] = 1
+        elif nb and nt:
+            o['v'] = 'DIFERENTE'
+            D.append(f'  DIFERENTE {n} [{o["sit"]} / {b["rg"]}]\n     SC: {une(t)[:700]}\n     BA: {une(b["tese"])[:700]}')
+        elif nb:
+            o['v'] = 'só na Bahia'
+            D.append(f'  SÓ BA {n} [{o["sit"]} / {b["rg"]}]: {une(b["tese"])[:300]}')
+        elif nt:
+            o['v'] = 'só em SC'
+            D.append(f'  SÓ SC {n} [{o["sit"]}] {"(BA: " + b["rg"] + ")" if b else ""}: {une(t)[:500]}')
+        else:
+            o['v'] = 'sem tese ' + o['sit']
+        C[o['v']] += 1
+    R.append('conferência ' + str(C.most_common()))
+    R.append('situações SC ' + str(Counter(o['sit'] for o in O.values()).most_common(30)))
+    R.append('matérias SC ' + str(Counter(' + '.join(o.get('mat', ['?'])) for o in O.values()).most_common(60)))
+    R.append('ramos BA ' + str(Counter(b['ramo'] for b in B.values()).most_common(40)))
+    R.append('RG BA ' + str(Counter(b['rg'] for b in B.values()).most_common(40)))
+    R.append('situações BA ' + str(Counter(b['sit'] for b in B.values()).most_common(20)))
+    R.append('sem matéria ' + str([(n, une(O[n]['cru'])[-80:]) for n in ns if not O[n].get('mat')][:40]))
+    R.append('maiores ' + str(sorted(((len(o['cru']), n) for n, o in O.items()), reverse=True)[:25]))
     R += D
-    json.dump({n: X[n][0] for n in ns}, open('robo/bruto/stf_tjsc.json', 'w'), ensure_ascii=False, indent=0)
-    json.dump(Y, open('robo/bruto/stf_tjba.json', 'w'), ensure_ascii=False, indent=0)
+    json.dump(O, open('robo/bruto/stf_tjsc.json', 'w'), ensure_ascii=False, indent=0)
+    json.dump(B, open('robo/bruto/stf_tjba.json', 'w'), ensure_ascii=False, indent=0)
     open('robo/rel_stf.txt', 'w').write('\n'.join(R))
-    rel.append('STF: ' + R[len(R) - len(D) - 1])
+    rel.append('STF: ' + R[0] + ' ' + str(C.most_common()))
 
 
 def stf_ver(g, S, rel, dia):

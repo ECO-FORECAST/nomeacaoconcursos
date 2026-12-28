@@ -57,3 +57,163 @@ def ver(g, S, rel, dia):
         R.append(traceback.format_exc()[-600:])
     open('robo/rel_inf.txt', 'w').write('\n'.join(R))
     rel.append('INF: ' + ' | '.join(x[:70] for x in R[:3]))
+
+
+# ---------------------------------------------------------------- informativos do STJ
+ED = STJ + 'jurisprudencia/externo/informativo/?acao=pesquisar&livre={}.cod.&l=100&i=1'
+MESES = {m: i + 1 for i, m in enumerate('janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split())}
+
+
+def sopa(b):
+    import subprocess, sys
+    try:
+        import bs4, lxml
+    except ImportError:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'beautifulsoup4', 'lxml'], check=True)
+        import bs4
+    return bs4.BeautifulSoup(b.decode('cp1252', 'replace'), 'lxml')
+
+
+def paragrafos(e):
+    """parágrafos de um campo, como o tribunal escreveu"""
+    P = [p for p in e.find_all(['p', 'li']) if not p.find(['p', 'li'])]
+    if not P:
+        for q in e.find_all('br'):
+            q.replace_with('\n')
+        T = e.get_text().split('\n')
+    else:
+        T = [p.get_text() for p in P]
+    T = [re.sub(r'\s+', ' ', t).strip() for t in T]
+    return [re.sub(r' ([,.;:)])', r'\1', t) for t in T if re.search(r'\w', t)]
+
+
+def le_stj(b):
+    """uma edição do Informativo de Jurisprudência do STJ"""
+    d = sopa(b)
+    for x in d.select('.clsBarraCompartilhamento,script,style'):
+        x.decompose()
+    t = d.select_one('.clsInformativoTituloBloco')
+    if not t:
+        return None
+    t = re.sub(r'\s+', ' ', t.get_text(' ')).strip()
+    m = re.search(r'n[º°.o]* *(\d+)\D+?(\d{1,2})º? de (\w+) de (\d{4})', t)
+    if not m:
+        return dict(titulo=t, itens=[])
+    q = d.select_one('.clsInformativoPaginacaoPesquisaDocumentosValor')
+    O = dict(n=int(m[1]), d=f'{m[4]}-{MESES.get(m[3].lower(), 0):02d}-{int(m[2]):02d}', titulo=t[:160], qtd=re.sub(r'\s+', ' ', q.get_text()).strip() if q else '', itens=[], campos={})
+    org = ''
+    for e in d.select('.clsInformativoOrgaojulgador,.clsInformativoTextoBloco'):
+        if 'clsInformativoOrgaojulgador' in e.get('class', []):
+            org = re.sub(r'\s+', ' ', e.get_text(' ')).strip()
+            continue
+        I = dict(o=org)
+        c = e.find_parent(class_='clsInformativoBlocoItem')
+        k = c and re.search(r'@CNOT=\D{0,3}(\d+)', str(c))
+        if k:
+            I['c'] = k[1]
+        rot = None
+        for l in e.select('.divLinha'):
+            r = l.select_one('.clsInformativoLabel')
+            v = l.select_one('.clsInformativoTexto,.clsInformativoTextoFormatado')
+            if r:
+                rot = re.sub(r'\s+', ' ', r.get_text(' ')).strip().lower()
+            if v and rot:
+                s = v.select_one('.clsInformativoLabel') if not r else None
+                I.setdefault(rot, []).extend(paragrafos(v))
+                O['campos'][rot] = O['campos'].get(rot, 0) + 1
+        if not any(k in I for k in ('processo', 'destaque', 'tema')):
+            I['cru'] = paragrafos(e)
+        O['itens'].append(I)
+    return O
+
+
+CAMPO = {'processo': 'p', 'ramo do direito': 'r', 'tema': 't', 'destaque': 'd', 'informações adicionais': 'a', 'informações do inteiro teor': 'x'}
+
+
+def arruma(O):
+    """guarda o que o site usa; o texto longo do tribunal não é copiado, só medido"""
+    L = []
+    for i in O['itens']:
+        j = dict(e=O['n'], o=i['o'])
+        if 'c' in i:
+            j['c'] = i['c']
+        for k, v in CAMPO.items():
+            if i.get(k):
+                j[v] = i[k]
+        if 'r' in j:
+            j['r'] = [x.strip().upper() for x in re.split(r'[,;/]| - ', ' , '.join(j['r'])) if x.strip()]
+        if 't' in j:
+            j['t'] = ' '.join(j['t'])
+        m = re.search(r'julgad[oa] (?:em|no dia) (\d{1,2})[/.](\d{1,2})[/.](\d{4})', ' '.join(j.get('p', [])))
+        if m:
+            j['j'] = f'{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}'
+        if 'x' in j:
+            j['x'] = sum(map(len, j['x']))
+        if 'cru' in i:
+            j['cru'] = i['cru']
+        L.append(j)
+    return L
+
+
+def stj(g, S, rel, dia, desde=1, minutos=62):
+    """junta as edições que faltam, da mais nova para a mais antiga, com uma pausa entre uma página e outra"""
+    import os, glob, subprocess
+    os.makedirs('julgados', exist_ok=True)
+    ini = time.time()
+    A = {}
+    for f in glob.glob('julgados/stj-*.json'):
+        for n, e in json.load(open(f))['edicoes'].items():
+            A[int(n)] = e
+    s, c, b = pega(STJ + 'jurisprudencia/externo/informativo/')
+    U = le_stj(b)
+    R = [f'última edição: {U and U.get("n")}, {U and U.get("d")}, {U and len(U["itens"])} julgados; já guardadas {len(A)}']
+    ult = U['n']
+    fila = [ult] + [n for n in range(ult - 1, desde - 1, -1) if n not in A]
+    ruim = 0
+
+    def salva():
+        Y = {}
+        for n, e in A.items():
+            Y.setdefault(e['d'][:4], {})[str(n)] = e
+        for y, E in Y.items():
+            json.dump(dict(tribunal='STJ', ano=int(y), edicoes={k: E[k] for k in sorted(E, key=int, reverse=True)}), open(f'julgados/stj-{y}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    for k, n in enumerate(fila):
+        if time.time() - ini > minutos * 60 or ruim > 6:
+            R.append(f'parou na {n}: {int(time.time() - ini)} s, {ruim} falhas seguidas')
+            break
+        s, c, b = pega(ED.format(f'{n:04d}'))
+        try:
+            O = le_stj(b) if s == 200 and b else None
+        except Exception:
+            O = None
+            R.append(f'{n}: ' + traceback.format_exc()[-300:])
+        if not O or O.get('n') != n or not O['itens']:
+            ruim += 1
+            R.append(f'{n}: não veio, resposta {s}, {len(b)} letras, {O and O.get("titulo")}, {O and len(O["itens"])} itens')
+        else:
+            ruim = 0
+            A[n] = dict(d=O['d'], itens=arruma(O))
+            q = re.search(r'(\d+)\s*$', O['qtd'])
+            if q and int(q[1]) != len(O['itens']):
+                R.append(f'{n}: a página diz {O["qtd"]!r} e vieram {len(O["itens"])}')
+            A[n]['campos'] = O['campos']
+        if k % 25 == 24:
+            salva()
+        time.sleep(3)
+    from collections import Counter
+    for n in sorted(A):
+        ca = A[n].pop('campos', None)
+        L = A[n]['itens']
+        f = [x for x in ('p', 'r', 't', 'd', 'j') if any(x not in i for i in L)]
+        if ca is not None and f:
+            R.append(f'{n}: {len(L)} itens, falta ' + ', '.join(f'{x} em {sum(x not in i for i in L)}' for x in f))
+    salva()
+    C = Counter(r for e in A.values() for i in e['itens'] for r in i.get('r', []))
+    R.append(f'guardadas {len(A)}, de {min(A)} a {max(A)}; faltam {[n for n in range(min(A), max(A)) if n not in A][:60]}; julgados {sum(len(e["itens"]) for e in A.values())}')
+    R.append('ramos ' + str(C.most_common(80)))
+    R.append('órgãos ' + str(Counter(i['o'] for e in A.values() for i in e['itens']).most_common(30)))
+    for n in (max(A), min(A)):
+        R.append(json.dumps(A[n]['itens'][0], ensure_ascii=False)[:2500])
+    open('robo/rel_infstj.txt', 'w').write('\n'.join(R))
+    subprocess.run(['git', 'add', '-A', '--', 'julgados'])
+    rel.append(f'OK Informativos do STJ: {len(A)} edições guardadas, até a {max(A)}')

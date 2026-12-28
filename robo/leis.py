@@ -435,4 +435,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 28/12/2026: fontes dos informativos
+# rodada de 28/12/2026: informativos do STJ, 800 em diante, e temas do STF
