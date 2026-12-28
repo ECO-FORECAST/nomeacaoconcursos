@@ -63,6 +63,22 @@
 "car": "Delegado de Polícia",
 "uf": "Alagoas",
 "total": 90
+},
+{
+"arq": "pc-ce-2025-delegado",
+"nome": "Cebraspe, 2025, Polícia Civil do Ceará, Delegado",
+"banca": "Cebraspe",
+"org": "Polícia Civil do Ceará",
+"ano": 2025,
+"cargo": "Delegado de Polícia Civil",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PC_CE_25_DELEGADO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PC_CE_25_DELEGADO/arquivos/084_PC_CE_001_01.pdf",
+"car": "Delegado de Polícia",
+"uf": "Ceará",
+"total": 100
 }
 ]
 }
