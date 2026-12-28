@@ -1,0 +1,28 @@
+robo/bruto/c_AC0.txt 210252 ok
+robo/bruto/c_AL0.txt 419557 ok
+robo/bruto/c_AM0.txt 595482 ok
+robo/bruto/c_AP0.txt 360578 ok
+robo/bruto/c_BA0.txt 298882 mável, tóxico ou potencialmente perigoso, no território do Estado. Art. 211 - É proibida a venda e uso de bebidas alcoólicas ao longo das rodovias do Estado. CAPÍTULO VIII - DO MEIO AMBIENTE Art. 212 - Ao Estado cabe
+robo/bruto/c_CE0.txt 780030 rigo Carvalho Dário Gabriel Máximo Moura *** DISTRIBUIÇÃO GRATUITA *** TODOS OS DIREITOS RESERVADOS ÀS EDIÇÕES INESP. A presente obra não poderá ser comercializada e sua reprodução, total ou parcial, por quaisquer meios
+robo/bruto/c_DF0.txt 441490 ok
+robo/bruto/c_ES0.txt 442328 ok
+robo/bruto/c_MA0.txt 289434 ok
+robo/bruto/c_MG0.txt 978166 ok
+robo/bruto/c_MS0.txt 312742 ok
+robo/bruto/c_MT0.txt 613236 ok
+robo/bruto/c_PA0.txt 351191 ok
+robo/bruto/c_PB0.txt 491085 ok
+robo/bruto/c_PE0.txt 418181 ok
+robo/bruto/c_PI0.txt 372631 ok
+robo/bruto/c_PR0.txt 297126 ok
+robo/bruto/c_RJ0.txt 291 ok
+robo/bruto/c_RN0.txt 259697 ok
+robo/bruto/c_RO0.txt 449368 ok
+robo/bruto/c_RR0.txt 213705 ok
+robo/bruto/c_RS0.txt 497825  aqui apresentadas não substituem as publicações do Diário Oficial do Estado. A reprodução parcial ou total do conteúdo destas normas para fins comerciais poderá ser feita somente com prévia autorização escrita da ALER
+robo/bruto/c_SC0.txt 350944 ok
+robo/bruto/c_SE0.txt 306952 ok
+robo/bruto/c_SP0.txt 282562 ok
+robo/fonte/ES.txt 442328 ok
+robo/fonte/PI.txt 372631 ok
+robo/fonte/SE.txt 306952 ok

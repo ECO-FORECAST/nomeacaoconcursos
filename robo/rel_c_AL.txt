@@ -1,60 +1,45 @@
-emendas citadas: [42, 43, 44, 45, 46, 47, 48, 50]
-=== REPROVADA Constituição de Alagoas: 287 partes, até 288, faltam [63, 66, 67, 68, 69, 107], ['faltam artigos [63, 66, 67, 68, 69, 107]', '2 linhas de fora: 32/2007). / 13/1995).', 'rubrica longa no art. 45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007: ', 'rubrica longa no art. 64: § 1º As patentes, conferidas pelo Governador do Estado, com ', 'artigo dentro do art. 104: Art. 104. O Vice-Governador substituirá o Governad', 'rubrica longa no art. 108: I - nomear e exonerar os Secretários de Estado; II - exercer'] ['86 II', '97 IX', '104 §1', '134 IV', '134 VI', '134 VIII', '145 IV', '213 V', '3 rubricas (45: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 33/2007:  | 64: § 1º As patentes, conferidas pelo Governador do Estado, com  | 108: I - nomear e exonerar os Secretários de Estado; II - exercer)']; letras 216366 -> 211949; repetidos 18
-  REP 49.XVI: XVI - o valor bruto da remuneração e do subsídio dos ocupantes de cargos, funções e empregos público ... de Justiça.. (Redação dada pela Emenda Constitucional nº 28) || XVI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administraç ... inciso aos subsídios dos Deputados Estaduais e Vereadores. (
-  REP 62.§1: § 1º A participação no lucro de exercício à conta do resultado superavitário dos balanços financeiro ... ministração da empresa, respeitado critério definido em lei. || § 1º As patentes, conferidas pelo Governador do Estado, com as prerrogativas, os direitos e os dever ... rmados, sendo-lhes privativos os títulos e postos militares.
-  REP 62.§2: § 2º Na composição dos órgãos colegiados das Autarquias, Fundações Públicas, Empresas Públicas e Soc ... s de classe, em lista tríplice constituída mediante eleição. || § 2º O militar da ativa que aceitar cargo público civil permanente, ressalvada a hipótese de cargo d ... ara a reserva, com os direitos e deveres definidos em lei. (
-  REP 82.§u: Parágrafo único. Expedida a resolução, promoverá o Poder Legislativo, junto ao órgão competente, as  ... ndo à apuração da responsabilidade do agente do ato abusivo. || Parágrafo único. com eficácia suspensa, por decisão unânime, pela ADI nº 127-2-MC, julgada pelo Plen ... cada no DJ, de 4/12/ 1992. Resultado: Aguardando julgamento.
-  REP 88.§1: § 1º Se, no caso deste artigo, a Assembleia Legislativa não se manifestar, em até quarenta e cinco d ... ação sobre os demais assuntos, para que se ultime a votação. || § 1º Indicado e justificado o pedido de urgência na mensagem enviada a Assembleia Legislativa, se es ... o constitucional determinado, até que se ultime a votação. (
-  REP 95.§7: § 7º Caso não existam, no momento da vacância do cargo, Membros do Ministério Público junto ao Tribu ... m definida neste artigo, será ela sucessivamente renovada. ( || § 7º Cumprida ordem definida neste artigo, será ela sucessivamente renovada.” ... em definida neste artigo, será ela sucessivamente renovada.”
-  REP 104: Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá na hipótese ... e impedimento e o sucederá na hipótese de vacância do cargo. || Art. 104. O Vice-Governador substituirá o Governador no caso de impedimento e o sucederá no de vacân ... vernador no caso de impedimento e o sucederá no de vacância.
-  REP 104.§1: § 1º Impedidos o Governador e o Vice-Governador do Estado, serão sucessivamente chamados ao exercíci ... va Estadual e o Presidente do Tribunal de Justiça do Estado. || § 1º Impedidos o Governador e o Vice-Governador do Estado ou vagos os respectivos cargos, serão cham ... ssembleia Legislativa e o Presidente do Tribunal de Justiça.
-  REP 104.§2: § 2º Vagos os cargos de Governador e de Vice-Governador do Estado, proceder-se-á na conformidade do  ... a preenchê-los, noventa dias após a abertura da última vaga. || § 2º Estando vago o cargo de Vice-Governador, far-se-á eleição do seu sucessor, cabendo à Assembleia ... se-á eleição do seu sucessor, cabendo à Assembleia elegê-lo.
-  FALTA 66: CONSTITUIÇÃO DO ESTADO DE ALAGOAS / Art. 66. Aos policiais militares inativados por incapacidade temporária ou defin / fica assegurado direito ao auxílio invalidez, na forma do que dispuser a lei.
-  FALTA 67: fica assegurado direito ao auxílio invalidez, na forma do que dispuser a lei. / Art. 67. O sistema de remuneração do pessoal da Polícia Militar será estabelecid / em  lei,  não  podendo  o  soldo  do  posto  de  Coronel  ser  inferior  a  quar
-  FALTA 68: Das Disposições Gerais / Art. 68. O Poder Legislativo do Estado é exercido pela Assembleia Legislativa, q / se compõe de deputados eleitos pelo povo, através de voto direto e secreto, segu
-  FALTA 69: III – a Coordenação Geral para Assuntos Legislativos. / Art. 69. A Assembleia Legislativa Estadual, reunir-se-á, anualmente, na Capital  / Estado, de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro. (Re
-  FALTA 69: REDAÇÃO ORIGINAL: / “Art. 69. A Assembleia Legislativa reunir-se-á, anualmente, na Capital do Estado / dezembro.”
-  FALTA 107: Das Atribuições do Governador e do Vice-Governador / Art. 107. Compete privativamente ao Governador do Estado: / I – nomear e exonerar os Secretários de Estado;
-  SEM ROTULO 74: 26/2002).
-  SEM ROTULO 74: 26/2002).
-  SEM ROTULO 74: 26/2002).
-  SEM ROTULO 95: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL nº 30/2003:
-  SEM ROTULO 177: 44/2019). REDAÇÃO DADA PELA EMENADA CONSTITUCINAL nº 27/2002:
-  SEM ROTULO 244: 48/2020).
-  notas 98; exemplos: ração mensal, ao Secretário de Estado, ao Deputado Estadual e ao Desembargador do Tribunal de Justiça. (Redação dada pela Emenda Constitucional nº 28) ## Art. 159-A. À Defensoria Pública é assegurada autonomia administrativa e funcional, cabendo-lhe:. (Redação dada pela Emenda Constitucional nº 32)
-  JUIZ I - (Declarado Inconstitucional, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, julgada em 12/06/2017, publicada no Diário de Justiça Eletrônico – DJE nº 126, de 13/06/2017)
-  JUIZ l, em Controle Concentrado, pelo Supremo Tribunal Federal – STF, por meio da Ação Direta de Inconstitucionalidade – ADI nº 4.766, (em sede de Embargos de Declaração), julgada em 17/10/2017, publicado no Diário de Justiça Eletrônico – DJE nº 239, de 19/10/2017)
-=== OK ADCT de Alagoas: 45 partes, até 45, faltam [], [] []; letras 28623 -> 28576; repetidos 1
-  REP 41.§4: § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao Norte: inicia-se o limite do Mu ... o-se deste limite até o limite com o Estado de Pernambuco. ( || § 4º O Município de Estrela de Alagoas terá os seguintes limites: ao Norte: niciamse o limite do Mun ... o material, deve-se interpretar o niciam-se como iniciam-se.
-  notas 7; exemplos: or cento) até a integralização de 1,5% (um e meio por cento) a partir do exercício financeiro de 2006. (Redação dada pela Emenda Constitucional nº 25) ## ontas do Estado de Alagoas, aposentar-se-ão, compulsoriamente, aos 75 (setenta e cinco) anos de idade. (Redação dada pela Emenda Constitucional nº 40)
-  DUAS REDACOES ('49', None, 'XVI', None, None) EC 28 0
-  DUAS REDACOES ('62', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('62', '§2', None, None, None) EC 0 0
-  REDACAO ANTIGA SAIU ('74', '§8', None, None, None) EC 0 < 26: § 8º As imunidades de Deputados Estaduais, subsistirão duran
-  DUAS REDACOES ('49', None, 'XVI', None, None) EC 28 0
-  DUAS REDACOES ('62', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('62', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('82', '§u', None, None, None) EC 0 0
-  DUAS REDACOES ('88', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('95', '§7', None, None, None) EC 0 0
-  DUAS REDACOES ('104', None, None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§1', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§2', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§3', None, None, None) EC 0 0
-  DUAS REDACOES ('104', '§4', None, None, None) EC 0 0
-  DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
-  DUAS REDACOES ('177', '§3', 'II', None, 'a') EC 0 0
-  DUAS REDACOES ('177', '§3', 'II', None, 'b') EC 0 0
-  DUAS REDACOES ('177', '§8', None, None, None) EC 0 0
-  DUAS REDACOES ('199', '§u', None, None, None) EC 0 0
-  DUAS REDACOES ('203', None, None, None, None) EC 0 0
-  DUAS REDACOES ('277', '§u', None, None, None) EC 0 0
-  DUAS REDACOES ('t41', '§4', None, None, None) EC 0 0
-  textos antigos tirados: 93
-  corte: ['Art. 45. Até que entre em vigor a Lei Complementar de que trata o inciso II do art. 57 da Constituição Estadual, os Desembargadores e Juízes de Direito do Tribunal de Justiça do Estado de Alagoas, os membros do Ministério Público Estadual e os Conselheiros do Tribunal de Contas do Estado de Alagoas, aposentar-se-ão, compulsori
-  cab: # ## CONSTITUIÇÃO DO ESTADO DE ALAGOAS ## NOTA:
-  longos: “§ 4º O Município de Estrela de Alagoas terá os seguintes limites: ao 
-  baixos: nº 16/1997). ## nº 14/1996).
-  CRU: respectivo cargo; / n) o desaforamento dos processos criminais; / o) a ação direta da inconstitucionalidade de lei ou de ato normativo estadual ou / municipal, lesivos a esta Constituição; / p) as incompatibilidades e suspeições, opostas e não reconhecidas, aos / Desembargadores, ao Procurador Geral da Justiça, ao Defensor Público-Geral do Estado ou / ao Corregedor Geral da Justiça; (Redação dada pela Emenda Constitucional nº 32/2007). / REDAÇÃO ORIGINAL: / “p) as incompatibilidades e suspeições, opostas e não reconhecidas, aos Desembargadores, ao Procurador Geral d / Corregedor Geral da Justiça;” / q) os embargos opostos aos seus acórdãos; / r) a argüição de descumprimento de preceito fundamental decorrente desta / Constituição. / X – processar e julgar, como órgão de Segunda Instância: / a) os recursos interpostos de atos, despachos e decisões dos Juízes de Direito, em / feitos cíveis e criminais, na conformidade da lei processual; / 70 / @@72 / CONSTITUIÇÃO DO ESTADO DE ALAGOAS / b) os recursos interpostos da aplicação de penas disciplinares pelo Presidente do
-  INICIO: 5 / @@6 / CONSTITUIÇÃO DO ESTADO DE ALAGOAS / TÍTULO I / DOS PRINCÍPIOS FUNDAMENTAIS / Art. 1º O Estado de Alagoas, constituído de Municípios autônomos, é unidade / político-administrativa da República Federativa do Brasil. / Parágrafo único. Todo poder emana do povo, que o exerce por meio de / representantes eleitos ou diretamente, nos termos da Constituição da República e desta / Constituição. / Art. 2º É finalidade do Estado de Alagoas, guardadas as diretrizes estabelecidas na / Constituição Federal, promover o bem-estar social, calcado nos princípios de liberdade / democrática, igualdade jurídica, solidariedade e justiça, cumprindo-lhe, especificamente:
-  fim: ('obs', '(Redação acrescentada pela Emenda Constitucional nº 25/2002)') / Art. 45. Até que entre em vigor a Lei Complementar de que trata o inciso II do art. 57 da Constituição Estadual, os Desembargadores e Juízes / ('obs', '(Redação acrescentada pela Emenda Constitucional nº 40/2015)')
+emendas citadas: [46, 47, 48, 49, 50, 51, 52, 53]
+=== REPROVADA Constituição de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 195293 -> 0; repetidos 283
+  REP 7.II: II - as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob  ... quelas sob domínio da União, dos Municípios ou de terceiros; || II - recusar fé aos documentos públicos; ... II - recusar fé aos documentos públicos;
+  REP 7.§u.IV: IV - estabelecer preferências entre si. ... IV - estabelecer preferências entre si. || IV - as terras devolutas não compreendidas entre as da União. ... V - as terras devolutas não compreendidas entre as da União.
+  REP 12.III: III - pelo exercício de administração própria, no que concerne ao seu peculiar interesse; ... istração própria, no que concerne ao seu peculiar interesse; || III - promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle de ... ntrole de uso, do parcelamento e da ocupação do solo urbano;
+  REP 12.IV: IV - pela instituição e pela arrecadação dos tributos de sua competência; ... tituição e pela arrecadação dos tributos de sua competência; || IV - desenvolver ações de proteção ao patrimônio histórico-cultural e ao meio ambiente, observadas a ... slações e as atividades fiscalizadoras da União e do Estado;
+  REP 12.II: II - pela eleição direta do Prefeito, do Vice-Prefeito e dos Vereadores; ... eição direta do Prefeito, do Vice-Prefeito e dos Vereadores; || II - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-e ... opulação e de proteção às pessoas portadoras de deficiência;
+  REP 12.V: V - pela organização dos serviços públicos locais. ... V - pela organização dos serviços públicos locais. || V - fomentar a produção agropecuária e organizar o abastecimento alimentar; ... produção agropecuária e organizar o abastecimento alimentar;
+  REP 12.I: I - zelar pela guarda da Constituição, das leis e das instituições democráticas e conservar o patrim ...  instituições democráticas e conservar o patrimônio público; || I - realização do planejamento municipal com a participação de entidades representativas da comunida ... tes, respeitados os prazos e as condições prescritas em lei;
+  REP 29.§u: Parágrafo único. A remuneração do Vice-Prefeito compreenderá representação correspondente à que perc ... dio equivalente a dois terços daquele que for a este devido. || Parágrafo único. O Prefeito Municipal poderá delegar as atribuições mencionadas nos incisos VI e XI  ...  os limites estabelecidos nos respectivos atos de delegação.
+  REP 29.§u.III: III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição e na Lei Org ...  e nos casos previstos nesta Constituição e na Lei Orgânica; || III - expropriação por interesse social, necessidade ou utilidade pública. ... ação por interesse social, necessidade ou utilidade pública.
+  notas 0; exemplos: 
+=== REPROVADA ADCT de Alagoas: 0 partes, até 0, faltam [], ['não achei o art. 1º'] []; letras 19233 -> 0; repetidos 0
+  notas 0; exemplos: 
+  PAR UNICO VIROU § 1º Parágrafo único. (Redação dada pela Emenda Constitucional nº
+  REDACAO ANTIGA SAIU ('t4', '§u', None, None, None) EC 0 < 38: Parágrafo único. São poderes do Estado o Legislativo, o Exec
+  DUAS REDACOES ('t7', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('t7', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('t12', None, 'III', None, None) EC 0 0
+  DUAS REDACOES ('t12', None, 'IV', None, None) EC 0 0
+  DUAS REDACOES ('t12', None, 'II', None, None) EC 0 0
+  DUAS REDACOES ('t12', None, 'V', None, None) EC 0 0
+  DUAS REDACOES ('t12', None, 'I', None, None) EC 0 0
+  DUAS REDACOES ('t29', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('t29', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', 'II', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§2', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§1', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§1', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§2', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', 'II', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', 'I', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§3', 'III', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§u', None, None, None) EC 0 0
+  DUAS REDACOES ('t30', '§u', 'IV', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§u', 'III', None, None) EC 0 0
+  DUAS REDACOES ('t30', '§u', 'I', None, None) EC 0 0
+  cab: #
+  longos: ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS (Arts. 1º a 44)...... ## § 4º O Município de Estrela de Alagoas terá os seguintes limites: Ao N ## REDAÇÃO ORIGINAL: “§ 4º O Município de Estrela de Alagoas terá os segu
+  baixos: nº 01/1990). ## referida Emenda). REDAÇÃO DADA PELA EMENDA CONSTITUCIONAL Nº 29/2003: "Parágrafo ## fundações públicas. ## prejuízo, na ordem que lhe couber, quanto à antiguidade, bem como, ao candidato  ## procedimentos que serão adotados quando houver impedimentos legais e técnicos, c
+  CRU: para abertura de créditos suplementares e contratação de operações de / crédito, inclusive por antecipação de receita, nos termos da lei. / § 9º Caberá à lei complementar estadual: / I – dispor sobre o exercício financeiro, a vigência, os prazos, a / tramitação legislativa, a elaboração e a organização do plano plurianual, / da lei de diretrizes orçamentárias e da lei orçamentária anual; / REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCINAL Nº / 42/2019: “III – dispor sobre critérios para a execução equitativa, além de / II – estabelecer normas de gestão financeira e patrimonial da / administração direta e indireta, bem como condições para a instituição e / funcionamento de fundos; e / III – dispor sobre critérios para a execução equitativa, além de / procedimentos que serão adotados quando houver impedimentos legais / e técnicos, cumprimento de restos a pagar e limitação das programações / de caráter obrigatório, para a realização no disposto no § 14 do art. 177. / (Redação dada pela Emenda Constitucional nº 53/2026). / 112 / @@113 / procedimentos que serão adotados quando houver impedimentos legais e técnicos, / cumprimento de restos a pagar e limitação das programações de caráter obrigatório,
+  INICIO: EMENDA CONSTITUCIONAL N° 38, de 2010...................................................... / EMENDA CONSTITUCIONAL N° 37, de 2010...................................................... / EMENDA CONSTITUCIONAL N° 39, de 2014...................................................... / EMENDA CONSTITUCIONAL N° 53, de 2024...................................................... / @@15 / Art. 1º O Estado de Alagoas, constituído de Municípios / autônomos, é unidade político-administrativa da República Federativa / do Brasil. / Art. 2º É finalidade do Estado de Alagoas, guardadas as diretrizes / estabelecidas na Constituição Federal, promover o bem-estar social, / calcado nos princípios de liberdade democrática, igualdade jurídica, / solidariedade e justiça, cumprindo-lhe, especificamente: / TÍTULO I
+  fim: ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)') / IV – a partir de 01/07/2023: 100% (cem por cento) do subsídio mensal, em espécie, do limite fixado no inciso XVI do art. 49 da Constituição  / ('obs', '(Redação acrescentada pela Emenda Constitucional nº 50/2022)') / Maceió, 05/10/1989 EMENDAS À CONSTITUIÇÃO DO ESTADO DE ALAGOAS Art. 1º O artigo 69 da Constituição do Estado de Alagoas passará a ter a segu / SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA / ESTADUAL, em Maceió, 14/11/1990. EMENDA CONSTITUCIONAL nº 1/90 ALTERA A REDAÇÃO DO ARTIGO 69 DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS. / A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE
