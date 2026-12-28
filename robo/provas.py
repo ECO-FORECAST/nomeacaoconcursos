@@ -64,6 +64,7 @@ def itens_ce(pdf,N,n=0):
             if not cmd or x>7:cmd.append(t)
             else:cmd[-1]=junta(cmd[-1],t)
     return I
+NA=[5]
 def itens_me(pdf,N,n=0):
     """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
     I=[];cur=None;cmd=[];alt=None;rec=0
@@ -76,10 +77,10 @@ def itens_me(pdf,N,n=0):
             f=l[0][4].strip('()')
             if t.isupper() and len(t)<90 and x>14 and not re.search(r'\d',t):continue   # nome da matéria
             if cur is not None and len(cur['o'])==1 and x<8 and f!='B':cur['q']+='\nA '+cur['o'].pop();alt=None   # não era a alternativa A, era parágrafo do enunciado
-            if cur is not None and len(cur['o'])<5 and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
+            if cur is not None and len(cur['o'])<NA[0] and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
                 cur['o'].append('');ant=l[0]
                 for w in l[1:]:
-                    if len(cur['o'])<5 and w[4]=='ABCDE'[len(cur['o'])] and w[0]-ant[2]>6 and cur['o'][-1]:cur['o'].append('')
+                    if len(cur['o'])<NA[0] and w[4]=='ABCDE'[len(cur['o'])] and w[0]-ant[2]>6 and cur['o'][-1]:cur['o'].append('')
                     else:cur['o'][-1]=(cur['o'][-1]+' '+w[4]).strip()
                     ant=w
                 alt=1
@@ -105,13 +106,18 @@ def gabarito(pdf):
         a,b=a.split(),b.split();b=b[:len(a)];assert len(a)==len(b),(a,b);g.update((int(i),x) for i,x in zip(a,b) if x not in'0*' and int(i))
     return g,bool(re.search('DEFINITIVO',t))
 def le(p):
-    I=[];g={};e=[];n0=p.get('ini',0);ME=p['tipo']=='ME'
+    I=[];g={};e=[];n0=p.get('ini',0);ME=p.get('tipo')=='ME'
     for P in p.get('partes') or [p]:
         for k in('pdf','gab'):open(f'/tmp/{k}.pdf','wb').write(baixa(P[k]))
         t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
         av=next((m for m in re.finditer(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t) if re.search(r'material|caderno|didátic|citada|desta prova|total ou parcial',m[0],re.I)),None);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
         if av and re.search(r'proibid|vedad',av[0],re.I):diz('  A BANCA PROÍBE A REPRODUÇÃO: não publicada');return None
-        f=itens_me if ME else itens_ce;G,df=gabarito('/tmp/gab.pdf');N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
+        G,df=gabarito('/tmp/gab.pdf')
+        if 'n' not in P:   # tamanho e tipo saem do gabarito
+            if not G:diz('   gabarito ilegível:',repr(subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/gab.pdf','-'],capture_output=True,text=True).stdout[:300]));return None
+            ME=bool(set(G.values())&set('ABD'));n0=min(G)-1;P['n']=max(G)-n0
+        NA[0]=4 if ME and 'E' not in G.values() else 5
+        f=itens_me if ME else itens_ce;N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
@@ -125,7 +131,7 @@ def le(p):
     for q in I:
         if len(q['q'])<(15 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):e.append(f"item {q['n']}: {q['q'][-60:]!r}")
         if not ME and len(q['tx'])<25:e.append(f"item {q['n']}: comando {q['tx'][-60:]!r}")
-        if ME and (len(q['o'])!=5 or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
+        if ME and (len(q['o'])!=NA[0] or not all(q['o'])):e.append(f"questão {q['n']}: {len(q['o'])} alternativas: {q['q'][-40:]!r}")
     f=f"robo/com-{p['arq']}.json";C=json.load(open(f)) if os.path.exists(f) else {}
     for q in I:
         x=g.get(q['n']);q.update(anu=1,c=None) if x=='X' else q.update(c='ABCDE'.index(x) if ME and x else {'C':0,'E':1}.get(x))
@@ -147,8 +153,8 @@ if __name__=='__main__':
     FE=json.load(open('robo/feitas.json')) if os.path.exists('robo/feitas.json') else {};NV={}
     L=json.load(open('robo/provas_lista.json'))
     for p in L:
-        s=f"questoes/{p['arq']}.json";c=f"robo/com-{p['arq']}.json"
-        h=hashlib.sha1((VER+json.dumps(p,sort_keys=True)+(open(c).read() if os.path.exists(c) else '')).encode()).hexdigest()[:12]
+        p0=json.dumps(p,sort_keys=True);s=f"questoes/{p['arq']}.json";c=f"robo/com-{p['arq']}.json"
+        h=hashlib.sha1((VER+p0+(open(c).read() if os.path.exists(c) else '')).encode()).hexdigest()[:12]
         if FE.get(p['arq'])==h and os.path.exists(s):diz(p['arq'],'sem mudança');continue
         try:
             I=le(p)
@@ -171,7 +177,11 @@ if __name__=='__main__':
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
     for p in L:
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':p['n']})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':len(json.load(open(s))['itens'])})
+    # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
+    MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
+    for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)] for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
+    json.dump({'m':MS,'s':SS,'p':{p['arq']:z for p,z in zip(ix,RZ)}},open('questoes/resumo.json','w'),ensure_ascii=False,separators=(',',':'))
     json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0);json.dump(FE,open('robo/feitas.json','w'),indent=0)
     diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas')
     open('robo/rel_provas.txt','w').write('\n'.join(R))
