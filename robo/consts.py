@@ -399,15 +399,16 @@ def aplica(P,EM,f):
             if re.match('(?i)ATO DAS DISPOSI',l):sc='t'
             k=rot(l)
             if k and not CB.match(l):esc[k[0]]=k[1] if k[0] else sc+k[1];esc[k[0]+1:]=[None]*(4-k[0]);pos['.'.join(x for x in esc if x)]=i
-        i=pos[c.strip('+')];mais='+' in c;n=rot(P[i])[0]
-        rev=t in('REV',);txt=rot(P[i])[2].strip()+' ' if rev else t
+        i=pos[c.strip('+*')];mais='+' in c;n=rot(P[i])[0]
+        rev=isinstance(t,str) and t=='REV';txt=rot(P[i])[2].strip()+' ' if rev else t
         o=('obs','') if not e else ('obs',f"({'Revogado' if rev else 'Incluído' if mais else 'Redação dada'} pela Emenda Constitucional nº {e}, de {d})")
         j=i+1
         while j<len(P) and isinstance(P[j],tuple):j+=1
-        if mais or rev:
+        if mais or rev or '*' in c:
             while j<len(P) and (isinstance(P[j],tuple) or (q:=rot(P[j])) and q[0]>n):j+=1
         f.fora.append(f'EMENDA {e} {c}: '+(str(P[i:j])[:160] if not mais else ''))
-        if isinstance(t,list):P[j:j]=[t[0],('obs',o[1].replace('(Incl','(Artigo incl')),*t[1:]]
+        if isinstance(t,list) and '*' in c:P[i:j]=[t[0],o,*t[1:]]
+        elif isinstance(t,list):P[j:j]=[t[0],('obs',o[1].replace('(Incl','(Artigo incl')),*t[1:]]
         elif mais:P[j:j]=[t,o] if e else [t]
         elif rev:P[i:j]=[txt.strip()+' '+o[1]]
         else:P[i:j]=[t,o] if e else [t]
@@ -950,6 +951,135 @@ EMD['AP']=[('117','Art. 117. A eleição do Governador e do Vice-Governador do E
  ('176.§11','§ 11. As programações orçamentárias previstas nos §§ 8º e 8º-A deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica.',72,'27/11/2026'),
  ('176.§12','§ 12. Para fins de cumprimento do disposto nos §§ 8º, 9º, 10 e 11 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes.',72,'27/11/2026')]
 PRONTOS['AP']=AP;PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']];UF['AP']=['https://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf']
+def RS(L):
+    """texto consolidado pela Assembleia gaúcha (EC 86), com o inconstitucional riscado"""
+    f=RS;f.log=[];O=[];i=0
+    while i<len(L):
+        l=re.sub(r'\s+',' ',L[i].replace('⟦(⟧','(')).strip();i+=1
+        if re.fullmatch(r'⟦\s*(?:Seção|Subseção|SEÇÃO|CAPÍTULO)\b[^⟧]*⟧',l):
+            x=[l]
+            while i<len(L) and not rot(re.sub('[⟦⟧]','',L[i])) and not CB.match(re.sub('[⟦⟧]','',L[i])):x.append(L[i]);i+=1
+            f.log.append('TITULO SUPRIMIDO '+' / '.join(x)[:180]);continue
+        l=re.sub(r'⟧(\s*)⟦',r'\1',l);m=re.match(r'^((?:Art\. ?\d+[.º]*(?:-[A-Z])?\.?|§ ?\d+[.º]*|Parágrafo único\.?|[IVXLC]+ ?-|[a-z]\))\s*)⟦([^⟧]*)⟧(\W*)$',l)
+        if m:f.log.append('RISCADO INTEIRO '+l[:80]);l='⟦'+m[1]+m[2]+'⟧'
+        if l:O.append(l)
+    O[0]='PREÂMBULO'
+    return corta(limpa(O,f,JUIZG),r'(?i)^Porto Alegre, ',f=f)
+NCE=r'\((?:Reda|Inser|Inclu|Acres|Revog|Supr|Renum|Alter|Decl|Parágrafo|Decis)'
+def preCE(L,f):
+    """tira as 170 notas de rodapé da compilação e as chamadas delas no texto"""
+    O=[];n=1;i=0;f.notas=[];f.ch=[];fim=lambda l:re.search(r'(?:\.|[Aa]nexo I{1,3})\s*$',l)
+    while i<len(L):
+        l=L[i].rstrip()
+        if i>700 and re.match(rf'^{n}\s+(?=[A-Z(])',l):
+            x=[l];i+=1
+            while i<len(L) and len(x)<7 and (not fim(x[-1]) or re.match(r'^\s*(?:V ?er |Posteriormente)',L[i])):x.append(L[i].rstrip());i+=1
+            f.notas.append(f'{n}: '+' '.join(x)[-150:]) if len(x)>2 or not re.search('[Aa]nexo I|Belt',x[-1]) else None
+            n+=1;continue
+        O.append(l);i+=1
+    def ch(l):
+        def g(m):f.ch.append(m[0]);return ''
+        return re.sub(r'(?:(?<=[A-Za-zà-ú)”"][.;,:])|(?<=[a-zà-ú)”"]))(?<!art\.)(?<!arts\.)(?<!nº\.)\d{1,3}(?=\s*$|\s+[A-ZÀ-Ú(–])',g,l)
+    O=[ch(l) if not l.startswith('@@') and not re.match(r'^\d+\s+\|',l) else l for l in O];f.nn=n-1;return O
+def CE(L):
+    """compilação da Assembleia do Ceará (EC 126), em que cada redação nova vem logo depois da antiga"""
+    f=CE;f.log=[];M=[]
+    for l in preCE(L,f):
+        l=re.sub(LETRA,r'\1-\2.',l)
+        if M and re.match(r'^\W*TRANSIT[OÓ]RIAS\W*$',l) and re.match(r'^\W*(ATO )?(DAS )?DISPOSI[CÇ][OÕ]ES CONSTITUCIONAIS\W*$',M[-1]):M[-1]='ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS';continue
+        M.append(l)
+    O=paragrafos(M,f);i1=next(i for i,l in enumerate(O) if (k:=rot(l)) and k[0]==0 and k[1]=='1' and len(l)>60);a=max(i for i in range(i1) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',O[i]))
+    if len(O[a])>14:O[a:a+1]=['PREÂMBULO',re.sub(r'(?i)^\W*PRE[AÂ]MBULO\W*','',O[a])]
+    O=O[a:];O[0]='PREÂMBULO';z=next(i for i,l in enumerate(O) if i>1500 and re.match(r'^Fortaleza, (?:aos )?5 de outubro',l));O=O[:z]
+    q=next(i for i,l in enumerate(O) if i>1000 and re.match('^ATO DAS DISPOSI',l) and any((k:=rot(x)) and k[1]=='1' for x in O[i+1:i+4]))
+    P=[];esc=[None]*5;sc=''      # P: [caminho, texto]
+    for i,l in enumerate(O):
+        l=re.sub(r'('+NCE+r'[^()]*(?:\([^()]*\)[^()]*)*\))\s*\.+',r'\1',l)
+        if l.count('(')>l.count(')') and re.search(r'\d{4}\W*$',l):l=l.rstrip('. ')+')'
+        if i==q:sc='t';esc=[None]*5;P.append([None,'ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS']);continue
+        k=rot(l)
+        if not k or CB.match(l):P.append([None,l]);continue
+        esc[k[0]]=k[1] if k[0] else sc+k[1];esc[k[0]+1:]=[None]*(4-k[0]);c=tuple(esc);r=k[3].strip(' .–-')
+        m=re.match(r'(?i)^\(\s*(?:revogad|suprimid)[oa]s?\s*\)[\s.]*(\(.*\))?',r)
+        if m:l=k[2].strip()+' '+(m[1] or '(Revogado)')
+        m=re.match(r'(?i)^\(\s*declarad[oa] inconstitucional.*?\)[\s.]*\(Decisão[^()]*?ADI (nº [\d.,/-]+?),? (?:no|na|em|do) .*?(?:dia )?(\d.*? de \d{4})',r)
+        if m:l=k[2].strip()+f' (Declarado inconstitucional pelo Supremo Tribunal Federal: ADI {m[1].strip(",")}, decisão de {dt(m[2])})'
+        elif re.match(r'(?i)^\(\s*declarad',r):f.log.append('DECLARADO SEM DECISÃO '+l[:160])
+        A=next((j for j in range(len(P)-1,-1,-1) if P[j][0] and P[j][0][0]==c[0] and not any(P[j][0][1:])),None)
+        dentro=lambda d,c:d and all(x is None or x==y for x,y in zip(c,d))
+        if k[0]==0:
+            v=[j for j in range(len(P)) if P[j][0] and P[j][0][0]==c[0]]
+            if v and any(p[0] and p[0][0]!=c[0] for p in P[v[0]:]):f.log.append('ARTIGO LONGE '+l[:60])
+            if v:
+                if len(v)>1:f.log.append(f'TROCA {c[0]}: saem {len(v)-1} filhos: '+' / '.join(P[j][1][:26] for j in v[1:6]))
+                P=[p for j,p in enumerate(P) if j not in v]
+        elif A is not None:
+            v=[j for j in range(A,len(P)) if dentro(P[j][0],c)]
+            if v:
+                if len(v)>1:f.log.append(f'TROCA {".".join(x for x in c if x)}: saem {len(v)-1} filhos: '+' / '.join(P[j][1][:26] for j in v[1:6]))
+                P=[p for j,p in enumerate(P) if j not in v]
+            if c[1]=='§1' and not any(c[2:]):
+                v=[j for j in range(A,len(P)) if P[j][0] and P[j][0][0]==c[0] and P[j][0][1]=='§u']
+                if v:f.log.append(f'PARÁGRAFO ÚNICO SAIU {c[0]}: '+P[v[0]][1][:60]);P=[p for j,p in enumerate(P) if j not in v]
+            if c[1]=='§u' and not any(c[2:]) and any(P[j][0] and P[j][0][0]==c[0] and P[j][0][1]=='§1' for j in range(A,len(P))):f.log.append(f'§ 1º E PARÁGRAFO ÚNICO {c[0]}')
+        else:f.log.append('SEM ARTIGO '+l[:60])
+        P.append([c,l])
+    R=[];mor=None
+    for c,l in P:
+        if c and mor and all(x is None or x==y for x,y in zip(mor,c)):
+            if not re.search(r'(?i)\((?:revogad|suprimid|declarad)[oa]',l[:60]):f.log.append('FILHO DE REVOGADO SAIU '+l[:70])
+            continue
+        mor=c if c and re.match(r'(?i)^\W*\((?:revogad|suprimid|declarado incons)',rot(l)[3]) else None if c else mor
+        R.append(l)
+    f.longos=[l[:70] for l in R if len(l)>1700][:12]
+    P=limpa(R,f,JUIZG);aplica(P,EMD['CE'],f)
+    return corta(P,r'(?i)^Fortaleza, ',f=f)
+_7,_8='15/12/2026',137
+EMD['CE']=[('330.§2','§ 2º São segurados obrigatórios do Regime Geral de Previdência Social os titulares de mandato eletivo estadual ou municipal, salvo se vinculados a regime próprio de previdência social, na forma da legislação específica.',127,'07/05/2025'),
+ ('248.§2+','§ 3º O Estado promoverá políticas públicas de incentivo e apoio à saúde mental, com o objetivo de prevenir, diagnosticar e tratar os transtornos mentais, bem como promover a saúde mental e o bem-estar da população.',128,'21/05/2025'),
+ ('132*','Art. 132. O Conselho Superior do Ministério Público, sob a presidência do Procurador-Geral de Justiça, exercerá o controle hierárquico de ordem administrativa e disciplinar sobre todos os membros da instituição e será constituído por membros do Ministério Público, observados os limites e as condições previstos em lei complementar.',129,'26/08/2025'),
+ ('t42*','Art. 42. Fica instituído o Novo Regime Fiscal no âmbito dos orçamentos Fiscal e da Seguridade Social do Estado, que vigorará por 15 (quinze) exercícios financeiros, nos termos dos arts. 43 a 49 deste Ato das Disposições Constitucionais Transitórias.',130,'25/09/2025'),
+ ('t43.§9.II+','III - despesas relativas à Segurança Pública – correspondente a despesas da Função 06 – Segurança Pública, definida na Portaria SOF/SETO/ME nº 42, de 14 de abril de 1999, referente aos exercícios financeiros de 2025 e 2026.',130,'25/09/2025'),
+ ('t43.§10+','§ 11. Em razão do disposto no inciso III do § 9º deste artigo, o limite individualizado para o exercício de 2027 corresponderá ao limite de cada Poder ou instituição calculado para o exercício anterior, considerando apenas o que dispõem os incisos I e II do § 9º e observando a atualização entre 7% (sete por cento) e as alternativas dispostas no inciso II do § 1º deste artigo, conforme definido na Lei de Diretrizes Orçamentárias.',130,'25/09/2025'),
+ ('t43.§11+','§ 12. A partir de 2028, o limite individualizado para o exercício corresponderá ao limite de cada Poder ou instituição calculado para o exercício anterior, considerando apenas o que dispõem os incisos I e II do § 9º, e observando a regra de atualização do inciso II do § 1º deste artigo.',130,'25/09/2025'),
+ ('14.XX+','XXI - garantia progressiva do direito à internet segura e livre como ferramenta de acesso à informação, educação e participação cívico-democrática.',131,'16/10/2025'),
+ ('56*','Art. 56. As Comissões Parlamentares de Inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos na lei e no regimento interno da Assembleia Legislativa, serão criadas mediante requerimento de, no mínimo, um terço de seus membros, para apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.',133,'05/11/2025'),
+ ('209+',['Art. 209-A. O orçamento público contará com dotações destinadas à implementação de políticas, de programas e de ações de atenção à primeira infância.','Parágrafo único. O disposto neste artigo poderá abranger iniciativas na área da educação, da saúde e da assistência social, além de outras ações intersetoriais que tenham as crianças de até 6 (seis) anos de idade ou suas famílias como beneficiárias diretas, sem prejuízo de outras medidas prioritárias, de acordo com a Lei Federal nº 13.257, de 8 de março de 2016.'],134,'05/11/2025'),
+ ('153-A.§5+','§ 6º As carreiras específicas da Administração Fazendária são compostas por cargos cujos ocupantes, para todos os efeitos legais, são considerados autoridades fiscais integrantes da Administração tributária do Estado, com competência cumulativa para fiscalizar o cumprimento de obrigações tributárias principais e acessórias e para constituir o crédito tributário, especialmente no que se refere ao imposto de competência compartilhada de que trata o art. 156-A da Constituição Federal e à hipótese de delegação prevista no § 7º deste artigo, observado o disposto em lei complementar nacional que disponha sobre o referido tributo e os termos da lei orgânica de que trata o § 1º.',_8,_7),
+ ('153-A.§6+','§ 7º Nos processos fiscais de pequeno valor, assim considerados aqueles cujo lançamento não supere limite único estabelecido em legislação nacional específica, a Administração Fazendária do Estado do Ceará poderá celebrar convênio com a Receita Federal do Brasil – RFB e as administrações tributárias dos demais Estados, do Distrito Federal e dos Municípios para delegação recíproca das atividades de fiscalização e lançamento do Imposto sobre Bens e Serviços – IBS e a Contribuição sobre Bens e Serviços – CBS de que tratam, respectivamente, os arts. 156-A e 195, inciso V, da Constituição Federal.',_8,_7),
+ ('153-A.§7+','§ 8º A Administração Fazendária disporá dos meios necessários e da estrutura tributária, administrativa, tecnológica, normativa, orçamentária e financeira para atender ao modelo tributário instituído pela Emenda à Constituição Federal nº 132, de 20 de dezembro de 2023, observadas as suas regulamentações posteriores.',_8,_7),
+ ('153-A.§8+','§ 9º A cessão dos integrantes da Administração Fazendária para atuarem no Comitê Gestor do Imposto sobre Bens e Serviços observará o disposto no art. 202-F desta Constituição.',_8,_7),
+ ('153-A+','Art. 153-B. A lei orgânica de que trata o § 1º do art. 153-A observará o disposto em lei complementar nacional que estabeleça normas gerais aplicáveis às administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, prevista no § 17 do art. 37 da Constituição Federal, acrescentado pelo art. 3º da Emenda Constitucional nº 132, de 2023, não podendo restringir ou afastar os direitos, os deveres, as garantias e as prerrogativas nela previstos.',_8,_7),
+ ('154.§15+','§ 16. A aplicação do disposto no inciso XI do caput do art. 37 da Constituição Federal aos servidores de carreira da Administração Fazendária dar-se-á conforme previsão contida no § 18 do referido artigo, acrescentado pelo art. 3º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.',_8,_7),
+ ('192.§2+','§ 3º A previsão do § 1º deste artigo não se aplica ao imposto de competência compartilhada referido no art. 202-B desta Constituição, que incidirá, relativamente às operações envolvendo sociedades cooperativas, na forma da lei complementar nacional de que trata o art. 156-A, § 6º, inciso III, da Constituição Federal e que também definirá, por força da alínea “a” do mesmo dispositivo, as hipóteses em que o imposto não incidirá sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si quando associadas para a consecução dos objetivos sociais.',_8,_7),
+ ('195+','Parágrafo único. O disposto no caput deste artigo não se aplica ao processo administrativo fiscal relativo ao Imposto sobre Bens e Serviços de que trata o art. 156-A da Constituição Federal, a ser disciplinado por lei complementar nacional, conforme o § 5º, inciso VII, do referido artigo.',_8,_7),
+ ('195+','Art. 195-A. Lei de iniciativa do Poder Executivo estabelecerá os critérios para a aplicação dos recursos que o Estado receber da União provenientes do Fundo Nacional de Desenvolvimento Regional, instituído pelo art. 159-A da Constituição Federal, com o objetivo de reduzir as desigualdades regionais e sociais, observado o disposto na Constituição Federal.',_8,_7),
+ ('195-A+',['Art. 195-B. O Estado poderá prever, por meio da lei específica a que se refere o art. 48, § 4º, da Lei Complementar Federal nº 227, de 13 de janeiro de 2026, percentual da arrecadação corrente do Imposto sobre Bens e Serviços de que trata o art. 156-A da Constituição Federal, a ser utilizado em programas de incentivo à cidadania fiscal, por meio de estímulo à exigência, pelos consumidores, da emissão de documentos fiscais.','Parágrafo único. Observados os critérios estabelecidos pelo Comitê Gestor do Imposto sobre Bens e Serviços, os programas de que trata o caput deste artigo terão como objetivo a destinação às pessoas físicas de parcela do imposto incidente sobre as suas aquisições que não geram direito a crédito, podendo haver a possibilidade de destinação a entidades de direito privado sem fins lucrativos que prestem serviços de interesse público e atendam às seguintes condições:','I - sejam previamente cadastradas no Estado; e','II - sejam indicadas pela pessoa física adquirente do bem ou serviço.'],_8,_7),
+ ('196.I.c','c) a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados aqueles previstos no art. 155, § 6º, inciso III, da Constituição Federal;',_8,_7),
+ ('196.§1','§ 1º A competência para a instituição do imposto referido na alínea “a” do inciso I do caput deste artigo, quando se tratar das hipóteses previstas no inciso III do § 1º do art. 155 da Constituição Federal, será regulada em lei complementar nacional.',_8,_7),
+ ('197.II*','II - relativamente a bens móveis, títulos e créditos, quando nele tiver domicílio o doador ou era domiciliado o de cujus.',_8,_7),
+ ('198*',['Art. 198. Pertencem aos Municípios:','I - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios;','II - 25% (vinte e cinco por cento) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, observados os critérios previstos no § 1º do art. 158 da Constituição Federal para definição da parcela de receita que caberá ao Município;','III - 25% (vinte e cinco por cento) do produto da arrecadação do imposto previsto no art. 156-A da Constituição Federal distribuída ao Estado, observados os critérios previstos em seu art. 158, § 2º, para definição da parcela de receita que caberá ao Município;','IV - 25% (vinte e cinco por cento) dos recursos que o Estado receber em razão do disposto no inciso II do caput do art. 159 da Constituição Federal, observados os critérios previstos no § 3º do mesmo artigo;','V - 25% (vinte e cinco por cento) do montante que o Estado receber dos recursos de que trata o inciso III do caput do art. 159 da Constituição Federal, observado o disposto no § 4º do mesmo artigo.','§ 1º O repasse dos recursos que deva ser efetuado pelo Estado aos Municípios ocorrerá nos prazos previstos na legislação, sob pena de responsabilização na forma da lei.','§ 2º O Estado informará ao Comitê Gestor do Imposto sobre Bens e Serviços, na forma e no prazo previstos em legislação nacional, os coeficientes de participação de cada Município a serem considerados na distribuição dos recursos de que trata o inciso III do caput deste artigo.'],_8,_7),
+ ('199.V*','V - caberá ao Estado fixar as suas alíquotas, observado o disposto no art. 155, § 2º, incisos IV a VI, e § 4º, inciso IV, da Constituição Federal;',_8,_7),
+ ('199.VI','REV',_8,_7),
+ ('199.VII*',['VII - sem prejuízo do disposto nos incisos I a III do § 4º do art. 155 da Constituição Federal, nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto:','a) localizado em outro Estado, adotar-se-á a alíquota interestadual; e','b) nos casos em que o destinatário estiver localizado no Estado do Ceará, caberá a este o imposto correspondente à diferença entre a sua alíquota interna e a alíquota interestadual;'],_8,_7),
+ ('199.VIII*','VIII - incidirá, ainda, sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado quando neste estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, do bem ou serviço;',_8,_7),
+ ('199.IX.a','a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores;',_8,_7),
+ ('199.XII+','§ 1º As alíquotas e os incentivos e benefícios financeiros ou fiscais referentes ao imposto de que trata este artigo serão reduzidos de modo a se adequarem aos limites definidos de acordo com o que dispuser a Constituição Federal quanto à fase de transição para a cobrança integral do Imposto sobre Bens e Serviços de que trata o art. 156-A da Constituição Federal.',_8,_7),
+ ('199.§1+','§ 2º Fica vedada a prorrogação dos prazos de que trata o art. 3º, §§ 2º e 2º-A, da Lei Complementar Federal nº 160, de 7 de agosto de 2017.',_8,_7),
+ ('199.§2+','§ 3º O disposto no inciso XII do caput deste artigo aplica-se, ainda, ao imposto de competência compartilhada de que trata o art. 156-A da Constituição Federal.',_8,_7),
+ ('199.§3+','§ 4º Salvo disposição em contrário amparada pela Constituição Federal, fica extinto, a partir de 2033, o imposto de que trata este artigo.',_8,_7),
+ ('202*',['Art. 202. Compete aos Municípios instituir impostos sobre:','I - propriedade predial e territorial urbana;','II - transmissão “inter vivos”, a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;','III - serviços de qualquer natureza, não compreendidos no art. 155, inciso II, da Constituição Federal, definidos em lei complementar nacional.','§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, da Constituição Federal, o imposto previsto no inciso I do caput deste artigo poderá:','I - ser progressivo em razão do valor do imóvel;','II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;','III - ter sua base de cálculo atualizada pelo Poder Executivo municipal, conforme critérios estabelecidos em lei do respectivo Município.','§ 2º O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea “b” do inciso VI do caput do art. 150 da Constituição Federal sejam apenas locatárias do bem imóvel.','§ 3º O imposto previsto no inciso II do caput deste artigo:','I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, a locação de bens imóveis ou o arrendamento mercantil;','II - compete ao Município da situação do bem.','§ 4º Salvo disposição em contrário amparada pela Constituição Federal, fica extinto, a partir de 2033, o imposto de que trata o inciso III do caput deste artigo.'],_8,_7),
+ ('202+',['Art. 202-A. Em conformidade com o art. 149-A da Constituição Federal, e observados os incisos I e III do caput de seu art. 150, os Municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos.','§ 1º Para os fins do disposto neste artigo, considera-se:','I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital; e','II - custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.','§ 2º É facultada a cobrança da contribuição a que se refere este artigo na fatura de consumo de energia elétrica.',
+  'CAPÍTULO III-A','DO IMPOSTO DE COMPETÊNCIA COMPARTILHADA ENTRE ESTADOS, DISTRITO FEDERAL E MUNICÍPIOS',
+  'Art. 202-B. O Imposto sobre Bens e Serviços de que trata o art. 156-A da Constituição Federal será de competência compartilhada entre o Estado do Ceará, os demais Estados, o Distrito Federal e os Municípios. (Artigo incluído pela Emenda Constitucional nº 137, de 15/12/2026)','Parágrafo único. A instituição, a cobrança e a arrecadação do imposto referido no caput deste artigo observarão a Constituição Federal e a legislação tributária editada em decorrência de suas disposições, devendo ser preservadas, no âmbito do Estado, a neutralidade do imposto bem como a unicidade e a uniformidade da legislação vigente em todo o território nacional, sem prejuízo do exercício da competência legislativa de que trata o art. 202-C desta Constituição.',
+  'Art. 202-C. A alíquota do imposto será estabelecida em lei ordinária específica do Estado, devendo ser a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, ressalvadas as exceções previstas na Constituição Federal e na legislação tributária editada em decorrência de suas disposições. (Artigo incluído pela Emenda Constitucional nº 137, de 15/12/2026)','§ 1º Inexistindo a alíquota de que trata o caput deste artigo, esta corresponderá àquela fixada em resolução do Senado Federal como alíquota de referência para o Estado.','§ 2º A lei ordinária de que trata o caput deste artigo poderá estabelecer que a alíquota do imposto:','I - vincule-se à alíquota de referência do Estado fixada em resolução do Senado Federal, por meio de acréscimo ou decréscimo de pontos percentuais;','II - não se vincule à alíquota de referência prevista no inciso I deste parágrafo, definindo outra a ser aplicada.',
+  'Art. 202-D. O Estado não concederá incentivos e benefícios financeiros ou fiscais relativos ao imposto ou a regimes específicos, diferenciados ou favorecidos de tributação, observado o disposto no art. 156-A, § 1º, inciso X, da Constituição Federal. (Artigo incluído pela Emenda Constitucional nº 137, de 15/12/2026)',
+  'Art. 202-E. A distribuição do produto da arrecadação do imposto observará as disposições da Constituição Federal e da lei complementar nacional de que trata o seu art. 156-A, § 5º, inciso I. (Artigo incluído pela Emenda Constitucional nº 137, de 15/12/2026)',
+  'Art. 202-F. O Estado do Ceará exercerá, de forma integrada com os demais Estados, o Distrito Federal e os Municípios, exclusivamente por meio do Comitê Gestor do Imposto sobre Bens e Serviços, as competências administrativas de que trata o art. 156-B da Constituição Federal, devendo indicar, na forma prevista no mesmo artigo, seus representantes e membros que irão compor o referido Comitê. (Artigo incluído pela Emenda Constitucional nº 137, de 15/12/2026)','§ 1º Poderão ser cedidos pelo Estado servidores efetivos integrantes da carreira de Administração Fazendária, referidos no inciso II do caput do art. 153-A, desta Constituição, e da Procuradoria-Geral do Estado, para atuarem no Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do seu regimento interno.','§ 2º As vantagens remuneratórias ou indenizatórias eventualmente devidas aos membros indicados pelo Estado e aos servidores cedidos observarão a Constituição Federal, a legislação complementar nacional, a legislação estadual aplicável e os limites remuneratórios constitucionais.','§ 3º Independentemente de cessão, poderão ser disponibilizados servidores das carreiras de que trata o caput deste artigo para atuarem provisoriamente na entidade até a data prevista em lei complementar nacional, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao Estado, inclusive no que tange ao ônus remuneratório e demais encargos legais.','§ 4º A Procuradoria-Geral do Estado promoverá a representação e a defesa jurídica da Fazenda Pública perante os órgãos de julgamento integrantes do Comitê Gestor do Imposto sobre Bens e Serviços.','§ 5º O Estado do Ceará, em conjunto com os demais Estados, o Distrito Federal e os Municípios, exercerão o controle externo do Comitê Gestor, em conformidade com o art. 156-B, § 2º, inciso IV, da Constituição Federal, sem prejuízo do disposto na legislação nacional aplicável.','§ 6º A retenção de recursos destinados ao financiamento do Comitê Gestor observará a legislação complementar nacional aplicável e as normas constitucionais, legais e orçamentárias pertinentes.'],_8,_7),
+ ('t50+',['Art. 51. Até que seja realizado o aporte da União para custeio das despesas necessárias à atuação do Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços, essas serão custeadas pelo Estado juntamente com os demais entes de origem dos seus respectivos membros, devendo as despesas serem ressarcidas na forma prevista em lei complementar nacional.','Parágrafo único. O custeio pelo Estado dependerá de dotação orçamentária própria, na forma da legislação pertinente.'],_8,_7),
+ ('t51+',['Art. 52. Excepcionalmente, no ano de 2026, os Poderes ou os órgãos de que trata o caput do art. 43 deste Ato das Disposições Constitucionais Transitórias poderão remanejar, para acrescer ao limite individualizado de despesas primárias correntes previsto para o referido exercício, parte do respectivo valor de limite individualizado projetado para o exercício de 2027.','Parágrafo único. O remanejamento de que trata o caput deste artigo:','I - implicará redução, na exata proporção, do limite individualizado previsto para o Poder ou órgão demandante, no exercício de 2027;','II - dependerá da aquiescência formal do Poder ou órgão demandante e será formalizado por Decreto do Poder Executivo.'],138,'15/12/2026')]
+PRONTOS['RS']=RS;PRONTOS['CE']=CE
+ARQ['RS']='https://www2.al.rs.gov.br/dal/LinkClick.aspx?fileticket=AixRs5bbgtw%3D&tabid=3683&mid=5359';UF['RS']=[ARQ['RS']]
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
 CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO','RJ','AP'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
@@ -1006,6 +1136,7 @@ def consts(g,S,rel,dia,publica=True):
             if getattr(f,'risc',0):R.append('  riscados: '+' ## '.join(f.risc))
             if getattr(f,'parte',0):R.append('  riscado em parte: '+' ## '.join(f.parte[:9]))
             if uf=='RJ':R+=['  RISCOS '+' '.join(f.risc)]+['  '+x[:230] for x in f.log]
+            if uf in('RS','CE'):R+=['  '+x[:230] for x in getattr(f,'log',[])[:150]]+([f'  notas {f.nn}; chamadas {len(f.ch)}: '+' '.join(f.ch)]+['  RODAPE '+x for x in f.notas] if uf=='CE' else [])
             if uf=='AP':R+=['  '+x[:190] for x in getattr(f,'log',[])[:160]]
             if uf=='AL':R+=['  INI '+f.ini]+['  '+x[:230] for x in f.log+f.notas]
             if uf=='SC':R.append('  adi: '+' ## '.join(f.adi))
