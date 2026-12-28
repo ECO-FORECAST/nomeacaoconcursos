@@ -238,6 +238,7 @@ def BA(L):
                 if n>25:fora.append('ASPAS ABERTAS '+l[:100]);vel=False
                 continue
             vel=False
+        if re.match(r'^Art\. ?\d+, do Ato das Disp.*supresso',l):P.append(('obs','Suprimido '+l[l.index('pela'):].replace('à Constituição Estadual','Constitucional')));continue
         if re.match(r'^(Objeto da ADI|Inciso [IVX]+ regulamentado)',l):P.append(('obs','inconstitu@ '+l));continue
         if re.match(r'(?i)^\W*ver tamb[eé]m',l):ult='ver';continue
         if ult=='ver' and re.match(r'(?i)^\W*(Lei|Decreto|Resolu|Emenda|Portaria|Constitui|LC|Instru)',l):fora.append('VER '+l[:80]);continue
@@ -274,13 +275,13 @@ def BA(L):
         else:P[i:j]=[t,o]
     BA.fora=fora
     return corta(P,r'(?i)^Salvador\b.*1989|^Salvador, |05/10/1989\W*$|^Sala das|^(Coriolano|Mesa da Assembl)|^Voltar',f=BA)
-CTX={'MS':[r'Art\. 23\. ?(⟧ ?⟦)?(Fic|O|A|Os|No)',r'conceder licença para processar',r'O expediente forense'],
+CTX={'PR':[r'^.{0,20}[uú]nico.{0,3} ?\.\.\.'],'MS':[r'Art\. 23\. ?(⟧ ?⟦)?(Fic|O|A|Os|No)',r'conceder licença para processar',r'O expediente forense'],
  'AM':[r'^\W*Art\. 16\b',r'XVIII.{0,8}aprovar, previamente',r'É obrigatória a inclusão, no orçamento das entid',r'^\W*Art\. 115\b',r'^\W*Art\. 238\b']}
 def ctx(uf,L):
     R=[]
     for q in CTX.get(uf,[]):
         I=[i for i,l in enumerate(L) if re.search(q,l)][:4]
-        for i in I:R.append(f'  CTX [{q[-22:]}] '+' / '.join(re.sub(r'\s+',' ',x)[:150]+(' ... '+x[-70:] if len(x)>230 else '') for x in L[max(0,i-1):i+(5 if len(I)<3 else 3)]))
+        for i in I:R.append(f'  CTX [{q[-22:]}] '+' / '.join(re.sub(r'\s+',' ',x)[:150]+(' ... '+x[-70:] if len(x)>230 else '') for x in L[max(0,i-4 if uf=='PR' else i-1):i+(5 if len(I)<3 else 3)]))
     return R
 PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
 CONF={'SP','PR','BA','DF','MS'}      # estados já conferidos: só esses vão para o site
@@ -293,10 +294,11 @@ def consts(g,S,rel,dia,publica=True):
         if so and uf not in so:continue
         R=[]
         try:
-            st,L=linhas(g,UF[uf][0]);T='\n'.join(L)
-            for _ in range(2):
+            T=''
+            for _ in range(3):
                 if len(T)>=100000:break
-                st,L=linhas(g,UF[uf][0]);T='\n'.join(L)
+                pg=g.context.new_page();st,L=linhas(pg,UF[uf][0]);T='\n'.join(L);pg.close()
+            if len(T)<100000 and os.path.exists(f'robo/bruto/c_{uf}0.txt'):T=open(f'robo/bruto/c_{uf}0.txt').read();L=T.split('\n');R.append(f'LIDO DA CÓPIA GUARDADA ({st})')
             if len(T)<100000:rel.append(f'{uf}: leitura falhou, {st}');open(f'robo/rel_c_{uf}.txt','w').write(f'leitura falhou {st} {len(T)}');continue
             open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
             for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}' if uf!='DF' else 'Lei Orgânica do DF',f'Constituição do Estado {d} {nm}' if uf!='DF' else 'Lei Orgânica do Distrito Federal',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
