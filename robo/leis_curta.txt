@@ -1,7 +1,7 @@
 2026-12-28: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304446 -> 305895; repetidos 0
-=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24117 -> 24069; repetidos 0
+=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304445 -> 305894; repetidos 0
+=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24115 -> 24067; repetidos 0
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
