@@ -37,7 +37,7 @@ def linhas(g,u):
     except Exception as x:
         if 'ownload' not in str(x):return 'erro '+str(x)[:120],[]
         st,ct=200,'pdf'
-    if 'sapl.al.al.leg.br/media' in u:      # o livro de Alagoas guarda os pedaços de cada página fora de ordem: lê pela posição na folha
+    if 'sapl.al.al.leg.br/media' in u or 'silegis.al.ap.leg.br' in u:      # o livro de Alagoas guarda os pedaços de cada página fora de ordem: lê pela posição na folha
         import subprocess,sys
         Z.baixa(g,u)
         try:import pdfplumber
@@ -833,7 +833,7 @@ def SC(L):
     SC.parte=[l[:200]+' ... '+l[-90:] for l in O if '⟦' in l and not cheio(l)]
     return corta(vence(limpa(O,SC,JUIZG),SC),r'(?i)^(Florian[óo]polis,|Sala das|Pal[aá]cio)|05/10/1989',f=SC)
 PRONTOS['RR']=RR;PRONTOS['ES']=ES;PRONTOS['SE']=SE;PRONTOS.update({x:PDF(x,pre=prePA if x=='PA' else preRN if x=='RN' else None) for x in('PA','AP','MA','MT','PB','RS','RO','RN','CE','AL')})
-PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']]
+PRONTOS['AL']=AL;PRONTOS['RJ']=RJ;PRONTOS['MG']=MG;PRONTOS['SC']=SC;UF['MG']=[ARQ['MG']];UF['SC']=[ARQ['SC']];UF['RJ']=[ARQ['RJ']];UF['AP']=['http://silegis.al.ap.leg.br/proposicaopdf/2CEatualizadaeconsolidadaateEC071comSumario.pdf']
 UF.update({'PI':[ARQ['PI']],'AC':['https://legis.ac.gov.br/detalhar_constituicao/0'],'MT':['https://storage.al.mt.gov.br/api/v1/download/default/958660'],'PA':['https://alepa.pa.gov.br/Servicos/Download?Id=33'],'AL':['https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1989/2/constituicao_de_alagoas_novo_livro_ate_ec_53.pdf']})
 CONF={'AL','MG','SC','SP','PR','BA','DF','MS','AM','PE','RR','PB','MA','SE','PI','PA','AC','RN','ES','RO'}      # estados já conferidos: só esses vão para o site
 def consts(g,S,rel,dia,publica=True):
@@ -843,6 +843,13 @@ def consts(g,S,rel,dia,publica=True):
         if os.path.exists(x):os.remove(x)      # página só para assinantes: não é fonte deste site
     import leis,sumulas as Z
     os.makedirs('robo/bruto',exist_ok=True)
+    for l in (open('robo/ver.txt').read().split('\n') if os.path.exists('robo/ver.txt') else []):      # documentos oficiais só para leitura: "nome endereço"
+        if len(l.split())!=2:continue
+        n,u=l.split()
+        try:t='\n'.join(f'@@{i+1}\n'+p for i,p in enumerate(Z.paginas(g,u)))
+        except Exception as x:t='ERRO '+repr(x)[:300]
+        open(f'robo/bruto/v_{n}.txt','w').write(t)
+    if os.path.exists('robo/ver.txt'):os.remove('robo/ver.txt')
     so=open('robo/uf.txt').read().split() if os.path.exists('robo/uf.txt') else []
     for uf,f in PRONTOS.items():
         if so and uf not in so:continue
