@@ -10,7 +10,7 @@ sem = lambda s: unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', sem(s).lower()).strip('-')
 
 # nomes de matéria que o tribunal usa de mais de um jeito
-JUNTA = {'direito administrativo militar': 'Direito Administrativo', 'direito registral': 'Direito Notarial e Registral', 'direito notarial': 'Direito Notarial e Registral', 'direito registral e notarial': 'Direito Notarial e Registral', 'direito falimentar': 'Direito Empresarial', 'direito marcario': 'Direito da Propriedade Intelectual', 'direito autoral': 'Direito da Propriedade Intelectual', 'propriedade industrial': 'Direito da Propriedade Intelectual', 'direito da propriedade industrial': 'Direito da Propriedade Intelectual', 'direito processual do trabalho': 'Direito do Trabalho', 'execucao penal': 'Execução Penal', 'direito processual trabalhista': 'Direito do Trabalho', 'direito penal militar': 'Direito Militar', 'direito processual penal militar': 'Direito Militar', 'direito militar': 'Direito Militar', 'direito da pessoa idosa': 'Direito dos Grupos Vulneráveis', 'direito da pessoa com deficiencia': 'Direito dos Grupos Vulneráveis', 'direito dos povos originarios': 'Direito dos Grupos Vulneráveis', 'direito de familia': 'Direito Civil', 'direito das sucessoes': 'Direito Civil', 'direito comercial': 'Direito Empresarial', 'direito bancario': 'Direito Empresarial', 'direito financeiro': 'Direito Financeiro', 'recuperacao judicial': 'Direito Empresarial', 'direito internacional privado': 'Direito Internacional', 'direito internacional publico': 'Direito Internacional'}
+JUNTA = {'direito administrativo militar': 'Direito Administrativo', 'direito registral': 'Direito Notarial e Registral', 'direito notarial': 'Direito Notarial e Registral', 'direito registral e notarial': 'Direito Notarial e Registral', 'direito falimentar': 'Direito Empresarial', 'direito marcario': 'Direito da Propriedade Intelectual', 'direito autoral': 'Direito da Propriedade Intelectual', 'propriedade industrial': 'Direito da Propriedade Intelectual', 'direito da propriedade industrial': 'Direito da Propriedade Intelectual', 'direito processual do trabalho': 'Direito do Trabalho', 'execucao penal': 'Execução Penal', 'direito processual trabalhista': 'Direito do Trabalho', 'direito penal militar': 'Direito Militar', 'direito processual penal militar': 'Direito Militar', 'direito militar': 'Direito Militar', 'direito do idoso': 'Direito dos Grupos Vulneráveis', 'direito da pessoa idosa': 'Direito dos Grupos Vulneráveis', 'direito da pessoa com deficiencia': 'Direito dos Grupos Vulneráveis', 'direito dos povos originarios': 'Direito dos Grupos Vulneráveis', 'direito de familia': 'Direito Civil', 'direito das sucessoes': 'Direito Civil', 'direito comercial': 'Direito Empresarial', 'direito bancario': 'Direito Empresarial', 'direito financeiro': 'Direito Financeiro', 'recuperacao judicial': 'Direito Empresarial', 'direito internacional privado': 'Direito Internacional', 'direito internacional publico': 'Direito Internacional'}
 MIN = {'da', 'de', 'do', 'das', 'dos', 'e'}
 
 
@@ -20,6 +20,12 @@ def materia(r):
     if k in JUNTA:
         return JUNTA[k]
     return ' '.join(w if w in MIN else w.capitalize() for w in r.lower().split())
+
+
+def separa(r):
+    """'DIREITO CIVIL E PROCESSUAL CIVIL' são duas matérias"""
+    m = re.match(r'(?i)(.*\S) E (?:DIREITO )?(PROCESSUAL .+|DO TRABALHO)$', r.strip())
+    return [m[1], 'DIREITO ' + m[2]] if m else [r]
 
 
 # ------------------------------------------------- artigos de lei citados
@@ -112,7 +118,7 @@ def compacta(T, e, d, k, i, L):
     o['p'] = pr[1].strip() if pr else 'Processo em segredo de justiça' if P and 'segredo' in P[0][:60] else (P[0][:80] if P else '')
     if P:
         o['P'] = P
-    o['r'] = list(dict.fromkeys(materia(r) for r in i.get('r', [])))
+    o['r'] = list(dict.fromkeys(materia(y) for r in i.get('r', []) for y in separa(r)))
     o['t'] = i.get('t', '')
     o['d'] = i.get('d', [])
     b = i.get('o', '').upper()

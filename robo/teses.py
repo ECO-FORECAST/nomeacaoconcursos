@@ -282,6 +282,137 @@ def le_tjsc(P):
     return O
 
 
+PRE = r'^["“(.\s]*(?:Reconhecida a repercussão geral, impende|Com base no art|Por todo o exposto|Ante o exposto|Pelo exposto|A?nte o exposto|De todo modo|Determino a|O Ministro Relator determinou|Implemento a medida|INDEFIRO|DEFIRO|CONCESSÃO DE EFEITO|Decisão do Ministro|Em \d{1,2}/\d{1,2}/\d{4} na Peti|nos termos do art\. 543-B|O Tribunal, por maioria, determinou a suspensão)'
+# onde começa a tese quando antes dela vem a ordem de suspensão, visto um por um
+COMECO = {284: '1. Considerando que o STF', 285: '1. Considerando que o STF', 1260: '(I) É possível', 1455: 'É inconstitucional a fixação', 1232: '1 - O cumprimento'}
+SEM_TESE = {106, 966, 976, 1209}      # a planilha só traz a ordem de suspensão ou diz que não há tese
+RAMO = {'DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO': 'Direito Administrativo e outras matérias de Direito Público', 'DIREITO À EDUCAÇÃO': 'Direito Administrativo e outras matérias de Direito Público', 'DIREITO PROCESSUAL CIVIL E DO TRABALHO': 'Direito Processual Civil e do Trabalho', 'DIREITO ELEITORAL E PROCESSO ELEITORAL DO STF': 'Direito Eleitoral', 'DIREITO ASSISTENCIAL': 'Direito Previdenciário e assistencial', 'DIREITO PREVIDENCIÁRIO': 'Direito Previdenciário e assistencial', 'DIREITO PROCESSUAL PENAL MILITAR': 'Direito Penal Militar', 'REGISTROS PÚBLICOS': 'Direito Civil',
+        'administrativo': 'Direito Administrativo e outras matérias de Direito Público', 'processual civil': 'Direito Processual Civil e do Trabalho', 'previdenciário': 'Direito Previdenciário e assistencial'}
+nz = lambda t: re.sub(r'[^a-z0-9]', '', une(t).lower())
+
+
+def limpa_sc(n, t):
+    """tira do texto da planilha o que não é tese: matéria que sobrou no fim e ordem de suspensão no começo"""
+    t = une(t)
+    t = re.sub(r'(?<=[.;”")]) ?(?:' + MA + r'|registros públicos)(?:(?: - | )(?:' + MA + r'|processual))*$', '', t).strip()
+    t = re.sub(r'(?<=[.;”")]) ?(?:civil|penal) - processual$', '', t).strip()
+    if n in COMECO:
+        return t[t.index(COMECO[n]):]
+    if re.match(PRE, t):
+        m = re.search(r'\((?:[^()]*?)(?:publica|disponibiliza|proferida|decis)[^()]*?\)\.? ?', t)
+        return t[m.end():].strip() if m else ''
+    return '' if re.match(r'^https?:', t) else t
+
+
+def limpa_ba(t):
+    """'Decisão: O Tribunal ... fixou a seguinte tese: “...”. Tudo nos termos...' -> só a tese"""
+    t = une(t)
+    if not t.startswith('Decisão:'):
+        return re.sub(r' ?\((?:A mesma tese foi fixada|Vide)[^()]*\)\.?$', '', t)
+    m = re.search(r'tese[^"“”]{0,140}["“](.*)["”]', t)
+    return m[1].strip() if m else ''
+
+
+def tira_aspas(t):
+    t = t.strip()
+    if t[:1] in '"“' and not re.search('[”"]', t[1:-1]) and t[-1:] in '"”':
+        return t[1:-1].strip()
+    if t[:1] in '"“' and not re.search('[”"]', t[1:]) or t[-1:] in '"”' and not re.search('[“"]', t[:-1]):
+        return t.strip('"“” ')
+    return t
+
+
+def escolhe(n, o, b):
+    """(tese, complemento, motivo): compara as duas planilhas e fica com o texto conferido"""
+    s = limpa_sc(n, o['tese']) if o['sit'] not in ('Afetado', 'Em julgamento') and n not in SEM_TESE else ''
+    a = limpa_ba(b['tese']) if b else ''
+    ns, na = nz(s), nz(a)
+    if not s and not a:
+        return '', '', 'sem tese'
+    if not a:
+        q = re.search(r' ?\*?(?:MODULAÇÃO|Modulação)', s)
+        return (s[:q.start()], s[q.start():], 'só SC') if q else (s, '', 'só SC')
+    if not s:
+        return a, '', 'só BA'
+    if ns == na:
+        return a, '', 'igual'
+    k = ns.find(na)
+    if k >= 0:      # a planilha mais nova traz a mesma tese e mais alguma coisa depois
+        c, fim = 0, len(s)
+        for x, y in enumerate(s):
+            if c == k + len(na):
+                fim = x
+                break
+            c += bool(re.match('[a-z0-9]', y.lower())) and len(re.sub(r'[^a-z0-9]', '', y.lower()))
+        return a, s[fim:].strip(' "”.;*'), 'igual, com complemento' + (', cortado o começo' if k else '')
+    if na.find(ns) >= 0:
+        return a, '', 'BA mais completa'
+    import difflib
+    if difflib.SequenceMatcher(None, ns, na, autojunk=False).ratio() > .97 and re.findall(r'\d+', ns) == re.findall(r'\d+', na):
+        return a, '', 'quase igual'
+    q = re.search(r' ?["”]? ?\*?(?:MODULAÇÃO|Modulação)', s)
+    return (s[:q.start()], s[q.start():].strip(' "”'), 'REVER') if q and q.start() > 60 else (s, '', 'REVER')
+
+
+def publica_stf(S, rel, dia, O, B, grava):
+    import sumulas as Z
+    aj = json.load(open('robo/teses_ajuste.json')) if os.path.exists('robo/teses_ajuste.json') else {}
+    G, C, R = {}, Counter(), []
+    for n in sorted(O):
+        o, b = O[n], B.get(n)
+        rg = b['rg'] if b else ''
+        canc = o['sit'] == 'Cancelado' or 'ancelad' in rg
+        nega = not canc and (o['sit'] == 'Sem repercussão geral' or 'negada' in rg and n != 63)
+        ramo = b['ramo'] if b and b['ramo'] else (o.get('mat') or ['?'])[0]
+        ramo = RAMO.get(ramo) or MAT.get(ramo) or ' '.join(w if w in ('DE', 'DO', 'DA', 'E') and 0 else w.lower() if w in ('DE', 'DO', 'DA', 'E') else w.capitalize() for w in ramo.split())
+        desc = (b and une(b['desc'])) or o['desc']
+        if canc:
+            te, ob, mo = '', une(b['tese']) if b else '', 'cancelado'
+        elif nega:
+            te, ob, mo = '', une(b['tese']) if b else limpa_sc(n, o['tese']), 'sem repercussão geral'
+        else:
+            te, ob, mo = escolhe(n, o, b)
+        if str(n) in aj:
+            te, ob, mo = aj[str(n)].get('tese', te), aj[str(n)].get('obs', ob), 'visto'
+        C[mo.split(',')[0]] += 1
+        te, ob = tira_aspas(te), tira_aspas(ob)
+        if mo.startswith(('REVER', 'só')) or ob and not (canc or nega):
+            R.append(f'== {n} [{mo}] {o["sit"]}\n   T: {te}\n   O: {ob}' + (f'\n   BA: {une(b["tese"])[:1500]}' if b and mo == 'REVER' else ''))
+        P = []
+        if canc:
+            r, P = 'cancelado', ['Tema cancelado pelo STF, sem tese em vigor.'] + ([ob] if ob else [])
+        elif nega:
+            r, P = 'sem repercussão geral', ['O STF não reconheceu a repercussão geral deste tema.'] + (['#O que o STF disse'] + paragr_stf(ob) if ob else [])
+        elif te:
+            r, P = '', ['#Tese firmada'] + paragr_stf(te)
+            if ob:
+                P += ['#Modulação dos efeitos' if re.search('(?i)modula', ob[:400]) else '#Complemento'] + paragr_stf(re.sub(r'^\W*(?:MODULAÇÃO|Modulação)(?: (?:DOS|dos|de|DE) (?:EFEITOS|efeitos))?(?: (?:DA TESE|da tese))?(?: \(Embargos\))?\W*', '', ob) or ob)
+        else:
+            r = 'ainda sem tese'
+            P = ['O STF ainda não firmou a tese deste tema.' if o['sit'] in ('Afetado', 'Em julgamento') else 'O mérito foi julgado, mas a tese ainda não está na fonte consultada.']
+        if desc and 'Sem descrição' not in desc:
+            P += ['#Questão discutida'] + paragr_stf(desc)
+        sit = {'Afetado': 'repercussão geral reconhecida, aguardando julgamento', 'Em julgamento': 'em julgamento'}.get(o['sit'], (o['sit'] or (b and b['sit']) or '').lower())
+        d = [f'Matéria: {ramo}.'] + ([f'Recurso: {o["proc"]}.'] if o['proc'] else []) + ([f'Situação: {sit}.'] if sit and not canc else [])
+        P += ['#Dados do julgamento', ' '.join(d)]
+        G.setdefault('Temas cancelados' if canc else 'Temas sem repercussão geral' if nega else ramo if te else 'Temas ainda sem tese', []).append(dict(n=str(n), r=r, t=P))
+    fim = ['Temas ainda sem tese', 'Temas sem repercussão geral', 'Temas cancelados']
+    ordem = sorted(x for x in G if x not in fim) + [x for x in fim if x in G]
+    I = []
+    for r in ordem:
+        I.append(dict(h=3, t=r))
+        I += sorted(G[r], key=lambda i: -int(i['n']))
+    ns = sorted(O)
+    es = [f"{i['n']}: {y[max(0, m.start() - 25):m.end() + 15]}" for x in G.values() for i in x for y in i['t'] for m in [re.search(ESTR + r'|\(cid', y)] if m]
+    ok = ns == list(range(1, ns[-1] + 1))
+    T = [f'{"OK" if ok else "REPROVADA"} Teses do STF: {len(ns)} temas, até {ns[-1]}; ' + ', '.join(f'{r} {len(G[r])}' for r in ordem), str(C.most_common()), f'estranhos {len(es)} {es[:60]}'] + R
+    open('robo/rel_tstf.txt', 'w').write('\n'.join(T))
+    json.dump(I, open('robo/bruto/tstf.json', 'w'), ensure_ascii=False)
+    if grava and ok:
+        Z.grava(S, rel, 'tstf', 'Tema STF', 'Teses do STF em repercussão geral', PDFS['tjsc'], I, 'Teses do STF e do STJ', 'Supremo Tribunal Federal, 1 a ' + f'{ns[-1]:,}'.replace(',', '.'), dia, 'sum')
+    rel.append(T[0])
+
+
 def stf(g, S, rel, dia, publica=False):
     import sumulas as Z
     R = []
@@ -308,7 +439,6 @@ def stf(g, S, rel, dia, publica=False):
         for k in b:
             b[k] = lig(b[k])
     R.append('letras perdidas BA ' + str(Counter(x for b in B.values() for x in re.findall(r'.{0,12}\(cid:\d+\).{0,8}', ' '.join(b.values()))).most_common(12)))
-    nz = lambda t: re.sub(r'[^a-z0-9]', '', une(t).lower())
     import difflib
     C = Counter()
     D = []
@@ -359,6 +489,7 @@ def stf(g, S, rel, dia, publica=False):
     json.dump(B, open('robo/bruto/stf_tjba.json', 'w'), ensure_ascii=False, indent=0)
     open('robo/rel_stf.txt', 'w').write('\n'.join(R))
     rel.append('STF: ' + R[0] + ' ' + str(C.most_common()))
+    publica_stf(S, rel, dia, O, B, publica)
 
 
 def stf_ver(g, S, rel, dia):
