@@ -1,4 +1,4 @@
-Rodou em 27/12/2026 18:41
+Rodou em 27/12/2026 22:18
 149 editais, 0 novos, 101 com link direto
 
 == Bancas
@@ -9,11 +9,8 @@ Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 4
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 13 edições com concurso, 0 para ler
 Diários municipais: 4
-Diários municipais: 6 edições com concurso, 0 para ler
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 7
