@@ -47,6 +47,22 @@
 "car": "Delegado de Polícia",
 "uf": "Nacional",
 "total": 120
+},
+{
+"arq": "pc-al-2022-delegado",
+"nome": "Cebraspe, 2022, Polícia Civil de Alagoas, Delegado",
+"banca": "Cebraspe",
+"org": "Polícia Civil de Alagoas",
+"ano": 2022,
+"cargo": "Delegado de Polícia Civil",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PC_AL_22_DELEGADO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_22_DELEGADO/arquivos/705_DELEGADO_PC_AL_001_01.PDF",
+"car": "Delegado de Polícia",
+"uf": "Alagoas",
+"total": 90
 }
 ]
 }
