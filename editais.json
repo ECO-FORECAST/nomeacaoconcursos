@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-28",
- "hora": "15:58",
+ "hora": "18:48",
  "itens": [
   {
    "esf": "mun",
@@ -55,7 +55,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Ouro Verde",
-   "cargos": "Contador, professor, fonoaudiólogo, psicólogo",
    "de": "2026-12-16",
    "ate": "2026-12-28",
    "banca": "GL Consultoria",
@@ -77,19 +76,6 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "to-prefeitura-de-santa-fe-do-araguaia"
-  },
-  {
-   "esf": "mun",
-   "uf": "SP",
-   "org": "Prefeitura de São João das Duas Pontes",
-   "de": "2026-12-22",
-   "ate": "2026-12-28",
-   "banca": "Fênix",
-   "pag": "https://portal.fenix.selecao.site/edital/ver/138",
-   "ed": "https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf",
-   "tipo": "c",
-   "desde": "2026-12-27",
-   "id": "sp-prefeitura-de-sao-joao-das-duas-pontes"
   },
   {
    "esf": "mun",
@@ -196,6 +182,20 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-piacatu"
+  },
+  {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de São João das Duas Pontes",
+   "cargos": "Professor, enfermeiro",
+   "de": "2026-12-22",
+   "ate": "2026-12-29",
+   "banca": "Fênix",
+   "pag": "https://portal.fenix.selecao.site/edital/ver/138",
+   "ed": "https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf",
+   "tipo": "c",
+   "desde": "2026-12-27",
+   "id": "sp-prefeitura-de-sao-joao-das-duas-pontes"
   },
   {
    "esf": "mun",
@@ -1177,7 +1177,7 @@
    "ate": "2027-01-13",
    "banca": "Legalle",
    "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2585",
-   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/7a48e1f7464894ad385b797eb741f969.pdf",
+   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/a65c6e51700fc803edfa8103cf155385.pdf",
    "tipo": "c",
    "id": "rs-prefeitura-de-brochier"
   },
