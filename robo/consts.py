@@ -91,6 +91,7 @@ def obs(l):
     if re.search(r'(?i)inconstitu|restaurad|suspens|liminar|\bADIN?\b|repristin',l):return '('+l.strip('() .')+')'
     return notas2(l)
 def acerta(w):
+    w=re.sub(r'(?<=[.;]) \)\s*(?=\()',' ',w);w=re.sub(r'(?<=[;.]) (Redação dada pela Emenda Constitucional [^()]*\))$',r' (\1',w)
     w=re.sub(r'(?<=;)\s*\d{4}\)$','',re.sub(r'^(Art\. \d+\.)(?:\s*nº \d+\))+',r'\1',w));w=re.sub(r'^(\S+ -) ?[;.,](?= ?\()',r'\1',w);w=re.sub(r'(?<=[a-zà-ú\d])\.\.(?= \(|$)','.',w);w=re.sub(r'(?<=[.;])\s+[A-ZÀ-Ú][\wÀ-ú ]{3,28}(?:\s?\([A-Z]{2}\))?,\s*\d\d/(?:09|10|12)/(?:1989|1991)\s*[-–—.].*?(?=\((?:Reda|Renum|Inclu|Revog)|$)',' ',w).strip();w=re.sub(r'\(VIDE ADI \((Revogad)',r'(\1',w);return re.sub(r';\.(?= \()',';',w)
 def junta(P):
     """P: linhas já limpas, uma por dispositivo, com as observações em ('obs', texto). Aponta repetições em vez de escolher sozinha"""
@@ -413,7 +414,7 @@ def paragrafos(L,f):
         if re.match(r'^@@\d+$',l):PG.append([])
         elif PG and lig(l):PG[-1].append(re.sub(r'^(T[IÍ]TULO|CAP[IÍ]TULO|SE[CÇ][AÃ]O|SUBSE[CÇ][AÃ]O)(?=[IVXLC]+\b)',r'\1 ',re.sub(r'(?<=\d)\.\s?º','º',lig(l))))
     from collections import Counter
-    sd=lambda l:re.sub(r'\d+','#',l);C=Counter(sd(l) for g in PG for l in set(g[:4]+g[-4:]));lim=max(4,len(PG)*.12);rep={k for k,v in C.items() if v>=lim and not re.match(r'^(Art|§|Par[aá]|[IVX]+ ?[-–])',k)}
+    sd=lambda l:re.sub(r'\d+','#',l);C=Counter(sd(l) for g in PG for l in set(g[:4]+g[-4:]));lim=max(4,len(PG)*.12);rep={k for k,v in C.items() if v>=lim and not re.match(r'^(Art|§|Par[aá]|[IVX]+ ?[-–]|(?:Emenda|Constitucional|n[º°]|de) .*\)?\W*$)',k)}
     f.cab=sorted(rep)[:12];O=[];ult=0
     for g in PG:
         g=[l for i,l in enumerate(g) if not ((i<5 or i>=len(g)-5) and sd(l) in rep) and not re.fullmatch(r'[-– ]*\d{1,3}[-– ]*',l)]
@@ -512,7 +513,7 @@ PRONTOS={'SP':SP,'PR':PR,'BA':BA,'DF':DF,'PE':PE,'MS':MS,'AM':AM}
 def AC(L):
     i=next((i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l)),None);L=L[i:] if i is not None else ['PREÂMBULO']+L
     L[0]='PREÂMBULO';return corta(vence(limpa(L,AC,JUIZG),AC),r'(?i)^(Pal[aá]cio|Sala das|Rio Branco|Assembleia Legislativa do Estado do Acre, com)|05/10/1989\W*$',f=AC)
-NE=r'((?:Redação dada|Nova redação dada|Dispositivo (?:\w+ )?(?:inclu[ií]do|revogado|renumerado|acrescentado|acrescido|alterado|suprimido|inserido|exclu[ií]do)|(?:Artigo|Parágrafo|Inciso|Alínea|Caput|Item|Título|Capítulo|Seção|Subseção|Expressão)[^.()]{0,40}?(?:inclu[ií]d|revogad|renumerad|acrescentad|acrescid|alterad|suprimid)[oa])[^.()]{0,60}?Emendas? Constituciona(?:l|is) n[º°.o]*\s*\d+(?:/\d{4})?(?:\s*,?\s*de\s+\d{1,2}[º°]?(?:\s+de\s+\w+\s+de\s+|[/.]\d{1,2}[/.])\d{2,4})?)\.?'
+NE=r'((?:Redação dada|Nova redação dada|Dispositivo (?:\w+ )?(?:inclu[ií]do|revogado|renumerado|acrescentado|acrescido|alterado|suprimido|inserido|exclu[ií]do)|(?:Artigo|Parágrafo|Inciso|Alínea|Caput|Item|Título|Capítulo|Seção|Subseção|Expressão)[^.()]{0,40}?(?:inclu[ií]d|revogad|renumerad|acrescentad|acrescid|alterad|suprimid)[oa])[^.()]{0,60}?Emendas? Constituciona(?:l|is) n[º°.o]*\s*\d+(?:/\d{4})?(?:\s*,?\s*de\s+\d{1,2}[º°]?(?:\s+de\s+\w+\s+de\s+|[/.]\d{1,2}[/.])\d{2,4})?(?:,? produzindo efeitos a partir de \d{1,2}[º°]?(?: de \w+ de |[/.]\d{1,2}[/.])\d{4})?)\.?'
 DIN=r'(?:(?<=[.;\]⟧):,”"])|(?<=⟧ ))\s*\.?\s*((?:Dispositivo (?:declarado|revigorado|conferido|com )|Declarad[oa] |A express[ãa]o|As express[õo]es|Express[ãa]o:|Express[õo]es:|ADI n)(?:[^⟦⟧()]|\([^()]*\))*?(?:[Ii]nconstitu|revigorad|interpreta)(?:[^⟦⟧()]|\([^()]*\))*?)(?=\s*(?:\(Suprimido|\(Revogado|\(Inclu|\(Reda|$))'
 def ES(L):
     i=next(i for i,l in enumerate(L) if re.match(r'^\W*N[óo]s, ',l));L=['PREÂMBULO']+L[i:];O=[];b=None
@@ -528,11 +529,13 @@ def ES(L):
         if b is not None and re.match(r'(?i)^(Relator|Requerente|Requerid|Interess|Decis|Liminar|Medida Caut|Resultado|Julgamento|Publica)',c):b.append(c);continue
         fecha()
         l=re.sub(r'^\s*([A-Za-z]{1,3})⟦(?=[a-z]*\.? ?\d)',r'⟦\1',l)
+        l=re.sub(r'\s*Dispositivo ficar[áa] revogado,? a partir de 1º de janeiro de (\d{4}),? por for[çc]a da (Emenda Constitucional nº \d+, de [^.]{6,24}\d{4})\.?',lambda m:f' (Vale até 31/12/{int(m[1])-1}: a {m[2]}, revoga este dispositivo a partir de 01/01/{m[1]})',l)
         l=re.sub(NE,lambda m:'('+re.sub(r'^Dispositivo (\w)',lambda q:q[1].upper(),m[1]).replace('Excluído','Suprimido').replace('excluído','suprimido')+')',l)
+        l=re.sub(r',? produzindo efeitos a partir de ([^()]+)\)',r') (Efeitos a partir de \1)',l);l=re.sub(r'(?<=[.:;]) (Parágrafo único transformado em [^()]*?Emenda Constitucional nº \d+, de [^.()]*\d{4})\.?',r' (\1)',l)
         if '⟦' in l and re.search('(?i)revigorad',l):l=re.sub('[⟦⟧]','',l)
         l=re.sub(DIN,lambda m:' ('+re.sub(r'^Dispositivo d','D',m[1].strip(' .'))+')',l);O.append(l)
     fecha();O=[re.sub(r'\(\(([^()]*)\)\)',r'(\1)',l) for l in O if not re.fullmatch(r'[a-zà-ú]{1,6}\.',l.strip())]
-    P=[re.sub(r'^\[(Art\. \d+\S*|§ ?\d+º?(?:-[A-Z])?\.?|Parágrafo único\.|[IVXLC]+ -|[a-z]\)) ',r'\1 [',x) if isinstance(x,str) else x for x in vence(limpa(O,ES,JUIZG),ES)]
+    P=[re.sub(r'^\[(Art\. \d+\S*|§ ?\d+º?(?:-[A-Z])?\.?|Parágrafo único\.|[IVXLC]+ -|[a-z]\)) ',r'\1 [',x) if isinstance(x,str) else x for x in vence(limpa(O,ES,JUIZG),ES) if x!='ual.']
     return corta(P,r'(?i)^(Vit[oó]ria,|Sala das|Pal[aá]cio)|05/10/1989',f=ES)
 def SE(L):
     i=next(i for i,l in enumerate(L) if re.match(r'(?i)^\W*PRE[AÂ]MBULO',l));L=['PREÂMBULO']+[re.sub(r'^(⟦?)/(?=[IVXLC§])',r'\1',l) for l in L[i+1:] if l.strip()!='Texto compilado']
@@ -701,7 +704,7 @@ def diarios(g,S,rel,dia):
                 if i>f:R.append(re.sub(r'\s+',' ',T[i:i+4200]));f=i+4200
     import glob
     AV=[]
-    for fn in sorted(glob.glob('robo/bruto/c_*.txt')+glob.glob('robo/fonte/*.txt')):
-        b=re.sub(r'\s+',' ',open(fn,errors='ignore').read());m=re.search(r'(?i).{0,80}(reprodu[çc][ãa]o (parcial|total|deste|desta|do cont)|fins comerciais|direitos (autorais )?reservados|autoriza[çc][ãa]o escrita|(vedada|proibida) a venda|venda proibida).{0,120}',b);AV.append(fn+' '+str(len(b))+' '+(m[0] if m else 'ok'))
+    for fn in sorted(glob.glob('robo/bruto/c_*0.txt')+glob.glob('robo/fonte/*.txt')):
+        b=re.sub(r'\s+',' ',open(fn,errors='ignore').read());m=re.search(r'(?i).{0,80}(reprodu[çc][ãa]o (parcial|total|deste|desta|do cont)|fins comerciais|direitos (autorais )?reservados|autoriza[çc][ãa]o escrita|(vedada|proibida) a venda|venda proibida).{0,120}',b);AV.append(fn+' '+str(len(b))+' '+(m[0] if m else 'ok'));o=[b[max(0,z.start()-60):z.end()+50] for z in re.finditer(r'(?i)ficar[áa]o? revogad|efeitos? a partir d|a partir de (1º|01) de janeiro de 20(2[6-9]|3\d)|a partir de \d\d/\d\d/20(2[7-9]|3\d)',b)];AV+=[f'   FUTURO {len(o)}: '+' || '.join(o[:5])] if o else []
     open('robo/rel_avisos.txt','w').write('\n'.join(AV))
     open('robo/rel_diarios.txt','w').write('\n'.join(R));rel.append(f'diarios {len(R)}')

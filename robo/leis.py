@@ -430,4 +430,4 @@ if __name__=='__main__':
     try:main()
     except Exception:
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
-# rodada de 28/12/2026: Espírito Santo e Rondônia no ar
+# rodada de 28/12/2026: ES com as vigências futuras; RN e RO com as notas inteiras
