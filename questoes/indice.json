@@ -321,6 +321,22 @@
 "total": 100
 },
 {
+"arq": "dpe-al-17-defensor",
+"nome": "Cebraspe, 2017, Defensoria Pública de Alagoas, Defensor",
+"banca": "Cebraspe",
+"org": "Defensoria Pública de Alagoas",
+"ano": 2017,
+"cargo": "Defensor Público",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Defensoria",
+"pag": "https://www.cebraspe.org.br/concursos/DPE_AL_17_DEFENSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/DPE_AL_17_DEFENSOR/arquivos/344_DPEAL_001_01.pdf",
+"car": "Defensoria Pública",
+"uf": "Alagoas",
+"total": 100
+},
+{
 "arq": "dpe-pa-21-defensor",
 "nome": "Cebraspe, 2021, Defensoria Pública do Pará, Defensor",
 "banca": "Cebraspe",
@@ -1262,6 +1278,22 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TJ_MA_22_JUIZ/arquivos/694_TJMA_001_01.PDF",
 "car": "Magistratura",
 "uf": "Maranhão",
+"total": 100
+},
+{
+"arq": "trf5-17-juiz",
+"nome": "Cebraspe, 2017, Tribunal Regional Federal da 5ª Região, Juiz Federal Substituto",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Federal da 5ª Região",
+"ano": 2017,
+"cargo": "Juiz Federal Substituto",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Judiciária",
+"pag": "https://www.cebraspe.org.br/concursos/TRF5_17_JUIZ",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRF5_17_JUIZ/arquivos/350_TRF5_001_01.pdf",
+"car": "Magistratura",
+"uf": "Nacional",
 "total": 100
 },
 {
