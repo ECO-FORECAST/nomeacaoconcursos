@@ -2606,11 +2606,8 @@
   "car": "Delegado de Polícia",
   "uf": "Distrito Federal",
   "geral": 1,
-  "pula": [
-   92,
-   100
-  ],
-  "just": 1
+  "just": 1,
+  "ok": 1
  },
  {
   "arq": "pge-al-26",
@@ -2762,7 +2759,7 @@
     "gab": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/CB590A36D53770009557DF5200F989E5FF38CFDAC8CA35F9DEEF63D38C812F53.pdf"
    }
   ],
-  "v": 2,
+  "v": 3,
   "just": 1
  },
  {

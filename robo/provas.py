@@ -147,7 +147,7 @@ def le(p):
     ruim={}
     if p.get('pula'):   # bloco de português no meio da prova: fica de fora, e o relatório mostra o começo e o fim dele
         a,b=p['pula'];F=[q for q in I if a<=q['n']<=b];I=[q for q in I if not a<=q['n']<=b];diz('   bloco deixado de fora:',' // '.join(f"{q['n']}: {q['tx'][:70]} | {q['q'][:110]}" for q in F))
-    if not ME and any('JUSTIFICATIVA' in q['q']+q['tx'] or not re.search('julgue',q['tx']+' '+q['q'],re.I) for q in I) and p.get('just'):ruim.update({q['n']:'comando '+repr(q['tx'][-90:]) for q in I if 'JUSTIFICATIVA' in q['q']+q['tx'] or not re.search('julgue',q['tx']+' '+q['q'],re.I)})
+    if not ME and any(re.search(r'JUSTIFICATIVA|∑',q['q']+q['tx']) or not re.search(r'julgue|julgad[ao]|a seguir|base n|acerca|respeito|considerando',q['tx']+' '+q['q'],re.I) for q in I) and p.get('just'):ruim.update({q['n']:'comando '+repr(q['tx'][-90:]) for q in I if re.search(r'JUSTIFICATIVA|∑',q['q']+q['tx']) or not re.search(r'julgue|julgad[ao]|a seguir|base n|acerca|respeito|considerando',q['tx']+' '+q['q'],re.I)})
     for q in I:
         if re.fullmatch(r'\W*\d{0,3}\W*',q['tx']):q['tx']=''   # número de página
         if not ME:q['q']=re.sub(r'(?<=[.?!”"]) (?:[A-ZÀ-Ý]{2,}[ ,–-]*){1,9}$','',q['q'])   # nome da matéria seguinte
@@ -213,7 +213,7 @@ if __name__=='__main__':
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
     for p in L:
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
