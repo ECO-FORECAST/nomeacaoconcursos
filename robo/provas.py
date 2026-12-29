@@ -31,7 +31,7 @@ def colunas(pdf):
         for W,P in PG:
             L=linhas(P);y0=0
             if not ok and not traco and re.search(r'Ao receber|LEIA COM ATEN',' '.join(w[4] for w in P)):continue
-            if traco<0 and not ok and P is not PG[0][1]:ok=True
+            if traco<0 and not ok and not re.search(r'Ao receber|LEIA COM ATEN|INSTRUÇÕES',' '.join(w[4] for w in P)):ok=True
             for y,l in L:
                 t=' '.join(w[4] for w in l)
                 if CAB.search(t) or re.match(r'^\W*Matriz_\d',t,re.I) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
@@ -119,7 +119,7 @@ def le(p):
             if not G:diz('   gabarito ilegível:',repr(subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/gab.pdf','-'],capture_output=True,text=True).stdout[:300]));return None
             ME=bool(set(G.values())&set('ABD'));n0=P.get('ini') or min(G)-1;P['n']=max(G)-n0
         NA[0]=4 if ME and 'E' not in G.values() else 5
-        f=itens_me if ME else itens_ce;N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
+        f=itens_me if ME else itens_ce;N=n0+P['n'];d=0;K=[q for q in f('/tmp/pdf.pdf',N,0) if q['n']>n0] if P.get('ini') else f('/tmp/pdf.pdf',N,n0)   # com ini: conta desde o item 1, para não confundir com número de linha
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
@@ -211,6 +211,9 @@ if __name__=='__main__':
     MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
     for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)]+([GN[QT[p['arq'],q['n']]]] if QT[p['arq'],q['n']] in GN else []) for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
     json.dump({'m':MS,'s':SS,'p':{p['arq']:z for p,z in zip(ix,RZ)}},open('questoes/resumo.json','w'),ensure_ascii=False,separators=(',',':'))
+    CA={}
+    for p in ix:CA.setdefault(p.get('car') or p['cargo'],set()).update(k for (a,_),k in QT.items() if a==p['arq'])
+    json.dump({'q':TD,'p':len(ix),'car':sorted(([c,len(v)] for c,v in CA.items()),key=lambda x:-x[1])},open('questoes/total.json','w'),ensure_ascii=False)
     json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0);json.dump(FE,open('robo/feitas.json','w'),indent=0)
     diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas; sem contar a mesma questão duas vezes:',TD)
     open('robo/rel_provas.txt','w').write('\n'.join(R))
