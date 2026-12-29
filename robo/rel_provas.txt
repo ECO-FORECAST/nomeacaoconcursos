@@ -51,8 +51,7 @@ pge-am-16-procurador sem mudança
 pge-pa-22-procurador sem mudança
 pge-pa-23-procurador sem mudança
 pge-rr-23-procurador sem mudança
-pge-se-17-procurador | aviso da banca: nenhum
-   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
+pge-se-17-procurador sem mudança
 pgm-aracaju-24-procurador sem mudança
 pref-bh-16-procurador sem mudança
 pgm-rr-19-procurador sem mudança
@@ -159,30 +158,28 @@ finep-23-c3 sem mudança
 dataprev-23-c2 sem mudança
 tbg-23-c8 sem mudança
 pc-ma-26-delegado | aviso da banca: nenhum
-   100 itens; 11 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [1] a [59]; dizer ini na ficha. '] 1
+   100 itens; 11 anulados; 0 comentados; problemas: nenhum 0
 pc-df-26-delegado | aviso da banca: nenhum
-   de língua portuguesa, fora: [92, 93, 94, 95, 96, 97]
-   114 itens; 9 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [44] a [98]; dizer ini na ficha. ', "item 88: ' prova ilícita por derivação poderá ser admitida no processo'", "item 89: 'A licitude da busca domiciliar no período noturno sem'", "item 90: 'O reconhecimento de pessoas por fotografia, na fase'", "item 91: 'A oitiva de testemunha realizada sem o compromisso legal de'"] 5
+   bloco deixado de fora: 92: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | A concessão de medidas protetivas de urgência, no âmbito de inquérito policial para a apuração de violência do // 93: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | A revogação ou modificação das medidas protetivas de urgência concedidas à mulher em contexto de violência dom // 94: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | O descumprimento de medida protetiva de urgência concedida a mulher vítima de violência doméstica configura cr // 95: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | Quando existente risco atual ou iminente à vida ou à integridade física de criança ou adolescente vítima de vi // 96: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | No curso de inquérito policial instaurado com fundamento na Lei Henry Borel, a concessão de medidas protetivas // 97: Julgue os seguintes itens com base na Lei Maria da Penha (Lei n.º 11.3 | A Lei Maria da Penha veda a aplicação, nos casos de violência doméstica e familiar contra a mulher, tanto de p // 98: Julgue os itens subsequentes, de acordo com a Lei n.º 12.850/2013 (Lei | A Lei de Combate às Organizações Criminosas autoriza que a formalização de colaboração premiada seja realizada // 99: Julgue os itens subsequentes, de acordo com a Lei n.º 12.850/2013 (Lei | É dispensável a comprovação prévia do crime antecedente para a instauração de inquérito policial e para o indi // 100: Julgue os itens subsequentes, de acordo com a Lei n.º 12.850/2013 (Lei | Em qualquer fase da persecução penal dos crimes previstos na Lei Antidrogas, admite-se, mediante autorização j
+   de língua portuguesa, fora: [91]
+   110 itens; 8 anulados; 0 comentados; problemas: nenhum 0
 pge-al-26 sem mudança
 pgm-porto-velho-26 | aviso da banca: nenhum
-   de língua portuguesa, fora: [93, 94, 97, 98, 100]
-   95 itens; 3 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [93] a [100]; dizer ini na ficha. ita como urbana. CEBRASPE – PREF. PORTO VELHO– Edital: 2026 LÍNGUA PORTUGUESA Questão 91 <PREF_PORTO_VELHO201001A16E1035> Texto 1A16 Um d'] 1
+   bloco deixado de fora: 91: Texto 1A16
+A ética climática pode ser definida como o ramo de conhecim | Um dos objetivos principais do texto 1A16 é // 92:  | De acordo com o texto 1A16, a ética climática // 93:  | Segundo as ideias veiculadas no texto 1A16, o LDCF // 94:  | Estariam mantidas a correção gramatical, a coerência textual e as relações sintáticas entre os termos empregad // 95:  | No trecho ―Tendo em vista essa disparidade econômico-regional e a vulnerabilidade por ela gerada‖ (terceiro pa // 96:  | No trecho ―os intérpretes podem, ainda, fazer a vinculação conceitual com o princípio da precaução, que sugere // 97:  | No período ―Esse princípio está alinhado com a ideia de justiça intergeracional, que busca garantir que as ger // 98:  | Assinale a opção em que a proposta de reescrita do trecho ―por terem historicamente contribuído mais‖ (sexto p // 99:  | No trecho ―Não obstante o conceito de ética‖ (último parágrafo do texto 1A16), o segmento ―Não obstante o‖ exp // 100:  | Em ―Há iniciativas, inclusive, que buscam apurar tais vulnerabilidades‖ (último parágrafo do texto 1A16), a fo
+   90 itens; 3 anulados; 0 comentados; problemas: nenhum 0
 cm-ponta-pora-26-c3 sem mudança
 cm-ponta-pora-26-c5 sem mudança
 cd-26-policial-legislativo sem mudança
-tj-mt-25-notarios-prov | aviso da banca: nenhum
-   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
-tj-mt-25-notarios-rem | aviso da banca: nenhum
-   100 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+tj-mt-25-notarios-prov sem mudança
+tj-mt-25-notarios-rem sem mudança
 tc-df-26-analista | aviso da banca: nenhum
 tc-df-26-analista | aviso da banca: nenhum
-   115 itens; 4 anulados; 0 comentados; problemas: nenhum 0
-detran-al-26-c4 | aviso da banca: nenhum
-   70 itens; 3 anulados; 0 comentados; problemas: nenhum 0
+   115 itens; 4 anulados; 0 comentados; problemas: ["item 79: comando ' ̅ = ∑ + ∑\\nn n\\ni=1 i=n×0,9 + 1\\n100 70\\nx ̅ > 0,9 × n × +0,1 × n × = 97.\\nn n\\nLogo, x ̅ > 97.'", "item 80: comando 'ão de desvio padrão adotada, seu valor é inferior a R$ 70, não podendo ser igual a R$ 130.'", "item 99: comando ' de créditos adicionais, com base na Lei n.º 4.320/1964 e na Constituição Federal de 1988.'", "item 100: comando ' de créditos adicionais, com base na Lei n.º 4.320/1964 e na Constituição Federal de 1988.'", "item 103: comando 'sertiva a ser julgada acerca de receita e despesa pública, com base na Lei n.º 4.320/1964.'", "item 104: comando 'sertiva a ser julgada acerca de receita e despesa pública, com base na Lei n.º 4.320/1964.'", "item 105: comando 'sertiva a ser julgada acerca de receita e despesa pública, com base na Lei n.º 4.320/1964.'", "item 106: comando 'ilidade fiscal e a transferências voluntárias, com base na Lei de Responsabilidade Fiscal.'", "item 107: comando 'ilidade fiscal e a transferências voluntárias, com base na Lei de Responsabilidade Fiscal.'"] 13
+detran-al-26-c4 sem mudança
 alprev-26-c4 sem mudança
 agepar-pr-26-c3 sem mudança
-pm-df-25-cfo-p2 | aviso da banca: nenhum
-   40 itens; 6 anulados; 0 comentados; problemas: nenhum 0
+pm-df-25-cfo-p2 sem mudança
 tce-ms-25-conselheiro sem mudança
 tj-ro-25-notarios-prov sem mudança
 tj-ro-25-notarios-rem sem mudança
@@ -193,25 +190,16 @@ susep-25-c2 sem mudança
 ibama-25-c1 sem mudança
 stm-25-c9 sem mudança
 sefaz-rj-25-auditor-p1 sem mudança
-sefaz-rj-25-auditor-p2 | aviso da banca: nenhum
-   80 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+sefaz-rj-25-auditor-p2 sem mudança
 pc-es-22-delegado sem mudança
 pc-ro-22-delegado sem mudança
 disciplinas: corpus 20801 textos; questões conferidas 550
    certeza mínima já medida: 0.8
    certeza mínima para dar a disciplina: 0.8
-pge-se-17-procurador | disciplina dada pelo robô; 19 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:? 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:PC 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:? 41:? 42:? 43:? 44:? 45:? 46:? 47:? 48:? 49:dT 50:dT 51:dT 52:dT 53:dT 54:dT 55:dT 56:dT 57:dT 58:dT 59:dT 60:dT 61:dT 62:dT 63:dT 64:dT 65:dT 66:? 67:A 68:A 69:A 70:A 71:? 72:? 73:C 74:C 75:C 76:? 77:? 78:? 79:? 80:? 81:? 82:F 83:F 84:F 85:F 86:P 87:P 88:P 89:P 90:P 91:P 92:P 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
-tj-mt-25-notarios-prov | disciplina dada pelo robô; 9 em conferência de 100
-    1:? 2:? 3:? 4:? 5:? 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:A 37:A 38:A 39:A 40:A 41:T 42:T 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:P 75:P 76:PP 77:PP 78:PP 79:PP 80:PP 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:E 97:? 98:? 99:? 100:?
-tj-mt-25-notarios-rem | disciplina dada pelo robô; 1 em conferência de 100
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:A 37:A 38:A 39:A 40:A 41:P 42:? 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:P 75:P 76:PP 77:PP 78:PP 79:PP 80:PP 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:E 97:E 98:E 99:E 100:E
-tc-df-26-analista | disciplina dada pelo robô; 15 em conferência de 115
-    36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:? 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:? 52:P 53:P 54:P 55:P 56:P 57:P 58:? 59:C 60:C 61:C 62:C 63:C 64:C 65:? 66:? 67:? 68:? 69:? 70:C 71:C 72:? 73:? 74:? 75:? 76:I 77:I 78:? 79:E 80:E 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:F 96:F 97:F 98:F 99:F 100:F 101:F 102:F 103:F 104:F 105:F 106:F 107:F 108:F 109:AGeP 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:A 118:? 119:AGeP 120:AGeP 121:AGeP 122:AGeP 123:? 124:A 125:A 126:A 127:A 128:A 129:A 130:A 131:A 132:A 133:A 134:A 135:A 136:A 137:A 138:A 139:A 140:A 141:A 142:A 143:A 144:A 145:A 146:A 147:A 148:A 149:A 150:A
-detran-al-26-c4 | disciplina dada pelo robô; 5 em conferência de 70
-    51:LdT 52:LdT 53:LdT 54:LdT 55:LdT 56:LdT 57:? 58:LdT 59:LdT 60:LdT 61:LdT 62:LdT 63:? 64:? 65:? 66:LdT 67:LdT 68:LdT 69:LdT 70:LdT 71:? 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:LdT 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:C 98:C 99:C 100:C 101:PC 102:PC 103:PC 104:PC 105:PC 106:PC 107:PC 108:PC 109:PC 110:PC 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT
-pm-df-25-cfo-p2 | disciplina dada pelo robô; 8 em conferência de 40
-    41:A 42:AGeP 43:AGeP 44:A 45:? 46:? 47:A 48:A 49:A 50:A 51:A 52:A 53:A 54:A 55:P 56:P 57:P 58:P 59:P 60:PP 61:PP 62:PP 63:PP 64:PP 65:? 66:LPE 67:LPE 68:LPE 69:LPE 70:LPE 71:? 72:? 73:? 74:? 75:? 76:PP 77:PP 78:PP 79:PP 80:PP
-sefaz-rj-25-auditor-p2 | disciplina dada pelo robô; 25 em conferência de 80
-    21:AGeP 22:? 23:AGeP 24:AGeP 25:? 26:? 27:AGeP 28:A 29:A 30:? 31:? 32:? 33:? 34:? 35:? 36:T 37:T 38:T 39:T 40:T 41:T 42:T 43:T 44:T 45:T 46:? 47:? 48:? 49:? 50:? 51:? 52:? 53:? 54:? 55:? 56:E 57:? 58:? 59:? 60:E 61:T 62:T 63:T 64:T 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:T 73:T 74:T 75:T 76:T 77:T 78:T 79:T 80:T 81:T 82:T 83:T 84:T 85:T 86:T 87:T 88:? 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:? 97:T 98:T 99:T 100:?
-TOTAL 16102 questões em 183 provas; sem contar a mesma questão duas vezes: 15748
+pc-ma-26-delegado | disciplina dada pelo robô; 29 em conferência de 100
+    1:? 2:? 3:? 4:? 5:C 6:C 7:C 8:C 9:PC 10:PC 11:PC 12:PC 13:? 14:? 15:? 16:? 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:? 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:? 38:? 39:? 40:? 41:? 42:? 43:? 44:? 45:C 46:C 47:? 48:? 49:? 50:? 51:? 52:? 53:P 54:P 55:P 56:P 57:P 58:P 59:P 60:P 61:P 62:P 63:P 64:P 65:PP 66:PP 67:PP 68:PP 69:PP 70:PP 71:PP 72:PP 73:PP 74:PP 75:PP 76:PP 77:? 78:LPE 79:LPE 80:LPE 81:LPE 82:LPE 83:LPE 84:LPE 85:LPE 86:LPE 87:LPE 88:LPE 89:? 90:? 91:? 92:? 93:? 94:C 95:C 96:C 97:C 98:C 99:C 100:C
+pc-df-26-delegado | disciplina dada pelo robô; 16 em conferência de 110
+    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:? 31:? 32:? 33:? 34:? 35:? 36:C 37:C 38:C 39:C 40:C 41:C 42:C 43:C 44:C 45:C 46:? 47:E 48:E 49:E 50:E 51:E 52:E 53:E 54:? 55:LPE 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:LPE 64:LPE 65:P 66:P 67:P 68:P 69:P 70:P 71:T 72:T 73:T 74:T 75:T 76:T 77:T 78:T 79:? 80:? 81:P 82:P 83:P 84:P 85:P 86:? 87:PP 88:PP 89:PP 90:PP 101:PP 102:PP 103:PP 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:? 113:? 114:C 115:C 116:C 117:C 118:? 119:? 120:?
+pgm-porto-velho-26 | disciplina dada pelo robô; 11 em conferência de 90
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:A 31:T 32:T 33:T 34:T 35:T 36:T 37:T 38:T 39:? 40:F 41:F 42:F 43:F 44:? 45:? 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:E 56:E 57:E 58:E 59:E 60:? 61:PC 62:PC 63:PC 64:PC 65:PC 66:P 67:P 68:? 69:A 70:A 71:A 72:A 73:? 74:dT 75:dT 76:dT 77:dT 78:dT 79:dT 80:dT 81:A 82:A 83:A 84:A 85:A 86:? 87:? 88:? 89:? 90:?
+TOTAL 16402 questões em 186 provas; sem contar a mesma questão duas vezes: 16048
