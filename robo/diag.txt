@@ -1,2 +1,33 @@
 
 ### pge-se-17-procurador
+== 78
+26|47|504|empresário. <>
+26|33|529|QUESTÃO 77 <71>
+26|28|551|Com relação ao empresário e aos prepostos, assinale a opção <52,86>
+26|28|568|correta de acordo com a legislação pertinente. <59,71>
+26|28|602|A A inscrição do empresário na junta comercial é requisito para <47,56>
+26|47|619|a sua caracterização. <54,69>
+26|28|638|B A lei prevê cobrança de multa do incapaz que exercer <47,60>
+26|47|655|diretamente atividade própria de empresário. <96,135>
+26|28|674|C O gerente de empresa poderá delegar poderes de <47,63>
+26|47|691|representação, uma vez que as prerrogativas a ele conferidas, <107,126>
+26|47|708|embora pessoais, são transferíveis. <79,117>
+26|28|727|D No exercício de suas funções, os prepostos são pessoalmente <47,62>
+26|47|744|responsáveis, perante terceiros, pelos atos culposos. <103,134>
+26|28|763|E O empresário casado pode alienar os bens imóveis que <47,60>
+26|47|780|integram o patrimônio da empresa sem outorga conjugal. <84,92>
+27|309|60|QUESTÃO ] 78 <331,347>
+27|340|84|Determinado estado da Federação promulgou sua lei <397,428>
+27|304|100|orçamentária anual, a qual teve sua constitucionalidade contestada <359,385>
+27|304|116|em sede de controle abstrato de constitucionalidade, sob o <323,347>
+27|304|132|argumento de que ela não teria dado oportunidade, na fase de <352,365>
+27|304|147|elaboração do seu texto, de participação aos cidadãos, bem como <351,363>
+27|304|163|que teria desrespeitado os marcos temporais do ciclo orçamentário <321,341>
+27|304|179|estabelecidos pela lei estadual a que deu aplicação. <360,379>
+27|304|211|Quanto à situação hipotética apresentada, assinale a opção correta. <336,342>
+27|304|243|A É admissível, segundo entendimento do STF, o controle <323,335>
+### stm-17-analista-tecnico-c8
+
+### pc-ma-17-apc-c2
+
+### secont-es-22-c4
