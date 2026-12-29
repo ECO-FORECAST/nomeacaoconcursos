@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-29",
- "hora": "16:00",
+ "hora": "18:05",
  "itens": [
   {
    "esf": "mun",
@@ -97,7 +97,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de São João das Duas Pontes",
-   "cargos": "Professor, enfermeiro",
    "de": "2026-12-22",
    "ate": "2026-12-29",
    "banca": "Fênix",
@@ -160,18 +159,6 @@
   },
   {
    "esf": "mun",
-   "uf": "RS",
-   "org": "Prefeitura de Vitória das Missões",
-   "de": "2026-12-15",
-   "ate": "2026-12-30",
-   "banca": "Objetiva",
-   "pag": "https://concursos.objetivas.com.br/informacoes/2636/",
-   "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/0cfbea46-4be5-4c19-9a20-b45361f8785e.pdf",
-   "tipo": "c",
-   "id": "rs-prefeitura-de-vitoria-das-missoes"
-  },
-  {
-   "esf": "mun",
    "uf": "SC",
    "org": "Prefeitura de Ponte Serrada",
    "de": "2026-11-30",
@@ -213,19 +200,7 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Cedral",
-   "de": "2026-12-04",
-   "ate": "2027-01-03",
-   "banca": "FAPERP",
-   "pag": "https://portalfaperp.com.br/site/2026/11/27/processo-seletivo-02-2026-prefeitura-municipal-de-cedral/",
-   "ed": "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_PS_02-2026_ACE_ACS_versao_final.pdf",
-   "tipo": "s",
-   "desde": "2026-12-27",
-   "id": "sp-prefeitura-de-cedral"
-  },
-  {
-   "esf": "mun",
-   "uf": "SP",
-   "org": "Prefeitura de Cedral",
+   "cargos": "Fonoaudiólogo, nutricionista",
    "de": "2026-12-04",
    "ate": "2027-01-03",
    "banca": "FAPERP",
@@ -233,7 +208,7 @@
    "ed": "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf",
    "tipo": "c",
    "desde": "2026-12-27",
-   "id": "sp-prefeitura-de-cedral-2"
+   "id": "sp-prefeitura-de-cedral"
   },
   {
    "esf": "mun",
@@ -449,20 +424,9 @@
    "pag": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
    "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/591/anexos/55e7e47c-58d1-4ce2-9647-abd4e8f5e8ae.pdf",
    "tipo": "s",
+   "cargos": "Professor, orientador educacional, supervisor escolar, fonoaudiólogo, nutricionista e outros",
+   "pg": "2027-01-05",
    "id": "sc-prefeitura-de-porto-belo-edital-002"
-  },
-  {
-   "esf": "mun",
-   "uf": "SC",
-   "org": "Prefeitura de Porto Belo (edital 003)",
-   "cargos": "Médico",
-   "de": "2026-12-05",
-   "ate": "2027-01-04",
-   "banca": "FURB",
-   "pag": "https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
-   "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/590/anexos/a515f11e-fb13-4ce0-890b-8d3ddd340e96.pdf",
-   "tipo": "s",
-   "id": "sc-prefeitura-de-porto-belo-edital-003"
   },
   {
    "esf": "mun",
@@ -642,15 +606,16 @@
    "uf": "DF",
    "org": "Defensoria Pública do DF",
    "cargos": "Analista",
-   "vagas": "707",
+   "vagas": "7",
    "de": "2026-12-03",
    "ate": "2027-01-07",
    "banca": "Instituto Access",
    "pag": "https://concursos.access.org.br/informacoes/172/",
    "ed": "https://anexos-r2.selecao.net.br/uploads/422/concursos/172/anexos/4feebd81-0625-4f77-b79b-80664cd8fdc1.pdf",
    "tipo": "c",
-   "cr": 1,
-   "id": "df-defensoria-publica-do-df"
+   "cr": 700,
+   "id": "df-defensoria-publica-do-df",
+   "sal": "11.514,95"
   },
   {
    "esf": "mun",
@@ -705,13 +670,16 @@
    "esf": "mun",
    "uf": "RN",
    "org": "Prefeitura de Jucurutu",
-   "vagas": "144",
+   "vagas": "4",
    "de": "2026-12-04",
    "ate": "2027-01-07",
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/176/",
    "tipo": "c",
-   "id": "rn-prefeitura-de-jucurutu"
+   "id": "rn-prefeitura-de-jucurutu",
+   "cargos": "Odontólogo",
+   "sal": "2.200,00",
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
   },
   {
    "esf": "mun",
@@ -744,13 +712,16 @@
    "esf": "mun",
    "uf": "RN",
    "org": "Prefeitura de Santana do Seridó",
-   "vagas": "31",
+   "vagas": "1",
    "de": "2026-12-04",
    "ate": "2027-01-07",
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/177/",
    "tipo": "c",
-   "id": "rn-prefeitura-de-santana-do-serido"
+   "id": "rn-prefeitura-de-santana-do-serido",
+   "cargos": "Odontólogo",
+   "sal": "2.183,09",
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
   },
   {
    "esf": "mun",
@@ -875,6 +846,20 @@
   {
    "esf": "mun",
    "uf": "RS",
+   "org": "Prefeitura de Vitória das Missões",
+   "de": "2026-12-15",
+   "ate": "2027-01-08",
+   "banca": "Objetiva",
+   "pag": "https://concursos.objetivas.com.br/informacoes/2636/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/0cfbea46-4be5-4c19-9a20-b45361f8785e.pdf",
+   "tipo": "c",
+   "id": "rs-prefeitura-de-vitoria-das-missoes",
+   "hora": "13h",
+   "pg": "2027-01-08"
+  },
+  {
+   "esf": "mun",
+   "uf": "RS",
    "org": "Prefeitura de Jaquirana",
    "cargos": "Auditor fiscal, professor, médico, farmacêutico e outros",
    "de": "2026-12-17",
@@ -956,46 +941,52 @@
    "esf": "fed",
    "uf": "DF",
    "org": "COFEN (Conselho de Enfermagem)",
-   "cargos": "Nível superior",
-   "vagas": "450",
+   "cargos": "Advogado, contador, enfermeiro, arquivista, analista e outros",
+   "vagas": "6",
    "de": "2026-11-26",
    "ate": "2027-01-11",
    "banca": "Quadrix",
    "pag": "https://quadrix.org.br/concurso/3002-conselho-federal-de-enfermagem-cofen",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3002/anexos/f767d6a5-b395-4eb0-ba0c-c608c2b4eaf0.pdf",
    "tipo": "c",
-   "cr": 1,
-   "id": "df-cofen-conselho-de-enfermagem"
+   "cr": 444,
+   "id": "df-cofen-conselho-de-enfermagem",
+   "sal": "18.950,52",
+   "pg": "2027-01-12",
+   "prova": "2027-02-28",
+   "jur": 1
   },
   {
    "esf": "fed",
    "uf": "DF",
    "org": "CONFEF (Conselho de Educação Física)",
    "cargos": "Níveis médio e superior",
-   "vagas": "1000",
+   "vagas": "24",
    "de": "2026-12-02",
    "ate": "2027-01-11",
    "banca": "Quadrix",
    "pag": "https://quadrix.org.br/concurso/3077-conselho-federal-de-educacao-fisica-confef",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/711c1a8a-29eb-42e5-a0a3-d9f51a5c8959.pdf",
    "tipo": "c",
-   "cr": 1,
-   "id": "df-confef-conselho-de-educacao-fisica"
+   "cr": 1000,
+   "id": "df-confef-conselho-de-educacao-fisica",
+   "sal": "9.350,00"
   },
   {
    "esf": "fed",
    "uf": "SP",
    "org": "COREN-SP (Conselho de Enfermagem)",
    "cargos": "Níveis médio e superior",
-   "vagas": "280",
+   "vagas": "76",
    "de": "2026-11-26",
    "ate": "2027-01-11",
    "banca": "Quadrix",
    "pag": "https://quadrix.org.br/concurso/3075-conselho-regional-de-enfermagem-de-sao-paulo-coren-sp",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3075/anexos/a10260c5-f08b-4290-9ee3-b3be6d126724.pdf",
    "tipo": "c",
-   "cr": 1,
-   "id": "sp-coren-sp-conselho-de-enfermagem"
+   "cr": 204,
+   "id": "sp-coren-sp-conselho-de-enfermagem",
+   "sal": "10.692,00"
   },
   {
    "esf": "mun",
@@ -1011,7 +1002,7 @@
   {
    "esf": "est",
    "uf": "SC",
-   "org": "FURB (Universidade Regional de Blumenau)",
+   "org": "FURB, Universidade Regional de Blumenau (edital 007)",
    "de": "2026-12-23",
    "ate": "2027-01-11",
    "banca": "FURB",
@@ -1019,7 +1010,28 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf",
    "tipo": "s",
    "desde": "2026-12-27",
-   "id": "sc-furb-universidade-regional-de-blumenau"
+   "cargos": "Instrutor de idiomas (inglês e italiano)",
+   "cr": 1,
+   "sal": "2.433,49",
+   "id": "sc-furb-universidade-regional-de-blumenau-edital-007"
+  },
+  {
+   "esf": "est",
+   "uf": "SC",
+   "org": "FURB, Universidade Regional de Blumenau (edital 008)",
+   "cargos": "Contador",
+   "cr": 1,
+   "sal": "7.761,60",
+   "de": "2026-12-26",
+   "ate": "2027-01-11",
+   "pg": "2027-01-12",
+   "prova": "2027-01-31",
+   "banca": "FURB",
+   "pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf",
+   "tipo": "s",
+   "desde": "2026-12-29",
+   "id": "sc-furb-universidade-regional-de-blumenau-edital-008"
   },
   {
    "esf": "fed",
@@ -1189,6 +1201,24 @@
    "id": "go-ifg-instituto-federal-de-goias"
   },
   {
+   "esf": "est",
+   "uf": "AC",
+   "org": "Polícia Civil do Acre",
+   "cargos": "Delegado, perito, oficial investigador, papiloscopista e auxiliar de necropsia",
+   "vagas": "139",
+   "sal": "19.505,66",
+   "de": "2026-11-11",
+   "ate": "2027-01-14",
+   "banca": "Idecan",
+   "pag": "https://concurso.idecan.org.br/editais/304",
+   "tipo": "c",
+   "id": "ac-policia-civil-do-acre",
+   "jur": 1,
+   "pg": "2027-01-15",
+   "prova": "2027-02-28",
+   "ed": "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf"
+  },
+  {
    "esf": "mun",
    "uf": "PE",
    "org": "Prefeitura de Bonito (Saúde)",
@@ -1254,21 +1284,6 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/422/concursos/189/anexos/82636396-2502-409b-9ec5-c43b12468d5a.pdf",
    "tipo": "s",
    "id": "rj-ifrj-instituto-federal-do-rio-de-janeiro"
-  },
-  {
-   "esf": "est",
-   "uf": "AC",
-   "org": "Polícia Civil do Acre",
-   "cargos": "Carreiras policiais, nível superior",
-   "vagas": "139",
-   "sal": "19.505,66",
-   "de": "2026-11-11",
-   "ate": "2027-01-15",
-   "banca": "Idecan",
-   "pag": "https://concurso.idecan.org.br/editais/304",
-   "tipo": "c",
-   "id": "ac-policia-civil-do-acre",
-   "jur": 1
   },
   {
    "esf": "mun",
@@ -1387,15 +1402,16 @@
    "uf": "PE",
    "org": "CRC-PE (Conselho de Contabilidade)",
    "cargos": "Níveis médio e superior",
-   "vagas": "360",
+   "vagas": "4",
    "de": "2026-12-08",
    "ate": "2027-01-19",
    "banca": "Quadrix",
    "pag": "https://quadrix.org.br/concurso/3074-conselho-regional-de-contabilidade-de-pernambuco-crc-pe",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3074/anexos/e3894c97-4ef4-47fd-bbbb-a7030e8e5405.pdf",
    "tipo": "c",
-   "cr": 1,
-   "id": "pe-crc-pe-conselho-de-contabilidade"
+   "cr": 360,
+   "id": "pe-crc-pe-conselho-de-contabilidade",
+   "sal": "4.908,39"
   },
   {
    "esf": "mun",
@@ -1893,13 +1909,6 @@
    "banca": "FCC",
    "pag": "https://www.concursosfcc.com.br/concursos/seadm226/index.html",
    "obs": "Suspenso em 14/12/2026"
-  },
-  {
-   "uf": "PB",
-   "org": "Prefeitura dE ÁGUA BRANCA",
-   "banca": "FUNVAPI",
-   "pag": "https://funvapi.com.br/index.php/2026/10/02/prefeitura-municipal-de-agua-branca-pb/",
-   "obs": "Suspenso, segundo a banca"
   },
   {
    "uf": "SC",
