@@ -229,10 +229,16 @@ def titulo(j, n=120):
     return re.sub(r'\s\S*$', '', r[:n]) + '…' if len(r) > n + 40 else r.rstrip('.')
 
 
+def vagas(e):
+    n, c = e.get('vagas'), e.get('cr')
+    return (E(str(n)) + (f' imediatas e {c} de cadastro de reserva' if n != '1' else f' imediata e {c} de cadastro de reserva') if n and c and c != 1 else E(str(n)) + (', com cadastro de reserva' if c else '')) if n else 'cadastro de reserva'
+
+
 def edital(e):
     cab = E(e['org']) + (f" ({e['uf']})" if e.get('uf') and e['uf'] != 'BR' and e['uf'] not in e['org'] else '')
-    p = [x for x in (e.get('cargos') and E(str(e['cargos'])), e.get('vagas') and f"Vagas: {E(str(e['vagas']))}", e.get('sal') and f"Salário: até R$ {E(str(e['sal']))}", e.get('banca') and f"Banca: {E(str(e['banca']))}") if x]
+    p = [x for x in (e.get('cargos') and E(str(e['cargos'])), (e.get('vagas') or e.get('cr')) and 'Vagas: ' + vagas(e), e.get('sal') and f"Salário: até R$ {E(str(e['sal']))}", e.get('banca') and f"Banca: {E(str(e['banca']))}") if x]
     ins = f"Inscrições de {data(e['de'])} a {data(e['ate'])}" if e.get('de') and e.get('ate') else f"Inscrições até {data(e['ate'])}" if e.get('ate') else ''
+    p += [E(e['obs'])] if e.get('obs') else []
     return f'<div class="ed"><h3>{cab}</h3>' + (f'<p><b>{ins}</b></p>' if ins else '') + ''.join(f'<p>{x}</p>' for x in p) + f'<p><a href="/#e-{E(e["id"])}">Ver o concurso</a></p></div>'
 
 

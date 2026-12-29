@@ -791,6 +791,30 @@ def cebraspe_nome(o):
     return (m[1], '', m[2].capitalize()) if m else (o, '', '')
 
 
+def corrige(L):
+    """Correções conferidas à mão no documento oficial (robo/correcoes.json): valem por cima da leitura do robô.
+    fora: não entra; entra: acrescenta; muda: troca os campos (com "se", só enquanto o valor antigo ainda estiver lá)."""
+    f = RAIZ / 'robo' / 'correcoes.json'
+    for c in json.loads(f.read_text()) if f.exists() else []:
+        k = chave(c)
+        if c.get('fora'):
+            L = [x for x in L if chave(x) != k]
+        if c.get('entra') and c['entra']['ate'] >= HOJE and not any(chave(x) == k for x in L):
+            L.append(dict(c['entra']))
+        for x in L:
+            if chave(x) != k or not c.get('muda'):
+                continue
+            m, se = dict(c['muda']), c.get('se') or {}
+            if any(x.get(a) != v for a, v in se.items()) and any(x.get(a) != m[a] for a in se):
+                for a in list(se) + ['hora', 'pg']:          # saiu prazo novo depois da correção: fica o novo
+                    m.pop(a, 0)
+                    a in ('hora', 'pg') and x.pop(a, 0)
+            x.update(m)
+            if x.get('pg', '9') < x['ate']:
+                x.pop('pg')
+    return [x for x in L if x.get('ate', '') >= HOJE]
+
+
 def main():
     velho = json.loads(SAIDA.read_text())
     lidos = json.loads(CACHE.read_text()) if CACHE.exists() else {}
@@ -922,6 +946,7 @@ def main():
         v = re.sub(r'[^\d,]', '', str(x.get('sal', ''))).replace(',', '.')
         if v and v.count('.') < 2 and float(v.strip('.') or 0) < 900:      # taxa de inscrição lida como salário
             x.pop('sal')
+    novos = corrige(novos)
     ids = set()
     for x in novos:
         x['id'] = ident(x['org'], x['uf'], x['banca'], ids)
