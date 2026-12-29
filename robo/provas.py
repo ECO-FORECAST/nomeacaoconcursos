@@ -25,7 +25,7 @@ TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETI
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
-    PG=[(W,[w for w in P if not COD.match(w[4].strip('<>')) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
+    PG=[(W,[w for w in P if not COD.match(w[4]) and not re.fullmatch(r'<[A-Z0-9_]+>|<FimJust>',w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
     for traco in(1,0,-1):   # -1: o título ficou na capa, junto das instruções; começa na página seguinte
         o=[];ok=False
         for W,P in PG:
@@ -64,18 +64,21 @@ def itens_ce(pdf,N,n=0):
             if cur is not None:cur=None;cmd=[]
             if not cmd or x>7:cmd.append(t)
             else:cmd[-1]=junta(cmd[-1],t)
+    for q in I:q['q']=re.sub(r'\s*JUSTIFICATIVAS?\s*[-–—:]\s*(?:Cert|Errad|Anulad|Item).*$','',q['q'],flags=re.S)   # a justificativa da banca, impressa junto do item, não entra no enunciado
     return I
 NA=[5]
 PORT=re.compile(r'correção gramatical|sentidos? (?:originais |original )?do (?:texto|primeiro|segundo|último)|coerência (?:do|e) |Texto C[A-Z]\w*\d|sinal indicativo de crase|vírgula|(?:primeiro|segundo|terceiro|quarto|último) parágrafo do texto|ideias (?:do|veiculadas)|forma verbal|classe gramatical|[Nn]o texto (?:CB|CG|1A)|oração |estrutura linguística|aspectos linguísticos',re.I)
 def itens_me(pdf,N,n=0):
     """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
-    I=[];cur=None;cmd=[];alt=None;rec=0
+    I=[];cur=None;cmd=[];alt=None;rec=0;just=False
     for col in colunas(pdf):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in col:
-            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+)?(\d+)\W*$',t,re.I)
+            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+|\W\s+)?(\d+)\W*$',t,re.I)
             if m and int(m[1])==n+1 and n<N:
-                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;continue
+                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;just=False;continue
+            if re.match(r'[-–] (?:Inc|C)orreta\b',t) and cur is not None and len(cur['o'])==NA[0]:just=True   # justificativas da banca, depois das alternativas
+            if just:cur=None;cmd=[];continue
             f=l[0][4].strip('()')
             if t.isupper() and len(t)<90 and x>14 and not re.search(r'\d',t):continue   # nome da matéria
             if cur is not None and len(cur['o'])==1 and x<8 and f!='B':cur['q']+='\nA '+cur['o'].pop();alt=None   # não era a alternativa A, era parágrafo do enunciado
@@ -203,7 +206,7 @@ if __name__=='__main__':
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
     for p in L:
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())

@@ -19,6 +19,7 @@ OUTRAS=[(n,re.compile(x,re.I)) for n,x in (
 ('Estatística',r'desvio[- ]padr[ãa]o|vari[âa]ncia|distribui[çc][ãa]o normal|teste de hip[óo]tese|intervalo de confian[çc]a|vari[áa]vel aleat[óo]ria'))]
 def outra(t):
     """Matérias que não são Direito, só quando o termo é inconfundível. Citou lei ou jurisprudência, fica para o modelo."""
+    if re.search(r'C[óo]digo de Tr[âa]nsito|\bCTB\b|\bCONTRAN\b|\bRENAVAM\b|\bCNH\b|Sistema Nacional de Tr[âa]nsito',t) and not re.search(r'crime|homic[íi]dio|les[ãa]o corporal|criminal|delito|\bdolos',t,re.I):return 'Legislação de Trânsito'
     if re.search(r'\bLei (?:n\.?º? ?)?\d|\bSTF\b|\bSTJ\b|Constitui[çc][ãa]o Federal|C[óo]digo (?:Penal|Civil|de Processo)|jurisprud',t):return ''
     return next((n for n,x in OUTRAS if x.search(t)),'')
 def corpus():

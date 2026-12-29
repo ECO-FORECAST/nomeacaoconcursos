@@ -1468,22 +1468,6 @@
   "dt": "2025-06-01"
  },
  {
-  "arq": "stm-17-analista-tecnico-c8",
-  "nome": "Cebraspe, 2018, Superior Tribunal Militar, Analista Judiciário, Área Judiciária",
-  "banca": "Cebraspe",
-  "org": "Superior Tribunal Militar",
-  "ano": 2018,
-  "cargo": "Analista Judiciário, Área Judiciária",
-  "nivel": "Superior",
-  "form": "Direito",
-  "at": "Tribunal",
-  "pag": "https://www.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO",
-  "pdf": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_008_01.PDF",
-  "gab": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/GAB_DEFINITIVO_375_STM_008_01.PDF",
-  "car": "Tribunais: analista e técnico",
-  "uf": "Nacional"
- },
- {
   "arq": "cnj-24-c6",
   "nome": "Cebraspe, 2024, Conselho Nacional de Justiça, Analista Judiciário, Área Judiciária",
   "banca": "Cebraspe",
@@ -2588,40 +2572,6 @@
   "uf": "Nacional"
  },
  {
-  "arq": "inss-2015-c2",
-  "nome": "Cebraspe, 2016, INSS, Técnico do Seguro Social",
-  "banca": "Cebraspe",
-  "org": "INSS",
-  "ano": 2016,
-  "cargo": "Técnico do Seguro Social",
-  "nivel": "Médio",
-  "form": "Qualquer área",
-  "at": "Previdenciária",
-  "pag": "https://www.cebraspe.org.br/concursos/INSS_2015",
-  "pdf": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/234INSS_002_01_Caderno_ALGA.PDF",
-  "gab": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/Gab_Definitivo_234INSS_002_01.PDF",
-  "car": "INSS",
-  "uf": "Nacional",
-  "ini": 50
- },
- {
-  "arq": "inss-2015-c1",
-  "nome": "Cebraspe, 2016, INSS, Analista do Seguro Social, Serviço Social",
-  "banca": "Cebraspe",
-  "org": "INSS",
-  "ano": 2016,
-  "cargo": "Analista do Seguro Social, Serviço Social",
-  "nivel": "Superior",
-  "form": "Serviço Social",
-  "at": "Previdenciária",
-  "pag": "https://www.cebraspe.org.br/concursos/INSS_2015",
-  "pdf": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/234INSS_001_01_Caderno_LUA.PDF",
-  "gab": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/Gab_Definitivo_234INSS_001_01.PDF",
-  "car": "INSS",
-  "uf": "Nacional",
-  "ini": 50
- },
- {
   "arq": "pc-ma-26-delegado",
   "nome": "Cebraspe, 2026, Polícia Civil do Maranhão, Delegado de Polícia Civil",
   "banca": "Cebraspe",
@@ -2653,8 +2603,7 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/710BA7293977732DDD213CAE2E329E52507C348D3E446135F8978861CDA880F1.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/793E15AB2B5B357F2DD614A0ACAEE093B9DFE97618931164855D005CDFF89841.pdf",
   "car": "Delegado de Polícia",
-  "uf": "Distrito Federal",
-  "olha": 1
+  "uf": "Distrito Federal"
  },
  {
   "arq": "pge-al-26",
@@ -2791,7 +2740,6 @@
   "gab": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/9B9968C4D6D888A4FE7C182CA1BD31517EEBA071E61D1FECC01AE6A8DFC6483F.pdf",
   "car": "Tribunais de Contas: auditor e analista",
   "uf": "Distrito Federal",
-  "olha": 1,
   "partes": [
    {
     "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/BB944FA3732B1F6F5889F7859FCC55102A3578FEEE6071D64911BB7B45393E18.pdf",
@@ -2818,7 +2766,8 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/DETRAN_AL_26/arquivos/CA70534E72810F0DAC1B4F9723C2ACBD6085122D8F3A0BD945DC52BC9AD88B55.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/DETRAN_AL_26/arquivos/5371C4AB7ABC13692B680800E3AC644873427E51F9955711181A633BAF13138B.pdf",
   "car": "Advogado de empresas e conselhos",
-  "uf": "Alagoas"
+  "uf": "Alagoas",
+  "v": 2
  },
  {
   "arq": "alprev-26-c4",
@@ -2869,8 +2818,7 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/B66B3302CAE22A39004125DC8158C5F6406471EE44C4F694EC73E44B2CCEDB84.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PM_DF_25_CFO/arquivos/685494F9EF71F1305C3826D04333FEB1FA7676647783FD56F4522FD13CDBD5FD.pdf",
   "car": "Polícia Militar e Bombeiros",
-  "uf": "Distrito Federal",
-  "olha": 1
+  "uf": "Distrito Federal"
  },
  {
   "arq": "tce-ms-25-conselheiro",
@@ -3057,7 +3005,8 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_002_01.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/Gab_Definitivo_060_SEFAZRJAUDITOR_002_01.pdf",
   "car": "Fiscal",
-  "uf": "Rio de Janeiro"
+  "uf": "Rio de Janeiro",
+  "ini": 20
  },
  {
   "arq": "pc-es-22-delegado",
