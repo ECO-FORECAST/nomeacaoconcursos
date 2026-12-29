@@ -153,7 +153,7 @@ ALIAS={'l10826':'desarm','l9507':'hd','l8009':'bf','l15378':'pac'}   # leis que 
 C='https://www2.camara.leg.br/legin/fed/decret/'
 # endereços oficiais fora do padrão
 U0={'d2044':B+'decreto/historicos/dpl/DPL2044-1908.htm','dl58':B+'decreto-lei/1937-1946/Del058.htm','d65810':B+'decreto/1950-1969/D65810.html','d30822':B+'Atos/decretos/1952/D30822.html','d4410':B+'decreto/2002/D4410.htm','d3956':B+'decreto/2001/D3956.htm','d8793':B+'_ato2015-2018/2016/decreto/D8793.htm',
-    'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf'}
+    'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf','mp2172':B+'mpv/2172-32.htm'}
 TRAT={'d65810','d30822','d4410','d3956','d50215'}
 def arab(txt):
     """tratados numerados em romanos: Artigo XIV vira Artigo 14, para a leitura e a conferência"""
@@ -437,3 +437,4 @@ if __name__=='__main__':
         import traceback;open('robo/leis_erro.txt','w').write(time.strftime('%Y-%m-%d %H:%M ')+traceback.format_exc());print(traceback.format_exc())
 # rodada de 28/12/2026, 17h30: edição 275 do STJ e resumo sem cortar em abreviação
 # rodada: informativos e teses do STF (28/12/2026)
+# rodada de 29/12/2026: normas do Vade Mecum Saraiva 2026 que faltavam
