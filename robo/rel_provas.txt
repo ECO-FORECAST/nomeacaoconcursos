@@ -131,8 +131,7 @@ pref-camacari-ba-23-c33 sem mudança
 camara-municipal-maceio-24-c3 sem mudança
 pc-go-16-c2 sem mudança
 pc-go-16-c1 sem mudança
-pc-ma-17-apc-c2 | aviso da banca: nenhum
-   40 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+pc-ma-17-apc-c2 sem mudança
 pc-ma-17-apc-c1 sem mudança
 sds-pe-16-civil-c1 sem mudança
 sds-pe-16-civil-c2 sem mudança
@@ -148,9 +147,7 @@ tce-ac-24-c3 sem mudança
 tce-ac-24-c13 sem mudança
 tce-ac-24-c17 sem mudança
 tce-pr-24-auditor-c6 sem mudança
-secont-es-22-c4 | aviso da banca: nenhum
-   deixadas de fora: [78, 79, 80, 81, 82] {78: "' efetivada à noite. DIREITO CIVIL E DIREITO PROCESSUAL CIVIL'"}
-   45 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+secont-es-22-c4 sem mudança
 sefin-fortaleza-ce-23-c5 sem mudança
 pref-cachoeiro-24-adm-c9 sem mudança
 funpresp-16-jud-c4 sem mudança
@@ -167,11 +164,4 @@ inss-2015-c2 | aviso da banca: nenhum
    1 itens; 0 anulados; 0 comentados; problemas: ['1 itens de 70; último: Naquele novo apartamento da rua Visconde de Pirajá; colunas 12; início: • Cada um dos itens das provas objetivas está vinculado ao c[28] / cada um deles esteja vinculado, marque, na Folha de Resposta[46] / o item CERTO; ou o campo designado com o código E, caso[46] / ambos os campos não serão apenadas, ou seja, não receberão[46] / Respostas, único documento válido para a correção das suas[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / programas mencionados estão em configuração-padrão, em portu[46]', "item 51: 'Naquele novo apartamento da rua Visconde de Pirajá'"] 2
 inss-2015-c1 | aviso da banca: nenhum
    1 itens; 0 anulados; 0 comentados; problemas: ['1 itens de 70; último: Levantou-se da cama o pobre namorado sem ter; colunas 14; início: • Cada um dos itens das provas objetivas está vinculado ao c[28] / cada um deles esteja vinculado, marque, na Folha de Resposta[46] / o item CERTO; ou o campo designado com o código E, caso[46] / ambos os campos não serão apenadas, ou seja, não receberão[46] / Respostas, único documento válido para a correção das suas[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / programas mencionados estão em configuração-padrão, em portu[46]', "item 51: 'Levantou-se da cama o pobre namorado sem ter'"] 2
-disciplinas: corpus 20801 textos; questões conferidas 550
-   certeza mínima já medida: 0.8
-   certeza mínima para dar a disciplina: 0.8
-pc-ma-17-apc-c2 | disciplina dada pelo robô; 10 em conferência de 40
-    21:A 22:A 23:A 24:A 25:A 26:A 27:A 28:A 29:A 30:? 31:? 32:? 33:? 34:? 35:? 36:? 37:? 38:P 39:P 40:P 41:P 42:P 43:P 44:P 45:P 46:P 47:? 48:PP 49:PP 50:PP 51:PP 52:PP 53:PP 54:PP 55:PP 56:? 57:LPE 58:LPE 59:LPE 60:LPE
-secont-es-22-c4 | disciplina dada pelo robô; 7 em conferência de 45
-    71:P 72:P 73:P 74:P 75:? 76:? 77:? 83:? 84:? 85:? 86:? 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:E 96:E 97:E 98:E 99:E 100:E 101:E 102:E 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:A 118:A 119:A 120:A
 TOTAL 14034 questões em 158 provas; sem contar a mesma questão duas vezes: 13687
