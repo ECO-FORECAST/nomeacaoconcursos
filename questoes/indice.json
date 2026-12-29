@@ -2065,6 +2065,22 @@
 "total": 20
 },
 {
+"arq": "pc-ma-17-apc-c2",
+"nome": "Cebraspe, 2018, Polícia Civil do Maranhão, Investigador de Polícia",
+"banca": "Cebraspe",
+"org": "Polícia Civil do Maranhão",
+"ano": 2018,
+"cargo": "Investigador de Polícia",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PC_MA_17_APC",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PC_MA_17_APC/arquivos/373_SSPMA_APC_002_01.PDF",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Maranhão",
+"total": 40
+},
+{
 "arq": "pc-ma-17-apc-c1",
 "nome": "Cebraspe, 2018, Polícia Civil do Maranhão, Escrivão de Polícia",
 "banca": "Cebraspe",
@@ -2303,6 +2319,22 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Paraná",
 "total": 50
+},
+{
+"arq": "secont-es-22-c4",
+"nome": "Cebraspe, 2022, Secretaria de Controle e Transparência do Espírito Santo, Auditor do Estado, Ciências Jurídicas",
+"banca": "Cebraspe",
+"org": "Secretaria de Controle e Transparência do Espírito Santo",
+"ano": 2022,
+"cargo": "Auditor do Estado, Ciências Jurídicas",
+"nivel": "Superior",
+"form": "Direito",
+"at": "Controle e Gestão",
+"pag": "https://www.cebraspe.org.br/concursos/SECONT_ES_22",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_004_01.PDF",
+"car": "Controladorias",
+"uf": "Espírito Santo",
+"total": 45
 },
 {
 "arq": "sefin-fortaleza-ce-23-c5",
