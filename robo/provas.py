@@ -25,7 +25,7 @@ TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETI
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
-    PG=[(W,[w for w in P if not COD.match(w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
+    PG=[(W,[w for w in P if not COD.match(w[4].strip('<>')) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
     for traco in(1,0,-1):   # -1: o título ficou na capa, junto das instruções; começa na página seguinte
         o=[];ok=False
         for W,P in PG:
@@ -115,6 +115,8 @@ def le(p):
         av=next((m for m in re.finditer(r'[^.!]{0,60}\breprodução\b[^.]{0,120}\.',t) if re.search(r'material|caderno|didátic|citada|desta prova|total ou parcial',m[0],re.I)),None);diz(p['arq'],'| aviso da banca:',av[0].strip() if av else 'nenhum')
         if av and re.search(r'proibid|vedad',av[0],re.I):diz('  A BANCA PROÍBE A REPRODUÇÃO: não publicada');return None
         G,df=gabarito('/tmp/gab.pdf')
+        if p.get('olha'):   # só mostra como o caderno é por dentro, para ajustar a leitura
+            C=list(colunas('/tmp/pdf.pdf'));open('robo/diag.txt','a').write('\n### '+p['arq']+f' {len(C)} colunas, gabarito {len(G)}\n'+'\n'.join(f'{i}|{l[0][0]:.0f}|{y:.0f}|'+' '.join(w[4] for w in l) for i in(0,1,2,len(C)//2) if i<len(C) for y,l in C[i])[:9000]);continue
         if 'n' not in P:   # tamanho e tipo saem do gabarito
             if not G:diz('   gabarito ilegível:',repr(subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/gab.pdf','-'],capture_output=True,text=True).stdout[:300]));return None
             ME=bool(set(G.values())&set('ABD'));n0=P.get('ini') or min(G)-1;P['n']=max(G)-n0
@@ -134,6 +136,7 @@ def le(p):
         if len(G)!=P['n']:e.append(f'gabarito com {len(G)} de {P["n"]}')
         if not df:e.append('gabarito não é o definitivo')
         I+=K;g.update(G);n0=N
+    if p.get('olha'):return None
     ruim={}
     for q in I:
         if re.fullmatch(r'\W*\d{0,3}\W*',q['tx']):q['tx']=''   # número de página
@@ -173,7 +176,7 @@ if __name__=='__main__':
     FE=json.load(open('robo/feitas.json')) if os.path.exists('robo/feitas.json') else {};NV={}
     L=json.load(open('robo/provas_lista.json'))
     for p in L:
-        p0=json.dumps(p,sort_keys=True);s=f"questoes/{p['arq']}.json";c=f"robo/com-{p['arq']}.json"
+        p0=json.dumps({k:v for k,v in p.items() if k!='dt'},sort_keys=True);s=f"questoes/{p['arq']}.json";c=f"robo/com-{p['arq']}.json"
         h=hashlib.sha1((VER+p0+(open(c).read() if os.path.exists(c) else '')).encode()).hexdigest()[:12]
         if FE.get(p['arq'])==h and os.path.exists(s):diz(p['arq'],'sem mudança');continue
         try:
@@ -200,7 +203,7 @@ if __name__=='__main__':
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
     for p in L:
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
