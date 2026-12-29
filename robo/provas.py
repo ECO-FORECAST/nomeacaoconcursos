@@ -21,7 +21,7 @@ def linhas(P):
         else:o.append([y,[w]])
     return [(y,sorted(l)) for y,l in o]
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
-TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
+TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
@@ -150,7 +150,7 @@ def le(p):
         c=C.get(str(q['n']));c and q.update(c)
     if e:
         F=[(i,round(l[0][0]),round(y),' '.join(w[4] for w in l)+' <'+','.join(f'{w[0]:.0f}' for w in l[1:3])+'>') for i,c in enumerate(colunas('/tmp/pdf.pdf')) for y,l in c];D=[]
-        for x in [int(m[1]) for m in (re.match(r'(?:item|questão) (\d+)',a) for a in e) if m][:16:3 if len(e)>9 else 1]:
+        for x in [int(m[2])+1 if m[2] else int(m[1]) for m in (re.match(r'(?:item|questão) (\d+)|(\d+) itens de',a) for a in e) if m][:16:3 if len(e)>9 else 1]:
             j=next((i for i,f in enumerate(F) if re.match(rf'QUEST[ÃA]O {x}\b' if ME else rf'{x} ',f[3],re.I)),None)
             if j is not None:D+=[f'== {x}']+[f'{f[0]}|{f[1]}|{f[2]}|{f[3]}' for f in F[max(0,j-(1 if ME else 9)):j+(24 if ME else 4)]]
         open('robo/diag.txt','a').write('\n### '+p['arq']+'\n'+'\n'.join(D[:130]))
