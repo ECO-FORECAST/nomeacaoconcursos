@@ -142,7 +142,12 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Lei 13.240/2015':[(r'(?m)^(\W*Art\. \d+º) -A',r'\1-A')],'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 12.382/2011':[(r'\bA\s+rt\.\s*1º','Art. 1º')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
+FIX={'Lei 6.683/1979':[(r'(?m)^(\W*)Arts\. 4º e 5º (\(Revogad)os( pela[^\n]*)',r'\1Art. 4º \2o\3\n\1Art. 5º \2o\3')],
+     'Lei 13.999/2020':[(r'(CAPÍTULO IV\s+)(\(VETADO\))',r'\1\2\n\nArt. 7º (VETADO)\n')],
+     'Decreto 70.946/1972':[(r'(?m)^\W*ARTIVO X\W*$','ARTIGO 10')],
+     # a página do Planalto esqueceu o título do artigo 9 (o art. 10 remete ao internamento, tratado nele)
+     'Decreto 55.929/1965':[(r'(?m)^\W*(A pedido do Estado interessado, o país)',r'ARTIGO 9\n\1')],
+     'Lei 13.240/2015':[(r'(?m)^(\W*Art\. \d+º) -A',r'\1-A')],'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 12.382/2011':[(r'\bA\s+rt\.\s*1º','Art. 1º')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
      # número que não existe na página oficial: fica o aviso no lugar
      'Lei 8.745/1993':[(r'(?m)^(\W*Art\. 16\. O tempo de serviço)',r'Art. 15 (Não consta na página do Planalto)\n\1')],
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
@@ -214,6 +219,8 @@ def processa(txt,rub=False,nome='',lid=''):
     if s is None:
         u=max((i for i in range(p,len(L)) if AR.match(L[i])),default=p)
         s=next((i for i in range(u+1,len(L)) if re.fullmatch(r"[A-ZÀ-Ú][A-ZÀ-Ú.'\- ]{7,48}",L[i]) and not HD.match(L[i]) and L[i-1].endswith('.')),None)
+    if s is None and re.match(r'ec\d+$',lid):   # emendas cuja página não traz a linha "Brasília, ..."
+        s=next((i for i in range(u+1,len(L)) if re.match(r'^\W*(A Mesa|Mesa d|MESA D|Bras[ií]lia|Deputad[oa] [A-Z]|Senador[a]? [A-Z])',L[i])),None)
     if s is None:
         s=next((i for i in range(p+1,len(L)) if re.match(r'^\W*(Este texto não substitui|\*)|^(Em fé do que|Em testemunho)',L[i])),len(L))
         if not av and not any(e[0]=='decreto' for e in EX) and lid not in TRAT and lid!='d57663':pr.append('sem assinatura no fim')
