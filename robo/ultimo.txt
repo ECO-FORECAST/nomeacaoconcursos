@@ -1,4 +1,4 @@
-Rodou em 29/12/2026 06:59
+Rodou em 29/12/2026 10:05
 141 editais, 0 novos, 94 com link direto
 
 == Bancas
@@ -7,12 +7,13 @@ CMM: 3
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 3
-DOU: 4 dias, 4 editais abertos para leitura
+DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 1 edições com concurso, 0 para ler
+Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
 Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 9 aproveitados
@@ -38,10 +39,9 @@ Instituto Mais: 46 endereços, 35 lidos, 17 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 9
 MB Gestão Pública: 0
-MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 0
 página FAPERP: 9
@@ -54,7 +54,7 @@ página IESES: 0
 página Instituto AOCP: 0
 página Instituto Mais: 17
 página Instituto Unicampo: 0
-página MS Concursos: 0
+página MS Concursos: FALHOU HTTPSConnectionPool(host='msconcursos.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h
 página RBO: 0
 
 == Novos
