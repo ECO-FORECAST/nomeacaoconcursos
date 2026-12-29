@@ -64,7 +64,7 @@ def pagina(cam, tit, desc, corpo, trilha, aqui=''):
 <main><div class="w"><p class="mi">{migalha}</p>
 {corpo}
 </div></main>
-<footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a><p>Site sem vínculo com a OAB, bancas, tribunais ou órgãos públicos. Em caso de dúvida, vale o texto publicado no diário oficial.</p></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a></div></div></footer>
+<footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a><p>Em caso de dúvida, vale o texto publicado no diário oficial.</p></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a></div></div></footer>
 </body></html>
 '''
 
