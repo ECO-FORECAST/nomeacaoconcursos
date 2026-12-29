@@ -2,7 +2,7 @@ name: Robo das provas
 on:
   workflow_dispatch:
   push:
-    paths: ['robo/provas.py', 'robo/provas_lista.json']
+    paths: ['robo/provas.py', 'robo/provas_lista.json', 'robo/artigos.py']
 permissions:
   contents: write
 concurrency: provas
@@ -17,6 +17,7 @@ jobs:
           python-version: '3.12'
       - run: sudo apt-get install -y -q poppler-utils && pip install -q playwright scikit-learn && python -m playwright install --with-deps chromium
       - run: python robo/provas.py
+      - run: python robo/artigos.py
       - run: |
           git config user.name robo-provas
           git config user.email robo@users.noreply.github.com
