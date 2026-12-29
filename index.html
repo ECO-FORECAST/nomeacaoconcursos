@@ -272,7 +272,7 @@ async function jdet(id){const A=$('jd'),vez=++jd0;if(!J&&!X||!X&&!XE){A.innerHTM
  ${tema?`<p><a href="#v-tstj-${esc(g.m)}">Recurso repetitivo: ver o Tema ${(+g.m).toLocaleString('pt-BR')} do STJ</a></p>`:''}${temaG?`<p><a href="#v-tstf-${esc(g.g)}">Repercussão geral: ver o Tema ${(+g.g).toLocaleString('pt-BR')} do STF</a></p>`:''}
  <div class="ofi">${g.t&&jt(g)!==g.t.replace(/\.$/,'')?`<b>Assunto</b><p>${esc(g.t)}</p>`:''}<b>Processo</b>${(g.P||[g.p]).map(x=>`<p style="margin-top:4px">${esc(x)}</p>`).join('')}</div>
  ${j?.lei?.length?`<h2>Lei seca</h2>${j.lei.map(([n,v])=>lx(n,v)).join('')}`:g.l?.length&&V?`<h2>Artigos citados</h2>${g.l.map(([l,a])=>lx(nl(l,a),l+'-'+a.toLowerCase())).join('')}`:''}
- ${!j?'':!cx?`<div class="tran"><h2 style="margin:0">Comentários</h2><p>O caso, os motivos da decisão, a doutrina e como cai na prova. A explicação faz parte do plano.</p><a class="go" href="#plano">Conhecer o plano</a></div>`:`<section class="com"><h2 class="fx">Comentários</h2>${j.rev?'':'<p class="aviso" style="margin-top:22px">Explicação feita por IA, aguardando revisão</p>'}
+ ${!j?'':!cx?`<div class="tran"><h2 style="margin:0">Comentários</h2><p>O caso, os motivos da decisão, a doutrina e como cai na prova. A explicação faz parte do plano.</p><a class="go" href="#plano">Conhecer o plano</a></div>`:`<section class="com"><h2 class="fx">Comentários</h2>
  ${fol('e~'+g.k,'Comentários: '+rotJ(g),()=>`<h3>O caso</h3>${mt('e~'+g.k,0,j.caso)}<h3>Por que o tribunal decidiu assim</h3><ul>${j.porque.map((x,i)=>mt('e~'+g.k,i+1,x,'li')).join('')}</ul>
  <h3>Doutrina para entender</h3><dl>${j.doutrina.map((d,i)=>`<dt>${esc(d[0])}</dt>${mt('e~'+g.k,i+100,d[1],'dd')}`).join('')}</dl>`)}
  <h3>Como cai na prova</h3><div class="ce"><p>${esc(j.cai[0])}</p>${r==null?'<div class="row" style="margin-top:14px"><button class="alt" data-ce="1">Certo</button><button class="alt" data-ce="0">Errado</button></div>':`<p style="margin-top:12px" role="status"><b class="${r===j.cai[1]?'s':'n'}">${r===j.cai[1]?'Você acertou.':'Você errou.'} Gabarito: ${j.cai[1]?'Certo':'Errado'}.</b> ${esc(j.cai[2])}</p><button class="alt" data-ce="x" style="margin-top:14px">Refazer</button>`}</div></section>`}
@@ -292,7 +292,7 @@ const nR=()=>Object.keys(rasc).length,txR=()=>plu(nR(),'texto com marcação ou 
 function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!edita||PN.on||['vade','juris','questoes'].every(x=>$('v-'+x).hidden);$('svt').textContent=txR()}
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}location.hash='plano'}
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20261228-2235';let verT=0;
+const VER='20261228-2245';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||$('mfd').open;
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
