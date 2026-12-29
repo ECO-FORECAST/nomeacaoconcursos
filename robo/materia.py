@@ -9,6 +9,18 @@ RAMO={'administrativo':A,'constitucional':C,'civil':V,'empresarial':E,'processua
 ESP=re.compile(r'11\.343|tr[áa]fico|entorpecente|Lei de Drogas|Maria da Penha|11\.340|execu[çc][ãa]o penal|7\.210|Lavagem|9\.613|organiza[çc][ãa]o criminosa|12\.850|8\.072|hediond|arma de fogo|10\.826|Estatuto da Crian[çc]a|8\.069|8\.137|7\.492|7\.716|9\.455|abuso de autoridade|13\.869|remi[çc][ãa]o|progress[ãa]o de regime|falta grave|9\.099|9\.296',re.I)
 sem=lambda s:__import__('unicodedata').normalize('NFD',s.lower()).encode('ascii','ignore').decode()
 txt=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
+OUTRAS=[(n,re.compile(x,re.I)) for n,x in (
+('Informática',r'\b(?:Windows|Microsoft|MS Office|Excel|PowerPoint|LibreOffice|Linux|Google Chrome|Mozilla|Outlook|malware|ransomware|phishing|firewall|antiv[íi]rus|SQL|TCP|intranet|planilha eletrônica|correio eletrônico|computação em nuvem|sistema operacional|big data|machine learning|aprendizado de máquina)\b'),
+('Raciocínio Lógico',r'tabela[- ]verdade|proposi[çc][ãa]o (?:P|Q|R)\b|proposi[çc][õo]es (?:P|Q|l[óo]gicas)|senten[çc]as? l[óo]gicas?|racioc[íi]nio l[óo]gico|logicamente equivalente'),
+('Contabilidade',r'balan[çc]o patrimonial|ativo circulante|ativo n[ãa]o circulante|lan[çc]amento cont[áa]bil|MCASP|PCASP|patrim[ôo]nio l[íi]quido|demonstra[çc][ãa]o (?:do resultado|das varia[çc][õo]es)|varia[çc][õo]es patrimoniais|regime de compet[êe]ncia cont'),
+('Auditoria e Controle',r'NBC T|INTOSAI|ISSAI|pap[ée]is de trabalho|risco de auditoria|achados? de auditoria|\bCOSO\b|auditoria (?:interna|operacional|governamental|de conformidade|independente)|procedimentos? de auditoria'),
+('Administração Geral e Pública',r'teoria (?:cl[áa]ssica da administra|das rela[çc][õo]es humanas|geral da administra)|administra[çc][ãa]o cient[íi]fica|gest[ãa]o de pessoas|gest[ãa]o por compet[êe]ncias|planejamento estrat[ée]gico|balanced scorecard|clima organizacional|cultura organizacional|departamentaliza|comportamento organizacional|ciclo PDCA|gest[ãa]o de projetos|gest[ãa]o de processos|avalia[çc][ãa]o de desempenho por|an[áa]lise SWOT|recrutamento e sele[çc][ãa]o|gest[ãa]o da qualidade|governan[çc]a corporativa'),
+('Arquivologia',r'arquivolog|arquiv[íi]stic|tabela de temporalidade|arquivos? (?:corrente|intermedi[áa]rio|permanente)|gest[ãa]o de documentos'),
+('Estatística',r'desvio[- ]padr[ãa]o|vari[âa]ncia|distribui[çc][ãa]o normal|teste de hip[óo]tese|intervalo de confian[çc]a|vari[áa]vel aleat[óo]ria'))]
+def outra(t):
+    """Matérias que não são Direito, só quando o termo é inconfundível. Citou lei ou jurisprudência, fica para o modelo."""
+    if re.search(r'\bLei (?:n\.?º? ?)?\d|\bSTF\b|\bSTJ\b|Constitui[çc][ãa]o Federal|C[óo]digo (?:Penal|Civil|de Processo)|jurisprud',t):return ''
+    return next((n for n,x in OUTRAS if x.search(t)),'')
 def corpus():
     X=[];Y=[];W=[]
     for m,ids in LEIS.items():

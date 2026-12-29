@@ -65,6 +65,7 @@ def itens_ce(pdf,N,n=0):
             else:cmd[-1]=junta(cmd[-1],t)
     return I
 NA=[5]
+PORT=re.compile(r'correção gramatical|sentidos? (?:originais |original )?do (?:texto|primeiro|segundo|último)|coerência (?:do|e) |Texto C[A-Z]\w*\d|sinal indicativo de crase|vírgula|(?:primeiro|segundo|terceiro|quarto|último) parágrafo do texto|ideias (?:do|veiculadas)|forma verbal|classe gramatical|[Nn]o texto (?:CB|CG|1A)|oração |estrutura linguística|aspectos linguísticos',re.I)
 def itens_me(pdf,N,n=0):
     """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
     I=[];cur=None;cmd=[];alt=None;rec=0
@@ -115,14 +116,18 @@ def le(p):
         G,df=gabarito('/tmp/gab.pdf')
         if 'n' not in P:   # tamanho e tipo saem do gabarito
             if not G:diz('   gabarito ilegível:',repr(subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/gab.pdf','-'],capture_output=True,text=True).stdout[:300]));return None
-            ME=bool(set(G.values())&set('ABD'));n0=min(G)-1;P['n']=max(G)-n0
+            ME=bool(set(G.values())&set('ABD'));n0=P.get('ini') or min(G)-1;P['n']=max(G)-n0
         NA[0]=4 if ME and 'E' not in G.values() else 5
         f=itens_me if ME else itens_ce;N=n0+P['n'];d=0;K=f('/tmp/pdf.pdf',N,n0)
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
+        if n0==0 and K and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
+            pp=[q['n'] for q in K if PORT.search(q['tx']+' '+q['q'])]
+            e.append(f"parte geral junto (texto de terceiros): português nos itens {pp[:1]} a {pp[-1:]}; dizer ini na ficha. "+' // '.join(t[max(0,m.start()-60):m.end()+60] for m in list(re.finditer(r'CONHECIMENTOS ESPEC[ÍI]FICOS|L[ÍI]NGUA PORTUGUESA',t))[:4]))
         if len(K)!=P['n']:
             C=list(colunas('/tmp/pdf.pdf'));e.append(f"{len(K)} itens de {P['n']}; último: {K[-1]['q'][-50:] if K else ''}; colunas {len(C)}; início: "+' / '.join(' '.join(w[4] for w in l)[:60]+f'[{l[0][0]:.0f}]' for _,l in (C[0] if C else [])[:7]))
+            if not C:e.append('linhas: '+' / '.join(repr(' '.join(w[4] for w in l))+f'[{y:.0f}]' for _,PP in palavras('/tmp/pdf.pdf')[1:3] for y,l in linhas(PP)[:14])[:1500])
             if not C:e.append('títulos: '+' / '.join(x.strip()[:60] for x in subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout.split('\n') if '--' in x or x.strip().isupper())[:400])
         G={k:v for k,v in G.items() if n0<k<=N}
         if len(G)!=P['n']:e.append(f'gabarito com {len(G)} de {P["n"]}')
@@ -135,6 +140,8 @@ def le(p):
         if len(q['q'])<(8 if ME else 30) or not ME and not re.search(r'[.?!”"]$',q['q']):ruim[q['n']]=repr(q['q'][-60:])
         if not ME and 0<len(q['tx'])<25:ruim[q['n']]='comando '+repr(q['tx'][-60:])
         if ME and (len(q['o'])!=NA[0] or not all(q['o'])):ruim[q['n']]=f"{len(q['o'])} alternativas: {q['q'][-40:]!r}"
+    TT=[q['n'] for q in I if not p.get('ok') and sum(1 for _ in PORT.finditer(q['tx']+' '+q['q']))>1]   # interpretação de texto: o texto-base é de terceiros
+    if TT:diz('   de língua portuguesa, fora:',TT);I=[q for q in I if q['n'] not in TT];[ruim.pop(n,0) for n in TT]
     if ruim and len(ruim)<=max(2,len(I)//25) and not e:
         # poucas questões mal lidas: ficam de fora, junto com as que dependem do mesmo trecho, e o resto da prova entra
         fora=set(ruim)
@@ -152,6 +159,7 @@ def le(p):
         F=[(i,round(l[0][0]),round(y),' '.join(w[4] for w in l)+' <'+','.join(f'{w[0]:.0f}' for w in l[1:3])+'>') for i,c in enumerate(colunas('/tmp/pdf.pdf')) for y,l in c];D=[]
         for x in [int(m[2])+1 if m[2] else int(m[1]) for m in (re.match(r'(?:item|questão) (\d+)|(\d+) itens de',a) for a in e) if m][:16:3 if len(e)>9 else 1]:
             j=next((i for i,f in enumerate(F) if re.match(rf'QUEST[ÃA]O {x}\b' if ME else rf'{x} ',f[3],re.I)),None)
+            if j is None and ME:j=next((i for i,f in enumerate(F) if re.search(rf'QUEST[ÃA]O {x}\b|QUEST[ÃA]O {x-1}\b',f[3],re.I)),None)
             if j is not None:D+=[f'== {x}']+[f'{f[0]}|{f[1]}|{f[2]}|{f[3]}' for f in F[max(0,j-(1 if ME else 9)):j+(24 if ME else 4)]]
         open('robo/diag.txt','a').write('\n### '+p['arq']+'\n'+'\n'.join(D[:130]))
     diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e[:9] or 'nenhum',len(e))
@@ -180,8 +188,11 @@ if __name__=='__main__':
             LIM,M=materia.treina(diz)
             for a in sem:
                 I,h=NV[a];d=0
-                for q,(m,c) in zip(I,M.diz([materia.txt(q) for q in I])):
-                    if not q.get('m'):q['m']=m if c>=LIM else materia.DUV;d+=c<LIM
+                FD=[materia.outra(materia.txt(q)) for q in I]
+                for i,(q,(m,c)) in enumerate(zip(I,M.diz([materia.txt(q) for q in I]))):
+                    if q.get('m'):continue
+                    viz=sum(1 for x in FD[max(0,i-3):i+4] if x)   # no meio de matéria que não é Direito, não arrisca
+                    q['m']=FD[i] or (m if c>=LIM and viz<3 else materia.DUV);d+=q['m']==materia.DUV
                 diz(a,'| disciplina dada pelo robô;',d,'em conferência de',len(I));diz('   ',' '.join(f"{q['n']}:{''.join(w[0] for w in q['m'].replace('Direito ','').split()) if q['m']!=materia.DUV else '?'}" for q in I))
                 json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'));FE[a]=h
         except Exception as e:
@@ -190,9 +201,15 @@ if __name__=='__main__':
         s=f"questoes/{p['arq']}.json"
         if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
+    import unicodedata;GR={};QT={};TD=0
+    nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
+    for p in ix:
+        for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']:
+            k=nk(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));QT[p['arq'],q['n']]=k=hashlib.sha1(f"{p['banca']}|{p['ano']}|{q.get('c')}|{q.get('anu')}|{k}".encode()).hexdigest() if len(k)>50 else (p['arq'],q['n']);GR[k]=GR.get(k,0)+1
+    GN={k:i for i,k in enumerate(k for k,n in GR.items() if n>1)};TD=len(GR)
     MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
-    for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)] for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
+    for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)]+([GN[QT[p['arq'],q['n']]]] if QT[p['arq'],q['n']] in GN else []) for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
     json.dump({'m':MS,'s':SS,'p':{p['arq']:z for p,z in zip(ix,RZ)}},open('questoes/resumo.json','w'),ensure_ascii=False,separators=(',',':'))
     json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0);json.dump(FE,open('robo/feitas.json','w'),indent=0)
-    diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas')
+    diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas; sem contar a mesma questão duas vezes:',TD)
     open('robo/rel_provas.txt','w').write('\n'.join(R))
