@@ -55,7 +55,7 @@ def citadas(t,N,EST,ano):
         for (k,u),i in ((k,v) for k,v in N.items() if k[0]=='ce'):
             if m[1].startswith(u) and not (u=='mato grosso' and m[1].startswith('mato grosso do sul')) and not(u=='para' and not re.match(r'para(?:\b(?!iba|na))',m[1])):C.append((m.start(),m.start(1)+len(u),i))
     return sorted(C)
-ART=r'(\d{1,2}\.\d{3}|\d{1,4})\.?(?:\s*o\b)?(?:\s*-\s*([a-z])\b(?!\s*\)))?'
+ART=r'(\d{1,2}\.\d{3}|\d{1,4})\.?(?:\s*o\b)?(?:\s*-\s*([a-z])\b)?'
 MEIO=re.compile(r'[\s,;.()"\'/]*(?:(?:caput|incisos?|inc|alineas?|paragrafos?|par|unico|primeiro|segundo|terceiro|todos?|ambos|combinado|c/c|§+|[ivxlcdm]+(?:-[a-z])?|\d+\s*o?|[a-z]|e|a|ate|d[aoe]s?|n[ao]|cabeca|parte final)\b[\s,;.()"\'/]*|§+\s*)*$')
 def pelonum(t,C,T):
     """Artigos citados pelo número junto da lei. Sem lei ao lado, só vale se a questão inteira citar uma lei só."""
@@ -77,6 +77,8 @@ def pelonum(t,C,T):
         k=f"sv-{m[2]}" if m[1] else {'st':'sstf','su':'sstf'}.get('') if not m[3] else (f"sstf-{m[2]}" if m[3] in('stf','supremo') else f"sstj-{m[2]}")
         if k and k in T:S.add(k)
     return S
+# palavras que aparecem em todo canto da lei: sozinhas não provam nada
+GER=set('uniao estados estado distrito federal federais municipios municipio municipal estadual tribunal tribunais justica publico publica publicos publicas administracao empresa empresas sociedade sociedades economia mista direito direitos ministerio orgao orgaos entidade entidades poder poderes executivo legislativo judiciario constituicao republica presidente governador conselho nacional servico servicos lei leis militares policia policias territorios regimento interno autarquias fundacoes pessoa pessoas juridica juridicas fisica'.split())
 PAL=re.compile(r'[a-z0-9]+')
 def main():
     L,N,EST,ANO,T=carrega();diz('leis:',len(L),'| estaduais:',len(EST),'| artigos e súmulas:',len(T),'| números:',len(N))
@@ -88,12 +90,13 @@ def main():
             if g is not None:
                 if g in vg:continue
                 vg.add(g)
-            B=[PAL.findall(sem(x)) for x in [q.get('tx') or '',q['q'],*(q.get('o') or [])]];QS.append((pi,p,q,B))
+            B=[PAL.findall(sem(x)) for x in [q['q'],*(q.get('o') or [])]];QS.append((pi,p,q,B))
             for w in B:
                 for i in range(len(w)-G+1):ix.add(hash(tuple(w[i:i+G])))
     diz('questões diferentes:',len(QS))
     D=collections.defaultdict(list)
     for k,(i,t) in T.items():
+        if not re.match(r'\d',k.split('-',1)[1]):continue   # preâmbulo, anexo
         if re.search(r'passam? a vigorar|passam? a ter a seguinte',t):continue   # lei que só altera outra
         w=PAL.findall(sem(t));v=set()
         for j in range(len(w)-G+1):
@@ -112,7 +115,7 @@ def main():
                     novo[k]=run.get(k,i);n=i+G-novo[k]
                     if n>F.get(k,(0,))[0]:F[k]=(n,w[novo[k]:i+G])
                 run=novo
-        X=[(n,k,w) for k,(n,w) in F.items() if n>=(9 if T[k][0] in nom else 14 if nom else 12) and sum(1 for x in set(w) if x not in PARA and len(x)>2)>=(4 if T[k][0] in nom else 6)]
+        X=[(n,k,w) for k,(n,w) in F.items() if n>=(16 if T[k][0] in('tstf','tstj') else 9 if T[k][0] in nom else 14 if nom else 12) and sum(1 for x in set(w) if x not in PARA and x not in GER and len(x)>2 and not x.isdigit())>=(4 if T[k][0] in nom else 6)]
         S=[]
         for n,k,w in sorted(X,key=lambda x:(-x[0],T[x[1]][0] not in nom,ORD.get(T[x[1]][0],999))):
             ig=[y for y in X if y[1]!=k and abs(y[0]-n)<=2 and (' '.join(w) in ' '.join(y[2]) or ' '.join(y[2]) in ' '.join(w))]   # o mesmo trecho em outro artigo
