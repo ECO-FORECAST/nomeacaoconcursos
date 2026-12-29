@@ -2586,7 +2586,8 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_DELEGADO/arquivos/656D00BAE831C932D2309E85E6891E3D78938C176E115A3AFEEF23B66F3D607E.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_MA_26_DELEGADO/arquivos/BEC521E94B711EE3ACE839AA60BE52A99AE00C5BAF32FD73CCF3E3499BD291A1.pdf",
   "car": "Delegado de Polícia",
-  "uf": "Maranhão"
+  "uf": "Maranhão",
+  "geral": 1
  },
  {
   "arq": "pc-df-26-delegado",
@@ -2603,7 +2604,13 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/710BA7293977732DDD213CAE2E329E52507C348D3E446135F8978861CDA880F1.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PC_DF_26_DELEGADO/arquivos/793E15AB2B5B357F2DD614A0ACAEE093B9DFE97618931164855D005CDFF89841.pdf",
   "car": "Delegado de Polícia",
-  "uf": "Distrito Federal"
+  "uf": "Distrito Federal",
+  "geral": 1,
+  "pula": [
+   92,
+   100
+  ],
+  "just": 1
  },
  {
   "arq": "pge-al-26",
@@ -2637,7 +2644,12 @@
   "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/D7D0156B9F8B9FE194A27B7538F9CF7BDC768DB52C70EB6B1DC59DCAE4812033.pdf",
   "gab": "https://cdn.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR/arquivos/1BE27D4EA11F046AAA86501155F9A0AC9B37440CEC17AFA0FD69121A61D21C10.pdf",
   "car": "Procuradorias estaduais e municipais",
-  "uf": "Rondônia"
+  "uf": "Rondônia",
+  "geral": 1,
+  "pula": [
+   91,
+   100
+  ]
  },
  {
   "arq": "cm-ponta-pora-26-c3",
@@ -2749,7 +2761,9 @@
     "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/40A2BF1C0B3E625C8E8E0C4E78ACA26EBAFFF478DDFDA70F32EF4B3213C0DE2B.pdf",
     "gab": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/CB590A36D53770009557DF5200F989E5FF38CFDAC8CA35F9DEEF63D38C812F53.pdf"
    }
-  ]
+  ],
+  "v": 2,
+  "just": 1
  },
  {
   "arq": "detran-al-26-c4",

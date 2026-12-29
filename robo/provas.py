@@ -51,8 +51,12 @@ def colunas(pdf):
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 def itens_ce(pdf,N,n=0):
     I=[];cmd=[];cur=None;rec=0
-    for col in colunas(pdf):
+    CO=list(colunas(pdf));mg=lambda col:(lambda xs:min(x for x in xs if x>xs[max(0,len(xs)//25)]-3))(sorted(l[0][0] for _,l in col))
+    J=any('JUSTIFICATIVA' in w[4] for col in CO for _,l in col for w in l)   # caderno com a justificativa da banca: a margem vale para o caderno todo
+    ML=[min([mg(col) for col in CO if (mg(col)>200)==bool(k)] or [0]) for k in(0,1)]
+    for col in CO:
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
+        if J:L=ML[mg(col)>200]
         for y,l in col:
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
             if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
@@ -128,7 +132,7 @@ def le(p):
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
-        if n0==0 and K and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
+        if n0==0 and K and not p.get('geral') and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
             pp=[q['n'] for q in K if PORT.search(q['tx']+' '+q['q'])]
             e.append(f"parte geral junto (texto de terceiros): português nos itens {pp[:1]} a {pp[-1:]}; dizer ini na ficha. "+' // '.join(t[max(0,m.start()-60):m.end()+60] for m in list(re.finditer(r'CONHECIMENTOS ESPEC[ÍI]FICOS|L[ÍI]NGUA PORTUGUESA',t))[:4]))
         if len(K)!=P['n']:
@@ -141,6 +145,9 @@ def le(p):
         I+=K;g.update(G);n0=N
     if p.get('olha'):return None
     ruim={}
+    if p.get('pula'):   # bloco de português no meio da prova: fica de fora, e o relatório mostra o começo e o fim dele
+        a,b=p['pula'];F=[q for q in I if a<=q['n']<=b];I=[q for q in I if not a<=q['n']<=b];diz('   bloco deixado de fora:',' // '.join(f"{q['n']}: {q['tx'][:70]} | {q['q'][:110]}" for q in F))
+    if not ME and any('JUSTIFICATIVA' in q['q']+q['tx'] or not re.search('julgue',q['tx']+' '+q['q'],re.I) for q in I) and p.get('just'):ruim.update({q['n']:'comando '+repr(q['tx'][-90:]) for q in I if 'JUSTIFICATIVA' in q['q']+q['tx'] or not re.search('julgue',q['tx']+' '+q['q'],re.I)})
     for q in I:
         if re.fullmatch(r'\W*\d{0,3}\W*',q['tx']):q['tx']=''   # número de página
         if not ME:q['q']=re.sub(r'(?<=[.?!”"]) (?:[A-ZÀ-Ý]{2,}[ ,–-]*){1,9}$','',q['q'])   # nome da matéria seguinte
@@ -206,7 +213,7 @@ if __name__=='__main__':
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
     for p in L:
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
