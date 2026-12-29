@@ -1,6 +1,8 @@
 """Segunda parte da fila: para os cadernos com muita matéria jurídica (robo/fila.txt), lê no gabarito definitivo o nome do cargo.
 Escreve robo/fila_cargos.txt e robo/fila_pares.txt. Não publica nada. A busca completa está em fila_busca.py."""
 import json,re,subprocess,time,urllib.request
+import runpy;runpy.run_path('robo/fila_busca.py')   # primeiro procura os cadernos dos concursos de fila_eventos.json
+EV=set(json.load(open('robo/fila_eventos.json')))
 UA='NomeacaoConcursos/1.0 (+https://nomeacaoconcursos.com.br)'
 def pega(u,t=60):
     with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':UA}),timeout=t) as r:return r.read()
@@ -10,7 +12,7 @@ def texto(c,a):
 O=[]
 for l in open('robo/fila.txt'):
     c=l.rstrip('\n').split('|')
-    if len(c)<8 or not c[4].isdigit() or int(c[4])<25:continue
+    if len(c)<8 or c[0] not in EV or not c[4].isdigit() or int(c[4])<18:continue
     try:
         t=texto(c[0],c[2]);L=[re.sub(r'\s+',' ',x).strip() for x in t.split('\n')];L=[x for x in L if x]
         cab=[x for x in L[:24] if not re.fullmatch(r'[\dA-EXCO*\s]+|(Item|Quest|Gabarito)\b[\s\dA-E]*.*|Obs.*',x)][:7]
@@ -20,5 +22,5 @@ for l in open('robo/fila.txt'):
 open('robo/fila_cargos.txt','w').write('\n'.join(O));print(len(O))
 P=[]
 for l in open('robo/fila_erros.txt'):
-    if l.startswith('sem par') and re.search(r'PF_21|PC_DF_19|PC_DF_20|PG_DF_22|PRF_|PM_AL_21|PC_AL_21|STJ_18|TJ_AM|TJ_RJ|MP_AP_21|MP_CE_19|INSS|PC_SE_21|TJ_PA_19|TJ_PR_19',l):P.append(l.strip()[:420])
+    if l.strip():P.append(l.strip()[:700])
 open('robo/fila_pares.txt','w').write('\n'.join(P))
