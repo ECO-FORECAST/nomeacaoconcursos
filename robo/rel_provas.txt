@@ -52,7 +52,7 @@ pge-pa-22-procurador sem mudança
 pge-pa-23-procurador sem mudança
 pge-rr-23-procurador sem mudança
 pge-se-17-procurador | aviso da banca: nenhum
-   77 itens; 5 anulados; 0 comentados; problemas: ['77 itens de 100; último: ção correta de acordo com a legislação pertinente.; colunas 35; início: QUESTÃO 1[35] / Considerando os princípios constitucionais e legais, implíci[28] / e explícitos, que regem a atividade da administração pública[28] / assinale a opção correta.[28] / A Os princípios da legalidade e da indisponibilidade do inte[28] / público guiam a atuação do administrador, de modo que[47] / apenas o juízo discricionário excepciona-se ao controle[47]'] 1
+   100 itens; 6 anulados; 0 comentados; problemas: nenhum 0
 pgm-aracaju-24-procurador sem mudança
 pref-bh-16-procurador sem mudança
 pgm-rr-19-procurador sem mudança
@@ -89,8 +89,6 @@ tjdft-19-notarios-provimento sem mudança
 tjdft-19-notarios-remocao sem mudança
 stj-24-c19 sem mudança
 stm-25-c7 sem mudança
-stm-17-analista-tecnico-c8 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 70; último: ; colunas 6; início: No que se refere aos processos ordinários, aos processos de[28] / deserção de praças e de insubmissão e aos processos de[28] / competência originária do Superior Tribunal Militar, julgue [28] / subsecutivos.[28] / 70 No Superior Tribunal Militar, após a instrução dos proces[28] / de sua competência originária, o julgamento ocorrerá em[47] / sessão plenária.[47]'] 1
 cnj-24-c6 sem mudança
 cnmp-23-c1 sem mudança
 cpnuje-24-c18 sem mudança
@@ -160,107 +158,60 @@ embrapa-24-c30 sem mudança
 finep-23-c3 sem mudança
 dataprev-23-c2 sem mudança
 tbg-23-c8 sem mudança
-inss-2015-c2 | aviso da banca: nenhum
-   1 itens; 0 anulados; 0 comentados; problemas: ['1 itens de 70; último: Naquele novo apartamento da rua Visconde de Pirajá; colunas 12; início: • Cada um dos itens das provas objetivas está vinculado ao c[28] / cada um deles esteja vinculado, marque, na Folha de Resposta[46] / o item CERTO; ou o campo designado com o código E, caso[46] / ambos os campos não serão apenadas, ou seja, não receberão[46] / Respostas, único documento válido para a correção das suas[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / programas mencionados estão em configuração-padrão, em portu[46]', "item 51: 'Naquele novo apartamento da rua Visconde de Pirajá'"] 2
-inss-2015-c1 | aviso da banca: nenhum
-   1 itens; 0 anulados; 0 comentados; problemas: ['1 itens de 70; último: Levantou-se da cama o pobre namorado sem ter; colunas 14; início: • Cada um dos itens das provas objetivas está vinculado ao c[28] / cada um deles esteja vinculado, marque, na Folha de Resposta[46] / o item CERTO; ou o campo designado com o código E, caso[46] / ambos os campos não serão apenadas, ou seja, não receberão[46] / Respostas, único documento válido para a correção das suas[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / programas mencionados estão em configuração-padrão, em portu[46]', "item 51: 'Levantou-se da cama o pobre namorado sem ter'"] 2
 pc-ma-26-delegado | aviso da banca: nenhum
-   1 itens; 1 anulados; 0 comentados; problemas: ['1 itens de 100; último: o do STJ, o relatório elaborado com auxílio de IAG; colunas 47; início: GRUPO I[140] / DIREITO DIGITAL, DIREITO CIVIL, DIREITO[63] / PROCESSUAL CIVIL, DIREITO AGRÁRIO E[68] / DIREITO AMBIENTAL[112] / Questão 1[71] / Um indivíduo foi acusado do crime de injúria racial.[57] / Segundo a denúncia, ele havia proferido palavras ofensivas à[28]'] 1
+   100 itens; 11 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [1] a [59]; dizer ini na ficha. '] 1
 pc-df-26-delegado | aviso da banca: nenhum
-pge-al-26 | aviso da banca: nenhum
-   100 itens; 8 anulados; 0 comentados; problemas: nenhum 0
+   de língua portuguesa, fora: [92, 93, 94, 95, 96, 97]
+   114 itens; 9 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [44] a [98]; dizer ini na ficha. ', "item 88: ' prova ilícita por derivação poderá ser admitida no processo'", "item 89: 'A licitude da busca domiciliar no período noturno sem'", "item 90: 'O reconhecimento de pessoas por fotografia, na fase'", "item 91: 'A oitiva de testemunha realizada sem o compromisso legal de'"] 5
+pge-al-26 sem mudança
 pgm-porto-velho-26 | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 38; início: DIREITO CONSTITUCIONAL[92] / Questão 1 <PREF_PORTO_VELHO201001A01E3731>[71] / Assinale a opção em que é corretamente citado o método[28] / moderno de interpretação constitucional em que o intérprete [28] / partir do pressuposto de que há uma ordem de valores e um[28] / sistema cultural que precedem o texto constitucional, devend[28] / tal ordem e tal sistema os objetos de maior de proteção do[28]'] 1
-cm-ponta-pora-26-c3 | aviso da banca: nenhum
-   70 itens; 1 anulados; 0 comentados; problemas: nenhum 0
-cm-ponta-pora-26-c5 | aviso da banca: nenhum
-   de língua portuguesa, fora: [60]
-   69 itens; 0 anulados; 0 comentados; problemas: nenhum 0
-cd-26-policial-legislativo | aviso da banca: nenhum
-   de língua portuguesa, fora: [165]
-   89 itens; 8 anulados; 0 comentados; problemas: nenhum 0
+   de língua portuguesa, fora: [93, 94, 97, 98, 100]
+   95 itens; 3 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [93] a [100]; dizer ini na ficha. ita como urbana. CEBRASPE – PREF. PORTO VELHO– Edital: 2026 LÍNGUA PORTUGUESA Questão 91 <PREF_PORTO_VELHO201001A16E1035> Texto 1A16 Um d'] 1
+cm-ponta-pora-26-c3 sem mudança
+cm-ponta-pora-26-c5 sem mudança
+cd-26-policial-legislativo sem mudança
 tj-mt-25-notarios-prov | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 39; início: Questão 1 <TJMTNOTARIOS143001A01E0195>[71] / Entre os tributos que os tabeliães, no exercício de suas ati[28] / pagam ao governo federal, inclui-se[28] / I o imposto de renda da pessoa jurídica.[28] / II o imposto sobre serviços de qualquer natureza.[28] / III a contribuição previdenciária sobre a folha de pagamento[28] / serventia.[42]'] 1
+   100 itens; 5 anulados; 0 comentados; problemas: nenhum 0
 tj-mt-25-notarios-rem | aviso da banca: nenhum
-   0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 100; último: ; colunas 39; início: Questão 1 <TJMTNOTARIOS143002A01E0195>[71] / De acordo com a jurisprudência do STF, para fins de[28] / responsabilidade penal, os tabeliães são considerados[28] / A particulares com vínculo estatutário com a administração, [28] / se sujeitando, entretanto, ao conceito de funcionários públi[42] / para fins responsabilidade penal.[42] / B agentes públicos, enquadrando-se na categoria de particula[28]'] 1
+   100 itens; 1 anulados; 0 comentados; problemas: nenhum 0
 tc-df-26-analista | aviso da banca: nenhum
 tc-df-26-analista | aviso da banca: nenhum
+   115 itens; 4 anulados; 0 comentados; problemas: nenhum 0
 detran-al-26-c4 | aviso da banca: nenhum
    70 itens; 3 anulados; 0 comentados; problemas: nenhum 0
-alprev-26-c4 | aviso da banca: nenhum
-   70 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-agepar-pr-26-c3 | aviso da banca: nenhum
-   35 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+alprev-26-c4 sem mudança
+agepar-pr-26-c3 sem mudança
 pm-df-25-cfo-p2 | aviso da banca: nenhum
-tce-ms-25-conselheiro | aviso da banca: nenhum
-   deixadas de fora: [75, 76, 100] {75: "'O DPOF'", 100: "1 alternativas: 'lo investidor ao fim do período.\\nሺଵା\\u0bdcሻ ఱ'"}
-   97 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-tj-ro-25-notarios-prov | aviso da banca: nenhum
-   de língua portuguesa, fora: [41]
-   99 itens; 6 anulados; 0 comentados; problemas: nenhum 0
-tj-ro-25-notarios-rem | aviso da banca: nenhum
-   100 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-tj-rr-25-notarios-prov | aviso da banca: nenhum
-   100 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-tj-rr-25-notarios-rem | aviso da banca: nenhum
-   100 itens; 0 anulados; 0 comentados; problemas: nenhum 0
-pf-25-adm-c15 | aviso da banca: nenhum
-   70 itens; 2 anulados; 0 comentados; problemas: nenhum 0
-susep-25-c2 | aviso da banca: nenhum
-   deixadas de fora: [90, 91, 92, 112, 113, 114] {90: "'s na legislação civil. DIREITO CIVIL E DIREITO DO CONSUMIDOR'", 112: "'A taxa marginal de substituição técnica entre ܭ e ܮ dessa'"}
-   74 itens; 4 anulados; 0 comentados; problemas: nenhum 0
-ibama-25-c1 | aviso da banca: nenhum
-   70 itens; 5 anulados; 0 comentados; problemas: nenhum 0
-stm-25-c9 | aviso da banca: nenhum
-   70 itens; 7 anulados; 0 comentados; problemas: nenhum 0
-sefaz-rj-25-auditor-p1 | aviso da banca: nenhum
-   100 itens; 10 anulados; 0 comentados; problemas: nenhum 0
+   40 itens; 6 anulados; 0 comentados; problemas: nenhum 0
+tce-ms-25-conselheiro sem mudança
+tj-ro-25-notarios-prov sem mudança
+tj-ro-25-notarios-rem sem mudança
+tj-rr-25-notarios-prov sem mudança
+tj-rr-25-notarios-rem sem mudança
+pf-25-adm-c15 sem mudança
+susep-25-c2 sem mudança
+ibama-25-c1 sem mudança
+stm-25-c9 sem mudança
+sefaz-rj-25-auditor-p1 sem mudança
 sefaz-rj-25-auditor-p2 | aviso da banca: nenhum
-   de língua portuguesa, fora: [4, 13]
-   98 itens; 3 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [3] a [95]; dizer ini na ficha. erão ser utilizados para rascunho. -- PROVA OBJETIVA P2 --- CONHECIMENTOS ESPECÍFICOS II -LÍNGUA PORTUGUESA Texto 2A1-I Nunca gostei do excesso d // nho. -- PROVA OBJETIVA P2 --- CONHECIMENTOS ESPECÍFICOS II -LÍNGUA PORTUGUESA Texto 2A1-I Nunca gostei do excesso de realidade presente n'] 1
-pc-es-22-delegado | aviso da banca: nenhum
-   60 itens; 6 anulados; 0 comentados; problemas: nenhum 0
-pc-ro-22-delegado | aviso da banca: nenhum
-   90 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+   80 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+pc-es-22-delegado sem mudança
+pc-ro-22-delegado sem mudança
 disciplinas: corpus 20801 textos; questões conferidas 550
    certeza mínima já medida: 0.8
    certeza mínima para dar a disciplina: 0.8
-pge-al-26 | disciplina dada pelo robô; 0 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:C 37:C 38:C 39:dT 40:dT 41:dT 42:dT 43:dT 44:dT 45:dT 46:dT 47:dT 48:E 49:E 50:E 51:E 52:E 53:E 54:E 55:E 56:E 57:F 58:F 59:F 60:F 61:F 62:F 63:F 64:F 65:F 66:P 67:P 68:P 69:P 70:P 71:P 72:P 73:P 74:P 75:PC 76:PC 77:PC 78:PC 79:PC 80:PC 81:PC 82:PC 83:PC 84:PC 85:PC 86:PC 87:PC 88:PC 89:PC 90:PC 91:PC 92:T 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
-cm-ponta-pora-26-c3 | disciplina dada pelo robô; 12 em conferência de 70
-    51:A 52:A 53:A 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:A 62:A 63:A 64:A 65:C 66:C 67:C 68:C 69:C 70:C 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:C 79:C 80:? 81:? 82:? 83:? 84:? 85:? 86:F 87:F 88:F 89:F 90:F 91:F 92:F 93:C 94:C 95:? 96:? 97:? 98:C 99:C 100:C 101:C 102:? 103:? 104:C 105:? 106:C 107:C 108:C 109:C 110:C 111:C 112:C 113:C 114:C 115:C 116:C 117:C 118:C 119:C 120:C
-cm-ponta-pora-26-c5 | disciplina dada pelo robô; 13 em conferência de 69
-    51:A 52:A 53:AGeP 54:AGeP 55:A 56:A 57:A 58:A 59:? 61:F 62:F 63:F 64:F 65:F 66:F 67:C 68:F 69:F 70:F 71:? 72:? 73:? 74:C 75:C 76:C 77:C 78:C 79:C 80:C 81:C 82:? 83:? 84:? 85:? 86:? 87:? 88:? 89:T 90:T 91:T 92:T 93:T 94:T 95:? 96:? 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:A 118:A 119:A 120:A
-cd-26-policial-legislativo | disciplina dada pelo robô; 15 em conferência de 89
-    91:P 92:P 93:P 94:P 95:P 96:P 97:P 98:P 99:P 100:P 101:P 102:P 103:P 104:? 105:PP 106:PP 107:PP 108:PP 109:PP 110:? 111:LPE 112:LPE 113:LPE 114:LPE 115:? 116:? 117:? 118:? 119:? 120:? 121:? 122:? 123:C 124:C 125:C 126:C 127:C 128:C 129:PP 130:PP 131:PP 132:PP 133:PP 134:PP 135:PP 136:PP 137:PP 138:PP 139:PP 140:PP 141:? 142:DH 143:DH 144:DH 145:DH 146:DH 147:DH 148:DH 149:DH 150:DH 151:DH 152:DH 153:DH 154:DH 155:? 156:LPE 157:LPE 158:LPE 159:LPE 160:LPE 161:? 162:? 163:? 164:A 166:A 167:A 168:A 169:A 170:A 171:A 172:A 173:A 174:A 175:A 176:A 177:A 178:A 179:A 180:A
-detran-al-26-c4 | disciplina dada pelo robô; 1 em conferência de 70
-    51:LPE 52:LPE 53:LPE 54:LPE 55:LPE 56:LPE 57:LPE 58:LPE 59:LPE 60:LPE 61:LPE 62:LPE 63:LPE 64:LPE 65:LPE 66:LPE 67:LPE 68:LPE 69:LPE 70:? 71:A 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:C 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:C 98:C 99:C 100:C 101:PC 102:PC 103:PC 104:PC 105:PC 106:PC 107:PC 108:PC 109:PC 110:PC 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT
-alprev-26-c4 | disciplina dada pelo robô; 4 em conferência de 70
-    51:A 52:A 53:A 54:A 55:A 56:A 57:A 58:A 59:A 60:A 61:C 62:C 63:C 64:C 65:C 66:C 67:C 68:C 69:C 70:C 71:? 72:? 73:? 74:? 75:F 76:F 77:F 78:T 79:T 80:T 81:T 82:T 83:T 84:T 85:T 86:T 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:PC 97:PC 98:PC 99:PC 100:PC 101:PC 102:PC 103:PC 104:P 105:P 106:P 107:P 108:P 109:P 110:P 111:P 112:P 113:P 114:P 115:P 116:P 117:P 118:P 119:P 120:P
-agepar-pr-26-c3 | disciplina dada pelo robô; 8 em conferência de 35
-    26:A 27:A 28:A 29:A 30:A 31:? 32:C 33:C 34:C 35:C 36:? 37:? 38:T 39:T 40:T 41:T 42:A 43:A 44:A 45:A 46:A 47:A 48:A 49:A 50:A 51:? 52:? 53:? 54:? 55:? 56:PC 57:PC 58:PC 59:PC 60:PC
-tce-ms-25-conselheiro | disciplina dada pelo robô; 15 em conferência de 97
-    1:C 2:C 3:C 4:C 5:C 6:C 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:A 21:A 22:A 23:A 24:C 25:C 26:C 27:? 28:? 29:PC 30:PC 31:PC 32:PC 33:PC 34:P 35:P 36:P 37:P 38:F 39:F 40:F 41:F 42:F 43:E 44:E 45:E 46:E 47:P 48:P 49:P 50:P 51:P 52:T 53:T 54:T 55:T 56:T 57:A 58:A 59:A 60:A 61:A 62:AeC 63:? 64:AeC 65:? 66:AeC 67:AeC 68:AeC 69:? 70:? 71:F 72:F 73:F 74:F 77:E 78:E 79:C 80:E 81:E 82:C 83:E 84:E 85:E 86:E 87:E 88:? 89:? 90:F 91:C 92:? 93:AeC 94:? 95:? 96:? 97:? 98:? 99:?
-tj-ro-25-notarios-prov | disciplina dada pelo robô; 8 em conferência de 99
-    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:A 32:A 33:A 34:A 35:? 36:? 37:T 38:T 39:T 40:T 42:T 43:T 44:T 45:? 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:? 61:PC 62:PC 63:PC 64:PC 65:PC 66:P 67:P 68:P 69:P 70:P 71:PP 72:PP 73:PP 74:PP 75:PP 76:E 77:E 78:E 79:E 80:E 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:E 97:? 98:? 99:? 100:?
-tj-ro-25-notarios-rem | disciplina dada pelo robô; 13 em conferência de 100
-    1:? 2:? 3:? 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:? 31:A 32:A 33:A 34:A 35:? 36:T 37:T 38:T 39:T 40:T 41:T 42:T 43:T 44:T 45:T 46:C 47:C 48:C 49:C 50:C 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:PC 62:PC 63:PC 64:PC 65:PC 66:P 67:P 68:P 69:P 70:P 71:PP 72:PP 73:PP 74:PP 75:PP 76:E 77:E 78:E 79:E 80:E 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:I 93:? 94:? 95:? 96:? 97:? 98:? 99:? 100:?
-tj-rr-25-notarios-prov | disciplina dada pelo robô; 15 em conferência de 100
-    1:? 2:? 3:? 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:? 25:? 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:? 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:? 45:? 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:? 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:P 75:P 76:PP 77:PP 78:PP 79:PP 80:PP 81:? 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:? 97:? 98:? 99:? 100:?
-tj-rr-25-notarios-rem | disciplina dada pelo robô; 11 em conferência de 100
-    1:? 2:? 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:? 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:A 45:A 46:T 47:T 48:T 49:T 50:T 51:? 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:? 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:? 75:PP 76:PP 77:PP 78:PP 79:PP 80:PP 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:? 97:? 98:? 99:? 100:?
-pf-25-adm-c15 | disciplina dada pelo robô; 9 em conferência de 70
-    51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:? 60:A 61:A 62:A 63:A 64:A 65:A 66:A 67:A 68:A 69:? 70:AGeP 71:AGeP 72:AGeP 73:AGeP 74:AGeP 75:AGeP 76:AGeP 77:AGeP 78:? 79:? 80:? 81:AGeP 82:AGeP 83:AGeP 84:AGeP 85:? 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:A 106:A 107:A 108:A 109:A 110:A 111:A 112:? 113:IeCP 114:IeCP 115:IeCP 116:? 117:? 118:LPE 119:LPE 120:LPE
-susep-25-c2 | disciplina dada pelo robô; 14 em conferência de 74
-    51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:? 60:? 61:? 62:A 63:A 64:A 65:A 66:A 67:A 68:A 69:? 70:E 71:E 72:E 73:E 74:E 75:E 76:E 77:E 78:E 79:E 80:E 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 93:C 94:C 95:C 96:C 97:C 98:C 99:C 100:C 101:C 102:C 103:? 104:dC 105:dC 106:dC 107:dC 108:dC 109:dC 110:dC 111:? 115:? 116:? 117:? 118:? 119:? 120:? 121:? 122:? 123:C 124:C 125:C 126:C 127:C 128:C 129:C 130:C
-ibama-25-c1 | disciplina dada pelo robô; 7 em conferência de 70
-    51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:A 64:A 65:A 66:A 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:? 75:AGeP 76:AGeP 77:AGeP 78:AGeP 79:AGeP 80:AGeP 81:AGeP 82:AGeP 83:AGeP 84:AGeP 85:AGeP 86:AGeP 87:? 88:A 89:A 90:A 91:A 92:? 93:C 94:F 95:F 96:F 97:F 98:F 99:F 100:F 101:F 102:F 103:C 104:? 105:? 106:AeC 107:AeC 108:? 109:? 110:AGeP 111:AGeP 112:AGeP 113:AGeP 114:AGeP 115:AGeP 116:AGeP 117:AGeP 118:AGeP 119:AGeP 120:AGeP
-stm-25-c9 | disciplina dada pelo robô; 19 em conferência de 70
-    51:P 52:P 53:P 54:P 55:P 56:P 57:P 58:P 59:P 60:P 61:P 62:P 63:P 64:? 65:PP 66:PP 67:PP 68:PP 69:? 70:? 71:? 72:? 73:? 74:? 75:? 76:? 77:? 78:LPE 79:LPE 80:LPE 81:LPE 82:LPE 83:? 84:? 85:? 86:? 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:A 97:A 98:A 99:A 100:A 101:A 102:A 103:A 104:A 105:? 106:? 107:? 108:? 109:A 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:A 118:A 119:A 120:?
-sefaz-rj-25-auditor-p1 | disciplina dada pelo robô; 15 em conferência de 100
-    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:A 11:A 12:A 13:A 14:A 15:A 16:A 17:A 18:A 19:A 20:? 21:? 22:I 23:? 24:? 25:? 26:I 27:? 28:? 29:? 30:? 31:A 32:A 33:A 34:A 35:A 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:A 44:A 45:A 46:A 47:I 48:A 49:? 50:I 51:E 52:E 53:C 54:E 55:E 56:E 57:E 58:E 59:? 60:? 61:AeC 62:AeC 63:A 64:A 65:A 66:A 67:A 68:AeC 69:C 70:? 71:C 72:C 73:C 74:C 75:C 76:C 77:C 78:A 79:A 80:A 81:A 82:A 83:A 84:A 85:A 86:A 87:? 88:? 89:C 90:C 91:C 92:C 93:C 94:E 95:E 96:E 97:E 98:E 99:E 100:E
-pc-es-22-delegado | disciplina dada pelo robô; 11 em conferência de 60
-    21:P 22:P 23:P 24:P 25:P 26:P 27:P 28:P 29:PP 30:PP 31:PP 32:PP 33:PP 34:PP 35:PP 36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:? 44:C 45:C 46:C 47:C 48:C 49:C 50:? 51:? 52:? 53:? 54:? 55:? 56:? 57:C 58:C 59:C 60:C 61:C 62:C 63:? 64:? 65:? 66:LPE 67:LPE 68:LPE 69:LPE 70:LPE 71:LPE 72:LPE 73:LPE 74:LPE 75:LPE 76:LPE 77:LPE 78:LPE 79:LPE 80:LPE
-pc-ro-22-delegado | disciplina dada pelo robô; 14 em conferência de 90
-    11:? 12:? 13:? 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:P 22:P 23:P 24:P 25:P 26:P 27:P 28:P 29:P 30:P 31:P 32:P 33:P 34:P 35:P 36:PP 37:PP 38:PP 39:PP 40:PP 41:PP 42:PP 43:PP 44:PP 45:PP 46:PP 47:PP 48:PP 49:PP 50:PP 51:PP 52:? 53:? 54:? 55:? 56:LPE 57:LPE 58:LPE 59:? 60:? 61:A 62:A 63:A 64:A 65:A 66:A 67:A 68:A 69:A 70:A 71:A 72:A 73:A 74:A 75:A 76:? 77:T 78:T 79:T 80:T 81:A 82:A 83:A 84:A 85:? 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:? 97:? 98:? 99:P 100:P
-TOTAL 15567 questões em 177 provas; sem contar a mesma questão duas vezes: 15213
+pge-se-17-procurador | disciplina dada pelo robô; 19 em conferência de 100
+    1:A 2:A 3:A 4:A 5:A 6:A 7:A 8:A 9:A 10:? 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:PC 31:PC 32:PC 33:PC 34:PC 35:PC 36:PC 37:PC 38:PC 39:PC 40:? 41:? 42:? 43:? 44:? 45:? 46:? 47:? 48:? 49:dT 50:dT 51:dT 52:dT 53:dT 54:dT 55:dT 56:dT 57:dT 58:dT 59:dT 60:dT 61:dT 62:dT 63:dT 64:dT 65:dT 66:? 67:A 68:A 69:A 70:A 71:? 72:? 73:C 74:C 75:C 76:? 77:? 78:? 79:? 80:? 81:? 82:F 83:F 84:F 85:F 86:P 87:P 88:P 89:P 90:P 91:P 92:P 93:T 94:T 95:T 96:T 97:T 98:T 99:T 100:T
+tj-mt-25-notarios-prov | disciplina dada pelo robô; 9 em conferência de 100
+    1:? 2:? 3:? 4:? 5:? 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:A 37:A 38:A 39:A 40:A 41:T 42:T 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:P 75:P 76:PP 77:PP 78:PP 79:PP 80:PP 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:E 97:? 98:? 99:? 100:?
+tj-mt-25-notarios-rem | disciplina dada pelo robô; 1 em conferência de 100
+    1:C 2:C 3:C 4:C 5:C 6:C 7:C 8:C 9:C 10:C 11:C 12:C 13:C 14:C 15:C 16:C 17:C 18:C 19:C 20:C 21:C 22:C 23:C 24:C 25:C 26:C 27:C 28:C 29:C 30:C 31:C 32:C 33:C 34:C 35:C 36:A 37:A 38:A 39:A 40:A 41:P 42:? 43:T 44:T 45:T 46:T 47:T 48:T 49:T 50:T 51:C 52:C 53:C 54:C 55:C 56:C 57:C 58:C 59:C 60:C 61:C 62:C 63:C 64:C 65:C 66:PC 67:PC 68:PC 69:PC 70:PC 71:P 72:P 73:P 74:P 75:P 76:PP 77:PP 78:PP 79:PP 80:PP 81:E 82:E 83:E 84:E 85:E 86:E 87:E 88:E 89:E 90:E 91:E 92:E 93:E 94:E 95:E 96:E 97:E 98:E 99:E 100:E
+tc-df-26-analista | disciplina dada pelo robô; 15 em conferência de 115
+    36:A 37:A 38:A 39:A 40:A 41:A 42:A 43:? 44:C 45:C 46:C 47:C 48:C 49:C 50:C 51:? 52:P 53:P 54:P 55:P 56:P 57:P 58:? 59:C 60:C 61:C 62:C 63:C 64:C 65:? 66:? 67:? 68:? 69:? 70:C 71:C 72:? 73:? 74:? 75:? 76:I 77:I 78:? 79:E 80:E 81:A 82:A 83:A 84:A 85:A 86:A 87:A 88:A 89:A 90:A 91:A 92:A 93:A 94:A 95:F 96:F 97:F 98:F 99:F 100:F 101:F 102:F 103:F 104:F 105:F 106:F 107:F 108:F 109:AGeP 110:A 111:A 112:A 113:A 114:A 115:A 116:A 117:A 118:? 119:AGeP 120:AGeP 121:AGeP 122:AGeP 123:? 124:A 125:A 126:A 127:A 128:A 129:A 130:A 131:A 132:A 133:A 134:A 135:A 136:A 137:A 138:A 139:A 140:A 141:A 142:A 143:A 144:A 145:A 146:A 147:A 148:A 149:A 150:A
+detran-al-26-c4 | disciplina dada pelo robô; 5 em conferência de 70
+    51:LdT 52:LdT 53:LdT 54:LdT 55:LdT 56:LdT 57:? 58:LdT 59:LdT 60:LdT 61:LdT 62:LdT 63:? 64:? 65:? 66:LdT 67:LdT 68:LdT 69:LdT 70:LdT 71:? 72:A 73:A 74:A 75:A 76:A 77:A 78:A 79:A 80:A 81:LdT 82:C 83:C 84:C 85:C 86:C 87:C 88:C 89:C 90:C 91:C 92:C 93:C 94:C 95:C 96:C 97:C 98:C 99:C 100:C 101:PC 102:PC 103:PC 104:PC 105:PC 106:PC 107:PC 108:PC 109:PC 110:PC 111:dT 112:dT 113:dT 114:dT 115:dT 116:dT 117:dT 118:dT 119:dT 120:dT
+pm-df-25-cfo-p2 | disciplina dada pelo robô; 8 em conferência de 40
+    41:A 42:AGeP 43:AGeP 44:A 45:? 46:? 47:A 48:A 49:A 50:A 51:A 52:A 53:A 54:A 55:P 56:P 57:P 58:P 59:P 60:PP 61:PP 62:PP 63:PP 64:PP 65:? 66:LPE 67:LPE 68:LPE 69:LPE 70:LPE 71:? 72:? 73:? 74:? 75:? 76:PP 77:PP 78:PP 79:PP 80:PP
+sefaz-rj-25-auditor-p2 | disciplina dada pelo robô; 25 em conferência de 80
+    21:AGeP 22:? 23:AGeP 24:AGeP 25:? 26:? 27:AGeP 28:A 29:A 30:? 31:? 32:? 33:? 34:? 35:? 36:T 37:T 38:T 39:T 40:T 41:T 42:T 43:T 44:T 45:T 46:? 47:? 48:? 49:? 50:? 51:? 52:? 53:? 54:? 55:? 56:E 57:? 58:? 59:? 60:E 61:T 62:T 63:T 64:T 65:T 66:T 67:T 68:T 69:T 70:T 71:T 72:T 73:T 74:T 75:T 76:T 77:T 78:T 79:T 80:T 81:T 82:T 83:T 84:T 85:T 86:T 87:T 88:? 89:A 90:A 91:A 92:A 93:A 94:A 95:A 96:? 97:T 98:T 99:T 100:?
+TOTAL 16102 questões em 183 provas; sem contar a mesma questão duas vezes: 15748
