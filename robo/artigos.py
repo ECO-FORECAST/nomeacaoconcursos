@@ -15,7 +15,7 @@ def carrega():
             for x in(i[1],i[0]):
                 m=re.search(r'(\d[\d.]*)/(\d{4})',str(x))
                 if m:
-                    t=sem(str(x));t='lc' if 'lei complementar' in t or t.startswith('lc') else 'dl' if 'decreto-lei' in t else 'd' if t.startswith('decreto') else 'l'
+                    t=sem(str(x));t='ec' if t.startswith('emenda') else 'mp' if t.startswith('medida') else 'lc' if 'lei complementar' in t or t.startswith('lc') else 'dl' if 'decreto-lei' in t else 'd' if t.startswith('decreto') else 'l'
                     ANO.setdefault(i[3],int(m[2]))
                     if not est:N.setdefault((t,m[1].replace('.','')),[]).append((i[3],int(m[2])))
                     break
@@ -96,6 +96,7 @@ def main():
     diz('questões diferentes:',len(QS))
     D=collections.defaultdict(list)
     for k,(i,t) in T.items():
+        if i.startswith('ec'):continue   # a emenda repete o texto da Constituição
         if not re.match(r'\d',k.split('-',1)[1]):continue   # preâmbulo, anexo
         if re.search(r'passam? a vigorar|passam? a ter a seguinte',t):continue   # lei que só altera outra
         w=PAL.findall(sem(t));v=set()
