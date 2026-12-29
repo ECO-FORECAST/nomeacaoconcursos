@@ -2584,5 +2584,39 @@
   "gab": "https://cdn.cebraspe.org.br/concursos/TBG_23/arquivos/GAB_DEFINITIVO_888_TBG_008_01.PDF",
   "car": "Advogado de empresas e conselhos",
   "uf": "Nacional"
+ },
+ {
+  "arq": "inss-2015-c2",
+  "nome": "Cebraspe, 2016, INSS, Técnico do Seguro Social",
+  "banca": "Cebraspe",
+  "org": "INSS",
+  "ano": 2016,
+  "cargo": "Técnico do Seguro Social",
+  "nivel": "Médio",
+  "form": "Qualquer área",
+  "at": "Previdenciária",
+  "pag": "https://www.cebraspe.org.br/concursos/INSS_2015",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/234INSS_002_01_Caderno_ALGA.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/Gab_Definitivo_234INSS_002_01.PDF",
+  "car": "INSS",
+  "uf": "Nacional",
+  "ini": 50
+ },
+ {
+  "arq": "inss-2015-c1",
+  "nome": "Cebraspe, 2016, INSS, Analista do Seguro Social, Serviço Social",
+  "banca": "Cebraspe",
+  "org": "INSS",
+  "ano": 2016,
+  "cargo": "Analista do Seguro Social, Serviço Social",
+  "nivel": "Superior",
+  "form": "Serviço Social",
+  "at": "Previdenciária",
+  "pag": "https://www.cebraspe.org.br/concursos/INSS_2015",
+  "pdf": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/234INSS_001_01_Caderno_LUA.PDF",
+  "gab": "https://cdn.cebraspe.org.br/concursos/INSS_2015/arquivos/Gab_Definitivo_234INSS_001_01.PDF",
+  "car": "INSS",
+  "uf": "Nacional",
+  "ini": 50
  }
 ]

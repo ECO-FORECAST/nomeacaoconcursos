@@ -21,20 +21,21 @@ def linhas(P):
         else:o.append([y,[w]])
     return [(y,sorted(l)) for y,l in o]
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
-TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
+TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|ESPECIALIZADOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
     PG=[(W,[w for w in P if not COD.match(w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
-    for traco in(1,0):
+    for traco in(1,0,-1):   # -1: o título ficou na capa, junto das instruções; começa na página seguinte
         o=[];ok=False
         for W,P in PG:
             L=linhas(P);y0=0
             if not ok and not traco and re.search(r'Ao receber|LEIA COM ATEN',' '.join(w[4] for w in P)):continue
+            if traco<0 and not ok and P is not PG[0][1]:ok=True
             for y,l in L:
                 t=' '.join(w[4] for w in l)
                 if CAB.search(t) or re.match(r'^\W*Matriz_\d',t,re.I) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
-                if not ok and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
+                if not ok and traco>=0 and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
             if not ok:continue
             P=[w for w in P if (w[1]+w[3])/2>y0]
             V=[]
@@ -72,7 +73,7 @@ def itens_me(pdf,N,n=0):
     for col in colunas(pdf):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in col:
-            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(\d+)\W*$',t,re.I)
+            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+)?(\d+)\W*$',t,re.I)
             if m and int(m[1])==n+1 and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;continue
             f=l[0][4].strip('()')
