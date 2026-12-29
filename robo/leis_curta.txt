@@ -1,4 +1,4 @@
-2026-12-29: 9 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-29: 4 aprovadas, 0 reprovadas, 0 não abriram
 
 PROVA cf: não abriu
 PROVA adct: não abriu
@@ -19,13 +19,9 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 6.683/1979 Anistia [15 art., até o 15]
-OK  Lei 13.999/2020 Pronampe [28 art., até o 15]
-OK  Decreto 55.929/1965 Convenção sobre Asilo Territorial [15 art., até o 15]
-OK  Decreto 70.946/1972 Protocolo sobre o Estatuto dos Refugiados [11 art., até o 11]
-OK  Emenda Constitucional 43/2004 Irrigação no Centro-Oeste e no Nordeste [2 art., até o 2]
-OK  Emenda Constitucional 44/2004 Repartição da Cide [2 art., até o 2]
-OK  Emenda Constitucional 55/2007 Fundo de Participação dos Municípios [3 art., até o 3]
-OK  Emenda Constitucional 98/2017 Servidores dos ex-Territórios [8 art., até o 8]
-    ver: 3 §2
-OK  Emenda Constitucional 99/2017 Precatórios: novo prazo [5 art., até o 5]
+OK  Lei 5.010/1966 Organização da Justiça Federal [96 art., até o 96]
+OK  Lei 9.615/1998 Lei Pelé: normas do desporto [135 art., até o 96]
+    ver: 29 §2
+OK  Decreto 9.579/2018 Criança, Adolescente e Aprendiz: regulamento [165 art., até o 127]
+    ver: 35 IV; 35 VII; 53-B III; 64-A III; 72 II; 3 rubricas (48: Parágrafo único. | 67: Parágrafo único. | 71: Parágrafo único.)
+OK  Decreto 1.901/1996 Protocolo de Ouro Preto (Mercosul) [53 art., até o 53] +preambulo(946) +anexo2(3397) +decreto(325)
