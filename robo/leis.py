@@ -20,18 +20,19 @@ def era(y):return next((f'_ato{a}-{b}/{y}' for a,b in((2004,2006),(2007,2010),(2
 def urls(t,n,y):
     d=f'{n//1000}.{n%1000:03d}' if n>999 else str(n);e=era(y)
     if t=='C':return[f'leis/lcp/lcp{n}.htm',f'leis/lcp/lcp{n:03d}.htm']
+    if t=='E':return[f'constituicao/Emendas/Emc/emc{n:02d}.htm',f'constituicao/Emendas/Emc/emc{n}.htm']
     if t=='M':return[f'mpv/{n}.htm',f'mpv/antigas_2001/{n}.htm']
-    if t=='I':return[f'decreto-lei/del{n:04d}.htm',f'decreto-lei/del{n}.htm',f'decreto-lei/1937-1946/del{n:04d}.htm',f'decreto-lei/1965-1988/del{n:04d}.htm']
+    if t=='I':return[f'decreto-lei/del{n:04d}.htm',f'decreto-lei/del{n}.htm',f'decreto-lei/1937-1946/del{n:04d}.htm',f'decreto-lei/1965-1988/del{n:04d}.htm',f'decreto-lei/1965-1988/del{n:04d}-{y%100}.htm',f'decreto-lei/del{n:04d}-{y%100}.htm',f'decreto-lei/1937-1946/del{n:04d}-{y%100}.htm']
     if t=='L':
         if e:return[f'{e}/lei/l{n}.htm',f'{e}/lei/l{d}.htm',f'{e}/lei/L{n}.htm']
-        a=[f'leis/l{n:04d}.htm',f'leis/l{n}cons.htm',f'leis/l{n}consol.htm',f'leis/l{n}compilado.htm',f'leis/l{n}compilada.htm',f'leis/{y}/l{n}.htm',f'leis/{y}/l{d}.htm',f'leis/leis_{y}/l{n}.htm']
+        a=[f'leis/l{n:04d}.htm',f'leis/l{n}cons.htm',f'leis/l{n}consol.htm',f'leis/l{n}compilado.htm',f'leis/l{n}compilada.htm',f'leis/{y}/l{n}.htm',f'leis/{y}/l{d}.htm',f'leis/leis_{y}/l{n}.htm',f'leis/l{n:04d}-{y%100}.htm',f'leis/l{n}-{y%100}.htm',f'leis/1930-1949/l{n}.htm']
         for i,f in((1930,1949),(1950,1969),(1970,1979),(1980,1988)):
             if i<=y<=f:a.append(f'leis/{i}-{f}/l{n:04d}.htm')
         if 1989<=y<=1994:a.append(f'leis/1989_1994/l{n}.htm')
         return a
     if e:return[f'{e}/decreto/d{n}.htm',f'{e}/decreto/D{n}.htm']
     a=[f'decreto/d{n:04d}.htm',f'decreto/d{n}cons.htm',f'decreto/d{n}compilado.htm',f'decreto/{y}/d{n}.htm',f'decreto/{y}/d{d}.htm',f'decreto/antigos/d{n:04d}.htm']
-    for i,f in((1930,1949),(1950,1969),(1970,1979),(1980,1989),(1990,1994)):
+    for i,f in((1910,1929),(1930,1949),(1950,1969),(1970,1979),(1980,1989),(1990,1994)):
         if i<=y<=f:a.append(f'decreto/{i}-{f}/d{n:04d}.htm')
     return a
 def certo(t,n,y):
@@ -141,11 +142,13 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 12.382/2011':[(r'\bA\s+rt\.\s*1º','Art. 1º')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
+FIX={'Lei 13.240/2015':[(r'(?m)^(\W*Art\. \d+º) -A',r'\1-A')],'Decreto 4.377/2002':[(r'(?m)^\W*(As Agências Especializadas terão direito)',r'Artigo 22\n\1')],'Lei 12.382/2011':[(r'\bA\s+rt\.\s*1º','Art. 1º')],'Lei 4.729/1965':[(r'A ⟦rt 9º',r'⟦Art 9º')],
      # número que não existe na página oficial: fica o aviso no lugar
      'Lei 8.745/1993':[(r'(?m)^(\W*Art\. 16\. O tempo de serviço)',r'Art. 15 (Não consta na página do Planalto)\n\1')],
      'Lei 4.878/1965':[(r'(?m)^(\W*Art\. 56\.)',r'Art. 55 (Não consta na página do Planalto)\n\1')],
      'Decreto-lei 1.455/1976':[(r'(?m)^(\W*Art 14\. A Secretaria)',r'Art. 13 (Não consta na página do Planalto)\n\1')]}
+# decretos cuja página traz só o ato que promulgou o tratado
+SO_DEC={'d1355','d1979','d2626','d12953'}
 ANX={'Decreto 1.171/1994','Decreto 8.793/2016'}
 # diferenças já conferidas à mão: a página do Planalto não traz o número ou repete a nota
 FICA={'com':('518','732'),'comtu':('30',),'cpp':('194','611'),'cpm':('65',),'cppm':('457','459'),'clt':('922',)}
@@ -154,7 +157,7 @@ C='https://www2.camara.leg.br/legin/fed/decret/'
 # endereços oficiais fora do padrão
 U0={'d2044':B+'decreto/historicos/dpl/DPL2044-1908.htm','dl58':B+'decreto-lei/1937-1946/Del058.htm','d65810':B+'decreto/1950-1969/D65810.html','d30822':B+'Atos/decretos/1952/D30822.html','d4410':B+'decreto/2002/D4410.htm','d3956':B+'decreto/2001/D3956.htm','d8793':B+'_ato2015-2018/2016/decreto/D8793.htm',
     'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf','mp2172':B+'mpv/2172-32.htm'}
-TRAT={'d65810','d30822','d4410','d3956','d50215'}
+TRAT={'d42628','d55929','d56435','d61078','d64362','d70946','d57595','d18871','d18956','d65810','d30822','d4410','d3956','d50215'}
 def arab(txt):
     """tratados numerados em romanos: Artigo XIV vira Artigo 14, para a leitura e a conferência"""
     txt=re.sub(r'(?mi)^\W*(Primeira|Segunda|Terceira|Quarta|Quinta|Sexta) Parte\W*$',lambda m:'PARTE '+dict(primeira='I',segunda='II',terceira='III',quarta='IV',quinta='V',sexta='VI')[m[1].lower()],txt)
@@ -324,9 +327,9 @@ def main():
             return er
         for gr,L in Q.items():
             for cod,nome in L:
-                t,n,y=cod[0],int(cod[1:].split('/')[0]),int(cod.split('/')[1]);lid={'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[t]+str(n);lid=ALIAS.get(lid,lid)
+                t,n,y=cod[0],int(cod[1:].split('/')[0]),int(cod.split('/')[1]);lid={'L':'l','C':'lc','I':'dl','D':'d','M':'mp','E':'ec'}[t]+str(n);lid=ALIAS.get(lid,lid)
                 if so_id and lid not in so_id and 'tudo' not in so_id:continue
-                d=f'{n:,}'.replace(',','.');sg={'L':'Lei','C':'Lei Complementar','I':'Decreto-lei','D':'Decreto','M':'Medida Provisória'}[t]
+                d=f'{n:,}'.replace(',','.');sg={'L':'Lei','C':'Lei Complementar','I':'Decreto-lei','D':'Decreto','M':'Medida Provisória','E':'Emenda Constitucional'}[t]
                 num=f'{sg} {d}/{y}';ja=next((i for G in S['grupos'] for i in G['itens'] if i[1]==num),None)
                 if ja and ja[3] and ja[3]!=lid:rel.append(f'JÁ TEM  {num}');continue
                 cand=([U0[lid]] if lid in U0 else [])+([K[lid]] if lid in K else [])+([ja[2]] if ja else [])+[B+u for u in urls(t,n,y)];txt=u0=None;st=[]
@@ -348,10 +351,16 @@ def main():
                     break
                 if not txt:falhas+=1;rel.append(f'NÃO ABRIU  {num} {nome}: {st}');continue
                 K[lid]=u0
+                un=t=='E' and re.search(r'(?m)^\W*Art(?:\.|igo) [úu]nico\b\W*',txt) and not re.search(r'(?m)^\W*Art(?:\.|igo) ?1\W',txt)   # emenda de artigo único: lida como art. 1º e devolvida ao texto original
+                if un:un=re.search(r'(?m)^\W*(Art(?:\.|igo) [úu]nico)',txt)[1];txt=re.sub(r'(?m)^(\W*)Art(?:\.|igo) [úu]nico\b\W*',r'\1Art. 1º ',txt,count=1)
                 try:it,pr,q,av=processa(txt,rub=lid in('dl3688','desarm'),nome=num,lid=lid)
                 except Exception as e:
                     import traceback;it,pr,q,av=None,['erro no robô: '+traceback.format_exc()[-400:].replace('\n',' ')],[],''
                 if lid=='d57663' and it:av='Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.'
+                if un and it:
+                    for a in it:
+                        if a.get('n')=='1':a['t'][0]=re.sub(r'^\W*Art\. 1º\s*',un+'. ',a['t'][0])
+                if lid in SO_DEC:av='Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.'
                 na=sum(a.get('n','x')[0].isdigit() for a in it) if it else 0
                 if pr and re.search('norma revogada|promulgado que',' '.join(pr)):
                     S['leis']=[x for x in S['leis'] if x['id']!=lid]
@@ -364,11 +373,11 @@ def main():
                 if pr:rel.append(f'REPROVADA  {num} {nome} [{na} art.] {u0}\n    '+'\n    '.join(pr[:6]))
                 else:
                     ok+=1;json.dump(dict(id=lid,itens=it),open(f'lei-{lid}.json','w'),ensure_ascii=False,separators=(',',':'))
-                    f=ficha(lid,(sg if t!='C' else 'LC')+' '+d,nome,u0,it,av,dia);S['leis']=[x for x in S['leis'] if x['id']!=lid]+[f]
+                    f=ficha(lid,{'C':'LC','E':'EC'}.get(t,sg)+' '+d,nome,u0,it,av,dia);S['leis']=[x for x in S['leis'] if x['id']!=lid]+[f]
                     if ja:ja[2],ja[3]=u0,lid
                     else:
                         G=next((G for G in S['grupos'] if G['nome']==gr),None)
-                        if not G:G=dict(nome=gr,itens=[]);S['grupos'].append(G)
+                        if not G:G=dict(nome=gr,itens=[]);S['grupos'].insert(2 if t=='E' else len(S['grupos']),G)
                         G['itens'].append([nome,num,u0,lid])
                     rel.append(f'OK  {num} {nome} [{na} art., até o {[a["n"] for a in it if a.get("n","x")[0].isdigit()][-1]}]'+''.join(f' +{a["n"]}({len(" ".join(a["t"]))})' for a in it if 'n' in a and not a['n'][0].isdigit())+(' AVISO: '+av if av else '')+(('\n    ver: '+'; '.join(q[:8])) if q else ''))
                 print(rel[-1],flush=True)
@@ -415,7 +424,7 @@ def main():
     auditoria(S)
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
     # sai do site a lei que saiu da lista
-    ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L};ids={ALIAS.get(x,x) for x in ids}
+    ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp','E':'ec'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L};ids={ALIAS.get(x,x) for x in ids}
     for x in [x['id'] for x in S['leis'] if x.get('conf') and not x.get('tipo') and x['id'] not in ids]:
         S['leis']=[l for l in S['leis'] if l['id']!=x]
         for G in S['grupos']:G['itens']=[i for i in G['itens'] if i[3]!=x]
@@ -438,3 +447,4 @@ if __name__=='__main__':
 # rodada de 28/12/2026, 17h30: edição 275 do STJ e resumo sem cortar em abreviação
 # rodada: informativos e teses do STF (28/12/2026)
 # rodada de 29/12/2026: normas do Vade Mecum Saraiva 2026 que faltavam
+# emendas constitucionais e normas do Rideel (29/12/2026)

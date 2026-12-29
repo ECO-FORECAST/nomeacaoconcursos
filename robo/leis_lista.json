@@ -941,6 +941,14 @@
 [
 "C220/2025",
 "Sistema Nacional de Educação"
+],
+[
+"L13656/2018",
+"Isenção de Taxa em Concursos Federais"
+],
+[
+"D10818/2021",
+"Bens de Luxo nas Compras Públicas"
 ]
 ],
 "Leis especiais: civil, empresarial e processo": [
@@ -1349,10 +1357,6 @@
 "Consumidor no Comércio Eletrônico do Mercosul"
 ],
 [
-"D11034/2022",
-"Atendimento ao Consumidor (SAC)"
-],
-[
 "D57595/1966",
 "Lei Uniforme do Cheque"
 ],
@@ -1363,10 +1367,6 @@
 [
 "I1027/1939",
 "Contratos com Reserva de Domínio"
-],
-[
-"I2627/1940",
-"Antiga Lei das Sociedades por Ações"
 ],
 [
 "I70/1966",
@@ -1599,6 +1599,10 @@
 [
 "L9615/1998",
 "Lei Pelé: normas do desporto"
+],
+[
+"D13135/2026",
+"Atendimento ao Consumidor (SAC)"
 ]
 ],
 "Leis especiais: trabalho e previdência": [
@@ -1909,6 +1913,26 @@
 [
 "L15435/2026",
 "Arteterapeuta"
+],
+[
+"C146/2014",
+"Estabilidade de quem fica com o bebê da gestante falecida"
+],
+[
+"L8620/1993",
+"Mudanças no Custeio e nos Benefícios"
+],
+[
+"L8870/1994",
+"Contribuições à Seguridade Social"
+],
+[
+"L9676/1998",
+"Recolhimento Trimestral ao INSS"
+],
+[
+"L13189/2015",
+"Seguro-Emprego"
 ]
 ],
 "Polícias e segurança pública": [
@@ -2241,6 +2265,14 @@
 [
 "C224/2025",
 "Redução de Incentivos Tributários"
+],
+[
+"C118/2005",
+"Prazo para pedir tributo de volta"
+],
+[
+"L12810/2013",
+"Parcelamento de Contribuições de Estados e Municípios"
 ]
 ],
 "Criança, grupos protegidos e direitos humanos": [
@@ -2665,6 +2697,10 @@
 [
 "L15355/2026",
 "Acolhimento de Animais Resgatados"
+],
+[
+"L14026/2020",
+"Novo Marco do Saneamento"
 ]
 ],
 "Leis orgânicas das carreiras": [
@@ -2963,6 +2999,580 @@
 [
 "L4375/1964",
 "Serviço Militar"
+]
+],
+"Emendas Constitucionais": [
+[
+"E1/1992",
+"Remuneração dos vereadores"
+],
+[
+"E2/1992",
+"Plebiscito"
+],
+[
+"E3/1993",
+"Impostos"
+],
+[
+"E4/1993",
+"Anterioridade eleitoral"
+],
+[
+"E5/1995",
+"Gás canalizado nos estados"
+],
+[
+"E6/1995",
+"Ordem econômica e empresa brasileira"
+],
+[
+"E7/1995",
+"Transportes"
+],
+[
+"E8/1995",
+"Telecomunicações"
+],
+[
+"E9/1995",
+"Monopólio do petróleo"
+],
+[
+"E10/1996",
+"Fundo Social de Emergência: prorrogação"
+],
+[
+"E11/1996",
+"Professores e cientistas estrangeiros"
+],
+[
+"E12/1996",
+"CPMF"
+],
+[
+"E13/1996",
+"Sistema Financeiro Nacional"
+],
+[
+"E14/1996",
+"Educação"
+],
+[
+"E15/1996",
+"Criação de municípios"
+],
+[
+"E16/1997",
+"Reeleição"
+],
+[
+"E17/1997",
+"Fundo de Estabilização Fiscal"
+],
+[
+"E18/1998",
+"Regime constitucional dos militares"
+],
+[
+"E19/1998",
+"Reforma Administrativa"
+],
+[
+"E20/1998",
+"Reforma da Previdência de 1998"
+],
+[
+"E21/1999",
+"CPMF: prorrogação"
+],
+[
+"E22/1999",
+"Juizados Especiais Federais"
+],
+[
+"E23/1999",
+"Ministério da Defesa"
+],
+[
+"E24/1999",
+"Fim dos juízes classistas"
+],
+[
+"E25/2000",
+"Despesas das câmaras municipais"
+],
+[
+"E26/2000",
+"Moradia como direito social"
+],
+[
+"E27/2000",
+"Desvinculação de receitas da União"
+],
+[
+"E28/2000",
+"Prescrição trabalhista"
+],
+[
+"E29/2000",
+"Recursos mínimos da saúde"
+],
+[
+"E30/2000",
+"Precatórios"
+],
+[
+"E31/2000",
+"Fundo de Combate à Pobreza"
+],
+[
+"E32/2001",
+"Medidas provisórias"
+],
+[
+"E33/2001",
+"Contribuições e monopólio da União"
+],
+[
+"E34/2001",
+"Acumulação de cargos na saúde"
+],
+[
+"E35/2001",
+"Imunidade parlamentar"
+],
+[
+"E36/2002",
+"Empresas jornalísticas e de radiodifusão"
+],
+[
+"E37/2002",
+"CPMF, ISS e precatórios"
+],
+[
+"E38/2002",
+"Policiais militares de Rondônia"
+],
+[
+"E39/2002",
+"Contribuição de iluminação pública"
+],
+[
+"E40/2003",
+"Sistema financeiro e finanças públicas"
+],
+[
+"E41/2003",
+"Reforma da Previdência de 2003"
+],
+[
+"E42/2003",
+"Sistema Tributário Nacional"
+],
+[
+"E43/2004",
+"Irrigação no Centro-Oeste e no Nordeste"
+],
+[
+"E44/2004",
+"Repartição da Cide"
+],
+[
+"E45/2004",
+"Reforma do Judiciário"
+],
+[
+"E46/2005",
+"Bens da União: ilhas"
+],
+[
+"E47/2005",
+"Previdência: transição"
+],
+[
+"E48/2005",
+"Plano Nacional de Cultura"
+],
+[
+"E49/2006",
+"Radioisótopos de meia-vida curta"
+],
+[
+"E50/2006",
+"Reuniões do Congresso Nacional"
+],
+[
+"E51/2006",
+"Agentes comunitários de saúde"
+],
+[
+"E52/2006",
+"Coligações eleitorais"
+],
+[
+"E53/2006",
+"Fundeb e educação infantil"
+],
+[
+"E54/2007",
+"Brasileiros nascidos no exterior"
+],
+[
+"E55/2007",
+"Fundo de Participação dos Municípios"
+],
+[
+"E56/2007",
+"Desvinculação de receitas: prorrogação"
+],
+[
+"E57/2008",
+"Convalidação de municípios"
+],
+[
+"E58/2009",
+"Número de vereadores"
+],
+[
+"E59/2009",
+"Educação obrigatória dos 4 aos 17 anos"
+],
+[
+"E60/2009",
+"Servidores de Rondônia"
+],
+[
+"E61/2009",
+"Composição do CNJ"
+],
+[
+"E62/2009",
+"Regime especial de precatórios"
+],
+[
+"E63/2010",
+"Piso dos agentes de saúde"
+],
+[
+"E64/2010",
+"Alimentação como direito social"
+],
+[
+"E65/2010",
+"Juventude"
+],
+[
+"E66/2010",
+"Divórcio direto"
+],
+[
+"E67/2010",
+"Fundo de Combate à Pobreza: prorrogação"
+],
+[
+"E68/2011",
+"Desvinculação de receitas até 2015"
+],
+[
+"E69/2012",
+"Defensoria Pública do Distrito Federal"
+],
+[
+"E70/2012",
+"Aposentadoria por invalidez do servidor"
+],
+[
+"E71/2012",
+"Sistema Nacional de Cultura"
+],
+[
+"E72/2013",
+"Trabalhadores domésticos"
+],
+[
+"E73/2013",
+"Novos Tribunais Regionais Federais"
+],
+[
+"E74/2013",
+"Autonomia das Defensorias Públicas"
+],
+[
+"E75/2013",
+"Imunidade da música brasileira"
+],
+[
+"E76/2013",
+"Voto aberto na perda de mandato e no veto"
+],
+[
+"E77/2014",
+"Profissionais de saúde das Forças Armadas"
+],
+[
+"E78/2014",
+"Indenização aos seringueiros"
+],
+[
+"E79/2014",
+"Servidores do Amapá e de Roraima"
+],
+[
+"E80/2014",
+"Defensoria Pública"
+],
+[
+"E81/2014",
+"Expropriação por trabalho escravo"
+],
+[
+"E82/2014",
+"Segurança viária"
+],
+[
+"E83/2014",
+"Zona Franca de Manaus até 2073"
+],
+[
+"E84/2014",
+"Repasse ao Fundo dos Municípios"
+],
+[
+"E85/2015",
+"Ciência, tecnologia e inovação"
+],
+[
+"E86/2015",
+"Orçamento impositivo"
+],
+[
+"E87/2015",
+"ICMS nas vendas interestaduais"
+],
+[
+"E88/2015",
+"Aposentadoria compulsória aos 75 anos"
+],
+[
+"E89/2015",
+"Irrigação: prazo ampliado"
+],
+[
+"E90/2015",
+"Transporte como direito social"
+],
+[
+"E91/2016",
+"Janela para troca de partido"
+],
+[
+"E92/2016",
+"Tribunal Superior do Trabalho"
+],
+[
+"E93/2016",
+"Desvinculação de receitas até 2023"
+],
+[
+"E94/2016",
+"Precatórios em atraso"
+],
+[
+"E95/2016",
+"Teto de gastos públicos"
+],
+[
+"E96/2017",
+"Vaquejada"
+],
+[
+"E97/2017",
+"Fim das coligações proporcionais e cláusula de desempenho"
+],
+[
+"E98/2017",
+"Servidores dos ex-Territórios"
+],
+[
+"E99/2017",
+"Precatórios: novo prazo"
+],
+[
+"E100/2019",
+"Emendas de bancada impositivas"
+],
+[
+"E101/2019",
+"Acumulação de cargos por militares"
+],
+[
+"E102/2019",
+"Cessão onerosa do pré-sal"
+],
+[
+"E103/2019",
+"Reforma da Previdência de 2019"
+],
+[
+"E104/2019",
+"Polícias penais"
+],
+[
+"E105/2019",
+"Transferências por emendas parlamentares"
+],
+[
+"E106/2020",
+"Orçamento de guerra na pandemia"
+],
+[
+"E107/2020",
+"Adiamento das eleições de 2020"
+],
+[
+"E108/2020",
+"Fundeb permanente"
+],
+[
+"E109/2021",
+"Auxílio emergencial e ajuste fiscal"
+],
+[
+"E110/2021",
+"Convalidação de atos no Tocantins"
+],
+[
+"E111/2021",
+"Eleições e fidelidade partidária"
+],
+[
+"E112/2021",
+"Repasse adicional aos municípios"
+],
+[
+"E113/2021",
+"Precatórios e novo teto"
+],
+[
+"E114/2021",
+"Precatórios: limite de pagamento"
+],
+[
+"E115/2022",
+"Proteção de dados como direito fundamental"
+],
+[
+"E116/2022",
+"IPTU de templos alugados"
+],
+[
+"E117/2022",
+"Candidaturas femininas"
+],
+[
+"E118/2022",
+"Radioisótopos médicos"
+],
+[
+"E119/2022",
+"Gastos com educação na pandemia"
+],
+[
+"E120/2022",
+"Piso dos agentes comunitários de saúde"
+],
+[
+"E121/2022",
+"Benefícios fiscais de tecnologia"
+],
+[
+"E122/2022",
+"Idade máxima para nomeação em tribunais"
+],
+[
+"E123/2022",
+"Estado de emergência e biocombustíveis"
+],
+[
+"E124/2022",
+"Piso da enfermagem"
+],
+[
+"E125/2022",
+"Relevância no recurso especial"
+],
+[
+"E126/2022",
+"PEC da Transição"
+],
+[
+"E127/2022",
+"Custeio do piso da enfermagem"
+],
+[
+"E128/2022",
+"Encargos sem fonte de custeio"
+],
+[
+"E129/2023",
+"Permissões lotéricas"
+],
+[
+"E130/2023",
+"Permuta entre juízes"
+],
+[
+"E131/2023",
+"Perda da nacionalidade brasileira"
+],
+[
+"E132/2023",
+"Reforma Tributária"
+],
+[
+"E133/2024",
+"Recursos para candidaturas de pessoas pretas e pardas"
+],
+[
+"E134/2024",
+"Eleição nos Tribunais de Justiça"
+],
+[
+"E135/2024",
+"Corte de gastos"
+],
+[
+"E136/2025",
+"Limite de precatórios de estados e municípios"
+],
+[
+"E137/2025",
+"IPVA de veículos antigos"
+],
+[
+"E138/2025",
+"Acumulação do cargo de professor"
+],
+[
+"E139/2026",
+"Tribunais de Contas permanentes"
+],
+[
+"E140/2026",
+"Aposentadoria dos agentes de saúde"
+],
+[
+"E141/2026",
+"Jornada de trabalho e dois dias de repouso"
+],
+[
+"E142/2026",
+"Segurança pública"
+],
+[
+"E143/2026",
+"Transparência remuneratória e governança fiscal"
 ]
 ]
 }
