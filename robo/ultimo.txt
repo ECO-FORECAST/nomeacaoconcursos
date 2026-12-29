@@ -1,4 +1,4 @@
-Rodou em 29/12/2026 12:57
+Rodou em 29/12/2026 16:00
 141 editais, 0 novos, 94 com link direto
 
 == Bancas
@@ -7,14 +7,17 @@ CMM: 3
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 0 aproveitados
 Cotec: 3
+DOU 2026-12-24: 403 Client Error: Forbidden for url: https://www.in.gov.br/leiturajornal?data=24
+DOU 2026-12-25: 403 Client Error: Forbidden for url: https://www.in.gov.br/leiturajornal?data=25
+DOU 2026-12-28: 403 Client Error: Forbidden for url: https://www.in.gov.br/leiturajornal?data=28
+DOU 2026-12-29: 403 Client Error: Forbidden for url: https://www.in.gov.br/leiturajornal?data=29
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 14 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: 7 edições com concurso, 2 para ler
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-FAPERP: 11 endereços, 11 lidos, 9 aproveitados
 FCC: 11
 FGV: 8
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
@@ -25,7 +28,7 @@ Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 0 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 2
-GL Consultoria: 9
+GL Consultoria: 7
 IBDO: 1
 ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
@@ -37,12 +40,13 @@ Instituto Mais: 46 endereços, 35 lidos, 17 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 9
 MB Gestão Pública: 0
+MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
+RBO: 5 endereços, 3 lidos, 0 aproveitados
 Versátil: 1
 página Comperve: 0
-página FAPERP: 9
+página FAPERP: FALHOU 500 Server Error: Internal Server Error for url: https://portalfaperp.com.br/site/concursos/
 página FUNVAPI: 7
 página Fadesp: 0
 página Fepese: 0
@@ -52,7 +56,7 @@ página IESES: 0
 página Instituto AOCP: 0
 página Instituto Mais: 17
 página Instituto Unicampo: 0
-página MS Concursos: FALHOU HTTPSConnectionPool(host='msconcursos.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h
+página MS Concursos: 0
 página RBO: 0
 
 == Novos
@@ -81,13 +85,6 @@ Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomai
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
 
 == Ficaram de fora
-FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
-FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
-FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
-FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
 FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
 FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html

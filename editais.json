@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-29",
- "hora": "12:57",
+ "hora": "16:00",
  "itens": [
   {
    "esf": "mun",
@@ -71,7 +71,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Paraíso",
-   "cargos": "Analista, professor, médico, enfermeiro e outros",
    "de": "2026-12-15",
    "ate": "2026-12-29",
    "banca": "GL Consultoria",
@@ -85,7 +84,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Piacatu",
-   "cargos": "Dentista, fisioterapeuta, fonoaudiólogo, nutricionista e outros",
    "de": "2026-12-02",
    "ate": "2026-12-29",
    "banca": "GL Consultoria",
@@ -228,7 +226,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Cedral",
-   "cargos": "Fonoaudiólogo, nutricionista",
    "de": "2026-12-04",
    "ate": "2027-01-03",
    "banca": "FAPERP",
