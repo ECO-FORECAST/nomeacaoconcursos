@@ -1,242 +1,31 @@
-2026-12-29: 160 aprovadas, 9 reprovadas, 4 não abriram
+2026-12-29: 9 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Lei 6.683/1979 Anistia [14 art.] https://www.planalto.gov.br/ccivil_03/leis/L6683compilada.htm
-    faltam artigos [5]
-NÃO ABRIU  Decreto-lei 1.027/1939 Contratos com Reserva de Domínio: [404, 404, 'outra norma', 404, 404, 404]
-NÃO ABRIU  Lei 810/1949 Ano Civil: [404, 404, 404, 404, 404, 404, 404, 404, 404, 404, 404]
-REPROVADA  Lei 13.999/2020 Pronampe [27 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13999compilado.htm
-    faltam artigos [7]
-NÃO ABRIU  Decreto 18.871/1929 Código de Bustamante: Direito Internacional Privado: [404, 404, 404, 404, 404, 404, 404]
-NÃO ABRIU  Decreto 18.956/1929 Convenção de Havana sobre Tratados: [404, 404, 404, 404, 404, 404, 404]
-REPROVADA  Decreto 55.929/1965 Convenção sobre Asilo Territorial [14 art.] https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d55929.htm
-    faltam artigos [9]
-REPROVADA  Decreto 70.946/1972 Protocolo sobre o Estatuto dos Refugiados [10 art.] https://www.planalto.gov.br/ccivil_03/decreto/1970-1979/d70946.htm
-    faltam artigos [10]
-    rubrica longa no art. 11: Notificações pelo Secretário Geral da Organização das Nações
-REPROVADA  Emenda Constitucional 43/2004 Irrigação no Centro-Oeste e no Nordeste [2 art.] https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc43.htm
-    sem assinatura no fim
-REPROVADA  Emenda Constitucional 44/2004 Repartição da Cide [2 art.] https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc44.htm
-    sem assinatura no fim
-REPROVADA  Emenda Constitucional 55/2007 Fundo de Participação dos Municípios [3 art.] https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc55.htm
-    sem assinatura no fim
-REPROVADA  Emenda Constitucional 98/2017 Servidores dos ex-Territórios [8 art.] https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc98.htm
-    sem assinatura no fim
-REPROVADA  Emenda Constitucional 99/2017 Precatórios: novo prazo [5 art.] https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc99.htm
-    sem assinatura no fim
-PROVA cf: 283 artigos no site, 284 relidos, diferentes 0 [], só no Planalto [] ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada']
-PROVA adct: 151 artigos no site, 152 relidos, diferentes 0 [], só no Planalto [] ['sinal estranho em preambulo']
-PROVA cc: 2092 artigos no site, 2093 relidos, diferentes 0 [], só no Planalto [] []
-PROVA com: 457 artigos no site, 456 relidos, diferentes 2 ['518', '732'], só no Planalto [] []
-PROVA comtu: 30 artigos no site, 30 relidos, diferentes 1 ['30'], só no Planalto [] ['sem assinatura no fim']
-PROVA cpc: 1074 artigos no site, 1074 relidos, diferentes 0 [], só no Planalto [] []
-PROVA cp: 434 artigos no site, 434 relidos, diferentes 0 [], só no Planalto [] ['2 linhas de fora: Homicídio contra menor de 14 (quatorze) anos (Incluído pela  / Falsificação de cartão (Incluído pela Lei nº 12.737, de 2012']
-PROVA cpp: 853 artigos no site, 851 relidos, diferentes 3 ['194', '611', '664'], só no Planalto [] ['faltam artigos [194, 611]']
-    664 site: …a a sessão seguinte. / Parágrafo único. A decisão será tomada por maioria de votos. Havendo empate, se o presidente não tiver tomado parte na votação, proferirá voto de d
-    664 plan: …a a sessão seguinte. / Parágrafo único. (Revogado). (Redação dada pela Lei nº 15.605, de 2026) / § 1º Se o impetrante o requerer na impetração, será intimado da data do j
-    ATUALIZADA cpp: ['664']
-PROVA cpm: 411 artigos no site, 410 relidos, diferentes 1 ['65'], só no Planalto [] ['faltam artigos [65]']
-PROVA cppm: 719 artigos no site, 719 relidos, diferentes 2 ['457', '459'], só no Planalto [] []
-PROVA ctn: 245 artigos no site, 245 relidos, diferentes 0 [], só no Planalto [] []
-PROVA contrib: 58 artigos no site, 58 relidos, diferentes 0 [], só no Planalto [] []
-PROVA ce: 389 artigos no site, 389 relidos, diferentes 0 [], só no Planalto [] []
-PROVA cdc: 130 artigos no site, 130 relidos, diferentes 0 [], só no Planalto [] []
-PROVA ctb: 392 artigos no site, 392 relidos, diferentes 0 [], só no Planalto [] []
-PROVA cfl: 91 artigos no site, 91 relidos, diferentes 0 [], só no Planalto [] []
-PROVA clt: 1028 artigos no site, 1041 relidos, diferentes 1 ['922'], só no Planalto ['441-A', '441-B', '441-C', '441-D', '441-E', '441-F', '441-G', '441-H', '441-I', '441-J', '441-K', '441-L', '441-M'] ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
-    441-A site: …(não havia)
-    441-A plan: …Art. 441-A. Poderá ser contratada por meio do contrato de primeiro emprego pessoa com idade entre 18 (dezoito) e 29 (vinte e nove)
-    441-B site: …(não havia)
-    441-B plan: …Art. 441-B. A contratação de trabalhadores na modalidade de contrato de primeiro emprego deverá ser realizada exclusivamente para 
-    441-C site: …(não havia)
-    441-C plan: …Art. 441-C. A contratação total de trabalhadores na modalidade de primeiro emprego fica limitada a 10% (dez por cento) do total de
-    441-D site: …(não havia)
-    441-D plan: …Art. 441-D. O contrato de primeiro emprego é contrato por prazo determinado, com vigência mínima de 6 (seis) meses e máxima de até
-    441-E site: …(não havia)
-    441-E plan: …Art. 441-E. A duração da jornada de trabalho para os contratos previstos neste Capítulo será de, no máximo, 8 (oito) horas diárias
-    441-F site: …(não havia)
-    441-F plan: …Art. 441-F. A alíquota do depósito do Fundo de Garantia do Tempo de Serviço (FGTS) para o contrato de primeiro emprego será de: (I
-    441-G site: …(não havia)
-    441-G plan: …Art. 441-G. A contribuição social a cargo da empresa destinada à seguridade social será diferenciada para o empregador do contrato
-    441-H site: …(não havia)
-    441-H plan: …Art. 441-H. Na hipótese de extinção do contrato de primeiro emprego, serão devidas a indenização sobre o saldo do FGTS e demais ve
-    441-I site: …(não havia)
-    441-I plan: …Art. 441-I. O contrato de primeiro emprego não deverá ser rescindido caso a interrupção do curso seja seguida de imediata matrícul
-    441-J site: …(não havia)
-    441-J plan: …Art. 441-J. Ato do Poder Executivo disciplinará outras hipóteses de rescisão do contrato de primeiro emprego por desempenho insufi
-    441-K site: …(não havia)
-    441-K plan: …Art. 441-K. O contrato de primeiro emprego não poderá ser acordado para a prestação de trabalho intermitente previsto nos arts. 44
-    441-L site: …(não havia)
-    441-L plan: …Art. 441-L. Os trabalhadores de que trata o art. 7º desta Consolidação não poderão ser contratados por meio do contrato de primeir
-    441-M site: …(não havia)
-    441-M plan: …Art. 441-M. Compete ao Ministério do Trabalho e Emprego coordenar, executar, monitorar, fiscalizar, avaliar e editar normas comple
-    ATUALIZADA clt: ['441-A', '441-B', '441-C', '441-D', '441-E', '441-F', '441-G', '441-H', '441-I', '441-J', '441-K', '441-L', '441-M']
+PROVA cf: não abriu
+PROVA adct: não abriu
+PROVA cc: não abriu
+PROVA com: não abriu
+PROVA comtu: não abriu
+PROVA cpc: não abriu
+PROVA cp: não abriu
+PROVA cpp: não abriu
+PROVA cpm: não abriu
+PROVA cppm: não abriu
+PROVA ctn: não abriu
+PROVA contrib: não abriu
+PROVA ce: não abriu
+PROVA cdc: não abriu
+PROVA ctb: não abriu
+PROVA cfl: não abriu
+PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 13.240/2015 Imóveis da União: administração e alienação [35 art., até o 29]
-OK  Lei 13.656/2018 Isenção de Taxa em Concursos Federais [5 art., até o 5]
-OK  Decreto 10.818/2021 Bens de Luxo nas Compras Públicas [8 art., até o 8]
-    ver: 5 rubricas (2: Definições | 3: Classificação de bens | 5: Vedação à aquisição de bens de luxo)
-OK  Decreto 57.595/1966 Lei Uniforme do Cheque [11 art., até o 11]
-OK  Decreto-lei 70/1966 Cédula Hipotecária [46 art., até o 46]
-OK  Decreto 13.135/2026 Atendimento ao Consumidor (SAC) [25 art., até o 25]
-OK  Lei Complementar 146/2014 Estabilidade de quem fica com o bebê da gestante falecida [2 art., até o 2]
-OK  Lei 8.620/1993 Mudanças no Custeio e nos Benefícios [20 art., até o 20]
-OK  Lei 8.870/1994 Contribuições à Seguridade Social [30 art., até o 29]
-OK  Lei 9.676/1998 Recolhimento Trimestral ao INSS [2 art., até o 2]
-OK  Lei 13.189/2015 Seguro-Emprego [14 art., até o 12]
-OK  Lei Complementar 118/2005 Prazo para pedir tributo de volta [4 art., até o 4]
-OK  Lei 12.810/2013 Parcelamento de Contribuições de Estados e Municípios [39 art., até o 38]
-OK  Lei 14.026/2020 Novo Marco do Saneamento [24 art., até o 24]
-    ver: 7 com 56810 letras
-OK  Decreto 42.628/1957 Convenção sobre Asilo Diplomático [24 art., até o 24]
-OK  Decreto 56.435/1965 Convenção de Viena sobre Relações Diplomáticas [53 art., até o 53]
-OK  Decreto 61.078/1967 Convenção de Viena sobre Relações Consulares [79 art., até o 79]
-OK  Decreto 64.362/1969 Tratado sobre o Espaço Cósmico [17 art., até o 17]
-OK  Decreto 1.355/1994 Organização Mundial do Comércio [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
-OK  Decreto 1.979/1996 Convenção Interamericana de Direito Internacional Privado [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
-OK  Decreto 2.626/1998 Protocolo de Medidas Cautelares (Mercosul) [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
-OK  Decreto 12.953/2026 Acordo Provisório Mercosul e União Europeia [3 art., até o 3] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
-OK  Emenda Constitucional 1/1992 Remuneração dos vereadores [3 art., até o 3]
-    ver: 1 §2; 2 VI
-OK  Emenda Constitucional 2/1992 Plebiscito [1 art., até o 1]
-OK  Emenda Constitucional 3/1993 Impostos [6 art., até o 6]
-OK  Emenda Constitucional 4/1993 Anterioridade eleitoral [1 art., até o 1]
-OK  Emenda Constitucional 5/1995 Gás canalizado nos estados [1 art., até o 1]
-OK  Emenda Constitucional 6/1995 Ordem econômica e empresa brasileira [3 art., até o 3]
-OK  Emenda Constitucional 7/1995 Transportes [2 art., até o 2]
-OK  Emenda Constitucional 8/1995 Telecomunicações [2 art., até o 2]
-OK  Emenda Constitucional 9/1995 Monopólio do petróleo [3 art., até o 3]
-OK  Emenda Constitucional 10/1996 Fundo Social de Emergência: prorrogação [3 art., até o 3]
-OK  Emenda Constitucional 11/1996 Professores e cientistas estrangeiros [2 art., até o 2]
-OK  Emenda Constitucional 12/1996 CPMF [1 art., até o 1]
-OK  Emenda Constitucional 13/1996 Sistema Financeiro Nacional [1 art., até o 1]
-OK  Emenda Constitucional 14/1996 Educação [6 art., até o 6]
-OK  Emenda Constitucional 15/1996 Criação de municípios [1 art., até o 1]
-OK  Emenda Constitucional 16/1997 Reeleição [2 art., até o 2]
-OK  Emenda Constitucional 17/1997 Fundo de Estabilização Fiscal [6 art., até o 6]
-OK  Emenda Constitucional 18/1998 Regime constitucional dos militares [5 art., até o 5]
-OK  Emenda Constitucional 19/1998 Reforma Administrativa [34 art., até o 34]
-OK  Emenda Constitucional 20/1998 Reforma da Previdência de 1998 [17 art., até o 17]
-    ver: 1 com 16030 letras
-OK  Emenda Constitucional 21/1999 CPMF: prorrogação [2 art., até o 2]
-OK  Emenda Constitucional 22/1999 Juizados Especiais Federais [4 art., até o 4]
-OK  Emenda Constitucional 23/1999 Ministério da Defesa [2 art., até o 2]
-OK  Emenda Constitucional 24/1999 Fim dos juízes classistas [4 art., até o 4]
-OK  Emenda Constitucional 25/2000 Despesas das câmaras municipais [3 art., até o 3]
-OK  Emenda Constitucional 26/2000 Moradia como direito social [2 art., até o 2]
-OK  Emenda Constitucional 27/2000 Desvinculação de receitas da União [2 art., até o 2]
-OK  Emenda Constitucional 28/2000 Prescrição trabalhista [3 art., até o 3]
-OK  Emenda Constitucional 29/2000 Recursos mínimos da saúde [8 art., até o 8]
-OK  Emenda Constitucional 30/2000 Precatórios [3 art., até o 3]
-OK  Emenda Constitucional 31/2000 Fundo de Combate à Pobreza [2 art., até o 2]
-OK  Emenda Constitucional 32/2001 Medidas provisórias [3 art., até o 3]
-OK  Emenda Constitucional 33/2001 Contribuições e monopólio da União [5 art., até o 5]
-OK  Emenda Constitucional 34/2001 Acumulação de cargos na saúde [2 art., até o 2]
-OK  Emenda Constitucional 35/2001 Imunidade parlamentar [2 art., até o 2]
-OK  Emenda Constitucional 36/2002 Empresas jornalísticas e de radiodifusão [2 art., até o 2]
-OK  Emenda Constitucional 37/2002 CPMF, ISS e precatórios [4 art., até o 4]
-OK  Emenda Constitucional 38/2002 Policiais militares de Rondônia [2 art., até o 2]
-OK  Emenda Constitucional 39/2002 Contribuição de iluminação pública [2 art., até o 2]
-OK  Emenda Constitucional 40/2003 Sistema financeiro e finanças públicas [4 art., até o 4]
-OK  Emenda Constitucional 41/2003 Reforma da Previdência de 2003 [12 art., até o 11]
-OK  Emenda Constitucional 42/2003 Sistema Tributário Nacional [6 art., até o 6]
-OK  Emenda Constitucional 45/2004 Reforma do Judiciário [10 art., até o 10]
-    ver: 1 com 18822 letras
-OK  Emenda Constitucional 46/2005 Bens da União: ilhas [2 art., até o 2]
-OK  Emenda Constitucional 47/2005 Previdência: transição [6 art., até o 6]
-OK  Emenda Constitucional 48/2005 Plano Nacional de Cultura [2 art., até o 2]
-OK  Emenda Constitucional 49/2006 Radioisótopos de meia-vida curta [3 art., até o 3]
-OK  Emenda Constitucional 50/2006 Reuniões do Congresso Nacional [2 art., até o 2]
-OK  Emenda Constitucional 51/2006 Agentes comunitários de saúde [3 art., até o 3]
-OK  Emenda Constitucional 52/2006 Coligações eleitorais [2 art., até o 2]
-OK  Emenda Constitucional 53/2006 Fundeb e educação infantil [3 art., até o 3]
-OK  Emenda Constitucional 54/2007 Brasileiros nascidos no exterior [3 art., até o 3]
-OK  Emenda Constitucional 56/2007 Desvinculação de receitas: prorrogação [2 art., até o 2]
-OK  Emenda Constitucional 57/2008 Convalidação de municípios [2 art., até o 2]
-OK  Emenda Constitucional 58/2009 Número de vereadores [3 art., até o 3]
-OK  Emenda Constitucional 59/2009 Educação obrigatória dos 4 aos 17 anos [7 art., até o 7]
-OK  Emenda Constitucional 60/2009 Servidores de Rondônia [2 art., até o 2]
-OK  Emenda Constitucional 61/2009 Composição do CNJ [2 art., até o 2]
-OK  Emenda Constitucional 62/2009 Regime especial de precatórios [7 art., até o 7]
-OK  Emenda Constitucional 63/2010 Piso dos agentes de saúde [2 art., até o 2]
-OK  Emenda Constitucional 64/2010 Alimentação como direito social [2 art., até o 2]
-OK  Emenda Constitucional 65/2010 Juventude [3 art., até o 3]
-OK  Emenda Constitucional 66/2010 Divórcio direto [2 art., até o 2]
-OK  Emenda Constitucional 67/2010 Fundo de Combate à Pobreza: prorrogação [2 art., até o 2]
-OK  Emenda Constitucional 68/2011 Desvinculação de receitas até 2015 [2 art., até o 2]
-OK  Emenda Constitucional 69/2012 Defensoria Pública do Distrito Federal [4 art., até o 4]
-OK  Emenda Constitucional 70/2012 Aposentadoria por invalidez do servidor [3 art., até o 3]
-OK  Emenda Constitucional 71/2012 Sistema Nacional de Cultura [2 art., até o 2]
-OK  Emenda Constitucional 72/2013 Trabalhadores domésticos [1 art., até o 1]
-OK  Emenda Constitucional 73/2013 Novos Tribunais Regionais Federais [3 art., até o 3]
-OK  Emenda Constitucional 74/2013 Autonomia das Defensorias Públicas [2 art., até o 2]
-OK  Emenda Constitucional 75/2013 Imunidade da música brasileira [2 art., até o 2]
-OK  Emenda Constitucional 76/2013 Voto aberto na perda de mandato e no veto [2 art., até o 2]
-OK  Emenda Constitucional 77/2014 Profissionais de saúde das Forças Armadas [1 art., até o 1]
-OK  Emenda Constitucional 78/2014 Indenização aos seringueiros [3 art., até o 3]
-OK  Emenda Constitucional 79/2014 Servidores do Amapá e de Roraima [10 art., até o 10]
-OK  Emenda Constitucional 80/2014 Defensoria Pública [3 art., até o 3]
-OK  Emenda Constitucional 81/2014 Expropriação por trabalho escravo [2 art., até o 2]
-OK  Emenda Constitucional 82/2014 Segurança viária [2 art., até o 2]
-OK  Emenda Constitucional 83/2014 Zona Franca de Manaus até 2073 [2 art., até o 2]
-OK  Emenda Constitucional 84/2014 Repasse ao Fundo dos Municípios [3 art., até o 3]
-OK  Emenda Constitucional 85/2015 Ciência, tecnologia e inovação [3 art., até o 3]
-OK  Emenda Constitucional 86/2015 Orçamento impositivo [5 art., até o 5]
-OK  Emenda Constitucional 87/2015 ICMS nas vendas interestaduais [3 art., até o 3]
-OK  Emenda Constitucional 88/2015 Aposentadoria compulsória aos 75 anos [3 art., até o 3]
-OK  Emenda Constitucional 89/2015 Irrigação: prazo ampliado [2 art., até o 2]
-OK  Emenda Constitucional 90/2015 Transporte como direito social [1 art., até o 1]
-OK  Emenda Constitucional 91/2016 Janela para troca de partido [2 art., até o 2]
-OK  Emenda Constitucional 92/2016 Tribunal Superior do Trabalho [2 art., até o 2]
-OK  Emenda Constitucional 93/2016 Desvinculação de receitas até 2023 [3 art., até o 3]
-OK  Emenda Constitucional 94/2016 Precatórios em atraso [3 art., até o 3]
-OK  Emenda Constitucional 95/2016 Teto de gastos públicos [3 art., até o 3]
-OK  Emenda Constitucional 96/2017 Vaquejada [2 art., até o 2]
-OK  Emenda Constitucional 97/2017 Fim das coligações proporcionais e cláusula de desempenho [4 art., até o 4]
-OK  Emenda Constitucional 100/2019 Emendas de bancada impositivas [4 art., até o 4]
-OK  Emenda Constitucional 101/2019 Acumulação de cargos por militares [2 art., até o 2]
-OK  Emenda Constitucional 102/2019 Cessão onerosa do pré-sal [4 art., até o 4]
-OK  Emenda Constitucional 103/2019 Reforma da Previdência de 2019 [36 art., até o 36]
-    ver: 21 §3; 1 com 22177 letras
-OK  Emenda Constitucional 104/2019 Polícias penais [5 art., até o 5]
-OK  Emenda Constitucional 105/2019 Transferências por emendas parlamentares [3 art., até o 3]
-OK  Emenda Constitucional 106/2020 Orçamento de guerra na pandemia [11 art., até o 11]
-OK  Emenda Constitucional 107/2020 Adiamento das eleições de 2020 [3 art., até o 3]
-OK  Emenda Constitucional 108/2020 Fundeb permanente [4 art., até o 4]
-OK  Emenda Constitucional 109/2021 Auxílio emergencial e ajuste fiscal [7 art., até o 7]
-OK  Emenda Constitucional 110/2021 Convalidação de atos no Tocantins [2 art., até o 2]
-OK  Emenda Constitucional 111/2021 Eleições e fidelidade partidária [6 art., até o 6]
-OK  Emenda Constitucional 112/2021 Repasse adicional aos municípios [3 art., até o 3]
-OK  Emenda Constitucional 113/2021 Precatórios e novo teto [7 art., até o 7]
-OK  Emenda Constitucional 114/2021 Precatórios: limite de pagamento [8 art., até o 8]
-OK  Emenda Constitucional 115/2022 Proteção de dados como direito fundamental [4 art., até o 4]
-OK  Emenda Constitucional 116/2022 IPTU de templos alugados [2 art., até o 2]
-OK  Emenda Constitucional 117/2022 Candidaturas femininas [4 art., até o 4]
-OK  Emenda Constitucional 118/2022 Radioisótopos médicos [2 art., até o 2]
-OK  Emenda Constitucional 119/2022 Gastos com educação na pandemia [3 art., até o 3]
-OK  Emenda Constitucional 120/2022 Piso dos agentes comunitários de saúde [2 art., até o 2]
-OK  Emenda Constitucional 121/2022 Benefícios fiscais de tecnologia [2 art., até o 2]
-OK  Emenda Constitucional 122/2022 Idade máxima para nomeação em tribunais [2 art., até o 2]
-OK  Emenda Constitucional 123/2022 Estado de emergência e biocombustíveis [7 art., até o 7]
-OK  Emenda Constitucional 124/2022 Piso da enfermagem [2 art., até o 2]
-OK  Emenda Constitucional 125/2022 Relevância no recurso especial [3 art., até o 3]
-OK  Emenda Constitucional 126/2022 PEC da Transição [10 art., até o 10]
-OK  Emenda Constitucional 127/2022 Custeio do piso da enfermagem [5 art., até o 5]
-OK  Emenda Constitucional 128/2022 Encargos sem fonte de custeio [2 art., até o 2]
-OK  Emenda Constitucional 129/2023 Permissões lotéricas [2 art., até o 2]
-OK  Emenda Constitucional 130/2023 Permuta entre juízes [2 art., até o 2]
-OK  Emenda Constitucional 131/2023 Perda da nacionalidade brasileira [2 art., até o 2]
-OK  Emenda Constitucional 132/2023 Reforma Tributária [23 art., até o 23]
-    ver: 1 com 33767 letras; 2 com 24989 letras
-OK  Emenda Constitucional 133/2024 Recursos para candidaturas de pessoas pretas e pardas [9 art., até o 9]
-OK  Emenda Constitucional 134/2024 Eleição nos Tribunais de Justiça [2 art., até o 2]
-OK  Emenda Constitucional 135/2024 Corte de gastos [4 art., até o 4]
-OK  Emenda Constitucional 136/2025 Limite de precatórios de estados e municípios [9 art., até o 9]
-OK  Emenda Constitucional 137/2025 IPVA de veículos antigos [2 art., até o 2]
-OK  Emenda Constitucional 138/2025 Acumulação do cargo de professor [2 art., até o 2]
-OK  Emenda Constitucional 139/2026 Tribunais de Contas permanentes [2 art., até o 2]
-OK  Emenda Constitucional 140/2026 Aposentadoria dos agentes de saúde [14 art., até o 14]
-OK  Emenda Constitucional 141/2026 Jornada de trabalho e dois dias de repouso [10 art., até o 10]
-OK  Emenda Constitucional 142/2026 Segurança pública [6 art., até o 6]
-OK  Emenda Constitucional 143/2026 Transparência remuneratória e governança fiscal [9 art., até o 9]
-    ver: 1 com 20412 letras
+OK  Lei 6.683/1979 Anistia [15 art., até o 15]
+OK  Lei 13.999/2020 Pronampe [28 art., até o 15]
+OK  Decreto 55.929/1965 Convenção sobre Asilo Territorial [15 art., até o 15]
+OK  Decreto 70.946/1972 Protocolo sobre o Estatuto dos Refugiados [11 art., até o 11]
+OK  Emenda Constitucional 43/2004 Irrigação no Centro-Oeste e no Nordeste [2 art., até o 2]
+OK  Emenda Constitucional 44/2004 Repartição da Cide [2 art., até o 2]
+OK  Emenda Constitucional 55/2007 Fundo de Participação dos Municípios [3 art., até o 3]
+OK  Emenda Constitucional 98/2017 Servidores dos ex-Territórios [8 art., até o 8]
+    ver: 3 §2
+OK  Emenda Constitucional 99/2017 Precatórios: novo prazo [5 art., até o 5]
