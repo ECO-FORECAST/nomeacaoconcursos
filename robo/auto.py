@@ -2,7 +2,7 @@
 e só publica a prova em que o caderno e o gabarito batem item por item.  Uso: auto.py lista | auto.py le I N | auto.py junta"""
 import json,os,re,sys,time,glob,hashlib,shutil,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas
-API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='5'
+API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='6'
 def pega(u,t=60):
     for i in(1,2,3):
         try:
@@ -157,7 +157,7 @@ def lista():
     # grava a ordem do sorteio fixo, para cada máquina pegar um pouco de tudo
     L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open('robo/auto_lista.json','w'),ensure_ascii=False,indent=0);open('robo/auto_fora.txt','w').write('\n'.join(S));print(len(EV),'concursos;',len(L),'provas;',len(S),'de fora')
 # item que depende de figura, fórmula ou texto que não veio inteiro fica de fora
-FIG=re.compile(r'\b(?:figuras?|gr[áa]ficos?|imagem|imagens|diagramas?|fotografias?|charge|tirinha|esquema|croqui|mapa|ilustra\w+|desenho|planta baixa|circuito)\b[^.]{0,60}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?|apresentad\w+|mostrad\w+|ilustrad\w+|exibid\w+)|\b(?:tabela|quadro)\b[^.]{0,50}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?)|(?:figura|gr[áa]fico|imagem|tabela|quadro|c[óo]digo|script|trecho de c[óo]digo) (?:a seguir|abaixo|acima|precedente|anterior|seguinte)|espa[çc]o livre',re.I)
+FIG=re.compile(r'\b(?:figuras?|gr[áa]ficos?|imagem|imagens|diagramas?|fotografias?|charge|tirinha|esquema|croqui|mapa|ilustra\w+|desenho|planta baixa|circuito)\b[^.]{0,60}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?|apresentad\w+|mostrad\w+|ilustrad\w+|exibid\w+)|\b(?:tabela|quadro)\b[^.]{0,50}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?)|(?:figura|gr[áa]fico|imagem|tabela|quadro|c[óo]digo|script|trecho de c[óo]digo) (?:a seguir|abaixo|acima|precedente|anterior|seguinte)|espa[çc]o livre|\b(?:in|of|this|the) (?:poster|picture|cartoon|comic|infographic|chart|graph|image)\b',re.I)
 EST=re.compile(r'[\uE000-\uF8FF\uFFFD\u0000-\u0008]|[∫∑∏√∂∇≡⊂⊃∪∩∀∃⇒⇔↔∧∨¬]|\(cid:|\|\s*\)|\(\s*\||[=≤≥×÷]\s*[,.;)]|\bSe denota\b|\bentre e\b|\b\w\s\d\s[+=]\s|[=+×÷<>≤≥]\s*[=+×÷<>≤≥]')
 # questão que fala de um texto, figura ou caso que não está junto dela
 FIG2=re.compile(r'(?:figuras?|gr[áa]ficos?|tabelas?|quadros?|imagem|imagens|mapa|esquema|diagrama)\s+(?:[IVX]+|\d+)\w*\b|\b(?:precedentes?|seguintes?|apresentad[ao]s?|mostrad[ao]s?|ilustrad[ao]s?|esquematizad[ao]s?|esbo[çc]ad[ao]s?|representad[ao]s?)[^.]{0,25}\b(?:figuras?|gr[áa]ficos?|tabelas?|imagem|imagens|diagramas?|esquema|croqui|mapa|equa[çc][ãa]o|express[ãa]o)\b|\b(?:figuras?|gr[áa]ficos?|imagem|diagramas?|croqui) (?:em quest[ãa]o|em apre[çc]o|do texto|hipot)|(?:equa[çc][ãa]o|express[ãa]o|f[óo]rmula|c[óo]digo|comando|consulta|script)[^.]{0,40}\b(?:a seguir|abaixo|acima|precedente|seguinte)\b',re.I)
@@ -175,7 +175,7 @@ def limpa(I):
     for q in I:
         arruma(q);T=q.get('tx') or '';curto=len(T)<(200 if not q.get('o') else 120)
         t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);w=len(t.split()) or 1
-        r='figura' if FIG.search(t) or FIG2.search(t) or re.fullmatch(r'(?:Figura|Texto|Quadro|Tabela|Imagem) \w[\w-]*\s*',T) else 'sem o texto' if curto and SEMTX.search(q['q']+' '+T+' '+' '.join(q.get('o') or [])) or not T and SOLTA.search(q['q']) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
+        r='figura' if FIG.search(t) or FIG2.search(t) or re.fullmatch(r'(?:Figura|Texto|Quadro|Tabela|Imagem) \w[\w-]*\s*',T) else 'sem o texto' if curto and SEMTX.search(q['q']+' '+T+' '+' '.join(q.get('o') or [])) or not T and SOLTA.search(q['q']) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) or (lambda c:c>3 and c/w>.05)(len(re.findall(r'(?:^|\s)[b-df-hj-np-tv-zç](?=\s)',re.sub(r'\d\s+\w|[=+×<>]\s*\w|\w\s*[=+×<>]','',t)))) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
         if r:fora[q['n']]=r
     return [q for q in I if q['n'] not in fora],fora
 DOTX=re.compile(r'\btextos? (?:[A-Z]*\d\w*|[IVX]+\b|precedente|anterior|acima|apresentad)|\b(?:n[oa]|d[oa]|ao|pelo) texto\b(?! (?:constitucional|legal|da lei|normativo|da constitui|do art|do projeto|de lei|original|expresso))')
@@ -361,7 +361,7 @@ def junta():
     L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
-            if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':VA,'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
+            if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':r.get('v',VA),'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
             FE[a]=r
     for f in glob.glob('saida/**/[af]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
@@ -402,7 +402,7 @@ def junta():
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f3') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f4') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()

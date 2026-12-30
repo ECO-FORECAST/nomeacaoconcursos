@@ -4,7 +4,7 @@ Uso: fgv.py lista | fgv.py le I N   (a publicação é a do auto.py junta)"""
 import sys,re,os,html,json,time,glob,hashlib,difflib,subprocess,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas,auto
 from auto import sem
-B='https://conhecimento.fgv.br';V='f3';T0=time.time();LISTA='robo/fgv_lista.json'
+B='https://conhecimento.fgv.br';V='f4';T0=time.time();LISTA='robo/fgv_lista.json'
 def pega(u,t=90):
     time.sleep(1.2)
     for i in(1,2,3):
@@ -163,7 +163,8 @@ def itens(pdf,N,NA):
         for _,l in provas.linhas(P):
             a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2]
             if a and b:V.append(min(b)-max(a))
-        uma=bool(V) and sorted(V)[len(V)//2]<7
+        LN=provas.linhas(P);cruza=sum(any(w[0]<W/2-2 and w[2]>W/2+2 for w in l) for _,l in LN)/max(1,len(LN))
+        uma=bool(V) and sorted(V)[len(V)//2]<7 and cruza>.15
         for c in((0,) if uma else (0,1)):
             C=[w for w in P if uma or ((w[0]+w[2])/2>=W/2)==bool(c)]
             if not C:continue
@@ -237,11 +238,13 @@ def gabs(u,cache={}):
         if len(w)>0 and re.search(r'[A-Za-zÀ-ÿ]{3}|tipo',l,re.I) and not re.search(r'anulad|p[áa]gina|gabarito|\bedital\b|concurso p|aplicad|alterad|retificad|preliminar|definitiv',l,re.I):nome.append(' '.join(w))
     cache[u]=B_;return B_
 lim=lambda s:re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\btipo\W*\d+.*$|\s[-–]\s*\d\s*(?:[-–].*)?$|\b(?:turno|manha|tarde|branca|nivel (?:superior|medio)|prova objetiva)\b|^\W*(?:c[a-z]{2})?\d{2,4}\b|\((?:cbo[^)]*|superior|medio|fundamental|manha|tarde)\)','',re.sub(r'\bnivel (?=[iv]+\b)','',re.sub(r'\b(\d\d) ?h(?:oras)?\b',r'\1h',sem(s)))))
+GEN={'area','areas','apoio','especializado','especializada','especialidade','grupo','cargo','prova','funcao','disciplina','habilitacao','de','da','do','das','dos','e','em','para','a','o','com','caderno'}
+COMUM={'analista','tecnico','auditor','professor','assistente','agente','especialista','medico','judiciario','legislativo','administrativo','administrativa','fiscal','superior','nivel','educacao','basica','profissional','perito','oficial','engenheiro','engenharia','gestao','saude','i','ii','iii','iv','v','estadual','federal','municipal','publico','publica'}
 def casa(f,nq=None):
-    c=lim(f['cargo']);M=[]
+    c=lim(f['cargo']);M=[];Q=[]
     for gi,u in enumerate(f['gabs']):
         for ls,g in gabs(u):
-            jn=[' '.join(ls[-k:]) for k in range(1,len(ls)+1)] or [''];tp=re.search(r'tipo\W*0?(\d)|\s[-–]\s*(\d)\s*(?:[-–]|$)',jn[-1],re.I)
+            jn=[' '.join(ls[-k:]) for k in range(1,len(ls)+1)] or [''];tp=re.search(r'tipo\W*0?(\d)|\s[-–]\s*(\d)\s*(?:[-–]|$)',jn[-1],re.I) or re.search(r'()\bprova\s+(\d)\W*$',jn[-1],re.I)
             if tp and (tp[1] or tp[2])!='1' or not g:continue
             tc,tg=[re.findall(r'\b(manha|tarde)\b',sem(y)) for y in(f['cargo'],jn[-1])]
             if tc and tg and tc[-1]!=tg[-1]:continue
@@ -251,13 +254,22 @@ def casa(f,nq=None):
                 if A and len(A)>1 and A<=Z:v=max(v,.9-.02*min(4,len(Z-A)))          # o gabarito traz o cargo inteiro e a página só a especialidade
                 A2,Z2=[{w for w in y if w not in('de','da','do','e','a','em','das','dos')} for y in(A,Z)]
                 if len(Z2)>2 and Z2<=A2 or len(A2)>2 and A2<=Z2:v=max(v,.9-.02*min(4,abs(len(A2)-len(Z2))))
+                nu=[{w for w in y if re.fullmatch(r'[ivxl]+|\d+',w)} for y in(A,Z)]
+                if nu[0] and nu[1] and nu[0]!=nu[1]:v=min(v,.7)
                 if v>sc:sc,nome=v,x
-            M.append((sc,-gi,nome,g))
+            M.append((sc,-gi,nome,g));Q.append((ls,g))
         if M and max(x[0] for x in M)>.93:break
     if not M:return None,'gabarito ilegível'
     M.sort(key=lambda x:(-x[0],-x[1]));t=M[0]
     if t[0]<.8:
         if len(M)==1 and len(gabs(f['gabs'][0]))<=8:return t[3],''
+        # nome escrito de outro jeito: vale quando só um gabarito traz a palavra que distingue o cargo
+        nu=lambda S:{w for w in S if w not in GEN};A=nu(c.split());C1=[]
+        for ls,g in Q:
+            for k in range(1,len(ls)+1):
+                Z=nu(lim(' '.join(ls[-k:])).split())
+                if A and Z and (A<=Z and A-COMUM or Z<=A and Z-COMUM):C1.append(g);break
+        if C1 and all(g==C1[0] for g in C1):return C1[0],''
         return None,'cargo não achado no gabarito: '+' // '.join(f'{x[2][:60]} {x[0]:.2f}' for x in M[:3])
     if len(M)>1 and M[1][0]>t[0]-.02 and M[1][1]==t[1] and M[1][3]!=t[3]:return None,'dois gabaritos para o cargo: '+M[0][2][:60]+' // '+M[1][2][:60]
     return t[3],''

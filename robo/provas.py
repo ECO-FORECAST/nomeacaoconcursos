@@ -9,10 +9,44 @@ def baixa(u):
     time.sleep(2)
     with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':UA}),timeout=90) as r:b=r.read()
     assert b[:5]==b'%PDF-','não é PDF';return b
+SUP=str.maketrans('0123456789+-−–n','⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻ⁿ');SUB=str.maketrans('0123456789+-−–','₀₁₂₃₄₅₆₇₈₉₊₋₋₋')
+PART=re.compile(r'^[b-df-hj-np-tv-zç][,.;]?$')
+def junta_partidas(PG):
+    """caderno antigo em que o PDF parte as palavras ("Es tas"): junta de novo pelo tamanho do espaço"""
+    W=[w[4] for _,P in PG for w in P]
+    if len(W)<300 or sum(bool(PART.match(x)) for x in W)/len(W)<.02:return PG
+    pares=lambda P:((k,(P[k][0]-P[k-1][2])/max(4,P[k][3]-P[k][1])) for k in range(1,len(P)) if abs(P[k][1]-P[k-1][1])<2 and P[k][0]>P[k-1][0])
+    G=sorted(g for _,P in PG for _,g in pares(P) if -.1<g<.7)
+    if len(G)<200:return PG
+    # corte que melhor separa o espaço falso do verdadeiro
+    n=len(G);ac=[0]
+    for g in G:ac.append(ac[-1]+g)
+    k=max(range(n//50,n-n//50,max(1,n//400)),key=lambda k:k*(n-k)*((ac[n]-ac[k])/(n-k)-ac[k]/k)**2);cut=(G[k-1]+G[k])/2;O=[]
+    for W_,P in PG:
+        J=dict(pares(P));o=[]
+        for k,w in enumerate(P):
+            if o and k in J and -.1<J[k]<cut:a=o[-1];o[-1]=(a[0],min(a[1],w[1]),w[2],max(a[3],w[3]),a[4]+w[4],a[5])
+            else:o.append(w)
+        O.append((W_,o))
+    return O
+def expoentes(P):
+    """número pequeno levantado ou abaixado vira expoente ou índice: m², 10⁻⁵, CO₂"""
+    o=[]
+    for w in P:
+        a=o[-1] if o else None
+        if a and re.fullmatch(r'[+\-−–]?(?:\d{1,3}|n)[,.;:)]?',w[4]) and re.search(r'[\w)\]⁰-⁹₀-₉]$',a[4]):
+            ha,hw=a[3]-a[1],w[3]-w[1];g=w[0]-a[2]
+            if hw<.8*ha and -.5<g<.3*ha and w[1]<a[3] and w[3]>a[1]-.3*ha:
+                m=re.fullmatch(r'(.*?)([,.;:)]?)',w[4]);sobe=(w[1]+w[3])/2<(a[1]+a[3])/2-.06*ha;desce=(w[1]+w[3])/2>(a[1]+a[3])/2+.06*ha
+                if sobe or desce and 'n' not in w[4]:
+                    o[-1]=(a[0],a[1],w[2],a[3],a[4]+m[1].translate(SUP if sobe else SUB)+m[2],a[5]);continue
+        o.append(w)
+    return o
 def palavras(pdf):
     """[(largura, [(x0,y0,x1,y1,texto)])] por página."""
     x=subprocess.run(['pdftotext','-bbox','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout
-    return [(float(m[1]),[(*map(float,w[:4]),html.unescape(w[4]),pg) for w in re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>',m[2])]) for pg,m in enumerate(re.finditer(r'<page width="([\d.]+)"[^>]*>(.*?)</page>',x,re.S),1)]
+    PG=[(float(m[1]),[(*map(float,w[:4]),html.unescape(w[4]),pg) for w in re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>',m[2])]) for pg,m in enumerate(re.finditer(r'<page width="([\d.]+)"[^>]*>(.*?)</page>',x,re.S),1)]
+    return [(W,expoentes(P)) for W,P in junta_partidas(PG)]
 def linhas(P):
     P=sorted(P,key=lambda w:((w[1]+w[3])/2,w[0]));o=[]
     for w in P:
