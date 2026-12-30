@@ -1,4 +1,5 @@
-2383 na lista, 2383 lidas, 2030 aprovadas, 97388 questões, 8889 itens deixados de fora
+faxina: {'tabela ou código colado': 24, 'tabela': 14, 'verso ou tabela': 187, 'símbolo': 47, 'código': 7}
+2383 na lista, 2383 lidas, 2028 aprovadas, 97009 questões, 8889 itens deixados de fora
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
 21 sobrou pouco: #
@@ -10,7 +11,7 @@
 4 a-agsus-#-ec-c# | aviso da banca: nenhum //    gabarito ileg
 3 a-pf-#-c# | aviso da banca: nenhum //    # itens; # anulados
 3 a-dataprev-#-c# | aviso da banca: nenhum //    # itens; # an
-3 gabarito não é o definitivo'] #
+3 gabarito preliminar
 3 a-fub-#-c# | aviso da banca: nenhum //    # itens; # anulado
 3  e o artesão. CEBRASPE – SEBRAE – Edital: # CONHECIMENTOS ES
 3 a-slu-df-#-c# | aviso da banca: nenhum //    # itens; # anul
@@ -109,7 +110,7 @@ a-secont-es-22-c3 | 3 | aviso da banca: nenhum //    50 itens; 0 anulados; 0 com
 a-pref-cachoeiro-24-c19 |  comando 'ଶ'", "item 66: comando 'ଵ ଶହ\\u0bde'", 'item 69: \'A função \\x0e\\x04\\x0f\\x05 \\x06 log \\u0bd5 \\x0f será crescente para todo "0 e\'', "item 77: 'rem escolhidas aleatoriamente, então a probabilidade de pelo'", "item 80: ' aleatoriamente, então a probabilidade de ambas terem 8 anos'"] 7
 a-agsus-26-rd-c21 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C21 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão d'
 a-univesp-25-pss-3b302 | ns; 1 anulados; 0 comentados; problemas: ["item 34: 2 alternativas: 'tão o comprimento da aresta \\x03\\x05 é igual a'", "item 38: 1 alternativas: ' valor de cos\\x1e3$\\x1f deverá ser \\x05 igual a √'", "item 40: 2 alternativas: '\\x1f \\x11 cotg\\x1e,\\x1f em função de \\x05 + é igual a \\x06'"] 3
-a-anp-22-pss-c1 | a-anp-22-pss-c1 | aviso da banca: nenhum //    70 itens; 0 anulados; 0 comentados; problemas: ['gabarito não é o definitivo'] 1
+a-anp-22-pss-c1 | gabarito preliminar
 a-univesp-25-pss-7b669 | sobrou pouco: 6
 a-pf-21-c2 |  português nos itens [1] a [112]; dizer ini na ficha. ', "item 39: '𝑃 𝑋 5 𝛾.'", "item 42: '𝐸 𝑋 𝑌|𝑋 .'", "item 59: 'P 2 é subconjunto de P 1 .'", 'item 84: \') y = bool("True"*x) z = bool("False") print (x and y and z)\'', 'item 85: \'resultado do código R seguinte será "12" . f<- function(x) {\''] 6
 a-banrisul-22-c5 | a banca: nenhum //    70 itens; 0 anulados; 0 comentados; problemas: ['item 87: "guinte. SELECT nome FROM empregados WHERE nome like \'%lui_%\'"', "item 112: ' 0 Caso 2 --> limite (enquanto) = 1; faltas = 25; menção = 0'", "item 113: 'ção = 8 Em um sistema de controle escolar, o software tem de'"] 3
@@ -159,6 +160,7 @@ a-mpo-24-c6 | )"', 'item 97: "ingo\': 1, \'terça\': 3}, segunda=2) a == b == c 
 a-cbm-to-21-c2 | a-cbm-to-21-c2 | aviso da banca: • É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte. //    50 itens; 1 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [5] a [46]; dizer ini na ficha. '] 1
 a-agsus-26-rd-c46 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C46 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão d'
 a-mpe-ro-23-c8 | -23-c8 | aviso da banca: nenhum //    40 itens; 1 anulados; 0 comentados; problemas: ["item 38: 1 alternativas: 'ada um deles, o número 5 como resultado.'", "item 41: 1 alternativas: 'm itálico e a palavra “vida” em negrito.'", "item 42: 1 alternativas: 'e diretórios, em um servidor web Apache.'"] 3
+a-ebserh-18-medica-c55 | caderno de outro cargo
 a-tj-pa-19-servidor-c4 | as: ["item 34: 0 alternativas: 's.\\nC registros.\\nD tabelas.\\nE transações.'", "item 35: 0 alternativas: 'o que aumenta a dificuldade de detecção.'", "item 36: 0 alternativas: 'o certos.\\nE Todos os itens estão certos.'", "item 37: 0 alternativas: 'melhoria contínua de serviço.\\n7N259899||'"] 4
 a-pref-joinville-22-c4 | sobrou pouco: 3
 a-tjdft-15-servidor-c4 | so da banca: nenhum //    70 itens; 1 anulados; 0 comentados; problemas: ["item 70: 'aque buffer overflow. #include <stdio.h> #include <string.h>'", "item 77: ' iptables -A OUTPUT -p icmp --icmp-type echo-request -j DROP'", "item 78: ' -A PREROUTING -p tcp --dport 22 -j REDIRECT --to-ports 5000'"] 3
@@ -196,6 +198,7 @@ a-sebrae-24-c7 | a edição d', "item 1: 0 alternativas: 's sobre as demais parc
 a-ipaam-25-c18 | 25-c18 | aviso da banca: nenhum //    50 itens; 1 anulados; 0 comentados; problemas: ["item 41: 2 alternativas: 'ervalo de confiança para esse resultado.'", "item 53: 1 alternativas: 'e coordenação, assinale a opção correta.'", "item 54: 1 alternativas: 'm meio aquoso, assinale a opção correta.'"] 3
 a-stm-17-analista-tecnico-c10 | em 92: '.util.HashSet; import java.util.Set; public class Questao_ {'", "item 96: 'ado da execução do script PHP a seguir é B . <?php class A {'", "item 105: ' em questão. svn co <servidor/caminho> <caminholocalprojeto>'", "item 106: 'guir lista a raiz de um projeto. svn list <servidor/caminho>'"] 6
 a-agsus-25-ec-c1 | GABARITO DEFINITIVO\n\nBLOCO I1 | CARGO 1\nPROVA DE CONHECIMENTOS ESPECÍFICOS\n\nCurso: Agência Brasileira de Apoio à Gestão do SUS EC\n\n\n\n                               NO QUE SE REFERE AOS FUNDAMENTOS DA ATENÇÃO PRIMÁRIA À\n                               SAÚDE (APS), JULGUE O ITEM A SEGUIR.\n '
+a-pc-pb-21-c3 | gabarito de outra prova
 a-anatel-24-c4 | em função utilidade dada por \\x04 \\x05\\x02, \\x03\\x06 = \\x02 \\x0f,\\x10 \\x03 \\x0f,\\x10'", "item 100: '0 \\x1e \\x17 \\x1e 0,08.'", "item 101: 'O subconjunto ! \\u0b34 é infinito.'", "item 105: 'e segunda ordem) associada à função \\x0f(\\x02, \\x03) tem determinante'", "item 106: '= .'"] 12
 a-dpdf-20-analista-c11 |  51: ' utilizado o seguinte comando. yum update-minimal --security'", "item 52: 'ema operacional. systemctl list-units --type target --anyway'", 'item 53: " usuário roberto . echo \'umask 227\' >> /home/roberto/.bashrc"', 'item 78: \'fornecem as mesmas informações. código A <pessoa sexo="fem">\''] 4
 a-trf6-24-c11 | do '\\x02\\x03\\x04\\x05\\x06\\x03 \\x07\\x08\\x03 ó \\x07\\x03'", "item 57: comando '\\x02\\x03\\x04\\x05\\x06\\x03 \\x07\\x08\\x03 ó \\x07\\x03'", "item 64: 'superfície, então, considerando que o raio de giração de uma'", "item 91: ' trifásico, a corrente de linha pode ser obtida pela fórmula'"] 4
@@ -344,7 +347,7 @@ a-trf6-24-c27 | so da banca: nenhum //    70 itens; 3 anulados; 0 comentados; pr
 a-pc-df-24-adm-c2 |  da banca: nenhum //    70 itens; 1 anulados; 0 comentados; problemas: ["item 53: 'ent.getElementById(“teste”).innerHTML = (x = = 7); </script>'", "item 102: ' representados da forma apresentada a seguir. { “cliente:” {'", "item 115: 'ommit <commit-hash> && git rebase -i HEAD~5 && git stash pop'"] 3
 a-anac-23-c2 | ípios e conceitos da mecânica dos sólidos.[28] / 51 A razão entre a contração transversal e o alongamento axi[28] / que uma barra de material metálico experimenta ao ser[46] / tracionada na direção do seu comprimento é característica do[46] / comportamento específico de cada material e é uma[46]'] 1
 a-agsus-26-rd-c16 |                                                GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C16 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão'
-a-pref-piresrio-go-21-c4-2 | a-pref-piresrio-go-21-c4-2 | aviso da banca: nenhum //    de língua portuguesa, fora: [67, 68, 71] //    67 itens; 0 anulados; 0 comentados; problemas: ['gabarito não é o definitivo'] 1
+a-pref-piresrio-go-21-c4-2 | gabarito preliminar
 a-inoversasul-24-c22 | tem 45: comando 'ଶ,ସଷ ଵ,ଷହ'", "item 46: comando '\\u0b34,଼ସ ଷ,ଶସ'", "item 48: 'Se \\x04 e \\x05 são números inteiros, então a diferença \\x04 − \\x05 pode'", "item 52: comando 'ଵ ଵ'", "item 72: comando '\\x03 ర \\x04\\x05'", "item 76: 'Se f, g, h : [0, 10] → ℝ forem três funções reais dadas por'"] 8
 a-agsus-26-rd-c50 |                                                   GABARITO DEFINITIVO\n\n                                                     -- BLOCO II | C50 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apoio à'
 a-dataprev-23-c9 | -dataprev-23-c9 | aviso da banca: nenhum //    70 itens; 1 anulados; 0 comentados; problemas: ["item 88: comando 'ଶ\\u0bd1ା\\u0bd2'", "item 89: comando 'ଷ'", "item 91: 'ܲሺܣ ∪ ܥሻ = 0,7.'", "item 93: 'ܲሺܣ ∩ ܤ ∩ ܥሻ = 0,03.'", "item 106: ' bibliotecas. u = [1, 2, 3] v = [[1], [2], [3]] print(u @ v)'"] 5
@@ -377,7 +380,7 @@ a-sefaz-rs-18-assistente-7a2dc | : [3, 6, 7] //    77 itens; 4 anulados; 0 comen
 a-see-pe-22-especial-musica-c1 | tem 71: 'a o braille, da seguinte forma, sequencialmente. w r i j h e'", 'item 72: " 8O importante n>o é vencer todos os dias mas lutar sempre\'8"', "item 73: 'onto de exclamação são, respectivamente, os seguintes. , 5 6'", "item 74: ', í, é e ú está corretamente apresentada a seguir. ô à í é ú'"] 4
 a-agsus-26-rd-c42 |                                                GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C42 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão '
 a-pref-joinville-sc-23-c11 | sobrou pouco: 6
-a-pref-piresrio-go-21-c1-2 | a-pref-piresrio-go-21-c1-2 | aviso da banca: nenhum //    70 itens; 0 anulados; 0 comentados; problemas: ['gabarito não é o definitivo'] 1
+a-pref-piresrio-go-21-c1-2 | gabarito preliminar
 a-agsus-26-rd-c33 |                                                GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C33 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão '
 a-seduc-al-17-c11 | sobrou pouco: 2
 a-polc-al-22-c1 | Texto 1A1 A obrigatoriedade do fornecimento do DNA e a subm', "item 16: 'nos de experiência, a biomédica tem 22 anos de experiência e'", "item 97: 'ntarem-se à mesa. Em um triângulo isósceles Δ , em que = = ర'", "item 98: '√2'", "item 100: 'Uma circunferência de raio 2 com centro no ponto (2,0)'"] 5
