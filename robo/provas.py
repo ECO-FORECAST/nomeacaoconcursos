@@ -250,6 +250,13 @@ def indice():
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
         if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs')}|{'total':len(json.load(open(s))['itens'])})
+    # número fixo de cada questão (Q100201): a prova ganha uma faixa de 200 e nunca mais muda; questão = faixa + número no caderno
+    NU=json.load(open('questoes/numeros.json')) if os.path.exists('questoes/numeros.json') else {};pr=NU.pop('_',100000)
+    for p in sorted(ix,key=lambda p:(p['ano'],p.get('dt') or '',p['arq'])):
+        if p['arq'] not in NU:
+            mx=max([q['n'] for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']] or [1]);NU[p['arq']]=pr;pr+=200*max(1,-(-mx//200))
+        p['b']=NU[p['arq']]
+    json.dump(NU|{'_':pr},open('questoes/numeros.json','w'),indent=0)
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
