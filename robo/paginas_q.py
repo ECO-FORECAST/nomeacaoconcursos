@@ -38,7 +38,7 @@ def questao(p, q, prova=True):
     nq = p['b'] + q['n']
     de = f"{E(p['banca'])}, {p['ano']}, {E(p['org'])}, {E(p['cargo'])}" if prova else f"Questão {q['n']}"
     m = E(q.get('m') or '') + (f", {E(q['s'])}" if q.get('s') else '')
-    return f'<article class="qs"><h3><b>NQ{nq}</b> {de}' + (f'<br>{m}' if m else '') + '</h3>' + (f'<p>{E(q["tx"])}</p>' if q.get('tx') else '') + f'<p>{E(q["q"])}</p>{alt}<p><a class="go" href="/#q-NQ{nq}">Responder e ver o gabarito</a></p></article>'
+    return f'<article class="qs"><h3><b><a href="/questao/NQ{nq}">NQ{nq}</a></b> {de}' + (f'<br>{m}' if m else '') + '</h3>' + (f'<p>{E(q["tx"])}</p>' if q.get('tx') else '') + f'<p>{E(q["q"])}</p>{alt}<p><a class="go" href="/#q-NQ{nq}">Responder e ver o gabarito</a></p></article>'
 
 
 class Provas:
