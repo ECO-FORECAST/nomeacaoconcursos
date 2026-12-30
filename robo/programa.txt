@@ -1,4 +1,4 @@
-174 no prazo (75 com programa, 88 com data da prova); 37 encerrados com prova por vir (29 com programa)
+180 no prazo (81 com programa, 93 com data da prova); 37 encerrados com prova por vir (29 com programa)
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Birigui prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
@@ -249,6 +249,7 @@ ABE SP | Instituto de Previdência de Viradouro | Indepac | até 2027-01-22 | pr
 ABE BR | Universidade Federal de Santa Maria | Própria | até 2027-01-22 | prova ? | 0 normas  | falta 0 | 0
 ABE MA | Prefeitura de Sambaíba | ICAP | até 2027-01-23 | prova 2027-03-06 | 42 normas cf l14133 l8429 lc101 l11105 l8080 l10257 l8137 lc123 l6830 lc116 clt l6404 cpc | falta 16 | 98483
 ABE BR | ANPD | Cebraspe | até 2027-01-25 | prova ? | 23 normas l9394 cf d1171 l8112 l12813 l9784 l13848 dl4657 l13874 l8429 l12527 d7724 d7845 l9986 | falta 7 | 109808
+ABE BR | DPU | Cebraspe | até 2027-01-25 | prova 2027-03-14 | 240 normas cf dl4657 cpc d3413 l13146 cc l6001 l13445 l9263 l6015 l14382 l13709 l12965 l15211 | falta 40 | 317568
 ABE SP | Instituto de Previdência de Sertãozinho | Avança SP | até 2027-01-25 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de São Miguel Arcanjo | Avança SP | até 2027-01-25 | prova ? | 0 normas  | falta 0 | -
 ABE AM | Secretaria de Educação do Amazonas (SEDUC-AM) | Cesgranrio | até 2027-01-25 | prova 2027-03-21 | 0 normas  | falta 0 | -
@@ -257,10 +258,11 @@ ABE GO | Prefeitura de Corumbaíba | Itame | até 2027-01-26 | prova 2027-03-07 
 ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-26 | prova 2027-02-21 | 0 normas  | falta 0 | -
 ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-27 | prova 2027-02-21 | 0 normas  | falta 0 | -
 ABE MG | Prefeitura de Paraguaçu | IBDO | até 2027-01-27 | prova ? | 17 normas l8069 cf cp cpp l11343 l7716 l9605 ctb desarm l11340 l13869 l13022 l13675 l7498 | falta 8 | 37700
+ABE BR | AGU | Cebraspe | até 2027-01-28 | prova ? | 7 normas l12527 cf adct dl4657 cc l13709 sv | falta 0 | 56747
 ABE RS | Prefeitura de Gramado | Consulplan | até 2027-01-28 | prova 2027-03-07 | 17 normas cf l8069 l9394 l13146 l12764 l14254 l13257 l13185 l14811 ctb l15388 l14113 l11947 cp | falta 19 | 175695
 ABE SP | UFABC | UFABC | até 2027-01-28 | prova ? | 0 normas  | falta 0 | -
 ABE MG | Universidade Federal de Uberlândia | Própria | até 2027-01-28 | prova 2027-03-14 | 0 normas  | falta 0 | 0
-ABE RN | Câmara de Pendências | FUNVAPI | até 2027-01-31 | prova 2027-02-14 | 52 normas cf l14133 lc101 l8429 l12527 l13709 l9784 lc95 l8159 lc123 l8987 l11079 l11107 l13019 | falta 5 | 132598
+ABE RN | Câmara de Pendências | FUNVAPI | até 2027-01-31 | prova 2027-02-21 | 52 normas cf l14133 lc101 l8429 l12527 l13709 l9784 lc95 l8159 lc123 l8987 l11079 l11107 l13019 | falta 4 | 132322
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 50 normas l9394 cp cf l9605 d6514 dl4657 d7030 d4388 l13675 l12830 l14735 cpm dl3688 dl6259 | falta 4 | 173498
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 23 normas cf l12965 d8771 l13709 l12737 d11491 l14735 l8072 l7716 l13869 l9455 l8069 l12850 ctb | falta 2 | 143723
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 13 normas cpp l12030 cf lc101 ctn cc l14133 l12965 l9605 l5197 l9985 l11105 cp | falta 3 | 171520
@@ -289,3 +291,7 @@ ABE GO | Prefeitura de Silvânia | Fundação Aroeira | até 2027-03-04 | prova 
 ABE DF | Secretaria de Educação do DF | Quadrix | até 2027-03-08 | prova 2027-05-16 | 53 normas l11340 l13709 l13146 l14254 l13185 cf cp l13431 l9784 l13460 l9394 l8069 l14344 l15388 | falta 40 | 285500
 ABE DF | Secretaria de Saúde do DF | Cebraspe | até 2027-03-09 | prova ? | 60 normas l11340 l8080 l8142 d7508 cf lc141 d1171 l13709 l12527 lc101 l4320 lc200 d9203 l14133 | falta 40 | 229170
 ABE MG | Prefeitura de Extrema | Consulplan | até 2027-03-11 | prova 2027-04-18 | 64 normas cf l8429 l14133 l9784 l12527 l13709 l8159 l14129 l11340 l8069 l8742 l8842 l10741 l13431 | falta 40 | 360697
+ABE BR | AGU | Cebraspe | até 2027-06-03 | prova 2027-10-03 | 4 normas cf l9394 dl4657 sv | falta 0 | 128142
+ABE BR | AGU | Cebraspe | até 2027-06-03 | prova 2027-10-03 | 54 normas l9394 adct dl4657 lc179 l9784 l9873 d20910 l12846 d11129 l12527 d7724 d7845 l13709 lc73 | falta 18 | 117798
+ABE BR | AGU | Cebraspe | até 2027-06-03 | prova 2027-10-03 | 14 normas l9394 cf adct l13709 l12527 dl4657 ctn l8429 l6830 l10741 cfl clt cpc sv | falta 0 | 147870
+ABE BR | Agu Procurador Fazenda | Cebraspe | até 2027-06-03 | prova 2027-10-03 | 89 normas l9394 ctn lc199 lc224 contrib l13988 l6830 lc123 l14973 l14596 lc101 l4320 d93872 dl200 | falta 19 | 153141
