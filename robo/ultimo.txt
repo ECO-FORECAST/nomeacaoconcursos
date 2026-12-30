@@ -1,4 +1,4 @@
-Rodou em 29/12/2026 22:00
+Rodou em 29/12/2026 22:08
 141 editais, 0 novos, 95 com link direto
 
 == Bancas
@@ -10,10 +10,9 @@ Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 11 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
-Diários municipais: 6 edições com concurso, 0 para ler
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertura%22+%2B+%22
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
