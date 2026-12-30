@@ -5,6 +5,7 @@ service cloud.firestore {
     function logado() { return request.auth != null; }
     function eu(u) { return logado() && request.auth.uid == u; }
     function equipe() { return logado() && request.auth.token.equipe == true; }
+    function chefe() { return logado() && request.auth.uid == 'SdiVznX5XvV6LlJRKBtx014R8BH3'; }
     function verificado() { return logado() && request.auth.token.email_verified == true; }
     function ativo() {
       return equipe() || (exists(/databases/$(db)/documents/acesso/$(request.auth.uid))
@@ -13,7 +14,7 @@ service cloud.firestore {
     function texto(t, n) { return t is string && t.size() > 0 && t.size() <= n; }
 
     match /usuarios/{u} {
-      allow read: if eu(u) || equipe();
+      allow read: if eu(u) || equipe() || chefe();
       allow create: if eu(u) && request.resource.data.keys().hasOnly(['nome', 'criado', 'termos'])
         && texto(request.resource.data.nome, 80) && request.resource.data.criado == request.time;
       allow update: if eu(u) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nome', 'termos'])
@@ -48,7 +49,7 @@ service cloud.firestore {
     }
     // validade do plano: ninguém grava pelo site
     match /acesso/{u} {
-      allow read: if eu(u) || equipe();
+      allow read: if eu(u) || equipe() || chefe();
       allow write: if false;
     }
     // comentários dos alunos nas questões

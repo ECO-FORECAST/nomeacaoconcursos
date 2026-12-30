@@ -1,5 +1,6 @@
 /* Conta do Nomeação: entrar, criar, recuperar a senha, sair e excluir. As senhas ficam só no Google (Firebase); o site nunca as guarda. */
 const V='12.7.0',B=`https://www.gstatic.com/firebasejs/${V}/`;
+const CHEFE='SdiVznX5XvV6LlJRKBtx014R8BH3';
 export async function abre(CFG){
  const[{initializeApp},A,F]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
  const ap=initializeApp(CFG),au=A.getAuth(ap),db=F.getFirestore(ap);au.languageCode='pt-BR';
@@ -7,7 +8,7 @@ export async function abre(CFG){
  const erro=e=>{const t=E[e?.code];throw new Error(t===undefined?'Não deu certo agora. Tente de novo em instantes.':t)};
  const perfil=async(u,nome,termos)=>{const r=d('usuarios',u.uid),s=await F.getDoc(r);if(!s.exists())await F.setDoc(r,{nome:(nome||u.displayName||'Aluno').trim().slice(0,80),criado:F.serverTimestamp(),termos});return s.data()||{nome:nome||u.displayName||'Aluno'}};
  const N={
-  ouvir:f=>A.onAuthStateChanged(au,async u=>{if(!u)return f(null);let nome=u.displayName||'',ate=0,equipe=false,foto='';try{const[p,a,t,g]=await Promise.all([F.getDoc(d('usuarios',u.uid)),F.getDoc(d('acesso',u.uid)),u.getIdTokenResult(),F.getDoc(d('perfis',u.uid)).catch(()=>null)]);foto=g?.data()?.foto||'';nome=p.data()?.nome||nome;ate=a.data()?.ate?.toMillis?.()||0;equipe=!!t.claims.equipe}catch(e){}f({id:u.uid,email:u.email,nome,foto,conf:u.emailVerified,ate,equipe,ativo:equipe||ate>Date.now(),senha:u.providerData.some(p=>p.providerId==='password')})}),
+  ouvir:f=>A.onAuthStateChanged(au,async u=>{if(!u)return f(null);let nome=u.displayName||'',ate=0,equipe=false,foto='';try{const[p,a,t,g]=await Promise.all([F.getDoc(d('usuarios',u.uid)),F.getDoc(d('acesso',u.uid)),u.getIdTokenResult(),F.getDoc(d('perfis',u.uid)).catch(()=>null)]);foto=g?.data()?.foto||'';nome=p.data()?.nome||nome;ate=a.data()?.ate?.toMillis?.()||0;equipe=!!t.claims.equipe}catch(e){}f({id:u.uid,email:u.email,nome,foto,conf:u.emailVerified,ate,equipe,chefe:u.uid===CHEFE,ativo:equipe||ate>Date.now(),senha:u.providerData.some(p=>p.providerId==='password')})}),
   entrar:(e,s)=>A.signInWithEmailAndPassword(au,e,s).catch(erro),
   criar:async(n,e,s,termos)=>{try{const r=await A.createUserWithEmailAndPassword(au,e,s);await A.updateProfile(r.user,{displayName:n});await perfil(r.user,n,termos);await A.sendEmailVerification(r.user)}catch(x){erro(x)}},
   google:async termos=>{try{const r=await A.signInWithPopup(au,new A.GoogleAuthProvider());await perfil(r.user,(r.user.displayName||'').split(' ')[0],termos)}catch(x){erro(x)}},
@@ -19,6 +20,8 @@ export async function abre(CFG){
   foto:j=>(j?F.setDoc(d('perfis',au.currentUser.uid),{foto:j}):F.deleteDoc(d('perfis',au.currentUser.uid))).catch(erro),
   fotoDe:async id=>(await F.getDoc(d('perfis',id))).data()?.foto||'',
   sair:()=>A.signOut(au),
+  /* só a conta do dono consegue contar (regra do banco); traz números, não traz pessoas */
+  numeros:async h=>{const c=async q=>(await F.getCountFromServer(q)).data().count,U=F.collection(db,'usuarios'),T=x=>F.Timestamp.fromMillis(x),[total,hoje,sem,a]=await Promise.all([c(U),c(F.query(U,F.where('criado','>=',T(h)))),c(F.query(U,F.where('criado','>=',T(h-6*864e5)))),c(F.query(F.collection(db,'acesso'),F.where('ate','>',T(Date.now()))))]);const d=await F.getDoc(F.doc(db,'acesso',CHEFE));return{total,hoje,sem,ass:Math.max(0,a-(d.exists()?1:0))}},
   /* apaga tudo o que é da pessoa antes de apagar a conta */
   excluir:async s=>{const u=au.currentUser;try{if(u.providerData.some(p=>p.providerId==='password'))await A.reauthenticateWithCredential(u,A.EmailAuthProvider.credential(u.email,s));else await A.reauthenticateWithPopup(u,new A.GoogleAuthProvider());
    const L=[];for(const p of['marcas','tinta','progresso'])L.push(...(await F.getDocs(F.collection(db,'usuarios',u.uid,p))).docs);L.push(...(await F.getDocs(F.query(F.collection(db,'comentarios'),F.where('uid','==',u.uid))).catch(()=>({docs:[]}))).docs);
