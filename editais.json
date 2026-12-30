@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "11:12",
+ "hora": "12:57",
  "itens": [
   {
    "esf": "mun",
@@ -2511,6 +2511,20 @@
    "desde": "2026-12-30",
    "id": "am-conselho-regional-de-engenharia-e-agronomia-do-amazonas",
    "prova": "2027-04-04"
+  },
+  {
+   "esf": "est",
+   "uf": "ES",
+   "org": "Instituto Estadual de Proteção e Defesa do Consumidor – Procon",
+   "de": "2027-01-18",
+   "ate": "2027-02-18",
+   "banca": "Instituto Avalia",
+   "pag": "https://www.avalia.org.br/concursos/654",
+   "ed": "https://arquivos-site.avalia.org.br/publicacoes/1a06eed5-1368-41b2-b4d5-11fc49cc5634.pdf",
+   "tipo": "c",
+   "desde": "2026-12-30",
+   "id": "es-instituto-estadual-de-protecao-e-defesa-do-consumidor-procon",
+   "prova": "2027-03-14"
   },
   {
    "esf": "est",

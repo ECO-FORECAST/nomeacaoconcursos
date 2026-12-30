@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 11:12
-173 editais, 0 novos, 95 com link direto
+Rodou em 30/12/2026 12:57
+174 editais, 1 novos, 96 com link direto
 
 == Bancas
 CEPASF: 2
@@ -13,10 +13,10 @@ Diário Oficial da União: 0
 Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
 Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BA
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concur
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -34,7 +34,7 @@ ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
 Império: 3
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
-Instituto Avalia: 0 páginas | a página mostrou: Área do Candidato Atendimento ao Candidato INÍCIO O INSTITUTO CONCURSOS SOCIAL NOTÍCIAS PEÇA SEU CERTIFICADO CONTATO Concursos Novos Nenhum concurso encontrado 
+Instituto Avalia: 1 páginas
 Instituto Avalia: 2 páginas
 Instituto DOM: 7
 Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
@@ -61,6 +61,7 @@ página MS Concursos: 15
 página RBO: 0
 
 == Novos
+ES est | Instituto Estadual de Proteção e Defesa do Consumidor – Procon |  | Instituto Avalia | 2027-01-18 a 2027-02-18 | https://arquivos-site.avalia.org.br/publicacoes/1a06eed5-1368-41b2-b4d5-11fc49cc5634.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -174,7 +175,6 @@ Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs - C.p | 
 Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/89
 MS Concursos | Consórcio Regional Intermunicipal de Saúde (cris) - Cuidador e Médico Psf | encerrado | https://msconcursos.com.br/concurso/48/concurso-publico-consorcio-regional-intermunicipal-de-saude-cris-cuidador-e-medico-psf
 MS Concursos | Prefeitura de Armazém, (sc) | encerrado | https://msconcursos.com.br/concurso/65/processo-seletivo-simplificado-municipio-de-armazem-sc
-MS Concursos | Prefeitura de Costa Rica, (ms) | encerrado | https://msconcursos.com.br/concurso/64/processo-seletivo-simplificado-municipio-de-costa-rica-ms
 MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/35/concurso-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-01-2026
 MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/36/concurso-publico-modalidade-emprego-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-002-2026
 MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/54/concurso-publico-para-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp-edital-no-05-2026
@@ -187,9 +187,9 @@ MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcu
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/53/concurso-publico-para-professor-prefeitura-de-santana-de-parnaiba-sp
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/57/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | para o Curso de Formação de Oficiais Auxiliares Policiais Militares 2026 - Cfoa - Pmba | | encerrado | https://msconcursos.com.br/concurso/60/processo-seletivo-para-o-curso-de-formacao-de-oficiais-auxiliares-policiais-militares-2026-cfoa-pmba
 
 == PDFs com erro
-https://msconcursos.com.br/concurso/64/arquivos/ps1626/documentos/1-edital-n-o16-2026-processo-seletivo-simplificado.pdf não é PDF
 https://msconcursos.com.br/concurso/65/arquivos/ps0226/documentos/7-edital-complementar-n-o-03-ao-edital-n-o-002-2026-inscricao-preliminar.pdf não é PDF
 https://msconcursos.com.br/concurso/35/arquivos/itap01/documentos/1-edital-n-o-001-2026-concurso-publico.pdf não é PDF
 https://msconcursos.com.br/concurso/36/arquivos/itap02/documentos/6-edital-complementar-n-o-03-2026-processo-seletivo.pdf não é PDF
@@ -204,3 +204,4 @@ https://msconcursos.com.br/concurso/54/arquivos/cp0526/documentos/2-edital-de-ab
 https://msconcursos.com.br/concurso/55/arquivos/cp0626/documentos/1-edital-de-abertura-n-o-06-2026-concurso-para-agente-de-transito.pdf não é PDF
 https://msconcursos.com.br/concurso/57/arquivos/psm0626/documentos/1-edital-de-abertura-n-o-06-2026-processo-seletivo-simplificado-medico.pdf não é PDF
 https://msconcursos.com.br/concurso/58/arquivos/ps0726/documentos/1-edital-de-abertura-n-o-07-2026-processo-seletivo-diversas-funcoes.pdf não é PDF
+https://msconcursos.com.br/concurso/60/arquivos/cfoapm/documentos/1-edital-cfoapm-2026-bgo.pdf não é PDF
