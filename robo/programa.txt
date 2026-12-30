@@ -1,4 +1,4 @@
-172 no prazo (75 com programa, 86 com data da prova); 37 encerrados com prova por vir (29 com programa)
+173 no prazo (75 com programa, 86 com data da prova); 37 encerrados com prova por vir (29 com programa)
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Birigui prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
@@ -281,6 +281,7 @@ ABE SP | Prefeitura de Itu | IGECS | até 2027-02-15 | prova ? | 0 normas  | fal
 ABE SP | Secretaria da Educação de SP | FGV | até 2027-02-15 | prova 2027-04-25 | 2 normas l8429 cf | falta 13 | 133835
 ABE GO | Câmara de Jataí | Consulpam | até 2027-02-17 | prova ? | 0 normas  | falta 0 | -
 ABE AM | Conselho Regional de Engenharia e Agronomia do Amazonas | Instituto Access | até 2027-02-18 | prova 2027-04-04 | 0 normas  | falta 0 | 0
+ABE ES | Procon-ES | Instituto Avalia | até 2027-02-18 | prova ? | 0 normas  | falta 0 | -
 ABE BA | Procuradoria-Geral do Estado da Bahia | FCC | até 2027-02-19 | prova 2027-04-25 | 25 normas l10741 cf cba l12288 l7716 d65810 d10932 d4377 d1973 l11340 l14611 l14540 l8429 l4320 | falta 17 | 106899
 ABE PI | Prefeitura de Parnaíba | IGEDUC | até 2027-03-01 | prova 2027-04-11 | 0 normas  | falta 0 | -
 ABE GO | Prefeitura de Silvânia | Fundação Aroeira | até 2027-03-04 | prova 2027-04-04 | 0 normas  | falta 0 | 45189

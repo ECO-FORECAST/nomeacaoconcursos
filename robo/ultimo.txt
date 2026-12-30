@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 10:19
-172 editais, 0 novos, 95 com link direto
+Rodou em 30/12/2026 11:12
+173 editais, 0 novos, 95 com link direto
 
 == Bancas
 CEPASF: 2
@@ -13,10 +13,11 @@ Diário Oficial da União: 0
 Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
 Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concur
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
@@ -33,6 +34,7 @@ ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
 Império: 3
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
+Instituto Avalia: 0 páginas | a página mostrou: Área do Candidato Atendimento ao Candidato INÍCIO O INSTITUTO CONCURSOS SOCIAL NOTÍCIAS PEÇA SEU CERTIFICADO CONTATO Concursos Novos Nenhum concurso encontrado 
 Instituto Avalia: 2 páginas
 Instituto DOM: 7
 Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
@@ -45,7 +47,7 @@ Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados
 Versátil: 1
 página Comperve: 1
-página FAPERP: FALHOU HTTPSConnectionPool(host='portalfaperp.com.br', port=443): Max retries exceeded with url: /site/concursos/ (Caused by NameResolutionError("H
+página FAPERP: 10
 página FUNVAPI: 7
 página Fadesp: 0
 página Fepese: 0
@@ -122,6 +124,14 @@ Cebraspe | UDESC | encerrado | https://www.cebraspe.org.br/concursos/UDESC_26
 Cebraspe | UNE AL | encerrado | https://www.cebraspe.org.br/concursos/UNE_AL_26
 Cebraspe | Universidade Estadual de Ciências da Saúde de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/UNCISAL_26
 Comperve | Conselho Regional de Educaãão Fãsica - Cref 16 | encerrado | https://www.comperve.ufrn.br/conteudo/concursos/cref_202601/informacoes.php
+FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
+FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
+FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
+FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2026/10/15/processo-seletivo-01-2026-prefeitura-municipal-de-cedral/
+FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
+FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
 FCC | ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias | encerrado | https://www.concursosfcc.com.br/concursos/abgfg126/index.html
 FCC | Banco do Estado do Espírito Santo - BANESTES / BANESCOR | encerrado | https://www.concursosfcc.com.br/concursos/banes226/index.html
 FCC | Banco do Estado do Espírito Santo - BANESTES / BANESTES SEGUROS | encerrado | https://www.concursosfcc.com.br/concursos/banes126/index.html

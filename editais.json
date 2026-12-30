@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "10:19",
+ "hora": "11:12",
  "itens": [
   {
    "esf": "mun",
@@ -102,6 +102,7 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Cedral",
+   "cargos": "Fonoaudiólogo, nutricionista",
    "de": "2026-12-04",
    "ate": "2027-01-03",
    "banca": "FAPERP",
@@ -2513,6 +2514,24 @@
   },
   {
    "esf": "est",
+   "uf": "ES",
+   "org": "Procon-ES",
+   "cargos": "Agente em defesa do consumidor (Direito, Administração, Ciências Contábeis, Ciências Econômicas e Estatística)",
+   "de": "2027-01-18",
+   "ate": "2027-02-18",
+   "banca": "Instituto Avalia",
+   "pag": "https://www.avalia.org.br/",
+   "tipo": "c",
+   "desde": "2026-12-30",
+   "man": 1,
+   "vagas": "20",
+   "cr": 200,
+   "sal": "8.151,60",
+   "jur": 1,
+   "id": "es-procon-es"
+  },
+  {
+   "esf": "est",
    "uf": "BA",
    "org": "Procuradoria-Geral do Estado da Bahia",
    "cargos": "Procurador do Estado e Analista de Procuradoria",
@@ -2580,6 +2599,9 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3081/anexos/8c2208c8-755a-487e-9d5f-26ccff83bdf0.pdf",
    "tipo": "c",
    "id": "df-secretaria-de-educacao-do-df",
+   "vagas": "2.650",
+   "cr": 7954,
+   "pg": "2027-03-09",
    "prova": "2027-05-16",
    "np": 53
   },
