@@ -843,6 +843,9 @@ def main():
     tem = {chave(x) for x in velho['itens']}
     man = RAIZ / 'robo' / 'manual.json'                # conferidos à mão, de bancas que não aceitam robô
     for x in json.loads(man.read_text()) if man.exists() else []:
+        for y in velho['itens']:                       # correção feita à mão também vale para o que já está no site
+            if y.get('man') and chave(y) == chave(x):
+                y.update({k: v for k, v in x.items() if k != 'desde'})
         if chave(x) not in tem and x.get('ate', '') >= HOJE:
             velho['itens'].append({**x, 'desde': x.get('desde') or HOJE})
     for x in velho['itens']:
