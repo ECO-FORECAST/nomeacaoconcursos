@@ -57,8 +57,8 @@ def pagina(cam, tit, desc, corpo, trilha, aqui=''):
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{E(tit)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Nomeação Concursos">
 <script type="application/ld+json">{ld}</script>
-<link rel="icon" href="/icone.svg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap">
+<link rel="icon" href="/icone.svg"><link rel="apple-touch-icon" href="/icone-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
 <link rel="stylesheet" href="/vade-mecum/estilo.css"></head><body>
 <header><div class="w"><a class="logo" href="/">Nomeação<small>Concursos</small></a><nav aria-label="Principal">{nav}</nav></div></header>
 <main><div class="w"><p class="mi">{migalha}</p>
