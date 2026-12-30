@@ -1,46 +1,40 @@
-faxina: {'cortada': 1}
-6464 na lista, 5463 lidas, 4275 aprovadas, 249039 questões, 11483 com recorte do caderno, 7588 com a página do caderno, 3053 na leitura nova
-245 ERRO <HTTPError #: 'Not Found'>
+faxina: {}
+6434 na lista, 5497 lidas, 4441 aprovadas, 260079 questões, 12634 com recorte do caderno, 8439 com a página do caderno, 3023 na leitura nova
+258 ERRO <HTTPError #: 'Not Found'>
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
+53 gabarito ilegível
 45 # questões de #; última: de uma dessas expressões por lingua
-40 dois gabaritos para o cargo: Analista Legislativo/Consultori
-34 gabarito ilegível
 33 parte geral junto (texto de terceiros): português nos itens 
 29 # questões de #; última: adjetivo sublinhado é classificado 
 21 # questões de #; última:  || Amazônia Azul Tecnologias de De
 18 sobrou pouco: #
 17 cargo não achado no gabarito: Agente Administrativo – Tipo #
 15 # questões de #; última: -----------------------------------
-12 cargo não achado no gabarito: Professor de Ensino Fundamenta
 10 cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E 
 9 dois gabaritos para o cargo: Especialista em Políticas Públi
 9 # questões de #; última: texto fosse adaptado para nossos di
 8 dois gabaritos para o cargo: Auditor Estadual de Controle CG
-8 cargo não achado no gabarito: Professor de Educação Física –
 8 # questões de #; última: o propósito do recurso SmartArt, di
 8 cargo não achado no gabarito: Analista Judiciário - Analista
-7 cargo não achado no gabarito: Informação (CBO: #) - # - Turn
 6 a-itaipu-#-c# | aviso da banca: nenhum //    # itens; # anul
 6 nança, e a ação (iv) é de caráter ambiental. CONHECIMENTOS E
 6 cargo não achado no gabarito: Auditor Municipal de Controle 
 6 # questões de #; última: ínuo tom irônico. O segmento abaixo
 5 a-agsus-#-sesmt-c# | aviso da banca: nenhum //    gabarito i
 5 # questões de #; última:  || SECRETARIA DE ESTADO DE POLÍCIA
+5 # questões de #; última: o do texto, o elemento de coesão id
 4 a-agsus-#-ec-c# | aviso da banca: nenhum //    gabarito ileg
 4 a-trf#-#-c# | aviso da banca: nenhum //    # itens; # anulad
 4 dois gabaritos para o cargo: Auditor Federal de Finanças e C
 4 # questões de #; última:  || Ministério das Relações Exterio
 4 cargo não achado no gabarito: Analista de Políticas Públicas
-4 # questões de #; última: o do texto, o elemento de coesão id
 3 a-petrobras-#-ns-c# | aviso da banca: nenhum //    # itens; 
 3 a-dataprev-#-c# | aviso da banca: nenhum //    # itens; # an
 3 gabarito preliminar
 3  e o artesão. CEBRASPE – SEBRAE – Edital: # CONHECIMENTOS ES
 3 a-slu-df-#-c# | aviso da banca: nenhum //    # itens; # anul
 3 dois gabaritos para o cargo: Professor de Educação Básica - 
-3 cargo não achado no gabarito: Analista Judiciário - Engenhar
 3 # questões de #; última: c.) apresentavam o mesmo nível de d
-3 cargo não achado no gabarito: Especialista em Desenvolviment
 3 dois gabaritos para o cargo: Técnico em Desenvolvimento de T
 3 cargo não achado no gabarito: Técnico do Ministério Público 
 3 # questões de #; última: ete de maneira mais adequada a abor
@@ -60,6 +54,12 @@ faxina: {'cortada': 1}
 2 a-caesb-#-c# | aviso da banca: nenhum //    # itens; # anula
 2 a-cnj-#-c# | aviso da banca: nenhum //    # itens; # anulado
 2 a-seed-se-#-professor-c# | aviso da banca: nenhum //    # it
+2 item #: sem gabarito'] #
+2 a-cau-br-#-c# | aviso da banca: nenhum //    # itens; # anul
+2 # itens; # anulados; # comentados; problemas: ["item #: # al
+2 a-seduc-al-#-c# | aviso da banca: nenhum //    # itens; # an
+2 a-stj-#-c# | aviso da banca: nenhum //    # itens; # anulado
+2 a-anatel-#-c# | aviso da banca: nenhum //    # itens; # anul
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
@@ -398,7 +398,6 @@ a-sebrae-24-c5 |  atividade', "item 1: 0 alternativas: 's sobre as demais parcel
 a-petrobras-21-ns-c22 |  | aviso da banca: nenhum //    70 itens; 13 anulados; 0 comentados; problemas: ["item 65: ' superposição das ondas 1 e 2 pode ser descrita pela equação'", "item 94: 'Utilizando-se uma aproximação quadrática para cos \\x1e,'", "item 96: 'A área do total da superfície do alvéolo é mínima somente'"] 3
 a-sebrae-24-psi-c2 | , 6, 8, 10] //    46 itens; 0 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [4] a [48]; dizer ini na ficha. as poderão ser utilizados para rascunho. -- PROVA OBJETIVA -LÍNGUA PORTUGUESA Questão 2 Os aspectos conteudísticos e relacionais da comun'] 1
 a-slu-df-19-c10 | m 93: 'o 40 mm, pela área de bacia hidrográfica, no caso 7.000 km²:'", "item 103: 'cessamento e destino final de resíduos tóxicos ou perigosos;'", "item 111: 'a, quando couber, de acordo com a regulamentação pertinente;'", "item 112: 'tudos ambientais pertinentes, dando-se a devida publicidade;'"] 6
-f-pgmcmrio-9eec6 | cargo não achado no gabarito: Analista de Procuradoria - Direito - Procuradoria Geral do M 0.60 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.51 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.46
 f-seducmt25-87797 | 4> / Juliana, estudante do 6º ano do Ensino F<312,9> / Legislação Básica da Educação e Diretriz<43,13> / comportamento, como retraimento e evitaç<312,9> / 1 (M1CDPG0100_01) De acordo com o artigo<43,9> / Criança e do Adolescente), após esgotada<312,9> / Com base nos artigos 27 e 28 da Lei Bras<43,9>
 f-pbhadministrativo23-9c2f4 | gabarito ilegível
 f-stn-46282 | cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.76 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.76 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.56
@@ -466,10 +465,6 @@ f-pbhadministrativo23-dfc22 | gabarito ilegível
 f-pbhadministrativo23-acec7 | gabarito ilegível
 f-pbhadministrativo23-2afde | gabarito ilegível
 f-cprm-853a3 | a sobre o emprego<312,9> / Língua Portuguesa<43,14> / (A) A diretora à cuja obra me refiro foi<312,9> / (B) Não concordo com as conclusões as qu<312,9> / As questões da prova de Língua Portugues<55,9> / TEXTO a seguir: (D) Entregamos uma homen<134,9> / Política e politicalha (E) Entreguei os <125,9>
-f-pmf-ea5d2 | cargo não achado no gabarito: Geólogo - IPUF – Tipo 1 0.74 // Geógrafo - IPUF – Tipo 1 0.40 // Engenheiro Civil - IPUF – Tipo 1 0.29
-f-pmf-c952f | cargo não achado no gabarito: Arquiteto - IPUF – Tipo 1 0.78 // Arquiteto - SMDU – Tipo 1 0.78 // Fiscal do Meio Ambiente - FLORAM – Tipo 1 0.26
-f-pmf-bfdba | cargo não achado no gabarito: Geógrafo - IPUF – Tipo 1 0.76 // Geólogo - IPUF – Tipo 1 0.50 // Técnico em Agrimensura - SMDU – Tipo 1 0.29
-f-sesto26-fe22e | cargo não achado no gabarito: Médico RQE - Cardiologia Pediátrica - 1 - Turno Tarde 0.54 // Médico RQE - Endocrinologista Pediátrico - 1 - Turno Tarde 0.53 // Técnico em Radiologia - 1 - Turno Manhã 0.52
 f-pssibge25-4-525b9 | <43,9> / (A) Colhem rosas as insensíveis, que viv<43,9> / paz. responsáveis pelos domicílios (...)<57,9> / (B) Daria a luz dos seus olhos, — ah, an<43,9> / (C) Ele amara outras pela volúpia, pelo <43,9> / (D) (...) e porque não sabia esconder a <43,9> / (E) (...) aí estava boca do filho a dize<43,9>
 f-stn-528e0 | cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E CONTROLE - CONTÁBIL - TIPO 1 0.43 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - CONTÁBIL - TIPO 1 0.43 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - ECONÔMICO-FINANCEIR 0.31
 f-stn-32c8b | cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E CONTROLE - ECONÔMICO-FINANCEIR 0.69 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - ECONÔMICO-FINANCEIR 0.69 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - CONTÁBIL - TIPO 1 0.52
@@ -482,11 +477,7 @@ f-stn-d81a0 | cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E CONT
 f-stn-8fcad | cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.76 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.76 // AUDITOR FEDERAL DE FINANÇAS E CONTROLE - TECNOLOGIA DA INFOR 0.56
 f-sefazes21-8d057 | nho de 2021, a Assembleia Legislati<312,9> / discussão da nova lei de repartição de r<312,9> / 1<43,11> / ICMS com os Municípios, segundo os novos<312,9> / Lei ordinária do Estado X prevê a quitaç<43,9> / estaduais por meio de dação em pagamento<43,9> / após prévia avaliação e aceitação pela S<43,9>
 f-sefazes21-bf66a | le a frase que mostra em sua estru<312,9> / palavras com sentidos diferentes de um m<312,9> / 1<43,11> / (A) “Quem fica olhando o vento jamais se<312,9> / No fragmento a seguir, há uma série de c<43,9> / (B) “Eu estaria disposto a entender a ec<312,9> / “Assim como é boa economia guardar um pã<43,9>
-f-ebserh24-2-67b94 | cargo não achado no gabarito: Grupo - Neurologia - TIPO 1 0.77 // Grupo - Cardiologia - TIPO 1 0.59 // Grupo - Dermatologia - TIPO 1 0.57
-f-ebserh24-2-38be7 | cargo não achado no gabarito: Grupo - Cardiologia - TIPO 1 0.79 // Grupo - Patologia - TIPO 1 0.54 // Grupo - Neurologia - TIPO 1 0.52
-f-ebserh24-2-bb884 | cargo não achado no gabarito: Grupo - Pediatria - TIPO 1 0.75 // Grupo - Psiquiatria - TIPO 1 0.54 // Grupo - Medicina Intensiva - TIPO 1 0.48
-f-ebserh24-2-11fb9 | cargo não achado no gabarito: Grupo - Acupuntura - TIPO 1 0.77 // Grupo - Neurologia - TIPO 1 0.46 // Grupo - Psiquiatria - TIPO 1 0.44
-f-ebserh24-2-31c34 | cargo não achado no gabarito: Grupo - Psiquiatria - TIPO 1 0.79 // Grupo - Pediatria - TIPO 1 0.54 // Grupo - Cirurgia Geral - TIPO 1 0.45
+f-ebserh24-2-38be7 | > / Assinale a frase na qual o termo sublinh<312,9> / Língua Portuguesa de agente e não de pac<43,14> / (A) Um dos principais desafios da Medici<312,9> / Atenção! O Texto 1 refere-se às três pró<43,9> / (B) Com o avanço da tecnologia, os pront<312,9> / tornaram comuns, permitindo uma gestão m<326,9>
 f-ebserh24-2-8d01b | cargo não achado no gabarito: Grupo - Patologia - TIPO 1 0.75 // Grupo - Dermatologia - TIPO 1 0.67 // Grupo - Anestesiologia - TIPO 1 0.62
 f-pmpb2021-ebed8 | cargo não achado no gabarito: Curso de Formação de Oficiais PM - Feminino – Tipo 1 0.27 // Curso de Formação de Oficiais PM - Masculino – Tipo 1 0.26
 f-alep24-03-8b9e6 | RAIS<43,16> / Entre os textos publicitários listados a<312,9> / Língua Portuguesa na sedução, é:<43,14> / (A) Compre camisas “Pônei” e pareça um a<312,9> / 1 (B) Carros Nissan: a tecnologia a seu <43,9> / Observe a seguinte frase, citação de um <43,9> / são mal-educadas as crianças, hoje, na m<43,9>
@@ -502,39 +493,23 @@ f-dnit23-0137f | ostila de Noções de Correição aborda<312,9> / administrativ
 f-dnit23-e299b | ocorre de<43,9> / estabelecidas no Manual de Orientações T<43,9> / Auditoria Interna Governamental da CGU-M<43,9> / preceitos do MOT, a definição do tipo de<43,9> / será determinada conforme as característ<43,9> / auditoria, bem como os objetivos e a del<43,9> / trabalho. término do exercício.<43,9>
 f-dnit23-68ce6 | ocorre de<43,9> / estabelecidas no Manual de Orientações T<43,9> / Auditoria Interna Governamental da CGU-M<43,9> / preceitos do MOT, a definição do tipo de<43,9> / será determinada conforme as característ<43,9> / auditoria, bem como os objetivos e a del<43,9> / trabalho. término do exercício.<43,9>
 f-pmce21-53ced | <43,9> / flores, valeu a sombra das folhas; se nã<43,9> / intenção da semente.” Henfil, cartunista<43,9> / O que essa frase nos ensina é que mesma,<43,9> / (A) a natureza nos ensina a viver melhor<43,9> / (B) o otimismo deve guiar os nossos pass<43,9> / (C) as atitudes positivas devem pautar n<43,9>
-f-inea13-870e3 | cargo não achado no gabarito: Gestão Ambiental – Tipo 1 – Branco 0.76 // Instituto Estadual do Ambiente – INEA - RJ Geólogo – Tipo 1  0.58 // Engenheiro Ambiental – Tipo 1 – Branco 0.57
 f-inea13-100dd | e segmento inicial do texto exerce um<312,9> / textuais. Assinale a alternativa que apr<312,9> / Texto I<43,9> / certamente, é a mais importante.<312,9> / Só falta a política de redução de riscos<92,9> / (A) Mostrar a preocupação com a exatidão<312,9> / Entre 1990 e 2010, mais de 96 milhões de<57,9>
-f-inea13-3d0a3 | 11> / “A redução de riscos de desastres deve h<43,9> / “Particularmente, após o desastre da Reg<312,9> / política brasileira para os desastres. I<43,9> / 2011, uma série de iniciativas important<312,9> / conjunto de políticas não só para o dura<43,9> / período, a forma verbal “ocorreu” concor<312,9>
+f-inea13-3d0a3 | 11> / “Areduçãoderiscosdedesastresdevehojecons<43,9> / “Particularmente, após o desastre da Reg<312,9> / política brasileira para os desastres. I<43,9> / 2011, uma série de iniciativas important<312,9> / conjuntodepolíticasnãosóparaoduranteosri<43,9> / período, a forma verbal “ocorreu” concor<312,9>
 f-dpe-rs2023-01-a742f | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
 f-dpe-rs2023-01-776f8 | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
 f-dpe-rs2023-01-c2d0f | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
 f-dpe-rs2023-01-7bada | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
 f-dpe-rs2023-01-54ebe | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
 f-dpe-rs2023-01-0c404 | 3<43,14> / Observe o texto a seguir.<312,9> / “Academia Brasileira de Letras (ABL) - É<312,9> / 1<43,9> / brasileira fundada na cidade do Rio de J<312,9> / Observe o texto a seguir. 1897 pelos esc<43,9> / “A boneca Marilu traz um vestido de bail<43,9> / orelhas, calça sapatos de salto alto, qu<43,9>
-f-tjgo14-bc9fc | cargo não achado no gabarito: Analista Judiciário - Arquivologista – Tipo 1 0.58 // Analista Judiciário - Médico Cardiologista – Tipo 1 0.41 // Analista Judiciário - Médico Ginecologista – Tipo 1 0.41
-f-tjgo14-250cd | cargo não achado no gabarito: Analista Judiciário - Odontólogo – Tipo 1 0.50 // Analista Judiciário - Médico Ginecologista – Tipo 1 0.32 // Analista Judiciário - Psicólogo – Tipo 1 0.31
-f-tjgo14-d8fd1 | cargo não achado no gabarito: Analista Judiciário - Psicólogo – Tipo 1 0.47 // Analista Judiciário - Odontólogo – Tipo 1 0.41 // Analista Judiciário - Pedagogo – Tipo 1 0.38
-f-tjgo14-6d977 | cargo não achado no gabarito: Dados – Tipo 1 0.46 // Analista Judiciário - Pedagogo – Tipo 1 0.44 // Analista Judiciário - Odontólogo – Tipo 1 0.26
-f-tjgo14-5360f | cargo não achado no gabarito: Analista Judiciário - Biblioteconomista – Tipo 1 0.63 // TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS ANALISTA JUDICIÁRIO – 0.24 // TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS ANALISTA JUDICIÁRIO – 0.24
-f-tjgo14-5e45f | cargo não achado no gabarito: Dados – Tipo 1 0.46 // Analista Judiciário - Contador – Tipo 1 0.44 // Analista Judiciário - Administrador de Empresas – Tipo 1 0.30
 f-tceam21-02-a726d | ERRO <HTTPError 404: 'Not Found'>
 f-tceam21-02-790dd | ERRO <HTTPError 404: 'Not Found'>
 f-tjscjuiz22-1c6a4 | cargo não achado no gabarito: PODER JUDICIÁRIO 0.32 //  0.00 //  0.00
-f-oab-39-badc7 | dois gabaritos para o cargo: XXXIX EXAME DE ORDEM UNIFICADO - PROVA 1 // XXXIX EXAME DE ORDEM UNIFICADO - PROVA 2
+f-oab-39-badc7 | 80 questões mal lidas
 f-concursocgu21-e98c9 | dois gabaritos para o cargo: Auditor Federal de Finanças e Controle - Correição e Combate // Auditor Federal de Finanças e Controle - Correição e Combate
 f-concursocgu21-9ee38 | dois gabaritos para o cargo: Técnico Federal de Finanças e Controle – Tipo 1 // Auditor Federal de Finanças e Controle - Auditoria e Fiscali
 f-concursocgu21-8bf8b | dois gabaritos para o cargo: Auditor Federal de Finanças e Controle - Tecnologia da Infor // Auditor Federal de Finanças e Controle - Tecnologia da Infor
 f-concursocgu21-76acb | dois gabaritos para o cargo: Auditor Federal de Finanças e Controle - Auditoria e Fiscali // Auditor Federal de Finanças e Controle - Auditoria e Fiscali
 f-concursocgu21-bd378 | dois gabaritos para o cargo: Auditor Federal de Finanças e Controle - Contabilidade Públi // Auditor Federal de Finanças e Controle - Contabilidade Públi
-f-seadap22-a039f | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.65 // Professor de Artes – Tipo 1 0.54 // Professor de Ensino Especial – Tipo 1 0.49
-f-seadap22-56b15 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.62 // Professor de Biologia – Tipo 1 0.58 // Professor de Sociologia – Tipo 1 0.56
-f-seadap22-03011 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.61 // Professor de Sociologia – Tipo 1 0.60 // Professor de Biologia – Tipo 1 0.56
-f-seadap22-2ea49 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.63 // Professor de Química – Tipo 1 0.56 // Professor de Ensino Especial – Tipo 1 0.48
-f-seadap22-e0b23 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.62 // Professor de Ciências – Tipo 1 0.58 // Professor de Biologia – Tipo 1 0.52
-f-seadap22-248c9 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.62 // Professor de Filosofia – Tipo 1 0.59 // Professor de Biologia – Tipo 1 0.54
-f-seadap22-2ed89 | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.61 // Professor de Matemática – Tipo 1 0.60 // Professor de Informática – Tipo 1 0.51
-f-seadap22-488cf | cargo não achado no gabarito: Professor de Educação Física – Tipo 1 0.62 // Professor de Geografia – Tipo 1 0.59 // Professor de Biologia – Tipo 1 0.57
-f-seadap22-346f0 | cargo não achado no gabarito: Professor de Informática – Tipo 1 0.61 // Professor de Educação Física – Tipo 1 0.60 // Professor de Matemática – Tipo 1 0.51
 f-navbrasil26-b1389 | eísmo é reconhecido<312,9> / manifestações de sofrimento psicológico <312,9> / 41 contexto laboral.<43,9> / Os diferentes quadros de transtornos psi<43,9> / alterações nos processos psicológicos.<43,9> / (A) comparecimento do trabalhador ao tra<312,9> / As alterações na área da percepção se ma<43,9>
 f-navbrasil26-c4b6b | <43,9> / analisam uma situação organizacional, ex<43,9> / apresentado e discutem possíveis cursos <43,9> / Assinale a opção que identifica a estrat<43,9> / utilizada. documentação pelas áreas resp<43,9> / (A) Instrução programada. (B) Estruturar<43,9> / (B) Estudo de caso. conhecimentos requer<43,9>
 f-cdeputados23-2-5279f | nale a opção que apresenta a frase e<43,9> / retomada do termo sublinhado não acresce<43,9> / informação ao texto. sucederam pode torn<43,9> / (A) Os turistas que retornaram da zona d<43,9> / aliviados, mas declararam que ainda há m<57,9> / lá.<57,9> / costumamos fazer uso das ‘mentiras piedo<312,9>
@@ -546,46 +521,6 @@ f-cdeputados23-2-bd721 | nale a opção que apresenta a frase e<43,9> / retomada
 f-cdeputados23-2-b0427 | nale a opção que apresenta a frase e<43,9> / retomada do termo sublinhado não acresce<43,9> / informação ao texto. sucederam pode torn<43,9> / (A) Os turistas que retornaram da zona d<43,9> / aliviados, mas declararam que ainda há m<57,9> / lá.<57,9> / costumamos fazer uso das ‘mentiras piedo<312,9>
 f-cdeputados23-2-4ed0e | S<43,16> / Ao escrever um texto, seus enunciadores <312,9> / Língua Portuguesa registros de linguagem<43,14> / exemplo que está adequado ao registro in<312,9> / 1 (A) O registro corrente, que correspon<43,9> / e cotidiana do discurso: Me deram todas <326,9> / Leia o fragmento textual a seguir.<43,9>
 f-cdeputados23-2-dd03e | nale a opção que apresenta a frase e<43,9> / retomada do termo sublinhado não acresce<43,9> / informação ao texto. sucederam pode torn<43,9> / (A) Os turistas que retornaram da zona d<43,9> / aliviados, mas declararam que ainda há m<57,9> / lá.<57,9> / costumamos fazer uso das ‘mentiras piedo<312,9>
-f-cdeputados23-4-48c12 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-b6962 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-64f09 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-ab2bd | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-79cd0 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-db3b1 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-51357 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-59eb4 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-f7186 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-ad40e | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-ddd04 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-c5085 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-91eb5 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-e97c3 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-87f8d | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-7aa4d | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-f477b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-8239e | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-e4733 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-9f091 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-984e4 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-1ae6d | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-5725b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-ea942 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-8b024 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-b7dd1 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-0a8ba | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-de36c | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-fd4dd | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-0e0f0 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-0803b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-e0bd0 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-eae6b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-cc848 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-6cd07 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-1439b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-ae72c | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-19a5b | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-9bb1e | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
-f-cdeputados23-4-6d751 | dois gabaritos para o cargo: Analista Legislativo/Consultoria - Consultor Legislativo - Á // Analista Legislativo/Consultoria - Consultor Legislativo - Á
 f-sefazam22-8fc47 | dois gabaritos para o cargo: Técnico de Arrecadação de Tributos Estaduais – Prova 1 – Tip // Técnico de Arrecadação de Tributos Estaduais – Prova 2 – Tip
 f-sefazam22-899a1 | cargo não achado no gabarito: Técnico de Arrecadação de Tributos Estaduais – Prova 1 – Tip 0.46 // Técnico de Arrecadação de Tributos Estaduais – Prova 2 – Tip 0.46 // Analista de Tecnologia da Informação da Fazenda Estadual – P 0.43
 f-sefazam22-4a63a | dois gabaritos para o cargo: Analista de Tecnologia da Informação da Fazenda Estadual – P // Analista de Tecnologia da Informação da Fazenda Estadual – P
@@ -610,10 +545,8 @@ f-cgesp2025-0055f | dois gabaritos para o cargo: Auditor Estadual de Controle CG
 f-cgesp2025-81c83 | dois gabaritos para o cargo: Auditor Estadual de Controle CGE - Obras e Concessões - 1 -  // Auditor Estadual de Controle CGE - Obras e Concessões - 1 - 
 f-cgesp2025-ba8c4 | cargo não achado no gabarito: Auditor Estadual de Controle CGE - Auditoria - 1 - Turno Man 0.35 // Auditor Estadual de Controle CGE - Auditoria - 1 - Turno Tar 0.35 // Auditor Estadual de Controle CGE - Tecnologia da Informação  0.27
 f-cgesp2025-cd3d7 | dois gabaritos para o cargo: Auditor Estadual de Controle CGE - Tecnologia da Informação  // Auditor Estadual de Controle CGE - Tecnologia da Informação 
-f-trt16-bb126 | cargo não achado no gabarito: Técnico Judiciário - Apoio Especializado - Enfermagem – TIPO 0.79 // Técnico Judiciário - Administrativa – TIPO 1 0.63 // Técnico Judiciário - Apoio Especializado - Tecnologia da Inf 0.60
 f-pcrj21-01-262e0 | OVIMENTO DE CARG<85,11> / O SECRETÁRIO DE ESTADO DE POLÍCIA CIVIL,<85,11> / EPÍGRAFE, no uso de suas atribuições, po<85,11> / 0801629-30.2022.8.19.0001, torna pública<85,11> / Definitivo da Prova Objetiva:<85,11> / Inspetor de Polícia de 6ª Classe - Geral<85,11> / Nota Objetiva Nota Objetiva<238,11>
 f-pcrj21-01-0baa1 | 35<184,8> / 58 Carlos Fernando Benevente Dos Santos <184,8> / 59 Carlos Henrique De Souza 156015286<184,8> / 60 Carolina Dos Santos Siqueira 15605644<184,8> / 61 Carolina Lavatori Felicio 156024661<184,8> / 63 Caroline Meireles De Brito 156025106<184,8> / 64 Caroline Ribeiro Barreto 156000034<184,8>
-f-tjto25-ab1d5 | dois gabaritos para o cargo: Juiz Substituto do Estado do Tocantins – PROVA 1 // Juiz Substituto do Estado do Tocantins – PROVA 2
 f-smesaolourencodamata24-a26aa | 14> / Leia o texto:<312,9> / Língua Portuguesa<43,14> / Uma boa aula é, pois, uma experiência or<326,9> / envolvimento do aluno em processos menta<312,9> / 1 (NSCB201M1_01) análise, comparação, sí<43,9> / Qual frase faz uso de linguagem conotati<43,9> / (A) Ser criativo é voar sem sair do chão<43,9>
 f-cfopmesp26-f0cf4 | dois gabaritos para o cargo: Aluno-Oficial PM (Espanhol) - TIPO 1 // Aluno-Oficial PM (Inglês) - TIPO 1
 f-procempa-5740f | dois gabaritos para o cargo: Analista em TI e Comunicação - Analista em Infraestrutura e  // Analista em TI e Comunicação - Analista em Infraestrutura e 
@@ -624,25 +557,11 @@ f-pmespsoldado25-d2c2b | gabarito ilegível
 f-sefin-ro-ad3f0 | ERRO <HTTPError 404: 'Not Found'>
 f-sefin-ro-1ff64 | ERRO <HTTPError 404: 'Not Found'>
 f-sefin-ro-65dcc | ERRO <HTTPError 404: 'Not Found'>
-f-tjba-9e2da | cargo não achado no gabarito: Analista Judiciário - Economia – Tipo 1 0.59 // Analista Judiciário - Biblioteconomia – Tipo 1 0.48 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.36
-f-tjba-0d128 | cargo não achado no gabarito: Analista Judiciário - Odontologia – Tipo 1 0.63 // Analista Judiciário - Psicologia – Tipo 1 0.38 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.37
-f-tjba-5570b | cargo não achado no gabarito: Analista Judiciário - Administração – Tipo 1 0.65 // Técnico Judiciário - Área Administrativa – Tipo 1 0.41 // Analista Judiciário - Área Administrativa – Tipo 1 0.40
-f-tjba-52dfb | cargo não achado no gabarito: Analista Judiciário - Engenharia Elétrica – Tipo 1 0.70 // Analista Judiciário - Engenharia Mecânica – Tipo 1 0.60 // Analista Judiciário - Engenharia Civil – Tipo 1 0.55
-f-tjba-7205b | cargo não achado no gabarito: Analista Judiciário - Medicina – Tipo 1 0.59 // Analista Judiciário - Engenharia Mecânica – Tipo 1 0.40 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.37
-f-tjba-8b426 | cargo não achado no gabarito: Analista Judiciário - Enfermagem – Tipo 1 0.62 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.36 // Analista Judiciário - Contabilidade – Tipo 1 0.34
 f-tjba-cc1db | dois gabaritos para o cargo: Analista Judiciário - Área Administrativa – Tipo 1 // Técnico Judiciário - Área Administrativa – Tipo 1
 f-tjba-30197 | dois gabaritos para o cargo: Analista Judiciário - Área Administrativa – Tipo 1 // Técnico Judiciário - Área Administrativa – Tipo 1
-f-tjba-e1b0a | cargo não achado no gabarito: Analista Judiciário - Contabilidade – Tipo 1 0.65 // Analista Judiciário - Comunicação com habilitação em Jornali 0.41 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.37
-f-tjba-04104 | cargo não achado no gabarito: Analista Judiciário - Psicologia – Tipo 1 0.62 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.39 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.35
 f-tjba-2e84f | cargo não achado no gabarito: Analista Judiciário - Tecnologia da Informação – Tipo 1 0.73 // Técnico Judiciário - Tecnologia da Informação – Tipo 1 0.72 // Analista Judiciário - Biblioteconomia – Tipo 1 0.37
 f-tjba-a0967 | cargo não achado no gabarito: Analista Judiciário - Tecnologia da Informação – Tipo 1 0.73 // Técnico Judiciário - Tecnologia da Informação – Tipo 1 0.72 // Analista Judiciário - Biblioteconomia – Tipo 1 0.37
-f-tjba-3d30d | cargo não achado no gabarito: Analista Judiciário - Biblioteconomia – Tipo 1 0.67 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.43 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.38
 f-tjba-47c04 | cargo não achado no gabarito: Técnico Judiciário - Tecnologia da Informação – Tipo 1 0.72 // Analista Judiciário - Tecnologia da Informação – Tipo 1 0.71 // PROVAS DO DIA 12/04/2015 Analista Judiciário - Administração 0.36
-f-tjba-b9025 | cargo não achado no gabarito: Analista Judiciário - Arquitetura – Tipo 1 0.63 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.36 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.35
-f-tjba-7e09f | cargo não achado no gabarito: Analista Judiciário - Engenharia Civil – Tipo 1 0.68 // Analista Judiciário - Engenharia Mecânica – Tipo 1 0.58 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.55
-f-tjba-04f87 | cargo não achado no gabarito: Analista Judiciário - Serviço Social – Tipo 1 0.66 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.37 // Analista Judiciário - Psicologia – Tipo 1 0.33
-f-tjba-ba255 | cargo não achado no gabarito: Analista Judiciário - Estatística – Tipo 1 0.63 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.38 // CARGOS: ANALISTA JUDICIÁRIO E TÉCNICO JUDICIÁRIO PROVAS DO D 0.36
-f-tjba-c7554 | cargo não achado no gabarito: Analista Judiciário - Engenharia Mecânica – Tipo 1 0.70 // Analista Judiciário - Engenharia Elétrica – Tipo 1 0.60 // Analista Judiciário - Engenharia Civil – Tipo 1 0.58
 f-pmespsargento24-8bbeb | os tomamos conhecimento dos recentes <312,9> / Médio. Um jornalista escreveu a propósit<312,9> / 1<43,9> / Se eu fosse um dos homens do Hamas, não <312,9> / Observe a frase dita por um ex-ministro <43,9> / O grande mal do Brasil tem sido o crime <43,9> / a criminalidade é a certeza da punição.<43,9>
 f-cdeputados23-3-5111d | <43,9> / “Londres, 6 – O Rei Jorge VI da Inglater<43,9> / em Sandrigham. O comunicado oficial diz <43,9> / serenamente, enquanto dormia, nas primei<43,9> / Oficialmente ignoram-se as causas imedia<43,9> / embora a opinião entre os médicos seja a<43,9> / possa ter falecido em consequência de um<43,9>
 f-pmerj21-392c3 |  foi aprovado na prova escrita de c<312,9> / admissão ao Curso de Formação de Oficiai<312,9> / 1<43,11> / Oficiais Policiais Militares do Estado A<312,9> / Com base em lei estadual, o Estado Beta <43,9> / oficial na internet, em aba própria sobr<43,9> / de seus servidores e do valor dos corres<43,9>
@@ -668,15 +587,8 @@ f-pms2019-003-28da0 | ERRO <HTTPError 404: 'Not Found'>
 f-pms2019-003-6eb11 | ERRO <HTTPError 404: 'Not Found'>
 f-pms2019-003-4ccf5 | ERRO <HTTPError 404: 'Not Found'>
 f-pms2019-003-c0c11 | ERRO <HTTPError 404: 'Not Found'>
-f-dpmt-e2008 | cargo não achado no gabarito: Analista - Economista – Tipo 1 0.69 // Analista - Advogado – Tipo 1 0.37 // Analista - Contador – Tipo 1 0.37
-f-dpmt-7d13d | cargo não achado no gabarito: Analista - Psicólogo – Tipo 1 0.67 // Analista - Advogado – Tipo 1 0.31 // Analista - Contador – Tipo 1 0.31
-f-dpmt-b20bb | cargo não achado no gabarito: Analista - Jornalista – Tipo 1 0.69 // Analista - Advogado – Tipo 1 0.52 // Analista - Contador – Tipo 1 0.52
-f-dpmt-fd9a7 | cargo não achado no gabarito: Analista - Administrador – Tipo 1 0.74 // Analista - Contador – Tipo 1 0.60 // Analista - Advogado – Tipo 1 0.53
-f-dpmt-abc98 | cargo não achado no gabarito: Analista - Advogado – Tipo 1 0.64 // Analista - Contador – Tipo 1 0.40 // Analista - Administrador – Tipo 1 0.33
-f-dpmt-91d34 | cargo não achado no gabarito: Analista - Arquiteto – Tipo 1 0.67 // Analista - Economista – Tipo 1 0.36 // Analista - Assistente Social – Tipo 1 0.34
-f-dpmt-9686e | cargo não achado no gabarito: Analista - Contador – Tipo 1 0.64 // Analista - Administrador – Tipo 1 0.40 // Analista - Economista – Tipo 1 0.37
 f-sefazes22-48a05 | cargo não achado no gabarito: Consultor do Tesouro Estadual PROVA DE CONHECIMENTOS ESPECÍF 0.72 // Consultor do Tesouro Estadual PROVA DE CONHECIMENTOS ESPECÍF 0.67
-f-sefazes22-2ec7d | cargo não achado no gabarito: Consultor do Tesouro Estadual PROVA DE CONHECIMENTOS BÁSICOS 0.77 // Consultor do Tesouro Estadual PROVA DE CONHECIMENTOS BÁSICOS 0.65
+f-sefazes22-2ec7d |  14<43,9> / Uma frase do Eclesiastes 8, 3 diz: A fig<43,9> / “Não discutas com um falador, não amonto<51,9> / Se passássemos essa frase para a forma a<43,9> / verbais adequadas seriam divisão. Os pon<43,9> / (A) discuta / amontoe.<43,9> / (B) discute / amontoa.<43,9> / (C) discutes / amontoas.<43,9>
 f-cms2017-36c66 | ERRO <HTTPError 404: 'Not Found'>
 f-cms2017-59384 | ERRO <HTTPError 404: 'Not Found'>
 f-cms2017-7e910 | ERRO <HTTPError 404: 'Not Found'>
@@ -712,19 +624,9 @@ f-mre-96be6 | menda Constitucional de Revisão n° 3, s<120,11> / brasileira daq
 f-mre-5d13c | 11> / 2 De acordo com o Manual do Serviço Cons<85,11> / poderá conceder asilo a cidadão brasilei<120,11> / 3 Cabe à autoridade consular informar às<85,11> / irregular de cidadãos brasileiros.<120,11> / 4 Os consulados do Brasil no exterior po<85,11> / ou cinzas de brasileiros falecidos no ex<120,11>
 f-mre-df1f8 |  / direito líquido e certo de entrar e perm<120,11> / de tempo e para certas finalidades.<120,11> / 2 Um cidadão estrangeiro portador de pas<85,11> / isenção de nenhum tipo de visto, viajou <120,11> / 2015. O visto do tipo VITEM II, concedid<120,11> / três anos. Em 2016, o mesmo cidadão pret<120,11>
 f-compesa2016-dea5e | 1> / Assinale a opção que indica a frase em q<43,9> / conectivo sublinhado foi feita de forma <43,9> / 13<312,11> / (A) “Nenhuma moralidade pode fundar-se n<43,9> / que a autoridade fosse divina”. – malgra<57,9> / (B) “Se os teus princípios morais te dei<43,9> / de que estão errados”. – quando<57,9>
-f-compesa2016-8edec | cargo não achado no gabarito: Analista de Saneamento - Químico – Tipo 1 0.38 // Analista de Gestão - Médico do Trabalho – Tipo 1 0.23 // Analista de Saneamento - Engenheiro Mecânico – Tipo 1 0.20
-f-compesa2016-5a40b | cargo não achado no gabarito: Analista de Gestão - Economista – Tipo 1 0.51 // Analista de Gestão - Biólogo – Tipo 1 0.28 // Analista de Gestão - Advogado – Tipo 1 0.27
 f-compesa2016-d0c29 | dois gabaritos para o cargo: Assistente de Saneamento e Gestão - Técnico Operacional (Hab // Assistente de Saneamento e Gestão - Técnico Operacional (Hab
-f-compesa2016-6b941 | cargo não achado no gabarito: Analista de Gestão - Advogado – Tipo 1 0.46 // Analista de Gestão - Contador – Tipo 1 0.34 // Analista de Gestão - Biólogo – Tipo 1 0.29
-f-compesa2016-a53ad | cargo não achado no gabarito: Analista de Gestão - Biólogo – Tipo 1 0.42 // Analista de Saneamento - Geólogo – Tipo 1 0.38 // Analista de Gestão - Advogado – Tipo 1 0.35
-f-compesa2016-e74da | cargo não achado no gabarito: Analista de Gestão - Contador – Tipo 1 0.46 // Analista de Gestão - Biólogo – Tipo 1 0.29 // Analista de Gestão - Economista – Tipo 1 0.27
-f-compesa2016-cb114 | cargo não achado no gabarito: Analista de Gestão - Biólogo – Tipo 1 0.42 // Analista de Saneamento - Geólogo – Tipo 1 0.32 // Analista de Gestão - Advogado – Tipo 1 0.29
 f-oab-37-9b051 |  di<28,9> / notificações de Nino no mencionado feito<28,9> / correta. Laura elaborou recurso em que t<28,9> / julgados de tribunais superiores, deturp<312,9> / A) A notificação inicial de Nino para ap<28,9> / objetivo de iludir o juiz da causa.<312,9> / deverá ser feita pessoalmente, de forma <42,9>
-f-tjsc20-3d4f7 | cargo não achado no gabarito: Remoção – Tipo 1 0.52 // Provimento – Atividade Notarial e de Registro do Estado de S 0.25
-f-tjsc20-38dd4 | cargo não achado no gabarito: Provimento – Tipo 1 0.61 // Remoção – Tipo 1 0.27
 f-pcrj21-06-8d521 | 0 questões de 60; última:  || 53. Paulo Sergio Martins Do<199,8> / Nascimento 161020920<218,8> / 54.<199,8> / Pedro Americo Severonico Higino 16101959<218,8> / 55.<199,8> / Raphael Ferreira Pinto Da Costa 16103016<218,8> / 56.<199,8> / Raphaela Lugão Das Mercês 161010448<218,8> / 57.<199,8>
-f-tjesnotarial25-e45bf | cargo não achado no gabarito: JUSTIÇA DO ESTADO DO ESPÍRITO SANTO Remoção - 1 - Turno Manh 0.46 // Provimento - 1 - Turno Tarde 0.20
-f-tjesnotarial25-15a1c | cargo não achado no gabarito: JUSTIÇA DO ESTADO DO ESPÍRITO SANTO Provimento - 1 - Turno T 0.49 // JUSTIÇA DO ESTADO DO ESPÍRITO SANTO Remoção - 1 - Turno Manh 0.33
 f-oab-40-9ecb5 | 80 questões mal lidas
 f-amazul-0acff | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
 f-amazul-e4bca | cargo não achado no gabarito: Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.42 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.38 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.38
@@ -733,19 +635,12 @@ f-amazul-d2913 | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língu
 f-amazul-4989f | dois gabaritos para o cargo: Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - 
 f-amazul-b009f | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<43,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
 f-amazul-fb0a4 | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
-f-amazul-07d26 | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.38 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.16 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.14
 f-amazul-a340e | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
 f-amazul-bf739 | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
-f-amazul-a4384 | cargo não achado no gabarito: Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.22 // Informação (CBO: 212410) - 1 - Turno Manhã 0.21 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.16
-f-amazul-db0ca | cargo não achado no gabarito: Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.31 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.29
 f-amazul-847a9 | dois gabaritos para o cargo: Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - 
-f-amazul-b5f8a | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.32 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.23 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.23
 f-amazul-e43cf | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.47 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.18 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.16
 f-amazul-2474e | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
 f-amazul-9e49f | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
-f-amazul-606b0 | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.33 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.21 // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  0.19
-f-amazul-aad45 | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.29 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.27 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.25
-f-amazul-ff285 | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.22 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.22 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.21
 f-amazul-f71ee | 43,14> / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / As questões de língua portuguesa referem<45,9> / Insônia infeliz e feliz (C) dêitica.<125,9> / (Clarice Lispector) (D) intertextual.<130,9>
 f-amazul-0be57 | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / Insônia infeliz e feliz (Clarice Lispect<91,9> / Sente-se uma coisa que só tem um nome: s<43,9> / Escrever? Jamais. Passa-se um tempo, olh<43,9>
 f-amazul-e5937 | 43,14> / No trecho: “Sente-se uma coisa que só te<312,9> / Língua Portuguesa<43,14> / palavra em destaque apresenta referência<312,9> / (A) catafórica.<312,9> / As questões de língua portuguesa referem<45,9> / Insônia infeliz e feliz (C) dêitica.<125,9> / (Clarice Lispector) (D) intertextual.<130,9>
@@ -762,9 +657,6 @@ f-amazul-c637e | > / No trecho: “Sente-se uma coisa que só te<312,9> / Língu
 f-amazul-da3b8 | dois gabaritos para o cargo: Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa - 
 f-ebserh24-4-857ee | cargo não achado no gabarito: Grupo - Gestão - TIPO 1 0.67 // Grupo - Arquiteto - TIPO 1 0.38 // Grupo - Advogado - TIPO 1 0.30
 f-ebserh24-4-8fd46 | cargo não achado no gabarito: Grupo - Engenharia - TIPO 1 0.77 // Grupo - Engenheiro Clínico - TIPO 1 0.47 // Grupo - Engenheiro de Produção - TIPO 1 0.37
-f-ebserh24-4-1e6ff | cargo não achado no gabarito: Grupo - Arquiteto - TIPO 1 0.75 // Grupo - Assistente Administrativo - TIPO 1 0.30 // Grupo - Técnico em Segurança do Trabalho - TIPO 1 0.26
-f-ebserh24-4-57023 | cargo não achado no gabarito: Grupo - Comunicação - TIPO 1 0.79 // Grupo - Técnico em Segurança do Trabalho - TIPO 1 0.33 // Grupo - Advogado - TIPO 1 0.32
-f-ebserh24-4-16f6f | cargo não achado no gabarito: Grupo - Advogado - TIPO 1 0.73 // Grupo - Analista de Tecnologia da Informação - TIPO 1 0.28 // Grupo - Assistente Administrativo - TIPO 1 0.21
 f-mpes26-cb3f8 | m as leis como tema<312,11> / Língua Portuguesa<43,17> / mostra uma visão positiva das leis.<312,11> / (A) Em meio às armas, calam-se as leis.<312,11> / 1 (B) Existem leis, mas não quem as prov<43,11> / “Consideramos estas verdades como eviden<43,11> / homens são criados iguais; que são dotad<43,11>
 f-seadap-peritos22-526e2 | a banca proíbe a reprodução
 f-pmp21-002-f2e16 | rases abaixo houve a utiliz<43,9> / Assinale a opção que apresenta a frase e<43,9> / gramática tradicional, deveria ser usada<43,9> / aonde. Sabe-se que a sentença<43,9> / (A) Felicidade é um lugar onde você pode<43,9> / fazer seu ninho. médica”<57,9> / (B) Se você já construiu castelos no ar,<43,9>
@@ -828,11 +720,6 @@ f-angra2019-5ef95 | ERRO <HTTPError 404: 'Not Found'>
 f-angra2019-56e4d | ERRO <HTTPError 404: 'Not Found'>
 f-angra2019-c66c3 | ERRO <HTTPError 404: 'Not Found'>
 f-angra2019-0cc31 | ERRO <HTTPError 404: 'Not Found'>
-f-camaracaruaru-d7789 | cargo não achado no gabarito: Analista Legislativo - Informática – Tipo 1 0.51 // Técnico Legislativo – Tipo 1 0.33 // Analista Legislativo - Administração – Tipo 1 0.27
-f-camaracaruaru-aaa57 | cargo não achado no gabarito: Analista Legislativo - Administração – Tipo 1 0.55 // Analista Legislativo - Informática – Tipo 1 0.40 // Analista Legislativo - Relações Públicas – Tipo 1 0.35
-f-camaracaruaru-96348 | cargo não achado no gabarito: Analista Legislativo - Biblioteconomia – Tipo 1 0.59 // Analista Legislativo - Comunicação Social – Tipo 1 0.33 // Analista Legislativo - Contabilidade – Tipo 1 0.33
-f-camaracaruaru-39b8f | cargo não achado no gabarito: Analista Legislativo - Contabilidade – Tipo 1 0.55 // Analista Legislativo - Direito – Tipo 1 0.39 // Analista Legislativo - Administração – Tipo 1 0.34
-f-camaracaruaru-8951b | cargo não achado no gabarito: Analista Legislativo - Direito – Tipo 1 0.40 // Técnico Legislativo – Tipo 1 0.38 // Analista Legislativo - Biblioteconomia – Tipo 1 0.23
 f-trf1servidor24-4de48 | ase abaixo que apresenta um exemplo <312,9> / apoiado numa generalização excessiva, é:<312,9> / 1<43,9> / (A) Esse homem, acusado de furto no supe<312,9> / A opção abaixo que mostra uma narrativa <43,9> / sem interrupções, é: (B) A turma visitou<43,9> / (A) “Dvorak arrastou-se até o alto do mo<43,9>
 f-trf1servidor24-bdcad | ase abaixo que apresenta um exemplo <312,9> / apoiado numa generalização excessiva, é:<312,9> / 1<43,9> / (A) Esse homem, acusado de furto no supe<312,9> / A opção abaixo que mostra uma narrativa <43,9> / sem interrupções, é: (B) A turma visitou<43,9> / (A) “Dvorak arrastou-se até o alto do mo<43,9>
 f-tcepi21-01-57894 | ERRO <HTTPError 404: 'Not Found'>
@@ -844,9 +731,6 @@ f-mprj2019-e221f | ERRO <HTTPError 404: 'Not Found'>
 f-mprj2019-6ff00 | ERRO <HTTPError 404: 'Not Found'>
 f-mprj2019-f5ca0 | ERRO <HTTPError 404: 'Not Found'>
 f-mprj2019-66e5b | ERRO <HTTPError 404: 'Not Found'>
-f-dpe-ro-169bd | cargo não achado no gabarito: Técnico da Defensoria Pública - Motorista – Tipo 1 0.38 // Técnico da Defensoria Pública - Técnico Administrativo – Tip 0.23 // Propaganda – Tipo 1 0.21
-f-tjscjuiz25-c7179 | dois gabaritos para o cargo: Juiz Substituto – PROVA 1 // Juiz Substituto – PROVA 2
-f-psstjsc25-60cf4 | dois gabaritos para o cargo: Juiz Leigo Indenizado - PROVA 1 // Juiz Leigo Indenizado - PROVA 2
 f-fbn12-060f8 | gabarito ilegível
 f-fbn12-4bda1 | gabarito ilegível
 f-fbn12-0c975 | gabarito ilegível
@@ -912,19 +796,8 @@ f-secad-to-02-44d8f | cargo não achado no gabarito: Professor da Educação Bá
 f-cage-rs2024-492f0 | dois gabaritos para o cargo: Auditor do Estado - TIPO 1 // Auditor do Estado - TIPO 1
 f-cage-rs2024-90303 | dois gabaritos para o cargo: Auditor do Estado - TIPO 1 // Auditor do Estado - TIPO 1
 f-prefsjceducacao25-c36a1 | CON<43,7> / Conhecimentos Gerais 2<43,14> / Leia o texto:<312,9> / Língua Portuguesa<43,14> / Por que caem tantas árvores em São Paulo<350,9> / Moradores da cidade de São Paulo enfrent<326,9> / 1<43,9> / o grande número de quedas de árvore após<312,9> / Leia o texto a seguir: segunda-feira (16<43,9>
-f-sme-sp16-67d56 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Geografia – Tip 0.30 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.24 // Professor de Ensino Fundamental II e Médio - Arte – Tipo 1 0.21
-f-sme-sp16-a6b3a | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Sociologia – Ti 0.32 // Professor de Ensino Fundamental II e Médio - Biologia – Tipo 0.30 // Professor de Ensino Fundamental II e Médio - Geografia – Tip 0.26
-f-sme-sp16-de271 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Química – Tipo  0.25 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.21 // Professor de Ensino Fundamental II e Médio - Ciências – Tipo 0.21
 f-sme-sp16-c1c77 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.22 // Professor de Ensino Fundamental II e Médio - Educação Física 0.19 // Professor de Ensino Fundamental II e Médio - Química – Tipo  0.18
-f-sme-sp16-45939 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Matemática – Ti 0.32 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.24 // Professor de Ensino Fundamental II e Médio - Educação Física 0.24
 f-sme-sp16-6c367 | dois gabaritos para o cargo: Professor de Ensino Fundamental II e Médio - Educação Física // SECRETARIA DE EDUCAÇÃO DO MUNICÍPIO DE SÃO PAULO PROVAS OBJE
-f-sme-sp16-9b295 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Arte – Tipo 1 0.16 // Professor de Ensino Fundamental II e Médio - Português – Tip 0.14 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.11
-f-sme-sp16-1c268 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Inglês – Tipo 1 0.22 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.18 // Professor de Ensino Fundamental II e Médio - Ciências – Tipo 0.18
-f-sme-sp16-423c8 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Português – Tip 0.30 // Professor de Ensino Fundamental II e Médio - Inglês – Tipo 1 0.24 // Professor de Ensino Fundamental II e Médio - Física – Tipo 1 0.21
-f-sme-sp16-014f0 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - História – Tipo 0.27 // Professor de Ensino Fundamental II e Médio - Arte – Tipo 1 0.18 // Professor de Ensino Fundamental II e Médio - Inglês – Tipo 1 0.18
-f-sme-sp16-94ce1 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Ciências – Tipo 0.27 // Professor de Ensino Fundamental II e Médio - Inglês – Tipo 1 0.18 // Professor de Ensino Fundamental II e Médio - Espanhol – Tipo 0.17
-f-sme-sp16-92596 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Espanhol – Tipo 0.27 // Professor de Ensino Fundamental II e Médio - Inglês – Tipo 1 0.21 // Professor de Ensino Fundamental II e Médio - Biologia – Tipo 0.20
-f-sme-sp16-e7125 | cargo não achado no gabarito: Professor de Ensino Fundamental II e Médio - Biologia – Tipo 0.27 // Professor de Ensino Fundamental II e Médio - Sociologia – Ti 0.23 // Professor de Ensino Fundamental II e Médio - Geografia – Tip 0.20
 f-imbel21-4c36a | ERRO <HTTPError 404: 'Not Found'>
 f-imbel21-69400 | ERRO <HTTPError 404: 'Not Found'>
 f-imbel21-4b6a8 | ERRO <HTTPError 404: 'Not Found'>
@@ -977,7 +850,6 @@ f-imbel21-51eba | ERRO <HTTPError 404: 'Not Found'>
 f-imbel21-db485 | ERRO <HTTPError 404: 'Not Found'>
 f-imbel21-2b2f0 | cargo não achado no gabarito: Cargos do Nível Médio – Tipo 1 0.60 // Cargos do Nível Médio – Tipo 1 0.60 // Cargos do Nível Fundamental – Tipo 1 0.37
 f-mprj-9bd90 | cargo não achado no gabarito: Técnico do Ministério Público - Administrativa – Tipo 1 0.48 // Analista do Ministério Público - Administrativa – Tipo 1 0.47 // Analista do Ministério Público - Processual – Tipo 1 0.36
-f-mprj-8c369 | cargo não achado no gabarito: Analista do Ministério Público - Processual – Tipo 1 0.39 // Quadro Permanente de Serviços Auxiliares Técnico do Ministér 0.17 // Quadro Permanente de Serviços Auxiliares Analista do Ministé 0.15
 f-mprj-060b1 | cargo não achado no gabarito: Técnico do Ministério Público - Notificação e Atos intimatór 0.65 // Técnico do Ministério Público - Administrativa – Tipo 1 0.34 // Quadro Permanente de Serviços Auxiliares Analista do Ministé 0.32
 f-mprj-f7cfa | cargo não achado no gabarito: Técnico do Ministério Público - Administrativa – Tipo 1 0.48 // Analista do Ministério Público - Administrativa – Tipo 1 0.47 // Analista do Ministério Público - Processual – Tipo 1 0.36
 f-cmsp23-1-325cb | 12,9> / 1 “A felicidade depende da destreza que <43,9> / atividades que consideramos importantes <312,9> / Em todas as frases abaixo havia uma repe<43,9> / evitada pela substituição do segundo ter<43,9> / que essa substituição não acrescentou ne<43,9> / nova ao termo anterior. interessa, devem<43,9>
@@ -985,4 +857,109 @@ f-cmsp23-1-d0162 | 12,9> / 1 “A felicidade depende da destreza que <43,9> / at
 f-pcmg24-01-537f9 | elegado de Polícia Substituto – Edital <192,11> / Portaria nº 021/DRS/ACADEPOL/PCMG/2025<186,11> / A Diretora da Academia de Polícia Civil <142,11> / de suas atribuições legais e em cumprime<142,11> / 140, § 3º, da Constituição do Estado de <142,11> / 4º, da Lei Orgânica da Polícia Civil de <142,11>
 f-pcrj21-03-6087d | 590<202,8> / 58 Stefano De Bruim Babisk 159052025<202,8> / 59 Thais Lopes Hildebrandt 159014453<202,8> / 60 Verônica Correa Dos Santos 159015473<202,8> / 61 Wanderson Virgolino Da Silva 15908744<202,8> / 62 Wiliam Machado Silveira Júnior 159037<202,8> / 63 Yan De Mello Ferreira Leal 159025521<202,8>
 f-pssfamema21-0c372 | cargo não achado no gabarito: Psicologia – Tipo 1 0.58 // Fisioterapia – Tipo 1 0.38 // Farmácia – Tipo 1 0.36
-f-cdeputados23-1-2ddd0 | ONHECIMENTOS G ERAIS<43,16> / Todas as frases a seguir mostram formas <312,9> /
+f-cdeputados23-1-2ddd0 | ONHECIMENTOS G ERAIS<43,16> / Todas as frases a seguir mostram formas <312,9> / Língua Portuguesa pretérito.<43,14> / Assinale a frase que mostra o valor semâ<312,9> / 1 verbal de forma adequada.<43,9> / Leia o fragmento a seguir. (A) Tens a ce<43,9> / lamentaria tamanho sacrifício? / Indicaç<326,9>
+f-cdeputados23-1-bfeef |  / C G 3<43,16> / ONHECIMENTOS ERAIS<51,13> / Leia o texto a seguir.<312,9> / Língua Portuguesa<43,14> / No amanhecer do dia 2 de maio – um dia q<326,8> / sereno, ensolarado, em suma, um dia como<312,8> / 1 multidão numerosa afluía em direção ao<43,9> / Leia o fragmento a seguir. quarteirões d<43,9>
+f-cdeputados23-1-f01f2 | / ONHECIMENTOS ERAIS<51,13> / Todas as frases a seguir mostram formas <312,9> / Língua Portuguesa pretérito.<43,14> / Assinale a frase que mostra o valor semâ<312,9> / 1 verbal de forma adequada.<43,9> / Leia o fragmento a seguir. (A) Tens a ce<43,9> / lamentaria tamanho sacrifício? / Indicaç<326,9>
+f-prefcaraguatatuba-1-4ccf9 | odos os exemplos a seguir há um term<312,9> / Língua Portuguesa<43,14> / pronome que retoma esse mesmo termo; ass<312,9> / o pronome utilizado para a retomada pert<312,9> / 1 diferente dos demais.<43,9> / Assinale a opção que apresenta o process<43,9> / está identificado corretamente. Ela vai <43,9>
+f-prefcaraguatatuba-1-6dcbc | cargo não achado no gabarito: ELETRICISTA - PROVA TIPO 1 0.79 // ELETRICISTA DE AUTOS - PROVA TIPO 1 0.59 // MOTORISTA II - PROVA TIPO 1 0.41
+f-prefcaraguatatuba-1-45c8c | rase em que o valor semântic<312,9> / Língua Portuguesa<43,14> / diferente do das demais frases.<312,9> / (A) Ante as dificuldades, preferiu trans<312,9> / 1 (B) Ali estava de pé, ante seus olhos,<43,9> / Observe o texto abaixo, retirado de um d<43,9> / curiosidades sobre o Rio de Janeiro: (D)<43,9>
+f-prefcaraguatatuba-1-324a7 | cargo não achado no gabarito: COVEIRO - PROVA TIPO 1 0.70 // JARDINEIRO - PROVA TIPO 1 0.35 // AUXILIAR DE SERVIÇOS GERAIS - PROVA TIPO 1 0.30
+f-prefcaraguatatuba-1-41cc8 | cargo não achado no gabarito: JARDINEIRO - PROVA TIPO 1 0.77 // ARTÍFICE I - PROVA TIPO 1 0.54 // OPERADOR DE MÁQUINAS PESADAS I - PROVA TIPO 1 0.39
+f-ebserh24-3-66cd3 | cargo não achado no gabarito: Grupo - Farmácia - TIPO 1 0.73 // Grupo - Técnico em Farmácia - TIPO 1 0.48 // Grupo - Enfermagem - TIPO 1 0.33
+f-ebserh24-3-27725 | cargo não achado no gabarito: Grupo - Enfermagem - TIPO 1 0.77 // Grupo - Técnico em Enfermagem - TIPO 1 0.54 // Grupo - Técnico em Farmácia - TIPO 1 0.34
+f-seplag-4d301 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-7f336 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-c24f3 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-eb9d6 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-b9364 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-8cee7 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-91377 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-c1c58 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-7a3a1 | ERRO <HTTPError 404: 'Not Found'>
+f-seplag-e1c00 | ERRO <HTTPError 404: 'Not Found'>
+f-sasdh-d1dd7 | ERRO <HTTPError 404: 'Not Found'>
+f-sasdh-d01a3 | ERRO <HTTPError 404: 'Not Found'>
+f-sasdh-66eaa | ERRO <HTTPError 404: 'Not Found'>
+f-sasdh-531d0 | ERRO <HTTPError 404: 'Not Found'>
+f-cbmerj23-79a10 | 312,9> / L INGUAGENS E C ÓDIGOS<43,16> / Assinale a frase em que houve troca inde<312,9> / Língua Portuguesa e Literatura “mais”.<43,14> / (A) A vida não é motivo de riso, mas já <312,9> / 1 rir?<43,9> / (B) Não há mulher por mais feia que seja<312,9> / Um dicionário de citações traz o seguint<43,9>
+f-seemg23-734c3 | dois gabaritos para o cargo: Professor de Educação Básica (PEB) - Educação Física - TIPO  // Professor de Educação Básica (PEB) - Física - TIPO 1
+f-seemg23-249a3 | dois gabaritos para o cargo: Professor de Educação Básica (PEB) - Educação Física - TIPO  // Professor de Educação Básica (PEB) - Física - TIPO 1
+f-tjrjservidores25-01-e39bd | cargo não achado no gabarito: Analista Judiciário - Analista de Inteligência Artificial (T 0.80 // Analista Judiciário - Analista de Negócios (TI) - 1 - Turno  0.65 // Analista Judiciário - Analista de Sistemas (TI) - 1 - Turno  0.63
+f-tjrjservidores25-01-45b4a | cargo não achado no gabarito: Analista Judiciário - Analista de Segurança da Informação (T 0.80 // Analista Judiciário - Analista de Gestão de TIC (TI) - 1 - T 0.61 // Analista Judiciário - Analista de Infraestrutura de TIC (TI) 0.60
+f-tjrjservidores25-01-462a1 | cargo não achado no gabarito: Analista Judiciário - Analista de Dados Sênior (TI) - 1 - Tu 0.76 // Analista Judiciário - Cientista de Dados (TI) - 1 - Turno Ta 0.65 // Analista Judiciário - Analista de Sistemas (TI) - 1 - Turno  0.64
+f-tjrjservidores25-01-4e136 | cargo não achado no gabarito: Analista Judiciário - Arquitetos de Dados (TI) - 1 - Turno T 0.72 // Analista Judiciário - Engenheiro de Dados (TI) - 1 - Turno T 0.67 // Analista Judiciário - Analista de Segurança da Informação (T 0.66
+f-tjrjservidores25-01-9d0f8 | cargo não achado no gabarito: Analista Judiciário - Analista de Negócios (TI) - 1 - Turno  0.74 // Analista Judiciário - Analista de Segurança da Informação (T 0.65 // Analista Judiciário - Analista de Projetos (TI) - 1 - Turno  0.65
+f-tjrjservidores25-01-d4388 | cargo não achado no gabarito: Analista Judiciário - Analista de Projetos (TI) - 1 - Turno  0.74 // Analista Judiciário - Analista de Segurança da Informação (T 0.65 // Analista Judiciário - Analista de Negócios (TI) - 1 - Turno  0.65
+f-tjrjservidores25-01-4fc2f | cargo não achado no gabarito: Analista Judiciário - Assistente Social - 1 - Turno Tarde 0.76 // Analista Judiciário - Contador - 1 - Turno Tarde 0.71 // Analista Judiciário - Execução de Mandados - 1 - Turno Tarde 0.70
+f-tjrjservidores25-01-d4bb7 | cargo não achado no gabarito: Analista Judiciário - Cientista de Dados (TI) - 1 - Turno Ta 0.73 // Analista Judiciário - Analista de Segurança da Informação (T 0.68 // Analista Judiciário - Execução de Mandados - 1 - Turno Tarde 0.66
+f-tjrjservidores25-01-6a152 | cargo não achado no gabarito: Analista Judiciário - Analista de Gestão de TIC (TI) - 1 - T 0.76 // Analista Judiciário - Analista de Infraestrutura de TIC (TI) 0.68 // Analista Judiciário - Analista de Sistemas (TI) - 1 - Turno  0.67
+f-tjrjservidores25-01-00bdd | cargo não achado no gabarito: Analista Judiciário - Engenheiro de Dados (TI) - 1 - Turno T 0.74 // Analista Judiciário - Analista de Segurança da Informação (T 0.66 // Analista Judiciário - Execução de Mandados - 1 - Turno Tarde 0.65
+f-tjrjservidores25-01-afa65 | cargo não achado no gabarito: Analista Judiciário - Analista de Sistemas (TI) - 1 - Turno  0.74 // Analista Judiciário - Analista de Segurança da Informação (T 0.65 // Analista Judiciário - Analista de Projetos (TI) - 1 - Turno  0.63
+f-tjrjservidores25-01-ebc5a | cargo não achado no gabarito: Analista Judiciário - Analista de Infraestrutura de TIC (TI) 0.79 // Analista Judiciário - Analista de Gestão de TIC (TI) - 1 - T 0.68 // Analista Judiciário - Analista de Sistemas (TI) - 1 - Turno  0.64
+f-adab24-45dc7 | a banca proíbe a reprodução
+f-pmp21-001-60635 | 43,12> / “Amizade é semelhante a um bom café: uma<323,8> / aquece sem perder bastante do sabor orig<345,8> / 1<43,10> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-db337 | 43,12> / “Amizade é semelhante a um bom café: uma<323,8> / aquece sem perder bastante do sabor orig<345,8> / 1<43,10> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-7abe7 | 43,14> / “Amizade é semelhante a um bom café: uma<323,9> / aquece sem perder bastante do sabor orig<345,9> / 1<43,11> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-c6a53 | 43,12> / “Amizade é semelhante a um bom café: uma<323,8> / aquece sem perder bastante do sabor orig<345,8> / 1<43,10> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-3ec9f | 43,12> / “Amizade é semelhante a um bom café: uma<323,8> / aquece sem perder bastante do sabor orig<345,8> / 1<43,10> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-03ff6 | 43,14> / “Amizade é semelhante a um bom café: uma<323,9> / aquece sem perder bastante do sabor orig<345,9> / 1<43,11> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-02788 | 43,14> / “Amizade é semelhante a um bom café: uma<323,9> / aquece sem perder bastante do sabor orig<345,9> / 1<43,11> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-2459a | 43,14> / “Amizade é semelhante a um bom café: uma<323,9> / aquece sem perder bastante do sabor orig<345,9> / 1<43,11> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-pmp21-001-fc903 | 43,14> / “Amizade é semelhante a um bom café: uma<323,9> / aquece sem perder bastante do sabor orig<345,9> / 1<43,11> / Essa frase de base comparativa nos diz q<312,9> / No interior dos bondes do Rio de Janeiro<43,9> / pequeno cartaz que dizia:<43,9> / (B) a amizade nunca será a mesma após um<312,9>
+f-sesmt23-3391f | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-29cbf | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-5272a | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-060e5 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-5338f | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-058db | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-bdbcb | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-1264a | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-c4532 | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-56c8d | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-59d55 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-00d5e | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-0ddee | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-63d51 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-de9ea | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-6e7f4 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-eec5b | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-61cc0 | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-9a2a6 | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-5ffe7 | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-420bb | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-ec6e2 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-290eb | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-sesmt23-087e9 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-0fd39 | TADO DE SAÚDE DO MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / É claro que a justiça, sendo cega, não v<312,9> / 1 cora.<43,9> / (Machado de Assis)<332,7> / Leia o texto a seguir. As opções a segui<43,9> / Os homens não estão cientes do calor que<43,9>
+f-sesmt23-11086 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-dd685 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-bd5d8 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-sesmt23-2c606 | o Matemático<43,9> / Assinale a frase que não exemplifica o c<43,9> / valor adverbial.<43,9> / 13<312,9> / (A) Comecei de cima e trabalhei duro até<43,9> / (B) Você não aprende a manter firme sua <43,9> / ficando de guarda, mas atacando e sendo <57,9> / (C) Por que com tão curta a vida organiz<43,9>
+f-sesmt23-025e5 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. acima sem modific<43,9>
+f-pcpi25-2-ada9f | dois gabaritos para o cargo: Perito Médico Legista (Geral) - 1 - Turno Manhã // Perito Médico Legista/Patologia - 1 - Turno Manhã
+f-pcpi25-2-030c4 | <312,9> / M ÓDULO III<43,18> / Os semicondutores puros, como o silício <312,9> / C ONHECIMENTOS E SPECÍFICOS condutividad<43,16> / dos isolantes.<312,9> / 41 Para utilização prática em dispositiv<43,9> / são submetidos a processos de dopagem co<312,9> / Durante uma perícia em um quadro elétric<43,9>
+f-segep-ro-46a38 | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-72408 | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-26ff2 | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-c88f8 | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-17a5a | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-55ceb | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-eebe1 | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-1b95f | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-277cf | ERRO <HTTPError 404: 'Not Found'>
+f-segep-ro-e3727 | ERRO <HTTPError 404: 'Not Found'>
+f-tcepi-5fabb | <43,9> / ambientalmente adequada é a distribuição<43,9> / modo a evitar danos ou riscos à saúde pú<43,9> / A Política Nacional de Resíduos Sólidos <43,9> / O gerenciamento de resíduos sólidos é o <43,9> / a destinação final ambientalmente adequa<43,9> / com plano municipal de gestão integrada <43,9>
+f-tcepi-8a928 | -------------- || TRIBUNAL DE CONTAS DO ESTADO DO PIAUÍ – <43,6> / 1<43,8> / ----------------------------------------<43,8> / 2<43,8> / ----------------------------------------<43,8> / 3<43,8> / ----------------------------------------<43,8> / 4<43,8> / ----------------------------------------<43,8>
+f-tcepi-ce0cc | -------------- || TRIBUNAL DE CONTAS DO ESTADO DO PIAUÍ – <43,6> / 1<43,8> / ----------------------------------------<43,8> / 2<43,8> / ----------------------------------------<43,8> / 3<43,8> / ----------------------------------------<43,8> / 4<43,8> / ----------------------------------------<43,8>
+f-tcepi-2b94c | ação de contas do Chefe do Poder<43,9> / aplicou 25,61% em créditos adicionais su<43,9> / em Manutenção e Desenvolvimento do Ensin<43,9> / recursos do FUNDEB para os profissionais<43,9> / de recursos do FUNDEB - VAAT na Educação<43,9> / de 15%).<43,9> / No entanto, foi detectado o descumprimen<43,9>
+f-tjms24-af109 | ndo pelo mundo, o mesmo <312,9> / banana [...].<312,9> / Texto – A bananeira está em perigo. Conh<43,9> / (Fragmento; adaptado) mudou de patamar. <43,9> / americanos já estavam comendo mais banan<312,9> / Robusta, nutritiva e abundante, ela é a <43,9> / mundo. Mas também tem um ponto fraco: as<43,9>
+f-seplagcgmnit24-95c0b | cargo não achado no gabarito: Analista de Políticas Públicas e Gestão Governamental - SEPL 0.66 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.66 // PREFEITURA DE NITERÓI SEPLAG | CGM Auditor Municipal de Cont 0.31
+f-seplagcgmnit24-ccb4b | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.39 // Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.39 // Comunicação- TIPO 1 0.26
+f-seplagcgmnit24-851e4 | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Ciências Contá 0.55 // Auditor Municipal de Controle Interno - CGM - Ciências Contá 0.55 // Informação e Comunicação - TIPO 1 0.38
+f-seplagcgmnit24-aee51 | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Ciências Contá 0.57 // Auditor Municipal de Controle Interno - CGM - Ciências Contá 0.57 // PREFEITURA DE NITERÓI SEPLAG | CGM Auditor Municipal de Cont 0.33
+f-seplagcgmnit24-ff0c4 | cargo não achado no gabarito: Analista de Políticas Públicas e Gestão Governamental - SEPL 0.58 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.58 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.37
+f-seplagcgmnit24-33d28 | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.42 // Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.42 // Informação e Comunicação - TIPO 1 0.29
+f-seplagcgmnit24-44fa2 | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Controle Inter 0.55 // Auditor Municipal de Controle Interno - CGM - Controle Inter 0.55 // Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.53
+f-seplagcgmnit24-9ad7c | cargo não achado no gabarito: Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.60 // Auditor Municipal de Controle Interno - CGM - Direito - TIPO 0.60 // Auditor Municipal de Controle Interno - CGM - Controle Inter 0.53
+f-seplagcgmnit24-203b9 | cargo não achado no gabarito: Analista de Políticas Públicas e Gestão Governamental - SEPL 0.72 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.72 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.32
+f-seplagcgmnit24-b1f78 | cargo não achado no gabarito: Analista de Políticas Públicas e Gestão Governamental - SEPL 0.49 // Analista de Políticas Públicas e Gestão Governamental - SEPL 0.49 // Analista de Polí

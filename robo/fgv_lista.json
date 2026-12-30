@@ -38,25 +38,6 @@
 "uf": "Minas Gerais"
 },
 {
-"arq": "f-pmp21-002-f2e16",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Educador Desportivo",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Educador Desportivo",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns12-educador-desportivo-e2ns12-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-sesto26-01b0b",
 "nome": "FGV, 2026, Secretaria de Estado de Saúde do Tocantins, Terapeuta Ocupacional",
 "banca": "FGV",
@@ -208,25 +189,6 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Sergipe"
-},
-{
-"arq": "f-pmp21-002-fddef",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Ciências",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Ciências",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns30-professor-educacao-basica-ii-ciencias-e2ns30-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-mpsc22-12bf4",
@@ -415,25 +377,6 @@
 ],
 "car": "Tribunais: analista e técnico",
 "uf": "Mato Grosso do Sul"
-},
-{
-"arq": "f-epe22-99280",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Recursos Energéticos",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Recursos Energéticos",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_recursos_energeticosns120_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
 },
 {
 "arq": "f-cgmcuiaba24-f6a72",
@@ -1898,6 +1841,26 @@
 "uf": "Rondônia"
 },
 {
+"arq": "f-pmesqos2022-0810d",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Hematologia e Hemoterapia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Hematologia e Hemoterapia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_hematologia_e_hemoterapiacns108_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-concursoprefsjc2025ed1-bbcb1",
 "nome": "FGV, 2025, Prefeitura de São José dos Campos, Assistente Técnico em Saúde - Técnico em Saúde Bucal",
 "banca": "FGV",
@@ -2106,6 +2069,25 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
+},
+{
+"arq": "f-tjro21-9a4ac",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Contador",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Contador(AJ-COM)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
 },
 {
 "arq": "f-navbrasil26-aff46",
@@ -2355,25 +2337,6 @@
 ],
 "car": "Prefeituras",
 "uf": "Bahia"
-},
-{
-"arq": "f-pmp21-002-30ed7",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Veterinário",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Veterinário",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns47-veterinario-e2ns47-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-mprj2025-75d8d",
@@ -3263,25 +3226,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-epe22-f410c",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Planejamento da Geração de Energia",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Planejamento da Geração de Energia",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_planejamento_da_geracao_de_energians140_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
-},
-{
 "arq": "f-cma20-d440d",
 "nome": "FGV, 2021, Câmara Municipal de Aracaju, Técnico em Segurança do Trabalho",
 "banca": "FGV",
@@ -3394,6 +3338,26 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
+},
+{
+"arq": "f-pmesqos2022-14dc0",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Urologia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Urologia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_urologiacns116_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-mpsc22-f3710",
@@ -4158,6 +4122,25 @@
 "uf": "Rio de Janeiro"
 },
 {
+"arq": "f-pss-sejusp22-23186",
+"nome": "FGV, 2022, Secretaria de Estado de Justiça e Segurança Pública, Agente de Segurança Penitenciário",
+"banca": "FGV",
+"org": "Secretaria de Estado de Justiça e Segurança Pública",
+"ano": 2022,
+"dt": "2022-10-10",
+"cargo": "Agente de Segurança Penitenciário",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/pss.sejusp22",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/agente_de_seguranca_penitenciariocnm001_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/sejusp2022_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/sejusp2022_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
 "arq": "f-sesmt23-47a1e",
 "nome": "FGV, 2024, Secretaria de Estado de Saúde de Mato Grosso, Médico Veterinário",
 "banca": "FGV",
@@ -4386,6 +4369,25 @@
 "uf": "São Paulo"
 },
 {
+"arq": "f-tjro21-c18da",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Economista",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Economista",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Economista(AJ-ECON)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-ebserh24-2-fac96",
 "nome": "FGV, 2025, Empresa Brasileira de Serviços Hospitalares, Medicina do Trabalho",
 "banca": "FGV",
@@ -4441,25 +4443,6 @@
 ],
 "car": "Ministério Público: servidores",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-2c37f",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Engenheiro de Segurança do Trabalho",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Engenheiro de Segurança do Trabalho",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns17-engenheiro-de-seguranca-do-trabalho-e2ns17-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-navbrasil26-dad46",
@@ -4618,6 +4601,25 @@
 ],
 "car": "Prefeituras",
 "uf": "Rio de Janeiro"
+},
+{
+"arq": "f-tjro21-fb12d",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Médico do Trabalho",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Médico do Trabalho",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Medico_do_Trabalho(AJ-MTR)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
 },
 {
 "arq": "f-mprjpromotor2025-2dc84",
@@ -5218,25 +5220,6 @@
 "uf": "Pará"
 },
 {
-"arq": "f-pmp21-002-9b803",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Filosofia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Filosofia",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns34-professor-educacao-basica-ii-filosofia-e2ns34-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-tjba-9e2da",
 "nome": "FGV, 2015, Tribunal de Justiça da Bahia, Área de Apoio Especializado - Economia",
 "banca": "FGV",
@@ -5616,25 +5599,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-06d8e",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Engenheiro - Mecânico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Engenheiro - Mecânico",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns16-engenheiro-mecanico-e2ns16-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-prefcaraguatatuba-3-d2ddc",
 "nome": "FGV, 2024, Prefeitura de Caraguatatuba, Médico Veterinário",
 "banca": "FGV",
@@ -5749,25 +5713,6 @@
 ],
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-f231c",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Médico Plantonista, Emergencista",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Médico Plantonista, Emergencista",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns21-medico-plantonista-emergencista-e2ns21-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-tjms24-64b71",
@@ -5901,25 +5846,6 @@
 ],
 "car": "Poder Legislativo",
 "uf": "Maranhão"
-},
-{
-"arq": "f-pmp21-002-430e9",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Engenheiro, Civil",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Engenheiro, Civil",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns14-engenheiro-civil-e2ns14-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-prefcaraguatatuba-3-a61ac",
@@ -7897,6 +7823,25 @@
 "uf": "Rondônia"
 },
 {
+"arq": "f-tjro21-df0da",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Técnico Judiciário",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Técnico Judiciário",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Tecnico_Judiciario(TJ-TEC)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-compesa2016-8edec",
 "nome": "FGV, 2016, Companhia Pernambucana de Saneamento, Químico",
 "banca": "FGV",
@@ -8029,25 +7974,6 @@
 "gab": "https://conhecimento.fgv.br/sites/default/files/concursos/sjcsaude2023_gabarito_definitivo_20240104.pdf",
 "gabs": [
 "https://conhecimento.fgv.br/sites/default/files/concursos/sjcsaude2023_gabarito_definitivo_20240104.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
-"arq": "f-pmp21-002-94978",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Cirurgião Dentista Plantonista, Especialista Endodontia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Cirurgião Dentista Plantonista, Especialista Endodontia",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns09-cirurgiao-dentista-plantonista-especialista-endodontia-e2ns09-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
 ],
 "car": "Prefeituras",
 "uf": "São Paulo"
@@ -8625,25 +8551,6 @@
 "uf": "Rio de Janeiro"
 },
 {
-"arq": "f-epe22-30e0f",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Petróleo - Abastecimento",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Petróleo - Abastecimento",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_petroleo_-_abastecimentons150_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
-},
-{
 "arq": "f-pmespcabo22-67d6b",
 "nome": "FGV, 2023, Polícia Militar de São Paulo, Cabo PM",
 "banca": "FGV",
@@ -8718,6 +8625,26 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
+},
+{
+"arq": "f-pmesqos2022-816aa",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Cirurgia do Aparelho Digestivo",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Cirurgia do Aparelho Digestivo",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_cirurgia_do_aparelho_digestivocns103_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-dpero25-77025",
@@ -9011,25 +8938,6 @@
 "uf": "Pará"
 },
 {
-"arq": "f-pmp21-002-1d8c8",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Médico Plantonista, Psiquiatra",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Médico Plantonista, Psiquiatra",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns23-medico-plantonista-psiquiatra-e2ns23-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-amazul-fb0a4",
 "nome": "FGV, 2026, Amazônia Azul Tecnologias de Defesa S.A., Técnico de Enfermagem do Trabalho",
 "banca": "FGV",
@@ -9218,25 +9126,6 @@
 "uf": "Mato Grosso"
 },
 {
-"arq": "f-pmp21-002-f4ac0",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Assistente Social",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Assistente Social",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns03-assistente-social-e2ns03-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-mre-96be6",
 "nome": "FGV, 2016, Ministério das Relações Exteriores, Tipo D",
 "banca": "FGV",
@@ -9350,25 +9239,6 @@
 ],
 "car": "Ministério Público: servidores",
 "uf": "Espírito Santo"
-},
-{
-"arq": "f-pmp21-002-78012",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Matemática",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Matemática",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns40-professor-educacao-basica-ii-matematica-e2ns40-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-cdeputados23-4-59eb4",
@@ -10257,6 +10127,25 @@
 "uf": "Mato Grosso"
 },
 {
+"arq": "f-tjro21-9aa77",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Biblioteconomista",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Biblioteconomista",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Biblioteconomista(AJ-BIB)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-conder-81890",
 "nome": "FGV, 2013, Companhia de Desenvolvimento Urbano do Estado da Bahia, Pedagogo",
 "banca": "FGV",
@@ -10935,6 +10824,26 @@
 ],
 "car": "Saúde",
 "uf": "Minas Gerais"
+},
+{
+"arq": "f-pmesqos2022-887df",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Psiquiatria",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Psiquiatria",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_psiquiatriacns115_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-alema23-80f87",
@@ -11699,25 +11608,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-2b8bf",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Nutricionista",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Nutricionista",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns25-nutricionista-e2ns25-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-cms2017-be0fc",
 "nome": "FGV, 2018, Câmara Municipal de Salvador, Analista, Área da Mesa Diretora (Ouvidoria)",
 "banca": "FGV",
@@ -11873,44 +11763,6 @@
 ],
 "car": "Saúde",
 "uf": "Tocantins"
-},
-{
-"arq": "f-epe22-64c1c",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Gestão Corporativa - Recursos Humanos",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Gestão Corporativa - Recursos Humanos",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_gestao_corporativa_recursos_humanosns210_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-828e6",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Engenheiro, Elétrico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Engenheiro, Elétrico",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns15-engenheiro-eletrico-e2ns15-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-tjrjservidores25-01-642b3",
@@ -12139,6 +11991,25 @@
 ],
 "car": "Saúde",
 "uf": "Tocantins"
+},
+{
+"arq": "f-tjro21-cada2",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Psicólogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Psicólogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Psicologo(AJ-PSC)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
 },
 {
 "arq": "f-pcpr26-af514",
@@ -15159,25 +15030,6 @@
 "uf": "São Paulo"
 },
 {
-"arq": "f-pmp21-002-8ca46",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Analista Clínico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Analista Clínico",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns02-analista-clinico-e2ns02-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-sudene-4c7ed",
 "nome": "FGV, 2013, Superintendência do Desenvolvimento do Nordeste, ",
 "banca": "FGV",
@@ -15311,25 +15163,6 @@
 ],
 "car": "Poder Legislativo",
 "uf": "Amazonas"
-},
-{
-"arq": "f-pmp21-002-c1dae",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Farmacêutico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Farmacêutico",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns18-farmaceutico-e2ns18-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-sefazam22-c8a68",
@@ -15905,6 +15738,26 @@
 "uf": "Goiás"
 },
 {
+"arq": "f-pmesqos2022-c9174",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Medicina Física e Reabilitação",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Medicina Física e Reabilitação",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_medicina_fisica_e_reabilitacaocns110_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-alep24-03-2837c",
 "nome": "FGV, 2024, Assembleia Legislativa do Paraná, Técnico Legislativo, Suporte e Manutenção",
 "banca": "FGV",
@@ -15979,25 +15832,6 @@
 ],
 "car": "Tribunais: analista e técnico",
 "uf": "Santa Catarina"
-},
-{
-"arq": "f-pmp21-002-2c77a",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Diretor de Unidade Escolar",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Diretor de Unidade Escolar",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns11-diretor-de-unidade-escolar-e2ns11-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-segep-ro-26ff2",
@@ -18396,6 +18230,25 @@
 "uf": "São Paulo"
 },
 {
+"arq": "f-tjro21-6ec77",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Pedagogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Pedagogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Pedagogo(AJ-PED)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-conder-efb5f",
 "nome": "FGV, 2013, Companhia de Desenvolvimento Urbano do Estado da Bahia, Assistente Social",
 "banca": "FGV",
@@ -19142,25 +18995,6 @@
 ],
 "car": "Tribunais: analista e técnico",
 "uf": "Roraima"
-},
-{
-"arq": "f-pmp21-002-cf740",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Médico Plantonista, Sanitarista",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Médico Plantonista, Sanitarista",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns24-medico-plantonista-sanitarista-e2ns24-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-tcepi-f518a",
@@ -20447,6 +20281,25 @@
 "uf": "Minas Gerais"
 },
 {
+"arq": "f-tjro21-b62a8",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Enfermeiro",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Enfermeiro",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Enfermeiro(AJ-ENF)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-prefcaraguatatuba-3-56f42",
 "nome": "FGV, 2024, Prefeitura de Caraguatatuba, Técnico de Laboratório",
 "banca": "FGV",
@@ -20503,6 +20356,26 @@
 ],
 "car": "Prefeituras",
 "uf": "Minas Gerais"
+},
+{
+"arq": "f-pmesqos2022-b3e1c",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Infectologia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Infectologia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_infectologiacns109_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-cmt22-01-071d6",
@@ -21387,25 +21260,6 @@
 "uf": "Rio de Janeiro"
 },
 {
-"arq": "f-pmp21-002-95526",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Orientador Social",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Orientador Social",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns26-orientador-social-e2ns26-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-senado22-4-0c1e7",
 "nome": "FGV, 2022, Senado Federal, Consultor Legislativo - Assessoramento Legislativo (Direito Constitucional, Administrativo, Eleitoral e Processo Legislativo)",
 "banca": "FGV",
@@ -21594,25 +21448,6 @@
 ],
 "car": "Saúde",
 "uf": "Tocantins"
-},
-{
-"arq": "f-pmp21-001-60635",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Auxiliar Odontológico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Auxiliar Odontológico",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm03-auxiliar-odontologico-e1nm03-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-seplag-eb9d6",
@@ -23374,6 +23209,26 @@
 "uf": "Rio de Janeiro"
 },
 {
+"arq": "f-pmesqos2022-be0c1",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Nefrologia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Nefrologia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_nefrologiacns113_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-tjrjservidores25-01-7f3e4",
 "nome": "FGV, 2026, Tribunal de Justiça do Rio de Janeiro, Analista Judiciário - Judicial - Comissário de Justiça da Infância, da Juventude e do Idoso",
 "banca": "FGV",
@@ -23656,6 +23511,26 @@
 ],
 "car": "Prefeituras",
 "uf": "Santa Catarina"
+},
+{
+"arq": "f-pmesqos2022-bdf83",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Médico Generalista",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Médico Generalista",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_medico_generalistacns112_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-smsnovaiguacu-d15e4",
@@ -23946,25 +23821,6 @@
 "uf": "Rio de Janeiro"
 },
 {
-"arq": "f-pmp21-002-48a60",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Fonoaudiólogo",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Fonoaudiólogo",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns20-fonoaudiologo-e2ns20-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-inpe23-1-23d06",
 "nome": "FGV, 2024, Instituto Nacional de Pesquisas Espaciais (INPE), Garantia do Produto e da Qualidade. (TG39)",
 "banca": "FGV",
@@ -24020,6 +23876,26 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
+},
+{
+"arq": "f-pmesqos2022-e9aa6",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Especialista em Cirurgia de Coluna",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Especialista em Cirurgia de Coluna",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_especialista_em_cirurgia_de_coluna_ortopedia_e_traumatologia_ou_neurocirurgiacns107_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-cprm-d7680",
@@ -24752,25 +24628,6 @@
 "uf": "Goiás"
 },
 {
-"arq": "f-pmp21-002-36b88",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Física",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Física",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns35-professor-educacao-basica-ii-fisica-e2ns35-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-fhemig23-17a0a",
 "nome": "FGV, 2023, Fundação Hospitalar do Estado de Minas Gerais, Médico (MED) - Nefrologia (Nível VI)",
 "banca": "FGV",
@@ -24902,6 +24759,26 @@
 "https://conhecimento.fgv.br/sites/default/files/concursos/caraguatatuba2024e03_gabarito_definitivo_20240311.pdf"
 ],
 "car": "Prefeituras",
+"uf": "São Paulo"
+},
+{
+"arq": "f-pmesqos2022-934f5",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Veterinário PM Estagiário",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Veterinário PM Estagiário",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_veterinario_pm_estagiariocns301_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
 "uf": "São Paulo"
 },
 {
@@ -25947,25 +25824,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-001-db337",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Auxiliar de Enfermagem",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Auxiliar de Enfermagem",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm02-auxiliar-de-enfermagem-e1nm02-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-imbel21-61a8b",
 "nome": "FGV, 2021, Indústria de Material Bélico do Brasil, Engenheiro Elétrico",
 "banca": "FGV",
@@ -26811,25 +26669,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-001-7abe7",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Técnico de Radiologia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Técnico de Radiologia",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm08-tecnico-de-radiologia-e1nm08-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-codemig-fa377",
 "nome": "FGV, 2015, Companhia de Desenvolvimento Econômico de Minas Gerais, Géologo de Petróleo",
 "banca": "FGV",
@@ -26864,25 +26703,6 @@
 ],
 "car": "Ministério Público: servidores",
 "uf": "Rio de Janeiro"
-},
-{
-"arq": "f-epe22-b348a",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Petróleo - Gás e Bionergia",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Petróleo - Gás e Bionergia",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_petroleo_-_gas_e_bioenergians170_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
 },
 {
 "arq": "f-aleam25-bdf96",
@@ -27733,25 +27553,6 @@
 ],
 "car": "Saúde",
 "uf": "Mato Grosso"
-},
-{
-"arq": "f-pmp21-001-c6a53",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Técnico de Enfermagem",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Técnico de Enfermagem",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm07-tecnico-de-enfermagem-e1nm07-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-trf1servidor24-7211f",
@@ -28772,6 +28573,25 @@
 "uf": "Nacional"
 },
 {
+"arq": "f-pgesc22-9857c",
+"nome": "FGV, 2022, Procuradoria-Geral do Estado de Santa Catarina, Procurador do Estado",
+"banca": "FGV",
+"org": "Procuradoria-Geral do Estado de Santa Catarina",
+"ano": 2022,
+"dt": "2022-12-04",
+"cargo": "Procurador do Estado",
+"nivel": "Superior",
+"at": "Advocacia pública",
+"pag": "https://conhecimento.fgv.br/concursos/pgesc22",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/procurador_do_estadopge-proc_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pge_sc_2022_gabaritos_definitivo_para_publicacao_com_cabecalho.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pge_sc_2022_gabaritos_definitivo_para_publicacao_com_cabecalho.pdf"
+],
+"car": "Procuradorias estaduais e municipais",
+"uf": "Santa Catarina"
+},
+{
 "arq": "f-seemg23-26b70",
 "nome": "FGV, 2023, Secretaria de Estado de Educação de Minas Gerais, Professor de Educação Básica (PEB) - Arte",
 "banca": "FGV",
@@ -29507,25 +29327,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-f098d",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Médico Plantonista, Geriatra",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Médico Plantonista, Geriatra",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns22-medico-plantonista-geriatra-e2ns22-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-tjrn2023-01-85918",
 "nome": "FGV, 2023, Tribunal de Justiça do Rio Grande do Norte, Oficial de Justiça - Judiciária, Direito",
 "banca": "FGV",
@@ -30186,25 +29987,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-b9fef",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Geografia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Geografia",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns36-professor-educacao-basica-ii-geografia-e2ns36-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-sesmt23-de9ea",
 "nome": "FGV, 2024, Secretaria de Estado de Saúde de Mato Grosso, Advogado",
 "banca": "FGV",
@@ -30242,6 +30024,26 @@
 ],
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Piauí"
+},
+{
+"arq": "f-pmesqos2022-248b7",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Dentista PM Estagiário",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Dentista PM Estagiário",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_dentista_pm_estagiariocns201_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-pms2019-003-4ea16",
@@ -32123,6 +31925,25 @@
 "uf": "Rio de Janeiro"
 },
 {
+"arq": "f-tjro21-07adb",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Médico Psiquiatra",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Médico Psiquiatra",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Medico_Psiquiatra(AJ-MPS)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-tceto22-cf885",
 "nome": "FGV, 2022, Tribunal de Contas do Tocantins, Assistente de Controle Externo",
 "banca": "FGV",
@@ -32450,25 +32271,6 @@
 "uf": "Bahia"
 },
 {
-"arq": "f-pmp21-002-5ec0b",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Enfermagem",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Enfermagem",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns33-professor-educacao-basica-ii-enfermagem-e2ns33-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-prefcaraguatatuba-3-05488",
 "nome": "FGV, 2024, Prefeitura de Caraguatatuba, Analista Ambiental",
 "banca": "FGV",
@@ -32526,6 +32328,26 @@
 ],
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Pará"
+},
+{
+"arq": "f-pmesqos2022-f1dc8",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Cancerologia Clínica",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Cancerologia Clínica",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_cancerologia_clinicacns102_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-cdeputados23-4-fd4dd",
@@ -32966,25 +32788,6 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá"
-},
-{
-"arq": "f-pmp21-002-07799",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Cirurgião Dentista Plantonista",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Cirurgião Dentista Plantonista",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns06-cirurgiao-dentista-plantonista-e2ns06-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-pgm-22b3a",
@@ -33462,25 +33265,6 @@
 ],
 "car": "Prefeituras",
 "uf": "Minas Gerais"
-},
-{
-"arq": "f-pmp21-001-3ec9f",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Técnico de Saúde Bucal",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Técnico de Saúde Bucal",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm09-tecnico-de-saude-bucal-e1nm09-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-tjms25-685ea",
@@ -34364,25 +34148,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-87c32",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Cirurgião Dentista Plantonista, Especialista em necessidades especiais",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Cirurgião Dentista Plantonista, Especialista em necessidades especiais",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns08-cirurgiao-dentista-plantonista-especialista-em-necessidades-especiais-e2ns08-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-smfcuiaba24-ccbb6",
 "nome": "FGV, 2024, Secretaria Municipal de Fazenda de Cuiabá, Auditor Fiscal Tributário da Receita Municipal - Direito/Processo Tributário (Tarde)",
 "banca": "FGV",
@@ -35107,25 +34872,6 @@
 ],
 "car": "Magistratura",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-d1b8f",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Supervisor Educacional",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Supervisor Educacional",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns45-supervisor-educacional-e2ns45-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-smfrj-apo-e7932",
@@ -35910,6 +35656,26 @@
 "uf": "Rondônia"
 },
 {
+"arq": "f-pmesqos2022-c8b33",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Clínico Geral",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Clínico Geral",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_clinico_geral_clinica_medica_spacns105_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-inea13-090f1",
 "nome": "FGV, 2013, Instituto Estadual do Ambiente, Médico Veterinário",
 "banca": "FGV",
@@ -36649,25 +36415,6 @@
 "uf": "Rio Grande do Sul"
 },
 {
-"arq": "f-pmp21-001-03ff6",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Fiscal Sanitário",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Fiscal Sanitário",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm04-fiscal-sanitario-e1nm04-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-tjro-67c5a",
 "nome": "FGV, 2015, Tribunal de Justiça de Rondônia, Analista Judiciário, Psicólogo",
 "banca": "FGV",
@@ -36960,44 +36707,6 @@
 "uf": "Espírito Santo"
 },
 {
-"arq": "f-epe22-31169",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Transmissão de Energia",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Transmissão de Energia",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_transmissao_de_energians130_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-25b38",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - História",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - História",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns37-professor-educacao-basica-ii-historia-e2ns37-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-smesaolourencodamata24-825d3",
 "nome": "FGV, 2024, Secretaria Municipal de Educação de São Lourenço da Mata, Professor de Ciências",
 "banca": "FGV",
@@ -37150,25 +36859,6 @@
 ],
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia"
-},
-{
-"arq": "f-pmp21-002-13998",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Cirurgião Dentista Plantonista, Especialista em Cirurgia, Traumatologia Buco-maxilofacial",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Cirurgião Dentista Plantonista, Especialista em Cirurgia, Traumatologia Buco-maxilofacial",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns07-cirurgiao-dentista-plantonista-especialista-em-cirurgia-traumatologia-buco-maxilofacial-e2ns07-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-prefcaraguatatuba-1-41cc8",
@@ -38067,25 +37757,6 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-bfb2f",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Auditor Fiscal Tributário",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Auditor Fiscal Tributário",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns04-auditor-fiscal-tributario-e2ns04-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-alba-7d648",
@@ -39330,25 +39001,6 @@
 "uf": "São Paulo"
 },
 {
-"arq": "f-pmp21-001-02788",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Guarda Patrimonial",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Guarda Patrimonial",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm05-guarda-patrimonial-e1nm05-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-aleam25-72a0e",
 "nome": "FGV, 2025, Assembleia Legislativa do Amazonas, Analista Legislativo - Médico - Cardiologista",
 "banca": "FGV",
@@ -40401,25 +40053,6 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-17b3e",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Português",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Português",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns41-professor-educacao-basica-ii-portugues-e2ns41-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-prefcaraguatatuba-3-b4201",
@@ -41519,6 +41152,25 @@
 "uf": "São Paulo"
 },
 {
+"arq": "f-tjro21-791ab",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Oficial de Justiça",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Oficial de Justiça",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Oficial_de_Justica(AJ-OFC)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-smsnovaiguacu-d2860",
 "nome": "FGV, 2025, Secretaria Municipal de Saúde de Nova Iguaçu, Fiscal Sanitário - Medicina Veterinária",
 "banca": "FGV",
@@ -41769,25 +41421,6 @@
 "uf": "Pernambuco"
 },
 {
-"arq": "f-pmp21-002-4c378",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Inglês",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Inglês",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns39-professor-educacao-basica-ii-ingles-e2ns39-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-trf1servidor24-76772",
 "nome": "FGV, 2024, Tribunal Regional Federal da 1ª Região, Analista Judiciário, Área Apoio Especializado, Especialidade Medicina (Ortopedia)",
 "banca": "FGV",
@@ -41824,6 +41457,26 @@
 ],
 "car": "Educação",
 "uf": "Rio Grande do Norte"
+},
+{
+"arq": "f-pmesqos2022-ae918",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Farmacêutico PM Estagiário",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Farmacêutico PM Estagiário",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_farmaceutico_pm_estagiariocns401_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-dpe-ro-e3b21",
@@ -43468,25 +43121,6 @@
 "uf": "Tocantins"
 },
 {
-"arq": "f-pmp21-002-c78cd",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Coordenador Pedagógico",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Coordenador Pedagógico",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns10-coordenador-pedagogico-e2ns10-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-cgesp2025-81c83",
 "nome": "FGV, 2025, Controladoria Geral do Estado de São Paulo, Obras e Concessões",
 "banca": "FGV",
@@ -43714,25 +43348,6 @@
 ],
 "car": "Tribunais: analista e técnico",
 "uf": "Bahia"
-},
-{
-"arq": "f-pmp21-002-0bb97",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Advogado do CREAS",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Advogado do CREAS",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns01-advogado-do-creas-e2ns01-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-ebserh24-3-31b9e",
@@ -43980,25 +43595,6 @@
 ],
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia"
-},
-{
-"arq": "f-pmp21-002-c26d9",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Biólogo",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Biólogo",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns05-biologo-e2ns05-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-mpal-35898",
@@ -44743,25 +44339,6 @@
 "uf": "São Paulo"
 },
 {
-"arq": "f-pmp21-001-2459a",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Agente de Apoio Administrativo",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Agente de Apoio Administrativo",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm01-agente-de-apoio-administrativo-e1nm01-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-tcepa24-28e3d",
 "nome": "FGV, 2024, Tribunal de Contas do Pará, Auditor de Controle Externo - Fiscalização - Engenharia Civil",
 "banca": "FGV",
@@ -45280,25 +44857,6 @@
 ],
 "car": "Ministério Público: servidores",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-5a0dc",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica I",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica I",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns27-professor-educacao-basica-i-e2ns27-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-inpe23-1-0794f",
@@ -45920,25 +45478,6 @@
 ],
 "car": "Controladorias",
 "uf": "Paraíba"
-},
-{
-"arq": "f-pmp21-002-78df8",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Educação Física",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Educação Física",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns32-professor-educacao-basica-ii-educacao-fisica-e2ns32-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-cdeputados23-4-a906a",
@@ -47093,6 +46632,26 @@
 "uf": "Espírito Santo"
 },
 {
+"arq": "f-pmesqos2022-b41c6",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Endoscopia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Endoscopia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_endoscopiacns106_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-prefcaraguatatuba-3-099bf",
 "nome": "FGV, 2024, Prefeitura de Caraguatatuba, Educador Social",
 "banca": "FGV",
@@ -47913,25 +47472,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-25d9c",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Arte",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Arte",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns28-professor-educacao-basica-ii-arte-e2ns28-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-tcepe-56ffa",
 "nome": "FGV, 2025, Tribunal de Contas de Pernambuco, Analista de Gestão - Julgamento",
 "banca": "FGV",
@@ -48336,6 +47876,25 @@
 ],
 "car": "Prefeituras",
 "uf": "Bahia"
+},
+{
+"arq": "f-tjro21-0bb94",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista de Tecnologia da Informação - Desenvolvimento de Sistemas",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista de Tecnologia da Informação - Desenvolvimento de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Analista_de_Sistemas_e_Analista_de_Tecnologia_da_Informacao_-_Desenvolvimento_de_Sistemas(AJ-ANS)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
 },
 {
 "arq": "f-tceto22-90dc9",
@@ -49082,25 +48641,6 @@
 "uf": "Bahia"
 },
 {
-"arq": "f-pmp21-002-ab0cb",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Informática",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Informática",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns38-professor-educacao-basica-ii-informatica-e2ns38-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-amazul-b2fe2",
 "nome": "FGV, 2026, Amazônia Azul Tecnologias de Defesa S.A., Técnico Industrial/Estruturas",
 "banca": "FGV",
@@ -49445,25 +48985,6 @@
 ],
 "car": "Defensoria Pública: servidores",
 "uf": "Rio de Janeiro"
-},
-{
-"arq": "f-pmp21-002-fcebd",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Fisioterapeuta",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Fisioterapeuta",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns19-fisioterapeuta-e2ns19-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-codemig-2ff50",
@@ -49821,6 +49342,26 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional"
+},
+{
+"arq": "f-pmesqos2022-eb841",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Neurologia Clínica",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Neurologia Clínica",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_neurologia_clinicacns114_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-stn-e4bc4",
@@ -51991,25 +51532,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-f4226",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Enfermeiro",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Enfermeiro",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns13-enfermeiro-e2ns13-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-cprm-0d40c",
 "nome": "FGV, 2025, Companhia de Pesquisa de Recursos Minerais, Analista em Geociências - Educação",
 "banca": "FGV",
@@ -52664,25 +52186,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-b29f0",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Psicólogo",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Psicólogo",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns44-psicologo-e2ns44-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-smacanaacarajas24-95805",
 "nome": "FGV, 2025, Prefeitura de Canaã dos Carajás, Agente de Serviços Técnicos Agropecuários",
 "banca": "FGV",
@@ -52741,25 +52244,6 @@
 ],
 "car": "Bancos e fundos",
 "uf": "Nacional"
-},
-{
-"arq": "f-pmp21-002-e7f33",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Sociologia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Sociologia",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns43-professor-educacao-basica-ii-sociologia-e2ns43-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-mpsc22-e4ca1",
@@ -53011,6 +52495,25 @@
 "uf": "Bahia"
 },
 {
+"arq": "f-tjro21-364ed",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Administrador",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Administrador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Administrador(AJ-ADM)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-amazul-5b73f",
 "nome": "FGV, 2026, Amazônia Azul Tecnologias de Defesa S.A., Técnico de Secretariado",
 "banca": "FGV",
@@ -53165,6 +52668,26 @@
 ],
 "car": "Saúde",
 "uf": "Tocantins"
+},
+{
+"arq": "f-pmesqos2022-c3700",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Anestesiologia",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Anestesiologia",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_anestesiologiacns101_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-alba-784cc",
@@ -54129,25 +53652,6 @@
 "uf": "Rondônia"
 },
 {
-"arq": "f-pmp21-002-43b1d",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Educação Especial",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Educação Especial",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns31-professor-educacao-basica-ii-educacao-especial-e2ns31-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-dpe-ro-f221c",
 "nome": "FGV, 2015, Defensoria Pública de Rondônia, Técnico em Audiovisual",
 "banca": "FGV",
@@ -54801,6 +54305,26 @@
 "uf": "Bahia"
 },
 {
+"arq": "f-pmesqos2022-27a6b",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Cirurgia Geral",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Cirurgia Geral",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_cirurgia_geralcns104_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
+},
+{
 "arq": "f-mpes26-b17c0",
 "nome": "FGV, 2026, Ministério Público do Espírito Santo, Agente Técnico - Enfermeiro",
 "banca": "FGV",
@@ -55427,25 +54951,6 @@
 ],
 "car": "Poder Legislativo",
 "uf": "Bahia"
-},
-{
-"arq": "f-pmp21-002-7a994",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Terapeuta Ocupacional",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Terapeuta Ocupacional",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns46-terapeuta-ocupacional-e2ns46-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-seemg23-64fab",
@@ -56090,44 +55595,6 @@
 "uf": "Nacional"
 },
 {
-"arq": "f-pmp21-002-ee86c",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Biologia",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Biologia",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns29-professor-educacao-basica-ii-biologia-e2ns29-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
-"arq": "f-pmp21-001-fc903",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Técnico de Análises Clínicas",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Técnico de Análises Clínicas",
-"nivel": "Fundamental",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/001",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e1nm06-tecnico-de-analises-clinicas-e1nm06-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e1_gabarito_definitivo_nm_e_nf.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
-},
-{
 "arq": "f-funarte-73665",
 "nome": "FGV, 2014, Fundação Nacional de Artes, PTS, Cenógrafo",
 "banca": "FGV",
@@ -56282,6 +55749,25 @@
 "uf": "Espírito Santo"
 },
 {
+"arq": "f-tjro21-799bf",
+"nome": "FGV, 2021, Tribunal de Justiça de Rondônia, Analista Judiciário - Assistente Social",
+"banca": "FGV",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2021,
+"dt": "2021-11-03",
+"cargo": "Analista Judiciário - Assistente Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjro21",
+"pdf": "http://netstorage.fgv.br/tjro21/Analista_Judiciario_-_Assistente_Social(AJ-ASS)_Tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjro2021_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia"
+},
+{
 "arq": "f-tjesnotarial25-15a1c",
 "nome": "FGV, 2025, Tribunal de Justiça do Espírito Santo, Atividade Notarial e de Registro - Provimento",
 "banca": "FGV",
@@ -56337,25 +55823,6 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá"
-},
-{
-"arq": "f-epe22-e7301",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Economia de Energia",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Economia de Energia",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
 },
 {
 "arq": "f-alerj2025-1-3516d",
@@ -57892,25 +57359,6 @@
 "uf": "Minas Gerais"
 },
 {
-"arq": "f-epe22-a764b",
-"nome": "FGV, 2022, Empresa de Pesquisa Energética, Analista de Pesquisa Energética - Petróleo - Exploração e Produção",
-"banca": "FGV",
-"org": "Empresa de Pesquisa Energética",
-"ano": 2022,
-"dt": "2022-04-05",
-"cargo": "Analista de Pesquisa Energética - Petróleo - Exploração e Produção",
-"nivel": "Superior",
-"at": "Administrativa",
-"pag": "https://conhecimento.fgv.br/concursos/epe22",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_petroleo_-_exploracao_e_producaons160_tipo_1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/epe2022_gabarito_definitivo.pdf"
-],
-"car": "Empresas públicas e outros órgãos",
-"uf": "Nacional"
-},
-{
 "arq": "f-sesmt23-025e5",
 "nome": "FGV, 2024, Secretaria de Estado de Saúde de Mato Grosso, Administrador Hospitalar (Gestão Hospitalar)",
 "banca": "FGV",
@@ -57984,25 +57432,6 @@
 ],
 "car": "Prefeituras",
 "uf": "Bahia"
-},
-{
-"arq": "f-pmp21-002-ec3ec",
-"nome": "FGV, 2021, Prefeitura de Paulínia, Professor Educação Básica II - Química",
-"banca": "FGV",
-"org": "Prefeitura de Paulínia",
-"ano": 2021,
-"dt": "2021-11-30",
-"cargo": "Professor Educação Básica II - Química",
-"nivel": "Superior",
-"at": "Municipal",
-"pag": "https://conhecimento.fgv.br/concursos/pmp21/002",
-"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021-e2ns42-professor-educacao-basica-ii-quimica-e2ns42-tipo-1.pdf",
-"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf",
-"gabs": [
-"https://conhecimento.fgv.br/sites/default/files/concursos/paulinia2021e2_gabarito_definitivo.pdf"
-],
-"car": "Prefeituras",
-"uf": "São Paulo"
 },
 {
 "arq": "f-cgepb23-0a344",
@@ -58406,6 +57835,26 @@
 ],
 "car": "Empresas públicas e outros órgãos",
 "uf": "Rondônia"
+},
+{
+"arq": "f-pmesqos2022-3e2ec",
+"nome": "FGV, 2022, Polícia Militar de São Paulo, 2º Tenente Médico PM Estagiário - Medicina Intensiva",
+"banca": "FGV",
+"org": "Polícia Militar de São Paulo",
+"ano": 2022,
+"dt": "2022-11-06",
+"cargo": "2º Tenente Médico PM Estagiário - Medicina Intensiva",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://conhecimento.fgv.br/concursos/pmesqos2022",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_medico_medicina_intensiva_uticns111_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/retificacao_006-321-22_-_gabarito.pdf",
+"https://conhecimento.fgv.br/sites/default/files/concursos/doeco_38-321-22_-_gabarito_definitivo_ed._2.321.22_of_med.pdf"
+],
+"car": "Polícia Militar e Bombeiros",
+"uf": "São Paulo"
 },
 {
 "arq": "f-pgmcmrio-6185e",
