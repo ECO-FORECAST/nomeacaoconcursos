@@ -60,7 +60,7 @@ jobs:
           path: saida
   junta:
     needs: [lista, le]
-    if: always() && needs.le.result != 'skipped'
+    if: always() && needs.lista.result == 'success' && (needs.le.result != 'skipped' || github.event_name == 'push')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
