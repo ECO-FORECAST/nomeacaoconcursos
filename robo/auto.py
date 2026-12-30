@@ -66,13 +66,16 @@ def antigos(ja):
     print(len(L),'concursos do acervo antigo',flush=True)
     def um(z):
         h,a=z
-        for i in(1,2,3):
+        for i in(1,2):
+            lento=0
             for f in('/','/default.asp','/index.asp'):
                 try:
-                    r=pega(CDN+h+f,40).decode('latin-1')
+                    with urllib.request.urlopen(urllib.request.Request(CDN+urllib.parse.quote(h)+f,headers={'User-Agent':provas.UA}),timeout=25) as r:r=r.read().decode('latin-1')
                     if 'arquivos/' in r:return h,a,r
-                except Exception:pass
-            time.sleep(4*i)
+                except urllib.error.HTTPError:pass          # página que não existe mais ou quebrada no servidor deles
+                except Exception:lento=1
+            if not lento:break
+            time.sleep(4)
         return h,a,''
     with ThreadPoolExecutor(3) as X:
         for h,a,r in X.map(um,L):
