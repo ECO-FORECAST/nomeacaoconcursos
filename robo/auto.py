@@ -146,6 +146,67 @@ def le(i,n):
         except Exception as e:r['e']='ERRO '+repr(e)[:200]
         R[f['arq']]=r;json.dump(R,open(f'saida/rel-{i}.txt','w'),ensure_ascii=False)
     ok=[r for r in R.values() if r.get('q')];print(f"{len(R)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {time.time()-T0:.0f} s")
+# fichas com o gabarito trocado ou só preliminar, achadas na conferência geral de 30/12
+EXC={'a-ebserh-18-medica-c55':'caderno de outro cargo','a-pc-pb-21-c3':'gabarito de outra prova','a-pref-piresrio-go-21-c4-2':'gabarito preliminar','a-pref-piresrio-go-21-c1-2':'gabarito preliminar','a-anp-22-pss-c1':'gabarito preliminar'}
+CAR=re.compile('[\u0400-\u1cff\u2500-\u25ce\u25d0-\u266c\u266e-\u2e39\u2e3b-\ufaff\ufb07-\uffff]')
+TIT=re.compile(r'^(?:(?:[A-ZÀ-Ý()\[\],/–-]{2,}|[EO]|\d{1,2})\s+){2,}(?=[A-ZÀ-Ý][a-zà-ý]|À |A |O )')
+def faxina(q,auto):
+    """tira o que é da página e não da questão; devolve o motivo quando a questão não se salva"""
+    def f(t):
+        t=(t or '').replace('\u2e3a','—').replace('ﬁ','fi').replace('ﬂ','fl').replace('●','•')
+        t=re.sub(r'(?:CEBRASPE|CESPE(?: ?\| ?CEBRASPE)?) – [^\n]{0,60}?(?:Aplicação|Edital): ?\d{4}','',t);t=re.sub(r'\|\|[^|\n]{0,40}\|\||\b\d*N\d+\|\||\|\|\d\w*\b','',t)
+        return re.sub(r'[ \t]{2,}',' ',t).strip()
+    tx=f(q.get('tx'));m=re.match(r'[\s\S]{0,900}?-- ?',tx)
+    if m and re.search(r'ESPEC[ÍI]FICOS|B[ÁA]SICOS|CONHECIMENTOS|PROVA|[Ff]olha de|^-- ?$',m[0]+tx[m.end():m.end()+20]):tx=tx[m.end():]
+    m=TIT.match(tx)
+    if m and len(re.findall(r'[A-ZÀ-Ý]{4,}',m[0])):tx=tx[m.end():]
+    tx=re.sub(r'(?:\n(?:\w ){1,}\w)+$','',tx.strip()).strip();tx='' if re.fullmatch(r"[A-ZÀ-Ý\W\d]{0,80}",tx) else tx
+    a=(q.get('tx') or '',q['q'],list(q.get('o') or []));q['q']=re.split(r'\s*\bJUSTIFICATIVA\b',f(q['q']))[0].strip()
+    if q.get('o'):q['o']=[re.split(r'\s*\bJUSTIFICATIVA\b',f(x))[0].strip() for x in q['o']]
+    if tx!=(q.get('tx') or ''):q['tx']=tx
+    q['_m']=(q.get('tx') or '',q['q'],list(q.get('o') or []))!=a
+    if not auto:return ''
+    t=' '.join([tx,q['q'],*(q.get('o') or [])]);L=[x for x in tx.split('\n') if x.strip()]
+    if 'JUSTIFICATIVA' in tx or re.search(r'[Ff]olha de [Rr]esposta',tx):return 'instrução ou justificativa no texto'
+    if CAR.search(t):return 'símbolo'
+    if len(q['q'])<(8 if q.get('o') else 30) or not q.get('o') and not re.search(r'[.?!”"\')]$',q['q']):return 'cortada'
+    if q.get('o') and not all(q['o']):return 'alternativa vazia'
+    if q.get('o') and not tx and re.match(r'[a-zà-ÿ,.;)]',q['q']):return 'tabela ou código colado'
+    if re.search(r'(?<![\w.])(?:R?\$? ?\d[\d.]*(?:,\d+)?%?\s+){6}',t):return 'tabela'
+    if '-----' in t or '{{' in t or re.search(r'(?:[{};]\s*){3}',t):return 'código'
+    if len(L)>5 and sorted(len(x) for x in L)[len(L)//2]<46 and not re.search(r'^[IVX]+\b|^\W',L[1]):return 'verso ou tabela'
+    return ''
+def materias(diz=print):
+    """aprende com as questões em que o próprio comando diz a matéria e completa as que ficaram sem; só aplica com acerto medido de 95%"""
+    import numpy as np,cmd_mat,materia
+    from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
+    from sklearn.linear_model import SGDClassifier
+    X=[];Y=[];Z=[];A=[];R=[];visto=set()
+    for f in sorted(glob.glob('questoes/a-*.json')):
+        for i,q in enumerate(json.load(open(f))['itens']):
+            t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);m=q['m'];sem_m=m in('Conhecimentos específicos',materia.DUV);h=hashlib.sha1(t.encode()).hexdigest()
+            if sem_m:R.append((f,i,t,hashlib.sha1((q.get('tx') or t).encode()).hexdigest()))
+            elif h not in visto and not q.get('w'):visto.add(h);X.append(t);Y.append(m);A.append(f)
+    if not R:return
+    from collections import Counter
+    C=Counter(Y);K=[i for i,y in enumerate(Y) if C[y]>=60];X=[X[i] for i in K];Y=np.array([Y[i] for i in K]);A=[A[i] for i in K]
+    V=HashingVectorizer(ngram_range=(1,2),n_features=2**20,alternate_sign=False,strip_accents='unicode',norm=None,binary=True);T=TfidfTransformer(sublinear_tf=True);M=T.fit_transform(V.transform(X))
+    gr=np.array([int(hashlib.sha1(a.encode()).hexdigest(),16)%5==0 for a in A]);nv=lambda:SGDClassifier(loss='modified_huber',alpha=2e-5,max_iter=12,class_weight='balanced',random_state=1,n_jobs=-1)
+    c=nv().fit(M[~gr],Y[~gr]);P=c.predict_proba(M[gr]);j=P.argmax(1);ce=P[np.arange(len(j)),j];ok=c.classes_[j]==Y[gr]
+    lim=next((k for k in(.5,.6,.7,.8,.9,.95,.98) if (ce>=k).sum()>50 and ok[ce>=k].mean()>=.95),1.01);diz('matérias: treino',len(Y),'teste',int(gr.sum()),'acerto geral',round(float(ok.mean()),3),'certeza mínima',lim,'cobre',round(float((ce>=lim).mean()),2),'acerto nela',round(float(ok[ce>=lim].mean()),3) if (ce>=lim).any() else '')
+    if lim>1:return
+    c=nv().fit(M,Y);P=c.predict_proba(T.transform(V.transform([r[2] for r in R])));G={}
+    for k,r in enumerate(R):G.setdefault((r[0],r[3]),[]).append(k)
+    for l in G.values():P[l]=P[l].mean(0)          # itens do mesmo comando são da mesma matéria
+    por={};n=0
+    for k,r in enumerate(R):
+        x=int(P[k].argmax())
+        if P[k,x]>=lim:por.setdefault(r[0],{})[r[1]]=str(c.classes_[x]);n+=1
+    for f,d in por.items():
+        J=json.load(open(f))
+        for i,m in d.items():J['itens'][i].update(m=m,w=1)
+        json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    diz('matérias completadas:',n,'de',len(R))
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
@@ -161,14 +222,31 @@ def junta():
                 if q.get('m'):continue
                 h=len(LEI.findall(TX[i]));q['m']=cmd_mat.comando(q) or OU[i] or (m if c>=max(LIM,.9) and (h>=2 or dr and h) else '') or cmd_mat.comando(q,True) or (ar if ar and not h else '' if h else 'Conhecimentos específicos') or materia.DUV
             json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'))
+    for a,m in EXC.items():FE[a]={'v':VA,'e':m}
+    mot={}
+    for f in sorted(glob.glob('questoes/*.json')):
+        J=json.load(open(f))
+        if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
+        a=os.path.basename(f)[:-5];N=[];mu=0
+        for q in J['itens']:
+            r=faxina(q,a.startswith('a-'));mu|=q.pop('_m',False)
+            if r:mot[r]=mot.get(r,0)+1;mu=1
+            else:N.append(q)
+        if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+        if a in FE and FE[a].get('q'):FE[a]['q']=len(N)
+        if a in FE and len(N)<8:FE[a]={'v':VA,'e':'sobrou pouco: '+str(len(N))}
+    print('faxina:',mot)
     for a,r in FE.items():
         if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')
-    json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0);provas.indice()
+    json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
+    try:materias()
+    except Exception as e:print('matérias: não rodou',repr(e)[:300])
+    provas.indice()
     ok=[r for r in FE.values() if r.get('q')];er={}
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('fora',0) for r in FE.values())} itens deixados de fora\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('fora',0) for r in FE.values())} itens deixados de fora\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()
