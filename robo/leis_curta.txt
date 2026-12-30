@@ -1,6 +1,5 @@
-2026-12-29: 0 aprovadas, 1 reprovadas, 0 não abriram
+2026-12-29: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Instrução Normativa TST 39/2016 CPC no Processo do Trabalho [18 partes, até ['18']] ['sem assinatura no fim'] ver: [] letras 12656 de 12656 fora da conta []
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -20,4 +19,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-
+OK  Instrução Normativa TST 39/2016 CPC no Processo do Trabalho [18 partes, até ['18']] [] ver: [] letras 12656 de 12687 fora da conta []
