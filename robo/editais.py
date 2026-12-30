@@ -113,7 +113,12 @@ def estado(org, extra='', padrao=''):
 FED = re.compile(r'universidade federal|instituto federal|\bif[a-z]{1,4}\b|\buf[a-z]{1,4}\b|conselho (regional|federal|nacional)|\b(cre|co|cr|ca)[a-z]{1,4}[-/ ](\d|[a-z]{2}\b)|\btr[fte]\b ?-?\d|tribunal regional|receita federal|marinha|exercito|aeronautica|policia federal|rodoviaria federal|ministerio|agencia nacional|agencia brasileira|senado|camara dos deputados|\b(anpd|cgu|tcu|stf|stj|tst|agsus|ibge|inss|abin|ebserh|embrapa|petrobras|transpetro|caixa economica|banco do brasil|banco central|inb|mpu|dpu|agu)\b')
 MUN = re.compile(r'municip|prefeitura|camara d|camara mun|vereadores|guarda civil|\bsaae\b|consorcio (public|intermun)|autarquia mun|previdencia d')
 FORA = re.compile(r'residencia|estagi|vestibular|jovem aprendiz|menor aprendiz|mestrado|doutorado|pos-graduacao|conselho tutelar|escolha suplementar|exame de (suficiencia|aptidao)|heteroidentifica|notari|cartori|processo seletivo interno|ensino em computacao|\benac\b|colegio')
-SEL = re.compile(r'processo seletivo|selecao (publica )?simplificada|seletivo|temporari|substituto')
+def salok(s):                                    # taxa de inscrição lida como salário não vai para o site
+    v = re.sub(r'[^\d,]', '', str(s or '')).replace(',', '.')
+    return '' if v and v.count('.') < 2 and float(v.strip('.') or 0) < 900 else s
+
+
+SEL = re.compile(r'processo seletivo|selecao (publica )?simplificada|seletivo|temporari|professor(es)?( \w+){0,3} substitut')
 SUP = re.compile(r'n[ií]vel superior|ensino superior|superior completo|curso superior|gradua[cç][aã]o (completa|em|de n)|diploma[^.]{0,40}(superior|gradua)|bacharel|licenciatura', re.I)
 
 
@@ -906,7 +911,7 @@ def main():
         if why == 'encerrado' and uf and ate and not FORA.search(sem(x['org'])) and (a or x.get('dou') or r.get('sup') or SUP.search(x['corpo'])):
             c = [n for n, _ in CARGOS if n in (r.get('cargos') or {})]
             cz = (a or {}).get('cargos') or (cg if len(cg) > 4 else '') or ', '.join(c[:1] + [n[0].lower() + n[1:] for n in c[1:4]]) + (' e outros' if len(c) > 4 else '')
-            ENC.append(dict(esf=esf, uf=uf, org=(a or {}).get('org') or limp, cargos=cz, vagas=x['vagas'], sal=x['sal'], de=de, ate=ate, banca=x['banca'], pag=x['pag'], ed=x['ed'], tipo='s' if x['tipo'] or SEL.search(sem(x['org'] + ' ' + x['corpo'][:260])) and 'concurso publico' not in sem(x['org']) else 'c', jur=1 if JUR & set(c) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad|promotor', sem(cz + ' ' + limp)) else 0))
+            ENC.append(dict(esf=esf, uf=uf, org=(a or {}).get('org') or limp, cargos=cz, vagas=x['vagas'], sal=salok(x['sal']), de=de, ate=ate, banca=x['banca'], pag=x['pag'], ed=x['ed'], tipo='s' if x['tipo'] or SEL.search(sem(x['org'] + ' ' + x['corpo'][:260])) and 'concurso publico' not in sem(x['org']) else 'c', jur=1 if JUR & set(c) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad|promotor', sem(cz + ' ' + limp)) else 0))
         if why:
             (duvida if why in ('sem prazo', 'sem estado', 'nome do órgão não ficou claro') else fora).append(f"{x['banca']} | {limp or x['org'][:60]} | {why} | {x['pag']}")
             continue
