@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get install -y -q poppler-utils && pip install -q playwright scikit-learn && python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y -q poppler-utils && pip install -q playwright scikit-learn && (for i in 1 2 3; do timeout 240 python -m playwright install --with-deps chromium && exit 0; done; exit 1)
       - run: python robo/provas.py
       - run: python robo/artigos.py
       - run: |
