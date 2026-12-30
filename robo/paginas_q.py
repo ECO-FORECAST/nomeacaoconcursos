@@ -11,7 +11,7 @@ import paginas as P
 
 R, SITE, mil, slug = P.RAIZ, P.SITE, P.mil, P.slug
 H = 'questoes-de-concurso/'
-LIMITE = int(os.environ.get('LIMITE_MB', '900')) * 10**6      # o GitHub Pages aceita até 1 GB no site inteiro
+LIMITE = int(os.environ.get('LIMITE_MB', '950')) * 10**6      # o GitHub Pages aceita até 1 GB no site inteiro
 POR, POR_PROVA, MINIMO = 12, 8, 20
 DUV = ('', 'A conferir', 'Outras')
 CSS = '''
@@ -67,7 +67,10 @@ def gera():
         g = G.setdefault(k, {'v': set(), 'x': []})
         if unico in g['v']: return
         g['v'].add(unico)
-        if len(g['x']) < 400: g['x'].append((p, z[0]))
+        if len(g['x']) < 400 and (k[0] not in 'ms' or QM[p['arq'], z[1]] >= 5): g['x'].append((p, z[0]))      # exemplo só de prova que cobra mesmo a matéria
+    QM = {}      # quantas questões de cada matéria a prova tem
+    for p in ix:
+        for z in rs['p'].get(p['arq'], []): QM[p['arq'], z[1]] = QM.get((p['arq'], z[1]), 0) + 1
     for p in ix:
         for z in rs['p'].get(p['arq'], []):
             u = z[4] if len(z) > 4 else (p['arq'], z[0]); m = rs['m'][z[1]]; s = rs['s'][z[2]] if z[2] >= 0 else ''
@@ -116,7 +119,7 @@ def gera():
     F = {c: limpa(h) for c, h in F.items()}
     novas = lambda L: '<ul class="li">' + ''.join(f'<li><a href="/prova/{p["arq"]}"><b>{E(p["org"])}</b><span>{E(p["cargo"])}, {E(p["banca"])}, {p["ano"]}</span></a></li>' for p in L) + '</ul>'
     # provas: das mais novas para as mais antigas, sem estourar o espaço do site
-    peso = sum(f.stat().st_size for f in R.rglob('*') if f.is_file() and '.git' not in f.parts and f.parts[len(R.parts)] not in ('prova', 'robo')) + sum(len(h.encode()) for h in F.values())
+    peso = sum(f.stat().st_size for f in R.rglob('*') if f.is_file() and '.git' not in f.parts and f.parts[len(R.parts)] != 'prova') + sum(len(h.encode()) for h in F.values())
     Q = {}; por = {}
     for p in ix: por.setdefault(p['org'], []).append(p)
     for p in ix:
