@@ -1,10 +1,10 @@
 faxina: {}
-2383 na lista, 2383 lidas, 2028 aprovadas, 97009 questões, 8889 itens deixados de fora
+3062 na lista, 2388 lidas, 2037 aprovadas, 97529 questões, 98 com recorte do caderno, 87 com a página do caderno, 29 na leitura nova
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
 21 sobrou pouco: #
-7 nança, e a ação (iv) é de caráter ambiental. CONHECIMENTOS E
 6 a-itaipu-#-c# | aviso da banca: nenhum //    # itens; # anul
+6 nança, e a ação (iv) é de caráter ambiental. CONHECIMENTOS E
 5 a-trf#-#-c# | aviso da banca: nenhum //    # itens; # anulad
 5 a-agsus-#-sesmt-c# | aviso da banca: nenhum //    gabarito i
 4 a-petrobras-#-ns-c# | aviso da banca: nenhum //    # itens; 
@@ -15,8 +15,6 @@ faxina: {}
 3 a-fub-#-c# | aviso da banca: nenhum //    # itens; # anulado
 3  e o artesão. CEBRASPE – SEBRAE – Edital: # CONHECIMENTOS ES
 3 a-slu-df-#-c# | aviso da banca: nenhum //    # itens; # anul
-2 a-udesc-#-c# | aviso da banca: nenhum //    # itens; # anula
-2 a-funpresp-#-exe-c# | aviso da banca: nenhum //    # itens; 
 2 a-tce-sc-#-auditor-c# | aviso da banca: nenhum //    # itens
 2 a-pc-df-#-adm-c# | aviso da banca: nenhum //    # itens; # a
 2 a-embrapa-#-o# | aviso da banca: nenhum //    # itens; # anu
@@ -40,7 +38,6 @@ faxina: {}
 2 a-anm-#-c# | aviso da banca: nenhum //    # itens; # anulado
 1 a-tc-df-#-auditor-sub-d#d# | aviso da banca: nenhum //    de
 1  es, com #,# mm de espessura e até #,# m² de área.; colunas 
-1 nenhum //    # itens; # anulados; # comentados; problemas: [
 1 a-funpresp-#-c# | aviso da banca: nenhum //    # itens; # an
 1 class Easy {'", "item #: 'WITH RECURSIVE t(n) AS ('", "item 
 1 ha que seja uma variável aleatória contínua com'", "item #: 
@@ -60,17 +57,16 @@ faxina: {}
 1 a-univesp-#-pss-#b# | aviso da banca: nenhum //    # itens; 
 1 item #: "guinte. SELECT nome FROM empregados WHERE nome like
 1 '", "item #: # alternativas: 'mar que a estatística \\x# \\x
+1 a-trf#-#-servidor-c# | aviso da banca: nenhum //    # itens;
+1 a-pc-se-#-c# | aviso da banca: nenhum //    # itens; # anula
+1 tens; # anulados; # comentados; problemas: ["item #: 'r igua
 
-a-udesc-26-c4 | a-udesc-26-c4 | aviso da banca: nenhum //    70 itens; 0 anulados; 0 comentados; problemas: ["item 51: ' 6,25 mA e uma resistência equivalente de Norton R N = 2 k\\uf057\\uf02e'", "item 54: 'Vs = 10 V.'", "item 56: comando '( ) ( 1 2 ) 3 1'", "item 57: comando 'e ( ) 1 1 1 3'"] 4
-a-sebrae-24-c11 | ntregas re', "item 1: 0 alternativas: 's sobre as demais parcelas da população.'", "item 2: 0 alternativas: 'rovocarem reações afetivas e passionais.'", "item 4: 0 alternativas: 'de.\\nC contraste.\\nD causa e consequência.'", "item 5: 0 alternativas: 'os.\\nInternet: <uel.br> (com adaptações).'"] 5
 a-tc-df-20-auditor-sub-d31d8 | , fora: [97] //    74 itens; 3 anulados; 0 comentados; problemas: ["item 141: 'rio, o nível de produção das firmas 1 e 2 será ଵ \\x08 , 1/2 . ଶ'", "item 146: 'ra prestação ( ) a ser paga pelo mutuário será equivalente a'", "item 147: ' ele nos primeiros seis meses de contrato será equivalente a'"] 3
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-inoversasul-24-c25 | sobrou pouco: 5
 a-trf6-24-c13 | ort java.io.*; class Easy {'", "item 111: 'WITH RECURSIVE t(n) AS ('", "item 112: 'ido em PostgreSQL 17, será o seguinte. resultado -----------'", "item 113: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'", "item 114: '. SET @ROWID ON IBGE = 3170206; DEL ON TABCIDADES IN @ROWID;'"] 5
-a-fub-18-c12 | : comando 'H 3 C–CH 2 –CH 2 –\\n–CH 3'", "item 103: comando 'H 3 C–CH 2 –CH 2 –\\n–CH 3'", "item 113: 'iciar o NVDA, utiliza-se o atalho formado pelas teclas § ¦ N'", "item 114: comando ', e .'", "item 115: 'a e fechá-lo executando-se o atalho formado pelas teclas ± s'", "item 116: comando 'e .'"] 7
 a-pf-25-c17 | iso da banca: nenhum //    24 itens; 1 anulados; 0 comentados; problemas: ["item 105: 'omponentes eletrônicos, a corrente I e a tensão V, para cada'", "item 106: 'inicial da partícula for diferente de zero, o seu período de'", "item 107: 'Se uma tensão V for aplicada entre os terminais A e B do'"] 3
 a-funpresp-21-c2 | problemas: ["item 59: '3 q 50 = 0,45.'", "item 76: 'a reserva matemática considerando-se a idade de \\x04 \\x05 \\x06 \\x05 1 é:'", "item 80: comando 'n n (xy) + n'", "item 89: 'i 2 < i 3 .'", "item 90: 'i 1 < i 2 .'", "item 92: '.'", "item 93: '.'", "item 96: comando 'm'", "item 97: comando 'm'"] 9
-a-funpresp-24-exe-c7 | so da banca: nenhum //    65 itens; 0 anulados; 0 comentados; problemas: ["item 62: 'so esteja vivo, o valor do seguro em anos. Nessa situação, o'", "item 64: 'de de que alguém que já viveu \\x07 anos irá sobreviver por mais'", "item 89: 'O valor presente atuarial do capital acumulado por Paulo'"] 3
 a-seduc-pi-25-professor-c12 | sobrou pouco: 4
 a-trf6-24-c22 | --------'", "item 103: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'", "item 104: 'ue os próximos itens, relativos aos serviços de autenticação'", "item 105: comando 'Keycloak e OAuth 2.0.'", "item 106: comando 'Keycloak e OAuth 2.0.'", "item 107: comando 'Keycloak e OAuth 2.0.'"] 8
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
