@@ -1,74 +1,26 @@
 {
 "_hist": {
-"v": 1
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/63/a3541fbb79ce333465d22f36a01bb780.pdf": {
-"v": 1,
-"tam": 88996,
-"leis": [
-"l10741",
-"cf",
-"l8080",
-"cdc",
-"d2181",
-"l8069",
-"ctb",
-"l13103"
-],
-"falta": [
-"Resolução 1/2001",
-"Lei municipal 860/1994",
-"Decreto 70.536/2018",
-"Portaria 48/2021",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Portaria 344/1998",
-"Lei Complementar municipal 49/2021"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
+"v": 2
 },
 "https://www.in.gov.br/web/dou/-/edital-progep-n-206/2026-750636227": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "2027-03-14",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/75/fd9f28489c0576cfbc7af90e7e0b9be5.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://arquivos-site.avalia.org.br/publicacoes/6472805e-0491-4fb4-9a55-884dcc8c0a03.pdf": {
-"v": 1,
+"v": 2,
 "tam": 3295,
 "leis": [],
 "falta": [],
 "mat": [],
 "prova": "2027-01-24",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf": {
-"v": 1,
+"v": 2,
 "tam": 138866,
 "leis": [
 "cf",
@@ -122,27 +74,16 @@
 "Estatística"
 ],
 "prova": "2027-05-16",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/104/ac71373d33f6800f1ca9ea63b68eebe5.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/362/bfc2a11e3dae884f65acfc795436f660.pdf": {
-"v": 1,
+"v": 2,
 "tam": 133868,
 "leis": [
 "l9394",
 "desarm",
 "l11343",
-"l10741",
-"cpp",
-"cf",
-"l12527",
 "d3298",
 "l13146",
 "ctb",
@@ -157,8 +98,6 @@
 "Portaria 1.151/2023",
 "Portaria 22/2016",
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Decreto 3.927/2001",
 "Portaria 2.436/2017",
 "Decreto 3.189/1999",
@@ -171,115 +110,29 @@
 "Legislação de Trânsito"
 ],
 "prova": "2027-01-24",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/98/a7f227a274468478aacadcc4541c2ba7.pdf": {
-"v": 1,
-"tam": 19596,
-"leis": [
-"l13709",
-"cf",
-"l9394",
-"l8069"
-],
-"falta": [
-"Decreto 848/2023"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/42/40a40d6e8b7fcfcae8d0e8de7c5cf19b.pdf": {
-"v": 1,
-"tam": 65605,
-"leis": [
-"l8069",
-"cf",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/70/53e79d68c0fd224ce52dccb9a75ec788.pdf": {
-"v": 1,
-"tam": 81237,
-"leis": [
-"l10741",
-"cf",
-"l8080",
-"cdc",
-"d2181",
-"ctb",
-"l13103",
-"l8069"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Decreto 4.279/2021",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei Complementar municipal 30/2019",
-"Lei 439/1970",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito",
-"Estatística"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf": {
-"v": 1,
+"v": 2,
 "tam": 202663,
 "leis": [
-"l13709",
 "l9394",
-"cpp",
 "l14735",
-"l12527",
-"desarm",
 "cpe",
 "cf",
 "l8072",
@@ -293,6 +146,7 @@
 "l11343",
 "l14344",
 "l9605",
+"desarm",
 "l12852",
 "l7960",
 "l9099",
@@ -301,6 +155,7 @@
 "l8987",
 "l11079",
 "l8429",
+"cpp",
 "l10741",
 "l9296",
 "l7492",
@@ -338,13 +193,7 @@
 "l6938"
 ],
 "falta": [
-"Lei estadual 14.538/2011",
-"Lei 14.538/2011",
-"Resolução 31/2022",
 "Resolução 8/2025",
-"Decreto 83.936/1979",
-"Lei 11.689/2008",
-"Lei 17.206/2021",
 "Lei 6.425/1972",
 "Lei 6.123/1968",
 "Lei Complementar 137/2008",
@@ -373,18 +222,11 @@
 "Estatística"
 ],
 "prova": "2027-03-14",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/52/2087bfe3fe7b075216d387fb87be5a2b.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/352/f021b6de6f03fedb12cb4a03a36a2d2a.pdf": {
-"v": 1,
+"v": 2,
 "tam": 58164,
 "leis": [
 "l13146",
@@ -405,16 +247,15 @@
 "Legislação de Trânsito"
 ],
 "prova": "2027-01-10",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://data.queridodiario.ok.org.br/3556602/2026-11-30/5344ce2785f642bd62702b09799da51d98ad96db.pdf": {
-"v": 1,
+"v": 2,
 "tam": 80878,
 "leis": [
 "cf",
 "csp",
-"l8069",
 "l8429",
 "l14230",
 "l12527",
@@ -433,6 +274,7 @@
 "l8742",
 "d6214",
 "l14601",
+"l8069",
 "l10741",
 "l13146",
 "l11340",
@@ -522,11 +364,11 @@
 "Estatística"
 ],
 "prova": "2027-01-31",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1305/b2b8f7a304f94306989a2e97c076dd52.pdf": {
-"v": 1,
+"v": 2,
 "tam": 360697,
 "leis": [
 "cf",
@@ -646,48 +488,11 @@
 "Estatística"
 ],
 "prova": "2027-04-18",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/71/57480cca4409bd44f5c4b9d3f50971bc.pdf": {
-"v": 1,
-"tam": 19198,
-"leis": [
-"l13709",
-"l8742",
-"l8069",
-"d9579"
-],
-"falta": [
-"Resolução 19/2024"
-],
-"mat": [
-"Contabilidade"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/27/ecc3a972b74af69791ddee4fcde670a8.pdf": {
-"v": 1,
-"tam": 58468,
-"leis": [
-"l10741",
-"cf",
-"l8069"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Portaria 8.070/2020"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf": {
-"v": 1,
+"v": 2,
 "tam": 45405,
 "leis": [
 "l9868",
@@ -762,53 +567,14 @@
 "Estatística"
 ],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/23/e60446d46b8ed54f54736548f6a002c9.pdf": {
-"v": 1,
-"tam": 79344,
-"leis": [
-"cf",
-"l8080",
-"l8069",
-"l10741",
-"cdc",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Lei Complementar 6/1998",
-"Lei 389/2013",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Lei Complementar 25/2007"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-PENDENCIAS.pdf": {
-"v": 1,
+"v": 2,
 "tam": 130322,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
 "cf",
-"d3298",
-"l13146",
-"d9508",
-"l7853",
-"d5296",
-"cp",
 "l14133",
 "lc101",
 "l8429",
@@ -858,13 +624,10 @@
 "l8072",
 "cdc",
 "l8069",
-"l13656",
+"l10741",
 "sv"
 ],
 "falta": [
-"Lei 13.872/2019",
-"Decreto 70.436/1972",
-"Lei municipal 333/2001",
 "Portaria 86/2026",
 "Lei municipal 815/2024",
 "Lei municipal 877/2026"
@@ -887,41 +650,35 @@
 "Estatística"
 ],
 "prova": "2027-02-14",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf": {
-"v": 1,
+"v": 2,
 "tam": 83916,
 "leis": [
-"desarm",
 "l9394",
-"l10741",
-"cpp",
-"l13709",
 "cf",
 "l8112",
 "l12527",
+"l13709",
 "cc"
 ],
 "falta": [
-"Decreto 9.739/2019",
-"Lei 11.689/2008"
+"Decreto 9.739/2019"
 ],
 "mat": [
 "Direitos Humanos",
 "Informática"
 ],
-"prova": "2027-04-07",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1350/a02622b6e69f4c6295809e961614cdf6.pdf": {
-"v": 1,
+"v": 2,
 "tam": 175695,
 "leis": [
-"l10741",
-"cpp",
 "cf",
 "l8069",
 "l9394",
@@ -938,13 +695,11 @@
 "cp",
 "l13431",
 "d6949",
-"l10436",
-"l13656"
+"l10436"
 ],
 "falta": [
 "Lei municipal 4.200/2023",
 "Lei municipal 2.914/2011",
-"Lei municipal 4.492/2025",
 "Lei municipal 2.912/2011",
 "Lei 15.100/2025",
 "Lei municipal 2.927/2011",
@@ -958,9 +713,7 @@
 "Decreto 5.626/2005",
 "Lei 11.769/2008",
 "Lei 13.278/2016",
-"Decreto 6.593/2008",
 "Decreto 11.016/2022",
-"Decreto 83.936/1979",
 "Lei 2.912/2011",
 "Lei 4.200/2023",
 "Lei municipal 4.470/2025"
@@ -971,11 +724,11 @@
 "Estatística"
 ],
 "prova": "2027-03-07",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf": {
-"v": 1,
+"v": 2,
 "tam": 122586,
 "leis": [
 "l9394",
@@ -984,7 +737,6 @@
 "cp",
 "l10436",
 "l10098",
-"l6001",
 "l13726"
 ],
 "falta": [
@@ -1010,60 +762,13 @@
 "Estatística"
 ],
 "prova": "2027-03-07",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/6/e32a4f1f398494c451ab75a7860c54a2.pdf": {
-"v": 1,
-"tam": 96503,
-"leis": [
-"cf",
-"cdc",
-"l8080",
-"d2181",
-"ctn",
-"l8069",
-"l10741",
-"ctb",
-"l13103",
-"l4320",
-"lc101"
-],
-"falta": [
-"Lei Complementar municipal 738/2012",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Lei Complementar 737/2011",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 635/2005",
-"Lei Complementar 717/2010",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/dpepb126/edital_de_abertura_dpepb_16_09_2026.pdf": {
-"v": 1,
+"v": 2,
 "tam": 168347,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
-"cp",
 "cf",
 "lc80",
 "cpb",
@@ -1074,6 +779,7 @@
 "adct",
 "l14133",
 "l8069",
+"l10741",
 "l7853",
 "l13146",
 "l11340",
@@ -1081,6 +787,7 @@
 "cpc",
 "desarm",
 "l11343",
+"cpp",
 "l13431",
 "l14344",
 "l13869",
@@ -1101,10 +808,6 @@
 "sv"
 ],
 "falta": [
-"Decreto 6.583/2008",
-"Decreto 7.875/2012",
-"Lei 14.423/2022",
-"Lei 11.689/2008",
 "Lei Complementar 205/2024",
 "Lei Complementar 58/2003",
 "Lei 12.594/1912",
@@ -1129,11 +832,11 @@
 "Contabilidade"
 ],
 "prova": "2027-02-28",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3074/anexos/e3894c97-4ef4-47fd-bbbb-a7030e8e5405.pdf": {
-"v": 1,
+"v": 2,
 "tam": 68440,
 "leis": [
 "l8429",
@@ -1153,17 +856,11 @@
 "cc",
 "cpc",
 "l12016",
-"ctn",
-"l6830",
 "dl4657",
 "l8906",
 "l4320",
 "ctb",
-"l13656",
-"l13146",
-"d3298",
-"l14126",
-"l12764"
+"l13146"
 ],
 "falta": [
 "Decreto-lei 9.295/1946",
@@ -1171,14 +868,7 @@
 "Decreto 10.278/2020",
 "Resolução 1.603/2020",
 "Resolução 1.590/2020",
-"Resolução 1.777/2025",
-"Lei 12.514/2011",
-"Lei 4.769/1965",
-"Decreto 6.593/2008",
-"Decreto 11.016/2022",
-"Decreto 83.936/1979",
-"Lei 14.768/2023",
-"Lei 14.705/2023"
+"Resolução 1.777/2025"
 ],
 "mat": [
 "Direito Administrativo",
@@ -1190,21 +880,17 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-04-28",
-"nl": 983,
+"prova": "2027-04-04",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/26/39b50c36736477a9830dc9d4c002d7f9.pdf": {
-"v": 1,
+"v": 2,
 "tam": 92203,
 "leis": [
 "l9394",
 "desarm",
-"l11343",
-"l10741",
-"cpp",
 "cf",
-"l12527",
 "l13709",
 "l8069",
 "l13146",
@@ -1212,8 +898,6 @@
 "l14113"
 ],
 "falta": [
-"Lei 12.546/2011",
-"Decreto 8.262/2014",
 "Decreto 3.927/2001",
 "Decreto 12.686/2025",
 "Decreto 12.773/2025",
@@ -1229,18 +913,18 @@
 "Estatística"
 ],
 "prova": "2027-01-24",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2578/c91846196426e192f6edd22a4eadcf1f.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf": {
-"v": 1,
+"v": 2,
 "tam": 43271,
 "leis": [
 "cf",
@@ -1266,29 +950,21 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.in.gov.br/web/dou/-/edital-n-29-de-3-de-dezembro-de-2026-748706238": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/11/0e31453b85591d2424e03487e0a8f37a.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/135/d7e79fc519edd89460221302fb843444.pdf": {
-"v": 1,
+"v": 2,
 "tam": 37962,
 "leis": [
 "cf",
-"cc",
 "ctb",
 "l8069",
 "l9394",
@@ -1300,18 +976,18 @@
 ],
 "mat": [],
 "prova": "2027-01-31",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/ee814583-51b8-425b-babc-8faed03ca293.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2589/70c6624a2a7cd186f8f1641dcb27eb26.pdf": {
-"v": 1,
+"v": 2,
 "tam": 104296,
 "leis": [
 "cf",
@@ -1385,60 +1061,11 @@
 "Estatística"
 ],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/65/926924efbef9bd36e37f9658cce1633d.pdf": {
-"v": 1,
-"tam": 43502,
-"leis": [
-"l10741",
-"cf",
-"l14133"
-],
-"falta": [
-"Lei municipal 1.285/1986",
-"Decreto 70.536/2018",
-"Portaria 41/2021",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002"
-],
-"mat": [
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/21/d207c5b755ebacc0c6acbfdfd39719f2.pdf": {
-"v": 1,
-"tam": 64059,
-"leis": [
-"l10741",
-"cf",
-"ctb",
-"l13103",
-"l8069"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/27/b611b62a5a1dfd71e1f5e99e0e295b85.pdf": {
-"v": 1,
+"v": 2,
 "tam": 51789,
 "leis": [
 "l13709",
@@ -1451,7 +1078,6 @@
 "d94406",
 "l8080",
 "l14133",
-"lc123",
 "l8429",
 "dl4657",
 "l6830",
@@ -1485,18 +1111,11 @@
 "Informática"
 ],
 "prova": "2027-02-14",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/28/1d4af2473d6765a27ae4d2a3800c16d4.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2590/73895c93022f89bea0734531d0df8053.pdf": {
-"v": 1,
+"v": 2,
 "tam": 139779,
 "leis": [
 "cf",
@@ -1587,145 +1206,45 @@
 "Contabilidade",
 "Estatística"
 ],
-"prova": "2027-03-10",
-"nl": 983,
+"prova": "2027-03-21",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
-"v": 1,
+"v": 2,
 "tam": 0,
-"prova": "2027-03-09",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/40/b6d390254d77615104ed7761e6f82ef4.pdf": {
-"v": 1,
-"tam": 41844,
-"leis": [
-"l10741",
-"cf"
-],
-"falta": [
-"Decreto 70.536/2018",
-"Decreto 796/2019"
-],
-"mat": [],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/97/9fe43cd389540660bc72462a0f7eb362.pdf": {
-"v": 1,
-"tam": 150816,
-"leis": [
-"l13709",
-"l13935",
-"cf",
-"l14133",
-"l8080",
-"l8142",
-"l11350",
-"l8069",
-"l10741",
-"cdc",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 13.935/2019",
-"Lei municipal 595/2021",
-"Lei 101/2000",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Resolução 588/2018",
-"Lei municipal 24/1997",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Lei Complementar municipal 755/2005",
-"Lei Complementar municipal 638/2023"
-],
-"mat": [
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/0cfbea46-4be5-4c19-9a20-b45361f8785e.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/120/50d876d0804ea1ca096b1f4506798e07.pdf": {
-"v": 1,
+"v": 2,
 "tam": 34810,
 "leis": [
-"l10741",
-"cf",
-"l13709",
 "l14133",
-"l12527"
+"l12527",
+"l13709",
+"cf"
 ],
 "falta": [
-"Lei Complementar 758/2009",
-"Decreto 70.536/2018",
-"Portaria 3/2026",
 "Lei Complementar municipal 758/2009"
 ],
 "mat": [],
 "prova": "2027-01-31",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/53/e58df4e0b9799467b88642fea5a3e1ed.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/13/400de4e49e4f1924355c5e7850a8c222.pdf": {
-"v": 1,
-"tam": 71781,
-"leis": [
-"l10741",
-"cf",
-"l8069",
-"ctb",
-"l13103"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf": {
-"v": 1,
+"v": 2,
 "tam": 145501,
 "leis": [
-"cp",
-"l11457",
-"l10741",
-"cpp",
-"l13709",
 "cf",
 "adct",
 "l11107",
@@ -1733,6 +1252,7 @@
 "l9784",
 "l8429",
 "l14133",
+"l13709",
 "l12527",
 "l6404",
 "lc105",
@@ -1741,12 +1261,10 @@
 "l8137",
 "l4729",
 "l8397",
-"l8212",
 "cc"
 ],
 "falta": [
 "Lei 10.593/2002",
-"Decreto 9.739/2019",
 "Portaria 647/2026",
 "Decreto 6.641/2008",
 "Decreto 13.195/2026"
@@ -1761,19 +1279,15 @@
 "Estatística"
 ],
 "prova": "2027-03-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/govba326/edital_de_abertura_de_inscricoes_analista_assistente_para_publicacao.pdf": {
-"v": 1,
+"v": 2,
 "tam": 106899,
 "leis": [
-"ctb",
 "l10741",
-"cpp",
 "cf",
-"l4375",
-"cp",
 "cba",
 "l12288",
 "l7716",
@@ -1799,12 +1313,9 @@
 "clt"
 ],
 "falta": [
-"Decreto 6.583/2008",
-"Decreto 7.875/2012",
-"Lei 11.689/2008",
-"Lei estadual 6.677/1994",
 "Lei estadual 13.182/2014",
 "Decreto estadual 15.353/2014",
+"Lei estadual 6.677/1994",
 "Lei estadual 11.357/2009",
 "Lei 14.133/2021",
 "Lei estadual 14.634/2023",
@@ -1833,22 +1344,14 @@
 "Estatística"
 ],
 "prova": "2027-04-25",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/5/8fff03977c84f66ceb17160dacbc1ce9.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/137/a773a3d71ded3054702b3d1d956b9cfa.pdf": {
-"v": 1,
+"v": 2,
 "tam": 49328,
 "leis": [
 "cf",
-"cc",
 "l14967",
 "cp",
 "cpp",
@@ -1863,130 +1366,21 @@
 ],
 "mat": [],
 "prova": "2027-02-21",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/47/dfee7df6541837dbbc7e6409fe865014.pdf": {
-"v": 1,
-"tam": 118791,
-"leis": [
-"l8069",
-"cf",
-"l8080",
-"l8142",
-"l11350",
-"l10741",
-"cdc",
-"ctn",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei municipal 1.447/2018",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2019",
-"Lei 13.595/2018",
-"Lei 907/1994",
-"Lei 1.117/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/37/54dc5deb41957f6ac1f4d7cfb2f36d8f.pdf": {
-"v": 1,
-"tam": 75841,
-"leis": [
-"l8069",
-"cf",
-"l8080",
-"l8142",
-"l11350",
-"l10741",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito",
-"Estatística"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/31/5f7779f759c0c106ebdba849bd1f9b81.pdf": {
-"v": 1,
-"tam": 46120,
-"leis": [
-"l10741",
-"cf"
-],
-"falta": [
-"Decreto 70.536/2018",
-"Portaria 7.417/2018"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/34/9f184ab071727df040f8c442aaa1bee8.pdf": {
-"v": 1,
-"tam": 37929,
-"leis": [
-"l10741",
-"cf"
-],
-"falta": [
-"Lei Complementar municipal 7/1998",
-"Decreto 70.536/2018",
-"Portaria 5/2018",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 15/1998"
-],
-"mat": [
-"Informática"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf": {
-"v": 1,
+"v": 2,
 "tam": 5503,
 "leis": [],
 "falta": [],
 "mat": [],
 "prova": "2027-01-31",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/807/concursos/39/anexos/f62368de-b785-4ae3-8a07-d0bbaf48bcca.pdf": {
-"v": 1,
+"v": 2,
 "tam": 124565,
 "leis": [
 "cf",
@@ -2006,7 +1400,6 @@
 "l12527",
 "l13709",
 "ctn",
-"l6830",
 "lc116",
 "l10098",
 "l13146",
@@ -2021,8 +1414,7 @@
 "l9795",
 "l9394",
 "l13005",
-"cp",
-"d3298"
+"cp"
 ],
 "falta": [
 "Lei 13.595/2018",
@@ -2039,8 +1431,7 @@
 "Lei 47/2018",
 "Lei 6.437/1977",
 "Decreto 9.013/2017",
-"Lei Complementar 49/2012",
-"Instrução Normativa 10/2015"
+"Lei Complementar 49/2012"
 ],
 "mat": [
 "Direito Administrativo",
@@ -2055,11 +1446,11 @@
 "Estatística"
 ],
 "prova": "2027-03-14",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2573/5ec37a9543900219070573aadc40152c.pdf": {
-"v": 1,
+"v": 2,
 "tam": 88810,
 "leis": [
 "cf",
@@ -2082,19 +1473,15 @@
 "Estatística"
 ],
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
-"v": 1,
+"v": 2,
 "tam": 109808,
 "leis": [
 "l9394",
-"l10741",
-"cpp",
 "cf",
-"l12527",
-"desarm",
 "d1171",
 "l8112",
 "l12813",
@@ -2103,6 +1490,7 @@
 "dl4657",
 "l13874",
 "l8429",
+"l12527",
 "d7724",
 "d7845",
 "l9986",
@@ -2117,9 +1505,6 @@
 "l14133"
 ],
 "falta": [
-"Decreto 9.739/2019",
-"Decreto 83.936/1979",
-"Lei 11.689/2008",
 "Lei 9.624/1998",
 "Resolução 18/2024",
 "Decreto 12.975/2026",
@@ -2134,12 +1519,12 @@
 "Direito do Consumidor",
 "Estatística"
 ],
-"prova": "2027-04-20",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://versatilsolucoesadm.com.br/arquivo.php?file=edital/1/52/023fb6e4735c5af98ea901be02563760.pdf": {
-"v": 1,
+"v": 2,
 "tam": 331358,
 "leis": [
 "cp",
@@ -2209,8 +1594,7 @@
 "Lei 14.572/2023",
 "Decreto 12.686/2025",
 "Decreto 12.773/2025",
-"Resolução 10/2005",
-"Lei 7.115/1983"
+"Resolução 10/2005"
 ],
 "mat": [
 "Direito Administrativo",
@@ -2224,11 +1608,11 @@
 "Estatística"
 ],
 "prova": "2027-02-14",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf": {
-"v": 1,
+"v": 2,
 "tam": 98483,
 "leis": [
 "cf",
@@ -2312,132 +1696,11 @@
 "Estatística"
 ],
 "prova": "2027-03-06",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/90/95cdd521d8109c810b40e313495afc5d.pdf": {
-"v": 1,
-"tam": 112614,
-"leis": [
-"l13709",
-"l11350",
-"l7498",
-"l8069",
-"cf",
-"l8080",
-"l8142",
-"l10741",
-"cdc",
-"ctn",
-"l4320",
-"lc101",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Resolução 588/2018",
-"Lei 348/2017",
-"Lei Complementar 357/2017",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/48/7827d881b991d67e205570f445555990.pdf": {
-"v": 1,
-"tam": 75118,
-"leis": [
-"cf",
-"cdc",
-"ctn",
-"l8080",
-"d2181",
-"l8069",
-"l9394",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 511/2024",
-"Lei Complementar 899/2016",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/24/36139f988de7224257a4df71abdbf3d2.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/92/0c39cbde8b23813e89cb1f7769d4875d.pdf": {
-"v": 1,
-"tam": 104162,
-"leis": [
-"l13709",
-"l11350",
-"cf",
-"l14133",
-"l8080",
-"l8142",
-"l8069",
-"l10741",
-"cdc",
-"l4320",
-"lc101",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 101/2000",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Resolução 588/2018",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direito Administrativo",
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/592/anexos/d5dac62b-72a8-45fe-9878-df7a85eb5756.pdf": {
-"v": 1,
+"v": 2,
 "tam": 54576,
 "leis": [
 "cf",
@@ -2485,11 +1748,11 @@
 "Informática"
 ],
 "prova": "2027-02-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/5b3399b4-0cd2-4655-8670-48752addab56.pdf": {
-"v": 1,
+"v": 2,
 "tam": 37700,
 "leis": [
 "l8069",
@@ -2518,8 +1781,7 @@
 "Resolução 600/2018",
 "Resolução 216/2004",
 "Portaria 3.390/2013",
-"Portaria 2.436/2017",
-"Decreto 11.016/2022"
+"Portaria 2.436/2017"
 ],
 "mat": [
 "Direito Administrativo",
@@ -2528,33 +1790,12 @@
 "Direito Penal",
 "Informática"
 ],
-"prova": "2027-03-02",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/60/6e4b736d9f1bed39b97e4d7f15d9e229.pdf": {
-"v": 1,
-"tam": 70091,
-"leis": [
-"l7498",
-"cf",
-"l8069"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002"
-],
-"mat": [
-"Medicina Legal",
-"Informática"
-],
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3081/anexos/8c2208c8-755a-487e-9d5f-26ccff83bdf0.pdf": {
-"v": 1,
+"v": 2,
 "tam": 285500,
 "leis": [
 "l11340",
@@ -2666,95 +1907,11 @@
 "Estatística"
 ],
 "prova": "2027-05-16",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/10/bce89fca3cbcac60a7417b15d8998df5.pdf": {
-"v": 1,
-"tam": 148038,
-"leis": [
-"cf",
-"l8080",
-"cdc",
-"ctn",
-"l8069",
-"l10741",
-"l10257",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito",
-"Estatística"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/99/fd1d50845ccb713038c4fa5ec80498b0.pdf": {
-"v": 1,
-"tam": 44145,
-"leis": [
-"l10741",
-"cf",
-"l13709",
-"l14133",
-"lc95"
-],
-"falta": [
-"Lei Complementar municipal 418/2012",
-"Decreto 70.536/2018",
-"Portaria 10/2023",
-"Lei 101/2000"
-],
-"mat": [
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/9/5d8c448710c8d157477767a0e7cbbc1c.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/39/ea17b3777a519404847c1bdccd00de51.pdf": {
-"v": 1,
-"tam": 67381,
-"leis": [
-"cf",
-"ctb",
-"l13103",
-"l8069"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/pmsor126/pmsor126_edital_de_abertura_de_inscricoes_final_publicar.pdf": {
-"v": 1,
+"v": 2,
 "tam": 89004,
 "leis": [
 "cdc",
@@ -2863,42 +2020,13 @@
 "Estatística"
 ],
 "prova": "2027-04-04",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/79/c4e7e2b8fa4458109d033980500bb304.pdf": {
-"v": 1,
-"tam": 71502,
-"leis": [
-"l10741",
-"cf",
-"l13709",
-"l8069",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei municipal 956/2002",
-"Decreto 70.536/2018",
-"Portaria 58/2022",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1351/ab88de5d31c143b7ab6ab5e62f90ca25.pdf": {
-"v": 1,
+"v": 2,
 "tam": 47498,
 "leis": [
-"cpp",
 "cf",
 "l8429",
 "l14133",
@@ -2911,8 +2039,7 @@
 "l4320",
 "lc101",
 "l14230",
-"dl4657",
-"l13656"
+"dl4657"
 ],
 "falta": [
 "Resolução 1.120/2005",
@@ -2920,7 +2047,6 @@
 "Resolução 1.502/2025",
 "Resolução 1.426/2021",
 "Lei 601/2001",
-"Decreto 83.936/1979",
 "Lei municipal 1.362/2026"
 ],
 "mat": [
@@ -2931,41 +2057,27 @@
 "Informática"
 ],
 "prova": "2027-02-28",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D": {
-"v": 1,
+"v": 2,
 "tam": 64645,
 "leis": [
-"l10741",
-"cf",
-"clt",
-"cp"
+"cf"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Lei municipal 3.842/1999",
 "Lei municipal 4.033/2002",
-"Lei municipal 4.834/2009",
-"Decreto 8.727/2016",
-"Lei municipal 5.911/2020",
 "Lei municipal 5.689/2018"
 ],
 "mat": [],
 "prova": "2027-01-31",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/68/8298ba697c97bbf26ce9730fe702cb83.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/a65c6e51700fc803edfa8103cf155385.pdf": {
-"v": 1,
+"v": 2,
 "tam": 31264,
 "leis": [
 "cf",
@@ -2982,23 +2094,18 @@
 "mat": [
 "Estatística"
 ],
-"prova": "2027-02-02",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
-"v": 1,
+"v": 2,
 "tam": 143723,
 "leis": [
-"l13709",
-"l12037",
-"l10741",
-"cpp",
-"l12527",
-"desarm",
 "cf",
 "l12965",
 "d8771",
+"l13709",
 "l12737",
 "d11491",
 "l14735",
@@ -3013,6 +2120,7 @@
 "l11343",
 "l14344",
 "l9605",
+"desarm",
 "l12852",
 "l7960",
 "l9099",
@@ -3020,8 +2128,6 @@
 ],
 "falta": [
 "Lei 3.461/2019",
-"Resolução 31/2022",
-"Lei 11.689/2008",
 "Lei estadual 4.653/2025"
 ],
 "mat": [
@@ -3034,17 +2140,14 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-04-27",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/698a11f4-864c-4b58-b36f-d526ed4d3891.pdf": {
-"v": 1,
+"v": 2,
 "tam": 63762,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
 "cf",
 "l12527",
 "l13709",
@@ -3054,7 +2157,6 @@
 "l8906"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Lei municipal 1.034/2009"
 ],
 "mat": [
@@ -3068,11 +2170,11 @@
 "Informática"
 ],
 "prova": "2027-01-31",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf": {
-"v": 1,
+"v": 2,
 "tam": 48120,
 "leis": [
 "cf",
@@ -3090,82 +2192,20 @@
 "Estatística"
 ],
 "prova": "2027-01-24",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/353/4fa8300f3f2cf53b45f02942063d9af7.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/73/f49b5fe1b8dbc71f773a6911b42a1a1c.pdf": {
-"v": 1,
-"tam": 143421,
-"leis": [
-"l13709",
-"cf",
-"l8080",
-"l8142",
-"l11350",
-"cdc",
-"d2181",
-"l4320",
-"l8069",
-"l10741",
-"lc101",
-"ctn",
-"l13146",
-"ctb",
-"l13103",
-"l10257",
-"l14133"
-],
-"falta": [
-"Lei municipal 1.035/2021",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Lei 101/2000",
-"Decreto 9.412/2018",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Lei 155/1976",
-"Lei Complementar municipal 822/2010",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei municipal 725/2016",
-"Resolução 14/2001",
-"Lei 705/2003",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Portaria 344/1998"
-],
-"mat": [
-"Direito Administrativo",
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/2B5730DDD358C0CDBDC1FB3C376F3E90E50A11D503FA6742A63289214E9CD983.pdf": {
-"v": 1,
+"v": 2,
 "tam": 68206,
 "leis": [
-"l10741",
-"cpp",
-"l12527",
-"desarm",
 "cf",
 "l8429",
 "l14133",
@@ -3181,7 +2221,6 @@
 "sv"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Lei estadual 5.900/1996",
 "Lei estadual 6.555/2004",
 "Lei estadual 5.077/1989",
@@ -3197,16 +2236,11 @@
 "Estatística"
 ],
 "prova": "2027-01-10",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/91/67dbe7e60596bd9b5ab413eb1b1b7539.pdf": {
-"v": 1,
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/359/b45d44273727247357b2c2e9d4706d36.pdf": {
-"v": 1,
+"v": 2,
 "tam": 76379,
 "leis": [
 "l13146",
@@ -3216,17 +2250,13 @@
 "desarm",
 "l11343",
 "cf",
-"l12527",
 "l9394",
 "l8069",
 "l14113",
 "l13935"
 ],
 "falta": [
-"Lei 12.319/2010",
-"Lei 13.872/2019",
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
 "Lei 14.644/2023",
 "Resolução 496/2023",
 "Resolução 472/2019",
@@ -3237,17 +2267,15 @@
 "Estatística"
 ],
 "prova": "2027-01-10",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf": {
-"v": 1,
+"v": 2,
 "tam": 163058,
 "leis": [
 "l14735",
 "l9394",
-"l10741",
-"cpp",
 "cac",
 "cf",
 "l8429",
@@ -3255,6 +2283,7 @@
 "cp",
 "l9455",
 "l13869",
+"cpp",
 "l12037",
 "l12030",
 "l10257",
@@ -3297,6 +2326,7 @@
 "l14344",
 "l13431",
 "l8069",
+"l10741",
 "l13146",
 "l7716",
 "ctb",
@@ -3317,10 +2347,9 @@
 "falta": [
 "Lei Complementar estadual 129/2004",
 "Resolução 8/2025",
-"Lei Complementar estadual 39/1993",
-"Lei 11.689/2008",
 "Lei Complementar estadual 345/2018",
 "Lei estadual 2.250/2009",
+"Lei Complementar estadual 39/1993",
 "Lei 8.501/1992",
 "Resolução 436/2011",
 "Resolução 12/2019",
@@ -3348,119 +2377,18 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-02-10",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/33/4fc0a1170f72305782ad92ce26760e5e.pdf": {
-"v": 1,
-"tam": 47808,
-"leis": [
-"l10741",
-"cf",
-"l4320",
-"lc101"
-],
-"falta": [
-"Resolução 1/2001",
-"Lei municipal 1.498/1984",
-"Decreto 70.536/2018",
-"Portaria 23/2018",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 3/1983"
-],
-"mat": [
-"Contabilidade",
-"Informática"
-],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/25/c710c064b90860f97343b8eeb841c5ed.pdf": {
-"v": 1,
-"tam": 81891,
-"leis": [
-"l11350",
-"l10741",
-"cf",
-"l8080",
-"l10257",
-"l8069",
-"cdc",
-"d2181"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Portaria 7.417/2018",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024"
-],
-"mat": [
-"Direito Administrativo",
-"Direitos Humanos",
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/3/9b8dd579e135b76b516d88389544fbfc.pdf": {
-"v": 1,
-"tam": 52161,
-"leis": [
-"l10741",
-"cf",
-"l4320",
-"lc101",
-"l10257"
-],
-"falta": [
-"Resolução 1/2001",
-"Lei municipal 353/1994",
-"Decreto 70.536/2018",
-"Portaria 30/2017",
-"Lei municipal 1.537/2017",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 1/2008"
-],
-"mat": [
-"Direito Administrativo",
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/14/ccdb8ea94812409ecf6204a84805079f.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/360/2515326e6fc11f6a1d93cf299686f6b5.pdf": {
-"v": 1,
+"v": 2,
 "tam": 129205,
 "leis": [
 "l9394",
 "desarm",
 "l11343",
-"l10741",
-"cpp",
 "cf",
-"l12527",
 "d3298",
 "l13146",
 "l15388",
@@ -3472,8 +2400,6 @@
 ],
 "falta": [
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Decreto 7.611/2011",
 "Portaria 555/2007",
 "Portaria 948/2007",
@@ -3490,18 +2416,15 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/352/de56f3be1d9b2a1bd8170cddd26dce76.pdf": {
-"v": 1,
+"v": 2,
 "tam": 163257,
 "leis": [
 "l11343",
-"l10741",
-"cpp",
 "cf",
-"l12527",
 "l8662",
 "d3298",
 "l13146",
@@ -3511,6 +2434,7 @@
 "l8742",
 "l8069",
 "l12852",
+"l10741",
 "d7053",
 "l10216",
 "l8080",
@@ -3523,7 +2447,6 @@
 "falta": [
 "Lei 9.294/1996",
 "Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Decreto 3.927/2001",
 "Resolução 273/1993",
 "Portaria 344/1998",
@@ -3545,18 +2468,14 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
-"v": 1,
+"v": 2,
 "tam": 229170,
 "leis": [
 "l11340",
-"l10741",
-"cpp",
-"l12527",
-"desarm",
 "l8080",
 "l8142",
 "d7508",
@@ -3564,6 +2483,7 @@
 "lc141",
 "d1171",
 "l13709",
+"l12527",
 "lc101",
 "l4320",
 "lc200",
@@ -3575,6 +2495,7 @@
 "l8662",
 "l8742",
 "l8069",
+"l10741",
 "l13146",
 "l12764",
 "l12594",
@@ -3616,10 +2537,7 @@
 "l9504"
 ],
 "falta": [
-"Lei 7.462/2024",
-"Lei 11.689/2008",
 "Lei 4.949/2012",
-"Lei 7.515/1986",
 "Decreto 42.590/2021",
 "Decreto 48.878/2026",
 "Lei 3.320/2004",
@@ -3655,7 +2573,10 @@
 "Lei 4.084/1962",
 "Decreto 56.725/1965",
 "Lei 9.674/1998",
-"Resolução 207/2018"
+"Resolução 207/2018",
+"Lei 12.244/2010",
+"Lei 14.837/2024",
+"Lei 6.684/1979"
 ],
 "mat": [
 "Direito Administrativo",
@@ -3668,12 +2589,12 @@
 "Contabilidade",
 "Estatística"
 ],
-"prova": "2027-05-04",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/353/81ac32814d8e05ff0e3005d4f2d2b525.pdf": {
-"v": 1,
+"v": 2,
 "tam": 47456,
 "leis": [
 "l13146",
@@ -3697,18 +2618,18 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/136/anexos/203db2b5-3f52-487f-ba0f-0e618e163989.pdf": {
-"v": 1,
+"v": 2,
 "tam": 63655,
 "leis": [
 "cf",
@@ -3726,41 +2647,11 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/81/82cc34c546e4eb0458994f638f10ce83.pdf": {
-"v": 1,
-"tam": 67331,
-"leis": [
-"l10741",
-"cf",
-"l13709",
-"l8069",
-"ctb",
-"l13103",
-"l4320",
-"lc101"
-],
-"falta": [
-"Lei municipal 961/1991",
-"Decreto 70.536/2018",
-"Decreto 2.866/2022",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf": {
-"v": 1,
+"v": 2,
 "tam": 133373,
 "leis": [
 "ctb",
@@ -3816,20 +2707,14 @@
 "Estatística"
 ],
 "prova": "2027-01-10",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
-"v": 1,
+"v": 2,
 "tam": 173498,
 "leis": [
-"l13709",
-"l12037",
 "l9394",
-"l10741",
-"cpp",
-"l12527",
-"desarm",
 "cp",
 "cf",
 "l9605",
@@ -3840,7 +2725,6 @@
 "l13675",
 "l12830",
 "l14735",
-"l13964",
 "cpm",
 "dl3688",
 "dl6259",
@@ -3862,6 +2746,8 @@
 "l9609",
 "l9613",
 "l9807",
+"l10741",
+"desarm",
 "l11101",
 "l11340",
 "l11343",
@@ -3872,15 +2758,15 @@
 "l13869",
 "l14344",
 "l14597",
+"cpp",
 "l7960",
+"l12037",
 "l13431",
+"l13964",
 "ctn"
 ],
 "falta": [
 "Lei 3.461/2019",
-"Resolução 31/2022",
-"Decreto 83.936/1979",
-"Lei 11.689/2008",
 "Lei 2.314/2010",
 "Lei 4.948/2025",
 "Lei 3.914/1941"
@@ -3899,12 +2785,12 @@
 "Medicina Legal",
 "Informática"
 ],
-"prova": "2027-04-20",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf": {
-"v": 1,
+"v": 2,
 "tam": 176655,
 "leis": [
 "cf",
@@ -3965,8 +2851,7 @@
 "Resolução 387/2011",
 "Decreto 938/1969",
 "Portaria 2.436/2017",
-"Resolução 1.138/2016",
-"Lei municipal 1.750/2024"
+"Resolução 1.138/2016"
 ],
 "mat": [
 "Direito Administrativo",
@@ -3977,92 +2862,18 @@
 "Estatística"
 ],
 "prova": "2027-02-27",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://concursos.ufopa.edu.br/concursos/publicacoes/5/download/": {
-"v": 1,
-"tam": 0,
-"prova": "2027-01-20",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/30/085b4932c0fc937ce94e832d4cb43186.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/78/a59c853190dff89d579897179e54e934.pdf": {
-"v": 1,
-"tam": 69398,
-"leis": [
-"l13709",
-"l7498",
-"cf",
-"l8069",
-"l10741",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/8/539473f46270c93d00e0241349d8dc9e.pdf": {
-"v": 1,
-"tam": 73004,
-"leis": [
-"cf",
-"l8080",
-"l8069",
-"l10741",
-"l8742",
-"l7853",
-"cdc",
-"d2181",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 109/2011",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf": {
-"v": 1,
+"v": 2,
 "tam": 3196,
 "leis": [
 "l4320"
@@ -4072,19 +2883,16 @@
 "Contabilidade"
 ],
 "prova": "2027-01-31",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D": {
-"v": 1,
+"v": 2,
 "tam": 211995,
 "leis": [
 "ctb",
-"desarm",
-"l10741",
-"cf",
-"cp",
 "l8069",
+"l10741",
 "l11340",
 "l8429",
 "lc101",
@@ -4096,11 +2904,11 @@
 "l6015",
 "l9393",
 "l10931",
+"cf",
 "l8080",
 "l8142"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Lei 4.386/2008",
 "Decreto 117/2026",
 "Lei municipal 4.386/2008",
@@ -4117,9 +2925,7 @@
 "Lei 6.739/1979",
 "Lei 10.267/2001",
 "Decreto 4.449/2002",
-"Decreto 5.570/2005",
-"Lei municipal 4.235/2008",
-"Lei municipal 5.718/2018"
+"Decreto 5.570/2005"
 ],
 "mat": [
 "Direito Administrativo",
@@ -4127,23 +2933,13 @@
 "Legislação de Trânsito"
 ],
 "prova": "2027-01-31",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/83/52f6037f69fff050d41fce64247fde57.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/193/anexos/2888a0ca-2960-4132-a5af-70964f815033.pdf": {
-"v": 1,
+"v": 2,
 "tam": 120138,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
 "l9784",
 "l15142",
 "d9508",
@@ -4174,10 +2970,6 @@
 "l13005"
 ],
 "falta": [
-"Lei 11.689/2008",
-"Decreto 9.739/2019",
-"Instrução Normativa 260/2025",
-"Instrução Normativa 261/2025",
 "Lei 11.091/2005",
 "Decreto 10.506/2020",
 "Portaria 1.095/2018",
@@ -4194,11 +2986,11 @@
 "Estatística"
 ],
 "prova": "2027-03-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2588/7efddf66c07a1891eaf5e9880c0f37fa.pdf": {
-"v": 1,
+"v": 2,
 "tam": 111679,
 "leis": [
 "ctb",
@@ -4244,11 +3036,11 @@
 "Informática"
 ],
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/356/145d5fd73896d829bb7998d4a424a868.pdf": {
-"v": 1,
+"v": 2,
 "tam": 84145,
 "leis": [
 "l13146",
@@ -4257,10 +3049,6 @@
 "d9508",
 "desarm",
 "l11343",
-"l10741",
-"cpp",
-"cf",
-"l12527",
 "l8159",
 "l6938",
 "l12305",
@@ -4272,12 +3060,7 @@
 "l14133"
 ],
 "falta": [
-"Lei 12.319/2010",
-"Lei 14.704/2023",
-"Lei 13.872/2019",
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Decreto 3.927/2001",
 "Decreto 10.936/2022",
 "Lei 9.795/1999",
@@ -4288,73 +3071,19 @@
 "Informática"
 ],
 "prova": "2027-02-14",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/20/1dbd568083ce50258be90ac1a5f755f7.pdf": {
-"v": 1,
-"tam": 40777,
-"leis": [
-"l10741",
-"cf"
-],
-"falta": [
-"Lei municipal 562/1972",
-"Decreto 70.536/2018",
-"Portaria 8/2017"
-],
-"mat": [
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/56/cdf9da8352d84fb5da0cad19dc20983c.pdf": {
-"v": 1,
-"tam": 95762,
-"leis": [
-"cf",
-"ctb",
-"l13103",
-"l8069",
-"l10741"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/44/6373086924149d6d8089be045e626ad1.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
-"v": 1,
+"v": 2,
 "tam": 142007,
 "leis": [
 "l9394",
-"cpp",
-"l12527",
-"desarm",
 "cf",
 "adct",
 "crn",
 "l13709",
+"l12527",
 "l13460",
 "l14133",
 "lc80",
@@ -4364,6 +3093,7 @@
 "l12850",
 "ctb",
 "l9605",
+"desarm",
 "d9847",
 "l11101",
 "l11343",
@@ -4413,7 +3143,6 @@
 "sv"
 ],
 "falta": [
-"Decreto 83.936/1979",
 "Lei Complementar 132/2009",
 "Lei Complementar estadual 251/2003",
 "Lei 18.072/1990",
@@ -4445,42 +3174,11 @@
 "Direito do Consumidor"
 ],
 "prova": "2027-05-16",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/62/85e14e439f6a1868dee0ac62cf7785ae.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/35/b6b200d643e4e234b65ee30b976dc7e5.pdf": {
-"v": 1,
-"tam": 36734,
-"leis": [
-"l10741",
-"cf",
-"l4320",
-"lc101"
-],
-"falta": [
-"Lei Complementar municipal 7/1998",
-"Decreto 70.536/2018",
-"Portaria 8/2018",
-"Lei 8.666/1993",
-"Lei 10.520/2002"
-],
-"mat": [
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2631/anexos/a152a2c9-442d-4fe2-840a-4ae164a039ef.pdf": {
-"v": 1,
+"v": 2,
 "tam": 167175,
 "leis": [
 "cf",
@@ -4566,34 +3264,24 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-02-01",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf": {
-"v": 1,
+"v": 2,
 "tam": 7950,
 "leis": [
-"l8069",
-"l13656"
+"l8069"
 ],
-"falta": [
-"Decreto 4.180/2019"
-],
+"falta": [],
 "mat": [],
 "prova": "2027-01-10",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/18/96c54061737da7b9b2602cf8433cda5f.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf": {
-"v": 1,
+"v": 2,
 "tam": 177200,
 "leis": [
 "cf",
@@ -4635,8 +3323,6 @@
 "dl4657",
 "ctn",
 "cc",
-"l6766",
-"l6015",
 "l8245",
 "cpc",
 "l9717",
@@ -4645,6 +3331,7 @@
 "l6938",
 "l9985",
 "l10257",
+"l6766",
 "l11445",
 "cfl",
 "l9433",
@@ -4691,22 +3378,20 @@
 "Direito do Trabalho",
 "Contabilidade"
 ],
-"prova": "2027-02-15",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf": {
-"v": 1,
+"v": 2,
 "tam": 27869,
 "leis": [
-"cf",
 "l8069",
 "cc",
 "l8742",
 "l11947"
 ],
 "falta": [
-"Portaria 4.286/2026",
 "Lei Complementar 3/2014",
 "Lei Complementar 12/2023",
 "Lei Complementar 10/2023",
@@ -4718,11 +3403,11 @@
 "Informática"
 ],
 "prova": "2027-01-24",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2595/anexos/e2789e51-4d01-4902-a314-34b5286eb5f5.pdf": {
-"v": 1,
+"v": 2,
 "tam": 128396,
 "leis": [
 "cf",
@@ -4790,12 +3475,12 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-02-22",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/354/166592a33544b846c7bae56848573661.pdf": {
-"v": 1,
+"v": 2,
 "tam": 22273,
 "leis": [
 "l13146",
@@ -4806,11 +3491,11 @@
 "falta": [],
 "mat": [],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf": {
-"v": 1,
+"v": 2,
 "tam": 116061,
 "leis": [
 "l8080",
@@ -4848,8 +3533,7 @@
 "l9394",
 "l15388",
 "l7498",
-"ctb",
-"cp"
+"ctb"
 ],
 "falta": [
 "Resolução 273/1993",
@@ -4861,8 +3545,7 @@
 "Decreto 7.892/2013",
 "Lei 12.514/2011",
 "Resolução 237/1997",
-"Lei 7.394/1985",
-"Decreto 11.016/2022"
+"Lei 7.394/1985"
 ],
 "mat": [
 "Direito Administrativo",
@@ -4877,20 +3560,19 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-01-13",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/352/concursos/41/anexos/b9e2dd86-4164-4065-a3ca-b3fa6c2222db.pdf": {
-"v": 1,
+"v": 2,
 "tam": 258378,
 "leis": [
 "ctb",
 "l11340",
 "l9394",
-"l10741",
-"cpp",
 "cf",
+"cpp",
 "cp",
 "l7210",
 "l6766",
@@ -4917,12 +3599,8 @@
 "l13869"
 ],
 "falta": [
-"Lei 7.462/2024",
-"Lei 11.689/2008",
-"Lei Complementar 840/2011",
 "Lei 4.949/2012",
-"Lei 5.195/2013",
-"Lei 7.515/2010",
+"Lei Complementar 840/2011",
 "Decreto 37.297/2016",
 "Decreto 42.590/2021",
 "Lei 3.689/1941",
@@ -4956,58 +3634,29 @@
 "Decreto 6.871/2009",
 "Lei 7.678/1988",
 "Decreto 8.198/2014",
-"Decreto 11.080/2022"
+"Decreto 11.080/2022",
+"Decreto 12.189/2024",
+"Decreto 4.281/2002",
+"Lei Complementar 827/2022",
+"Decreto 5.472/2005"
 ],
 "mat": [
 "Informática",
 "Estatística"
 ],
 "prova": "2027-04-25",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/107/780c3a6466bf208bfe8150af2aa48647.pdf": {
-"v": 1,
-"tam": 79851,
-"leis": [
-"l14965",
-"l10741",
-"cf",
-"l13709",
-"l8069",
-"l14133",
-"ctb",
-"l13103"
-],
-"falta": [
-"Resolução 1/2001",
-"Lei municipal 240/2007",
-"Decreto 70.536/2018",
-"Portaria 218/2024",
-"Lei municipal 201/2006",
-"Lei municipal 331/2013",
-"Lei municipal 410/2019",
-"Lei 101/2000",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3075/anexos/a10260c5-f08b-4290-9ee3-b3be6d126724.pdf": {
-"v": 1,
+"v": 2,
 "tam": 94152,
 "leis": [
 "l13146",
 "l12527",
 "l13709",
-"l14133",
 "l5905",
+"l14133",
 "cf",
 "l8443",
 "l4320",
@@ -5016,22 +3665,16 @@
 "lc214",
 "l7498",
 "d94406",
-"ctb",
-"l13656",
-"d3298",
-"l14126",
-"l12764"
+"ctb"
 ],
 "falta": [
 "Resolução 507/2016",
 "Resolução 768/2024",
-"Resolução 769/2024",
 "Resolução 721/2023",
 "Resolução 782/2025",
 "Resolução 784/2025",
 "Resolução 307/2002",
 "Resolução 564/2017",
-"Resolução 736/2024",
 "Resolução 706/2022",
 "Resolução 792/2025",
 "Resolução 774/2025",
@@ -5040,67 +3683,19 @@
 "Resolução 810/2026",
 "Resolução 565/2017",
 "Resolução 514/2016",
-"Resolução 754/2024",
-"Decreto 6.593/2008",
-"Decreto 11.016/2022",
-"Decreto 83.936/1979",
-"Lei 14.768/2023",
-"Lei 14.705/2023"
+"Resolução 754/2024"
 ],
 "mat": [
 "Contabilidade",
 "Informática",
 "Estatística"
 ],
-"prova": "2027-03-31",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/12/25d10a69766e7bfcc0a9948d3ef8acd9.pdf": {
-"v": 1,
-"tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/58/c20b81eb5ffba2ab4331922ef5f43297.pdf": {
-"v": 1,
-"tam": 97661,
-"leis": [
-"cf",
-"l8069",
-"l10741",
-"l8080",
-"cdc",
-"d2181",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/dpesp126/minuta_2081469_dpesp126_minuta_edital_x_concurso_final.pdf": {
-"v": 1,
+"v": 2,
 "tam": 154878,
 "leis": [
 "cf",
@@ -5143,10 +3738,10 @@
 "l5478",
 "l11804",
 "l13465",
-"cpc",
 "l13140",
 "l12288",
 "d4377",
+"cpc",
 "l8742",
 "l8080",
 "l9656",
@@ -5194,7 +3789,6 @@
 "Lei Complementar estadual 988/2006",
 "Lei Complementar estadual 683/1992",
 "Lei Complementar estadual 932/2002",
-"Resolução 541/2023",
 "Lei Complementar estadual 207/1979",
 "Lei Complementar estadual 893/2001",
 "Lei estadual 10.177/1998",
@@ -5230,7 +3824,8 @@
 "Lei 15.506/2026",
 "Lei 14.750/2023",
 "Lei 14.926/2024",
-"Decreto 11.414/2023"
+"Decreto 11.414/2023",
+"Decreto 7.405/2010"
 ],
 "mat": [
 "Direito Administrativo",
@@ -5248,11 +3843,11 @@
 "Direito do Consumidor"
 ],
 "prova": "2027-01-10",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3002/anexos/f767d6a5-b395-4eb0-ba0c-c608c2b4eaf0.pdf": {
-"v": 1,
+"v": 2,
 "tam": 84087,
 "leis": [
 "cf",
@@ -5283,23 +3878,14 @@
 "l11788",
 "pac",
 "ctb",
-"l13656",
-"l13146",
-"d3298",
-"l14126",
-"l12764"
+"l13146"
 ],
 "falta": [
 "Lei 10.303/2001",
 "Lei 2.604/1955",
 "Lei 12.514/2011",
 "Portaria 11.527/2026",
-"Portaria 2.048/2002",
-"Decreto 6.593/2008",
-"Decreto 11.016/2022",
-"Decreto 83.936/1979",
-"Lei 14.768/2023",
-"Lei 14.705/2023"
+"Portaria 2.048/2002"
 ],
 "mat": [
 "Direito Administrativo",
@@ -5313,11 +3899,11 @@
 "Estatística"
 ],
 "prova": "2027-02-28",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf": {
-"v": 1,
+"v": 2,
 "tam": 156757,
 "leis": [
 "cf",
@@ -5384,11 +3970,8 @@
 "Lei 16.869/2019",
 "Lei estadual 4.605/2018",
 "Lei 15.439/2026",
-"Lei estadual 7.799/2025",
 "Lei 13.146/2015",
-"Lei estadual 241/2015",
-"Lei estadual 5.580/2021",
-"Resolução 30/2020"
+"Lei estadual 241/2015"
 ],
 "mat": [
 "Direito Administrativo",
@@ -5405,104 +3988,11 @@
 "Estatística"
 ],
 "prova": "2027-03-07",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/19/34aa1682f0748245a450550013dcdcce.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/41/92126f5c2b7a14263292237dd6696207.pdf": {
-"v": 1,
-"tam": 77957,
-"leis": [
-"l11350",
-"l10741",
-"cf",
-"l8080",
-"l8142",
-"cdc",
-"d2181",
-"l4320",
-"ctn",
-"l8069"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Decreto 2.025/2018",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 101/2000",
-"Lei 8.666/1993",
-"Lei 10.520/2002"
-],
-"mat": [
-"Direito Administrativo",
-"Contabilidade"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/61/6c34448fad027109b26b4818a0b53247.pdf": {
-"v": 1,
-"tam": 155583,
-"leis": [
-"cf",
-"l8069",
-"l10741",
-"l4320",
-"l13146",
-"l9394",
-"cdc",
-"l8080",
-"d2181",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 101/2000",
-"Lei Complementar 86/1998",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Lei Complementar municipal 1.011/2020"
-],
-"mat": [
-"Direito Administrativo",
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito",
-"Estatística"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pefm_2027_retificado_02-25.11.2026.pdf": {
-"v": 1,
+"v": 2,
 "tam": 133835,
 "leis": [
 "l8429",
@@ -5510,7 +4000,6 @@
 ],
 "falta": [
 "Lei Complementar 683/1992",
-"Decreto 59.591/2013",
 "Lei Complementar 1.093/2009",
 "Resolução 165/2025",
 "Resolução 127/2025",
@@ -5518,10 +4007,9 @@
 "Lei estadual 10.261/1968",
 "Lei 500/1974",
 "Lei 10.261/1968",
+"Decreto 59.591/2013",
 "Resolução 110/2026",
 "Resolução 129/2025",
-"Lei estadual 12.782/2007",
-"Decreto estadual 55.588/2010",
 "Decreto 63.979/2018",
 "Lei Complementar 1.259/2015"
 ],
@@ -5531,45 +4019,11 @@
 "Estatística"
 ],
 "prova": "2027-04-25",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/49/124abcb3b27e1dfe9b71ad9ef347c9db.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/2/3093500d19f4dd7f54caff1e8b8f29c7.pdf": {
-"v": 1,
-"tam": 44267,
-"leis": [
-"l10741",
-"cf",
-"l10257",
-"l4320",
-"lc101"
-],
-"falta": [
-"Lei municipal 353/1994",
-"Decreto 70.536/2018",
-"Portaria 14/2016",
-"Resolução 1/2008",
-"Lei 8.666/1993",
-"Lei 10.520/2002"
-],
-"mat": [
-"Direito Administrativo",
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2580/c607b8200801326bed14727b4b601764.pdf": {
-"v": 1,
+"v": 2,
 "tam": 131180,
 "leis": [
 "cf",
@@ -5636,25 +4090,11 @@
 "Estatística"
 ],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/26/187c9946b862cd85f71a03e87a8f6974.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/4/c1a3294a77594430a3f482237152eb01.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf": {
-"v": 1,
+"v": 2,
 "tam": 12394,
 "leis": [
 "l8080",
@@ -5678,77 +4118,13 @@
 ],
 "mat": [],
 "prova": "2027-01-10",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/74/15f341e78d13ec355b6812b3bcb8a989.pdf": {
-"v": 1,
-"tam": 79405,
-"leis": [
-"l13709",
-"cf",
-"cdc",
-"ctn",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei Complementar municipal 69/2013",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei Complementar 17/2018",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/108/5eac4d00ff2a05b72099feb557140561.pdf": {
-"v": 1,
-"tam": 94664,
-"leis": [
-"l13709",
-"l8069",
-"cf",
-"l14133",
-"l10741",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 261/2012",
-"Lei 329/2010",
-"Lei 382/2020",
-"Lei 423/2013",
-"Lei 101/2000",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/banes226/edital_01-2027_-_banestes_revisado_03_12_2026_retificado.pdf": {
-"v": 1,
+"v": 2,
 "tam": 144090,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
-"clt",
-"cp",
 "cpc",
 "l13709",
 "l6404",
@@ -5758,14 +4134,7 @@
 "lc101",
 "l14133"
 ],
-"falta": [
-"Lei estadual 12.010/2023",
-"Lei estadual 12.939/2026",
-"Lei 14.423/2022",
-"Lei 11.689/2008",
-"Lei estadual 10.822/2018",
-"Lei estadual 10.878/2018"
-],
+"falta": [],
 "mat": [
 "Direitos Humanos",
 "Direito Financeiro",
@@ -5773,81 +4142,21 @@
 "Estatística"
 ],
 "prova": "2027-02-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/101/8cc01bb712b9e161f3c2b5ebdb97576b.pdf": {
-"v": 1,
-"tam": 5209,
-"leis": [
-"l8069",
-"l9394",
-"l13005",
-"l13146",
-"l13257",
-"l11947"
-],
-"falta": [
-"Lei 10.639/2003",
-"Portaria 89/2023",
-"Decreto 11.556/2023",
-"Lei 1.522/2022",
-"Lei 1.461/2021",
-"Decreto municipal 32/2022",
-"Lei 14.140/2023",
-"Portaria 1.495/2023",
-"Resolução 15/2021",
-"Lei municipal 1.462/2021",
-"Resolução 6/2020"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/17/93f4624cc2a44e2401e78d5d5dce4d72.pdf": {
-"v": 1,
-"tam": 51157,
-"leis": [
-"l10741",
-"cf",
-"l10257",
-"l4320",
-"lc101"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Portaria 29/2017",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 6/1998"
-],
-"mat": [
-"Direito Administrativo",
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/358/eba09cb39794f8a2a0f0dd2f53533bac.pdf": {
-"v": 1,
+"v": 2,
 "tam": 291072,
 "leis": [
 "l11343",
-"l10741",
-"cpp",
-"cf",
-"l12527",
 "l8069",
 "d3298",
 "l13146",
@@ -5856,11 +4165,15 @@
 "l8142",
 "l11350",
 "l10048",
+"cf",
+"l12527",
 "l13709",
 "l8159",
 "l13022",
 "l13675",
+"cpp",
 "l13869",
+"l10741",
 "l11340",
 "desarm",
 "l9394",
@@ -5917,11 +4230,11 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/711c1a8a-29eb-42e5-a0a3-d9f51a5c8959.pdf": {
-"v": 1,
+"v": 2,
 "tam": 161027,
 "leis": [
 "cf",
@@ -5943,11 +4256,7 @@
 "dl4657",
 "cc",
 "cpc",
-"l12016",
-"l13656",
-"d3298",
-"l14126",
-"l12764"
+"l12016"
 ],
 "falta": [
 "Lei 9.696/1998",
@@ -5955,20 +4264,13 @@
 "Resolução 448/2022",
 "Instrução Normativa 1.234/2012",
 "Instrução Normativa 84/2020",
-"Resolução 617/2026",
-"Lei 6.839/1980",
-"Resolução 477/2023",
 "Resolução 508/2023",
 "Resolução 509/2023",
 "Resolução 511/2023",
 "Resolução 535/2024",
 "Resolução 638/2026",
-"Decreto 70.274/1972",
-"Decreto 6.593/2008",
-"Decreto 11.016/2022",
-"Decreto 83.936/1979",
-"Lei 14.768/2023",
-"Lei 14.705/2023"
+"Resolução 477/2023",
+"Decreto 70.274/1972"
 ],
 "mat": [
 "Direito Administrativo",
@@ -5980,12 +4282,12 @@
 "Informática",
 "Estatística"
 ],
-"prova": "2027-03-31",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/186/a090ffdb395cdc2ead2475fc78e73d6e.pdf": {
-"v": 1,
+"v": 2,
 "tam": 48940,
 "leis": [
 "l13709",
@@ -6013,27 +4315,23 @@
 "Direitos Humanos",
 "Informática"
 ],
-"prova": "2027-01-18",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/781/concursos/57/anexos/9bc03fb7-a364-4a8a-9b13-40edf27f8747.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "2027-02-14",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf": {
-"v": 1,
+"v": 2,
 "tam": 202894,
 "leis": [
-"l10741",
-"cpp",
-"clt",
-"cf",
-"cp",
 "l13709",
+"cf",
 "csp",
 "l13303",
 "l6404",
@@ -6063,9 +4361,7 @@
 "cpc",
 "l12016",
 "cdc",
-"l8212",
-"l8213",
-"d3048",
+"clt",
 "ctn",
 "l9613",
 "l7716",
@@ -6077,6 +4373,7 @@
 "lc101",
 "l13467",
 "l14230",
+"cp",
 "l11079",
 "l13019",
 "l4320",
@@ -6091,12 +4388,6 @@
 "sv"
 ],
 "falta": [
-"Decreto 6.583/2008",
-"Decreto 7.875/2012",
-"Lei 14.423/2022",
-"Lei 11.689/2008",
-"Lei Complementar 683/1992",
-"Lei Complementar 932/2002",
 "Lei estadual 118/1973",
 "Lei estadual 13.542/2009",
 "Lei estadual 10.177/1998",
@@ -6130,7 +4421,13 @@
 "Resolução 428/2010",
 "Decreto estadual 60.070/2014",
 "Lei estadual 13.550/2009",
-"Resolução 22/2010"
+"Resolução 22/2010",
+"Decreto 6.660/2008",
+"Resolução 1/1994",
+"Resolução 2/2024",
+"Instrução Normativa 2/2014",
+"Resolução 32/2014",
+"Portaria 1/2015"
 ],
 "mat": [
 "Direito Administrativo",
@@ -6147,11 +4444,11 @@
 "Estatística"
 ],
 "prova": "2027-02-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/183/42962b7e199287483589653c9a63a5eb.pdf": {
-"v": 1,
+"v": 2,
 "tam": 37625,
 "leis": [
 "ctb",
@@ -6170,73 +4467,19 @@
 "Legislação de Trânsito"
 ],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/119/1db1516356a7caf286338994ed2f6e01.pdf": {
-"v": 1,
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/77/72ac8ae91727c1f93555bb76c3b06614.pdf": {
-"v": 1,
-"tam": 64828,
-"leis": [
-"l13709",
-"cf",
-"l10257",
-"l14133",
-"l8080",
-"l8142",
-"l11350",
-"l8069",
-"l10741",
-"l4320",
-"lc101",
-"cdc",
-"ctn",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei municipal 555/2022",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Lei 150/2019",
-"Lei 187/2016",
-"Lei 200/2017",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direito Administrativo",
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf": {
-"v": 1,
+"v": 2,
 "tam": 109580,
 "leis": [
-"l10741",
-"cpp",
-"l12527",
-"desarm",
 "l8112",
 "l9784",
 "l8429",
 "d9203",
 "l14133",
+"l12527",
 "l13709",
 "cf",
 "l12232",
@@ -6247,7 +4490,6 @@
 "lc95"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Portaria 190/2026",
 "Resolução 17/1989",
 "Decreto 70.274/1972",
@@ -6269,72 +4511,30 @@
 "Auditoria e Controle",
 "Estatística"
 ],
-"prova": "2027-01-19",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/106/c947f5a8e4129e251747ceb13792670f.pdf": {
-"v": 1,
-"tam": 108429,
-"leis": [
-"l13709",
-"l8069",
-"cf",
-"l14133",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei Complementar 2/2011",
-"Lei Complementar 4/2011",
-"Lei Complementar 5/2011",
-"Lei Complementar 2/2021",
-"Lei Complementar 1/2022",
-"Lei Complementar 4/2023",
-"Lei Complementar 1/2024",
-"Lei Complementar 3/2024",
-"Lei 101/2000",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf": {
-"v": 1,
+"v": 2,
 "tam": 222916,
 "leis": [
-"d9508",
-"d3298",
-"l14063",
-"l13146",
-"l12764",
-"l14126",
 "l9394",
-"l10741",
 "cf",
 "cp",
 "l8069",
 "l13005",
+"l13146",
 "d3956",
 "l10098",
 "l10436",
 "d6949",
+"l12764",
 "l8112",
+"l14063",
 "l4320"
 ],
 "falta": [
-"Lei estadual 17.669/2023",
-"Lei 14.768/2023",
-"Lei 11.689/2008",
-"Lei Complementar municipal 24/2007",
-"Lei Complementar 24/2007",
 "Lei 10.639/2003",
 "Lei 11.645/2010",
 "Lei 14.640/2023",
@@ -6345,7 +4545,6 @@
 "Resolução 1/2004",
 "Resolução 3/2025",
 "Resolução 4/2010",
-"Resolução 4/2009",
 "Resolução 5/2009",
 "Decreto 12.686/2025",
 "Decreto 11.556/2023",
@@ -6359,7 +4558,6 @@
 "Decreto 13.974/2027",
 "Portaria 8.697/2026",
 "Lei Complementar 94/2014",
-"Decreto 8.373/2011",
 "Decreto 13.967/2026",
 "Lei 6.019/2025"
 ],
@@ -6368,22 +4566,18 @@
 "Informática"
 ],
 "prova": "2027-03-07",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/591/anexos/55e7e47c-58d1-4ce2-9647-abd4e8f5e8ae.pdf": {
-"v": 1,
+"v": 2,
 "tam": 123599,
 "leis": [
-"ctb",
-"l10741",
-"cpp",
-"cf",
 "l8069",
-"l11947"
+"l11947",
+"cf"
 ],
 "falta": [
-"Lei 11.689/2008",
 "Lei 718/1993"
 ],
 "mat": [
@@ -6393,11 +4587,11 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/": {
-"v": 1,
+"v": 2,
 "tam": 193394,
 "leis": [
 "l14126",
@@ -6413,9 +4607,7 @@
 "Lei 15.176/2025",
 "Instrução Normativa 261/2025",
 "Instrução Normativa 260/2025",
-"Decreto 9.739/2019",
 "Decreto 70.436/1972",
-"Lei 12.772/2012",
 "Lei 11.645/2008"
 ],
 "mat": [
@@ -6430,20 +4622,16 @@
 "Contabilidade",
 "Estatística"
 ],
-"prova": "2027-02-24",
-"nl": 983,
+"prova": "2027-02-21",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/172/anexos/4feebd81-0625-4f77-b79b-80664cd8fdc1.pdf": {
-"v": 1,
+"v": 2,
 "tam": 149368,
 "leis": [
 "l11340",
-"ctb",
 "l9394",
-"l10741",
-"cpp",
-"l12527",
 "l13709",
 "cf",
 "l8429",
@@ -6460,13 +4648,16 @@
 "l9455",
 "l12694",
 "l12850",
+"ctb",
 "l11343",
 "l13869",
 "desarm",
 "d678",
 "l8069",
+"l10741",
 "l7210",
 "l13964",
+"cpp",
 "l9296",
 "l7960",
 "cp",
@@ -6482,16 +4673,15 @@
 "l8906",
 "l6404",
 "l4320",
+"l12527",
 "l14133",
 "sv"
 ],
 "falta": [
 "Lei Complementar 828/2010",
 "Lei 4.949/2012",
-"Lei 11.689/2008",
 "Lei 7.462/2024",
 "Lei Complementar 840/2011",
-"Lei 7.515/1986",
 "Lei Complementar 94/1998",
 "Decreto 7.469/2011",
 "Lei 2.834/2001",
@@ -6509,9 +4699,7 @@
 "Decreto 32.598/2010",
 "Lei 4.990/2012",
 "Instrução Normativa 94/2022",
-"Instrução Normativa 65/2021",
-"Lei 6.741/2020",
-"Portaria 18/2012"
+"Instrução Normativa 65/2021"
 ],
 "mat": [
 "Direito Administrativo",
@@ -6526,21 +4714,20 @@
 "Informática"
 ],
 "prova": "2027-02-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-n-33-2026-edital-de-abertura-retificado.pdf": {
-"v": 1,
+"v": 2,
 "tam": 100356,
 "leis": [
-"l13709",
 "cf",
 "dl4657",
 "cc",
@@ -6558,6 +4745,7 @@
 "l13146",
 "l14382",
 "l14010",
+"l13709",
 "l12965",
 "cpc",
 "bf",
@@ -6659,11 +4847,9 @@
 "l12846",
 "l10257",
 "l8987",
-"l14063",
 "sv"
 ],
 "falta": [
-"Resolução 75/2009",
 "Lei 13.058/2014",
 "Provimento 149/2023",
 "Resolução 452/2022",
@@ -6715,18 +4901,14 @@
 "Estatística"
 ],
 "prova": "2027-04-18",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf": {
-"v": 1,
+"v": 2,
 "tam": 170017,
 "leis": [
 "l11343",
-"l10741",
-"cpp",
-"cf",
-"l12527",
 "d3298",
 "l13146",
 "ctb",
@@ -6736,9 +4918,11 @@
 "l14133",
 "l11079",
 "l8987",
+"l12527",
 "l13709",
 "l8142",
 "d7508",
+"cf",
 "l4320",
 "lc101",
 "l9394",
@@ -6747,8 +4931,6 @@
 ],
 "falta": [
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Decreto 3.927/2001",
 "Portaria 344/1998",
 "Portaria 2.436/2017",
@@ -6763,76 +4945,32 @@
 "Estatística"
 ],
 "prova": "2027-01-17",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/109/52726ca97ed9b51012d9a00e98403f36.pdf": {
-"v": 1,
-"tam": 76243,
-"leis": [
-"l14965",
-"l10741",
-"cf",
-"l13709",
-"cdc",
-"ctn",
-"l4320",
-"lc101",
-"ctb",
-"l13103",
-"l8069"
-],
-"falta": [
-"Resolução 1/2001",
-"Decreto 70.536/2018",
-"Portaria 77/2025",
-"Lei Complementar municipal 35/2025",
-"Lei 12.619/2012",
-"Lei 12.971/2014",
-"Portaria 344/1998"
-],
-"mat": [
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/38/1974afe1d229e30aa8d2ac20faa91669.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/F257D3CCABAA4570C81B7CE65B0E80D2F9D9D1FCFE634D6B7C1E3BBC54B42BE9.pdf": {
-"v": 1,
+"v": 2,
 "tam": 197001,
 "leis": [
-"l13709",
 "l9394",
-"l10741",
 "cpp",
-"l12527",
-"desarm",
-"l12037",
-"l7116",
-"l5553",
-"l9454",
 "l8429",
+"l7116",
 "l13812",
 "l12845",
 "cp",
 "l14188",
+"l12527",
 "l12965",
 "l12737",
+"l13709",
 "l14478",
 "l6766",
 "l10257",
 "l12378",
 "l8742",
 "l8080",
+"l10741",
 "l11340",
 "l8069",
 "d3298",
@@ -6859,14 +4997,7 @@
 "l13146"
 ],
 "falta": [
-"Resolução 4/2026",
 "Portaria 344/1998",
-"Resolução 3/2026",
-"Resolução 31/2022",
-"Resolução 1/2026",
-"Decreto 83.936/1979",
-"Lei 11.689/2008",
-"Decreto 89.250/1983",
 "Decreto 7.958/2013",
 "Lei 5.194/1966",
 "Lei 404/1976",
@@ -6897,50 +5028,15 @@
 "Estatística"
 ],
 "prova": "2027-01-10",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/86/059850f7c7846b622f3edb8c54ab0df7.pdf": {
-"v": 1,
-"tam": 110135,
-"leis": [
-"l13709",
-"l7498",
-"l8069",
-"cf",
-"l14133",
-"l10741",
-"l13146",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 101/2000",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Medicina Legal",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf": {
-"v": 1,
+"v": 2,
 "tam": 49801,
 "leis": [
-"l10741",
-"cpp",
 "ctb",
 "cf",
-"l14133",
 "tocons"
 ],
 "falta": [],
@@ -6949,11 +5045,11 @@
 "Informática"
 ],
 "prova": "2027-02-21",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/f404bc90-4b34-4868-9cae-b781d597523a.pdf": {
-"v": 1,
+"v": 2,
 "tam": 254979,
 "leis": [
 "cf",
@@ -7031,34 +5127,17 @@
 "Estatística"
 ],
 "prova": "2027-02-14",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/118/5e90341ef171d4d73d3b1ab4cd6847c8.pdf": {
-"v": 1,
-"tam": 18977,
-"leis": [
-"l13709",
-"cf",
-"l9394",
-"l8069"
-],
-"falta": [
-"Portaria 5.406/2026"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf": {
-"v": 1,
+"v": 2,
 "tam": 45750,
 "leis": [
-"l13709",
 "l9433",
 "cf",
 "l12527",
+"l13709",
 "l14133",
 "dl4657",
 "l8429",
@@ -7085,8 +5164,7 @@
 "Lei estadual 6.134/1988",
 "Decreto estadual 32.955/1991",
 "Lei Complementar estadual 1.413/2024",
-"Decreto estadual 69.339/2025",
-"Lei estadual 12.782/2007"
+"Decreto estadual 69.339/2025"
 ],
 "mat": [
 "Direito Administrativo",
@@ -7096,95 +5174,21 @@
 "Estatística"
 ],
 "prova": "2027-01-31",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/103/39cb724bf04e7676def325b7f96ea589.pdf": {
-"v": 1,
-"tam": 63677,
-"leis": [
-"l10741",
-"cf",
-"l13709",
-"l14133",
-"l4320",
-"lc101",
-"cdc"
-],
-"falta": [
-"Lei municipal 3.240/2023",
-"Decreto 70.536/2018",
-"Portaria 30/2023",
-"Lei 101/2000",
-"Decreto 5.440/2005",
-"Portaria 888/2021"
-],
-"mat": [
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/117/63d0ba4e9b77985a1b786fd0fceee7a5.pdf": {
-"v": 1,
-"tam": 19660,
-"leis": [
-"l13709",
-"cf",
-"l9394",
-"l8069"
-],
-"falta": [
-"Portaria 27/2026"
-],
-"mat": [],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/15/5d3c035673322ee4603dae2907861481.pdf": {
-"v": 1,
-"tam": 41235,
-"leis": [
-"l10741",
-"cf",
-"l4320",
-"lc101"
-],
-"falta": [
-"Decreto 70.536/2018",
-"Portaria 96/2017",
-"Lei 8.666/1993",
-"Lei 10.520/2002",
-"Resolução 1/2008"
-],
-"mat": [
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/189/anexos/82636396-2502-409b-9ec5-c43b12468d5a.pdf": {
-"v": 1,
+"v": 2,
 "tam": 0,
 "prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
-"v": 1,
+"v": 2,
 "tam": 171520,
 "leis": [
-"l13709",
-"l12037",
-"l10741",
 "cpp",
-"l12527",
-"desarm",
 "l12030",
 "cf",
 "lc101",
@@ -7200,8 +5204,6 @@
 ],
 "falta": [
 "Lei 3.461/2019",
-"Resolução 31/2022",
-"Lei 11.689/2008",
 "Lei 2.887/2014",
 "Instrução Normativa 94/2022"
 ],
@@ -7214,24 +5216,17 @@
 "Contabilidade",
 "Estatística"
 ],
-"prova": "2027-04-20",
-"nl": 983,
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://www.concursosfcc.com.br/concursos/trt23126/trt23_edital_de_abertura_versao_fcc_15.12.2026_atualizado.pdf": {
-"v": 1,
+"v": 2,
 "tam": 212058,
 "leis": [
-"d4887",
-"l15142",
-"l8112",
-"l12527",
-"ctb",
-"l10741",
-"cpp",
 "l8429",
 "l8730",
-"cp",
+"l8112",
 "cf",
 "d6949",
 "l13146",
@@ -7248,6 +5243,7 @@
 "l11079",
 "l9527",
 "clt",
+"l12527",
 "l13709",
 "l12846",
 "l11416",
@@ -7280,17 +5276,7 @@
 "sv"
 ],
 "falta": [
-"Decreto 12.536/2025",
-"Resolução 657/2025",
 "Resolução 386/2024",
-"Resolução 516/2023",
-"Resolução 535/2023",
-"Resolução 512/2023",
-"Resolução 549/2024",
-"Decreto 6.583/2008",
-"Decreto 7.875/2012",
-"Lei 14.423/2022",
-"Lei 11.689/2008",
 "Instrução Normativa 87/2020",
 "Resolução 400/2021",
 "Resolução 299/2017",
@@ -7319,7 +5305,10 @@
 "Portaria 131/2021",
 "Portaria 253/2020",
 "Resolução 185/2013",
-"Resolução 370/2021"
+"Resolução 370/2021",
+"Resolução 468/2022",
+"Resolução 886/2025",
+"Resolução 324/2020"
 ],
 "mat": [
 "Direito Administrativo",
@@ -7334,18 +5323,11 @@
 "Estatística"
 ],
 "prova": "2027-05-16",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/22/eb6ed1fb133f6e068bce50a38f38ee1b.pdf": {
-"v": 1,
-"tam": 0,
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2581/f0f1117e2950067cf2cd39545b048208.pdf": {
-"v": 1,
+"v": 2,
 "tam": 118754,
 "leis": [
 "cf",
@@ -7380,53 +5362,11 @@
 "Estatística"
 ],
 "prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/57/3245daf2fe9e4f1113969d7d2b09b1a4.pdf": {
-"v": 1,
-"tam": 85921,
-"leis": [
-"l8069",
-"cf",
-"l10741",
-"cdc",
-"ctn",
-"l8080",
-"d2181",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 7.394/1985",
-"Lei 8.666/1993",
-"Decreto 9.412/2018",
-"Lei 10.520/2002",
-"Lei Complementar 14/2019",
-"Lei Complementar 3/2009",
-"Lei Complementar 2/2009",
-"Decreto-lei 986/2021",
-"Resolução 216/2004",
-"Resolução 275/2002",
-"Resolução 259/2002",
-"Resolução 123/2004",
-"Resolução 27/2010",
-"Lei 13.317/2024",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direitos Humanos",
-"Informática",
-"Legislação de Trânsito",
-"Estatística"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-2-retificacao.pdf": {
-"v": 1,
+"v": 2,
 "tam": 64599,
 "leis": [
 "cf",
@@ -7452,8 +5392,6 @@
 "Resolução 230/2020",
 "Lei 4.324/1964",
 "Decreto 68.704/1971",
-"Lei 5.081/1966",
-"Lei 11.889/2008",
 "Lei 12.514/2011"
 ],
 "mat": [
@@ -7472,66 +5410,17 @@
 "Estatística"
 ],
 "prova": "2027-02-28",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/87/eee3c3aacb517d5a1d3a577bf0df088a.pdf": {
-"v": 1,
-"tam": 140393,
-"leis": [
-"l13709",
-"l9394",
-"l8069",
-"cf",
-"l14133",
-"l8080",
-"l8142",
-"l11350",
-"l4320",
-"lc101",
-"l10741",
-"l13146",
-"cdc",
-"ctn",
-"ctb",
-"l13103"
-],
-"falta": [
-"Lei 101/2000",
-"Lei 101/1995",
-"Lei 1.443/2016",
-"Decreto municipal 1.455/2017",
-"Lei 8.666/1993",
-"Decreto 8.474/2015",
-"Portaria 2.436/2017",
-"Lei 13.595/2018",
-"Lei 859/1996",
-"Lei 12.619/2012",
-"Lei 12.971/2014"
-],
-"mat": [
-"Direito Administrativo",
-"Direito Constitucional",
-"Direitos Humanos",
-"Contabilidade",
-"Informática",
-"Legislação de Trânsito"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/355/83b2fc66b1bc241684b9fb63b60efe59.pdf": {
-"v": 1,
+"v": 2,
 "tam": 251728,
 "leis": [
 "l11343",
-"l10741",
-"cpp",
-"cf",
 "desarm",
-"l12527",
 "l8069",
+"cf",
 "ctb",
 "d3298",
 "l13146",
@@ -7546,19 +5435,19 @@
 "cc",
 "l8213",
 "l10216",
+"l10741",
 "l11340",
 "d7508",
 "cpc",
 "l14133",
 "l11079",
 "l8987",
+"l12527",
 "l11346",
 "l13005"
 ],
 "falta": [
 "Lei 9.294/1996",
-"Decreto 2.018/1996",
-"Lei 11.689/2008",
 "Portaria 2.436/2017",
 "Resolução 216/2004",
 "Resolução 335/2003",
@@ -7588,80 +5477,23 @@
 "Estatística"
 ],
 "prova": "2027-01-24",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/89/ce839c4c48d913de49877300354a71a3.pdf": {
-"v": 1,
-"tam": 70398,
-"leis": [
-"l13709",
-"cf",
-"l14133",
-"l4320",
-"lc101",
-"cdc"
-],
-"falta": [
-"Decreto 85.877/1981",
-"Lei 101/2000",
-"Lei municipal 1.955/2017",
-"Decreto 5.440/2005",
-"Portaria 888/2021"
-],
-"mat": [
-"Contabilidade",
-"Informática"
-],
-"prova": "",
-"nl": 983,
-"em": "2026-12-29"
-},
-"https://mbgestaopublica.com.br/arquivo.php?file=edital/1/54/5413f19d3d30defe06aba3f965596f2a.pdf": {
-"v": 1,
-"tam": 41927,
-"leis": [
-"l10741",
-"cf",
-"l8212",
-"l8213",
-"d3048",
-"l10887",
-"l9717"
-],
-"falta": [
-"Lei municipal 684/1992",
-"Decreto 70.536/2018",
-"Portaria 72/2019",
-"Lei 1.589/2012",
-"Lei 684/1992"
-],
-"mat": [
-"Direito Administrativo",
-"Direito Constitucional",
-"Direito Processual Civil",
-"Direito Previdenciário"
-],
-"prova": "",
-"nl": 983,
+"nl": 984,
 "em": "2026-12-29"
 },
 "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf": {
-"v": 1,
+"v": 2,
 "tam": 146881,
 "leis": [
-"l13709",
-"cpp",
-"l12527",
-"desarm",
 "l8112",
 "cpe",
+"l13709",
 "l11079",
 "l8987",
 "l9784",
 "l11343",
 "l13869",
 "l8069",
+"desarm",
 "l9605",
 "l11340",
 "l12830",
@@ -7684,13 +5516,7 @@
 "d678"
 ],
 "falta": [
-"Lei estadual 14.538/2011",
-"Lei 14.538/2011",
-"Resolução 31/2022",
-"Lei Complementar 150/2009",
-"Lei 11.689/2008",
 "Lei Complementar estadual 144/2009",
-"Lei 17.206/2021",
 "Decreto 46.852/2018",
 "Lei estadual 15.755/2016",
 "Lei Complementar estadual 106/2007",
@@ -7710,8 +5536,453 @@
 "Direito Processual Penal",
 "Informática"
 ],
-"prova": "2027-03-23",
-"nl": 983,
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"gz:76": {
+"v": 2,
+"tam": 141614,
+"leis": [
+"cf",
+"l14133",
+"l12527",
+"l13709",
+"lc101",
+"l6938",
+"l9605",
+"d6514",
+"lc140",
+"l9795",
+"l12305",
+"l9433",
+"cfl",
+"goce",
+"l9985",
+"l8080",
+"l9394",
+"l8069",
+"l13146",
+"l12764",
+"l14254",
+"l8142",
+"l7498",
+"d94406",
+"l8662",
+"l10741",
+"l11947",
+"l15388",
+"l4119",
+"l10216",
+"l13019",
+"l12846",
+"l8429",
+"d5296"
+],
+"falta": [
+"Lei estadual 20.694/2019",
+"Lei 9.782/1999",
+"Lei 6.437/1977",
+"Lei estadual 16.140/2007",
+"Lei estadual 22.456/2023",
+"Lei 16.140/2007",
+"Lei 13.722/2018",
+"Lei 14.533/2023",
+"Lei 6.965/1981",
+"Lei 8.234/1991",
+"Lei municipal 479/2013"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Contabilidade",
+"Auditoria e Controle",
+"Informática",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/41192B02866ED9B1554EDD62CD891996C8B532B2F5F37C8EC30B391371C7F8BF.pdf": {
+"v": 2,
+"tam": 117315,
+"leis": [
+"l12813",
+"l9784",
+"l13709",
+"l8112"
+],
+"falta": [
+"Portaria 814/2020",
+"Lei 13.844/2019"
+],
+"mat": [
+"Contabilidade",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://www.concursosfcc.com.br/concursos/scmsp226/edital_de_abertura_06_10_26.pdf": {
+"v": 2,
+"tam": 0,
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/sistema/arquivos/editais/Edital_de_Abertura_Consolidado_Concurso_P%C3%BAblico_da_Prefeitura_Municipal_de_S%C3%A3o_Lu%C3%ADs_de_Montes_Belos-GO.pdf": {
+"v": 2,
+"tam": 116953,
+"leis": [
+"cf",
+"d5296",
+"l14126",
+"l12764",
+"l8429",
+"l14230",
+"l12846",
+"l9784",
+"l12527",
+"d7724",
+"dl4657",
+"d9830",
+"l8069",
+"l10741",
+"l13146",
+"l8080",
+"ctn",
+"lc101",
+"l9394",
+"l15388",
+"cp",
+"l6938",
+"cfl",
+"l9605",
+"l12305",
+"l10257"
+],
+"falta": [
+"Lei 919/1990",
+"Lei 9.782/1999",
+"Lei 6.437/1977",
+"Lei 1.279/1997",
+"Lei 1.744/2008",
+"Lei 1.624/2006",
+"Lei 10.639/2003",
+"Lei 11.645/2008"
+],
+"mat": [
+"Direito Administrativo",
+"Direitos Humanos",
+"Direito Tributário",
+"Direito Ambiental",
+"Contabilidade",
+"Informática",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/6BFA9F0426CD88BF63320B6DA1CD2920B93240E7AE5975E738DD9BAF4643256F.pdf": {
+"v": 2,
+"tam": 148140,
+"leis": [
+"l14751",
+"cf"
+],
+"falta": [
+"Portaria 290/2023",
+"Portaria 185/2026",
+"Lei estadual 5.346/1992",
+"Resolução 31/2022",
+"Decreto estadual 37.042/1996",
+"Lei estadual 6.514/2004",
+"Lei estadual 6.544/2004"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Informática",
+"Estatística"
+],
+"prova": "2027-01-24",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_2.pdf": {
+"v": 2,
+"tam": 96455,
+"leis": [
+"cf",
+"d5296",
+"l14126",
+"l12764",
+"l9394",
+"l8069",
+"l13146",
+"l12527",
+"l13709",
+"l15388",
+"cp"
+],
+"falta": [
+"Lei Complementar municipal 3/2001",
+"Lei municipal 2.606/2006",
+"Lei 10.639/2003",
+"Lei 11.645/2008"
+],
+"mat": [
+"Direitos Humanos",
+"Informática",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/sistema/arquivos/EDITAL_DE_ABERTURA_N02_2025_CONSOLIDADO_EC3_2026_PREFEITURA_VALPARAISO.pdf": {
+"v": 2,
+"tam": 201422,
+"leis": [
+"cf",
+"l9394",
+"l8069",
+"ctb",
+"d3298",
+"d5296",
+"l14126",
+"l12764",
+"l14230",
+"l12527",
+"l13709",
+"l4320",
+"l14133",
+"l13146",
+"l12587",
+"l12305",
+"l9985",
+"l6938",
+"l9433",
+"cfl",
+"l8080",
+"l8662",
+"l8842",
+"l11340"
+],
+"falta": [
+"Lei 6.965/2009",
+"Lei Complementar 138/2025",
+"Lei 681/2007",
+"Lei 14.572/2023",
+"Lei 324/2001",
+"Lei Complementar 67/2012",
+"Lei Complementar 62/2012",
+"Resolução 168/2004",
+"Resolução 871/2020",
+"Resolução 926/2022",
+"Lei Complementar 114/2018",
+"Lei 5.991/1973",
+"Lei 6.437/1977",
+"Lei 9.782/1999",
+"Lei estadual 16.140/2007",
+"Resolução 216/2004",
+"Resolução 44/2009",
+"Resolução 418/2020",
+"Resolução 62/2020",
+"Lei municipal 927/2012",
+"Lei 1.814/2024",
+"Lei 18.104/2013",
+"Resolução 357/2005",
+"Resolução 430/2011",
+"Lei Complementar 103/2017",
+"Lei 10.639/2003",
+"Lei 11.645/2008",
+"Lei 14.533/2023",
+"Lei 1/1997",
+"Lei 331/2001",
+"Lei 8.234/1991",
+"Resolução 600/2018",
+"Lei 1.775/2023",
+"Lei 6.316/1975"
+],
+"mat": [
+"Direito Administrativo",
+"Direitos Humanos",
+"Direito Penal",
+"Direito Tributário",
+"Direito do Trabalho",
+"Informática",
+"Legislação de Trânsito",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"http://www.vestibularunirv.com.br/unirv/vest/fckfiles/files/Edital%20004-2026%20-%20Prefeitura%20de%20Rio%20Verde%20-%20Auditor%20Fiscal%20da%20Receita%20Municipal%20-%20Retificado%20pela%20ERRATA%20002.pdf|http://www.vestibularunirv.com.br/unirv/vest/fckfiles/files/Anexo%20VIII%20-%20Conte%C3%BAdo%20Program%C3%A1tico%20-%20Edital%20004-2026.pdf": {
+"v": 2,
+"tam": 19113,
+"leis": [
+"cf",
+"l14133",
+"l8429",
+"l14230",
+"l12846",
+"l12527",
+"l13709",
+"lc101",
+"l4320",
+"dl4657",
+"lc123",
+"l8137",
+"l13869",
+"l6404",
+"cpc",
+"ctn",
+"sv"
+],
+"falta": [
+"Lei Complementar 5.727/2009",
+"Lei Complementar 319/2023",
+"Lei Complementar 3.968/2000"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direito Civil",
+"Direito Empresarial",
+"Direito Penal",
+"Direito Financeiro",
+"Direito Tributário",
+"Contabilidade",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
+"em": "2026-12-29"
+},
+"https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/E688593023689F1D37AA63ABA2D913FC7B9BA86134008EF9170ECEC2A937871F.pdf": {
+"v": 2,
+"tam": 153955,
+"leis": [
+"cf",
+"l7716",
+"l8072",
+"l12850",
+"l9455",
+"l9605",
+"desarm",
+"l11343",
+"l11340",
+"ctb",
+"l8069",
+"l13869",
+"l7960",
+"l9099",
+"l10259",
+"l14751",
+"cp",
+"d678",
+"cal",
+"l14133",
+"d11531"
+],
+"falta": [
+"Resolução 31/2022",
+"Lei estadual 5.346/1992",
+"Decreto estadual 37.042/1996",
+"Lei 8.930/1994"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Direito Penal",
+"Direito Processual Penal",
+"Informática",
+"Estatística"
+],
+"prova": "2027-01-17",
+"nl": 984,
+"em": "2026-12-29"
+},
+"gz:75": {
+"v": 2,
+"tam": 201787,
+"leis": [
+"l10436",
+"cf",
+"l14133",
+"l12527",
+"l13709",
+"l9394",
+"l6938",
+"l9605",
+"d6514",
+"lc140",
+"l9795",
+"l12305",
+"l9433",
+"cfl",
+"goce",
+"l9985",
+"l8080",
+"l8142",
+"l7498",
+"d94406",
+"l8662",
+"l8069",
+"l10741",
+"l13146",
+"l9610",
+"l14597",
+"l11947",
+"l15388",
+"l1408",
+"l4119",
+"l5766",
+"l8742",
+"l11340",
+"l13431",
+"d5296",
+"l12764"
+],
+"falta": [
+"Resolução 2/1997",
+"Decreto 5.626/2005",
+"Lei 12.319/2010",
+"Lei 14.533/2023",
+"Lei estadual 20.694/2019",
+"Lei 9.782/1999",
+"Lei 6.437/1977",
+"Lei estadual 16.140/2007",
+"Lei estadual 22.456/2023",
+"Lei 16.140/2007",
+"Lei 11.889/2008",
+"Lei 4.084/1962",
+"Lei 9.674/1998",
+"Lei 3.820/1960",
+"Lei 5.991/1973",
+"Lei 13.021/2014",
+"Lei 8.234/1991",
+"Lei 5.081/1966",
+"Lei 9.696/1998"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Informática",
+"Legislação de Trânsito",
+"Estatística"
+],
+"prova": "",
+"nl": 984,
 "em": "2026-12-29"
 }
 }

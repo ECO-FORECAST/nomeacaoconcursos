@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-29",
- "hora": "21:16",
+ "hora": "21:36",
  "itens": [
   {
    "esf": "mun",
@@ -98,7 +98,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-piacatu",
    "prova": "2027-01-17",
-   "np": 22
+   "np": 20
   },
   {
    "esf": "mun",
@@ -129,7 +129,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-capela-do-alto",
    "prova": "2027-01-17",
-   "np": 15
+   "np": 12
   },
   {
    "esf": "mun",
@@ -225,7 +225,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-cedral",
    "prova": "2027-01-24",
-   "np": 5
+   "np": 4
   },
   {
    "esf": "mun",
@@ -264,8 +264,7 @@
    "pag": "https://concursos.ufopa.edu.br/",
    "ed": "https://concursos.ufopa.edu.br/concursos/publicacoes/5/download/",
    "tipo": "s",
-   "id": "pa-ufopa",
-   "prova": "2027-01-20"
+   "id": "pa-ufopa"
   },
   {
    "esf": "fed",
@@ -326,7 +325,7 @@
    "jur": 1,
    "id": "pb-defensoria-publica-da-paraiba",
    "prova": "2027-02-28",
-   "np": 39
+   "np": 37
   },
   {
    "esf": "est",
@@ -359,8 +358,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "pe-policia-penal-de-pernambuco",
-   "prova": "2027-03-23",
-   "np": 32
+   "np": 30
   },
   {
    "esf": "mun",
@@ -459,7 +457,7 @@
    "pg": "2027-01-05",
    "id": "sc-prefeitura-de-porto-belo-edital-002",
    "prova": "2027-01-17",
-   "np": 6
+   "np": 3
   },
   {
    "esf": "mun",
@@ -472,7 +470,6 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2631/anexos/a152a2c9-442d-4fe2-840a-4ae164a039ef.pdf",
    "tipo": "c",
    "id": "ce-prefeitura-de-santana-do-acarau",
-   "prova": "2027-02-01",
    "np": 42
   },
   {
@@ -668,8 +665,7 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf",
    "tipo": "c",
    "id": "sc-prefeitura-de-chapeco",
-   "prova": "2027-02-15",
-   "np": 60
+   "np": 59
   },
   {
    "esf": "mun",
@@ -693,7 +689,6 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2595/anexos/e2789e51-4d01-4902-a314-34b5286eb5f5.pdf",
    "tipo": "c",
    "id": "pb-prefeitura-de-gurjao",
-   "prova": "2027-02-22",
    "np": 38
   },
   {
@@ -710,7 +705,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-itapira",
    "prova": "2027-01-31",
-   "np": 19
+   "np": 17
   },
   {
    "esf": "mun",
@@ -740,7 +735,7 @@
    "tipo": "c",
    "id": "sc-prefeitura-de-major-gercino",
    "prova": "2027-01-31",
-   "np": 10
+   "np": 7
   },
   {
    "esf": "mun",
@@ -813,7 +808,6 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "mt-prefeitura-de-sao-jose-dos-quatro-marcos",
-   "prova": "2027-01-18",
    "np": 14
   },
   {
@@ -840,8 +834,7 @@
    "tipo": "c",
    "desde": "2026-12-27",
    "id": "sp-universidade-municipal-de-sao-caetano-do-sul-uscs",
-   "prova": "2027-01-31",
-   "np": 4
+   "prova": "2027-01-31"
   },
   {
    "esf": "fed",
@@ -954,8 +947,7 @@
    "jur": 1,
    "desde": "2026-12-27",
    "id": "ms-prefeitura-de-tacuru",
-   "prova": "2027-01-13",
-   "np": 37
+   "np": 36
   },
   {
    "esf": "mun",
@@ -971,7 +963,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-terra-roxa",
    "prova": "2027-01-24",
-   "np": 12
+   "np": 8
   },
   {
    "esf": "fed",
@@ -984,7 +976,7 @@
    "ed": "https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/",
    "tipo": "c",
    "id": "pa-ufopa-2",
-   "prova": "2027-02-24",
+   "prova": "2027-02-21",
    "np": 6
   },
   {
@@ -1002,7 +994,7 @@
    "jur": 1,
    "id": "sp-cetesb",
    "prova": "2027-02-21",
-   "np": 61
+   "np": 56
   },
   {
    "esf": "fed",
@@ -1022,7 +1014,7 @@
    "pg": "2027-01-12",
    "jur": 1,
    "prova": "2027-02-28",
-   "np": 33
+   "np": 29
   },
   {
    "esf": "fed",
@@ -1039,8 +1031,7 @@
    "cr": 1000,
    "id": "df-confef-conselho-de-educacao-fisica",
    "sal": "9.350,00",
-   "prova": "2027-03-31",
-   "np": 24
+   "np": 20
   },
   {
    "esf": "fed",
@@ -1057,8 +1048,7 @@
    "cr": 204,
    "id": "sp-coren-sp-conselho-de-enfermagem",
    "sal": "10.692,00",
-   "prova": "2027-03-31",
-   "np": 18
+   "np": 14
   },
   {
    "esf": "mun",
@@ -1145,7 +1135,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-sao-francisco",
    "prova": "2027-01-24",
-   "np": 16
+   "np": 12
   },
   {
    "esf": "est",
@@ -1163,7 +1153,7 @@
    "jur": 1,
    "id": "rn-defensoria-publica-do-rn",
    "prova": "2027-05-16",
-   "np": 64
+   "np": 63
   },
   {
    "esf": "mun",
@@ -1177,7 +1167,6 @@
    "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/a65c6e51700fc803edfa8103cf155385.pdf",
    "tipo": "c",
    "id": "rs-prefeitura-de-brochier",
-   "prova": "2027-02-02",
    "np": 5
   },
   {
@@ -1194,7 +1183,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-penapolis",
    "prova": "2027-01-24",
-   "np": 29
+   "np": 28
   },
   {
    "esf": "mun",
@@ -1209,7 +1198,7 @@
    "desde": "2026-12-27",
    "id": "sp-cirsop-consorcio-intermunicipal-de-residuos-solidos-do-oeste-paulis",
    "prova": "2027-02-14",
-   "np": 19
+   "np": 15
   },
   {
    "esf": "fed",
@@ -1271,7 +1260,7 @@
    "tipo": "c",
    "id": "ba-camara-de-simoes-filho",
    "prova": "2027-02-28",
-   "np": 15
+   "np": 13
   },
   {
    "esf": "fed",
@@ -1287,7 +1276,7 @@
    "tipo": "c",
    "id": "go-ifg-instituto-federal-de-goias",
    "prova": "2027-03-07",
-   "np": 8
+   "np": 7
   },
   {
    "esf": "est",
@@ -1305,7 +1294,6 @@
    "jur": 1,
    "pg": "2027-01-15",
    "ed": "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf",
-   "prova": "2027-02-10",
    "np": 69
   },
   {
@@ -1333,7 +1321,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-rio-claro",
    "prova": "2027-03-07",
-   "np": 18
+   "np": 14
   },
   {
    "esf": "mun",
@@ -1365,7 +1353,7 @@
    "jur": 1,
    "id": "sp-prefeitura-de-vitoria-brasil",
    "prova": "2027-02-14",
-   "np": 18
+   "np": 17
   },
   {
    "esf": "fed",
@@ -1431,7 +1419,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-nipoa",
    "prova": "2027-02-21",
-   "np": 8
+   "np": 7
   },
   {
    "esf": "fed",
@@ -1458,8 +1446,7 @@
    "ed": "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf",
    "tipo": "c",
    "id": "rj-iff-instituto-federal-fluminense-2",
-   "prova": "2027-04-07",
-   "np": 9
+   "np": 6
   },
   {
    "esf": "mun",
@@ -1512,8 +1499,8 @@
    "cr": 360,
    "id": "pe-crc-pe-conselho-de-contabilidade",
    "sal": "4.908,39",
-   "prova": "2027-04-28",
-   "np": 28
+   "prova": "2027-04-04",
+   "np": 22
   },
   {
    "esf": "mun",
@@ -1554,7 +1541,7 @@
    "tipo": "c",
    "id": "go-prefeitura-de-campo-limpo-de-goias",
    "prova": "2027-03-14",
-   "np": 34
+   "np": 32
   },
   {
    "esf": "mun",
@@ -1568,7 +1555,7 @@
    "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2590/73895c93022f89bea0734531d0df8053.pdf",
    "tipo": "c",
    "id": "rs-prefeitura-de-capao-bonito-do-sul",
-   "prova": "2027-03-10",
+   "prova": "2027-03-21",
    "np": 44
   },
   {
@@ -1638,8 +1625,7 @@
    "ed": "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292",
    "tipo": "c",
    "desde": "2026-12-27",
-   "id": "br-universidade-federal-de-santa-maria",
-   "prova": "2027-03-09"
+   "id": "br-universidade-federal-de-santa-maria"
   },
   {
    "esf": "mun",
@@ -1672,8 +1658,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "br-anpd",
-   "prova": "2027-04-20",
-   "np": 26
+   "np": 23
   },
   {
    "esf": "mun",
@@ -1711,7 +1696,6 @@
    "cr": 1,
    "desde": "2026-12-27",
    "id": "mg-prefeitura-de-paraguacu",
-   "prova": "2027-03-02",
    "np": 17
   },
   {
@@ -1729,7 +1713,7 @@
    "tipo": "c",
    "id": "rs-prefeitura-de-gramado",
    "prova": "2027-03-07",
-   "np": 20
+   "np": 17
   },
   {
    "esf": "fed",
@@ -1773,7 +1757,7 @@
    "desde": "2026-12-27",
    "id": "rn-camara-de-pendencias",
    "prova": "2027-02-14",
-   "np": 61
+   "np": 52
   },
   {
    "esf": "est",
@@ -1790,8 +1774,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "to-policia-civil-do-tocantins",
-   "prova": "2027-04-20",
-   "np": 52
+   "np": 50
   },
   {
    "esf": "est",
@@ -1808,8 +1791,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "to-policia-civil-do-tocantins-2",
-   "prova": "2027-04-27",
-   "np": 27
+   "np": 23
   },
   {
    "esf": "est",
@@ -1826,8 +1808,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "to-policia-civil-do-tocantins-3",
-   "prova": "2027-04-20",
-   "np": 18
+   "np": 13
   },
   {
    "esf": "mun",
@@ -1865,7 +1846,7 @@
    "tipo": "c",
    "id": "mg-if-sudeste-mg",
    "prova": "2027-03-21",
-   "np": 31
+   "np": 28
   },
   {
    "esf": "fed",
@@ -1883,7 +1864,25 @@
    "jur": 1,
    "id": "br-receita-federal",
    "prova": "2027-03-21",
-   "np": 22
+   "np": 17
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de Valparaíso de Goiás",
+   "cargos": "Advogado",
+   "de": "2027-01-05",
+   "ate": "2027-02-05",
+   "prova": "2027-03-14",
+   "prova_m": 1,
+   "banca": "Instituto Verbena/UFG",
+   "pag": "https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/",
+   "ed": "https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/sistema/arquivos/EDITAL_DE_ABERTURA_N02_2025_CONSOLIDADO_EC3_2026_PREFEITURA_VALPARAISO.pdf",
+   "tipo": "c",
+   "jur": 1,
+   "desde": "2026-12-29",
+   "id": "go-prefeitura-de-valparaiso-de-goias",
+   "np": 24
   },
   {
    "esf": "est",
@@ -1899,7 +1898,7 @@
    "tipo": "c",
    "id": "df-secretaria-de-economia-do-df",
    "prova": "2027-04-25",
-   "np": 30
+   "np": 29
   },
   {
    "esf": "mun",
@@ -1945,7 +1944,7 @@
    "jur": 1,
    "id": "mt-trt-da-23-regiao",
    "prova": "2027-05-16",
-   "np": 56
+   "np": 50
   },
   {
    "esf": "mun",
@@ -1990,7 +1989,7 @@
    "jur": 1,
    "id": "ba-procuradoria-geral-do-estado-da-bahia",
    "prova": "2027-04-25",
-   "np": 29
+   "np": 25
   },
   {
    "esf": "est",
@@ -2023,8 +2022,7 @@
    "tipo": "c",
    "jur": 1,
    "id": "df-secretaria-de-saude-do-df",
-   "prova": "2027-05-04",
-   "np": 62
+   "np": 60
   },
   {
    "esf": "mun",
@@ -2077,7 +2075,7 @@
    "jur": 1,
    "id": "ma-pericia-oficial-de-natureza-criminal-do-maranhao",
    "prova": "2027-01-10",
-   "np": 47
+   "np": 43
   },
   {
    "esf": "mun",
@@ -2106,7 +2104,7 @@
    "tipo": "c",
    "id": "mg-prefeitura-de-carmo-do-rio-claro",
    "prova": "2027-01-10",
-   "np": 12
+   "np": 11
   },
   {
    "esf": "mun",
@@ -2119,8 +2117,24 @@
    "ed": "https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf",
    "tipo": "c",
    "id": "sp-prefeitura-de-colina",
+   "prova": "2027-01-10"
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de Petrolina de Goiás",
+   "cargos": "Assistente social, enfermeiro, médico, professor, psicólogo e outros",
+   "vagas": "100",
+   "sal": "11.919,01",
+   "de": "2026-09-21",
+   "ate": "2026-10-12",
    "prova": "2027-01-10",
-   "np": 2
+   "prova_m": 1,
+   "banca": "Ganzaroli",
+   "pag": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=75",
+   "tipo": "c",
+   "id": "go-prefeitura-de-petrolina-de-goias",
+   "np": 36
   },
   {
    "esf": "est",
@@ -2137,7 +2151,24 @@
    "tipo": "c",
    "id": "al-secretaria-de-estado-da-fazenda-de-alagoas",
    "prova": "2027-01-10",
-   "np": 17
+   "np": 13
+  },
+  {
+   "esf": "est",
+   "uf": "AL",
+   "org": "Polícia Militar de Alagoas",
+   "vagas": "530",
+   "sal": "11.563,77",
+   "de": "2026-09-14",
+   "ate": "2026-10-16",
+   "banca": "Cebraspe",
+   "pag": "https://www.cebraspe.org.br/concursos/PM_AL_26",
+   "ed": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/E688593023689F1D37AA63ABA2D913FC7B9BA86134008EF9170ECEC2A937871F.pdf",
+   "tipo": "c",
+   "jur": 1,
+   "id": "al-policia-militar-de-alagoas",
+   "prova": "2027-01-17",
+   "np": 21
   },
   {
    "esf": "mun",
@@ -2151,24 +2182,60 @@
    "tipo": "c",
    "id": "sp-prefeitura-de-ouro-verde",
    "prova": "2027-01-17",
-   "np": 22
+   "np": 20
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de Rio Verde",
+   "cargos": "Auditor fiscal da receita municipal",
+   "vagas": "5",
+   "sal": "4.809,00",
+   "de": "2026-09-25",
+   "ate": "2026-10-22",
+   "prova": "2027-01-17",
+   "prova_m": 1,
+   "banca": "UniRV",
+   "pag": "https://concurso.vestibularunirv.com.br/pagina/index.php?id=364",
+   "ed": "http://www.vestibularunirv.com.br/unirv/vest/fckfiles/files/Edital%20004-2026%20-%20Prefeitura%20de%20Rio%20Verde%20-%20Auditor%20Fiscal%20da%20Receita%20Municipal%20-%20Retificado%20pela%20ERRATA%20002.pdf",
+   "tipo": "c",
+   "id": "go-prefeitura-de-rio-verde",
+   "np": 17
   },
   {
    "esf": "fed",
-   "uf": "BR",
-   "org": "Câmara dos Deputados",
-   "cargos": "Analista legislativo",
-   "vagas": "66",
-   "sal": "32.070,88",
-   "de": "2026-10-15",
-   "ate": "2026-11-17",
+   "uf": "AL",
+   "org": "Corpo de Bombeiros Militar do Estado de Alagoas",
+   "cargos": "Psicólogo",
+   "vagas": "172",
+   "sal": "11.563,77",
+   "de": "2026-09-18",
+   "ate": "2026-10-26",
    "banca": "Cebraspe",
-   "pag": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
-   "ed": "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf",
+   "pag": "https://www.cebraspe.org.br/concursos/CBM_AL_26",
+   "ed": "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/6BFA9F0426CD88BF63320B6DA1CD2920B93240E7AE5975E738DD9BAF4643256F.pdf",
    "tipo": "c",
-   "id": "br-camara-dos-deputados",
-   "prova": "2027-01-19",
-   "np": 17
+   "id": "al-corpo-de-bombeiros-militar-do-estado-de-alagoas",
+   "prova": "2027-01-24",
+   "np": 2
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de São Luís de Montes Belos",
+   "cargos": "Professor, analista ambiental e outros",
+   "vagas": "138",
+   "sal": "5.559,33",
+   "de": "2026-11-24",
+   "ate": "2026-12-18",
+   "prova": "2027-01-24",
+   "prova_m": 1,
+   "banca": "Instituto Verbena/UFG",
+   "pag": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/",
+   "ed": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/sistema/arquivos/editais/Edital_de_Abertura_Consolidado_Concurso_P%C3%BAblico_da_Prefeitura_Municipal_de_S%C3%A3o_Lu%C3%ADs_de_Montes_Belos-GO.pdf",
+   "tipo": "c",
+   "id": "go-prefeitura-de-sao-luis-de-montes-belos",
+   "np": 26
   },
   {
    "esf": "est",
@@ -2197,7 +2264,25 @@
    "tipo": "c",
    "id": "mg-camara-de-nova-modica",
    "prova": "2027-01-31",
-   "np": 5
+   "np": 4
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de Aparecida de Goiânia (Educação)",
+   "cargos": "Educação",
+   "vagas": "2.956",
+   "sal": "4.508,28",
+   "de": "2026-11-09",
+   "ate": "2026-12-15",
+   "prova": "2027-01-31",
+   "prova_m": 1,
+   "banca": "Instituto Verbena/UFG",
+   "pag": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+   "ed": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_2.pdf",
+   "tipo": "c",
+   "id": "go-prefeitura-de-aparecida-de-goiania-educacao",
+   "np": 11
   },
   {
    "esf": "mun",
@@ -2211,7 +2296,23 @@
    "tipo": "c",
    "id": "sp-prefeitura-de-uniao-paulista",
    "prova": "2027-01-31",
-   "np": 7
+   "np": 6
+  },
+  {
+   "esf": "fed",
+   "uf": "GO",
+   "org": "IFG: técnico-administrativos",
+   "cargos": "Analista de TI, auditor, bibliotecário, médico e outros",
+   "vagas": "36",
+   "sal": "5.215,39",
+   "de": "2026-11-24",
+   "ate": "2026-12-23",
+   "prova": "2027-02-14",
+   "prova_m": 1,
+   "banca": "Instituto AOCP",
+   "pag": "https://www.institutoaocp.org.br/concursos/724",
+   "tipo": "c",
+   "id": "go-ifg-tecnico-administrativos"
   },
   {
    "esf": "est",
@@ -2227,7 +2328,7 @@
    "tipo": "c",
    "id": "es-banco-do-estado-do-espirito-santo-banestes-banescor",
    "prova": "2027-02-21",
-   "np": 13
+   "np": 8
   },
   {
    "esf": "mun",
@@ -2241,7 +2342,24 @@
    "tipo": "c",
    "id": "to-prefeitura-de-santa-fe-do-araguaia",
    "prova": "2027-02-21",
-   "np": 6
+   "np": 3
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura de Uirapuru",
+   "cargos": "Técnico de controle interno, assistente social, enfermeiro, professor e outros",
+   "vagas": "21",
+   "sal": "4.428,13",
+   "de": "2026-11-09",
+   "ate": "2026-11-30",
+   "prova": "2027-02-28",
+   "prova_m": 1,
+   "banca": "Ganzaroli",
+   "pag": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76",
+   "tipo": "c",
+   "id": "go-prefeitura-de-uirapuru",
+   "np": 34
   },
   {
    "esf": "est",
@@ -2259,7 +2377,7 @@
    "jur": 1,
    "id": "pe-policia-civil-de-pernambuco",
    "prova": "2027-03-14",
-   "np": 62
+   "np": 60
   },
   {
    "esf": "est",
@@ -2274,181 +2392,38 @@
    "jur": 1,
    "id": "sc-tribunal-de-justica-do-estado-de-santa-catarina-juiz-substituto-202",
    "prova": "2027-04-18",
-   "np": 121
+   "np": 120
   },
   {
-   "esf": "est",
-   "uf": "MG",
-   "org": "Agevap - Filial Gov. Valadares(agedoce)",
-   "cargos": "Analista",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/75",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/75/fd9f28489c0576cfbc7af90e7e0b9be5.pdf",
-   "tipo": "s",
-   "id": "mg-agevap-filial-gov-valadares-agedoce"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara dE ARAPUÁ",
-   "cargos": "Controlador interno",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/52",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/52/2087bfe3fe7b075216d387fb87be5a2b.pdf",
-   "tipo": "s",
-   "id": "mg-camara-de-arapua"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Campanário",
-   "cargos": "Médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/99",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/99/fd1d50845ccb713038c4fa5ec80498b0.pdf",
-   "tipo": "s",
-   "id": "mg-camara-de-campanario",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Delfim Moreira",
-   "cargos": "Procurador, advogado, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/17",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/17/93f4624cc2a44e2401e78d5d5dce4d72.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-delfim-moreira",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Elói Mendes",
-   "cargos": "Procurador, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/3",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/3/9b8dd579e135b76b516d88389544fbfc.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-eloi-mendes",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Elói Mendes",
-   "cargos": "Advogado, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/2",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/2/3093500d19f4dd7f54caff1e8b8f29c7.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-eloi-mendes-2",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Mesquita Mg",
-   "cargos": "Procurador, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/33",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/33/4fc0a1170f72305782ad92ce26760e5e.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-mesquita-mg",
+   "esf": "fed",
+   "uf": "BR",
+   "org": "CGU",
+   "vagas": "60",
+   "sal": "20.000,00",
+   "de": "2026-10-10",
+   "ate": "2026-11-04",
+   "banca": "Cebraspe",
+   "pag": "https://www.cebraspe.org.br/concursos/CGU_26_AFFC",
+   "ed": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/41192B02866ED9B1554EDD62CD891996C8B532B2F5F37C8EC30B391371C7F8BF.pdf",
+   "tipo": "c",
+   "id": "br-cgu",
    "np": 4
   },
   {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Monte Belo",
-   "cargos": "Procurador, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/15",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/15/5d3c035673322ee4603dae2907861481.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-monte-belo",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Paraguaçu Mg",
-   "cargos": "Procurador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/20",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/20/1dbd568083ce50258be90ac1a5f755f7.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-paraguacu-mg",
-   "np": 2
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Santa Rita do Sapucaí",
-   "cargos": "Analista, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/65",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/65/926924efbef9bd36e37f9658cce1633d.pdf",
-   "tipo": "s",
-   "id": "mg-camara-de-santa-rita-do-sapucai",
-   "np": 3
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Vermelho Novo",
-   "cargos": "Procurador, contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/35",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/35/b6b200d643e4e234b65ee30b976dc7e5.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-vermelho-novo",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Câmara de Vermelho Novo",
-   "cargos": "Procurador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/34",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/34/9f184ab071727df040f8c442aaa1bee8.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-camara-de-vermelho-novo-2",
-   "np": 2
+   "esf": "fed",
+   "uf": "BR",
+   "org": "Câmara dos Deputados",
+   "cargos": "Analista legislativo",
+   "vagas": "66",
+   "sal": "32.070,88",
+   "de": "2026-10-15",
+   "ate": "2026-11-17",
+   "banca": "Cebraspe",
+   "pag": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
+   "ed": "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf",
+   "tipo": "c",
+   "id": "br-camara-dos-deputados",
+   "np": 14
   },
   {
    "esf": "mun",
@@ -2463,332 +2438,17 @@
    "id": "mg-hospital-municipal-de-bocaiuva"
   },
   {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Instituto Municipal de Previdência dos Servidores Públicos de Mantena",
-   "cargos": "Procurador, advogado",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/54",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/54/5413f19d3d30defe06aba3f965596f2a.pdf",
+   "esf": "fed",
+   "uf": "SP",
+   "org": "Irmandade da Santa Casa de Misericórdia de São Paulo",
+   "sal": "870,00",
+   "de": "2026-10-13",
+   "ate": "2026-11-04",
+   "banca": "FCC",
+   "pag": "https://www.concursosfcc.com.br/concursos/scmsp226/index.html",
+   "ed": "https://www.concursosfcc.com.br/concursos/scmsp226/edital_de_abertura_06_10_26.pdf",
    "tipo": "s",
-   "jur": 1,
-   "id": "mg-instituto-municipal-de-previdencia-dos-servidores-publicos-de-mante",
-   "np": 7
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE ALVARENGA MG",
-   "cargos": "Procurador, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/6",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/6/e32a4f1f398494c451ab75a7860c54a2.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-alvarenga-mg",
-   "np": 11
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE ALVARENGA MG",
-   "cargos": "Médico, enfermeiro, dentista, fonoaudiólogo e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/5",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/5/8fff03977c84f66ceb17160dacbc1ce9.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-alvarenga-mg-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE BAEPENDI",
-   "cargos": "Médico, enfermeiro, dentista, farmacêutico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/53",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/53/e58df4e0b9799467b88642fea5a3e1ed.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-baependi"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE BELO ORIENTE MG",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/101",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/101/8cc01bb712b9e161f3c2b5ebdb97576b.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-belo-oriente-mg",
-   "np": 6
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE CONGONHAL",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/47",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/47/dfee7df6541837dbbc7e6409fe865014.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-congonhal",
-   "np": 10
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE GONZAGA",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/71",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/71/57480cca4409bd44f5c4b9d3f50971bc.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-gonzaga",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE GONZAGA",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/44",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/44/6373086924149d6d8089be045e626ad1.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-gonzaga-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE GUANHÃES MG",
-   "cargos": "Procurador, professor, pedagogo, médico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/10",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/10/bce89fca3cbcac60a7417b15d8998df5.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-guanhaes-mg",
-   "np": 9
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE HELIODORA",
-   "cargos": "Professor, médico, enfermeiro",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/63",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/63/a3541fbb79ce333465d22f36a01bb780.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-heliodora",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE JAGUARAÇU MG",
-   "cargos": "Procurador, médico, farmacêutico, fonoaudiólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/31",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/31/5f7779f759c0c106ebdba849bd1f9b81.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-jaguaracu-mg",
-   "np": 2
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE JAGUARAÇU MG",
-   "cargos": "Médico, enfermeiro, dentista, fisioterapeuta e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/30",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/30/085b4932c0fc937ce94e832d4cb43186.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-jaguaracu-mg-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE LAMBARI - CNPJ 17.877.200/0001-20",
-   "cargos": "Professor, médico, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/70",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/70/53e79d68c0fd224ce52dccb9a75ec788.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-lambari-cnpj-17-877-200-0001-20",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE NOVA UNIÃO MG",
-   "cargos": "Auditor fiscal, professor, pedagogo, médico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/18",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/18/96c54061737da7b9b2602cf8433cda5f.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-nova-uniao-mg"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE PADRE PARAÍSO",
-   "cargos": "Analista, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/61",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/61/6c34448fad027109b26b4818a0b53247.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-padre-paraiso",
-   "np": 11
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE PRADOS MG",
-   "cargos": "Pedagogo, médico, dentista",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/27",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/27/ecc3a972b74af69791ddee4fcde670a8.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-prados-mg",
-   "np": 3
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE PRADOS MG",
-   "cargos": "Fisioterapeuta",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/28",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/28/1d4af2473d6765a27ae4d2a3800c16d4.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-prados-mg-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE PRADOS MG",
-   "cargos": "Procurador, professor, médico, psicólogo e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/25",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/25/c710c064b90860f97343b8eeb841c5ed.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-prados-mg-3",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE PRADOS MG",
-   "cargos": "Fisioterapeuta, fonoaudiólogo, nutricionista, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/26",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/26/187c9946b862cd85f71a03e87a8f6974.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-prados-mg-4"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura dE RAUL SOARES",
-   "cargos": "Professor",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/19",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/19/34aa1682f0748245a450550013dcdcce.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-raul-soares"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Antônio Dias - Prefeitura",
-   "cargos": "Médico, enfermeiro, dentista, farmacêutico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/4",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/4/c1a3294a77594430a3f482237152eb01.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-antonio-dias-prefeitura"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Central de Minas - Prefeitura",
-   "cargos": "Auditor fiscal, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/74",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/74/15f341e78d13ec355b6812b3bcb8a989.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-central-de-minas-prefeitura",
-   "np": 6
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Conceição do Rio Verde - Prefeitura",
-   "cargos": "Médico, enfermeiro, assistente social",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/81",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/81/82cc34c546e4eb0458994f638f10ce83.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-conceicao-do-rio-verde-prefeitura",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Conceição do Rio Verde - Prefeitura",
-   "cargos": "Médico, enfermeiro, assistente social",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/83",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/83/52f6037f69fff050d41fce64247fde57.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-conceicao-do-rio-verde-prefeitura-2"
+   "id": "sp-irmandade-da-santa-casa-de-misericordia-de-sao-paulo"
   },
   {
    "esf": "mun",
@@ -2807,84 +2467,13 @@
   {
    "esf": "mun",
    "uf": "MS",
-   "org": "Prefeitura de Costa Rica, (ms)",
+   "org": "Prefeitura de Costa Rica",
    "de": "2026-10-15",
    "ate": "2026-11-10",
    "banca": "MS Concursos",
    "pag": "https://msconcursos.com.br/concurso/64/processo-seletivo-simplificado-municipio-de-costa-rica-ms",
    "tipo": "s",
-   "id": "ms-prefeitura-de-costa-rica-ms"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Cristais - Prefeitura",
-   "cargos": "Médico, psicólogo, assistente social",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/79",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/79/c4e7e2b8fa4458109d033980500bb304.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-cristais-prefeitura",
-   "np": 7
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Cuparaque - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/108",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/108/5eac4d00ff2a05b72099feb557140561.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-cuparaque-prefeitura",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Cuparaque - Prefeitura",
-   "cargos": "Auditor fiscal, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/57",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/57/3245daf2fe9e4f1113969d7d2b09b1a4.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-cuparaque-prefeitura-2",
-   "np": 9
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Córrego Novo - Prefeitura",
-   "cargos": "Procurador, auditor fiscal, contador, analista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/73",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/73/f49b5fe1b8dbc71f773a6911b42a1a1c.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-corrego-novo-prefeitura",
-   "np": 17
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Divino das Laranjeiras - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, farmacêutico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/92",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/92/0c39cbde8b23813e89cb1f7769d4875d.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-divino-das-laranjeiras-prefeitura",
-   "np": 13
+   "id": "ms-prefeitura-de-costa-rica"
   },
   {
    "esf": "mun",
@@ -2899,574 +2488,14 @@
   },
   {
    "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Espírito Santo do Dourado - Prefeitura",
-   "cargos": "Auditor fiscal, professor, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/90",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/90/95cdd521d8109c810b40e313495afc5d.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-espirito-santo-do-dourado-prefeitura",
-   "np": 15
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Espírito Santo do Dourado - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/62",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/62/85e14e439f6a1868dee0ac62cf7785ae.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-espirito-santo-do-dourado-prefeitura-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Estiva - Prefeitura",
-   "cargos": "Advogado, auditor fiscal, contador, professor e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/87",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/87/eee3c3aacb517d5a1d3a577bf0df088a.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-estiva-prefeitura",
-   "np": 16
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Estiva - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, fonoaudiólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/42",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/42/40a40d6e8b7fcfcae8d0e8de7c5cf19b.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-estiva-prefeitura-2",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Estiva - Prefeitura",
-   "cargos": "Auditor fiscal, controlador interno, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/41",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/41/92126f5c2b7a14263292237dd6696207.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-estiva-prefeitura-3",
-   "np": 10
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Goiabeira - Prefeitura",
-   "cargos": "Professor, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/107",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/107/780c3a6466bf208bfe8150af2aa48647.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-goiabeira-prefeitura",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Jaguaraçu - Prefeitura",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/117",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/117/63d0ba4e9b77985a1b786fd0fceee7a5.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-jaguaracu-prefeitura",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Jaguaraçu - Prefeitura",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/98",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/98/a7f227a274468478aacadcc4541c2ba7.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-jaguaracu-prefeitura-2",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Mathias Lobato - Prefeitura Municipal",
-   "cargos": "Médico, fonoaudiólogo, psicólogo, assistente social",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/14",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/14/ccdb8ea94812409ecf6204a84805079f.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-mathias-lobato-prefeitura-municipal"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Mathias Lobato - Prefeitura Municipal",
-   "cargos": "Procurador, professor, médico, farmacêutico e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/13",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/13/400de4e49e4f1924355c5e7850a8c222.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-mathias-lobato-prefeitura-municipal-2",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Natércia - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/78",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/78/a59c853190dff89d579897179e54e934.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-natercia-prefeitura",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Oratórios - Prefeitura Municipal",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/12",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/12/25d10a69766e7bfcc0a9948d3ef8acd9.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-oratorios-prefeitura-municipal"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Papagaios -prefeitura",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/119",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/119/1db1516356a7caf286338994ed2f6e01.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-papagaios-prefeitura"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Papagaios -prefeitura",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/91",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/91/67dbe7e60596bd9b5ab413eb1b1b7539.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-papagaios-prefeitura-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Papagaios -prefeitura",
-   "cargos": "Professor, médico, enfermeiro, fisioterapeuta e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/58",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/58/c20b81eb5ffba2ab4331922ef5f43297.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-papagaios-prefeitura-3",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Pingo D`água - Prefeitura",
-   "cargos": "Advogado, auditor fiscal, contador, professor e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/77",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/77/72ac8ae91727c1f93555bb76c3b06614.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-pingo-d-agua-prefeitura",
-   "np": 16
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Pingo D`água - Prefeitura",
-   "cargos": "Professor",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/68",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/68/8298ba697c97bbf26ce9730fe702cb83.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-pingo-d-agua-prefeitura-2"
-  },
-  {
-   "esf": "mun",
    "uf": "SP",
-   "org": "Prefeitura de Santana de Parnaíba,",
+   "org": "Prefeitura de Santana de Parnaíba",
    "de": "2026-09-16",
    "ate": "2026-11-02",
    "banca": "MS Concursos",
    "pag": "https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp",
    "tipo": "s",
-   "id": "sp-prefeitura-de-santana-de-parnaiba-8"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Santana do Garambéu",
-   "cargos": "Médico, enfermeiro",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/40",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/40/b6d390254d77615104ed7761e6f82ef4.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-santana-do-garambeu",
-   "np": 2
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Santana do Garambéu",
-   "cargos": "Professor, médico, enfermeiro, fisioterapeuta e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/39",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/39/ea17b3777a519404847c1bdccd00de51.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-santana-do-garambeu-2",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Santo Antônio do Grama - Prefeitura",
-   "cargos": "Professor, enfermeiro, fisioterapeuta, fonoaudiólogo e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/97",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/97/9fe43cd389540660bc72462a0f7eb362.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-santo-antonio-do-grama-prefeitura",
-   "np": 13
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Santo Antônio do Grama - Prefeitura",
-   "cargos": "Enfermeiro, nutricionista, psicólogo, assistente social",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/9",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/9/5d8c448710c8d157477767a0e7cbbc1c.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-santo-antonio-do-grama-prefeitura-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Santo Antônio do Grama - Prefeitura",
-   "cargos": "Procurador, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/8",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/8/539473f46270c93d00e0241349d8dc9e.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-santo-antonio-do-grama-prefeitura-3",
-   "np": 10
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Senador José Bento",
-   "cargos": "Procurador, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/37",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/37/54dc5deb41957f6ac1f4d7cfb2f36d8f.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-senador-jose-bento",
-   "np": 8
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Senador José Bento",
-   "cargos": "Dentista, fisioterapeuta, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/38",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/38/1974afe1d229e30aa8d2ac20faa91669.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-senador-jose-bento-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São José da Safira",
-   "cargos": "Enfermeiro, dentista, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/11",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/11/0e31453b85591d2424e03487e0a8f37a.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-jose-da-safira"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São José do Divino",
-   "cargos": "Professor, médico, enfermeiro, farmacêutico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/48",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/48/7827d881b991d67e205570f445555990.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-jose-do-divino",
-   "np": 9
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São José do Divino",
-   "cargos": "Médico, enfermeiro, dentista, fonoaudiólogo e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/49",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/49/124abcb3b27e1dfe9b71ad9ef347c9db.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-jose-do-divino-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São José do Goiabal",
-   "cargos": "Procurador, professor, médico, enfermeiro e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/21",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/21/d207c5b755ebacc0c6acbfdfd39719f2.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-sao-jose-do-goiabal",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São José do Goiabal",
-   "cargos": "Médico, enfermeiro, farmacêutico, fisioterapeuta e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/22",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/22/eb6ed1fb133f6e068bce50a38f38ee1b.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-jose-do-goiabal-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São João Evangelista - Prefeitura",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/118",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/118/5e90341ef171d4d73d3b1ab4cd6847c8.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-joao-evangelista-prefeitura",
-   "np": 4
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São João da Mata - Prefeitura",
-   "cargos": "Auditor fiscal, professor, nutricionista, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/109",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/109/52726ca97ed9b51012d9a00e98403f36.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-joao-da-mata-prefeitura",
-   "np": 11
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São João do Manteninha - Prefeitura",
-   "cargos": "Professor, fonoaudiólogo, nutricionista",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/106",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/106/c947f5a8e4129e251747ceb13792670f.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-joao-do-manteninha-prefeitura",
-   "np": 6
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São João do Manteninha - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/104",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/104/ac71373d33f6800f1ca9ea63b68eebe5.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-joao-do-manteninha-prefeitura-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São João do Manteninha - Prefeitura",
-   "cargos": "Professor, médico, farmacêutico, psicólogo",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/56",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/56/cdf9da8352d84fb5da0cad19dc20983c.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-joao-do-manteninha-prefeitura-3",
-   "np": 5
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São Sebastião da Bela Vista - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/86",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/86/059850f7c7846b622f3edb8c54ab0df7.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-sebastiao-da-bela-vista-prefeitura",
-   "np": 9
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de São Sebastião da Bela Vista - Prefeitura",
-   "cargos": "Professor, médico, enfermeiro, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/60",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/60/6e4b736d9f1bed39b97e4d7f15d9e229.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-sao-sebastiao-da-bela-vista-prefeitura-2",
-   "np": 3
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Vermelho Novo Mg",
-   "cargos": "Procurador, professor, médico, dentista e outros",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/23",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/23/e60446d46b8ed54f54736548f6a002c9.pdf",
-   "tipo": "s",
-   "jur": 1,
-   "id": "mg-prefeitura-de-vermelho-novo-mg",
-   "np": 7
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Prefeitura de Vermelho Novo Mg",
-   "cargos": "Enfermeiro, nutricionista",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/24",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/24/36139f988de7224257a4df71abdbf3d2.pdf",
-   "tipo": "s",
-   "id": "mg-prefeitura-de-vermelho-novo-mg-2"
-  },
-  {
-   "esf": "mun",
-   "uf": "ES",
-   "org": "Saae de Baixo Guandu",
-   "cargos": "Contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/103",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/103/39cb724bf04e7676def325b7f96ea589.pdf",
-   "tipo": "s",
-   "id": "es-saae-de-baixo-guandu",
-   "np": 7
-  },
-  {
-   "esf": "mun",
-   "uf": "MG",
-   "org": "Saae de Conselheiro Pena",
-   "cargos": "Contador, médico",
-   "de": "2026-11-30",
-   "ate": "2026-12-28",
-   "banca": "MB Gestão Pública",
-   "pag": "https://portal.mbgestaopublica.com.br/edital/ver/89",
-   "ed": "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/89/ce839c4c48d913de49877300354a71a3.pdf",
-   "tipo": "s",
-   "id": "mg-saae-de-conselheiro-pena",
-   "np": 6
-  },
-  {
-   "esf": "est",
-   "uf": "SC",
-   "org": "às 00:00 Até: 27/12/2026 às 18:00 Inscrições Abertas",
-   "de": "2026-12-14",
-   "ate": "2026-12-27",
-   "banca": "Legalle",
-   "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2584",
-   "tipo": "c",
-   "id": "sc-as-00-00-ate-27-12-2026-as-18-00-inscricoes-abertas"
+   "id": "sp-prefeitura-de-santana-de-parnaiba"
   }
  ],
  "suspensos": [
