@@ -69,13 +69,14 @@ def lista():
             C[u]=tira(b);novo+=1
         if n>1 and not novo:break
     print(len(C),'concursos');L=[];S=[];ids=set()
-    fila=list(C.items())
+    fila=list(C.items())+[(B+u,'ENAM') for u in('/concursos/enam',*(f'/exames/enam/{n}exame' for n in range(2,13)))]
     for u,nome in fila:
         try:t=pega(u).decode('utf8','ignore')
         except Exception as e:S.append(u+' '+repr(e)[:80]);continue
         ti=tira((re.search(r'<title>(.*?)</title>',t,re.S) or [0,nome])[1]);org=orgao(ti)
         for x in sorted(set(re.findall(r'href="(?:https://conhecimento\.fgv\.br)?('+re.escape(u.replace(B,''))+r'/\d+)"',t))):fila.append((B+x,ti))
-        if FORA.search(sem(ti)) or 'Diretores' in ti:S.append('pulado: '+u+' '+ti[:80]);continue
+        enam=nome=='ENAM'
+        if not enam and FORA.search(sem(ti)) or 'Diretores' in ti:S.append('pulado: '+u+' '+ti[:80]);continue
         data='';bloco='';cargo='';niv='';CD=[];GB=[];usa=1
         z=re.sub(r'<time[^>]*datetime="(\d{4}-\d\d-\d\d)[^>]*>.*?</time>',r'\n@@\1\n',t if '<time' in t else re.sub(r'<td[^>]*>\s*(?:<[^>]+>\s*)*(\d\d)/(\d\d)/(20\d\d)\s*(?:</[^>]+>\s*)*</td>',r'<time datetime="\3-\2-\1">x</time>',t),flags=re.S);z=re.sub(r'\s*\n\s*',' ',z).replace('@@','\n@@');z=re.sub(r'(@@\d{4}-\d\d-\d\d)',r'\1\n',z)
         z=re.sub(r'<(?:/?(?:p|li|ul|ol|h\d|div|tr|td|th|table|tbody|section)\b[^>]*|br\s*/?)>','\n',z,flags=re.I)
@@ -97,22 +98,29 @@ def lista():
                     if not re.search(r'comunicado|resposta|recurso|julgamento|justific|interposi|edital',sb):GB.append(dict(u=a,t=b,d=data,df=bool(re.search('definitiv|final|pos.?recurso',sb+' '+sa)),pr=bool(re.search('prelimin',sb+' '+sa))))
                     continue
                 tp=re.search(r'tipo\W*0?(\d)|\bt(\d)\b|cor\W+branca|branca',sb) or re.search(r'tipo *0?(\d)| t(\d)\b',sa);k=int(tp[1] or tp[2] or 1) if tp and tp.lastindex else 1
-                if not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(sa):continue
+                if not enam and(not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(sa)):continue
                 nome_c=cargo if re.fullmatch(r'(?:prova )?(?:tipo|cor|caderno)?\W*(?:\d|branca|verde|amarela|azul|unico)?(?:\W+(?:branca|verde|amarela|azul))?\W*',sb) else re.sub(r'\s*[-–(]?\s*tipo\W*\d.*$','',b,flags=re.I)
+                if enam:nome_c='Enam'+(', reaplicação' if 'reaplica' in sem(bloco+' '+b) else '')
                 if not (re.search(r'tipo|caderno|prova',sa+' '+sb+' '+sem(bloco)) and nome_c):continue
                 CD.append((k,re.sub(r'^\W*(?:\w?\d+\s*[-–.:]\s*)','',nome_c).strip(' :-–'),a,data,niv))
         df=[g for g in GB if g['df'] and not NAO.search(sem(g['t']))] or [g for g in GB if not g['pr'] and not NAO.search(sem(g['t'])) and re.match(r'gabarito oficial d',sem(g['t']))]
         if not CD or not df:S.append(f'sem caderno ou sem definitivo: {u} cadernos {len(CD)} gabaritos {[g["t"][:60] for g in GB][:4]}');continue
-        uf=estado(org,ti);cod=re.sub(r'[^a-z0-9]+','-',re.sub(r'^.*?/concursos?/','',u).lower());visto=set()
+        uf=estado(org,ti);cod=re.sub(r'[^a-z0-9]+','-',re.sub(r'^.*?/(?:concursos?|exames)/','',u).lower());visto=set()
         for k,c,a,d,nv in CD:
             if k!=1 or a in visto or len(c)<4:continue
+            gx=df
+            if enam:
+                gx=[g for g in df if ('reaplica' in sem(g['t']))==('reaplica' in sem(c))]
+                if not gx:continue
             visto.add(a);cg=auto.nomeia(c);ano=int(d[:4] or 0)
+            if enam:
+                k1=re.search(r'(\d+)[ºo°]? ?exame',sem(c)) or re.search(r'/(\d+)exame',u);org,uf='Enfam','Nacional';cg=f"{k1[1] if k1 else 1}º Exame Nacional da Magistratura (Enam)"+(', reaplicação' if 'reaplica' in sem(c+' '+a) else '')
             yy=re.search(r'(?:20)?([12]\d)$',re.sub(r'/\d+$','',u))
             if yy and ano>2001+int(yy[1]):          # caderno republicado anos depois: vale a data mais antiga da página
                 D0=[x for x in [y[3] for y in CD]+[g['d'] for g in GB] if x[:4]>='20'+yy[1]];d=min(D0) if D0 else d;ano=int(d[:4])
             if ano<2010:continue
-            car,at=carreira(org,cg);b=f"f-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}"
-            f=dict(arq=b,nome=f'FGV, {ano}, {org}, {cg}',banca='FGV',org=org,ano=ano,dt=d,cargo=cg,nivel='',at=at,pag=u,pdf=a,gab=df[0]['u'],gabs=[g['u'] for g in df][:6],car=car,uf=uf)
+            car,at=('Enam','Judiciária') if enam else carreira(org,cg);b=f"f-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}"
+            f=dict(arq=b,nome=f'FGV, {ano}, {org}, {cg}',banca='FGV',org=org,ano=ano,dt=d,cargo=cg,nivel='',at=at,pag=u,pdf=a,gab=gx[0]['u'],gabs=[g['u'] for g in gx][:6],car=car,uf=uf)
             if org=='Tribunal Regional do Trabalho' and re.search(r'trt(\d+)',u):org=f"Tribunal Regional do Trabalho da {re.search(r'trt(\d+)',u)[1]}ª Região";f['nome']=f'FGV, {ano}, {org}, {cg}';f['org']=org
             if re.fullmatch(r'Secretaria de Estado (?:de|da) \w+',org) and uf!='Nacional':org+=' de '+uf if uf not in('Rio de Janeiro','Amazonas') else ' do '+uf;f['nome']=f'FGV, {ano}, {org}, {cg}';f['org']=org
             nv=sem(nv);f['nivel']=('Superior' if 'superior' in nv else 'Médio' if re.search('medio|tecnico',nv) else 'Fundamental' if 'fundamental' in nv else '') or auto.nivel(cg) or ('Superior' if car in('Magistratura','Ministério Público','Defensoria Pública','Delegado de Polícia','Cartórios') or re.match(r'(?:Grupo - |Fiscal Sanit|Consultor|Agente (?:Técnico|Especializado) -|Pedagog|Terapeuta|Fono|Físico|Contabilidade|Engenharia|APPGG|Área )',cg) else '')
@@ -236,6 +244,15 @@ def gabs(u,cache={}):
             if len(w)==len(num) and B_:B_[-1][1].update(zip(num,(x.upper() for x in w)))
             num=None;continue
         if len(w)>0 and re.search(r'[A-Za-zÀ-ÿ]{3}|tipo',l,re.I) and not re.search(r'anulad|p[áa]gina|gabarito|\bedital\b|concurso p|aplicad|alterad|retificad|preliminar|definitiv',l,re.I):nome.append(' '.join(w))
+    if not any(g for _,g in B_):
+        B_=[]
+        for l in t.split('\n'):
+            if re.search(r'tipo\W*\d',l,re.I):
+                n=' '.join(l.split())
+                if not B_ or B_[-1][0]!=[n]:B_.append(([n],{}))
+                continue
+            P=re.findall(r'(?<![\w,.])(\d{1,3})\s*[-–.)]?\s+([A-E]|\*)(?!\w)',l)
+            if P and B_:B_[-1][1].update((int(a),b) for a,b in P)
     cache[u]=B_;return B_
 lim=lambda s:re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\btipo\W*\d+.*$|\s[-–]\s*\d\s*(?:[-–].*)?$|\b(?:turno|manha|tarde|branca|nivel (?:superior|medio)|prova objetiva)\b|^\W*(?:c[a-z]{2})?\d{2,4}\b|\((?:cbo[^)]*|superior|medio|fundamental|manha|tarde)\)','',re.sub(r'\bnivel (?=[iv]+\b)','',re.sub(r'\b(\d\d) ?h(?:oras)?\b',r'\1h',sem(s)))))
 GEN={'area','areas','apoio','especializado','especializada','especialidade','grupo','cargo','prova','funcao','disciplina','habilitacao','de','da','do','das','dos','e','em','para','a','o','com','caderno'}
