@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 12:57
-174 editais, 1 novos, 96 com link direto
+Rodou em 30/12/2026 14:01
+174 editais, 0 novos, 96 com link direto
 
 == Bancas
 CEPASF: 2
@@ -10,13 +10,12 @@ Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 0 edições com concurso, 0 para ler
+Diários municipais: 10 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BA
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concur
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -28,7 +27,7 @@ Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 1 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 1
-GL Consultoria: 7
+GL Consultoria: 6
 IBDO: 1
 ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
@@ -61,7 +60,6 @@ página MS Concursos: 15
 página RBO: 0
 
 == Novos
-ES est | Instituto Estadual de Proteção e Defesa do Consumidor – Procon |  | Instituto Avalia | 2027-01-18 a 2027-02-18 | https://arquivos-site.avalia.org.br/publicacoes/1a06eed5-1368-41b2-b4d5-11fc49cc5634.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -157,7 +155,6 @@ FUNVAPI | Prefeitura de Caraubas | sem nível superior confirmado | https://funv
 FURB | Prefeitura de Porto Belo | sem nível superior confirmado | https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital
 Funcern | Prefeitura de Equador | encerrado | https://funcern.br/concursos/concurso-equador-2026/
 GL Consultoria | Câmara de Carmo da Cachoeira | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/336
-GL Consultoria | Prefeitura de Tocos do Moji/mg | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
 Instituto Mais | Prefeitura de Itapeva | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10657
 Instituto Mais | Prefeitura de Itapira | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10649
 Instituto Mais | Prefeitura de Itapira | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
