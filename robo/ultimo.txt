@@ -1,29 +1,31 @@
-Rodou em 29/12/2026 18:50
+Rodou em 29/12/2026 21:16
 140 editais, 0 novos, 94 com link direto
 
 == Bancas
 CEPASF: 2
 CMM: 3
+Cebraspe: 37 páginas
 Cebraspe: 9 páginas
-Comperve: 5 endereços, 5 lidos, 0 aproveitados
+Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
 Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
 Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
-Diários municipais: 6 edições com concurso, 0 para ler
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concur
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-FAPERP: 11 endereços, 11 lidos, 9 aproveitados
-FCC: 11
+FAPERP: 11 endereços, 11 lidos, 10 aproveitados
+FCC: 24
 FGV: 8
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
 FURB: 6
 Facet: 1
 Fadesp: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação de Amparo e Desenvolvimento da Pesquisa 2026 - FADESP FADESP - Fundação de Amparo e Desenvolvimento da Pesquisa Acessar o conteúdo 
 Fepese: 4 endereços, 2 lidos, 0 aproveitados
-Funcern: 26 endereços, 26 lidos, 0 aproveitados
+Funcern: 26 endereços, 26 lidos, 1 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 1
 GL Consultoria: 7
@@ -34,27 +36,27 @@ Império: 4
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
 Instituto Avalia: 2 páginas
 Instituto DOM: 8
-Instituto Mais: 46 endereços, 35 lidos, 17 aproveitados
+Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 8
 MB Gestão Pública: 0
-MS Concursos: 36 endereços, 35 lidos, 0 aproveitados
+MS Concursos: 36 endereços, 35 lidos, 15 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados
 Versátil: 1
-página Comperve: 0
-página FAPERP: 9
+página Comperve: 1
+página FAPERP: 10
 página FUNVAPI: 7
 página Fadesp: 0
 página Fepese: 0
-página Funcern: 0
+página Funcern: 1
 página Fundep: 0
 página IESES: 0
 página Instituto AOCP: 0
-página Instituto Mais: 17
+página Instituto Mais: 27
 página Instituto Unicampo: 0
-página MS Concursos: 0
+página MS Concursos: 15
 página RBO: 0
 
 == Novos
@@ -65,6 +67,7 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 == Faltando (pista sem confirmação oficial)
 
 == Para conferir (não foram para o site por este dado)
+FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
 FGV | Banco Central do Brasil | sem prazo | https://conhecimento.fgv.br/concursos/bcb26
 FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
@@ -84,27 +87,118 @@ Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomai
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
 
 == Ficaram de fora
+Cebraspe | ADEAL | encerrado | https://www.cebraspe.org.br/concursos/ADEAL_26
+Cebraspe | AGEPAR PR | encerrado | https://www.cebraspe.org.br/concursos/AGEPAR_PR_26
+Cebraspe | AgSUS | encerrado | https://www.cebraspe.org.br/concursos/AGSUS_26_SESMT
+Cebraspe | Alagoas Previdência | encerrado | https://www.cebraspe.org.br/concursos/ALPREV_26
+Cebraspe | Araucária Nitrogenados S.a | encerrado | https://www.cebraspe.org.br/concursos/ANSA_26
+Cebraspe | CGU | encerrado | https://www.cebraspe.org.br/concursos/CGU_26_AFFC
+Cebraspe | Corpo de Bombeiros Militar do Estado de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/CBM_AL_26
+Cebraspe | Corpo de Bombeiros do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/CBM_MA_26
+Cebraspe | Câmara de Ponta Porã (ms) | encerrado | https://www.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26
+Cebraspe | Câmara dos Deputados | encerrado | https://www.cebraspe.org.br/concursos/CD_26_ANALISTA
+Cebraspe | Câmara dos Deputados | encerrado | https://www.cebraspe.org.br/concursos/CD_26_PL
+Cebraspe | DER AL | encerrado | https://www.cebraspe.org.br/concursos/DER_AL_26
+Cebraspe | DETRAN AL | encerrado | https://www.cebraspe.org.br/concursos/DETRAN_AL_26
+Cebraspe | DREI | encerrado | https://www.cebraspe.org.br/concursos/DREI_26_EXAME_APTIDAO
+Cebraspe | Fundação de Amparo À Pesquisa de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/FAPEAL_26
+Cebraspe | Perícia Oficial de Natureza Criminal do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26
+Cebraspe | Polícia Civil de Pernambuco | encerrado | https://www.cebraspe.org.br/concursos/PC_PE_26
+Cebraspe | Polícia Civil do Distrito Federal | encerrado | https://www.cebraspe.org.br/concursos/PC_DF_26_DELEGADO
+Cebraspe | Polícia Civil do Estado de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/PC_AL_26
+Cebraspe | Polícia Civil do Estado do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/PC_MA_26_DELEGADO
+Cebraspe | Polícia Civil do Estado do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/PC_MA_26_INVESTIGADOR
+Cebraspe | Polícia Militar de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/PM_AL_26
+Cebraspe | Polícia Militar do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/PM_MA_26
+Cebraspe | Pref Porto Velho | encerrado | https://www.cebraspe.org.br/concursos/PREF_PORTO_VELHO_26_PROCURADOR
+Cebraspe | Procuradoria-Geral do Estado de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/PGE_AL_26
+Cebraspe | SEPLAG AL | encerrado | https://www.cebraspe.org.br/concursos/SEPLAG_AL_26_PROCON
+Cebraspe | Secretaria de Estado da Educação de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/SEDUC_AL_26
+Cebraspe | Secretaria de Estado da Fazenda de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/SEFAZ_AL_26
+Cebraspe | Secretaria de Estado da Saúde de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/SESAU_AL_26
+Cebraspe | Secretaria de Estado de Administração Penitenciária do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/SEAP_MA_26_ESPECIALISTA_ASSISTENTE
+Cebraspe | Secretaria de Estado de Administração Penitenciária do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/SEAP_MA_26_INSPETOR_MONITOR
+Cebraspe | TC DF | encerrado | https://www.cebraspe.org.br/concursos/TC_DF_26_ANALISTA
+Cebraspe | Tribunal de Contas do Estado do Maranhão - Tce Ma | encerrado | https://www.cebraspe.org.br/concursos/TCE_MA_26
+Cebraspe | UDESC | encerrado | https://www.cebraspe.org.br/concursos/UDESC_26
+Cebraspe | UNE AL | encerrado | https://www.cebraspe.org.br/concursos/UNE_AL_26
+Cebraspe | Universidade Estadual de Ciências da Saúde de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/UNCISAL_26
+Comperve | Conselho Regional de Educaãão Fãsica - Cref 16 | encerrado | https://www.comperve.ufrn.br/conteudo/concursos/cref_202601/informacoes.php
 FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
 FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
 FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
 FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
 FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
+FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2026/10/15/processo-seletivo-01-2026-prefeitura-municipal-de-cedral/
 FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
 FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
+FCC | ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias | encerrado | https://www.concursosfcc.com.br/concursos/abgfg126/index.html
+FCC | Banco do Estado do Espírito Santo - BANESTES / BANESCOR | encerrado | https://www.concursosfcc.com.br/concursos/banes226/index.html
+FCC | Banco do Estado do Espírito Santo - BANESTES / BANESTES SEGUROS | encerrado | https://www.concursosfcc.com.br/concursos/banes126/index.html
 FCC | Curso de Formação para as Comissões de Heteroidentificação | fora do escopo | https://www.concursosfcc.com.br/concursos/cfche126/index.html
 FCC | Defensoria Pública do Estado de São Paulo - Retificação Indígenas | encerrado | https://www.concursosfcc.com.br/concursos/dpesp226/index.html
 FCC | Defensoria Pública do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
+FCC | Fundação para Conservação e a Produção Florestal de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/fuflo126/index.html
+FCC | Irmandade da Santa Casa de Misericórdia de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/scmsp126/index.html
+FCC | Irmandade da Santa Casa de Misericórdia de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/scmsp226/index.html
+FCC | Manaus Previdência - MANAUSPREV | encerrado | https://www.concursosfcc.com.br/concursos/mprev126/index.html
+FCC | Polícia Militar do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/pomsp326/index.html
+FCC | Polícia Militar do Piauí - PM | encerrado | https://www.concursosfcc.com.br/concursos/pompi126/index.html
+FCC | Procuradoria Geral do Município de Manaus | encerrado | https://www.concursosfcc.com.br/concursos/pgmam126/index.html
+FCC | Secretaria da Fazenda e Planejamento do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/fazsp126/index.html
+FCC | Secretaria de Estado da Fazenda de Santa Catarina | encerrado | https://www.concursosfcc.com.br/concursos/sefsc126/index.html
 FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
 FUNVAPI | Câmara de Alto do Rodrigues | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
 FUNVAPI | Prefeitura de Caraubas | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/
 FURB | Prefeitura de Porto Belo | sem nível superior confirmado | https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital
+Funcern | Prefeitura de Equador | encerrado | https://funcern.br/concursos/concurso-equador-2026/
 GL Consultoria | Câmara de Carmo da Cachoeira | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/336
 GL Consultoria | Prefeitura de Tocos do Moji/mg | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/330
+Instituto Mais | Prefeitura de Itapeva | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10657
+Instituto Mais | Prefeitura de Itapira | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10649
 Instituto Mais | Prefeitura de Itapira | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
+Instituto Mais | Prefeitura de Itatiba | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10653
+Instituto Mais | Prefeitura de Itatiba | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10654
+Instituto Mais | Prefeitura de Santa Gertrudes | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10648
+Instituto Mais | Prefeitura de Santana de Parnaíba | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10660
+Instituto Mais | Prefeitura de Santana de Parnaíba | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10661
+Instituto Mais | Prefeitura de Santana de Parnaíba | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10662
 Instituto Mais | Prefeitura de Santana de Parnaíba | fora do escopo | https://www.institutomais.org.br/Concursos/Detalhe/10674
 Instituto Mais | Prefeitura de Santana de Parnaíba | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10673
+Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10663
 Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10670
+Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs - C.p | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10659
 Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/89
+MS Concursos | Consórcio Regional Intermunicipal de Saúde (cris) - Cuidador e Médico Psf | encerrado | https://msconcursos.com.br/concurso/48/concurso-publico-consorcio-regional-intermunicipal-de-saude-cris-cuidador-e-medico-psf
+MS Concursos | Prefeitura de Armazém, (sc) | encerrado | https://msconcursos.com.br/concurso/65/processo-seletivo-simplificado-municipio-de-armazem-sc
+MS Concursos | Prefeitura de Costa Rica, (ms) | encerrado | https://msconcursos.com.br/concurso/64/processo-seletivo-simplificado-municipio-de-costa-rica-ms
+MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/35/concurso-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-01-2026
+MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/36/concurso-publico-modalidade-emprego-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-002-2026
+MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/54/concurso-publico-para-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp-edital-no-05-2026
+MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/55/concurso-publico-para-agente-de-transito-prefeitura-de-santana-de-parnaiba-sp-edital-no-06-2026
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/44/concurso-publico-varios-cargos-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/45/processo-seletivo-varias-funcoes-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/47/concurso-publico-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/49/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/50/processo-seletivo-para-professor-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/53/concurso-publico-para-professor-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/57/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
+MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp
 
 == PDFs com erro
+https://msconcursos.com.br/concurso/64/arquivos/ps1626/documentos/1-edital-n-o16-2026-processo-seletivo-simplificado.pdf não é PDF
+https://msconcursos.com.br/concurso/65/arquivos/ps0226/documentos/7-edital-complementar-n-o-03-ao-edital-n-o-002-2026-inscricao-preliminar.pdf não é PDF
+https://msconcursos.com.br/concurso/35/arquivos/itap01/documentos/1-edital-n-o-001-2026-concurso-publico.pdf não é PDF
+https://msconcursos.com.br/concurso/36/arquivos/itap02/documentos/6-edital-complementar-n-o-03-2026-processo-seletivo.pdf não é PDF
+https://msconcursos.com.br/concurso/44/arquivos/cp0326/documentos/3-edital-de-abertura-n-03-2026-concurso-publico-retificado.pdf não é PDF
+https://msconcursos.com.br/concurso/45/arquivos/ps0326/documentos/1-edital-de-abertura-n-o-03-2026-processo-seletivo-diversas-funcoes.pdf não é PDF
+https://msconcursos.com.br/concurso/47/arquivos/cp0226/documentos/2-edital-de-abertura-n-o-02-concurso-publico-para-medico-retificado.pdf não é PDF
+https://msconcursos.com.br/concurso/48/arquivos/cris03/documentos/1-edital-n-o-02-2026-concurso-publico-cuidador-e-medico-psf-tupa.pdf não é PDF
+https://msconcursos.com.br/concurso/49/arquivos/psm0426/documentos/1-edital-de-abertura-n-o-04-2026-processo-seletivo-simplificado-medico.pdf não é PDF
+https://msconcursos.com.br/concurso/50/arquivos/ps0526/documentos/1-edital-de-abertura-n-o-05-2026-processo-seletivo-professor.pdf não é PDF
+https://msconcursos.com.br/concurso/53/arquivos/cp0426/documentos/1-edital-de-abertura-n-o-04-2026-concurso-para-professor.pdf não é PDF
+https://msconcursos.com.br/concurso/54/arquivos/cp0526/documentos/2-edital-de-abertura-n-o-05-2026-concurso-publico-para-medico-e-medico-plantonista.pdf não é PDF
+https://msconcursos.com.br/concurso/55/arquivos/cp0626/documentos/1-edital-de-abertura-n-o-06-2026-concurso-para-agente-de-transito.pdf não é PDF
+https://msconcursos.com.br/concurso/57/arquivos/psm0626/documentos/1-edital-de-abertura-n-o-06-2026-processo-seletivo-simplificado-medico.pdf não é PDF
+https://msconcursos.com.br/concurso/58/arquivos/ps0726/documentos/1-edital-de-abertura-n-o-07-2026-processo-seletivo-diversas-funcoes.pdf não é PDF
