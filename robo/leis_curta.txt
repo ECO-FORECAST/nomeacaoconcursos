@@ -1,5 +1,18 @@
-2026-12-29: 4 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-29: 2 aprovadas, 0 reprovadas, 0 não abriram
 
+FORA rcnj35: 186 linhas, 35939 letras | ['Identificação'] | Texto Original => https://atos.cnj.jus.br/files/resolucao_35_24042007_26032019143704.pdf ; Texto Compilado => https://atos.cnj.jus.br/files/compilado133356202608286a918e449c75c.pdf
+FORA rcnj125: 437 linhas, 86743 letras | ['Identificação'] | Emenda n. 1, de 31 de janeiro de 2013 => https://atos.cnj.jus.br/files/compilado201747202109176144f7eb02210.pdf ; Emenda n. 2, de 8 de março de 2016 => https://atos.cnj.jus.br/files/compilado202229202109176144f905edf8f.pdf ; Texto Original => https://atos.cnj.jus.br/files/resolucao_125_29112010_03042019145135.pdf ; Texto Compilado => https://atos.cnj.jus.br/files/compilado201255202607016a4574c7d13
+FORA rcnj175: 32 linhas, 1774 letras | ['Identificação'] | Texto Original => https://atos.cnj.jus.br/files/resolucao_175_14052013_16052013105518.pdf ; Texto Compilado => https://atos.cnj.jus.br/files/
+FORA rcnj615: 399 linhas, 81159 letras | ['Identificação'] | Texto Original => https://atos.cnj.jus.br/files/original1555302025031467d4517244566.pdf ; Texto Compilado => https://atos.cnj.jus.br/files/compilado1243232026032669c529ebd7bbb.pdf
+FORA cem: 118 linhas, 12359 letras | ['Identificação'] | Texto Original => https://atos.cnj.jus.br/files/resolucao_60_19092008_11102012174108.pdf ; Texto Compilado => https://atos.cnj.jus.br/files/compilado173213202312186580821d6fd5c.pdf
+FORA pcnj149: 5116 linhas, 966834 letras | ['Identificação'] | Lei n. 5.172, de 25 de outubro de 1966 => https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm ; Resolução n. 1.682, de 31 de janeiro de 1990 - Banco Central => https://www.bcb.gov.br/pre/normativos/res/1990/pdf/res_1682_v1_o.pdf ; Resolução n. 3.972, de 28 de abril de 2011 - Banco Central d => https://normativos.bcb.gov.br/Lists/Normativos/Attachments/49411/Res_3972_v1_O.pdf ; Circular n
+FORA dudh: 120 linhas, 12465 letras | ['Sobre a política de cookies em UNICEF.org'] | 
+FORA stnu: Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://www.cjf.jus.br/phpdoc/virtus/listaSumulas.php", waiting until "domcontentloa
+FORA ristj: 1 linhas, 10 letras | ['STATUS 401'] | 
+FORA intst39: 86 linhas, 5254 letras | ['Navegar'] | Dicas de pesquisa => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/8791/juslaboris_dicas_pesquisa.pdf ;  => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y ; Texto vigente - 27 nov. 2024 (341Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllo
+FORA intst41: 87 linhas, 6622 letras | ['Navegar'] | Dicas de pesquisa => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/8791/juslaboris_dicas_pesquisa.pdf ;  => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/138949/2018_res0221_in0041.pdf?sequence=1&isAllowed=y ; PDF (200Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/138949/2018_res0221_in0041.pdf?sequence=1&isAllowed=y ; PDF (200Kb) => https://juslabor
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -19,9 +32,5 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 5.010/1966 Organização da Justiça Federal [96 art., até o 96]
-OK  Lei 9.615/1998 Lei Pelé: normas do desporto [135 art., até o 96]
-    ver: 29 §2
-OK  Decreto 9.579/2018 Criança, Adolescente e Aprendiz: regulamento [165 art., até o 127]
-    ver: 35 IV; 35 VII; 53-B III; 64-A III; 72 II; 3 rubricas (48: Parágrafo único. | 67: Parágrafo único. | 71: Parágrafo único.)
-OK  Decreto 1.901/1996 Protocolo de Ouro Preto (Mercosul) [53 art., até o 53] +preambulo(946) +anexo2(3397) +decreto(325)
+OK  Decreto-lei 1.027/1939 Contratos com Reserva de Domínio [2 art., até o 2] +anexo(612)
+OK  Lei 810/1949 Ano Civil [4 art., até o 4]
