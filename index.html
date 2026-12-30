@@ -336,7 +336,7 @@ for(const i of['jd','jl','ql'])$(i).addEventListener('toggle',async e=>{const d=
 
 /* plano: vade-mécum, editais e julgados são livres, menos a explicação do julgado; todo o resto, e salvar marcações e anotações, só com assinatura */
 const LIVRE=['inicio','meu','vade','indice','plano','editais','juris','conta'],FC={questoes:['Questões','Questões de provas anteriores, com gabarito da banca, comentário do site e espaço para os comentários dos alunos.'],'segunda-fase':['Peças e discursivas','Exercícios de 2ª fase com o espelho de correção por critério.'],estudo:['Meu estudo','Seu plano do dia, seu desempenho, seu caderno de erros, suas marcações e suas anotações.'],simulado:['Simulado','Monte uma prova com as matérias, o número de questões e o tempo que você escolher.']};
-const PRECO='12x de R$ 19,90 ou R$ 199 à vista no Pix',PAG='';let dono=!!S.dono,EU=null,NC=null;const cheio=()=>dono?S.vis!=='sem':!!EU?.ativo;
+const PRECO='12x de R$ 19,90 ou R$ 199 à vista no Pix',PAG='https://nomeacao-pagamento.pages.dev';let dono=!!S.dono,EU=null,NC=null;const cheio=()=>dono?S.vis!=='sem':!!EU?.ativo;
 const cad='<svg class="cad" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="2.5" y="7" width="11" height="7.5" rx="1.2" fill="currentColor"/></svg>';
 /* conta grátis: 10 questões inéditas por dia, contadas na conta (dia de Brasília); o que já foi respondido sai da fila */
 const COTA=10,hojeB=()=>Math.floor((Date.now()-108e5)/864e5),recem=new Set;let usoQ=null,pendR='',volR='',cotB=0;const livreQ=()=>!!CONTA&&!!EU&&!cheio(),sobra=()=>COTA-(usoQ?.d===hojeB()?usoQ.n:0);
@@ -354,7 +354,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20261230-2100';let verT=0;
+const VER='20261230-2130';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
