@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 09:57
-172 editais, 1 novos, 95 com link direto
+Rodou em 30/12/2026 10:19
+172 editais, 0 novos, 95 com link direto
 
 == Bancas
 CEPASF: 2
@@ -8,10 +8,15 @@ Cebraspe: 37 páginas
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
-DOU: 4 dias, 7 editais abertos para leitura
-Diário Oficial da União: 1
-Diários municipais: 17 edições com concurso, 0 para ler
+DOU: 4 dias, 0 editais abertos para leitura
+Diário Oficial da União: 0
+Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concur
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FCC: 24
 FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
@@ -54,7 +59,6 @@ página MS Concursos: 15
 página RBO: 0
 
 == Novos
-AM fed | Conselho Regional de Engenharia e Agronomia do Amazonas |  | Instituto Access | 2027-01-12 a 2027-02-18 | https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -78,7 +82,6 @@ Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutom
 Instituto Mais | Prefeitura de Itapeva | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10637
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10633
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
-Ministério da Educação/Universidade Federal de Minas Gerais | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-2903-de-28-de-dezembro-de-2026-753313692
 
 == Ficaram de fora
 Cebraspe | ADEAL | encerrado | https://www.cebraspe.org.br/concursos/ADEAL_26
