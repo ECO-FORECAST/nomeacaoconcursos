@@ -60,7 +60,6 @@ ENC fora: BR AgSUS inscr. até 2026-09-22 prova ?
 ENC fora: AL Alagoas Previdência inscr. até 2026-07-31 prova 2026-09-27
 ENC fora: MS Câmara de Ponta Porã inscr. até 2026-10-01 prova ?
 ENC fora: MA Corpo de Bombeiros do Maranhão inscr. até 2026-08-07 prova 2026-10-18
-ENC fora: AL DER AL inscr. até 2026-06-14 prova ?
 ENC fora: AL DETRAN AL inscr. até 2026-06-29 prova 2026-09-20
 ENC fora: DF DREI inscr. até 2026-03-27 prova 2026-06-07
 ENC fora: AL Fundação de Amparo À Pesquisa de Alagoas inscr. até 2026-06-19 prova 2026-08-16
@@ -261,7 +260,7 @@ ABE MG | Prefeitura de Paraguaçu | IBDO | até 2027-01-27 | prova ? | 17 normas
 ABE RS | Prefeitura de Gramado | Consulplan | até 2027-01-28 | prova 2027-03-07 | 17 normas cf l8069 l9394 l13146 l12764 l14254 l13257 l13185 l14811 ctb l15388 l14113 l11947 cp | falta 19 | 175695
 ABE SP | UFABC | UFABC | até 2027-01-28 | prova ? | 0 normas  | falta 0 | -
 ABE MG | Universidade Federal de Uberlândia | Própria | até 2027-01-28 | prova 2027-03-14 | 0 normas  | falta 0 | 0
-ABE RN | Câmara de Pendências | FUNVAPI | até 2027-01-31 | prova 2027-02-14 | 52 normas cf l14133 lc101 l8429 l12527 l13709 l9784 lc95 l8159 lc123 l8987 l11079 l11107 l13019 | falta 3 | 130322
+ABE RN | Câmara de Pendências | FUNVAPI | até 2027-01-31 | prova 2027-02-14 | 52 normas cf l14133 lc101 l8429 l12527 l13709 l9784 lc95 l8159 lc123 l8987 l11079 l11107 l13019 | falta 5 | 132598
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 50 normas l9394 cp cf l9605 d6514 dl4657 d7030 d4388 l13675 l12830 l14735 cpm dl3688 dl6259 | falta 4 | 173498
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 23 normas cf l12965 d8771 l13709 l12737 d11491 l14735 l8072 l7716 l13869 l9455 l8069 l12850 ctb | falta 2 | 143723
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 13 normas cpp l12030 cf lc101 ctn cc l14133 l12965 l9605 l5197 l9985 l11105 cp | falta 3 | 171520

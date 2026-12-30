@@ -1,19 +1,18 @@
-Rodou em 30/12/2026 14:01
+Rodou em 30/12/2026 15:59
 174 editais, 0 novos, 96 com link direto
 
 == Bancas
 CEPASF: 2
 CMM: 3
-Cebraspe: 37 páginas
-Cebraspe: 9 páginas
+Cebraspe: 10 páginas
+Cebraspe: 36 páginas
 Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 10 edições com concurso, 0 para ler
+Diários municipais: 11 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
@@ -97,8 +96,8 @@ Cebraspe | Corpo de Bombeiros do Maranhão | encerrado | https://www.cebraspe.or
 Cebraspe | Câmara de Ponta Porã (ms) | encerrado | https://www.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26
 Cebraspe | Câmara dos Deputados | encerrado | https://www.cebraspe.org.br/concursos/CD_26_ANALISTA
 Cebraspe | Câmara dos Deputados | encerrado | https://www.cebraspe.org.br/concursos/CD_26_PL
-Cebraspe | DER AL | encerrado | https://www.cebraspe.org.br/concursos/DER_AL_26
 Cebraspe | DETRAN AL | encerrado | https://www.cebraspe.org.br/concursos/DETRAN_AL_26
+Cebraspe | DPU | sem nível superior confirmado | https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR
 Cebraspe | DREI | encerrado | https://www.cebraspe.org.br/concursos/DREI_26_EXAME_APTIDAO
 Cebraspe | Fundação de Amparo À Pesquisa de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/FAPEAL_26
 Cebraspe | Perícia Oficial de Natureza Criminal do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26
@@ -187,6 +186,7 @@ MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcu
 MS Concursos | para o Curso de Formação de Oficiais Auxiliares Policiais Militares 2026 - Cfoa - Pmba | | encerrado | https://msconcursos.com.br/concurso/60/processo-seletivo-para-o-curso-de-formacao-de-oficiais-auxiliares-policiais-militares-2026-cfoa-pmba
 
 == PDFs com erro
+https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-3-1.pdfhttps://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-3-1.pdf 404 Client Error: Not Found for url: https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO
 https://msconcursos.com.br/concurso/65/arquivos/ps0226/documentos/7-edital-complementar-n-o-03-ao-edital-n-o-002-2026-inscricao-preliminar.pdf não é PDF
 https://msconcursos.com.br/concurso/35/arquivos/itap01/documentos/1-edital-n-o-001-2026-concurso-publico.pdf não é PDF
 https://msconcursos.com.br/concurso/36/arquivos/itap02/documentos/6-edital-complementar-n-o-03-2026-processo-seletivo.pdf não é PDF
