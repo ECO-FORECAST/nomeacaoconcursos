@@ -2,7 +2,7 @@
    /questao/NQ967648            a questão
    /prova/<prova>               a prova, com todas as questões
    /questao/mapa-2026-1.xml     lista para o Google (quem lista os mapas é o /sitemap-nq.xml do site) */
-const SITE='https://nomeacaoconcursos.com.br',PARTE=10000,DIA=86400;
+const SITE='https://nomeacaoconcursos.com.br',IMQ='https://eco-forecast.github.io/nomeacao-imagens/',PARTE=10000,DIA=86400;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async c=>{const r=await fetch(SITE+c,{cf:{cacheEverything:true,cacheTtlByStatus:{'200-299':7200,'404':60,'500-599':0}}});if(r.status===404)return null;if(!r.ok)throw new Error(c+' '+r.status);return r.json()};
 const corta=(s,n)=>{s=String(s||'').replace(/\s+/g,' ').trim();if(s.length<=n)return s;const c=s.slice(0,n-1),i=c.lastIndexOf(' ');return c.slice(0,i>n*.6?i:n-1).replace(/[\s,;:.]+$/,'')+'…'};
@@ -47,7 +47,7 @@ async function questao(num){
   const mesma=p.d?.[n],nm=m[0]&&!['Outras','A conferir'].includes(m[0])?m[0]:'',onde=[p.banca,p.ano,p.org,p.cargo].filter(Boolean).join(', ');
   const o=q.o,cheia=o&&o.every(Boolean)&&!q.im;
   const alt=!o?'<p>( ) Certo &nbsp; ( ) Errado</p>':cheia?`<ol class="alts">${o.map(x=>`<li>${E(x)}</li>`).join('')}</ol>`:'';
-  const enun=q.im?`<img src="/questoes/img/${E(p.arq)}/${n}.webp" width="${+q.im[0]}" height="${+q.im[1]}" alt="Questão ${n}, como está no caderno da banca. ${E(corta(q.q,300))}"><details><summary>Enunciado em texto</summary>${txt(q.q)}</details>`:txt(q.q);
+  const enun=q.im?`<img src="${IMQ}${E(p.arq)}/${n}.webp" onerror="this.onerror=null;this.src='/questoes/img/${E(p.arq)}/${n}.webp'" width="${+q.im[0]}" height="${+q.im[1]}" alt="Questão ${n}, como está no caderno da banca. ${E(corta(q.q,300))}"><details><summary>Enunciado em texto</summary>${txt(q.q)}</details>`:txt(q.q);
   const pdf=q.pg&&https(p.pdf);
   const irm=p.n.filter(x=>x!==n&&(p.q[x]||[])[s[0]?1:0]===cl[s[0]?1:0]&&cl[s[0]?1:0]>=0).slice(0,30);
   const pos=p.n.indexOf(n),ant=p.n[pos-1],pro=pos<0?0:p.n[pos+1];
@@ -86,7 +86,7 @@ async function mapa(ano,parte){
 
 export default{async fetch(req,env,ctx){
   const u=new URL(req.url);if(req.method!=='GET'&&req.method!=='HEAD')return new Response('',{status:405,headers:{Allow:'GET, HEAD'}});
-  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=2');
+  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=3');
   try{
     let x=u.pathname.match(/^\/questao\/mapa-(\d{4})-(\d{1,3})\.xml$/),r=casa&&await casa.match(chave);if(r)return r;
     if(x)r=await mapa(x[1],+x[2]);
