@@ -1,102 +1,407 @@
-Navegar
-Coleções
-Autores
-Títulos
-Categorias
-Assuntos
-Marcadores (Tags)
-Esta coleção
-Autores
-Títulos
-Categorias
-Assuntos
-Marcadores (Tags)
-Minha conta
-Entrar (use sua senha de rede)
-Dados estatísticos
-Estatísticas de acesso
-JusLaboris
-2. Atos normativos
-Atos TST/CGJT/CSJT/Enamat
-Ver item
-Texto vigente - 27 nov. 2024 (341Kb)
-Texto multivigente - 27 nov. 2024 (354Kb)
-Situação
-Alterado
-Resolução
-Instrução Normativa - IN
-Coleção
-Atos TST/CGJT/CSJT/Enamat12221
-Estatísticas
-Dados técnicos
-Resolução
-Instrução Normativa n. 39 [editada pela Resolução n. 203, de 15 de março de 2016]
-Brasil. Tribunal Superior do Trabalho (TST) | 16 mar. 2016
-Dispõe sobre as normas do Código de Processo Civil (CPC) de 2015 aplicáveis e inaplicáveis ao Processo do Trabalho, de forma não exaustiva.
-Para citar este item
-https://hdl.handle.net/20.500.12178/81692
-Notas
-Alterada pela Resolução n. 218, de 17 de abril de 2017
-Alterada pela Instrução Normativa n. 41, editada pela Resolução n. 221, de 21 de junho de 2018
-Alterada pela Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de 2024
-Inclui anexo
-Itens relacionados
-Brasil. Código de processo civil (2015)
-Fonte
-BRASIL. Tribunal Superior do Trabalho. Resolução n. 203, de 15 de março de 2016. Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
-Assunto
-Processo trabalhista ; Brasil. Código de processo civil (2015) ; Normas
-Veja também
-Artigo de periódico
-O conflito de competência no Código de processo civil de 2015 e seus possíveis reflexos no processo do trabalho
-Camilo, Adélia Procópio; Bonaccorsi, Amanda Helena Azeredo | jun. 2017
-[por] O Código de Processo Civil, de março de 2015, entrou em vigor com inúmeras inovações na norma processual comum. Torna-se, então, preciso verificar eventuais reflexos dessa nova sistemática no Direito Processual do Trabalho. O Tribunal Superior do Trabalho (TST), ciente dessa necessidade, editou a Instrução Normativa ...
-Resolução
-Resolução n. 218, de 17 de abril de 2017
-Brasil. Tribunal Superior do Trabalho (TST) | 20 abr. 2017
-Revoga o parágrafo único do art. 10 da Instrução Normativa n. 39, editada pela Resolução n. 203, de 15 de março de 2016, que dispõe sobre as normas do Código de Processo Civil (CPC) de 2015 aplicáveis e inaplicáveis ao Processo do Trabalho, de forma não exaustiva.
-Artigo de periódico
-A Instrução Normativa n. 39 do TST: a interpretação dada pela corte trabalhista à aplicação do Código de processo civil no processo do trabalho: 2ª parte
-Silva, Bruno Freire e | nov. 2017
-[por] Analisa de forma crítica a recente Instrução Normativa 39, elaborada pelo Tribunal Superior do Trabalho e editada pela Resolução n. 203, de 15 de março de 2016, que dispõe sobre as normas do novo Código de Processo Civil que serão aplicadas no processo do trabalho. Nesta segunda parte são analisados os dispositivos ...
-Artigo de periódico
-A Instrução Normativa n. 39 do TST: a interpretação dada pela corte trabalhista à aplicação do Código de processo civil no processo do trabalho: 1ª parte
-Silva, Bruno Freire e | ago. 2016
-[por] Analisa de forma crítica a recente IN 39, elaborada pelo TST e editada pela Res. 203, de 15.03.2016, que dispõe sobre as normas do Novo Código de Processo Civil que serão aplicadas no processo do trabalho. Nessa primeira parte são analisados os dispositivos da parte geral, seguindo a sistemática adotada pela Corte ...
-Artigo de periódico
-A ação rescisória no NCPC e no entendimento jurisprudencial do TST
-Cavalcante, Jouberto de Quadros Pessoa; Jorge Neto, Francisco Ferreira | jun. 2018
-O novo CPC, ao tratar da ação rescisória, trouxe poucos avanços. Apesar disso, algumas questões exigem uma atenção diferenciada do operador do Direito. Além disso, nota-se que a Comissão de Juristas responsável pelo Texto Legal aproveitou a experiência do processo do trabalho ao pensar no regramento da ação rescisória. ...
-Artigo de periódico
-A aplicação do IRDR ao processo do trabalho: possibilidades e coerência principiológica
-Zufelato, Camilo; Chiuzuli, Danieli Rocha | jul. 2019
-[por] Analisa se a figura do Incidente de Resolução de Demandas Repetitivas – IRDR previsto no CPC/15 é aplicável à esfera trabalhista. O artigo transitará pela relação da legislação processual civil com a processual trabalhista, entendendo de que forma se relacionam e se retroalimentam para, a partir disso, compreender ...
-Periódico
-Revista eletrônica [do] Tribunal Regional do Trabalho da 9ª Região: vol. 4, n. 39 (abr. 2015). Edição especial
-Brasil. Tribunal Regional do Trabalho (9. Região) (TRT) | abr. 2015
-Doutrina
-Novo CPC e o processo do trabalho
-| jun. 2016
-Periódico
-Revista eletrônica [do] Tribunal Regional do Trabalho da 9ª Região: vol. 4, n. 44 (set. 2015)
-Brasil. Tribunal Regional do Trabalho (9. Região) (TRT) | set. 2015
-Artigo de periódico
-Lei n. 11.232/2005: reforma da execução civil e direito processual do trabalho
-Garcia, Gustavo Filipe Barbosa | mar. 2006
-A recente Lei n. 11.232, de 22 de dezembro de 2005, alterou, de forma significativa, o Código de Processo Civil, desta vez quanto à execução civil de título judicial. Assim, juntamente com a Lei n. 11.187, de 19 de outubro de 2005, que modificou a disciplina do agravo no processo civil, observa-se que o CPC brasileiro ...
+@@1
+173|RESOLUÇÃO Nº 203, DE 15 DE MARÇO DE 2016.
+326|Edita a Instrução Normativa n° 39,
+326|que dispõe sobre as normas do
+326|Código de Processo Civil de 2015
+326|aplicáveis e inaplicáveis ao
+326|Processo do Trabalho, de forma
+326|não exaustiva.
+156|O EGRÉGIO PLENO DO TRIBUNAL SUPERIOR DO TRABALHO, em
+85|Sessão Extraordinária hoje realizada, sob a Presidência do Excelentíssimo Senhor
+85|Ministro Ives Gandra da Silva Martins Filho, Presidente do Tribunal, presentes os
+85|Excelentíssimos Senhores Ministros Emmanoel Pereira, Vice-Presidente do
+85|Tribunal, Renato de Lacerda Paiva, Corregedor-Geral da Justiça do Trabalho, João
+85|Oreste Dalazen, Antonio José de Barros Levenhagen, João Batista Brito Pereira,
+85|Maria Cristina Irigoyen Peduzzi, Aloysio Corrêa da Veiga, Luiz Philippe Vieira de
+85|Mello Filho, Alberto Luiz Bresciani de Fontan Pereira, Maria de Assis Calsing, Dora
+85|Maria da Costa, Guilherme Augusto Caputo Bastos, Márcio Eurico Vitral Amaro,
+85|Walmir Oliveira da Costa, Maurício Godinho Delgado, Kátia Magalhães Arruda,
+85|Augusto César Leite de Carvalho, José Roberto Freire Pimenta, Delaíde Alves
+85|Miranda Arantes, Hugo Carlos Scheuermann, Alexandre de Souza Agra Belmonte,
+85|Cláudio Mascarenhas Brandão, Douglas Alencar Rodrigues, Maria Helena
+85|Mallmann e a Excelentíssima Vice-Procuradora-Geral do Trabalho, Dr.ª Cristina
+85|Aparecida Ribeiro Brasiliano
+156|considerando a vigência de novo Código de Processo Civil (Lei nº
+85|13.105, de 17.03.2015) a partir de 18 de março de 2016,
+156|considerando a imperativa necessidade de o Tribunal Superior do
+85|Trabalho posicionar-se, ainda que de forma não exaustiva, sobre as normas do
+85|Código de Processo Civil de 2015 aplicáveis e inaplicáveis ao Processo do Trabalho,
+156|considerando que as normas dos arts. 769 e 889 da CLT não foram
+85|revogadas pelo art. 15 do CPC de 2015, em face do que estatui o art. 2º, § 2º da Lei
+85|de Introdução às Normas do Direito Brasileiro,
+156|considerando a plena possibilidade de compatibilização das normas
+85|em apreço,
+156|considerando o disposto no art. 1046, § 2º, do CPC, que
+85|expressamente preserva as “disposições especiais dos procedimentos regulados
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@2
+85|em outras leis”, dentre as quais sobressaem as normas especiais que disciplinam o
+85|Direito Processual do Trabalho,
+156|considerando o escopo de identificar apenas questões polêmicas e
+85|algumas das questões inovatórias relevantes para efeito de aferir a
+85|compatibilidade ou não de aplicação subsidiária ou supletiva ao Processo do
+85|Trabalho do Código de Processo Civil de 2015,
+156|considerando a exigência de transmitir segurança jurídica aos
+85|jurisdicionados e órgãos da Justiça do Trabalho, bem assim o escopo de prevenir
+85|nulidades processuais em detrimento da desejável celeridade,
+156|considerando que o Código de Processo Civil de 2015 não adota de
+85|forma absoluta a observância do princípio do contraditório prévio como vedação à
+85|decisão surpresa, como transparece, entre outras, das hipóteses de julgamento
+85|liminar de improcedência do pedido (art. 332, caput e § 1º, conjugado com a norma
+85|explícita do parágrafo único do art. 487), de tutela provisória liminar de urgência
+85|ou da evidência (parágrafo único do art. 9º) e de indeferimento liminar da petição
+85|inicial (CPC, art. 330),
+156|considerando que o conteúdo da aludida garantia do contraditório
+85|há que se compatibilizar com os princípios da celeridade, da, oralidade e da
+85|concentração de atos processuais no Processo do Trabalho, visto que este, por
+85|suas especificidades e pela natureza alimentar das pretensões nele deduzidas, foi
+85|concebido e estruturado para a outorga rápida e impostergável da tutela
+85|jurisdicional (CLT, art. 769),
+156|considerando que está sub judice no Tribunal Superior do Trabalho a
+85|possibilidade de imposição de multa pecuniária ao executado e de liberação de
+85|depósito em favor do exequente, na pendência de recurso, o que obsta, de
+85|momento, qualquer manifestação da Corte sobre a incidência no Processo do
+85|Trabalho das normas dos arts. 520 a 522 e § 1º do art. 523 do CPC de 2015,
+156|considerando que os enunciados de súmulas dos Tribunais do
+85|Trabalho a que se referem os incisos V e VI do § 1º do art. 489 do CPC de 2015 são
+85|exclusivamente os que contenham os fundamentos determinantes da decisão
+85|(ratio decidendi - art. 926, § 2º),
+156|RESOLVE:
+156|Aprovar a Instrução Normativa nº 39, nos seguintes termos:
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@3
+198|INSTRUÇÃO NORMATIVA Nº 39/2016.
+326|Dispõe sobre as normas do Código
+326|de Processo Civil de 2015 aplicáveis
+326|e inaplicáveis ao Processo do
+326|Trabalho, de forma não exaustiva.
+156|Art. 1° Aplica-se o Código de Processo Civil, subsidiária e
+85|supletivamente, ao Processo do Trabalho, em caso de omissão e desde que haja
+85|compatibilidade com as normas e princípios do Direito Processual do Trabalho, na
+85|forma dos arts. 769 e 889 da CLT e do art. 15 da Lei nº 13.105, de 17.03.2015.
+156|§ 1º Observar-se-á, em todo caso, o princípio da irrecorribilidade em
+85|separado das decisões interlocutórias, de conformidade com o art. 893, § 1º da
+85|CLT e Súmula nº 214 do TST.
+156|§ 2º O prazo para interpor e contra-arrazoar todos os recursos
+85|trabalhistas, inclusive agravo interno e agravo regimental, é de oito dias (art. 6º da
+85|Lei nº 5.584/70 e art. 893 da CLT), exceto embargos de declaração (CLT, art. 897-A).
+156|Art. 2° Sem prejuízo de outros, não se aplicam ao Processo do
+85|Trabalho, em razão de inexistência de omissão ou por incompatibilidade, os
+85|seguintes preceitos do Código de Processo Civil:
+156|I - art. 63 (modificação da competência territorial e eleição de foro);
+156|II - art. 190 e parágrafo único (negociação processual);
+156|III - art. 219 (contagem de prazos em dias úteis);
+156|IV - art. 334 (audiência de conciliação ou de mediação);
+156|V - art. 335 (prazo para contestação);
+156|VI - art. 362, III (adiamento da audiência em razão de atraso
+85|injustificado superior a 30 minutos);
+156|VII - art. 373, §§ 3º e 4º (distribuição diversa do ônus da prova por
+85|convenção das partes);
+156|VIII - (Revogado pela Instrução Normativa n. 41, editada pela Resolução
+85|n. 221, de 21 de junho de 2018)
+156|IX - art. 942 e parágrafos (prosseguimento de julgamento não
+85|unânime de apelação);
+156|X - art. 944 (notas taquigráficas para substituir acórdão);
+156|XI - art. 1010, § 3º(desnecessidade de o juízo a quo exercer controle
+85|de admissibilidade na apelação);
+156|XII - arts. 1043 e 1044 (embargos de divergência);
+156|XIII - art. 1070 (prazo para interposição de agravo).
+156|Art. 3° Sem prejuízo de outros, aplicam-se ao Processo do Trabalho,
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@4
+85|em face de omissão e compatibilidade, os preceitos do Código de Processo Civil
+85|que regulam os seguintes temas:
+156|I - art. 76, §§ 1º e 2º (saneamento de incapacidade processual ou de
+85|irregularidade de representação);
+156|II - art. 138 e parágrafos (amicus curiae);
+156|III - art. 139, exceto a parte final do inciso V (poderes, deveres e
+85|responsabilidades do juiz);
+156|IV - art. 292, V (valor pretendido na ação indenizatória, inclusive a
+85|fundada em dano moral);
+156|V - art. 292, § 3º (correção de ofício do valor da causa);
+156|VI - arts. 294 a 311 (tutela provisória);
+156|VII - art. 373, §§ 1º e 2º (distribuição dinâmica do ônus da prova);
+156|VIII - art. 485, § 7º (juízo de retratação no recurso ordinário);
+156|IX - art. 489 (fundamentação da sentença);
+156|X - art. 496 e parágrafos (remessa necessária);
+156|XI - arts. 497 a 501 (tutela específica);
+156|XII - arts. 536 a 538 (cumprimento de sentença que reconheça a
+85|exigibilidade de obrigação de fazer, de não fazer ou de entregar coisa);
+156|XIII - arts. 789 a 796 (responsabilidade patrimonial);
+156|XIV - art. 805 e parágrafo único (obrigação de o executado indicar
+85|outros meios mais eficazes e menos onerosos para promover a execução);
+156|XV - art. 833, incisos e parágrafos (bens impenhoráveis);
+156|XVI - art. 835, incisos e §§ 1º e 2º (ordem preferencial de penhora);
+156|XVII - art. 836, §§ 1º e 2º (procedimento quando não encontrados
+85|bens penhoráveis);
+156|XVIII - art. 841, §§ 1º e 2º (intimação da penhora);
+156|XIX - art. 854 e parágrafos (BacenJUD);
+156|XX - art. 895 (pagamento parcelado do lanço);
+156|XXI - art. 916 e parágrafos (parcelamento do crédito exequendo); XXII
+156|- art. 918 e parágrafo único (rejeição liminar dos embargos à
+85|execução);
+156|XXIII - arts. 926 a 928 (jurisprudência dos tribunais);
+156|XXIV - art. 940 (vista regimental);
+156|XXV - art. 947 e parágrafos (incidente de assunção de competência);
+156|XXVI - arts. 966 a 975 (ação rescisória);
+156|XXVII - arts. 988 a 993 (reclamação);
+156|XXVIII - arts. 1013 a 1014 (efeito devolutivo do recurso ordinário -
+85|força maior);
+156|XXIX - art. 1021 (salvo quanto ao prazo do agravo interno).
+156|Art. 4° Aplicam-se ao Processo do Trabalho as normas do CPC que
+85|regulam o princípio do contraditório, em especial os artigos 9º e 10, no que vedam
+85|a decisão surpresa.
+156|§ 1º Entende-se por “decisão surpresa” a que, no julgamento final do
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@5
+85|mérito da causa, em qualquer grau de jurisdição, aplicar fundamento jurídico ou
+85|embasar-se em fato não submetido à audiência prévia de uma ou de ambas as
+85|partes.
+156|§ 2º Não se considera “decisão surpresa” a que, à luz do
+85|ordenamento jurídico nacional e dos princípios que informam o Direito Processual
+85|do Trabalho, as partes tinham obrigação de prever, concernente às condições da
+85|ação, aos pressupostos de admissibilidade de recurso e aos pressupostos
+85|processuais, salvo disposição legal expressa em contrário.
+156|Art. 5° Aplicam-se ao Processo do Trabalho as normas do art. 356, §§
+85|1º a 4º, do CPC que regem o julgamento antecipado parcial do mérito, cabendo
+85|recurso ordinário de imediato da sentença.
+156|Art. 6° (Revogado pela Instrução Normativa n. 41, editada pela
+85|Resolução n. 221, de 21 de junho de 2018)
+156|§ 1º (Revogado pela Instrução Normativa n. 41, editada pela Resolução
+85|n. 221, de 21 de junho de 2018)
+156|I – (Revogado pela Instrução Normativa n. 41, editada pela Resolução n.
+85|221, de 21 de junho de 2018)
+156|II – (Revogado pela Instrução Normativa n. 41, editada pela Resolução n.
+85|221, de 21 de junho de 2018)
+156|III – (Revogado pela Instrução Normativa n. 41, editada pela Resolução
+85|n. 221, de 21 de junho de 2018)
+156|§ 2º (Revogado pela Instrução Normativa n. 41, editada pela Resolução
+85|n. 221, de 21 de junho de 2018)
+156|Art. 7° Aplicam-se ao Processo do Trabalho as normas do art. 332 do
+85|CPC, com as necessárias adaptações à legislação processual trabalhista,
+85|cumprindo ao juiz do trabalho julgar liminarmente improcedente o pedido que
+85|contrariar:
+156|I – enunciado de súmula do Supremo Tribunal Federal ou do
+85|Tribunal Superior do Trabalho (CPC, art. 927, inciso V);
+156|II - acórdão proferido pelo Supremo Tribunal Federal ou pelo
+85|Tribunal Superior do Trabalho em julgamento de recursos repetitivos (CLT, art.
+85|896-B; CPC, art. 1046, § 4º);
+156|III - entendimento firmado em incidente de resolução de demandas
+85|repetitivas ou de assunção de competência;
+156|IV - enunciado de súmula de Tribunal Regional do Trabalho sobre
+85|direito local, convenção coletiva de trabalho, acordo coletivo de trabalho, sentença
+85|normativa ou regulamento empresarial de observância obrigatória em área
+85|territorial que não exceda à jurisdição do respectivo Tribunal (CLT, art. 896, “b”, a
+85|contrario sensu).
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@6
+156|Parágrafo único. O juiz também poderá julgar liminarmente
+85|improcedente o pedido se verificar, desde logo, a ocorrência de decadência.
+156|Art. 8° Aplicam-se ao Processo do Trabalho as normas dos arts. 976
+85|a 986 do CPC que regem o incidente de resolução de demandas repetitivas (IRDR).
+156|§ 1º Admitido o incidente, o relator suspenderá o julgamento dos
+85|processos pendentes, individuais ou coletivos, que tramitam na Região, no tocante
+85|ao tema objeto de IRDR, sem prejuízo da instrução integral das causas e do
+85|julgamento dos eventuais pedidos distintos e cumulativos igualmente deduzidos
+85|em tais processos, inclusive, se for o caso, do julgamento antecipado parcial do
+85|mérito.
+156|§ 2º (Revogado pela Instrução Normativa Transitória n. 41-A, editada
+85|pela Resolução n. 223, de 25 de novembro de 2024)
+156|§ 3º Apreciado o mérito do recurso, a tese jurídica adotada pelo
+85|Tribunal Superior do Trabalho será aplicada no território nacional a todos os
+85|processos, individuais ou coletivos, que versem sobre idêntica questão de direito.
+156|Art. 9º O cabimento dos embargos de declaração no Processo do
+71|Trabalho, para impugnar qualquer decisão judicial, rege-se pelo art. 897-A da CLT e,
+71|supletivamente, pelo Código de Processo Civil (arts. 1022 a 1025; §§ 2º, 3º e 4º do art.
+71|1026), excetuada a garantia de prazo em dobro para litisconsortes (§ 1º do art. 1023).
+156|Parágrafo único. A omissão para fins do prequestionamento ficto a
+85|que alude o art. 1025 do CPC dá-se no caso de o Tribunal Regional do Trabalho,
+85|mesmo instado mediante embargos de declaração, recusar-se a emitir tese sobre
+85|questão jurídica pertinente, na forma da Súmula nº 297, item III, do Tribunal
+85|Superior do Trabalho.
+156|Art. 10. Aplicam-se ao Processo do Trabalho as normas do parágrafo
+85|único do art. 932 do CPC, §§ 1º a 4º do art. 938 e §§ 2º e 7º do art. 1007.
+156|Parágrafo único. (Revogado pela Resolução n. 218, de 17 de abril de
+85|2017)
+156|Art. 11. Não se aplica ao Processo do Trabalho a norma do art. 459
+85|do CPC no que permite a inquirição direta das testemunhas pela parte (CLT, art.
+85|820).
+156|Art. 12. Aplica-se ao Processo do Trabalho o parágrafo único do art.
+85|1034 do CPC. Assim, admitido o recurso de revista por um fundamento, devolve-se
+85|ao Tribunal Superior do Trabalho o conhecimento dos demais fundamentos para a
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@7
+85|solução apenas do capítulo impugnado.
+156|Art. 13. Por aplicação supletiva do art. 784, I (art. 15 do CPC), o
+85|cheque e a nota promissória emitidos em reconhecimento de dívida
+85|inequivocamente de natureza trabalhista também são títulos extrajudiciais para
+85|efeito de execução perante a Justiça do Trabalho, na forma do art. 876 e segs. da
+85|CLT.
+156|Art. 14. Não se aplica ao Processo do Trabalho o art. 165 do CPC,
+85|salvo nos conflitos coletivos de natureza econômica (Constituição Federal, art. 114,
+85|§§ 1º e 2º).
+156|Art. 15. O atendimento à exigência legal de fundamentação das
+85|decisões judiciais (CPC, art. 489, § 1º) no Processo do Trabalho observará o
+85|seguinte:
+156|I – por força dos arts. 332 e 927 do CPC, adaptados ao Processo do
+85|Trabalho, para efeito dos incisos V e VI do § 1º do art. 489 considera-se
+85|“precedente” apenas:
+156|a) acórdão proferido pelo Supremo Tribunal Federal ou pelo Tribunal
+85|Superior do Trabalho em julgamento de recursos repetitivos (CLT, art. 896-B; CPC,
+85|art. 1046, § 4º);
+156|b) entendimento firmado em incidente de resolução de demandas
+85|repetitivas ou de assunção de competência;
+156|c) decisão do Supremo Tribunal Federal em controle concentrado de
+85|constitucionalidade;
+156|d) tese jurídica prevalecente em Tribunal Regional do Trabalho e não
+85|conflitante com súmula ou orientação jurisprudencial do Tribunal Superior do
+85|Trabalho (CLT, art. 896, § 6º);
+156|e) decisão do plenário, do órgão especial ou de seção especializada
+85|competente para uniformizar a jurisprudência do tribunal a que o juiz estiver
+85|vinculado ou do Tribunal Superior do Trabalho.
+156|II – para os fins do art. 489, § 1º, incisos V e VI do CPC, considerar-se-
+85|ão unicamente os precedentes referidos no item anterior, súmulas do Supremo
+85|Tribunal Federal, orientação jurisprudencial e súmula do Tribunal Superior do
+85|Trabalho, súmula de Tribunal Regional do Trabalho não conflitante com súmula ou
+85|orientação jurisprudencial do TST, que contenham explícita referência aos
+85|fundamentos determinantes da decisão (ratio decidendi).
+156|III - não ofende o art. 489, § 1º, inciso IV do CPC a decisão que deixar
+85|de apreciar questões cujo exame haja ficado prejudicado em razão da análise
+85|anterior de questão subordinante.
+156|IV - o art. 489, § 1º, IV, do CPC não obriga o juiz ou o Tribunal a
+85|enfrentar os fundamentos jurídicos invocados pela parte, quando já tenham sido
+85|examinados na formação dos precedentes obrigatórios ou nos fundamentos
+85|determinantes de enunciado de súmula.
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@8
+156|V - decisão que aplica a tese jurídica firmada em precedente, nos
+85|termos do item I, não precisa enfrentar os fundamentos já analisados na decisão
+85|paradigma, sendo suficiente, para fins de atendimento das exigências constantes
+85|no art. 489, § 1º, do CPC, a correlação fática e jurídica entre o caso concreto e
+85|aquele apreciado no incidente de solução concentrada.
+156|VI - é ônus da parte, para os fins do disposto no art. 489, § 1º, V e
+156|VI, do CPC, identificar os fundamentos determinantes ou demonstrar
+85|a existência de distinção no caso em julgamento ou a superação do entendimento,
+85|sempre que invocar precedente ou enunciado de súmula.
+156|Art. 16. Para efeito de aplicação do § 5º do art. 272 do CPC, não é
+85|causa de nulidade processual a intimação realizada na pessoa de advogado
+85|regularmente habilitado nos autos, ainda que conste pedido expresso para que as
+85|comunicações dos atos processuais sejam feitas em nome de outro advogado, se
+85|o profissional indicado não se encontra previamente cadastrado no Sistema de
+85|Processo Judicial Eletrônico, impedindo a serventia judicial de atender ao
+85|requerimento de envio da intimação direcionada. A decretação de nulidade não
+85|pode ser acolhida em favor da parte que lhe deu causa (CPC, art. 276).
+156|Art. 17. Sem prejuízo da inclusão do devedor no Banco Nacional de
+85|Devedores Trabalhistas (CLT, art. 642-A), aplicam-se à execução trabalhista as
+85|normas dos artigos 495, 517 e 782, §§ 3º, 4º e 5º do CPC, que tratam
+85|respectivamente da hipoteca judiciária, do protesto de decisão judicial e da
+85|inclusão do nome do executado em cadastros de inadimplentes.
+156|Art. 18. Esta Instrução Normativa entrará em vigor na data da sua
+85|publicação.
+166|Ministro IVES GANDRA DA SILVA MARTINS FILHO
+176|Presidente do Tribunal Superior do Trabalho
+85|Última alteração: Instrução Normativa Transitória n. 41-A, editada pela Resolução n. 223, de 25 de novembro de
+85|2024.
+85|Este texto não substitui o publicado no Diário Eletrônico da Justiça do Trabalho: caderno judiciário do Tribunal
+85|Superior do Trabalho, Brasília, DF, n. 1939, p. 1-4, 16 mar. 2016.
+@@9
+33|Anexo 1 - RESOLUÇÃO Nº 203 Exposição de Motivos
+33|1939/2016 - Quarta-feira, 16 de Março de 2016 Tribunal Superi or do Trabalho 1
+187|TRIBUNAL SUPERIOR DO TRABALHO
+244|TRIBUNAL PLENO
+199|BREVE EXPOSIÇÃO DE MOTIVOS
+142|A preocupação com os profundos impactos do novo Código de Processo Civil
+71|(Lei nº 13.105, de 17.03.2015) no processo do trabalho, mais que aconselhar, impõe um
+71|posicionamento do T ribunal Superior do T rabalho sobre a matéria, mediante Instrução
+71|Normativa.
+142|A proposta que ora se apresenta toma como premissa básica e viga mestra a
+71|não revogação dos arts. 769 e 889 da CLT pelo art. 15 do CPC de 2015, seja em face do que
+71|estatui o art. 2º, § 2º da Lei de Introdução às Normas do Direito Brasileiro, seja à luz do art.
+71|1046, § 2º do NCPC.
+142|Daí que a tônica central e fio condutor da Instrução Normativa é somente
+71|permitir a invocação subsidiária ou supletiva do N CPC caso haja omissão e também
+71|compatibilidade com as normas e princípios do Direito Processual do Trabalho. Entendemos
+71|que a norma do art. 15 do NCPC não constitui sinal verde para a transposição de qualquer
+71|instituto do processo civil para o processo do trabalho, ante a mera constatação de omissão,
+71|sob pena de desfigurar-se todo o especial arcabouço principiológico e axiológico que norteia
+71|e fundamenta o Direito Processual do Trabalho.
+142|Nesta perspectiva, a Instrução Normativa identificou e apontou três categorias
+71|de normas do NCPC, com vistas à invocação, ou não, no processo do trabalho: a) as não
+71|aplicáveis (art. 2º); b) as aplicáveis (art. 3º); c) as aplicáveis em termos, isto é, com as
+71|necessárias adaptações (as demais referidas na IN a partir do art. 4º).
+142|Não se quis, nem se poderia, exaurir na Instrução Normativa o elenco de
+71|normas de tais categorias. O escopo primacial foi o exame de algumas das mais relevantes
+71|questões inovatórias e, em especial, das questões jurídico-processuais mais controvertidas que
+71|o NCPC suscita, com os olhos fitos no campo trabalhista.
+142|A aplicação no pr ocesso do t rabalho da nova concepção de princípio do
+71|contraditório adotada pelo NCPC (artigos 9º e 10), no que veda a decisão surpresa, constituiu-
+71|se em uma das mais tormentosas e atormentadoras questões com que se viu a braços a
+71|Comissão. Prevaleceu uma solução de compromisso:
+142|a) de um lado, aplica-o na plenitude no julgamento do mérito da causa (art. 4º,
+71|§ 1º, da IN) e, portanto, na esfera do direito material, de forma a impedir a adoção de
+71|fundamento jurídico não debatido previamente pelas partes; persiste a possibilidade de o
+71|órgão jurisdicional invocar o brocardo jura novit curia, mas não sem audiência prévia das
+71|partes;
+142|b) de outro lado, no plano estritamente processual, mitigou-se o rigor da norma
+71|(art. 4º, § 2º, da IN); para tanto, concorreram vários fatores:
+142|b1) as especificidades do processo trabalhista (mormente a exigência
+71|fundamental de celeridade em virtude da natureza alimentar das pretensões deduzidas em
+71|juízo);
+142|b2) a preservação pelo próprio CPC/2015 (art. 1046, § 2º ) das “disposições
+71|especiais dos procedimentos regulados em outras leis”, dentre as quais sobressai a CLT;
+@@10
+33|Anexo 1 - RESOLUÇÃO Nº 203 Exposição de Motivos
+33|1939/2016 - Quarta-feira, 16 de Março de 2016 Tribunal Superi or do Trabalho 2
+187|TRIBUNAL SUPERIOR DO TRABALHO
+244|TRIBUNAL PLENO
+142|b3) o próprio Código de Processo Civil não adota de forma absoluta a
+71|observância do princípio do contraditório prévio como vedação à decisão surpresa;
+142|b4) a experiência do direito comparado europeu, berço da nova concepção de
+71|contraditório, que recomenda algum temperamento em sua aplicação; tome-se, a título de
+71|ilustração, a seguinte decisão do Tribunal das Relações de Portugal de 2004:
+199|“A decisão surpresa apenas emerge quando ela comporte uma
+198|solução jurídica que, perante os factos controvertidos, as partes não
+198|tinham obrigação de prever”.
+142|Daí a diretriz assumida pela IN, a contrario sensu: não se reputa “decisão
+71|surpresa” a que as partes tinham obrigação de prever, concernente às condições da ação, aos
+71|pressupostos de admissibilidade de recurso e aos pressupostos processuais. Ainda aqui,
+71|todavia, a I N ressalva os casos excepcionais em que, a propósito desses institutos, há
+71|disposição legal expressa determinando a audiência prévia da parte, a exemplo das normas
+71|dos §§ 2º e 7º do art. 1007 e §§ 1º a 4º do art. 938 do CPC de 2015.
+142|A Comissão reputou inafastável a aplicação subsidiária ao processo do trabalho
+71|da nova exigência legal de fundamentação das decisões judiciais (CPC, art. 489, § 1º) .
+71|Cuidou, contudo, de algumas regras elucidativas e atenuadoras, sobretudo de modo a prevenir
+71|controvérsia sobre o alcance dos incisos V e VI do § 1º do art. 489 do CPC (art. 15, incisos I a
+71|VI da IN).
+142|Anoto, de outra parte, que a aprovação da Instrução Normativa, tal como
+71|proposta, acarretará impacto substancial ou de atualização formal em dezenas de súmulas e
+71|orientações jurisprudenciais do Tribunal Superior do Trabalho.
+142|Enfim, no que tange às normas aplicáveis, a Comissão buscou, de forma
+71|bastante criteriosa e seletiva, transpor para o processo do trabalho as inovações relevantes que
+71|valorizam a jurisprudência consolidada dos tribunais, privilegiam a qualidade da tutela
+71|jurisdicional e não descuram da segurança jurídica.
+142|Brasília, 10 de março de 2016.
+204|Ministro JOÃO ORESTE DALAZEN
+196|Coordenador da Comissão de Ministros
 == LINKS
-Dicas de pesquisa => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/8791/juslaboris_dicas_pesquisa.pdf
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y
-Texto vigente - 27 nov. 2024 (341Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y
-Texto multivigente - 27 nov. 2024 (354Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_multivigente.pdf?sequence=3&isAllowed=y
-Texto vigente - 27 nov. 2024 (341Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y
-Texto multivigente - 27 nov. 2024 (354Kb) => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_multivigente.pdf?sequence=3&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/129811/2017_camilo_adelia_conflito_competencia.pdf?sequence=1&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/103325/2017_res0218.pdf?sequence=1&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/124311/2017_silva_bruno_instrucao_normativa.pdf?sequence=1&isAllowed=n
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/94994/2016_silva_bruno_instrucao_normativa.pdf?sequence=1&isAllowed=n
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/142137/2018_cavalcante_jouberto_acao_rescisoria.pdf?sequence=1&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/165239/2019_zufelato_camilo_aplicacao_irdr.pdf?sequence=1&isAllowed=n
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/85653/2015_rev_trt09_v04_n039.pdf?sequence=1&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/85652/2015_rev_trt09_v04_n044.pdf?sequence=1&isAllowed=y
- => https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/169775/2006_garcia_gustavo_lei11232_reforma.pdf?sequence=1&isAllowed=n
