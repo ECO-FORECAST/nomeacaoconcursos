@@ -1,5 +1,6 @@
 /* Nomeação Concursos: uma página para cada questão, montada na hora com os arquivos do site.
    /questao/NQ967648            a questão
+   /prova/<prova>               a prova, com todas as questões
    /questao/mapa-2026-1.xml     lista para o Google (quem lista os mapas é o /sitemap-nq.xml do site) */
 const SITE='https://nomeacaoconcursos.com.br',PARTE=10000,DIA=86400;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -26,7 +27,7 @@ ${fora?'<meta name="robots" content="noindex,follow">':''}${url?`<link rel="cano
 <link rel="stylesheet" href="/vade-mecum/estilo.css"><style>
 .qx h1{font-size:clamp(26px,4vw,36px)}.dq{color:var(--mut);margin:0 0 18px}.enun p,.apo p{margin:12px 0;overflow-wrap:anywhere}.apo{border-left:4px solid var(--line);padding-left:16px;margin:16px 0}
 .enun{font-size:17px}.alts{list-style:upper-alpha;padding-left:28px;margin:16px 0}.alts li{margin:10px 0;padding-left:6px;overflow-wrap:anywhere}.qx img{max-width:100%;height:auto;display:block;margin:16px 0;background:#fff;border-radius:4px}
-.bt{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}.nn{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.nn a,.nn b{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:4px;text-decoration:none}.nn b{background:var(--rub);color:#fff}.aviso{margin:12px 0}
+.bt{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}.nn{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.nn a,.nn b{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:4px;text-decoration:none}.nn b{background:var(--rub);color:#fff}.aviso{margin:12px 0}.li.qp{grid-template-columns:1fr;max-width:820px}.li .tr{display:block;color:var(--ink);margin-top:3px;overflow-wrap:anywhere}.li.qp b+span{margin-left:0}
 </style></head><body>
 <header><div class="w"><a class="logo" href="/">Nomeação<small>Concursos</small></a><nav aria-label="Principal"><a href="/vade-mecum/">Vade-mécum</a><a href="/concursos/">Concursos</a><a href="/questoes-de-concurso/">Questões</a><a href="/jurisprudencia">Jurisprudência</a></nav></div></header>
 <main><div class="w"><p class="mi">${migalha}</p>
@@ -36,7 +37,7 @@ ${corpo}
 </body></html>`}
 
 const resp=(h,s=200,t='text/html; charset=utf-8',seg=3600)=>new Response(h,{status:s,headers:{'Content-Type':t,'Cache-Control':s===200?`public, max-age=${seg}`:'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'}});
-const naoTem=()=>resp(pagina({tit:'Questão não encontrada',desc:'Este número de questão não existe no Nomeação Concursos.',trilha:[['Não encontrada','/questoes-de-concurso/']],fora:1,corpo:'<h1>Não achamos esta questão</h1><p class="lead">Confira o número ou procure pela matéria.</p><p><a class="go" href="/questoes-de-concurso/">Ver as questões por matéria</a></p>'}),404);
+const naoTem=x=>resp(pagina({tit:x?'Prova não encontrada':'Questão não encontrada',desc:'Este endereço não existe no Nomeação Concursos.',trilha:[['Não encontrada','/questoes-de-concurso/']],fora:1,corpo:`<h1>Não achamos esta ${x||'questão'}</h1><p class="lead">Confira o endereço ou procure pela matéria.</p><p><a class="go" href="/questoes-de-concurso/">Ver as questões por matéria</a></p>`}),404);
 
 async function questao(num){
   const k=Math.floor((num-100001)/200);if(k<0)return naoTem();
@@ -57,10 +58,25 @@ ${q.tx&&(!q.im||q.pg)?`<div class="apo">${txt(q.tx)}</div>`:''}${pdf?`<p class="
 <p class="bt"><a class="go" href="/#q-NQ${num}">Responder e ver o gabarito</a></p><p class="small">Com a conta grátis, você responde 10 questões por dia.</p></article>
 ${ant||pro?`<p class="bt">${ant?`<a class="alt" href="${url(b+ant)}">Questão anterior</a>`:''}${pro?`<a class="alt" href="${url(b+pro)}">Próxima questão</a>`:''}</p>`:''}
 ${irm.length?`<h2>Mesmo ${s[0]?'assunto':'conteúdo'} nesta prova</h2><p class="nn">${irm.map(x=>`<a href="${url(b+x)}">${x}</a>`).join('')}</p>`:''}
-<h2>Todas as questões desta prova</h2><p>${E([p.org,p.cargo,p.ano].filter(Boolean).join(', '))}</p><p class="nn">${p.n.map(x=>x===n?`<b aria-current="page">${x}</b>`:`<a href="${url(b+x)}">${x}</a>`).join('')}</p>
+<h2>Todas as questões desta prova</h2><p><a href="/prova/${E(p.arq)}">${E([p.org,p.cargo,p.ano].filter(Boolean).join(', '))}</a></p><p class="nn">${p.n.map(x=>x===n?`<b aria-current="page">${x}</b>`:`<a href="${url(b+x)}">${x}</a>`).join('')}</p>
 <h2>Mais questões</h2><ul class="li">${[m[1]&&[m[1],m[0]],s[1]&&[s[1],s[0]],p.lb&&[p.lb,'Provas da banca '+p.banca],p.lc&&[p.lc,p.car],p.lu&&[p.lu,p.uf==='Nacional'?'Órgãos nacionais':p.uf]].filter(Boolean).map(([u,t])=>`<li><a href="/questoes-de-concurso/${E(u)}"><b>${E(t)}</b></a></li>`).join('')}</ul>`;
   const tem=corta(`${nm||'Questão'}${s[0]?': '+s[0]:''}`,60);
   return resp(pagina({url:SITE+url(mesma||num),tit:corta(`${tem}. ${p.banca} ${p.ano}, ${p.org}, ${p.cargo} (NQ${num})`,130),desc:corta(q.q,155),trilha:[...(m[1]?[[m[0],'/questoes-de-concurso/'+m[1]]]:[]),['NQ'+num,url(num)]],corpo,fora:p.x?.includes(n)}))}
+
+async function prova(a){
+  const K=await get('/questoes/nq/provas.json'),k=Object.hasOwn(K||{},a)?K[a]:-1;if(k<0)return naoTem('prova');
+  const p=(await get(`/questoes/nq/${Math.floor(k/50)}.json`))?.[k],P=p&&p.arq===a&&await get(`/questoes/${a}.json`);if(!P)return naoTem('prova');
+  const b=100000+k*200,I=new Map(P.itens.map(q=>[q.n,q])),c={},nome=`${p.org}: ${p.cargo}`;
+  for(const n of p.n){const i=p.q[n]?.[0];c[i]=(c[i]||0)+1}
+  const mat=Object.entries(c).map(([i,n])=>[p.m[i],n]).filter(([m])=>m&&!['Outras','A conferir',''].includes(m[0])).sort((x,y)=>y[1]-x[1]);
+  const fl='/#filtro-'+encodeURIComponent(JSON.stringify({prova:[p.nome]})),pdf=https(p.pdf);
+  const corpo=`<h1>Prova ${E(nome)}, ${p.ano}</h1><p class="lead">Prova da banca ${E(p.banca)} com ${p.n.length} questões e o gabarito da banca.</p>
+<p class="bt"><a class="go" href="${E(fl)}">Resolver a prova</a>${pdf?`<a class="alt" href="${pdf}" target="_blank" rel="noopener nofollow">Abrir o caderno da banca</a>`:''}</p><p class="small">Com a conta grátis, você responde 10 questões por dia.</p>
+${mat.length?`<h2>O que caiu na prova</h2><div class="tb"><table>${mat.map(([m,n])=>`<tr><td>${m[1]?`<a href="/questoes-de-concurso/${E(m[1])}">${E(m[0])}</a>`:E(m[0])}</td><td>${n} ${n>1?'questões':'questão'}</td></tr>`).join('')}</table></div>`:''}
+<h2>Questões da prova</h2><ul class="li qp">${p.n.map(n=>{const q=I.get(n),m=p.m[p.q[n]?.[0]]?.[0],s=p.s[p.q[n]?.[1]]?.[0];return q?`<li><a href="/questao/NQ${b+n}"><b>Questão ${n}</b><span>${E([m==='A conferir'?'':m,s].filter(Boolean).join(', '))}${q.anu?' (anulada)':''}</span><span class="tr">${E(corta(q.q,170))}</span></a></li>`:''}).join('')}</ul>
+${p.o?.length?`<h2>Outras provas deste órgão</h2><ul class="li">${p.o.map(([u,g,y,bc])=>`<li><a href="/prova/${E(u)}"><b>${E(g)}</b><span>${E(bc)}, ${y}</span></a></li>`).join('')}</ul>`:''}
+<h2>Mais questões</h2><ul class="li">${[p.lb&&[p.lb,'Provas da banca '+p.banca],p.lc&&[p.lc,p.car],p.lu&&[p.lu,p.uf==='Nacional'?'Órgãos nacionais':p.uf]].filter(Boolean).map(([u,t])=>`<li><a href="/questoes-de-concurso/${E(u)}"><b>${E(t)}</b></a></li>`).join('')}</ul>`;
+  return resp(pagina({url:SITE+'/prova/'+a,tit:corta(`Prova ${p.cargo}, ${p.org} ${p.ano}, ${p.banca}`,110),desc:corta(`Prova ${p.banca} ${p.ano}, ${nome}: ${p.n.length} questões com o gabarito da banca, para resolver online.`,200),trilha:[[corta(nome,80),'/prova/'+a]],corpo}))}
 
 async function mapa(ano,parte){
   const L=await get(`/questoes/nq/mapa-${ano}.json`);if(!L)return naoTem();
@@ -70,13 +86,15 @@ async function mapa(ano,parte){
 
 export default{async fetch(req,env,ctx){
   const u=new URL(req.url);if(req.method!=='GET'&&req.method!=='HEAD')return new Response('',{status:405,headers:{Allow:'GET, HEAD'}});
-  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=1');
+  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=2');
   try{
     let x=u.pathname.match(/^\/questao\/mapa-(\d{4})-(\d{1,3})\.xml$/),r=casa&&await casa.match(chave);if(r)return r;
     if(x)r=await mapa(x[1],+x[2]);
     else if(x=u.pathname.match(/^\/questao\/NQ(\d{6,8})$/))r=await questao(+x[1]);
     else if(x=u.pathname.match(/^\/questao\/(?:nq)?-?(\d{6,8})\/?$/i))return Response.redirect(SITE+'/questao/NQ'+x[1],301);
-    else if(/^\/questao\/?$/.test(u.pathname))return Response.redirect(SITE+'/questoes-de-concurso/',301);
+    else if(x=u.pathname.match(/^\/prova\/([a-z0-9-]{3,120})$/))r=await prova(x[1]);
+    else if(x=u.pathname.match(/^\/prova\/([a-z0-9-]{3,120})(?:\/|\.html)$/))return Response.redirect(SITE+'/prova/'+x[1],301);
+    else if(/^\/(?:questao|prova)\/?$/.test(u.pathname))return Response.redirect(SITE+'/questoes-de-concurso/',301);
     else r=naoTem();
     if(casa&&r.status===200)ctx.waitUntil(casa.put(chave,r.clone()));
     return r

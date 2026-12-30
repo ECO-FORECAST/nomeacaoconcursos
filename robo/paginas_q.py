@@ -1,7 +1,6 @@
 """Páginas das questões para as pesquisas do Google. Lê questoes/*.json e escreve:
   questoes-de-concurso/index.html            todas as matérias, carreiras, bancas e estados
   questoes-de-concurso/<assunto>.html        uma por matéria, assunto, carreira, banca e estado
-  prova/<prova>.html                         uma por prova, da mais nova para a mais antiga, até o limite de espaço
   sitemap-questoes.xml
 Mostra o enunciado e as alternativas. O gabarito fica no site, depois de responder."""
 import json, os, re, sys, time, subprocess
@@ -11,8 +10,7 @@ import paginas as P
 
 R, SITE, mil, slug = P.RAIZ, P.SITE, P.mil, P.slug
 H = 'questoes-de-concurso/'
-LIMITE = int(os.environ.get('LIMITE_MB', '950')) * 10**6      # o GitHub Pages aceita até 1 GB no site inteiro
-POR, POR_PROVA, MINIMO = 12, 8, 20
+POR, MINIMO = 12, 20
 DUV = ('', 'A conferir', 'Outras')
 CSS = '''
 .qs{padding:22px 0;border-top:1px solid var(--line)}.qs p{margin:8px 0;overflow-wrap:anywhere}.qs h3{font:600 15px/1.5 "Public Sans",Arial,sans-serif;color:var(--mut)}.qs h3 b{color:var(--ink)}
@@ -118,34 +116,22 @@ def gera():
     limpa = lambda h: re.sub(r'<li><a href="/([^"]+)"><b>.*?</a></li>', lambda m: '' if m[1] in morto else m[0], h)
     F = {c: limpa(h) for c, h in F.items()}
     novas = lambda L: '<ul class="li">' + ''.join(f'<li><a href="/prova/{p["arq"]}"><b>{E(p["org"])}</b><span>{E(p["cargo"])}, {E(p["banca"])}, {p["ano"]}</span></a></li>' for p in L) + '</ul>'
-    # provas: das mais novas para as mais antigas, sem estourar o espaço do site
-    peso = sum(f.stat().st_size for f in R.rglob('*') if f.is_file() and '.git' not in f.parts and f.parts[len(R.parts)] != 'prova') + sum(len(h.encode()) for h in F.values())
-    Q = {}; por = {}
-    for p in ix: por.setdefault(p['org'], []).append(p)
-    for p in ix:
-        I = [q for q in abre(p['arq']) if cabe(q)]; rp = {z[0]: len(z) > 4 for z in rs['p'].get(p['arq'], [])}
-        I.sort(key=lambda q: (rp.get(q['n'], False), q['n'])); I = sorted(I[:POR_PROVA], key=lambda q: q['n'])      # primeiro as que só existem nesta prova
-        if len(I) < 3: continue
-        c = 'prova/' + p['arq']; mt = {}
-        for z in rs['p'].get(p['arq'], []): mt[rs['m'][z[1]]] = mt.get(rs['m'][z[1]], 0) + 1
-        tab = ''.join(f'<tr><td>{f"""<a href="/{U[("m", m)]}">{E(m)}</a>""" if ("m", m) in G else E(m)}</td><td>{v}</td></tr>' for m, v in sorted(mt.items(), key=lambda x: -x[1]) if m not in DUV)
-        irm = [x for x in por[p['org']] if x is not p][:6]
-        nome = f"{p['org']}: {p['cargo']}"
-        corpo = f'<h1>Prova {E(nome)}, {p["ano"]}</h1><p class="lead">Prova da banca {E(p["banca"])} com {p["total"]} questões e o gabarito da banca.</p><p><a class="go" href="{E(filtro(prova=[p["nome"]]))}">Resolver a prova</a></p>' + (f'<h2>O que caiu na prova</h2><div class="tb"><table>{tab}</table></div>' if tab else '') + '<h2>Questões da prova</h2>' + ''.join(questao(p, q, False) for q in I) + (f'<h2>Outras provas deste órgão</h2>' + novas(irm) if irm else '')
-        h = P.pagina(c, f'Prova {p["cargo"]} {p["org"]} {p["ano"]} {p["banca"]}'[:90], f'Prova {p["banca"]} {p["ano"]}, {nome}: {p["total"]} questões com o gabarito da banca, para resolver online.'[:300], corpo, [raiz, (nome[:80], c)], H)
-        t = len(h.encode())
-        if peso + t > LIMITE: print('limite de espaço: ficaram de fora as provas a partir de', p['ano'], p['arq']); break
-        peso += t; Q[c] = h
-    fora = lambda h: re.sub(r'<li><a href="/(prova/[^"]+)"><b>.*?</a></li>', lambda m: m[0] if m[1] in Q else '', h)
-    Q = {c: fora(h) for c, h in Q.items()}
+    # a página de cada prova (/prova/<prova>) é montada pelo questao_worker.js; aqui entram os links e a lista do Google
+    Q = {'prova/' + p['arq'] for p in ix if p.get('b') and rs['p'].get(p['arq'])}
+    tem = [p for p in ix if 'prova/' + p['arq'] in Q]
+    for k in G:
+        if k[0] in ('banca', 'car', 'uf'):
+            L = [p for p in tem if p.get(k[0]) == k[1]][:20]
+            if L: F[U[k]] = F[U[k]].replace('\n</div></main>', '<h2>Provas mais novas</h2>' + novas(L) + '\n</div></main>', 1)
     M = [k for k in maior('m')]
-    corpo = f'<h1>Questões de concurso com gabarito</h1><p class="lead">{mil(tot["q"])} questões de {mil(tot["p"])} provas das bancas {bancas}, por matéria, assunto, carreira, banca e estado. Com a conta grátis, você responde 10 por dia.</p><p><a class="go" href="/#questoes">Resolver questões</a></p><h2>Por matéria</h2>' + li(M) + '<h2>Por carreira</h2>' + li(maior('car')) + '<h2>Por banca</h2>' + li(maior('banca')) + '<h2>Por estado</h2>' + li(sorted((k for k in G if k[0] == 'uf'), key=lambda k: slug(nuf(k[1])))) + '<h2>Provas mais novas</h2>' + novas([p for p in ix if 'prova/' + p['arq'] in Q][:60])
+    corpo = f'<h1>Questões de concurso com gabarito</h1><p class="lead">{mil(tot["q"])} questões de {mil(tot["p"])} provas das bancas {bancas}, por matéria, assunto, carreira, banca e estado. Com a conta grátis, você responde 10 por dia.</p><p><a class="go" href="/#questoes">Resolver questões</a></p><h2>Por matéria</h2>' + li(M) + '<h2>Por carreira</h2>' + li(maior('car')) + '<h2>Por banca</h2>' + li(maior('banca')) + '<h2>Por estado</h2>' + li(sorted((k for k in G if k[0] == 'uf'), key=lambda k: slug(nuf(k[1])))) + '<h2>Provas mais novas</h2>' + novas(tem[:60])
     F[H] = P.pagina(H, 'Questões de concurso com gabarito: resolver online', f'Resolva {mil(tot["q"])} questões de provas das bancas {bancas}, com o gabarito da banca, por matéria, carreira, banca e estado. Comece grátis.', corpo, [raiz], H)
-    T = {**F, **Q}; D = {}
+    T = F; D = {}
     for d in ('prova', 'questoes-de-concurso'):
-        (R / d).mkdir(exist_ok=True)
+        (R / d).mkdir(exist_ok=True)      # prova/ fica vazia: sai do Worker
         for x in (R / d).glob('*.html'):
             if x.stem != 'index' and f'{d}/{x.stem}' not in T: x.unlink()
+    for c in Q: D[c] = D0.get(c, dia)
     (R / 'questoes-de-concurso/estilo.css').write_text(CSS, encoding='utf-8')
     for c, h in T.items():
         h = h.replace('<link rel="stylesheet" href="/vade-mecum/estilo.css">', '<link rel="stylesheet" href="/vade-mecum/estilo.css"><link rel="stylesheet" href="/questoes-de-concurso/estilo.css">')
@@ -155,8 +141,8 @@ def gera():
     fe.write_text(json.dumps(N, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
     (R / 'sitemap-questoes.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{D[c]}</lastmod></url>' for c in sorted(D, key=lambda c: (c.startswith('prova/'), c))) + '\n</urlset>\n', encoding='utf-8')
-    cada_questao(ix, rs, abre, {k: v[len(H):] for k, v in U.items()}, dia)
-    print(len(F), 'páginas de questões;', len(Q), 'provas;', round(peso / 1e6), 'MB no site')
+    cada_questao(ix, rs, abre, {k: v[len(H):] for k, v in U.items() if v in F}, dia)
+    print(len(F), 'páginas de questões;', len(Q), 'provas')
 
 
 RUIM = re.compile(r'\w-\s+[a-zà-ú]{2,}.*\w-\s+[a-zà-ú]{2,}.*\w-\s+[a-zà-ú]{2,}|\ufffd', re.S)
@@ -170,7 +156,9 @@ def cada_questao(ix, rs, abre, U, dia):
     for p in ix:
         for z in rs['p'].get(p['arq'], []):
             if len(z) > 4 and p.get('b'): grupo[z[4]] = min(grupo.get(z[4], 10**9), p['b'] + z[0])
-    B, M, tot = {}, {}, 0
+    B, M, tot, K, por = {}, {}, 0, {}, {}
+    for p in ix:
+        if p.get('b') and rs['p'].get(p['arq']): por.setdefault(p['org'], []).append(p)
     for p in ix:
         if not p.get('b') or (p['b'] - 100000) % 200: continue
         k = (p['b'] - 100000) // 200; Z = sorted(rs['p'].get(p['arq'], [])); ms, ss, q, dd, x = [], [], {}, {}, []
@@ -186,15 +174,18 @@ def cada_questao(ix, rs, abre, U, dia):
             if len(z) > 4 and grupo[z[4]] != p['b'] + n: dd[n] = grupo[z[4]]
             i = I[n]
             if RUIM.search(i['q']) or len(i['q']) + len(i.get('tx') or '') < 30: x.append(n)
-        r = {c: p.get(c) for c in ('arq', 'banca', 'ano', 'org', 'cargo', 'car', 'uf', 'pdf') if p.get(c)}
+        r = {c: p.get(c) for c in ('arq', 'banca', 'ano', 'org', 'cargo', 'car', 'uf', 'pdf', 'nome') if p.get(c)}
         r.update(n=ns, m=ms, s=ss, q=q, lb=U.get(('banca', p['banca']), ''), lc=U.get(('car', p.get('car')), ''), lu=U.get(('uf', p.get('uf')), ''))
+        K[p['arq']] = k; r['o'] = [[y['arq'], y['cargo'], y['ano'], y['banca']] for y in sorted((y for y in por.get(p['org'], []) if y is not p), key=lambda y: abs(y['ano'] - p['ano']))[:10]]
         if dd: r['d'] = dd
         if x: r['x'] = x
         B.setdefault(k // 50, {})[k] = r
         v = [n for n in ns if n not in dd and n not in x]
         if v: M.setdefault(p['ano'], []).append([p['b'], v]); tot += len(v)
+    novo_k = json.dumps(K, separators=(',', ':'))
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
     novo = {f'{b}.json': J(o) for b, o in B.items()} | {f'mapa-{a}.json': J(l) for a, l in M.items()}
+    novo['provas.json'] = novo_k
     for f in d.glob('*.json'):
         if f.name not in novo: f.unlink()
     for n, t in novo.items(): (d / n).write_text(t, encoding='utf-8')
