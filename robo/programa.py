@@ -53,8 +53,20 @@ def analisa(T,B,MAT):
     R['falta']=list(F)[:40]
     s=t;R['mat']=[x for x in MAT if len(x)>8 and re.search(r'\b'+re.escape(sem(x))+r'\b',s)]
     return R
+def fon(x):return x.get('txt') or x.get('ed') or ''      # txt: documentos conferidos à mão, separados por "|"
+def ganzaroli(n,pega):
+    """O edital da Ganzaroli só sai pelo botão da página (formulário), sem endereço próprio."""
+    import requests
+    from bs4 import BeautifulSoup
+    u=f'https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid={n}';s=requests.Session();s.headers['User-Agent']=UA
+    d=BeautifulSoup(s.get(u,timeout=60).text,'html.parser')
+    a=[x for x in d.select('a[href*=libDownloads]') if re.search('abertura',sem(x.get_text())) and not re.search('impugna|retifica itens',sem(x.get_text()))][-1]
+    f={i['name']:i.get('value','') for i in d.select('input[type=hidden]') if i.get('name')};f['__EVENTTARGET']=re.search(r"__doPostBack\('([^']+)'",a['href'])[1];f['__EVENTARGUMENT']=''
+    return s.post(u,data=f,timeout=120)
+UA='Mozilla/5.0 (compatible; NomeacaoConcursos/1.0; leitura de editais publicos)'
 def baixa(u,pega):
-    r=pega(u);b=r.content
+    if '|' in u:return '\n'.join(baixa(x,pega) for x in u.split('|'))
+    r=ganzaroli(u[3:],pega) if u.startswith('gz:') else pega(u);b=r.content
     if b[:4]!=b'%PDF':
         from bs4 import BeautifulSoup
         d=BeautifulSoup(r.text,'html.parser');e=d.select_one('.texto-dou') or d.body or d
@@ -74,6 +86,8 @@ def passados(chave):
     except Exception as e:print('histórico:',repr(e)[:150])
     return O
 def gera(ENC,pega,chave,ident,hoje,rel):
+    m=RAIZ/'robo'/'manual_enc.json'                      # inscrições encerradas, conferidas à mão na página da banca
+    if m.exists():ENC=ENC+[x for x in json.loads(m.read_text()) if x['prova']>=hoje]
     f=RAIZ/'editais.json';E=json.loads(f.read_text());c=RAIZ/'robo'/'programas_lidos.json';K=json.loads(c.read_text()) if c.exists() else {}
     vivos={chave(x) for x in E['itens']};lim=(dt.date.fromisoformat(hoje)-dt.timedelta(days=60)).isoformat();velhos={chave(x):x for x in E.get('encerrados',[])}
     if '_hist' not in K:
@@ -87,7 +101,7 @@ def gera(ENC,pega,chave,ident,hoje,rel):
     B=artigos.carrega()
     try:MAT=[m for m in json.load(open(RAIZ/'questoes'/'resumo.json'))['m'] if 'conferência' not in m]
     except Exception:MAT=[]
-    U={x['ed'] for x in E['itens']+list(M.values()) if x.get('ed')}
+    U={fon(x) for x in E['itens']+list(M.values()) if fon(x)}
     U=[u for u in U if K.get(u,{}).get('v')!=V or K[u].get('nl')!=len(B[0])]
     def um(u):
         try:return u,baixa(u,pega),''
@@ -97,10 +111,11 @@ def gera(ENC,pega,chave,ident,hoje,rel):
             if er or len(T)<800:rel.append(f'PROGRAMA sem texto: {u} {er}');K[u]=dict(v=V,nl=len(B[0]),em=hoje);continue
             try:R=analisa(T,B,MAT)
             except Exception as e:rel.append(f'PROGRAMA erro: {u} {e!r}'[:200]);continue
-            at=max((x['ate'] for x in E['itens']+list(M.values()) if x.get('ed')==u),default=hoje);R['prova']=prova(re.sub(r'\s+',' ',sem(T)),at);R['nl']=len(B[0]);R['em']=hoje;K[u]=R
+            at=max((x['ate'] for x in E['itens']+list(M.values()) if fon(x)==u),default=hoje);R['prova']=prova(re.sub(r'\s+',' ',sem(T)),at);R['nl']=len(B[0]);R['em']=hoje;K[u]=R
     P={};ids={x['id'] for x in E['itens']}
     def poe(x):
-        R=K.get(x.get('ed',''),{})
+        R=K.get(fon(x),{})
+        if x.get('prova_m'):rel.append(f"MANUAL {x['org']} prova {x['prova']} edital {R.get('prova') or '?'}{'' if R.get('prova')==x['prova'] else ' CONFERIR'}")
         if not x.get('prova_m'):
             x.pop('prova',0)
             if R.get('prova') and R['prova']>x['ate']:x['prova']=R['prova']
@@ -113,11 +128,13 @@ def gera(ENC,pega,chave,ident,hoje,rel):
         x['id']=ident(x['org'],x['uf'],x['banca'],ids);poe(x)
         if x.get('prova','')>=hoje or not x.get('prova') and x['ate']>=lim:x.pop('desde',0);S.append(x)
         else:rel.append(f"ENC fora: {x['uf']} {x['org']} inscr. até {x['ate']} prova {x.get('prova','?')}")
+    us={fon(x) for x in E['itens']+S}
+    for x in E['itens']+S:x.pop('txt',0)
     S.sort(key=lambda x:(x.get('prova') or '9',x['org']));E['encerrados']=S
     f.write_text(json.dumps(E,ensure_ascii=False,indent=1));(RAIZ/'programas.json').write_text(json.dumps(P,ensure_ascii=False,separators=(',',':')))
     subprocess.run(['git','add','programas.json'],cwd=RAIZ)      # o fluxo só junta editais.json e robo
-    us={x.get('ed') for x in E['itens']+S};c.write_text(json.dumps({u:v for u,v in K.items() if u in us or u=='_hist'},ensure_ascii=False,indent=0))
+    c.write_text(json.dumps({u:v for u,v in K.items() if u in us or u=='_hist'},ensure_ascii=False,indent=0))
     rel.insert(0,f"{len(E['itens'])} no prazo ({sum('np' in x for x in E['itens'])} com programa, {sum('prova' in x for x in E['itens'])} com data da prova); {len(S)} encerrados com prova por vir ({sum('np' in x for x in S)} com programa)")
     for x in S:rel.append(f"ENC {x['uf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | até {x['ate']} | prova {x.get('prova','?')} | {x.get('np',0)} normas | {x['pag']}")
-    for x in E['itens']:rel.append(f"ABE {x['uf']} | {x['org']} | {x['banca']} | até {x['ate']} | prova {x.get('prova','?')} | {x.get('np',0)} normas {' '.join(P.get(x['id'],{}).get('leis',[])[:14])} | falta {len(P.get(x['id'],{}).get('falta',[]))} | {(K.get(x.get('ed',''),{}) or {}).get('tam','-')}")
+    for x in E['itens']:rel.append(f"ABE {x['uf']} | {x['org']} | {x['banca']} | até {x['ate']} | prova {x.get('prova','?')} | {x.get('np',0)} normas {' '.join(P.get(x['id'],{}).get('leis',[])[:14])} | falta {len(P.get(x['id'],{}).get('falta',[]))} | {(K.get(fon(x),{}) or {}).get('tam','-')}")
     (RAIZ/'robo'/'programa.txt').write_text('\n'.join(rel));print(rel[0])

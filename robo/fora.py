@@ -1,10 +1,11 @@
 """Normas que não ficam no Planalto, lidas no site oficial de quem as publicou (CNJ, STJ, CJF, ONU/UNICEF, TST)."""
 import re,os,io
 A='https://atos.cnj.jus.br/atos/detalhar/'
-F={'rcnj35':A+'179','rcnj125':A+'156','rcnj175':A+'1754','rcnj615':A+'6001','cem':A+'127','pcnj149':A+'5243'}
+F={'rcnj35':A+'179','rcnj125':A+'156','rcnj175':A+'1754','rcnj615':A+'6001','cem':A+'127','pcnj149':A+'5243',
+   'in39':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y'}
 # ainda em estudo: só a leitura, sem publicar
 SO={'stnu':'https://cjf.jus.br/phpdoc/virtus/listaSumulas.php','ristj':'https://www.stj.jus.br/publicacaoinstitucional/index.php/Regimento/article/download/3115/3839',
-    'intst39':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y','intst41':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/138949/2018_res0221_in0041.pdf?sequence=1&isAllowed=y'}
+    'intst41':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/138949/2018_res0221_in0041.pdf?sequence=1&isAllowed=y'}
 def pdf_linhas(b):
     try:import pdfplumber
     except ImportError:
@@ -36,7 +37,8 @@ N={'cem':('Código de Ética da Magistratura','Código de Ética da Magistratura
    'rcnj125':('Resolução CNJ 125','Conciliação e Mediação no Judiciário','Resolução CNJ 125/2010'),
    'rcnj175':('Resolução CNJ 175','Casamento entre Pessoas do Mesmo Sexo','Resolução CNJ 175/2013'),
    'rcnj615':('Resolução CNJ 615','Inteligência Artificial no Judiciário','Resolução CNJ 615/2025'),
-   'pcnj149':('Provimento CNJ 149','Código Nacional de Normas: Cartórios','Provimento CNJ 149/2023')}
+   'pcnj149':('Provimento CNJ 149','Código Nacional de Normas: Cartórios','Provimento CNJ 149/2023'),
+   'in39':('Instrução Normativa TST 39','CPC no Processo do Trabalho','Instrução Normativa TST 39/2016')}
 def cnj(L,k):
     """do quadro de identificação fica só o ato; o riscado sai na leitura das leis"""
     i=max((i for i,l in enumerate(L) if l in('Texto Original','Texto Compilado')),default=None)
@@ -57,10 +59,31 @@ def cnj(L,k):
         if not fim and re.match(r'^\W*(Ministr[oa]|MINISTR[OA]) [A-ZÀ-Ú]',l):l='Brasília, 1º de janeiro de 2000';fim=True
         O.append(l)
     return O
+def tst(L,num):
+    """instrução normativa em PDF: junta as linhas pelo recuo, tira os rodapés e a exposição de motivos"""
+    O=[];on=False
+    for l in L:
+        if l.startswith('@@'):continue
+        x,t=l.split('|',1);x=int(x);t=t.strip()
+        if re.match(rf'INSTRUÇÃO NORMATIVA Nº {num}/',t):on=True;continue
+        if not on:continue
+        if re.match(r'(Última alteração:|2024\.$|Este texto não substitui|Superior do Trabalho, (Brasília|p\. )|Fonte: Diário Eletr)',t):continue
+        if re.match(r'(Ministro IVES|JOÃO BATISTA BRITO)',t):break
+        if x>300 and not (O and O[0]!='' and O[0].startswith('Art')):continue
+        if x>140 and not (O and re.search(r' (e|a|o|de|do|da)$',O[-1])):O.append(t)
+        else:O[-1]+=('' if re.search(r'[a-zç]-$',O[-1]) and not t.startswith('§') else ' ')+t
+    W=[]
+    for t in O:
+        t=re.sub(r'\s+',' ',t).replace('considerar-se- ão','considerar-se-ão')
+        m=re.search(r'; ([IVXL]+)$',t)
+        if W and re.match(r'^- ',t) and W[-1].startswith('\0'):W[-1]=W[-1][1:]+' '+t;continue
+        if m:W+=[t[:m.start()+1],'\0'+m[1]]
+        else:W.append(t)
+    return W
 def monta(g,S,rel,dia,k):
     import leis,sumulas
     L,_=le(g,F[k])
-    W=cnj(L,k);sg,nome,rot=N[k];gr=TR
+    W=tst(L,k[2:]) if k.startswith('in') else cnj(L,k);sg,nome,rot=N[k];gr=TR
     open(f'robo/bruto/{k}_limpo.txt','w').write('\n'.join(W))
     it,pr,q,av=leis.processa('\n\n'.join(W),nome=rot,lid=k);na=[a['n'] for a in it or [] if 'n' in a]
     for y in it or []:

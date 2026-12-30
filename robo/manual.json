@@ -51,5 +51,21 @@
   "tipo": "c",
   "cargos": "Médico, enfermeiro, farmacêutico, nutricionista e outros",
   "cr": 1
+ },
+ {
+  "esf": "mun",
+  "uf": "GO",
+  "org": "Prefeitura de Valparaíso de Goiás",
+  "cargos": "Advogado",
+  "de": "2027-01-05",
+  "ate": "2027-02-05",
+  "prova": "2027-03-14",
+  "prova_m": 1,
+  "banca": "Instituto Verbena/UFG",
+  "pag": "https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/",
+  "ed": "https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/sistema/arquivos/EDITAL_DE_ABERTURA_N02_2025_CONSOLIDADO_EC3_2026_PREFEITURA_VALPARAISO.pdf",
+  "tipo": "c",
+  "jur": 1,
+  "desde": "2026-12-29"
  }
 ]

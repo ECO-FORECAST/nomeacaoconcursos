@@ -465,3 +465,4 @@ if __name__=='__main__':
 # rodada: informativos e teses do STF (28/12/2026)
 # rodada de 29/12/2026: normas do Vade Mecum Saraiva 2026 que faltavam
 # emendas constitucionais e normas do Rideel (29/12/2026)
+# rodada: IN TST 39 (29/12)
