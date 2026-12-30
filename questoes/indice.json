@@ -3589,8 +3589,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MCTI_LNA_23_TECNOLOGISTA/arquivos/941_LNA_TECNOLOGISTA_006_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 38,
+"total": 50,
 "b": 357400
+},
+{
+"arq": "a-sesau-al-21-c6ae7",
+"nome": "Cebraspe, 2023, Secretaria da Saúde de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde de Alagoas",
+"ano": 2023,
+"dt": "2023-01-13",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/SESAU_AL_21",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_21/arquivos/603_SESAU_CG2_01.PDF",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 552000
 },
 {
 "arq": "a-mcti-insa-24-c7",
@@ -3610,6 +3626,22 @@
 "b": 414600
 },
 {
+"arq": "a-tce-es-12-auditorcontroleexterno-c4",
+"nome": "Cebraspe, 2012, Tribunal de Contas do Espírito Santo - Tce/es, Gabarito definitivo - tipo 11",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo - Tce/es",
+"ano": 2012,
+"dt": "",
+"cargo": "Gabarito definitivo - tipo 11",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno/arquivos/TCEES_EX12_004_11.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 90,
+"b": 551600
+},
+{
 "arq": "a-caesb-24-c3",
 "nome": "Cebraspe, 2025, Caesb (Saneamento do Distrito Federal), Analista de Sistemas de Saneamento, Engenheiro Agrimensor",
 "banca": "Cebraspe",
@@ -3623,7 +3655,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_003_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 31,
+"total": 40,
 "b": 470000
 },
 {
@@ -3640,7 +3672,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/138_041_EMBRAPA_PESQUISADOR_054_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 34,
+"total": 35,
 "b": 424400
 },
 {
@@ -3656,7 +3688,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_CG2_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 17,
+"total": 25,
 "b": 287200
 },
 {
@@ -3673,8 +3705,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_24_EXE/arquivos/040_FUNPRESPEXE_011_01.PDF",
 "car": "Bancos e fundos",
 "uf": "Nacional",
-"total": 62,
+"total": 65,
 "b": 405400
+},
+{
+"arq": "a-inoversasul-24-c25",
+"nome": "Cebraspe, 2025, Fundação InoversaSul, Professor de Redação, Ensino Médio",
+"banca": "Cebraspe",
+"org": "Fundação InoversaSul",
+"ano": 2025,
+"dt": "2025-01-31",
+"cargo": "Professor de Redação, Ensino Médio",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/INOVERSASUL_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/INOVERSASUL_24/arquivos/033_INOVERSASUL_025_01.PDF",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 60,
+"b": 552200
 },
 {
 "arq": "a-trt8-22-c12",
@@ -3690,7 +3739,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_012_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 246400
 },
 {
@@ -3707,7 +3756,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/0F6A7CA5ED274B30F9275D4EF97F03683331E024DFA3F80C38C6D2430516A4AF.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amazonas",
-"total": 42,
+"total": 50,
 "b": 517400
 },
 {
@@ -3723,7 +3772,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_23_NM/arquivos/822_PETROBRAS_23_005_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 55,
+"total": 60,
 "b": 280800
 },
 {
@@ -3742,6 +3791,23 @@
 "uf": "Acre",
 "total": 70,
 "b": 373000
+},
+{
+"arq": "a-tc-df-20-auditor-sub-d31d8",
+"nome": "Cebraspe, 2021, Tribunal de Contas do Distrito Federal, Auditor (Conselheiro-Substituto) do Tribunal de Contas do Distrito Federal",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Distrito Federal",
+"ano": 2021,
+"dt": "2021-11-16",
+"cargo": "Auditor (Conselheiro-Substituto) do Tribunal de Contas do Distrito Federal",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TC_DF_20_AUDITOR_SUB",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_20_AUDITOR_SUB/arquivos/575_TCDF_AUDITOR_002_01.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Distrito Federal",
+"total": 75,
+"b": 551800
 },
 {
 "arq": "a-trf6-24-c4",

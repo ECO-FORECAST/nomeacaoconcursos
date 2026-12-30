@@ -482,3 +482,621 @@ sem cargo: MRE_23 | GABARITO DEFINITIVO – CONHECIMENTOS ESPECÍFICOS (P1)
 sem par: PM_DF_25_CFO | A96422546BECE1549DF7D22DB41B62D73693B46A4796413A1F9CAA4DE6F8DE83.pdf | GABARITO DEFINITIVO – PROVA OBJETIVA (P1)
 sem cargo: PM_MA_26 | GABARITO DEFINITIVO – CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS DE 2 A 12
 sem par: TC_DF_26_ANALISTA | 0B030FC69DF68A39654131F6435A1015B1067F616357E80E335DD2EFFBAD494D.pdf | GABARITO DEFINITIVO - PROVA OBJETIVA (P1)
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 1
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 2
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 3
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 4
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 5
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 6
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 7
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 8
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 9
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 10
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 11
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 12
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 13
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 14
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 15
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 16
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 17
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 18
+sem cargo: EBSERH_18_ADMINISTRATIVA | GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS - CARGO 19
+CBM_AL_17_COMBATENTE  acervo: a página não abriu
+DPE_AC_17_DEFENSOR  acervo: a página não abriu
+DPE_AL_17_DEFENSOR  acervo: a página não abriu
+PREF_JP_17_CGM  acervo: a página não abriu
+IRBR_16_DIPLOMACIA acervo: a página não abriu
+IRBR_15_DIPLOMACIA acervo: a página não abriu
+sem par: BSF_14_SPU | Gab_Definitivo_070BSF14_CB04_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos
+sem par: BSF_14_UNI | Gab_Definitivo_070BSF14_CB03_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos
+CAIXA_14_NM acervo: a página não abriu
+CAIXA_14_NS acervo: a página não abriu
+CGE_PI_14_AUDITOR acervo: a página não abriu
+sem par: CD_14_AT | Gab_Definitivo_CAMARA14_024_24.PDF | Gabarito Técnico - Técnico Legislativo – Atribuição: Agente de Polícia Legislativa - Tipo 
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XXII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XXI - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XX - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XIX - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XVIII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XVII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XVI - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XV - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XIV - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XIII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área XI - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área X - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área IX - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área VIII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área VII - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área VI - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área V - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área IV - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área III - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área II - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor legislativo – área I - Tipo 1
+sem cargo: CD_14_AT | Gabarito Definitivo - cargo: analista legislativo – atribuição: consultor de orçamento e fiscalização financei
+DPU_14_DEFENSOR acervo: a página não abriu
+FUB_14_2 acervo: a página não abriu
+sem par: ICMBIO_14 | Gab_Definitivo_ICMBio14_CBNS01_01.PDF | Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Superior
+sem par: ICMBIO_14 | Gab_Definitivo_ICMBio14_CBNM02_01.PDF | Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Médio
+INPI_14 acervo: a página não abriu
+sem par: IRBR_14_DIPLOMACIA | Gab_Definitivo_IRBR14DIPL_002_06.PDF | Gabarito definitivo - Admissão à Carreira de Diplomacia  Tarde
+sem par: IRBR_14_DIPLOMACIA | Gab_Definitivo_IRBR14DIPL_001_01.PDF | Gabarito definitivo - Admissão à Carreira de Diplomacia  Manhã
+sem par: MEC_14_TEMPORARIO | Gab_Definitivo_MEC14_CBNS01_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para Todos os Postos de Trabalho
+sem par: MTE_14_NM_NS | Gab_Definitivo_MTE14_CBNM2_01.PDF | Gabarito definitivo - Conhecimentos Básicos para o Cargo de Agente Administrativo
+sem par: MTE_14_NM_NS | Gab_Definitivo_MTE14_CBNS1_01.PDF | Gabarito definitivo - Conhecimentos Básicos Para o Cargo de Contador
+sem cargo: PGE_PI_14 | Gabarito definitivo - Tipo I
+TJDFT_14_JUIZ acervo: a página não abriu
+TJ_SE_14_NOTARIOS acervo: a página não abriu
+TRE_GO_14 acervo: a página não abriu
+TRF5_14_JUIZ acervo: a página não abriu
+sem par: ANCINE_13 | Gab_definitivo_ANCINE13_CBNS3_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
+sem par: ANCINE_13 | Gab_definitivo_ANCINE13_CBNS2_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
+sem par: ANCINE_13 | Gab_definitivo_ANCINE13_CBNS1_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Analista Administra
+AGU_13_PROCURADOR acervo: a página não abriu
+sem par: ANS_13 | Gab_definitivo_ANS13_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 2
+sem par: ANS_13 | Gab_definitivo_ANS13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 1
+sem par: ANS_13 | Gab_definitivo_ANS13_CBNM2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 4
+sem par: ANS_13 | Gab_definitivo_ANS13_CBNM1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 3
+sem par: ANTT_13 | Gab_definitivo_ANTT13_CBNS3_05.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Especialista (cargos 
+sem par: ANTT_13 | Gab_definitivo_ANTT13_CBNS2_03.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 6: Analista Administrati
+sem par: ANTT_13 | Gab_definitivo_ANTT13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista Administrati
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_CB4_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de Técnico - Áreas 1 e 2
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_CB3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de Analista - Área 6
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_CB2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de Analista - Área 3
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_CB1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de Analista - Áreas 1,
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_008_25.PDF | Gabarito definitivo - Tipo I - Técnico Área de Conhecimento: Área 2 - Segurança Institucio
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_007_20.PDF | Gabarito definitivo - Tipo I - Técnico Área de Conhecimento: Área 1 - Suporte Técnico-Admi
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_006_16.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 6 - Gestão e Análise Pr
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_005_13.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 5 - Infraestrutura e Lo
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_004_10.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 4 - Contabilidade e Fin
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_003_07.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 3 - Política Econômica 
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_002_04.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 2 - Suporte à Infraestr
+sem par: BACEN_13_ANALISTA_TECNICO | Gab_definitivo_BACEN13_001_01.PDF | Gabarito definitivo - Tipo I - Analista Área de Conhecimento: Área 1 - Análise e Desenvolv
+sem par: CADE_13 | Gab_Definitivo_CADE14_CBNS01_01.PDF | Gabarito Definitivo - Conhecimentos Basicos para os Cargos de Nivel Superior
+sem par: CADE_13 | Gab_Definitivo_CADE14_CBNM02_01.PDF | Gabarito Definitivo - Conhecimentos Basicos para o Cargo de Nivel Intermediario
+sem par: CPRM_13 | Gab_definitivo_CPRM13_CB2_NS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista em Geociênci
+sem par: CPRM_13 | Gab_definitivo_CPRM13_CB1_NS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Pesquisador em Geociê
+sem par: DEPEN_13 | Gab_definitivo_DEPEN13_CBNM2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Técnico de Apoio à As
+sem par: DEPEN_13 | Gab_definitivo_DEPEN13_CBNM1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Agente Penitenciário
+sem par: DP_DF_13 | Gab_Definitivo_DPDF13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPF_13_ADMINISTRATIVO | Gab_Definitivo_DPF14_CBNS01_01.PDF | Gabarito definitivo conhecimentos básicos
+sem par: DPF_13_ADMINISTRATIVO | Gab_Definitivo_DPF14_CBNM01_01.PDF | Gabarito definitivo conhecimentos básicos
+sem cargo: DPRF_13 | Gabarito definitivo - Tipo I
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB7_17.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 26
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB6_15.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 25
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB5_13.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 20
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB4_08.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 18
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB3_06.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para os cargos 17, 19, 21 a 24
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB2_04.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para todos os cargos 2 e 9
+sem par: FUB_2013 | Gab_definitivo_FUB13_CB1_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para todos os cargos de nível superio
+sem par: FUB_2013 | Gab_definitivo_FUB13_026_46.PDF | Gabarito definitivo - Tipo 1 - Cargo 26: Auxiliar em Administração
+sem par: FUB_2013 | Gab_definitivo_FUB13_025_44.PDF | Gabarito definitivo - Tipo 1 - Cargo 25: Auxiliar de Veterinária e Zootecnia
+sem par: FUB_2013 | Gab_definitivo_FUB13_024_43.PDF | Gabarito definitivo - Tipo 1 - Cargo 24: Tradutor e Intérprete de Linguagem de Sinais
+sem par: FUB_2013 | Gab_definitivo_FUB13_023_41.PDF | Gabarito definitivo - Tipo 1 - Cargo 23: Técnico em Segurança do Trabalho
+sem par: FUB_2013 | Gab_definitivo_FUB13_022_39.PDF | Gabarito definitivo - Tipo 1 - Cargo 22: Técnico em Audiovisual
+sem par: FUB_2013 | Gab_definitivo_FUB13_021_38.PDF | Gabarito definitivo - Tipo 1 - Cargo 21: Técnico em Agropecuária
+sem par: FUB_2013 | Gab_definitivo_FUB13_020_36.PDF | Gabarito definitivo - Tipo 1 - Cargo 20: Técnico de Tecnologia da Informação
+sem par: FUB_2013 | Gab_definitivo_FUB13_019_35.PDF | Gabarito definitivo - Tipo 1 - Cargo 19: Mestre de Edificação e Infraestrutura
+sem par: FUB_2013 | Gab_definitivo_FUB13_018_30.PDF | Gabarito definitivo - Tipo 1 - Cargo 18: Assistente em Administração
+sem par: FUB_2013 | Gab_definitivo_FUB13_017_28.PDF | Gabarito definitivo - Tipo 1 - Cargo 17: Administrador de Edifícios
+sem par: FUB_2013 | Gab_definitivo_FUB13_016_25.PDF | Gabarito definitivo - Tipo 1 - Cargo 16: Técnico em Assuntos Educacionais
+sem par: FUB_2013 | Gab_definitivo_FUB13_015_23.PDF | Gabarito definitivo - Tipo 1 - Cargo 15: Secretário-Executivo
+sem par: FUB_2013 | Gab_definitivo_FUB13_014_21.PDF | Gabarito definitivo - Tipo 1 - Cargo 14: Pedagogo
+sem par: FUB_2013 | Gab_definitivo_FUB13_013_20.PDF | Gabarito definitivo - Tipo 1 - Cargo 13: Médico/Área: Psiquiatria
+sem par: FUB_2013 | Gab_definitivo_FUB13_012_19.PDF | Gabarito definitivo - Tipo 1 - Cargo 12: Médico/Área: Trabalho
+sem par: FUB_2013 | Gab_definitivo_FUB13_011_17.PDF | Gabarito definitivo - Tipo 1 - Cargo 11: Jornalista
+sem par: FUB_2013 | Gab_definitivo_FUB13_010_16.PDF | Gabarito definitivo - Tipo 1 - Cargo 10: Físico
+sem par: FUB_2013 | Gab_definitivo_FUB13_009_15.PDF | Gabarito definitivo - Tipo 1 - Cargo 9: Estatístico
+sem par: FUB_2013 | Gab_definitivo_FUB13_008_13.PDF | Gabarito definitivo - Tipo 1 - Cargo 8: Contador
+sem par: FUB_2013 | Gab_definitivo_FUB13_007_11.PDF | Gabarito definitivo - Tipo 1 - Cargo 7: Bibliotecário/Documentalista
+sem par: FUB_2013 | Gab_definitivo_FUB13_006_10.PDF | Gabarito definitivo - Tipo 1 - Cargo 6: Auditor
+sem par: FUB_2013 | Gab_definitivo_FUB13_005_08.PDF | Gabarito definitivo - Tipo 1 - Cargo 5: Assistente Social
+sem par: FUB_2013 | Gab_definitivo_FUB13_004_07.PDF | Gabarito definitivo - Tipo 1 - Cargo 4: Arquivista
+sem par: FUB_2013 | Gab_definitivo_FUB13_003_06.PDF | Gabarito definitivo - Tipo 1 - Cargo 3: Arquiteto e Urbanista
+sem par: FUB_2013 | Gab_definitivo_FUB13_002_04.PDF | Gabarito definitivo - Tipo 1 - Cargo 2: Analista de Tecnologia da Informação
+sem par: FUB_2013 | Gab_definitivo_FUB13_001_01.PDF | Gabarito definitivo - Tipo 1 - Cargo 1: Administrador
+sem par: FUNASA_13 | Gab_definitivo_FUNASA13_CBNS2_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos Básicos - Especialidade 3
+sem par: FUNASA_13 | Gab_definitivo_FUNASA13_CBNS1_01.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos Básicos - Especialidades 1 e 2
+sem par: IBAMA_13_ANALISTA_ADMINISTRATIVO | Gab_definitivo_IBAMA13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: MI_13 | Gab_definitivo_MI13_CBNS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de 1 a 4
+sem par: MME_12_TEMPORARIO | Gab_Definitivo_MME13_CBNS_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio
+sem par: MME_12_TEMPORARIO | Gab_Definitivo_MME13_CBNM_03.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível médio
+sem par: MP_13_TEMPORARIO | Gab_definitivo_MPOG13_CBNS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para Todas as Categorias Profissionai
+sem par: MPU_13 | Gab_definitivo_MPU13_CBNS1_01.PDF | Gabarito definitivo - Conhecimentos básicos para o Nível Superior - Tipo I
+sem par: MPU_13 | Gab_definitivo_MPU13_CBNM1_01.PDF | Gabarito definitivo - Conhecimentos básicos para o Nível Médio - Tipo I
+sem par: MDIC_13 | Gab_definitivo_MDIC13_CBNM_01.PDF | Gabarito definitivo Conhecimentos Basicos Cargo 2: Agente Administrativo
+sem par: MDIC_13 | Gab_definitivo_MDIC13_CBNS_01.PDF | Gabarito definitivo Conhecimentos Basicos Cargo 1: Analista Tecnico-administrativo
+sem cargo: MPE_AC_13 | Gabarito definitivo
+sem cargo: MPE_RO_13 | Gabarito definitivo - Tipo I
+sem par: MPU_13_2 | Gab_definitivo_MPU13_CB04_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 33
+sem par: MPU_13_2 | Gab_definitivo_MPU13_CB03_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 34 e 35
+sem par: MPU_13_2 | Gab_definitivo_MPU13_CB02_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de 11 a 26
+sem par: MPU_13_2 | Gab_definitivo_MPU13_CB01_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de 1 a 10 e 27 a 32
+sem par: MS_13 | Gab_definitivo_MS13_CBNS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para todos os cargos
+sem par: MTE_2013 | Gab_definitivo_MTEP213_002_01.PDF | Gabarito definitivo - tarde - Tipo I
+sem par: MTE_2013 | Gab_definitivo_MTEP113_001_01.PDF | Gabarito definitivo - manhã - Tipo I
+sem par: PC_DF_13_AGENTE | Gab_definitivo_PCDF13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: PGE_BA_13_PROCURADOR | RESULTADO_PROVIS__RIO_DA_PROVA_OBJETIVA_DOE_DE_14_03_2014.PDF | Portaria dos gabaritos oficiais definitivos e do resultado provisório na prova objetiva
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_CB2_03.PDF | Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_CB1_01.PDF | Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_015_21.PDF | Gabarito Definitivo - Tipo 1 - Cargo 15: Técnico Forense
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_014_19.PDF | Gabarito Definitivo - Tipo 1 - Cargo 14: Papiloscopista
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_013_17.PDF | Gabarito Definitivo - Tipo 1 - Cargo 13: Perito Médico-Legista
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_012_16.PDF | Gabarito Definitivo - Tipo 1 - Cargo 12: Perito Criminal - Especialidade: Farmácia
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_011_15.PDF | Gabarito Definitivo - Tipo 1 - Cargo 11: Perito Criminal - Especialidade: Medicina Veterin
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_010_14.PDF | Gabarito Definitivo - Tipo 1 - Cargo 10: Perito Criminal - Especialidade: Física
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_009_12.PDF | Gabarito Definitivo - Tipo 1 - Cargo 9: Perito Criminal - Especialidade: Biomedicina/Ciênc
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_008_11.PDF | Gabarito Definitivo - Tipo 1 - Cargo 8: Perito Criminal - Especialidade: Engenharia Mecâni
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_007_10.PDF | Gabarito Definitivo - Tipo 1 - Cargo 7: Perito Criminal - Especialidade: Engenharia Civil
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_006_08.PDF | Gabarito Definitivo - Tipo 1 - Cargo 6: Perito Criminal - Especialidade: Engenharia Químic
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_005_07.PDF | Gabarito Definitivo - Tipo 1 - Cargo 5: Perito Criminal - Especialidade: Geologia/Mineralo
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_004_06.PDF | Gabarito Definitivo - Tipo 1 - Cargo 4: Perito Criminal - Especialidade: Engenharia Agronô
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_003_04.PDF | Gabarito Definitivo - Tipo 1 - Cargo 3: Perito Criminal - Especialidade: Análise de Sistem
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_002_03.PDF | Gabarito Definitivo - Tipo 1 - Cargo 2: Perito Criminal - Especialidade: Engenharia Elétri
+sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_001_01.PDF | Gabarito Definitivo - Tipo 1 - Cargo 1: Perito Criminal - Especialidade: Ciências Contábei
+sem par: PM_CE_13 | Gab_Definitivo_PMCE14_CB_001_01.pdf | Gabarito Definitvo - Conhecimentos Básicos - Tipo I
+sem cargo: PM_CE_13 | Gabarito Definitivo - Tipo I
+sem par: SEBRAE_13_TRAINEE | Gab_Definitivo_SEBRAE_TRAINEE14_001_01.PDF | Gabarito Definitivo - Tipo I
+sem par: SEDUC_CE_13 | Gab_definitivo_SEDUCCE13_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 14
+sem par: SEDUC_CE_13 | Gab_definitivo_SEDUCCE13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos (exceto para o cargo 14)
+sem par: SEE_AL_13 | Gab_Definitivo_SEEAL13_CBNS04_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para os cargos de secretário escolar
+sem par: SEE_AL_13 | Gab_Definitivo_SEEAL13_CBNS01_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+sem par: SEFAZ_ES_13 | Gab_Definitivo_SEFAZ13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: SESA_ES_13 | Gab_Definitivo_SESAES13_CBNS_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+sem par: SESA_ES_13 | Gab_Definitivo_SESAES13_CBNM_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Formação Técnica de
+SERPRO_13 acervo: a página não abriu
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS01_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 1
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS02_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargos 2 e 9
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS03_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargos 3 e 5
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS04_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargos 4 e 6
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS05_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 8
+sem par: stf_13 | Gab_Definitivo_STF13_CBNS06_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 10
+sem par: stf_13 | Gab_Definitivo_STF13_CBNM07_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 11
+sem par: stf_13 | Gab_Definitivo_STF13_CBNM08_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 12
+sem par: stf_13 | Gab_Definitivo_STF13_CBNM09_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos - Cargo 13
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_CB3_06.PDF | Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_CB2_03.PDF | Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_CB1_01.PDF | Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_019_39.PDF | Gabarito Definitivo - CARGO 19: TECNICO EM CONTABILIDADE
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_018_34.PDF | Gabarito Definitivo - CARGO 18: AGENTE ADMINISTRATIVO
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_017_32.PDF | Gabarito Definitivo - CARGO 17: ENGENHEIRO DE OPERACOES
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_016_30.PDF | Gabarito Definitivo - CARGO 16: ENGENHEIRO AGRONOMO
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_015_29.PDF | Gabarito Definitivo - CARGO 15: ENGENHEIRO  GRUPO 7: ENGENHARIA QUIMICA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_014_27.PDF | Gabarito Definitivo - CARGO 14: ENGENHEIRO  GRUPO 6: ENGENHARIA DE PESCA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_013_25.PDF | Gabarito Definitivo - CARGO 13: ENGENHEIRO  GRUPO 5: ENGENHARIA AMBIENTAL
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_012_23.PDF | Gabarito Definitivo - CARGO 12: ENGENHEIRO  GRUPO 4: ENGENHARIA FLORESTAL
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_011_21.PDF | Gabarito Definitivo - CARGO 11: ENGENHEIRO  GRUPO 3: ENGENHARIA MECANICA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_010_19.PDF | Gabarito Definitivo - CARGO 10: ENGENHEIRO  GRUPO 2: ENGENHARIA ELETRICA E ELETRONICA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_009_17.PDF | Gabarito Definitivo - CARGO 09: ENGENHEIRO  GRUPO 1: ENGENHARIA CIVIL
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_008_15.PDF | Gabarito Definitivo - CARGO 08: ECONOMISTA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_007_13.PDF | Gabarito Definitivo - CARGO 07: CONTADOR
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_006_11.PDF | Gabarito Definitivo - CARGO 06: BIBLIOTECARIO
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_005_09.PDF | Gabarito Definitivo - CARGO 05: ASSISTENTE SOCIAL
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_004_07.PDF | Gabarito Definitivo - CARGO 04: ANALISTA TECNICO - ADMINISTRATIVO  GRUPO 2: TECNOLOGIA DA
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_003_04.PDF | Gabarito Definitivo - CARGO 03: ANALISTA TECNICO  ADMINISTRATIVO  GRUPO 1: GERAL
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_002_03.PDF | Gabarito Definitivo - CARGO 02: ANALISTA DE SISTEMAS
+sem par: SUFRAMA_13 | Gab_Definitivo_SUFRAMA14_001_01.PDF | Gabarito Definitivo - CARGO 01: ADMINISTRADOR
+sem par: TC_DF_13_ACE | Gab_Definitivo_TCDF14_CBNS01_01.PDF | Gabarito Definitivo - Conhecimentos Básicos
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_CB2_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para os Cargos 4 e 8
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_CB1_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para os Cargos 1, 2, 3, 5, 6 e 7
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_008_18.PDF | Gabarito Definitivo - Cargo 8: Analista de Administração Pública  Especialidade: Serviços
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_007_15.PDF | Gabarito Definitivo - Cargo 7: Analista de Administração Pública  Especialidade: Serviços
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_006_12.PDF | Gabarito Definitivo - Cargo 6: Analista de Administração Pública - Especialidade: Serviços
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_005_09.PDF | Gabarito Definitivo - Cargo 5: Analista de Adm. Púb. - Especialidade: Serviços Téc. e Adm.
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_004_07.PDF | Gabarito Definitivo - Cargo 4: Analista de Administração Pública  Especialidade: Serviços
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_003_05.PDF | Gabarito Definitivo - Cargo 3: Analista de Administração Pública - Especialidade: Psicolog
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_002_03.PDF | Gabarito Definitivo - Cargo 2: Analista de Administração Pública - Especialidade: Bibliote
+sem par: TC_DF_13_ANALISTA | Gab_Definitivo_TCDF14_001_01.PDF | Gabarito Definitivo - Cargo 1: Analista de Administração Pública  Especialidade: Arquivol
+sem par: TC_DF_13_TECNICO | Gab_definitivo_TCDF14_CB1_01.PDF | Gabarito definitivo - Conhecimentos Básicos para o cargo de Técnico de Administração Públi
+sem par: TC_DF_13_TECNICO | Gab_definitivo_TCDF14_001_01.PDF | Gabarito definitivo - Cargo: Técnico de Administração Pública
+sem par: TCE_RS_13_OFICIAL | Gab_Definitivo_TCERS13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_CB2_01.PDF | Gabarito definitivo - Tipo I - Conhecimetos básicos para o Cargo 4: Técnico Judiciário - Á
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_CB1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_004_01.PDF | Gabarito definitivo - Tipo I - Cargo 4: Técnico Judiciário - Área: Administrativa
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_003_21.PDF | Gabarito definitivo - Tipo I - Cargo 3: Analista Judiciário - Área: Apoio Especializado - 
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_002_11.PDF | Gabarito definitivo - Tipo I - Cargo 2: Analista Judiciário - Área: Judiciária - especiali
+sem par: TJDFT_13 | Gab_definitivo_TJDFT13_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Analista Judiciário - Área: Judiciária
+sem par: TJDFT_13_JUIZ | Gab_Definitivo_TJDFT14_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: TJDFT_13_NOTARIOS | Gab_Definitivo_TJDFTREMV14_002_04.PDF | Gabarito Definitivo Tipo 1 - Concurso Público para Outorga de Delegações de Serventias – O
+sem par: TJDFT_13_NOTARIOS | Gab_Definitivo_TJDFTPROV14_001_01.PDF | Gabarito Definitivo Tipo 1 - Concurso Público para Outorga de Delegações de Serventias – O
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_CB3_06.PDF | Gabarito definitivo - conhecimentos básicos para os cargos de nível médio
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_CB2_04.PDF | Gabarito definitivo - conhecimentos básicos para o cargo 6
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_CB1_01.PDF | Gabarito definitivo - conhecimentos básicos para os cargos de nível superior (exceto para 
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_013_33.PDF | Gabarito definitivo - cargo 13: técnico judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_012_31.PDF | Gabarito definitivo - cargo 12: técnico judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_011_26.PDF | Gabarito definitivo - cargo 11: técnico judiciário  área: técnico-administrativa
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_010_21.PDF | Gabarito definitivo - cargo 10: técnico judiciário  área: judiciária
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_009_19.PDF | Gabarito definitivo - cargo 9: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_008_17.PDF | Gabarito definitivo - cargo 8: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_007_15.PDF | Gabarito definitivo - cargo 7: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_006_13.PDF | Gabarito definitivo - cargo 6: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_005_11.PDF | Gabarito definitivo - cargo 5: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_004_09.PDF | Gabarito definitivo - cargo 4: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_003_07.PDF | Gabarito definitivo - cargo 3: analista judiciário  área: técnico-administrativa  especi
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_002_04.PDF | Gabarito definitivo - cargo 2: analista judiciário  área: judiciária  especialidade: exe
+sem par: TJ_CE_13_SERVIDOR | Gab_Definitivo_TJCE14_001_01.PDF | Gabarito definitivo - cargo 1: analista judiciário  área judiciária
+sem par: TJ_RR_13_NOTARIOS | Gab_Definitivo_TJRR13_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: TRF1_13_JUIZ | Gab_Definitivo_TRF1R13_001_01.PDF | Gabarito Definitivo - Tipo I
+sem par: TRT17_13 | Gab_Definitivo_TRTES13_CBNS02_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 10
+sem par: TRT17_13 | Gab_Definitivo_TRTES13_CBNS01_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargos 1 a 12, exceto Cargo 10
+sem par: TRT17_13 | Gab_Definitivo_TRTES13_CBNM04_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 14
+sem par: TRT17_13 | Gab_Definitivo_TRTES13_CBNM03_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 13
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_CB1_01.PDF | Gabarito Definitivo - Conhecimentos Básicos
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_007_13.PDF | Gabarito Definitivo - Área 7 - Informática
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_006_11.PDF | Gabarito Definitivo - Área 6 - Direito
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_005_09.PDF | Gabarito Definitivo - Área 5 - Ciências Contábeis
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_004_07.PDF | Gabarito Definitivo - Área 4 - Biblioteconomia
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_003_05.PDF | Gabarito Definitivo - Área 3 - Arquivologia
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_002_03.PDF | Gabarito Definitivo - Área 2 - Arquitetura
+sem par: TCE_ES_13_ANALISTA | Gab_Definitivo_TCEES13_001_01.PDF | Gabarito Definitivo - Área 1 - Administração / Economia
+sem par: TCU_13_AUDITOR | Gab_definitivo_TCU13POD2_002_06.PDF | Gabarito definitivo - Tipo 1 - Tarde
+sem par: TCU_13_AUDITOR | Gab_definitivo_TCU13POD1_001_01.PDF | Gabarito definitivo - Tipo 1 - Manhã
+sem par: TELEBRAS_13 | Gab_definitivo_TELEBRAS13_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
+sem par: TELEBRAS_13 | Gab_definitivo_TELEBRAS13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para todos os cargos de nível superio
+sem par: TJ_BA_13_NOTARIOS | Gab_Definitivo_002TJBAREMV14_002_04.PDF | Gabarito definitivo - Tipo I - Remoção
+sem par: TJ_BA_13_NOTARIOS | Gab_Definitivo_002TJBAPROV14_001_01.PDF | Gabarito definitivo - Tipo I - Provimento
+sem par: TJ_ES_13_NOTARIOS | Gab_definitivo_TJESPROV13_001_01.PDF | Gabarito definitivo - Tipo 1 - Provimento
+sem par: TJ_PI_13_NOTARIOS | Gab_definitivo_TJPIPROV13_001_01.PDF | Gabarito definitivo - Outorga De Delegações - Provimento
+sem par: UNIPAMPA_13 | Gab_Definitivo_UNIPAMPA13_CBNS_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio
+sem par: UNIPAMPA_13 | Gab_Definitivo_UNIPAMPA13_CBNI_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNS3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Especialista em Reg
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de Especialista em Reg
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de analista administrati
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNM3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Técnico em Regulaçã
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNM2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de técnico em regulaçã
+sem par: ANAC_12 | Gab_definitivo_ANAC12_CBNM1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de técnico administrativ
+sem par: ANCINE_12 | Gab_definitivo_ANCINE12_002_01.PDF | Gabarito definitivo - Tipo I - Cargo 2
+sem par: ANCINE_12 | Gab_definitivo_ANCINE12_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1
+sem par: ANATEL_12 | Gab_definitivo_ANATEL12_002_04.PDF | Gabarito definitivo - Tipo I - Cargo 2: Técnico Administrativo
+sem par: ANATEL_12 | Gab_definitivo_ANATEL12_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Analista Administrativo
+sem par: ANP_12 | Gab_definitivo_ANP12_018_45.pdf | Gabarito definitivo - Tipo I - Perfil 18: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_017_43.pdf | Gabarito definitivo - Tipo I - Perfil 17: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_016_40.pdf | Gabarito definitivo - Tipo I - Perfil 16: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_015_37.pdf | Gabarito definitivo - Tipo I - Perfil 15: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_014_34.pdf | Gabarito definitivo - Tipo I - Perfil 14: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_013_32.pdf | Gabarito definitivo - Tipo I - Perfil 13: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_012_30.pdf | Gabarito definitivo - Tipo I - Perfil 12: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_011_27.pdf | Gabarito definitivo - Tipo I - Perfil 11: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_010_24.pdf | Gabarito definitivo - Tipo I - Perfil 10: Especialista em Regulação de Petróleo e Derivado
+sem par: ANP_12 | Gab_definitivo_ANP12_009_22.pdf | Gabarito definitivo - Tipo I - Perfil 9: Especialista em Regulação de Petróleo e Derivados
+sem par: ANP_12 | Gab_definitivo_ANP12_008_19.pdf | Gabarito definitivo - Tipo I - Perfil 8: Especialista em Regulação de Petróleo e Derivados
+sem par: ANP_12 | Gab_definitivo_ANP12_007_17.pdf | Gabarito definitivo - Tipo I - Perfil 7: Especialista em Geologia e Geofísica do Petróleo 
+sem par: ANP_12 | Gab_definitivo_ANP12_006_14.pdf | Gabarito definitivo - Tipo I - Perfil 6: Especialista em Geologia e Geofísica do Petróleo 
+sem par: ANP_12 | Gab_definitivo_ANP12_005_11.pdf | Gabarito definitivo - Tipo I - Perfil 5: Analista Administrativo - Área V
+sem par: ANP_12 | Gab_definitivo_ANP12_004_08.pdf | Gabarito definitivo - Tipo I - Perfil 4: Analista Administrativo - Área IV
+sem par: ANP_12 | Gab_definitivo_ANP12_003_05.pdf | Gabarito definitivo - Tipo I - Perfil 3: Analista Administrativo - Área III
+sem par: ANP_12 | Gab_definitivo_ANP12_002_03.pdf | Gabarito definitivo - Tipo I - Perfil 2: Analista Administrativo - Área II
+sem par: ANP_12 | Gab_definitivo_ANP12_001_01.pdf | Gabarito definitivo - Tipo I - Perfil 1: Analista Administrativo - Área I
+sem par: BANCO_DA_AMAZONIA_12 | Gab_definitivo_BASA12_CB_NS2_04.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os Cargos de 16 a 23 - Técnico C
+sem par: BANCO_DA_AMAZONIA_12 | Gab_definitivo_BASA12_CB_NS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os Cargos de 1 a 15 - Técnico Ci
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_CB2_01.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Técnico em Material e Patrimônio 
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_CB1_01.PDF | Gabarito definitivo - Todos os cargos exceto Analista Legislativo - Atribuição: Técnico em
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_007_15.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Técnico em Material e Patrimônio 
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_006_13.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Engenheiro - Área: Engenharia Mec
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_005_11.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Engenheiro - Área: Engenharia Ele
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_004_09.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Engenheiro - Área: Engenharia Elé
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_003_06.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Engenheiro - Área: Engenharia Civ
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_002_04.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Engenheiro de Segurança do Trabal
+sem par: CAMARA2012 | Gab_definitivo_CAMDEP12_001_01.PDF | Gabarito definitivo - Analista Legislativo - Atribuição: Arquiteto - Tarde - Tipo 1
+sem par: CAPES_12 | Gab_definitivo_CAPES12_CB_NS_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos - Nível superior
+sem par: CAPES_12 | Gab_definitivo_CAPES12_CB_NM_04.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos - Nível médio
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNS4_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNS3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNM2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Técnico Judiciário - 
+sem par: CNJ_12 | Gab_definitivo_CNJ13_CBNM1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Técnico Judiciário - 
+sem par: DPF_12_AGENTE | Gab_Definitivo_DPF12_AG_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPE_ES_12_DEFENSOR | Gab_definitivo_DPEES12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPF_12_DELEGADO | Gab_Definitivo_DPF13DEL_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPF_12_PAPILOSCOPISTA | Gab_Definitivo_DPF12_PAP_002_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_013_37.PDF | Gabarito definitivo - Tipo I - Cargo 13: Perito Criminal Federal / Área 18
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_012_34.PDF | Gabarito definitivo - Tipo I - Cargo 12: Perito Criminal Federal / Área 14
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_011_31.PDF | Gabarito definitivo - Tipo I - Cargo 11: Perito Criminal Federal / Área 13
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_010_28.PDF | Gabarito definitivo - Tipo I - Cargo 10: Perito Criminal Federal / Área 12
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_009_25.PDF | Gabarito definitivo - Tipo I - Cargo 9: Perito Criminal Federal / Área 9
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_008_22.PDF | Gabarito definitivo - Tipo I - Cargo 8: Perito Criminal Federal / Área 8
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_007_19.PDF | Gabarito definitivo - Tipo I - Cargo 7: Perito Criminal Federal / Área 7
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_006_16.PDF | Gabarito definitivo - Tipo I - Cargo 6: Perito Criminal Federal / Área 6
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_005_13.PDF | Gabarito definitivo - Tipo I - Cargo 5: Perito Criminal Federal / Área 5
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_004_10.PDF | Gabarito definitivo - Tipo I - Cargo 4: Perito Criminal Federal / Área 4
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_003_07.PDF | Gabarito definitivo - Tipo I - Cargo 3: Perito Criminal Federal / Área 3
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_002_04.PDF | Gabarito definitivo - Tipo I - Cargo 2: Perito Criminal Federal / Área 2
+sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Perito Criminal Federal / Área 1
+sem par: DPE_AC_12 | Gab_Definitivo_DPEAC12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: DPE_RO_12 | Gab_definitivo_DPERO12_001_01.PDF | Gabarito definitivo - Tipo I
+sem cargo: DPE_RR_12 | Gabarito definitivo - Tipo I
+sem par: DPE_SE_12_DEFENSOR | Gab_definitivo_DPESE12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: FNDE_12 | Gab_definitivo_FNDE12_002_06.PDF | Gabarito definitivo - Cargo 2 - Tipo I
+sem par: FNDE_12 | Gab_definitivo_FNDE12_001_01.PDF | Gabarito definitivo - Cargo 1 - Tipo I
+sem par: IBAMA_12 | Gab_definitivo_IBAMA12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: IBAMA_12_ANALISTA_AMBIENTAL | Gab_definitivo_IBAMA13_003_06.PDF | Gabarito definitivo - Tipo I - Tema 3: Gestão, proteção e controle da qualidade ambiental
+sem par: IBAMA_12_ANALISTA_AMBIENTAL | Gab_definitivo_IBAMA13_002_04.PDF | Gabarito definitivo - Tipo I - Tema 2: Monitoramento, regulação, controle, fiscalização e 
+sem par: IBAMA_12_ANALISTA_AMBIENTAL | Gab_definitivo_IBAMA13_001_01.PDF | Gabarito definitivo - Tipo I - Tema 1: Licenciamento Ambiental
+sem par: INPI_12 | Gab_definitivo_INPI13_CB4_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos 25 e 26
+sem par: INPI_12 | Gab_definitivo_INPI13_CB3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de 7 a 24
+sem par: INPI_12 | Gab_definitivo_INPI13_CB2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo 6
+sem par: INPI_12 | Gab_definitivo_INPI13_CB1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de 1 a 5
+sem par: DIPLOMACIA2012 | Gab_Definitivo_IRBR11_01_01.pdf | Gabarito Definitivo - Tipo I - Manhã
+sem par: DIPLOMACIA2012 | Gab_Definitivo_IRBR11_02_01.pdf | Gabarito Definitivo - Tipo I - Tarde
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P08_20.PDF | Gabarito definitivo - Tipo I - Técnico 1 - Tema VII: Apoio Administrativo e Apoio Técnico
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P07_15.PDF | Gabarito definitivo - Tipo I - Assistente em Ciência e Tecnologia 1 - Tema VII: Apoio Admi
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P06_13.PDF | Gabarito definitivo - Tipo I - Tecnologista Pleno 1 - Tema VI: Projetos de Infraestrutura 
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P05_10.PDF | Gabarito definitivo - Tipo I - Tecnologista Pleno 1 - Tema V: Projetos de Pesquisa Desenvo
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P04_08.PDF | Gabarito definitivo - Tipo I - Tecnologista Pleno 1 - Tema IV: Projetos de Tecnologia de I
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P03_06.PDF | Gabarito definitivo - Tipo I - Tecnologista Pleno 1 - Tema III: Projetos de Tecnologia e I
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P02_04.PDF | Gabarito definitivo - Tipo I - Analista em Ciência e Tecnologia Pleno 1 - Tema II: Gestão 
+sem par: MCTI_12 | Gab_definitivo_MCTI12_P01_01.PDF | Gabarito definitivo - Tipo I - Analista em Ciência e Tecnologia Pleno 1 - Tema I: Gestão A
+sem par: MCTI_12 | Gab_definitivo_MCTI12_CB3_07.PDF | Gabarito definitivo - conhecimentos básicos para os cargos de Nível Intermediário (Assiste
+sem par: MCTI_12 | Gab_definitivo_MCTI12_CB2_04.PDF | Gabarito definitivo - conhecimentos básicos para os cargos de Tecnologista Pleno 1 (Temas 
+sem par: MCTI_12 | Gab_definitivo_MCTI12_CB1_01.PDF | Gabarito definitivo - conhecimentos básicos para os cargos de Analista em Ciência e Tecnol
+sem par: MP2012 | Gab_definitivo_MPOG12_007_16.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área VII
+sem par: MP2012 | Gab_definitivo_MPOG12_006_14.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área VI
+sem par: MP2012 | Gab_definitivo_MPOG12_005_11.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área V
+sem par: MP2012 | Gab_definitivo_MPOG12_004_09.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área IV
+sem par: MP2012 | Gab_definitivo_MPOG12_003_07.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área III
+sem par: MP2012 | Gab_definitivo_MPOG12_002_04.PDF | Gabarito definitivo - Analista de infraestrutura - Tipo I - Área II
+sem par: MP2012 | Gab_definitivo_MPOG12_001_01.PDF | Gabarito definitivo - Analista de Infraestrutura - Tipo I - Área I
+sem par: MPE_PI_12_PROMOTOR | Gab_definitivo_MPEPI12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: MPE_TO_12_PROMOTOR | Gab_definitivo_MPETO12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: PM_AL_12 | Gab_definitivo_PMAL12_002_16.PDF | Gabarito definitivo - Cargo 2 - Tipo I
+sem par: PM_AL_12 | Gab_definitivo_PMAL12_001_01.PDF | Gabarito definitivo - Cargo 1 - Tipo I
+sem par: SAEB_12_SEI | Gab_definitivo_SAEBSEI12_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Área de atuação V
+sem par: SAEB_12_SEMAINEMA | Gab_Definitivo_SAEBSEMA12_CBNS_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos e Específicos para o Cargo 1 - Todos 
+sem par: SAEB_12_SEMAINEMA | Gab_Definitivo_SAEBSEMA12_CBNM_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos e Específicos para o Cargo 2
+sem par: SEDU_ES_12_PROFESSOR | Gab_definitivo_SEDUES12_CBNS_01.PDF | Gabarito definitivo- Tipo I - Conhecimentos Básicos
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_CB2_04.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Área 4
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_CB1_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Áreas 1, 2 e 3
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_004_08.PDF | Gabarito Definitivo - Tipo I - Área de Formação 4: Direito
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_003_06.PDF | Gabarito Definitivo - Tipo I - Área de Formação 3: Ciências Econômicas
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_002_04.PDF | Gabarito Definitivo - Tipo I - Área de Formação 2: Ciências Contábeis
+sem par: SEGER_ES_12 | Gab_Definitivo_SEGER13_001_01.PDF | Gabarito Definitivo - Tipo I - Área de Formação 1: Administração
+sem par: TRE_MS_12 | Gab_definitivo_TREMS12_CB_NS2_04.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 2: Analista Judiciário -
+sem par: TRE_MS_12 | Gab_definitivo_TREMS12_CB_NS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 1 e 3 Analista Judiciá
+sem par: TRE_MS_12 | Gab_definitivo_TREMS12_CB_NM3_11.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 6: Técnico Judiciário - 
+sem par: TRE_MS_12 | Gab_definitivo_TREMS12_CB_NM2_08.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 5: Técnico Judiciário - 
+sem par: TRE_MS_12 | Gab_definitivo_TREMS12_CB_NM1_06.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 4: Técnico Judiciário - 
+sem par: TRF2_12_JUIZ | Gab_definitivo_TRF2R12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: TRF5_12_JUIZ | REGULAMENTO_2012_XII_CONCURSO_TRF5___DEFINITIVO.PDF | REGULAMENTO DO XII CONCURSO PÚBLICO PARA PROVIMENTO DE CARGOS
+sem par: TRT5_12_JUIZ | Gab_Definitivo_TRT513_001_01.pdf | Gabarito Definitivo - Tipo I
+sem par: TCE_ES_12_Auditor | Gab_definitivo_TCEES12_001_06.PDF | cargo 1 - gabarito definitivo - tipo 1 - Aplicação 14/10/2012
+sem par: TCE_ES_12_Auditor | Gab_definitivo_TCEES12_001_01.PDF | cargo 1 - gabarito definitivo - tipo 1 - Aplicação 12/10/2012
+sem par: TCU_12_TEFC | Gab_definitivo_TCU12_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_CB4_09.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 19
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_CB3_06.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 18
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_CB2_04.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para todos os cargos de nível superio
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_CB1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o Cargo 11: Analista Jud
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_019_38.PDF | Gabarito definitivo - Tipo I - Cargo 19: Técnico Judiciário
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_018_35.PDF | Gabarito definitivo - Tipo I - Cargo 18: Auxiliar Judiciário
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_017_33.PDF | Gabarito definitivo - Tipo I - Cargo 17: Analista Judiciário Especializado - Área: Serviço
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_016_31.PDF | Gabarito definitivo - Tipo I - Cargo 16: Analista Judiciário Especializado - Área: Psicolo
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_015_29.PDF | Gabarito definitivo - Tipo I - Cargo 15: Analista Judiciário Especializado - Área: Odontol
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_014_28.PDF | Gabarito definitivo - Tipo I - Cargo 14: Analista Judiciário Especializado - Área: Médica/
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_013_26.PDF | Gabarito definitivo - Tipo I - Cargo 13: Analista Judiciário Especializado - Área: Médica/
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_012_24.PDF | Gabarito definitivo - Tipo I - Cargo 12: Analista Judiciário Especializado - Área: Médica/
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_011_21.PDF | Gabarito definitivo - Tipo I - Cargo 11: Analista Judiciário Especializado - Área: Judiciá
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_010_19.PDF | Gabarito definitivo - Tipo I - Cargo 10: Analista Judiciário Especializado - Área: Engenha
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_009_17.PDF | Gabarito definitivo - Tipo I - Cargo 9: Analista Judiciário Especializado - Área: Enfermag
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_008_15.PDF | Gabarito definitivo - Tipo I - Cargo 8: Analista Judiciário Especializado - Área: Economia
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_007_13.PDF | Gabarito definitivo - Tipo I - Cargo 7: Analista Judiciário Especializado - Área: Contabil
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_006_11.PDF | Gabarito definitivo - Tipo I - Cargo 6: Analista Judiciário Especializado - Área: Comunica
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_005_09.PDF | Gabarito definitivo - Tipo I - Cargo 5: Analista Judiciário Especializado - Área: Bibliote
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_004_07.PDF | Gabarito definitivo - Tipo I - Cargo 4: Analista Judiciário Especializado - Área: Arquivol
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_003_05.PDF | Gabarito definitivo - Tipo I - Cargo 3: Analista Judiciário Especializado - Área: Arquitet
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_002_03.PDF | Gabarito definitivo - Tipo I - Cargo 2: Analista Judiciário Especializado - Área: Análise 
+sem par: TJ_AL_12_SERVIDOR | Gab_definitivo_TJAL12_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Analista Judiciário Especializado - Área: Administ
+sem cargo: TJ_MA_12_JUIZ | gabarito definitivo - Tipo 1 atualizado em 20/06/2013
+sem par: TJRN_12 | Gab_Definitivo_TJRN13_001_01.PDF | Gabarito Definitivo
+sem par: TJ_RO_2012 | Gab_definitivo_TJRO12_CBNS3_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 22: Analista Judiciário 
+sem par: TJ_RO_2012 | Gab_definitivo_TJRO12_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+sem par: TJ_RO_2012 | Gab_definitivo_TJRO12_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para todos os cargos de nível superio
+sem par: TJ_RR_12 | Gab_definitivo_TJRR12_CBNS1_01.PDF | Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Superior - Tipo I
+sem par: TJ_RR_12 | Gab_definitivo_TJRR12_CBNM1_01.PDF | Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Médio - Tipo I
+sem par: TRT10_12 | Gab_Definitivo_TRT10R12_CB_NM1_09.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos 10 e 11 - Técnico Judi
+sem par: TRT10_12 | Gab_Definitivo_TRT10R12_CB_NM2_14.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para o Cargo 12: Técnico Judiciário -
+sem par: TRT10_12 | Gab_Definitivo_TRT10R12_CB_NS1_01.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de 1 a 9 (Exceto para 
+sem par: TRT10_12 | Gab_Definitivo_TRT10R12_CB_NS2_06.PDF | Gabarito Definitivo - Tipo I - Conhecimentos Básicos para o Cargo 7: Analista Judiciário -
+sem par: STJ2012 | Gab_Definitivo_STJ12_CB3_01.PDF | Gabarito definitivo - Tipo I - Cargo 6: Técnico Judiciário - área: Apoio Especializado - E
+sem par: STJ2012 | Gab_Definitivo_STJ12_CB2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para TODOS os cargos de Analista EXCE
+sem par: STJ2012 | Gab_Definitivo_STJ12_CB1_01.PDF | Gabarito definitivo - Tipo I - Cargo 5: Analista Judiciário - área: Judiciária
+sem par: STJ2012 | Gab_Definitivo_STJ12_006_16.PDF | Gabarito definitivo - Tipo I - Cargo 6: Técnico Judiciário - área: Apoio Especializado - E
+sem par: STJ2012 | Gab_Definitivo_STJ12_005_11.PDF | Gabarito definitivo - Tipo I - Cargo 5: Analista Judiciário - área: Judiciária
+sem par: STJ2012 | Gab_Definitivo_STJ12_004_08.PDF | Gabarito definitivo - Tipo I - Cargo 4: Analista Judiciário - área: Apoio Especializado - 
+sem par: STJ2012 | Gab_Definitivo_STJ12_003_06.PDF | Gabarito definitivo - Tipo I - Cargo 3: Analista Judiciário - área: Apoio Especializado - 
+sem par: STJ2012 | Gab_Definitivo_STJ12_002_04.PDF | Gabarito definitivo - Tipo I - Cargo 2: Analista Judiciário - área: Apoio Especializado - 
+sem par: STJ2012 | Gab_Definitivo_STJ12_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Analista Judiciário - área: Apoio Especializado - 
+sem par: al_es2011 | Gab_Definitivo_ALES11_CBNS2_01.PDF | Gabarito Definitivo - Conhecimentos básicos - Cargos 2 e 3 - Tipo I
+sem par: al_es2011 | Gab_Definitivo_ALES11_CBNS1_01.PDF | Gabarito Definitivo - Conhecimentos básicos - Cargo 1 - Tipo I
+sem par: al_es2011 | Gab_Definitivo_ALES11_CBNM3_01.PDF | Gabarito Definitivo - Conhecimentos básicos - Cargos de Nível Médio - Tipo I
+sem par: CORREIOSAGENTE2011 | Definitivo_COR11_003_31.PDF | Gabarito definitivo - Tipo 1 - OTT
+sem par: CORREIOSAGENTE2011 | Definitivo_COR11_002_21.PDF | Gabarito definitivo - Tipo 1 - Carteiro
+sem par: CORREIOSAGENTE2011 | Definitivo_COR11_001_11.PDF | Gabarito definitivo - Atendente Comercial - Tipo I
+sem par: CORREIOS2011 | ANEXO_I___QUADRO_DE_CARGOS_VAGAS_E_LOCALIDADES_DEFINITIVO.PDF | Anexo I - Quadro de vagas e localidades
+sem par: CBMDFCFO2011 | Gab_Definitivo_CFOBM11_001_01.PDF | Gabarito definitivo - tipo I
+sem par: CBMDFCOMBATENTE2011 | Gab_Definitivo_QBMG0111_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: CBMDFCONDUTOR2011 | Gab_Definitivo_QBMG0211_001_01.PDF | Gabarito definitivo - tipo I
+sem par: CBMDFMUSICO2011 | Gab_Definitivo_QBMG0411_001_01.PDF | Gabarito definitivo - tipo I
+sem par: CBMDFCOMPLEMENTAR_SAUDE2011 | Gab_definitivo_CBMDFSC11_CB_COMPL_01.PDF | Gabarito definitivo - Conhecimentos Básicos - todas as áreas - Tipo I
+CBMES_CFO2011 acervo: a página não abriu
+CBMES_CFSD2011 acervo: a página não abriu
+sem par: DPEMA2011 | Gab_Definitivo_DPEMA11_001_01.PDF | Gabarito definitivo - Tipo I
+sem par: EBC2011 | Gab_definitivo_EBC111_27ING_39.PDF | Gabarito definitivo - Conhecimentos Específicos - Cargo 27 - Inglês
+sem par: EBC2011 | Gab_definitivo_EBC111_27ESP_41.PDF | Gabarito definitivo - Conhecimentos Específicos - Cargo 27 - Espanhol
+sem par: EBC_GESTOR2011 | Gab_Definitivo_EBC311_CB1_01.PDF | Gabarito definitivo - Conhecimentos Básicos - Tipo 1
+sem par: EBC_GESTOR2011 | Gab_Definitivo_EBC311_001_01.PDF | Gabarito definitivo - Conhecimentos Específicos- Tipo 1
+sem par: EBC_JORNALISTA2011 | Gab_Definitivo_EBC211_CB2_01.PDF | Gabarito definitivo - Conhecimentos básicos - Cargos 2 e 3
+sem par: EBC_JORNALISTA2011 | Gab_Definitivo_EBC211_CB1_01.PDF | Gabarito definitivo - Conhecimentos básicos - Cargo 1
+sem par: EBC_JORNALISTA2011 | Gab_Definitivo_EBC211_003_05.PDF | Gabarito definitivo - Conhecimentos específicos - Cargo 3
+sem par: EBC_JORNALISTA2011 | Gab_Definitivo_EBC211_002_04.PDF | Gabarito definitivo - Conhecimentos específicos - Cargo 2
+sem par: EBC_JORNALISTA2011 | Gab_Definitivo_EBC211_001_01.PDF | Gabarito definitivo - Conhecimentos específicos - Cargo 1
+DIPLOMACIA2011 acervo: a página não abriu
+sem par: MEC2011 | Gab_Definitivo_MEC11_014_20.PDF | Gabarito Definitivo - Posto de trabalho 14 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_013_18.PDF | Gabarito Definitivo - Posto de trabalho 13 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_012_17.PDF | Gabarito Definitivo - Posto de trabalho 12 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_011_16.PDF | Gabarito Definitivo - Posto de trabalho 11 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_010_15.PDF | Gabarito Definitivo - Posto de trabalho 10 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_009_12.PDF | Gabarito Definitivo - Posto de trabalho 9 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_008_11.PDF | Gabarito Definitivo - Posto de trabalho 8 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_007_10.PDF | Gabarito Definitivo - Posto de trabalho 7 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_006_09.PDF | Gabarito Definitivo - Posto de trabalho 6 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_005_08.PDF | Gabarito Definitivo - Posto de trabalho 5 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_004_07.PDF | Gabarito Definitivo - Posto de trabalho 4 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_003_06.PDF | Gabarito Definitivo - Posto de trabalho 3 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_002_04.PDF | Gabarito Definitivo - Posto de trabalho 2 - Conhecimentos específicos - Tipo I
+sem par: MEC2011 | Gab_Definitivo_MEC11_001_01.PDF | Gabarito Definitivo - Posto de trabalho 1 - Conhecimentos específicos - Tipo I
+sem cargo: PMCE2011 | Gabarito definitivo - Tipo I
+sem par: PCCE_INSPETOR2011 | Gab_Definitivo_PCCE12_001_01.PDF | Gabarito definitivo - Tipo I
+sem cargo: SEBRAETRAINEES2011 | Gabarito definitivo - Tipo I
+SEGER_ES2011 acervo: a página não abriu
+SESA_ES2011 acervo: a página não abriu
+SESA_ESMEDICO2011 acervo: a página não abriu
+SESDF_MULTIDISCIPLINAR2011 acervo: a página não abriu
+sem par: TCDF_2011 | Gab_Definitivo_TCDF11_001_01.PDF | Gabarito definitivo - Tipo I
+TJRR2011 acervo: a página não abriu
+sem par: trf3juiz2011 | Gab_Definitivo_TRF311_001_01.PDF | Gabarito Definitivo - Tipo I
+sem par: TRF5JUIZ2011 | REGULAMENTO_2011__XI_CONCURSO_TRF5___DEFINITIVO___25.02.2011.PDF | Regulamento do XI concurso público para proviemnto de cargos de Juiz Federal Substituto da
+ABIN2010 acervo: a página não abriu
+sem cargo: ANEEL2010 | Gabarito Definitivo - Todos os cargos de nível superior - Tipo I
+sem par: ANEEL2010 | Gab_Definitivo_ANEEL10_012_28.PDF | Gabarito Definitivo - Cargo 12 - Tipo I
+sem par: ANEEL2010 | Gab_Definitivo_ANEEL10_011_24.PDF | Gabarito Definitivo - Cargo 11 - Tipo I
+sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 1
+sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 2
+sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 3
+sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_HOTEL_001_4.PDF | Gabarito definitivo - Caderno HOTEL
+sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_GOLF_001_3.PDF | Gabarito definitivo - Caderno GOLF
+sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_FOXTROT_001_2.PDF | Gabarito definitivo - Caderno FOXTROT
+sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_ECHO_001_1.PDF | Gabarito definitivo - Caderno ECHO
+sem par: caixanm22010 | CAIXANM-TEC_Gab_Definitivo_DDD_002_2.PDF | Gabarito definitivo - Caderno DDD
+sem par: caixanm22010 | CAIXANM-TEC_Gab_Definitivo_CCC_002_1.PDF | Gabarito definitivo - Caderno CCC
+sem par: caixanm12010 | CEF10NM_Gab_Definitivo_001_ALFA.PDF | Gabarito definitivo - Caderno ALFA
+sem par: caixanm12010 | CEF10NM_Gab_Definitivo_001_BRAVO.PDF | Gabarito definitivo - Caderno BRAVO
+sem par: caixanm12010 | CEF10NM_Gab_Definitivo_001_CHARLE.PDF | Gabarito definitivo - Caderno CHARLIE
+sem par: caixanm12010 | CEF10NM_Gab_Definitivo_001_DELTA.PDF | Gabarito definitivo - Caderno DELTA
+sem par: caixanm12010 | CAIXA_NM1_Gab_Definitivo_001_1_INDIA.PDF | Gabarito definitivo - Caderno INDIA
+sem par: caixanm12010 | CAIXA_NM1_Gab_Definitivo_001_2_JULIET.PDF | Gabarito definitivo - Caderno JULIET
+sem par: caixanm12010 | CAIXA_NM1_Gab_Definitivo_001_3_KILO.PDF | Gabarito definitivo - Caderno KILO
+sem par: caixanm12010 | CAIXA_NM1_Gab_Definitivo_001_4_LIMA.PDF | Gabarito definitivo - Caderno LIMA
+sem par: caixanm12010 | CAIXA_NM_TECNOLOGIA_Gab_Definitivo_002_5.PDF | Gabarito definitivo - Caderno GGG
+sem par: caixanm12010 | CAIXA_NM_TECNOLOGIA_Gab_Definitivo_002_6.PDF | Gabarito definitivo - Caderno HHH
+sem par: caixans2010 | CEFNS10_Gab_Definitivo_005_16.PDF | Gabarito definitivo - Engenheiro Mecânico - Tipo I
+sem par: caixans2010 | CEFNS10_Gab_Definitivo_004_13.PDF | Gabarito definitivo - Engenheiro Elétrico - Tipo I
+sem cargo: CCS2010 | Gabarito Definitivo - Cargo: Subcoordenador - Tipo I
+sem cargo: CCS2010 | Gabarito Definitivo - Cargo: Coordenador - Tipo I
+CNPQ2010 acervo: a página não abriu
+DETRAN_ES2010 acervo: a página não abriu
+DPEBA2010 acervo: a página não abriu
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_013_1.PDF | Gabarito definitivo - Tipo I - Cargo 13
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_012_19.PDF | Gabarito definitivo - Tipo I - Cargo 12
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_011_18.PDF | Gabarito definitivo - Tipo I - Cargo 11
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_010_16.PDF | Gabarito definitivo - Tipo I - Cargo 10
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_009_14.PDF | Gabarito definitivo - Tipo I - Cargo 9
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_008_13.PDF | Gabarito definitivo - Tipo I - Cargo 8
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_007_11.PDF | Gabarito definitivo - Tipo I - Cargo 7
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_006_10.PDF | Gabarito definitivo - Tipo I - Cargo 6
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_005_8.PDF | Gabarito definitivo - Tipo I - Cargo 5
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_004_7.PDF | Gabarito definitivo - Tipo I - Cargo 4
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_003_5.PDF | Gabarito definitivo - Tipo I - Cargo 3
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_002_4.PDF | Gabarito definitivo - Tipo I - Cargo 2
+sem par: DPU_ADMINISTRATIVO2010 | DPUADM10_Gab_Definitivo_001_1.PDF | Gabarito definitivo - Tipo I - Cargo 1
+fub2010 acervo: a página não abriu
+IJSN2_2010 acervo: a página não abriu
+INMETRO2010 acervo: a página não abriu
+sem par: DIPLOMACIA2010 | Gab_IRBR_diplomata-2010_CAD_D.pdf | Gabarito definitivo - Caderno D
+sem par: DIPLOMACIA2010 | Gab_IRBR_diplomata-2010_CAD_C.pdf | Gabarito definitivo - Caderno C
+sem par: DIPLOMACIA2010 | Gab_IRBR_diplomata-2010_CAD_B.pdf | Gabarito definitivo - Caderno B
+sem par: DIPLOMACIA2010 | Gab_IRBR_diplomata-2010_CAD_A.pdf | Gabarito definitivo - Caderno A
+MMA_2010 acervo: a página não abriu
+sem par: SECBA2010 | 2_Lingua Portuguesa.pdf | Gabarito definitivo - Língua Portuguesa - 2a aplicação
+sem par: SECBA2010 | 1_Lingua Portuguesa.pdf | Gabarito definitivo - Língua Portuguesa - 1a aplicação
+MPE_ES2010 acervo: a página não abriu
+MPE_RO2010 acervo: a página não abriu
+sem par: MPESE2010 | MP_SE_Gab_Definitivo_001_1.PDF | Gabarito definitivo - Tipo I
+PCES2010 acervo: a página não abriu
+PMES2010 acervo: a página não abriu
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 43
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 42
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 41
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 40
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 39
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 38
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 37
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 36
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 35
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 34
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 33
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 32
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 31
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 28
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 27
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 26
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 25
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 24
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 23
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 22
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 21
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 20
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 19
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 18
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 17
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 16
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 15
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 14
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 13
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 12
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 11
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 10
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 9
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 8
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 7
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 6
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 5
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 4
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 3
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 2
+sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 1
+SAEB_BA2010 acervo: a página não abriu
+sem par: SECGE_PE2010 | Gab_Definitivo_SECGEPE10_B01.PDF | gabarito Definitivo - todos os cargos - conhecimentos básicos - tipo 1
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AS1
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN8
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN7
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN6
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN5
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN4
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN3
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN2
+sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN1
+SEDUPROFESSOR2010 acervo: a página não abriu
+sem par: SEFAZ_CONSULTOR2010 | Gab_Definitivo_SEFAZ_ES_FORMACAO_02.PDF | Gabarito definitivo - formação II
+sem par: SEFAZ_CONSULTOR2010 | Gab_Definitivo_SEFAZ_ES_FORMACAO_01.PDF | Gabarito definitivo - formação I
+STM2010 acervo: a página não abriu
+sem cargo: TCEBA2010 | Gabarito definitivo - tipo I
+TJ_ES2010 acervo: a página não abriu
+TJPB_JUIZ2010 acervo: a página não abriu
+sem cargo: TJPB_LEIGO2010 | Gabarito definitivo - Tipo I
+TRE_ES2010 acervo: a página não abriu
+sem par: trt1juiz2010 | GABARITO_MATRIZ_DEFINITIVO_TRT1 - PARTE I.pdf | Gabarito MODELO - Parte I
+sem par: trt1juiz2010 | GABARITO_MATRIZ_DEFINITIVO_TRT1 - PARTE II.pdf | Gabarito MODELO - Parte II
+sem par: UERN_2010 | UERNE10_Gab_Definitivo_002_3.PDF | Gabarito definitivo - Cargo 2 - Tipo I
+sem par: UERN_2010 | UERNE10_Gab_Definitivo_001_1.PDF | Gabarito definitivo - Cargo 1 - Tipo I

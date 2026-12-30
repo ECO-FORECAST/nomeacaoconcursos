@@ -1,52 +1,59 @@
 {
 "a-arsal-26-c6": {
-"v": "3",
+"v": "4",
 "n": 70,
-"im": 16,
-"pg": 3,
+"im": 19,
+"pg": 0,
 "q": 70
 },
 "a-udesc-26-c4": {
-"v": "3",
+"v": "4",
 "n": 70,
 "im": 15,
 "pg": 0,
 "q": 70
 },
 "a-seed-se-25-professor-c2": {
-"v": "3",
+"v": "4",
 "n": 20,
 "im": 0,
 "pg": 0,
 "q": 20
 },
 "a-stm-25-c5": {
-"v": "3",
+"v": "4",
 "n": 70,
-"im": 7,
-"pg": 16,
+"im": 15,
+"pg": 0,
 "q": 70
 },
 "a-sebrae-24-c11": {
-"v": "3",
+"v": "4",
 "n": 50,
 "im": 5,
-"pg": 6,
+"pg": 9,
 "q": 50
 },
 "a-embrapa-24-o40000133": {
-"v": "2",
-"fora": 0,
-"q": 34
+"v": "4",
+"n": 35,
+"im": 0,
+"pg": 6,
+"q": 35
 },
 "a-trt8-22-c12": {
-"v": "2",
-"fora": 1,
-"q": 39
+"v": "4",
+"n": 40,
+"im": 1,
+"pg": 0,
+"q": 40
 },
 "a-tc-df-20-auditor-sub-d31d8": {
-"v": "2",
-"e": "a-tc-df-20-auditor-sub-d31d8 | aviso da banca: nenhum //    de língua portuguesa, fora: [97] //    74 itens; 3 anulados; 0 comentados; problemas: [\"item 141: 'rio, o nível de produção das firmas 1 e 2 será ଵ \\\\x08 , 1/2 . ଶ'\", \"item 146: 'ra prestação ( ) a ser paga pelo mutuário será equivalente a'\", \"item 147: ' ele nos primeiros seis meses de contrato será equivalente a'\"] 3"
+"v": "4",
+"n": 75,
+"im": 9,
+"pg": 1,
+"q": 75
 },
 "a-cpnuje-24-c20": {
 "v": "2",
@@ -69,50 +76,56 @@
 "q": 40
 },
 "a-emap-18-c10": {
-"v": "3",
+"v": "4",
 "n": 70,
-"im": 0,
-"pg": 3,
+"im": 3,
+"pg": 0,
 "q": 70
 },
 "a-slu-df-19-c2": {
-"v": "3",
+"v": "4",
 "e": " es, com 6,5 mm de espessura e até 0,50 m² de área.; colunas 15; início: Tendo como base a norma NBR 16636-1:2017, julgue os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1"
 },
 "a-embrapa-24-o40001690": {
-"v": "3",
+"v": "4",
 "n": 35,
 "im": 0,
 "pg": 0,
 "q": 35
 },
 "a-pref-camacari-ba-23-c1": {
-"v": "3",
+"v": "4",
 "n": 30,
 "im": 1,
-"pg": 3,
+"pg": 0,
 "q": 30
 },
 "a-pref-sao-cristovao-se-23-c4": {
-"v": "3",
+"v": "4",
 "n": 70,
 "im": 4,
-"pg": 2,
+"pg": 1,
 "q": 70
 },
 "a-caesb-24-c3": {
-"v": "2",
-"fora": 9,
-"q": 31
+"v": "4",
+"n": 40,
+"im": 1,
+"pg": 5,
+"q": 40
 },
 "a-inoversasul-24-c25": {
-"v": "2",
-"fora": 50,
-"e": "sobrou pouco: 5"
+"v": "4",
+"n": 60,
+"im": 2,
+"pg": 53,
+"q": 60
 },
 "a-tce-ac-24-c4": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-trf6-24-c13": {
@@ -135,47 +148,53 @@
 "q": 64
 },
 "a-fub-18-c12": {
-"v": "3",
+"v": "4",
 "n": 70,
-"im": 8,
-"pg": 1,
+"im": 9,
+"pg": 0,
 "q": 70
 },
 "a-mpu-18-c2": {
-"v": "3",
+"v": "4",
 "n": 70,
 "im": 0,
 "pg": 0,
 "q": 70
 },
 "a-embrapa-24-o40008640": {
-"v": "3",
+"v": "4",
 "n": 30,
 "im": 2,
 "pg": 0,
 "q": 30
 },
 "a-embrapa-24-o40003965": {
-"v": "3",
+"v": "4",
 "n": 25,
 "im": 18,
 "pg": 0,
 "q": 25
 },
 "a-mcti-lna-23-tecnologista-c6": {
-"v": "2",
-"fora": 10,
-"q": 38
+"v": "4",
+"n": 50,
+"im": 12,
+"pg": 0,
+"q": 50
 },
 "a-emprel-23-c4": {
-"v": "2",
-"fora": 6,
-"q": 17
+"v": "4",
+"n": 25,
+"im": 1,
+"pg": 13,
+"q": 25
 },
 "a-ipaam-25-c5": {
-"v": "2",
-"fora": 8,
-"q": 42
+"v": "4",
+"n": 50,
+"im": 1,
+"pg": 0,
+"q": 50
 },
 "a-trf6-24-c4": {
 "v": "2",
@@ -201,54 +220,60 @@
 "q": 39
 },
 "a-funpresp-24-exe-c1": {
-"v": "3",
+"v": "4",
 "n": 65,
 "im": 0,
-"pg": 4,
+"pg": 0,
 "q": 65
 },
 "a-pref-camacari-ba-23-c55": {
-"v": "3",
+"v": "4",
 "n": 30,
 "im": 1,
-"pg": 1,
+"pg": 2,
 "q": 30
 },
 "a-funpresp-24-exe-c7": {
-"v": "3",
+"v": "4",
 "n": 65,
 "im": 10,
 "pg": 1,
 "q": 65
 },
 "a-agepar-pr-26-c2": {
-"v": "3",
+"v": "4",
 "n": 35,
 "im": 1,
-"pg": 3,
+"pg": 0,
 "q": 35
 },
 "a-ihb-df-18-c3": {
-"v": "3",
+"v": "4",
 "n": 50,
 "im": 0,
 "pg": 8,
 "q": 50
 },
 "a-mcti-insa-24-c7": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-funpresp-24-exe-c11": {
-"v": "2",
-"fora": 3,
-"q": 62
+"v": "4",
+"n": 65,
+"im": 3,
+"pg": 0,
+"q": 65
 },
 "a-petrobras-23-nm-c5": {
-"v": "2",
-"fora": 5,
-"q": 55
+"v": "4",
+"n": 60,
+"im": 5,
+"pg": 0,
+"q": 60
 },
 "a-trt8-22-c16": {
 "v": "2",
@@ -11621,35 +11646,35 @@
 "q": 69
 },
 "a-sds-pe-16-cientifica-8dce5": {
-"v": "3",
+"v": "4",
 "n": 30,
 "im": 0,
 "pg": 13,
 "q": 30
 },
 "a-see-16-df-c34": {
-"v": "3",
+"v": "4",
 "n": 30,
 "im": 0,
 "pg": 0,
 "q": 30
 },
 "a-une-al-26-c6-2": {
-"v": "3",
+"v": "4",
 "n": 50,
 "im": 5,
 "pg": 15,
 "q": 50
 },
 "a-see-pe-22-c4-3": {
-"v": "3",
+"v": "4",
 "n": 70,
 "im": 0,
 "pg": 0,
 "q": 70
 },
 "a-seed-se-25-professor-9f7b7": {
-"v": "3",
+"v": "4",
 "n": 20,
 "im": 5,
 "pg": 8,
@@ -12182,5 +12207,27 @@
 "im": 3,
 "pg": 3,
 "q": 100
+},
+"a-mpu2010-c4": {
+"v": "4",
+"e": " e incrementar[34] / a eficiência, a produtividade e a competitividade nos proces[46] / gerenciais e nos produtos e serviços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1"
+},
+"a-mpu2010-c22": {
+"v": "4",
+"e": "recriar de modo a agregar valor e incrementar[34] / a eficiência, a produtividade e a competitividade nos[47] / processos gerenciais e nos produtos e serviços das[47] / 4 organizações. Ou seja, é o fermento do crescimento[34] / econômico e social de um país. Para isso, é preciso[47] / criatividade, capacidade de inventar e coragem para sair dos[47] / 7 esquemas tradicionais. Inovador é o indivíduo que procura[34]'] 1"
+},
+"a-tce-es-12-auditorcontroleexterno-c4": {
+"v": "4",
+"n": 90,
+"im": 0,
+"pg": 17,
+"q": 90
+},
+"a-sesau-al-21-c6ae7": {
+"v": "4",
+"n": 50,
+"im": 0,
+"pg": 18,
+"q": 50
 }
 }

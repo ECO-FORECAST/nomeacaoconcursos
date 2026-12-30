@@ -1,8 +1,8 @@
 faxina: {}
-4563 na lista, 2475 lidas, 2097 aprovadas, 101584 questões, 304 com recorte do caderno, 211 com a página do caderno, 53 na leitura nova
+4917 na lista, 2479 lidas, 2101 aprovadas, 101906 questões, 354 com recorte do caderno, 294 com a página do caderno, 45 na leitura nova
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
-21 sobrou pouco: #
+20 sobrou pouco: #
 6 a-itaipu-#-c# | aviso da banca: nenhum //    # itens; # anul
 6 nança, e a ação (iv) é de caráter ambiental. CONHECIMENTOS E
 5 a-trf#-#-c# | aviso da banca: nenhum //    # itens; # anulad
@@ -38,7 +38,6 @@ faxina: {}
 2 a-anm-#-c# | aviso da banca: nenhum //    # itens; # anulado
 2 gabarito ilegível
 2 cargo não achado no gabarito: Analista em Desenvolvimento de
-1 a-tc-df-#-auditor-sub-d#d# | aviso da banca: nenhum //    de
 1  es, com #,# mm de espessura e até #,# m² de área.; colunas 
 1 a-funpresp-#-c# | aviso da banca: nenhum //    # itens; # an
 1 class Easy {'", "item #: 'WITH RECURSIVE t(n) AS ('", "item 
@@ -60,10 +59,9 @@ faxina: {}
 1 item #: "guinte. SELECT nome FROM empregados WHERE nome like
 1 '", "item #: # alternativas: 'mar que a estatística \\x# \\x
 1 a-trf#-#-servidor-c# | aviso da banca: nenhum //    # itens;
+1 a-pc-se-#-c# | aviso da banca: nenhum //    # itens; # anula
 
-a-tc-df-20-auditor-sub-d31d8 | , fora: [97] //    74 itens; 3 anulados; 0 comentados; problemas: ["item 141: 'rio, o nível de produção das firmas 1 e 2 será ଵ \\x08 , 1/2 . ଶ'", "item 146: 'ra prestação ( ) a ser paga pelo mutuário será equivalente a'", "item 147: ' ele nos primeiros seis meses de contrato será equivalente a'"] 3
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
-a-inoversasul-24-c25 | sobrou pouco: 5
 a-trf6-24-c13 | ort java.io.*; class Easy {'", "item 111: 'WITH RECURSIVE t(n) AS ('", "item 112: 'ido em PostgreSQL 17, será o seguinte. resultado -----------'", "item 113: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'", "item 114: '. SET @ROWID ON IBGE = 3170206; DEL ON TABCIDADES IN @ROWID;'"] 5
 a-pf-25-c17 | iso da banca: nenhum //    24 itens; 1 anulados; 0 comentados; problemas: ["item 105: 'omponentes eletrônicos, a corrente I e a tensão V, para cada'", "item 106: 'inicial da partícula for diferente de zero, o seu período de'", "item 107: 'Se uma tensão V for aplicada entre os terminais A e B do'"] 3
 a-funpresp-21-c2 | problemas: ["item 59: '3 q 50 = 0,45.'", "item 76: 'a reserva matemática considerando-se a idade de \\x04 \\x05 \\x06 \\x05 1 é:'", "item 80: comando 'n n (xy) + n'", "item 89: 'i 2 < i 3 .'", "item 90: 'i 1 < i 2 .'", "item 92: '.'", "item 93: '.'", "item 96: comando 'm'", "item 97: comando 'm'"] 9
@@ -439,3 +437,5 @@ f-dpgerj2023-35f3a | Convenções que ten<103,11> / decreto (Ex: Convenções da
 f-sesmt23-24271 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
 f-fhemig23-408eb | cargo não achado no gabarito: AGAS - Assistente Social - I - TIPO 1 0.54 // MED - Ginecologia e Obstetrícia - III - TIPO 1 0.37 // FUNDAÇÃO HOSPITALAR DO ESTADO DE MINAS GERAIS – FHEMIG TOS - 0.37
 f-fhemig23-fd6fd | cargo não achado no gabarito: PENF - Enfermeiro (30 Horas) - IV - TIPO 1 0.54 // PENF - Enfermeiro (40 Horas) - IV - TIPO 1 0.54 // PENF - Técnico de Enfermagem (30 Horas) - II - TIPO 1 0.51
+a-mpu2010-c4 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
+a-mpu2010-c22 | s gerenciais e nos produtos e serviços das[47] / 4 organizações. Ou seja, é o fermento do crescimento[34] / econômico e social de um país. Para isso, é preciso[47] / criatividade, capacidade de inventar e coragem para sair dos[47] / 7 esquemas tradicionais. Inovador é o indivíduo que procura[34]'] 1
