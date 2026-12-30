@@ -1,11 +1,11 @@
 """Robô das provas do Instituto Verbena (UFG). Abre a lista de concursos da banca, a página "Provas e Gabaritos Finais" de cada um,
 casa o caderno com o gabarito final do mesmo cargo (e confere o nome do cargo escrito nos dois PDFs) e separa as questões pelo desenho da página.
 Uso: verbena.py lista | verbena.py le I N   (a publicação é a do auto.py junta)"""
-import sys,re,os,html,json,time,hashlib,difflib,subprocess,urllib.request,urllib.parse
+import sys,re,os,html,json,time,glob,hashlib,difflib,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas,auto,fgv
 from auto import sem
 from fgv import tira
-B='https://sistemas.institutoverbena.ufg.br';V='u2';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
+B='https://sistemas.institutoverbena.ufg.br';V='u3';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
 def pega(u,t=45):
     time.sleep(1)
     for i in(1,2):
@@ -103,26 +103,27 @@ def pagina(pu,y,nome,site,S):
         R.append(f)
     return R
 CEDO=r'(?:Leia|Observe|Considere|Analise|Examine|Para responder|As? quest(?:ão|ões)|Texto\b|Use |Utilize|Com base|O (?:texto|caso|quadro|gr[áa]fico)|A (?:figura|tabela|imagem))'
-FONTE=re.compile(r'Dispon[íi]vel em|Acesso em|\[?\(?Adaptado|\bFonte:|<https?|\bIn: |^\W*[A-ZÀ-Ý]{3,}, [A-ZÀ-Ý]\. ')
+FONTE=re.compile(r'Dispon[íi]vel em|Acesso em|\[?\(?Adaptado|\bFonte:|<https?|\bIn: |(?:^|[.!?”"\]>] )\W*[A-ZÀ-Ý][A-ZÀ-Ý’\'-]{2,}(?: [A-ZÀ-Ý]{2,})*, [A-ZÀ-Ý](?:\.|[a-zà-ú]+)|\b[A-ZÀ-Ý][\w ]{2,24}: [A-ZÀ-Ý0-9][^.:;]{2,40}, (?:19|20)\d\d\b')
 QQ=re.compile(r'\W*QUEST[ÃA]O\W+0?(\d{1,3})\W*$',re.I)
 CAB=re.compile(r'(?:L[ÍI]NGUA |MATEM[ÁA]TICA|RACIOC[ÍI]NIO|CONHECIMENTOS |NO[ÇC][ÕO]ES |LEGISLA[ÇC][ÃA]O|ATUALIDADES|INFORM[ÁA]TICA|HIST[ÓO]RIA|DIREITO|ADMINISTRA[ÇC][ÃA]O|REALIDADE|FUNDAMENTOS|POL[ÍI]TICAS)[A-ZÀ-Ý ,/–-]*$')
-liga=lambda a,b:a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
+liga=lambda a,b:a+'\u2060'+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 FIMP=re.compile(r'^\W*(?:PROVA (?:DISCURSIVA|DE REDA|ESCRITA|DISSERT)|REDA[ÇC][ÃA]O\b|QUEST(?:ÃO|ÕES) DISCURSIVA|FOLHA DE|INSTRU[ÇC][ÕO]ES)')
 REC={}
 def itens(pdf,N,NA):
     I=[];cur=None;cmd=[];n=0;EV=[];COL=[];uc=None;alt=0;pula=0;PG=provas.palavras(pdf);H=sorted(round(w[3]-w[1],1) for W,P in PG[1:9] for w in P if len(w[4])>3 and 60<w[1]<780);cor=H[len(H)//2] if H else 11;FT={}
     for W,P in PG[1:]:
-        P=[w for w in P if 42<(w[1]+w[3])/2<792]
+        P=[w for w in P if 42<(w[1]+w[3])/2<792]+[w for _,l in provas.linhas([w for w in P if 792<=(w[1]+w[3])/2<804]) for w in l if not re.search(r'IV/UFG|\w_\w|^\W*\d{0,3}\W*$|(?:Superior|M[ée]dio|T[ée]cnico|Fundamental)$',' '.join(z[4] for z in l))]
         if not P:continue
         LN=provas.linhas(P);cruza=sum(any(w[0]<W/2-3 and w[2]>W/2+3 for w in l) for _,l in LN)/max(1,len(LN));uma=cruza>.3
         for c in((0,) if uma else (0,1)):
             C=[w for w in P if uma or ((w[0]+w[2])/2>=W/2)==bool(c)]
             if not C:continue
-            col=provas.linhas(C);gs=sorted(round(b[0]-a[0],1) for a,b in zip(col,col[1:]) if 6<b[0]-a[0]<18);mg=max(cor*.95,min(gs[len(gs)//2],cor*1.6)) if gs else cor*1.1;xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-5,42,W-20 if c or uma else W/2-1,794));yp=None;fb=40
+            col=provas.linhas(C);gs=sorted(round(b[0]-a[0],1) for a,b in zip(col,col[1:]) if 6<b[0]-a[0]<18);mg=max(cor*.95,min(gs[len(gs)//2],cor*1.6)) if gs else cor*1.1;xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-5,42,W-20 if c or uma else W/2-1,805));yp=None;fb=40
             for y,l in col:
                 x=l[0][0]-L;t=' '.join(w[4] for w in l);h=max(w[3]-w[1] for w in l);y0=min(w[1] for w in l);gap=(y-yp) if yp is not None else 0;yp=y;f0=fb;fb=max(w[3] for w in l)
                 if y0<66 and re.search(r'IV/UFG|INSTITUTO VERBENA|CS/UFG|CONCURSO P[ÚU]BLICO$|PROCESSO SELETIVO$',t):yp=None;continue
                 if CAB.match(t) and (cur is None or len(cur['o'])==NA) and x<60:cur=None;cmd=[];uc=None;continue
+                if (cur is None or len(cur['o'])==NA) and re.fullmatch(r'\W*Quest(?:ões|ão)\s+(?:de\s+)?\d+\s*(?:a|à|e)\s*\d+\W*',t,re.I):cur=None;cmd=[];uc=None;continue
                 m=QQ.match(t)
                 if m:
                     if int(m[1])!=n+1 or n>=N:
@@ -143,7 +144,7 @@ def itens(pdf,N,NA):
                     continue
                 if cur is not None:
                     meio=alt and re.match(r'[a-zà-ú]',t) and not re.search(r'[.;:!?]$',cur['o'][-1])          # a alternativa parou no meio da frase
-                    novo=len(cur['o'])==NA and not meio and (gap>mg*1.45 or re.match(CEDO,t) and x<8)
+                    novo=len(cur['o'])==NA and not meio and (gap>mg*1.45 or re.match(CEDO,t) and x<8) or alt and x<12 and bool(re.match(r'(?:Leia|Observe|Considere|Analise|Use|Utilize)\b.{0,60}(?:responder|quest(?:ão|ões))',t))
                     if not novo:
                         if alt:
                             if gap>cor*2.6:cur['_f']='leitura'
@@ -233,6 +234,42 @@ def bate(cargo,texto):
     A=[w for w in MIN(cargo).split() if len(w)>2 and w not in('para','das','dos','area','cargo')];Z=set(MIN(texto).split())
     if not A:return True
     ok=sum(w in Z or any(difflib.SequenceMatcher(None,w,z).ratio()>.86 for z in Z if abs(len(z)-len(w))<3) for w in A);return ok/len(A)>=.75
+VOC={}
+def vocab(t):
+    if not VOC:
+        for a in sorted(glob.glob('questoes/*.json'))[::60][:90]:
+            for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}(?:-[A-Za-zÀ-ÿ]+)*',open(a,errors='ignore').read()):w=w.lower();VOC[w]=VOC.get(w,0)+1
+        VOC['']=1
+    for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}(?:-[A-Za-zÀ-ÿ]+)*',re.sub(r'- ','-\u2060',t)):w=w.lower();VOC[w]=VOC.get(w,0)+1
+CLIT=set('se lo la los las me te nos vos lhe lhes o a os as na no'.split());PREF=set('pós pré pró recém bem mal meio ex vice sem auto anti contra extra infra inter intra micro mini multi semi sobre sub super ultra além aquém guarda médico técnico sócio físico não'.split())
+def junta_hifen(t):
+    """palavra partida no fim da linha: "gestacio-nal" vira gestacional; "refere-se" e "médico-hospitalar" ficam"""
+    def f(m):
+        a,b=m[1],m[2];j=(a+b).lower();h=(a+'-'+b).lower()
+        if '-' in a or b.lower() in CLIT:return a+'-'+b
+        if VOC.get(j,0)>=1 and VOC.get(j,0)>=VOC.get(h,0):return a+b
+        if VOC.get(h,0) or a.lower() in PREF or VOC.get(a.lower(),0)>2 and VOC.get(b.lower(),0)>2:return a+'-'+b
+        return a+b
+    t=re.sub(r'([A-Za-zÀ-ÿ-]+)-\u2060([A-Za-zÀ-ÿ]+)',f,t).replace('\u2060','')
+    return DUPLA.search(t) and t or re.sub('[\U0001D400-\U0001D7FF]',lambda m:unicodedata.normalize('NFKC',m[0]),t)
+DUPLA=re.compile('([\U0001D400-\U0001D7FF])\\1')
+CASO=re.compile(r'\b(?:casos?|situa[çc][ãa]o|paciente|empresa|servidor(?:a|es)?|balan[çc]\w+|lan[çc]amento|saldos?|sexo (?:masculino|feminino)|anos de idade|Art(?:igo)?\.? ?\d)\b',re.I)
+ARTE=re.compile(r'\b(?:poemas?|poesia|versos?|estrofe|can[çc][ãa]o|letra d[ae]|m[úu]sica|cr[ôo]nica|conto|romance|charge|tirinha|tira|quadrinhos?|cartum|meme|propaganda|an[úu]ncio)\b',re.I)
+LING=('Língua Portuguesa','Língua Inglesa','Língua Espanhola')
+def separa(q):
+    """texto que é de outra pessoa (crônica, poema, letra, reportagem) não é copiado: fica o comando, e o botão leva à página do caderno.
+    1 = o texto estava antes da questão; 2 = estava dentro dela"""
+    T=q.get('tx') or '';n=len(T.split());cs=bool(CASO.search(T[:260]));x=0
+    if T and (re.search(r'\bTexto\s+(?:\d|[IVX]+)\b',T) or FONTE.search(T) or q.get('m') in LING or ARTE.search(T[:300]) or n>45 and not cs):x=1
+    P=[p for p in q['q'].split('\n') if p.strip()];L=re.match(r'\W*(?:Leia|Observe|Considere|Analise|Examine)\b[^\n]{0,90}',q['q'])
+    if not x and L and not CASO.search(L[0]):
+        k=sum(len(p.split()) for p in P[1:-1]) if len(P)>2 else 0;sab=re.search(r'\b(?:textos?|trechos?|fragmento|excerto|relato|reportagem|not[íi]cia|manchete|depoimento|cita[çc][ãa]o)\b',L[0]) or ARTE.search(L[0])
+        if len(P)>2 and (ARTE.search(L[0]) and k>8 or q.get('m') in LING and k>25 or sab and k>45 and not CASO.search(' '.join(P[1:-1])[:200])):q['q']=P[-1];x=2
+        elif len(P)<3 and sab and (len(q['q'].split())>70 or ARTE.search(L[0]) and len(q['q'].split())>45):
+            z=re.split(r'(?<=[.!?”"\]]) (?=[A-ZÀ-Ý])',P[-1])[-1]
+            q['q']=z if 25<len(z)<420 else 'Leia o texto no caderno da prova e responda.';x=2
+    if x:q['tx']='Texto de outro autor. Acesso em: caderno.'
+    return x
 def uma(f):
     b=pega(f['gab']);assert b[:5]==b'%PDF-','gabarito não é PDF';top,g=gabarito(b,not f.get('chk'))
     if not g or sorted(g)!=list(range(1,max(g)+1)):raise ValueError(f'gabarito com buraco ({len(g)})')
@@ -243,15 +280,22 @@ def uma(f):
     if not bate(f['cargo'],cp):raise ValueError('caderno de outro cargo: '+cp[:120])
     NA=5 if any(x=='E' for x in g.values()) or len(re.findall(r'\(E\) ',t))>N*.6 else 4;provas.NA[0]=NA;I,cortes=prova('/tmp/pdf.pdf',N,NA)
     if len(I)!=N:raise ValueError(f'{len(I)} questões de {N}')
-    TR=set()
+    TR=set();NC=set();vocab(t)
     for q in I:
         x=g[q['n']]
         if x in 'ABCDE':q['c']='ABCDE'.index(x)
         else:q.update(anu=1,c=None)
-        m=next((disciplina(s) for s,a,z in F if a<=q['n']<=z),'')
+        m=next((disciplina(s) if z-a<10 or not disciplina(s).startswith('Atual') else '' for s,a,z in F if a<=q['n']<=z),'')
         if m:q['m']=m
+        q['q']=junta_hifen(q['q']);q['o']=[junta_hifen(o) for o in q['o']]
+        if q.get('tx'):q['tx']=junta_hifen(q['tx'])
+        if DUPLA.search(q['q']+' '.join(q['o'])):q['_f']='leitura'
         if q.pop('_t',0):TR.add(q['n'])
         if len(q['o'])!=NA or not all(q['o']) or len(q['q'])<8:q['_f']='leitura'
+        x=separa(q)
+        if x:
+            TR.add(q['n'])
+            if x==2:NC.add(q['n'])
     rl=sum(q.get('_f')=='leitura' for q in I)
     if rl>max(6,N//4):raise ValueError(f'{rl} questões mal lidas')
     OP={q['n']:(q['q'],list(q['o'])) for q in I};LE={q['n'] for q in I if q.get('_f')!='leitura'};I,k=auto.completa(f,I,cortes)
@@ -260,6 +304,11 @@ def uma(f):
         if n in TR and n in LE and q.get('im') and q.get('pg') and all(OP[n][1]) and not auto.EST.search(' '.join([OP[n][0],*OP[n][1]])):
             q.pop('im');q['o']=OP[n][1];k['im']-=1
             try:os.remove(f"saida/img/{f['arq']}/{n}.webp")
+            except OSError:pass
+    for q in I:          # o recorte levaria junto o texto do outro autor
+        if q['n'] in NC and q.get('im'):
+            q.pop('im');k['im']-=1;q['pg']=q.get('pg') or cortes[2].get(q['n']) or 1;q['o']=OP[q['n']][1] if q['n'] in LE else ['']*NA
+            try:os.remove(f"saida/img/{f['arq']}/{q['n']}.webp")
             except OSError:pass
     return I,dict(k,q=len(I),**({'dt':dt} if dt else {}))
 def le(i,n):
