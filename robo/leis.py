@@ -142,7 +142,7 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Lei 5.010/1966':[(r'(?m)^\W*Art\. 75\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 75\.)','')],
+FIX={'Decreto-lei 1.027/1939':[(r'(?s)Este texto não substitui.*','Este texto não substitui o publicado no DOU')],'Lei 5.010/1966':[(r'(?m)^\W*Art\. 75\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 75\.)','')],
      'Decreto 9.579/2018':[(r'(?m)^\W*Art\. 89\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 89\.)','')],
      'Lei 9.615/1998':[(r'Arts\. 60 a arts\. 81','Arts. 60 a 81')],
      'Decreto 1.901/1996':[(r'(?m)^\W*(A Comissão Parlamentar Conjunta é o órgão)',r'Artigo 22\n\1')],
@@ -446,6 +446,8 @@ def main():
         if os.path.exists(f'lei-{x}.json'):os.remove(f'lei-{x}.json')
         rel.append(f'RETIRADA  {x}')
     json.dump(K,open('robo/leis_urls.json','w'),indent=0)
+    for G in S['grupos']:
+        if G['nome']=='Emendas Constitucionais':G['itens'].sort(key=lambda i:int(re.search(r'(\d+)/',i[1])[1]))
     json.dump(S,open('leis.json','w'),ensure_ascii=False,separators=(',',':'))
     try:
         import paginas;print('páginas:',paginas.gera())
