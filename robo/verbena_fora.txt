@@ -308,34 +308,311 @@ pulado: Processo Seletivo da Comissão de Residência Médica da Faculdade de Me
 pulado: Processo Seletivo da Comissão de Residência Multiprofissional em Saúde do Hospital das Clí
 pulado: Curso Corrigindo Redações na UFG
 2026 sem gabarito final: CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE SÃO LUÍS DE MONTES BELOS/GO - 2026 https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/ | 
+2026 sem gabarito final: CONCURSO PÚBLICO DA SECRETARIA DE EDUCAÇÃO DA PREFEITURA MUNICIPAL DE APARECIDA  https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/ | 
+2026 sem gabarito final: CONCURSO PÚBLICO DA CÂMARA MUNICIPAL DE PIRES DO RIO-GO https://sistemas.institutoverbena.ufg.br/2026/concurso-camara-pires-do-rio/ | 
+2026 sem o endereço do concurso: CONCURSO PÚBLICO DA CÂMARA MUNICIPAL DE MUTUNÓPOLIS - GO
+2026 sem o endereço do concurso: CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE MINAÇU - GO
 2026 sem o endereço do concurso: SEBRAE/GO Nº 01/2026 - TRAINEE
+2026 sem o endereço do concurso: CONCURSO PUBLICO DA PREFEITURA MUNICIPAL DE SÃO MIGUEL DO ARAGUAIA - GO
+2026 sem o endereço do concurso: CONCURSO PUBLICO DA PREFEITURA MUNICIPAL DE BURITI ALEGRE - GO
+2026 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA - 2026
+2026 sem o endereço do concurso: CONCURSO PÚBLICO DA CÂMARA MUNICIPAL DE IPAMERI - GO
+2026 sem o endereço do concurso: CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE PORANGATU - GO
 2026 sem o endereço do concurso: PROCESSO SELETIVO PRONERA SUPLEMENTAR 2026
+2026 sem o endereço do concurso: PROCESSO SELETIVO PRONERA 2026
+2026 sem o endereço do concurso: CREDENCIAMENTO DE COLABORADORES(AS) UFG - 2026
+2026 sem o endereço do concurso: PROCESSO SELETIVO LEDOC 2026
+2026 sem o endereço do concurso: CORRA CAMPUS UFG 2026
 2026 sem o endereço do concurso: PSS PREFEITURA APARECIDA DE GOIÂNIA - 2026
+2026 sem o endereço do concurso: Instituto Verbena IV/UFG - 2026
+2025 sem o endereço do concurso: CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE VALPARAÍSO DE GOIÁS - CRONOGRAMA C
+2025 Prefeitura de Senador Canedo: Agente Educacional: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente Administrativo: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Controle Interno: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Procuradoria: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Saúde - Técnico de Enfermagem: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Saúde - Técnico em Imobilização Ortopédica: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Saúde - Técnico em Laboratório: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Saúde - Técnico em Prótese Dentária: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente de Saúde - Técnico em Radiologia: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Assistente Educacional: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Auxiliar de Saúde Bucal: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Educador Social: 0 gabaritos
+2025 Prefeitura de Senador Canedo: Analista Administrativo: 0 gabaritos
+2025 sem o endereço do concurso: CONCURSO PÚBLICO DA GUARDA MUNICIPAL DA PREFEITURA MUNICIPAL DE VALPARAÍSO DE GOIÁS - GO
+2025 Câmara Municipal de Goiânia: Médico do Trabalho: 0 gabaritos
+2025 sem o endereço do concurso: PSS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA DE CIDADE OCIDENTAL
+2025 sem o endereço do concurso: Instituto Verbena IV/UFG - 2025
+2025 sem o endereço do concurso: Processo Seletivo do SEBRAE/GO - 05/2025
+2025 sem o endereço do concurso: Processo Seletivo do SEBRAE/GO - 02/2025
+2025 sem o endereço do concurso: Processo Seletivo do SEBRAE/GO - 03/2025
+2025 sem o endereço do concurso: Processo Seletivo do SEBRAE/GO - 04/2025
+2025 sem gabarito final: Seleção de Monitor(a) - PET - Saúde/I&SD 2025 a 2027 - Suplementar https://sistemas.institutoverbena.ufg.br/2025/pet-suplementar/ | 
 2025 sem gabarito final: Seleção de Monitor(a) - PET - Saúde/I&SD 2025 a 2027 https://sistemas.institutoverbena.ufg.br/2025/pet/ | 
+2025 Prefeitura de Itumbiara: Analista Ambiental: 0 gabaritos
+2025 Prefeitura de Itumbiara: Assistente Social: 0 gabaritos
+2025 Prefeitura de Itumbiara: Especialista em Controle Interno: 0 gabaritos
+2025 Prefeitura de Itumbiara: Inspetor Escolar: 0 gabaritos
+2025 Prefeitura de Itumbiara: Procurador Municipal: 0 gabaritos
+2025 Prefeitura de Itumbiara: Psicólogo: 0 gabaritos
+2025 Prefeitura de Flores de Goiás: Prova Objetiva - Para todos os cargos de Nível Fundamental I: 0 gabaritos
+2025 Prefeitura de Flores de Goiás: Prova Objetiva - Para todos os cargos de Nível Fundamental C: 0 gabaritos
+2025 sem gabarito final: PROCESSO SELETIVO COMPLEMENTAR UFG - 2025 https://sistemas.institutoverbena.ufg.br/2025/ps-complementar-ufg/ | Comunicado que Informa Prazo, Local e Ho / Comunicado que Informa Prazo, Local e Ho / Relação dos(as) Candidatos(as) Habilitad / Relação dos(as) Candidatos(as) Habilitad / Relação dos(as) Candidatos(a
+2025 CREDENCIAMENTO DE COLABORADORES(AS) EM PROJETO DE PESQUISA ENVOLVENDO  https://sistemas.institutoverbena.ufg.br/2025/ps-colaboradores-ps-ufg/ <HTTPError 403: 'Forbidden'>
 2025 sem gabarito final: PROCESSO SELETIVO LEDOC 2025 https://sistemas.institutoverbena.ufg.br/2025/ps-ledoc/ | Relação dos(as) candidatos(as) aprovados / Relação dos(as) candidatos(as) aprovados / Relação dos(as) candidatos(as) aprovados / Relação dos(as) candidatos(as) aprovados / Relação dos(as) candidatos(a
+2024 sem o endereço do concurso: Instituto Verbena IV/UFG - 2024
+2024 sem o endereço do concurso: CORRA CAMPUS UFG 2024
+2024 Tribunal de Justiça de Goiás: Analista Judiciário - Oficial de Justiça: 0 gabaritos
+2024 Tribunal de Justiça de Goiás: Analista Judiciário - Área Especializada - Analista de Siste: 0 gabaritos
+2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA BOLSISTA SETOR PEDAGÓGICA
+2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA BOLSISTA LOGÍSTICA - RECENTE
+2024 sem o endereço do concurso: INTERNO - IFNMG
 2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA ASSISTENTE FINANCEIRO, ASSISTENTE PEDAGÓGICO E ANALIST
+2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA BOLSISTA PEDAGÓGICO
+2024 Câmara Municipal de Palmeiras de Goiás: Auxiliar Administrativo: 0 gabaritos
+2024 Câmara Municipal de Palmeiras de Goiás: Motorista: 0 gabaritos
+2024 Câmara Municipal de Palmeiras de Goiás: Recepcionista: 0 gabaritos
+2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA BOLSISTA DE LOGÍSTICA - SUPLEMENTAR
+2024 sem o endereço do concurso: INTERNO
+2024 sem o endereço do concurso: PROCESSO SELETIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA - MAPA - 2024
 2024 sem o endereço do concurso: PROCESSO SELETIVO INSTITUTO VERBENA COORDENADOR DE LOGÍSTICA
+2024 Instituto Federal do Norte de Minas Gerais Docente: Administração: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Agrimensura: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Educação Física: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Engenharia Civil: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Engenharia de Minas: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Engenharia Elétrica: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Filosofia: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Geografia: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: História: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Língua Portuguesa: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Língua Portuguesa/Língua Inglesa: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Matemática: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Medicina Veterinária: Clínica e Cirurgia de Grandes Animais: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Química: 0 gabaritos
+2024 Instituto Federal do Norte de Minas Gerais Docente: Sociologia: 0 gabaritos
+2024 Instituto Federal Goiano: Administração - Administração - Campos Belos-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Administração - Gestão do Agronegócio - Cristalina- GO: 0 gabaritos
+2024 Instituto Federal Goiano: Administração - Administração - Posse-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Agronomia - Fitopatologia / Microbiologia Agrícola / Tecnolo: 0 gabaritos
+2024 Instituto Federal Goiano: Agronomia - Plantas Daninhas - Urutaí-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Artes - Ensino de Artes - Rio Verde-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Biologia - Biologia - Campos Belo-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Biologia - Biologia geral / Ecologia / Gestão Ambiental / Zo: 0 gabaritos
+2024 Instituto Federal Goiano: Biologia I - Biologia Geral/ Biologia Celular/ Biologia Mole: 0 gabaritos
+2024 Instituto Federal Goiano: Biologia II - Biologia Geral/ Zoologia/ Fisiologia Animal/ A: 0 gabaritos
+2024 Instituto Federal Goiano: Biologia III - Biologia Geral/ Botânica / Ecologia - Posse-G: 0 gabaritos
+2024 Instituto Federal Goiano: Ciências Contábeis - Ciências Contábeis - Posse-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Educação Física - Educação Física / Lutas / Academia / Recre: 0 gabaritos
+2024 Instituto Federal Goiano: Engenharia Elétrica - Engenharia Elétrica com foco em Tecnol: 0 gabaritos
+2024 Instituto Federal Goiano: Filosofia - Filosofia - Ceres-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Física - Física / Ensino de Física - Ceres-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Geografia - Geografia / Geologia / Paleontologia - Urutaí-GO: 0 gabaritos
+2024 Instituto Federal Goiano: História - História / Humanidades - Cristalina-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Informática - Análise / Projeto/ Desenvolvimento de Software: 0 gabaritos
+2024 Instituto Federal Goiano: Informática - Informática - Posse-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Informática 1 - Desenvolvimento Web / Banco de Dados /Engenh: 0 gabaritos
+2024 Instituto Federal Goiano: Informática 2 - Automação e Controle / Internet das Coisas /: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens - Língua Portuguesa / Língua Inglesa - Campos Bel: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens 1 - Língua Portuguesa / Literatura - Cristalina-G: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens 2 - Língua Portuguesa / Literatura / Língua Ingle: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens - Língua Portuguesa / Língua Inglesa - Ipameri-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens - Língua Portuguesa / Língua Inglesa - Iporá-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens - Língua Portuguesa / Língua Inglesa - Morrinhos-: 0 gabaritos
+2024 Instituto Federal Goiano: Linguagens - Língua Portuguesa / Língua Inglesa / Literatura: 0 gabaritos
+2024 Instituto Federal Goiano: Matemática - Matemática - Campos Belos-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Matemática - Matemática / Estatística - Cristalina-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Matemática - Matemática - Ipameri-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Medicina Veterinária 2 - Clínica Cirúrgica Animal - Urutaí-G: 0 gabaritos
+2024 Instituto Federal Goiano: Nutrição 1 - Nutrição e Saúde / Nutrição Clínica - Urutaí-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Nutrição 2 - Nutrição e Saúde Pública / Alimentação Coletiva: 0 gabaritos
+2024 Instituto Federal Goiano: Química - Físico-Química (Termodinâmica / Cinética / Eletroq: 0 gabaritos
+2024 Instituto Federal Goiano: Sociologia - Humanidades - Morrinhos-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Sociologia - Sociologia - Ceres-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Sociologia - Sociologia - Iporá-GO: 0 gabaritos
+2024 Instituto Federal Goiano: Zootecnia 2 - Melhoramento Genético / Estatística / Ruminant: 0 gabaritos
+2024 Instituto Federal Goiano: Zootecnia - Zootecnia - Posse-GO: 0 gabaritos
+2024 nada casou: CONCURSO PÚBLICO INSTITUTO FEDERAL GOIANO - PROFESSOR ['https://sistemas.institutoverbena.ufg.br/2024/concurso-ifgoiano-docente/sistema/provas_gabaritos/Respostas_esperadas_finais_IF%20GOIANO%20PROFESSOR.html']
+2024 sem o endereço do concurso: TCE GO - Hora especializada
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 03/2024 - ANALISTA TÉCNICO I - ANÁPOLIS https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n3/ | 
 2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 04/2024 - ANALISTA TÉCNICO I - SÃO LUIS DE MONTES BELO https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n4/ | 
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 05/2024 - ANALISTA TÉCNICO I - LUZIÂNIA https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n5/ | 
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 06/2024 - ANALISTA TÉCNICO I - POSSE https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n6/ | 
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 07/2024 - ANALISTA TÉCNICO I - JATAÍ https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n7/ | 
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 08/2024 - ANALISTA TÉCNICO I - RIO VERDE https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n8/ | 
+2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 09/2024 - ANALISTA TÉCNICO I - CATALÃO https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n9/ | 
 2024 sem gabarito final: SEBRAE - GO COMUNICADO Nº 10/2024 - ANALISTA TÉCNICO I - CALDAS NOVAS https://sistemas.institutoverbena.ufg.br/2024/sebrae-go-n10/ | 
-2023 IF Goiano para Técnico Administrativo em Educação: Contador: 0 gabaritos
+2024 sem o endereço do concurso: PROCESSO SELETIVO DE SUPERVISORES ACADÊMICOS DO PROJETO MAIS MÉDICOS PARA O BRASIL SOB RES
+2024 sem gabarito final: PROCESSO SELETIVO COMPLEMENTAR UFG - 2024 https://sistemas.institutoverbena.ufg.br/2024/ps-complementar-ufg/ | Link do Formulário de Pré-cadastro para  / Link do Formulário de Pré-cadastro para  / Definição do Semestre de Ingresso dos(as / Definição do Semestre de Ingresso dos(as / Relação dos(as) Candidatos(a
+2024 sem gabarito final: CONCURSO PÚBLICO MUNICIPAL DE RIO BRANCO - AC https://sistemas.institutoverbena.ufg.br/2024/concurso-rio-branco/ | 
+2024 sem gabarito final: PROCESSO SELETIVO LEDOC SUPLEMENTAR - 2024 https://sistemas.institutoverbena.ufg.br/2024/ps-ledoc-suplementar/ | Relação dos(as) Candidatos(as) Aprovados / Relação dos(as) Candidatos(as) Aprovados
+2024 Municipal da Cidade de Posse: Executor Administrativo: 0 gabaritos
+2024 Municipal da Cidade de Posse: Fiscal de Meio Ambiente: 0 gabaritos
+2024 Municipal da Cidade de Posse: Fiscal de Obras: 0 gabaritos
+2024 Municipal da Cidade de Posse: Fiscal de Tributos Municipais: 0 gabaritos
+2024 Municipal da Cidade de Posse: Assistente Social: 0 gabaritos
+2024 Municipal da Cidade de Posse: Cirurgião Dentista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Enfermeiro: 0 gabaritos
+2024 Municipal da Cidade de Posse: Farmacêutico/Bioquímico: 0 gabaritos
+2024 Municipal da Cidade de Posse: Fisioterapeuta: 0 gabaritos
+2024 Municipal da Cidade de Posse: Fonoaudiólogo: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Anestesista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Cardiologista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Clínico Geral: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Neurologista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Ortopedista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Pediatra: 0 gabaritos
+2024 Municipal da Cidade de Posse: Médico Psiquiatra: 0 gabaritos
+2024 Municipal da Cidade de Posse: Nutricionista: 0 gabaritos
+2024 Municipal da Cidade de Posse: Professor: 0 gabaritos
+2024 Municipal da Cidade de Posse: Psicólogo: 0 gabaritos
+2024 Poder Judiciário do Estado do Acre: Técnico Judiciário - Técnico Judiciário: 0 gabaritos
+2024 Poder Judiciário do Estado do Acre: Analista Judiciário - Oficial de Justiça: 0 gabaritos
+2024 sem gabarito final: PROCESSO SELETIVO EAD UFCAT - 2024 https://sistemas.institutoverbena.ufg.br/2024/ps-ead-ufcat/ | Link de acesso para a sala da entrevista / Link de acesso para a sala da entrevista / Relação dos(as) candidatos(as) convocado / Relação dos(as) candidatos(as) convocado / Resultado Final do Processo 
+2024 sem gabarito final: PROCESSO SELETIVO EAD UFG - 2024 https://sistemas.institutoverbena.ufg.br/2024/ps-ead-ufg/ | Upload da Documentação de Matrícula dos( / Upload da Documentação de Matrícula dos( / Upload da Documentação de Matrícula dos( / Upload da Documentação de Matrícula dos( / Upload da Documentação de Ma
+2024 sem o endereço do concurso: CONCURSO PÚBLICO PORTO ALEGRE - GUARDA CIVIL MUNICIPAL 2024
+2023 sem gabarito final: PROCESSO SELETIVO SUPLEMENTAR DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA - MAPA https://sistemas.institutoverbena.ufg.br/2023/ps-mapa-suplementar/ | Resultado Preliminar do Processo Seletiv / Resultado Preliminar da Análise Curricul
+2023 Ministério Público do Acre: Analista Ministerial - Análise de Sistemas: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Arquitetura: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Ciências Contábeis: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Comunicação Social: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Direito: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Engenharia Ambiental: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Engenharia Civil: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Estatística: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Pedagogia: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Psicologia: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Serviço Social: 0 gabaritos
+2023 Ministério Público do Acre: Analista Ministerial - Tecnologia da Informação: 0 gabaritos
+2023 sem gabarito final: CONCURSO PÚBLICO PROFESSOR MAGISTÉRIO SUPERIOR - UFR - 2023 https://sistemas.institutoverbena.ufg.br/2023/concurso-ufr-professor/ | Resultado Final da Prova de Títulos - AC / Resultado Final da Prova de Títulos - AC / Resultado Final da Prova de Títulos - N / Resultado Final da Prova de Títulos - N / Resultado Final da Prova Didát
+2023 sem gabarito final: PROCESSO SELETIVO COMPLEMENTAR UFG - 2023/2 https://sistemas.institutoverbena.ufg.br/2023/ps-complementar-ufg-2/ | Datas e horários da matrícula presencial / Datas e horários da matrícula presencial / Datas e Horários da Matrícula Presencial / Datas e Horários da Matrícula Presencial / Formulário de Pré-cadastro p
+2023 Instituto Federal Goiano: Contador: 0 gabaritos
+2023 sem o endereço do concurso: CONSELHO TUTELAR DE GOIÂNIA
+2023 sem o endereço do concurso: CONSELHO TUTELAR DE SENADOR CANEDO
+2023 sem o endereço do concurso: CONCURSO SANTA HELENA DE GOIÁS 2023
+2023 sem o endereço do concurso: PLANEJAMENTO E EXECUÇÃO DE SERVIÇOS TÉCNICOS ESPECIALIZADOS DO IV UFG 2023
+2023 sem gabarito final: PROCESSO SELETIVO EAD UFG - 2023 https://sistemas.institutoverbena.ufg.br/2023/ps-ead-ufg/ | Declarações de Comprovação de Renda / Declarações de Comprovação de Renda / Link do Formulário de Pré-cadastro para  / Link do Formulário de Pré-cadastro para  / Link do Formulário de Pré-cadastro par
+2022 sem gabarito final: PROCESSO SELETIVO SEBRAE/GO - nº 06/2023 https://sistemas.institutoverbena.ufg.br/2022/sebrae-go/ | Resultado Final da Prova Discursiva / Resultado Final da Prova Discursiva / Resultado Preliminar da Prova Discursiva / Resultado Preliminar da Prova Discursiva / Relação dos(as) Candidatos(as) que ter
+2022 sem o endereço do concurso: PROCESSO SELETIVO SEBRAE/GO - nº 05/2022
 2022 nada casou: CONCURSO PARA PROFESSOR DO ENSINO BÁSICO, TÉCNICO E TECNOLÓGICO DO IFG ['https://sistemas.institutoverbena.ufg.br/2022/concurso-ifg-docente/sistema/provas_gabaritos/respostas_esperadas_final_IFG_Professor.html']
+2022 sem gabarito final: PROCESSO SELETIVO EAD UFCAT - 2023 https://sistemas.institutoverbena.ufg.br/2022/ps-ead-ufcat/ | Relação dos(as) Candidatos(as) Convocado / Relação dos(as) Candidatos(as) Convocado / Resultado Final do Processo Seletivo - P / Resultado Final do Processo Seletivo - P / Resultado Final do Processo 
+2022 sem gabarito final: IFG - Chamada Pública - ÁREAS ESPECÍFICAS - Professor - 2022 https://sistemas.institutoverbena.ufg.br/2022/concurso-ifg-banca/ | 
 2022 Prefeitura de Goiânia: Agente de Apoio Educacional: 0 gabaritos
+2022 sem o endereço do concurso: CONCURSO TRIBUNAL DE JUSTIÇA DE ESTADO DE GOIÁS - JUIZ SUBSTITUTO - PROVA DISCURSIVA - 202
 2022 sem o endereço do concurso: CONCURSO TRIBUNAL DE JUSTIÇA DE ESTADO DE GOIÁS - JUIZ SUBSTITUTO - SENTENÇA CÍVEL - 2022
+2022 sem o endereço do concurso: CONCURSO TRIBUNAL DE JUSTIÇA DE ESTADO DE GOIÁS - JUIZ SUBSTITUTO - SENTENÇA CRIMINAL - 20
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA SELEÇÃO DE PESSOAL DAS ESCOLAS DO FUTURO EM  https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-escolas-do-futuro-3aselecao/ | 
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área Judiciária - Tipo 1: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área Judiciária - Tipo 2: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área Judiciária - Tipo 3: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área Judiciária - Tipo 4: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área de Apoio Judiciário e Administrat: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área de Apoio Judiciário e Administrat: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área de Apoio Judiciário e Administrat: 0 gabaritos
+2021 Tribunal de Justiça de Goiás: Analista Judiciário - Área de Apoio Judiciário e Administrat: 0 gabaritos
+2021 nada casou: CONCURSO TRIBUNAL DE JUSTIÇA DE ESTADO DE GOIÁS - 2021 ['https://sistemas.institutoverbena.ufg.br/2021/tj-go/sistema/provas_gabaritos/provas_gabaritos_final_TJ-GO.html']
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA SELEÇÃO DE PESSOAL DAS ESCOLAS DO FUTURO DO  https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-escolas-do-futuro-2aselecao/ | 
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE EMPREGADOS - COTEC - SEGUNDA  https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-cotec-administrativo-2aselecao/ | Anexo III - Análise Curricular - Comprov / Anexo III - Análise Curricular - Comprov
 2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR - COTEC - SEGUNDA S https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-cotec-professor-2aselecao/ | Anexo III - Análise Curricular - Comprov / Anexo III - Análise Curricular - Comprov
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA FORMAÇÃO DO CORPO SINFÔNICO E TÉCNICO DA ORQ https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-orquestra/ | 
+2021 sem o endereço do concurso: PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR - COTEC
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE EMPREGADOS - COTEC https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-cotec-administrativo/ | Anexo III - Análise Curricular - Comprov / Anexo III - Análise Curricular - Comprov
+2021 sem gabarito final: PROCESSO SELETIVO SIMPLIFICADO PARA SELEÇÃO DE PESSOAL DAS ESCOLAS DO FUTURO DO  https://sistemas.institutoverbena.ufg.br/2021/ps-simplificado-escolas-do-futuro/ | 
+2020 Prefeitura de Goiânia: Agente de Apoio Educacional: 0 gabaritos
 2020 sem gabarito final: CONCURSO PÚBLICO DA CÂMARA MUNICIPAL DE GOIÂNIA - PcD https://sistemas.institutoverbena.ufg.br/2020/concurso-camara-goiania/ | Anexo IV - Programa das Provas
-2019 sem gabarito final: CONCURSO PÚBLICO PREFEITURA MUNICIPAL DE INHUMAS https://sistemas.institutoverbena.ufg.br/2019/concurso-inhumas/ | Anexo IV - Programa das Provas / Provas e gabaritos
+2020 sem o endereço do concurso: UNIRG - PROCESSO SELETIVO 2020-1
+2020 sem o endereço do concurso: LEDOC - 2020
+2019 sem o endereço do concurso: PROGRAMA QUALIFICAR 2019
+2019 sem gabarito final: CONCURSO PÚBLICO PREFEITURA DE ANÁPOLIS https://sistemas.institutoverbena.ufg.br/2020/concurso-anapolis/ | Anexo IV - Programa das Provas / Prova, Gabarito Preliminar e Oficial / Anexo IV - Programa das Provas
+2019 sem o endereço do concurso: PROCESSO SELETIVO EM BIOQUÍMICA E BIOLOGIA CELULAR
+2019 sem o endereço do concurso: PROCESSO SELETIVO EM FARMACOLOGIA
+2019 sem o endereço do concurso: CONSELHO TUTELAR
+2019 sem gabarito final: TÉCNICO ADMINISTRATIVO EM EDUCAÇÃO - UFG 2019 https://sistemas.institutoverbena.ufg.br/2019/concurso-ta-ufg/ | Anexo IV - Programa das Provas / Anexo VI - Cargos e Número Máximo de Can / Provas e gabaritos / Provas, Gabaritos e Respostas Esperadas  / Provas, Gabaritos e Respostas Esperadas 
+2019 CONCURSO PÚBLICO PREFEITURA MUNICIPAL DE GOIANIRA https://sistemas.institutoverbena.ufg.br/2019/concurso-goianira/ <HTTPError 500: 'Internal Server Error'>
+2019 sem o endereço do concurso: UNIRG - PROCESSO SELETIVO
 2019 sem gabarito final: PRONERA https://sistemas.institutoverbena.ufg.br/2019/pronera/ | Anexo IV - Programa das Provas / Relação dos Candidatos Aprovados em 2ª C / Relação dos Candidatos Aprovados em 1ª C / Relação Final das notas das Provas Objet / Resultado Preliminar das notas das Pro
+2019 sem o endereço do concurso: PROFIAP
+2019 sem gabarito final: IF Goiano - 2019 https://sistemas.institutoverbena.ufg.br/2019/if_goiano/ | Anexo IV - Programa das Provas / Provas e gabaritos / Provas e Gabaritos Preliminares / Resultado Final da Prova Objetiva
+2019 VHCE 2019 https://sistemas.institutoverbena.ufg.br/2019/ps_vhce/ <HTTPError 500: 'Internal Server Error'>
+2019 LETRAS LIBRAS 2019 https://sistemas.institutoverbena.ufg.br/2019/ps_ufginclui_libras/ <HTTPError 500: 'Internal Server Error'>
+2019 LEDOC - 2019 https://sistemas.institutoverbena.ufg.br/2019/ledoc/ <HTTPError 500: 'Internal Server Error'>
 2019 PROCESSO SELETIVO PARA PREENCHIMENTO DE VAGAS 2019 https://sistemas.institutoverbena.ufg.br/2018/preenchimento_2018_2/ <HTTPError 500: 'Internal Server Error'>
+2018 sem o endereço do concurso: SELEÇÃO DE PROFESSORES E ESTUDANTES PARA O PIBID
+2018 sem o endereço do concurso: Evento comemorativo - 58 anos UFG
+2018 sem gabarito final: CONCURSO PÚBLICO PARA GUARDA CIVIL E PROCURADOR JURÍDICO - JATAÍ https://sistemas.institutoverbena.ufg.br/2018/concurso_prefeitura_jatai/ | Anexo IV - Programa das provas / Anexo VI - Modelo de atestado médico par / Curso de Formação - Cronograma de Realiz / Provas Objetivas e Prova Discursiva, Gab
+2018 sem gabarito final: CONCURSO PÚBLICO DA CÂMARA MUNICIPAL DE GOIÂNIA https://sistemas.institutoverbena.ufg.br/2018/concurso_camara_goiania/ | Anexo IV - Programa das provas / Provas e gabaritos / Resultado Final do Concurso - Cargos com / Resultado Final do Concurso - Cargos com / Resultado Preliminar do Concurso - Cargo / Resultado Prelimi
+2018 sem gabarito final: LEDOC - Processo Seletivo Suplementar - Regional Goiás https://sistemas.institutoverbena.ufg.br/2018/ledoc_extra_goias/ | 
 2018 sem gabarito final: LEDOC - Processo Seletivo Suplementar - Regional Catalão https://sistemas.institutoverbena.ufg.br/2018/ledoc_extra/ | 
+2018 sem gabarito final: CONCURSO PARA TAE-UFG - 2018 https://sistemas.institutoverbena.ufg.br/2018/concurso_ta_ufg/ | Anexo IV - Programa das Provas - Retific / Anexo VII - Cargos, nível de classificaç / Provas e gabaritos / Resultado Final da Prova Teórico-Prática / Resultado Final da Prova Teórico-Prática / Prelimi
+2018 sem gabarito final: PS2018 - LETRAS: LIBRAS (EXCLUSIVO PARA CANDIDATOS SURDOS) https://sistemas.institutoverbena.ufg.br/2018/ps2018_1_libras/ | Resultado Final do Processo Seletivo e R / Gabarito Final / Gabarito Preliminar / Local de Prova / Anexo II - Programa e relação das obras  / Resultado Final do Processo Seletivo e R / Gabarito Final 
+2018 sem o endereço do concurso: PS2018 - UFG INCLUI - VAGAS EXTRAS PARA INDÍGENAS E NEGROS QUILOMBOLAS
+2018 sem gabarito final: CONCURSO SANEAGO https://sistemas.institutoverbena.ufg.br/2018/saneago/ | Anexo IV - Programa das Provas - Retific / Anexo V - Modelo de atestado médico para / Provas e gabaritos / Gabarito Final da Prova Objetiva - 18/03 / Provas e Gabaritos - 04/03 / Resultado Final da Pr
+2018 sem gabarito final: PROCESSO SELETIVO PARA PREENCHIMENTO DE VAGAS 2018 https://sistemas.institutoverbena.ufg.br/2018/preenchimento/ | Vista Provas Arquitetura e Urbanismo / Local de Prova - VHCE / Clique aqui para visualizar o local de p / Anexo IX – Programas das provas de Verif
 2017 sem gabarito final: APARECIDAPREV https://sistemas.institutoverbena.ufg.br/2017/concurso_aparecidaprev/ | Anexo IV - Programa das Provas Retificad / Provas e gabaritos / Resultado Final da Prova Objetiva / Resultado Preliminar da Prova Objetiva / Anexo IV - Programa das Provas
+2017 sem gabarito final: CONCURSO PÚBLICO - CÂMARA MUNICIPAL DE ANÁPOLIS https://sistemas.institutoverbena.ufg.br/2017/concurso_anapolis_camaradevereadores/ | Provas e gabaritos / Boletim de Desempenho da Prova Objetiva / Resultado Final da Prova Objetiva / Resultado Preliminar da Prova Objetiva / Provas e Gabaritos
+2017 sem gabarito final: PROCESSO SELETIVO PARA JUÍZES LEIGOS DO TJGO - 2017 https://sistemas.institutoverbena.ufg.br/2017/concurso_tjgo_juizesleigos/ | Resultado Final da Prova Objetiva / Resultado Preliminar da Prova Objetiva / Prova e Gabaritos / Clique aqui para visualizar a prova. / Clique aqui para visualizar o Gabarito P / Clique aqui para visu
+2017 sem gabarito final: PROCESSO SELETIVO EAD - UAB/UFG - 2017/2 https://sistemas.institutoverbena.ufg.br/2017/ps_ead/ | Anexo V - Formulários para comprovação d
+2017 sem gabarito final: CONCURSO CELG-GT https://sistemas.institutoverbena.ufg.br/2017/celg_gt/ | Resultado da Prova de Capacidade Física / Resultado da Prova Discursiva / Resultado da Prova Objetiva / Relação dos Candidatos que terão a Prova / Convocação para Prova de Capacidade Físi / Provas e G
 2017 sem o endereço do concurso: PROFIAP
+2017 PS2017 - LETRAS: LIBRAS (EXCLUSIVO PARA CANDIDATOS SURDOS) https://sistemas.institutoverbena.ufg.br/2017/ps2017_libras/ <HTTPError 500: 'Internal Server Error'>
+2017 PS2017 - UFG INCLUI - VAGAS EXTRAS PARA INDÍGENAS E NEGROS QUILOMBOLAS https://sistemas.institutoverbena.ufg.br/2017/ps2017_ufginclui/ <HTTPError 500: 'Internal Server Error'>
+2017 sem gabarito final: CONCURSO TECNICO ADMINISTRATIVO EM EDUCACAO - UFG 2017 https://sistemas.institutoverbena.ufg.br/2017/concurso_ta_ufg/ | Solicitação de Condições Especiais para  / Provas e gabaritos / Comunicado - Entomologia - Data da prova / Resultado Final da Prova Teórico-Prática / Resultado Final da Prova Objetiva / Comunicado - E
+2017 sem gabarito final: UNIRG - TA https://sistemas.institutoverbena.ufg.br/2017/concurso_ta_unirg/ | Solicitação de Condições Especiais para  / Provas e gabaritos / Resultado Final da Prova Objetiva - Com  / Gabaritos finais - Retificados / Resultado Preliminar da Prova Objetiva C / Provas e Gabarito
+2017 sem o endereço do concurso: PROCESSO SELETIVO - UNIRG
 2017 PREENCHIMENTO DE VAGAS NA UFG https://sistemas.institutoverbena.ufg.br/2017/preenchimento_2017_1/ <HTTPError 500: 'Internal Server Error'>
-2016 sem gabarito final: CONCURSO PREFEITURA DE GOIÂNIA EDUCAÇÃO - ASSISTENTE ADMINISTRATIVO EDUCACIONAL  https://sistemas.institutoverbena.ufg.br/2016/concurso_prefgyn_educacao/ | Solicitação de Condições Especiais para  / Provas e gabaritos
+2016 sem o endereço do concurso: PROFIAP
+2016 PROCESSO SELETIVO UFG - 2016-2 https://sistemas.institutoverbena.ufg.br/2016/ps2016_2/ <HTTPError 500: 'Internal Server Error'>
+2016 sem gabarito final: CONCURSO PÚBLICO PARA PREFEITURA DE CALDAS NOVAS 2016 - SECRETARIA MUNICIPAL DE  https://sistemas.institutoverbena.ufg.br/2016/concurso_caldas_novas_saude/ | Provas e gabaritos / Anexo IV - programa das provas
+2016 sem o endereço do concurso: UNIRG - 2016
+2016 sem gabarito final: CONCURSO PREFEITURA DE GOIÂNIA EDUCAÇÃO - AGENTE DE APOIO EDUCACIONAL - 6º ano c https://sistemas.institutoverbena.ufg.br/2016/concurso_prefgyn_educacao/ | Solicitação de Condições Especiais para  / Provas e gabaritos
+2016 PROCESSO SELETIVO 2016-1 UFG https://sistemas.institutoverbena.ufg.br/2016/ps2016_1/ <HTTPError 500: 'Internal Server Error'>
+2016 sem gabarito final: AUDITOR DE TRIBUTOS DO MUNICÍPIO DE GOIÂNIA https://sistemas.institutoverbena.ufg.br/2016/concurso_prefgyn_auditor/ | Provas e Gabaritos / Resultado da 1ª Fase dos candidatos apro / Resultado da 1ª Fase dos candidatos apro / Clique aqui para visualizar o RESULTADO  / Clique aqui para visualizar o detalhamen / Clique 
+2016 PROCESSO SELETIVO PARA PREENCHIMENTO DE VAGAS UFG 2016 https://sistemas.institutoverbena.ufg.br/2016/preenchimento/ <HTTPError 500: 'Internal Server Error'>
 2015 sem gabarito final: CONCURSO PÚBLICO PARA PREFEITURA DE CALDAS NOVAS 2015 https://sistemas.institutoverbena.ufg.br/2015/concurso_caldas_novas_adm/ | Provas e Gabaritos / Anexo III - Programa das provas / Provas do dia 10/01/2016 - NIVEL MÉDIO
+2015 sem gabarito final: PROCESSO SELETIVO PARA 2ª TURMA DE DIREITO PARA BENECICIÁRIOS DA REFORMA AGRÁRIA https://sistemas.institutoverbena.ufg.br/2015/pronera/ | Resultado da Prova Objetiva / Clique aqui para visualizar o resultado  / Vista on-line da Prova de Redação / Clique aqui para fazer a vista on-line d / Cartão-Resposta da Prova Objetiva / Clique aqui 
+2015 sem gabarito final: CONCURSO PÚBLICO PARA PROCURADOR DO MUNICÍPIO DE GOIÂNIA - 2015 https://sistemas.institutoverbena.ufg.br/2015/concurso_prefgyn_procurador/ | Resultado final da Prova Discursiva / Boletim de desempenho da prova discursiv / Resultado Final da Prova Objetiva / Clique aqui para visualizar o Resultado  / Clique aqui para visualizar o Resultado 
+2015 sem o endereço do concurso: CONSELHO TUTELAR 2015
+2015 POSCOMP 2015 https://sistemas.institutoverbena.ufg.br/2015/poscomp/ <HTTPError 500: 'Internal Server Error'>
+2015 sem o endereço do concurso: PREENCHIMENTO DE VAGAS DISPONÍVEIS DA UFG 2015-2
 2015 PROCESSO SELETIVO 2015-2 https://sistemas.institutoverbena.ufg.br/2015/ps2015_2/ <HTTPError 500: 'Internal Server Error'>
+2015 sem gabarito final: CONCURSO PÚBLICO PARA TÉCNICO-ADMINISTRATIVO DA UFG https://sistemas.institutoverbena.ufg.br/2015/concurso_ta_ufg/ | Provas e Gabaritos / Resultado final da prova teórico-prática / Clique aqui para visualizar o Comunicado / Resultado preliminar da Prova Teórico-Pr / Clique aqui para visualizar o Resultado  / Respost
+2015 sem gabarito final: CONCURSO PÚBLICO PARA TÉCNICOS ADMINISTRATIVOS DO IFGOIANO https://sistemas.institutoverbena.ufg.br/2015/concurso_ta_ifgo/ | Provas e Gabaritos / Provas e gabarito preliminar da Prova Ob / Clique aqui para visualizar as provas / Clique aqui para visualizar o gabarito p / Gabarito final da Prova Objetiva / Gabarito oficial r
+2015 sem gabarito final: CONCURSO PÚBLICO PARA CARGOS DE ANALISTAS E DE ASSISTENTES LEGISLATIVOS DA ASSEM https://sistemas.institutoverbena.ufg.br/2015/concurso_assembleia_analista/ | Provas e Gabaritos / Provas do dia 12/04 / PROVA - Analista de Dados / PROVA - Analista de Redes e Comunicação  / PROVA - Analista de Sistema / PROVA - Assistente Administrativo / PROVA - Assistente d
+2015 sem gabarito final: CONCURSO PÚBLICO PARA PROCURADOR, 2ª CLASSE, DA ASSEMBLEIA LEGISLATIVA DE GOIÁS https://sistemas.institutoverbena.ufg.br/2015/concurso_assembleia_procurador/ | Respostas aos requerimentos dos candidat / Provas e Gabaritos / Resultado Final da Prova Discursiva - Re / Clique aqui para visualizar o Resultado  / Resultado Final da Prova Discursiva / Clique aqui 
+2015 sem gabarito final: PROCESSO SELETIVO 2015-1 UFG https://sistemas.institutoverbena.ufg.br/2015/ps2015_1/ | Provas e Gabaritos / Caderno de Provas Letras-Libras / Gabarito Oficial - Provas Objetivas - Cu / Gabarito preliminar da prova de Letras L / Clique aqui para visualizar o gabarito p / Gabarito Oficial
 2015 sem o endereço do concurso: ISENÇÃO DO PAGAMENTO DE INSCRIÇÃO DO PROCESSO SELETIVO PARA PREENCHIMENTO DE VAGAS UFG 201
+2015 PROCESSO SELETIVO PARA PREENCHIMENTO DE VAGAS UFG 2015-1 https://sistemas.institutoverbena.ufg.br/2015/preenchimento/ <HTTPError 500: 'Internal Server Error'>
+2014 Concurso Público Defensor Público de 3ª Categoria do Estado de Goiás https://sistemas.institutoverbena.ufg.br/2014/concurso_defensoria/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público da Prefeitura de Caldas Novas https://sistemas.institutoverbena.ufg.br/2014/concurso_caldas_novas/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público da Câmara Municipal de Itaberaí https://sistemas.institutoverbena.ufg.br/2014/concurso_itaberai/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público da CELG Distribuição https://sistemas.institutoverbena.ufg.br/2014/celg_d/ <HTTPError 403: 'Forbidden'>
 2014 Concurso Público da CELG Geração e Transmissão https://sistemas.institutoverbena.ufg.br/2014/celg_gt/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público da Prefeitura de Goianésia https://sistemas.institutoverbena.ufg.br/2014/concurso_goianesia/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público para Técnicos Administrativos do IF Goiano https://sistemas.institutoverbena.ufg.br/2014/concurso_ifgoiano_ta/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público para a Guarda Municipal da Prefeitura de Senador Cane https://sistemas.institutoverbena.ufg.br/2014/guarda_canedo/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público para Professores do Município de Senador Canedo https://sistemas.institutoverbena.ufg.br/2014/concurso_sencanedo/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público para a Prefeitura de Senador Canedo https://sistemas.institutoverbena.ufg.br/2014/concurso_sencanedo_admd/ <HTTPError 403: 'Forbidden'>
 2014 Concurso Público para Docentes da Universidade do Estado do Amapá (UEA https://sistemas.institutoverbena.ufg.br/2014/concurso_ueap_docentes/ <HTTPError 403: 'Forbidden'>
+2014 Concurso Público para Técnicos Administrativos da Universidade do Esta https://sistemas.institutoverbena.ufg.br/2014/concurso_ueap_ta/ <HTTPError 403: 'Forbidden'>
+2014 Processo Seletivo 2014-1 https://sistemas.institutoverbena.ufg.br/2014/ps2014_1/ <HTTPError 403: 'Forbidden'>
+2014 Processo Seletivo 2014-2 https://sistemas.institutoverbena.ufg.br/2014/ps2014_2/ <HTTPError 403: 'Forbidden'>
+2013 Processo Seletivo 2013-1 https://sistemas.institutoverbena.ufg.br/2013/ps2013_1/site/ <HTTPError 500: 'Internal Server Error'>
+2013 Processo Seletivo 2013-2 https://sistemas.institutoverbena.ufg.br/2013/ps2013_2/ <HTTPError 500: 'Internal Server Error'>
 2013 Concurso Público para Técnico Administrativo em Educação da UFG https://sistemas.institutoverbena.ufg.br/2013/concursoufg/ <HTTPError 500: 'Internal Server Error'>
+2013 Concurso Público da Secretaria Municipal de Educação de Aparecida de G https://sistemas.institutoverbena.ufg.br/2014/concurso_seducap/ <HTTPError 403: 'Forbidden'>
+2013 Concurso Público do IF Goiano https://sistemas.institutoverbena.ufg.br/2013/ifgoiano/ <HTTPError 500: 'Internal Server Error'>
+2012 sem gabarito final: Processo Seletivo 2012-1 https://sistemas.institutoverbena.ufg.br/2011/ps2012_1/ | Provas e Estatísticas / Programas das Provas / Provas e Respostas Esperadas Oficiais
+2012 sem gabarito final: Processo Seletivo 2012-2 https://sistemas.institutoverbena.ufg.br/2012/ps2012_2/ | Programa das Provas / Provas e Estatísticas / Provas e Gabaritos / Provas e Gabarito Oficial da Primeira Et / Provas e Respostas Esperadas Oficiais da
+2012 sem gabarito final: Espaço das Profissões 2012 https://sistemas.institutoverbena.ufg.br/2012/EP/ | 
 2012 sem gabarito final: Concurso Público para a Secretaria Municipal de Saúde de Goiânia https://sistemas.institutoverbena.ufg.br/2012/PrefGYN/ | 
+2012 Concurso Público da Prefeitura de Goiânia https://sistemas.institutoverbena.ufg.br/2012/PrefGYNAdm/ <HTTPError 500: 'Internal Server Error'>
+2012 sem gabarito final: Concurso para Docentes da UNIRG https://sistemas.institutoverbena.ufg.br/2012/UNIRG_Docentes/ | 
+2012 sem gabarito final: Concurso Público para Técnicos Administrativos da UFG https://sistemas.institutoverbena.ufg.br/2012/concursoUFG2012/ | Resultado Final da Prova de Títulos / Resultado Final da Prova Teórico-Prática / Resultado Oficial da Prova Objetiva / Resultado Oficial da Prova Objetiva - PN / Provas e Gabaritos / Resultado Final d
+2012 sem gabarito final: Concurso Público para Ingresso nas Carreiras de Fiscal e de Analista da Prefeitu https://sistemas.institutoverbena.ufg.br/2012/concurso_fiscal/ | Provas e Gabaritos
+2012 sem gabarito final: Processo Seletivo da Fundação de Apoio ao Hospital das Clínicas da UFG (FUNDAHC) https://sistemas.institutoverbena.ufg.br/2012/concurso_fundahc/ | Provas e Gabaritos / Provas e Gabaritos Oficiais / Anexo II - Programa das provas
 2012 sem gabarito final: Concurso Público da Guarda Municipal de Aparecida de Goiânia https://sistemas.institutoverbena.ufg.br/2012/concurso_guarda/ | Provas e Gabaritos / Protocolar recurso contra o resultado da / Consultar recurso contra o Gabarito Prel
+2012 sem gabarito final: Concurso Público da Secretaria Municipal de Saúde de Aparecida de Goiânia https://sistemas.institutoverbena.ufg.br/2012/concurso_saudeap/ | Provas e Gabaritos / Respostas aos Recursos contra o resultad / Resultado da Prova Objetiva / Resultado da Prova Objetiva - PNE / Provas e Gabarito Oficial / Requerimento de condições especiais para /
+2012 sem gabarito final: Concurso Público do Cargo de Escrevente Judiciário III da Comarca de Goiânia https://sistemas.institutoverbena.ufg.br/2012/tjgo2012/ | Provas e Gabaritos / Provas Anteriores / Resultado Preliminar dos CLASSIFICADOS n / Boletim de Desempenho e vista da prova d / Respostas esperadas oficiais das questõe / Resultado Preliminar dos CLASS
+2011 Processo Seletivo 2011-2 https://sistemas.institutoverbena.ufg.br/2011/ps2011-2/ <HTTPError 500: 'Internal Server Error'>
+2011 sem gabarito final: PIBID 2011 https://sistemas.institutoverbena.ufg.br/2011/PIBID/ | 
+2011 sem gabarito final: Espaço das Profissões 2011 https://sistemas.institutoverbena.ufg.br/2011/ep/ | 
