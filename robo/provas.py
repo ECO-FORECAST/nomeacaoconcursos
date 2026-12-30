@@ -12,7 +12,7 @@ def baixa(u):
 def palavras(pdf):
     """[(largura, [(x0,y0,x1,y1,texto)])] por página."""
     x=subprocess.run(['pdftotext','-bbox','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout
-    return [(float(m[1]),[(*map(float,w[:4]),html.unescape(w[4])) for w in re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>',m[2])]) for m in re.finditer(r'<page width="([\d.]+)"[^>]*>(.*?)</page>',x,re.S)]
+    return [(float(m[1]),[(*map(float,w[:4]),html.unescape(w[4]),pg) for w in re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>',m[2])]) for pg,m in enumerate(re.finditer(r'<page width="([\d.]+)"[^>]*>(.*?)</page>',x,re.S),1)]
 def linhas(P):
     P=sorted(P,key=lambda w:((w[1]+w[3])/2,w[0]));o=[]
     for w in P:
@@ -23,64 +23,108 @@ def linhas(P):
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
 TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|ESPECIALIZADOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
+EV=[];COLM=[]   # onde começa cada comando e cada item, e a caixa de cada coluna: servem para recortar a questão do caderno
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
+    PE={}
+    for W,P in palavras(pdf):
+        for w in P:
+            if w[4].startswith('||') or COD.match(w[4]) and w[1]>600:PE[w[5]]=min(PE.get(w[5],9999),w[1]-1)
     PG=[(W,[w for w in P if not COD.match(w[4]) and not re.fullmatch(r'<[A-Z0-9_]+>|<FimJust>',w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
     for traco in(1,0,-1):   # -1: o título ficou na capa, junto das instruções; começa na página seguinte
-        o=[];ok=False
+        o=[];ok=False;COLM.clear()
         for W,P in PG:
-            L=linhas(P);y0=0
+            L=linhas(P);y0=0;yc=0
             if not ok and not traco and re.search(r'Ao receber|LEIA COM ATEN',' '.join(w[4] for w in P)):continue
             if traco<0 and not ok and not re.search(r'Ao receber|LEIA COM ATEN|INSTRUÇÕES',' '.join(w[4] for w in P)):ok=True
             for y,l in L:
                 t=' '.join(w[4] for w in l)
-                if CAB.search(t) or re.match(r'^\W*Matriz_\d',t,re.I) or re.search(r'^\W*Espaço livre\W*$',t,re.I):P=[w for w in P if w not in l]
+                if CAB.search(t) or re.match(r'^\W*Matriz_\d',t,re.I) or re.search(r'^\W*Espaço livre\W*$',t,re.I):
+                    if CAB.search(t) and y<120:yc=max(yc,max(w[3] for w in l)+2)
+                    P=[w for w in P if w not in l]
                 if not ok and traco>=0 and TIT.search(t) and (not traco or '--' in t):ok=True;y0=y+3
             if not ok:continue
             P=[w for w in P if (w[1]+w[3])/2>y0]
+            if P:cx=lambda C,a,b:COLM.append((C[0][5],max(a,min(w[0] for w in C)-7),b,max(yc,y0,0) or max(0,min(w[1] for w in C)-60),PE.get(C[0][5],99999)))
             V=[]
             for _,l in linhas(P):
                 a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2]
                 if a and b:V.append(min(b)-max(a))
-            if V and sorted(V)[len(V)//2]<7:o.append(linhas(P));continue   # página de uma coluna só
+            if V and sorted(V)[len(V)//2]<7:o.append(linhas(P));cx(P,0,W);continue   # página de uma coluna só
             for c in(0,1):
                 C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
-                if C:o.append(linhas(C))
+                if C:o.append(linhas(C));cx(C,W/2+2 if c else 0,W if c else W/2-2)
         if o:return o
     return []
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 def itens_ce(pdf,N,n=0):
-    I=[];cmd=[];cur=None;rec=0
+    I=[];cmd=[];cur=None;rec=0;EV.clear();topo=lambda l:min(w[1] for w in l)
     CO=list(colunas(pdf));mg=lambda col:(lambda xs:min(x for x in xs if x>xs[max(0,len(xs)//25)]-3))(sorted(l[0][0] for _,l in col))
     J=any('JUSTIFICATIVA' in w[4] for col in CO for _,l in col for w in l)   # caderno com a justificativa da banca: a margem vale para o caderno todo
     ML=[min([mg(col) for col in CO if (mg(col)>200)==bool(k)] or [0]) for k in(0,1)]
-    for col in CO:
+    for ci,col in enumerate(CO):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         if J:L=ML[mg(col)>200]
         for y,l in col:
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
             if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
             if x<7 and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
-                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':' '.join(w[4] for w in l[1:])};I.append(cur)
+                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':' '.join(w[4] for w in l[1:])};I.append(cur);EV.append(('i',n,ci,topo(l)))
                 if len(l)>1:rec=l[1][0]-L
                 continue
             if cur is not None and x>7 and (not rec or abs(x-rec)<5):cur['q']=junta(cur['q'],t);continue
             if cur is not None:cur=None;cmd=[]
+            if not cmd:EV.append(('c',0,ci,topo(l)))
             if not cmd or x>7:cmd.append(t)
             else:cmd[-1]=junta(cmd[-1],t)
     for q in I:q['q']=re.sub(r'\s*JUSTIFICATIVAS?\s*[-–—:]\s*(?:Cert|Errad|Anulad|Item).*$','',q['q'],flags=re.S)   # a justificativa da banca, impressa junto do item, não entra no enunciado
     return I
 NA=[5]
+def recortes(ME):
+    """n -> trechos do caderno [(página,x0,y0,x1,y1)] com o comando e o item; e n -> página do começo"""
+    E=list(EV);C=list(COLM);T=[]
+    for k,e in enumerate(E):
+        f=E[k+1] if k+1<len(E) else (0,0,e[2],99999);r=[]
+        for c in range(e[2],min(f[2],len(C)-1)+1):
+            pg,xa,xb,ya,yb=C[c];a=e[3]-3 if c==e[2] else ya;b=min(yb,f[3]-3) if c==f[2] else yb
+            if b-a>6:r.append((pg,xa,a,xb,b))
+        T.append(r)
+    R={};P={};S={};uc=None
+    for k,e in enumerate(E):
+        if e[0]=='c':uc=k;continue
+        pre=T[uc] if uc is not None and (not ME or uc==k-1) else []
+        R[e[1]]=pre+T[k];S[e[1]]=T[k];P[e[1]]=(pre+T[k] or [(0,)])[0][0]
+    return R,S,P
+def imagem(pdf,trechos,sai,cache={}):
+    """recorta do caderno da banca e grava em webp; devolve [largura, altura] ou None"""
+    from PIL import Image,ImageOps
+    import io
+    D=160;z=D/72;L=[]
+    for pg,x0,y0,x1,y1 in trechos:
+        if cache.get('de')!=pdf+str(os.path.getmtime(pdf)):cache.clear();cache['de']=pdf+str(os.path.getmtime(pdf))
+        if pg not in cache:cache[pg]=Image.open(io.BytesIO(subprocess.run(['pdftoppm','-r',str(D),'-gray','-f',str(pg),'-l',str(pg),pdf],capture_output=True).stdout)).convert('L')
+        im=cache[pg];im=im.crop((int(x0*z),int(max(0,y0)*z),int(min(x1*z,im.width)),int(min(y1*z,im.height-24*z))))
+        if im.width<20 or im.height<8:continue
+        bb=ImageOps.invert(im).point(lambda v:255 if v>60 else 0).getbbox()
+        if bb:L.append(im.crop((0,max(0,bb[1]-3),im.width,min(im.height,bb[3]+4))))
+    if not L:return None
+    w=max(i.width for i in L);h=sum(i.height for i in L)+10*(len(L)-1)
+    if h>4200:return None
+    o=Image.new('L',(w,h),255);y=0
+    for i in L:o.paste(i,(0,y));y+=i.height+10
+    bb=ImageOps.invert(o).point(lambda v:255 if v>60 else 0).getbbox();o=o.crop((max(0,bb[0]-6),0,min(w,bb[2]+6),h)) if bb else o
+    a=io.BytesIO();o.point(lambda v:min(255,(v+8)//17*17)).save(a,'WEBP',lossless=True,method=4);b=io.BytesIO();o.save(b,'WEBP',quality=55,method=4)
+    os.makedirs(os.path.dirname(sai),exist_ok=True);open(sai,'wb').write(min(a.getvalue(),b.getvalue(),key=len));return [o.width,o.height]
 PORT=re.compile(r'correção gramatical|sentidos? (?:originais |original )?do (?:texto|primeiro|segundo|último)|coerência (?:do|e) |Texto C[A-Z]\w*\d|sinal indicativo de crase|vírgula|(?:primeiro|segundo|terceiro|quarto|último) parágrafo do texto|ideias (?:do|veiculadas)|forma verbal|classe gramatical|[Nn]o texto (?:CB|CG|1A)|oração |estrutura linguística|aspectos linguísticos',re.I)
 def itens_me(pdf,N,n=0):
     """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
-    I=[];cur=None;cmd=[];alt=None;rec=0;just=False
-    for col in colunas(pdf):
+    I=[];cur=None;cmd=[];alt=None;rec=0;just=False;EV.clear();topo=lambda l:min(w[1] for w in l)
+    for ci,col in enumerate(list(colunas(pdf))):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in col:
             x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+|\W\s+)?(\d+)\W*$',t,re.I)
             if m and int(m[1])==n+1 and n<N:
-                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);cmd=[];alt=None;just=False;continue
+                n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);EV.append(('i',n,ci,topo(l)));cmd=[];alt=None;just=False;continue
             if re.match(r'[-–] (?:Inc|C)orreta\b',t) and cur is not None and len(cur['o'])==NA[0]:just=True   # justificativas da banca, depois das alternativas
             if just:cur=None;cmd=[];continue
             f=l[0][4].strip('()')
@@ -96,12 +140,13 @@ def itens_me(pdf,N,n=0):
                 if len(l)>1:rec=l[1][0]-L
                 continue
             if cur is None:
+                if not cmd:EV.append(('c',0,ci,topo(l)))
                 if not cmd or x>7:cmd.append(t)
                 else:cmd[-1]=junta(cmd[-1],t)
             elif alt is None:
                 q=cur['q'];cur['q']=t if not q else q+'\n'+t if x>7 and re.search(r'[.:;?!”"]$',q) else junta(q,t)
             elif x>7 and (not rec or abs(x-rec)<6):cur['o'][-1]=junta(cur['o'][-1],t)
-            else:cur=None;cmd=[t]
+            else:cur=None;cmd=[t];EV.append(('c',0,ci,topo(l)))
     for q in I:
         if re.fullmatch(r'\W*\d{1,3}\W*',q['tx']):q['tx']=''   # número de página
         q['q']=re.sub(r'\bm 2\b ?(?=[,.;)])','m²',q['q']);q['q']=re.sub(r'\bm 2\b','m²',q['q']);q['o']=[re.sub(r'\bm 2\b','m²',re.sub(r'\bm 2 (?=[,.;)])','m²',x)) for x in q['o']]
@@ -132,7 +177,7 @@ def le(p):
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
-        if n0==0 and K and not p.get('geral') and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
+        if n0==0 and K and not p.get('geral') and not p.get('tudo') and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
             pp=[q['n'] for q in K if PORT.search(q['tx']+' '+q['q'])]
             e.append(f"parte geral junto (texto de terceiros): português nos itens {pp[:1]} a {pp[-1:]}; dizer ini na ficha. "+' // '.join(t[max(0,m.start()-60):m.end()+60] for m in list(re.finditer(r'CONHECIMENTOS ESPEC[ÍI]FICOS|L[ÍI]NGUA PORTUGUESA',t))[:4]))
         if len(K)!=P['n']:
@@ -155,7 +200,13 @@ def le(p):
         if not ME and 0<len(q['tx'])<25:ruim[q['n']]='comando '+repr(q['tx'][-60:])
         if ME and (len(q['o'])!=NA[0] or not all(q['o'])):ruim[q['n']]=f"{len(q['o'])} alternativas: {q['q'][-40:]!r}"
     TT=[q['n'] for q in I if not p.get('ok') and sum(1 for _ in PORT.finditer(q['tx']+' '+q['q']))>1]   # interpretação de texto: o texto-base é de terceiros
-    if TT:diz('   de língua portuguesa, fora:',TT);I=[q for q in I if q['n'] not in TT];[ruim.pop(n,0) for n in TT]
+    if p.get('tudo'):
+        for q in I:
+            if q['n'] in TT:q['_f']='português'
+            if q['n'] in ruim:q['_f']='leitura'
+        if len(ruim)>max(8,len(I)//2):e.append(f'leitura ruim em {len(ruim)} itens: '+str(list(ruim.items())[:4]))
+        ruim={}
+    elif TT:diz('   de língua portuguesa, fora:',TT);I=[q for q in I if q['n'] not in TT];[ruim.pop(n,0) for n in TT]
     if ruim and len(ruim)<=max(2,len(I)//25) and not e:
         # poucas questões mal lidas: ficam de fora, junto com as que dependem do mesmo trecho, e o resto da prova entra
         fora=set(ruim)
@@ -186,6 +237,8 @@ def indice():
     if os.path.exists('robo/auto_lista.json'):
         ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};import nomes;L+=[nomes.certo(f) for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
     for p in L:
+        import nomes;o=nomes.IGUAL.get(p['org'])
+        if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
         if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
@@ -193,7 +246,7 @@ def indice():
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
     for p in ix:
         for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']:
-            k=nk(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));QT[p['arq'],q['n']]=k=hashlib.sha1(f"{p['banca']}|{p['ano']}|{q.get('c')}|{q.get('anu')}|{k}".encode()).hexdigest() if len(k)>50 else (p['arq'],q['n']);GR[k]=GR.get(k,0)+1
+            k=nk(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));QT[p['arq'],q['n']]=k=hashlib.sha1(f"{p['banca']}|{p['ano']}|{q.get('c')}|{q.get('anu')}|{k}".encode()).hexdigest() if len(k)>50 and not q.get('im') else (p['arq'],q['n']);GR[k]=GR.get(k,0)+1
     GN={k:i for i,k in enumerate(k for k,n in GR.items() if n>1)};TD=len(GR)
     MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
     for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)]+([GN[QT[p['arq'],q['n']]]] if QT[p['arq'],q['n']] in GN else []) for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])

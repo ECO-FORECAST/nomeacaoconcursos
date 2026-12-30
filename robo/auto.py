@@ -1,8 +1,8 @@
 """Robô das provas em série. Monta sozinho a ficha de cada prova do Cebraspe que tem gabarito definitivo, lê com a mesma conferência do provas.py
 e só publica a prova em que o caderno e o gabarito batem item por item.  Uso: auto.py lista | auto.py le I N | auto.py junta"""
-import json,os,re,sys,time,glob,hashlib,subprocess,unicodedata,urllib.request,urllib.parse
+import json,os,re,sys,time,glob,hashlib,shutil,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas
-API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='2'
+API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='3'
 def pega(u,t=60):
     for i in(1,2,3):
         try:
@@ -82,7 +82,8 @@ def lista():
         N={a[0].upper():a for a in A};G=[a for a in A if re.search('DEFINITIVO',a[1]+a[0],re.I)];C=[a for a in A if a not in G and not re.match(r'\W*(?:GABARITO|JUSTIF)',a[1],re.I) and not re.match('gab_|just',a[0],re.I)]
         k0=lambda s:re.sub(r'^MATRIZ_?|^XX?|(?:_COM_?|_? ?COM ?)JUSTIF.*$|_?OK$|_?PAG_?\d+$|\.PDF$|[^A-Z0-9]','',re.sub(r'\.PDF$','',s.upper()));k1=lambda s:re.sub(r'[^a-z0-9]+',' ',re.sub(r'e? *gabaritos? (oficia(l|is) )?preliminar(es)?.*|prova e gabarito definitivo|gabaritos? (oficia(l|is) )?definitivos?|com justificativas?|cadernos? de prova|provas? objetivas?|\(p\d\)','',sem(s))).strip()
         for g,d,dg in G:
-            if GERAL.search(d) or re.search(r'_C[BGE]\d?_|_CG\d|_CB\d',g,re.I) or g.upper() in tem:continue
+            if g.upper() in tem:continue
+            ge=GERAL.search(d) or re.search(r'_C[BGE]\d?_|_CG\d|_CB\d',g,re.I)
             m=re.match(r'gab_?_?definitivo_?(.+)$',g,re.I);P=[]
             if m:P=[a for a in C if k0(a[0])==k0(m[1])]
             if not P:P=[a for a in C if k1(a[1]) and k1(a[1])==k1(d)]
@@ -90,11 +91,12 @@ def lista():
             if not P and re.search('PROVA E GABARITO DEFINITIVO',d,re.I):P=[(g,d,dg)]
             if not P:S.append('sem par: '+c+' | '+g+' | '+d[:90]);continue
             P.sort(key=lambda a:(bool(re.search('JUSTIF',a[0]+a[1],re.I)),a[2]));p=P[0];n=re.search(r'(?:CARGO|EMPREGO|PERFIL|ÊNFASE|ÁREA|ATIVIDADE|DISCIPLINA)\s*0*(\d+)\s*[:–—-]?\s*(.*)$',d,re.I);o=re.search(r'OPÇÃO\s*(\d+)\s*:\s*(.+)$',d,re.I);cg=''
-            if o:cg=nomeia(o[2])
+            if ge:m=re.search(r'CARGOS?\s*:?\s*(\d[\d ,AEeaà]*\d)',d);cg='Conhecimentos básicos'+(', cargos '+re.sub(r'\s+',' ',m[1].lower()).strip() if m else '')
+            elif o:cg=nomeia(o[2])
             elif n:cg=CG.get(int(n[1]),'') or (nomeia(n[2]) if len(n[2])>4 else '')
             elif len(CG)==1:cg=next(iter(CG.values()))
             elif re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I):cg=nomeia(re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I)[1])
-            if not cg or re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
+            if not cg or not ge and re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
             ano=int(dg[:4] or 0) or j.get('eventoAno') or 0
             if ano<2010:continue
             a=re.sub(r'[^a-z0-9]+','-',sem(c+'-'+('c'+n[1] if n else 'o'+o[1] if o else hashlib.sha1(d.encode()).hexdigest()[:5]))).strip('-');b=a;i=2
@@ -127,6 +129,49 @@ def limpa(I):
         r='figura' if FIG.search(t) or FIG2.search(t) or re.fullmatch(r'(?:Figura|Texto|Quadro|Tabela|Imagem) \w[\w-]*\s*',T) else 'sem o texto' if curto and SEMTX.search(q['q']+' '+T+' '+' '.join(q.get('o') or [])) or not T and SOLTA.search(q['q']) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
         if r:fora[q['n']]=r
     return [q for q in I if q['n'] not in fora],fora
+CITA=re.compile(r'Internet:|<www|<https?|\bIn: |Op\. cit|adapta[çc]|Acesso em:|\bEd\.|\bEditora\b|\bcharge|\btirinha|quadrinho|can[çc][ãa]o|poema|cr[ôo]nica|fotografi',re.I)
+def ultimo(t):
+    """só o comando, sem o texto de outro autor que vem antes dele"""
+    P=[x.strip() for x in (t or '').split('\n') if x.strip()]
+    for x in P[::-1]:
+        if len(x)<520 and not CITA.search(x) and re.search(r'julgue|assinale|com base|considerando|acerca|a respeito|no que se refere|com relação|em relação|tendo como|de acordo|judge|based on|considering|según|juzgue',x,re.I):return x
+    return ''
+def completa(f,I):
+    """a prova entra inteira: o que não se lê bem como texto vai com o recorte do caderno; o que depende de texto de outro autor vai com a página do caderno oficial"""
+    import copy
+    ME=any(q.get('o') for q in I);RC,SO,PG=provas.recortes(ME);N0=len(I);nim=npg=nf=0;TX={}
+    OK,fora=limpa(copy.deepcopy([q for q in I]));PT=[q['n'] for q in I if q.get('_f')=='português' or provas.PORT.search((q.get('tx') or '')+' '+q['q'])]
+    lim={q['n']:q for q in OK};o=[]
+    for q in I:
+        n=q['n'];r=q.pop('_f','') or fora.get(n,'');T=q.get('tx') or '';todo=' '.join([T,q['q'],*(q.get('o') or [])]);w=len(todo.split()) or 1
+        if r=='texto longo' and not CITA.search(T):r=''
+        z=copy.deepcopy(lim.get(n) or q)
+        if not r:r=faxina(z,True)
+        z.pop('_m',None);perto=len(T)>300 and any(abs(n-k)<4 for k in PT) and len(PT)>2
+        ing=len(ING.findall(todo))>max(4,w/12);esp=len(ESPN.findall(todo))>max(5,w/10)
+        alheio=bool(CITA.search(T)) or perto or r in('português','sem o texto','língua','texto de fora','verso ou tabela') or ing or esp
+        if not r and not alheio:o.append(z);continue
+        nf+=1;q=z if n in lim else q;faxina(q,False);q.pop('_m',None)
+        if ing:q['m']='Língua Inglesa'
+        elif esp:q['m']='Língua Espanhola'
+        elif r=='português' or perto:q['m']='Língua Portuguesa'
+        ruimtx=r in('leitura','cortada','alternativa vazia','tabela ou código colado','símbolo','figura','espaço','tabela','código','instrução ou justificativa no texto','curto')
+        if alheio:
+            q['tx']=ultimo(T);q['pg']=PG.get(n) or 1;npg+=1
+            if not q['tx']:q.pop('tx')
+            if ruimtx and RC.get(n):          # o texto é de outro autor e o item não se lê: recorta só o item
+                d=provas.imagem('/tmp/pdf.pdf',SO.get(n) or [],f"saida/img/{f['arq']}/{n}.webp")
+                if d:q['im']=d;nim+=1
+        elif RC.get(n):
+            d=provas.imagem('/tmp/pdf.pdf',RC[n],f"saida/img/{f['arq']}/{n}.webp")
+            if d:q['im']=d;nim+=1
+            else:q['pg']=PG.get(n) or 1;npg+=1
+        else:q['pg']=1;npg+=1
+        if q.get('im') and ME:q['o']=(list(q.get('o') or [])+['']*5)[:provas.NA[0]]
+        if ME and not q.get('im') and (len(q.get('o') or [])!=provas.NA[0] or not all(q['o'])):
+            q['o']=['']*provas.NA[0]
+        o.append(q)
+    assert len(o)==N0;return o,{'n':N0,'im':nim,'pg':npg}
 def le(i,n):
     L=json.load(open('robo/auto_lista.json'));FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};os.makedirs('saida',exist_ok=True);lim=int(os.environ.get('LOTE') or 9999);tmax=int(os.environ.get('TMAX') or 3000);R={};D=[f for f in L if FE.get(f['arq'],{}).get('v')!=VA][i::n][:lim]
     print(len(D),'para esta máquina')
@@ -134,14 +179,11 @@ def le(i,n):
         if time.time()-T0>tmax:break
         k0=len(provas.R);r=dict(v=VA)
         try:
-            p={**f,'pag':f['pag']}
+            p={**f,'pag':f['pag'],'tudo':1}
             if 'JUSTIF' in f['pdf'].upper():p['just']=1
             I=provas.le(p)
             if I:
-                I,fora=limpa(I);r['fora']=len(fora)
-                if len(I)>=8:
-                    r['q']=len(I);json.dump({'itens':I},open(f"saida/{f['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'))
-                else:r['e']='sobrou pouco: '+str(len(I))
+                I,k=completa(f,I);r.update(k,q=len(I));json.dump({'itens':I},open(f"saida/{f['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'))
             else:r['e']=' // '.join(provas.R[k0:])[-420:]
         except Exception as e:r['e']='ERRO '+repr(e)[:200]
         R[f['arq']]=r;json.dump(R,open(f'saida/rel-{i}.txt','w'),ensure_ascii=False)
@@ -165,7 +207,7 @@ def faxina(q,auto):
     if q.get('o'):q['o']=[re.split(r'\s*\bJUSTIFICATIVA\b',f(x))[0].strip() for x in q['o']]
     if tx!=(q.get('tx') or ''):q['tx']=tx
     q['_m']=(q.get('tx') or '',q['q'],list(q.get('o') or []))!=a
-    if not auto:return ''
+    if not auto or q.get('im') or q.get('pg'):return ''
     t=' '.join([tx,q['q'],*(q.get('o') or [])]);L=[x for x in tx.split('\n') if x.strip()]
     if 'JUSTIFICATIVA' in tx or re.search(r'[Ff]olha de [Rr]esposta',tx):return 'instrução ou justificativa no texto'
     if CAR.search(t):return 'símbolo'
@@ -207,11 +249,34 @@ def materias(diz=print):
         for i,m in d.items():J['itens'][i].update(m=m,w=1)
         json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     diz('matérias completadas:',n,'de',len(R))
+def assuntos_todos():
+    import assuntos as A,random
+    from collections import Counter
+    T=Counter();S=Counter();cert=tot=0;AM=[];random.seed(7)
+    for f in sorted(glob.glob('questoes/*.json')):
+        J=json.load(open(f))
+        if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
+        mu=0
+        for q in J['itens']:
+            m=q['m'];ja=q.get('s') if not q.get('sr') else '';s=A.assunto(m,q,ja)
+            if ja:tot+=1;cert+=A.assunto(m,q)==s
+            T[m]+=1;S[m]+=bool(s)
+            if s and not ja and random.random()<.004:AM.append(f"{m} > {s} | {(q.get('tx') or '')[-110:]} || {q['q'][:200]}")
+            if s!=(q.get('s') or ''):
+                mu=1;q.pop('s',0);q.pop('sr',0)
+                if s:
+                    q['s']=s
+                    if not ja:q['sr']=1
+        if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    open('robo/ass_rel.txt','w').write(f'conferência com as classificadas à mão: {cert} de {tot}\n'+'\n'.join(f'{m}: {S[m]} de {n}' for m,n in T.most_common())+'\n\n'+'\n'.join(AM));print('assuntos:',sum(S.values()),'de',sum(T.values()),'; conferência',cert,tot)
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
-    for f in glob.glob('saida/**/rel-*.txt',recursive=True):FE.update(json.load(open(f)))
+    for f in glob.glob('saida/**/rel-*.txt',recursive=True):
+        for a,r in json.load(open(f)).items():
+            if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':VA,'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
+            FE[a]=r
     for f in glob.glob('saida/**/a-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
     if NV:
@@ -222,6 +287,8 @@ def junta():
                 if q.get('m'):continue
                 h=len(LEI.findall(TX[i]));q['m']=cmd_mat.comando(q) or OU[i] or (m if c>=max(LIM,.9) and (h>=2 or dr and h) else '') or cmd_mat.comando(q,True) or (ar if ar and not h else '' if h else 'Conhecimentos específicos') or materia.DUV
             json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'))
+    for d in glob.glob('saida/**/img/*',recursive=True):
+        a=os.path.basename(d);shutil.rmtree('questoes/img/'+a,ignore_errors=True);os.makedirs('questoes/img',exist_ok=True);shutil.move(d,'questoes/img/'+a)
     for a,m in EXC.items():FE[a]={'v':VA,'e':m}
     mot={}
     for f in sorted(glob.glob('questoes/*.json')):
@@ -241,12 +308,14 @@ def junta():
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()
     except Exception as e:print('matérias: não rodou',repr(e)[:300])
+    try:assuntos_todos()
+    except Exception as e:print('assuntos: não rodou',repr(e)[:300])
     provas.indice()
     ok=[r for r in FE.values() if r.get('q')];er={}
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('fora',0) for r in FE.values())} itens deixados de fora\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v')==VA for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()

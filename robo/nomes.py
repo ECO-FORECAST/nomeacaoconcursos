@@ -22,6 +22,7 @@ def cargo(ev,c):
     c=re.sub(r'\b('+SIG+r')\b(?!-)',lambda m:m[1].upper() if m[1].lower() not in('ti','bi','pm') or m[1][0].isupper() else m[1],c,flags=re.I)
     c=re.sub(r', ?\(Ramo','(Ramo',c).replace('Odontologia(Ramo','Odontologia (Ramo')
     c=re.sub(r'\((Ramo: |Foco de Atuação )','(',c);return re.sub(r'\s{2,}',' ',c).strip(' ,')
+IGUAL={'Agepar (Agência Reguladora do Paraná)':'Agência Reguladora do Paraná (Agepar)','Anatel':'Agência Nacional de Telecomunicações (Anatel)','Susep':'Superintendência de Seguros Privados (Susep)','Cagepa (Companhia de Água e Esgotos da Paraíba)':'Cagepa (Água e Esgotos da Paraíba)'}
 def certo(p):
     ev=p['pag'].split('/')[-1]
     for x,n in ORG:
