@@ -1,0 +1,48 @@
+name: Imagens das questoes
+on:
+  schedule:
+    - cron: '35 1-23/3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: imagens
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  imagens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - run: |
+          set -e
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git site
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/ECO-FORECAST/nomeacao-imagens.git img
+          git -C site show HEAD:index.html | grep -q 'nomeacao-imagens' || { echo "o site ainda usa as imagens daqui"; exit 1; }
+          cat > /tmp/tira.py <<'PY'
+          import subprocess, random, urllib.request
+          def arv(d, *c):
+              o = subprocess.run(['git', '-C', d, 'ls-tree', '-r', '-z', 'HEAD', *c], capture_output=True, text=True, check=True).stdout
+              return {l.split('\t', 1)[1]: l.split()[2] for l in o.split('\0') if l}
+          B = 'questoes/img/'
+          a = {k[len(B):]: v for k, v in arv('site', B).items()}; b = arv('img')
+          ig = [k for k, v in a.items() if b.get(k) == v]      # só sai daqui a imagem que está lá, idêntica
+          print(len(a), 'imagens no site;', len(ig), 'com copia identica')
+          for k in random.sample(ig, min(60, len(ig))):      # e que já abre no endereço novo
+              r = urllib.request.urlopen('https://eco-forecast.github.io/nomeacao-imagens/' + k, timeout=30)
+              if r.status != 200 or len(r.read()) < 100: raise SystemExit('nao abriu: ' + k)
+          open('/tmp/lista', 'w').write(''.join(B + k + '\0' for k in ig))
+          PY
+          git config --global user.name robo-imagens
+          git config --global user.email robo@users.noreply.github.com
+          for i in 1 2 3 4 5 6; do
+            python3 /tmp/tira.py      # refeita a cada tentativa: a lista vale para a versao que vai ser gravada
+            [ -s /tmp/lista ] || { echo "nada a tirar"; exit 0; }
+            git -C site read-tree HEAD
+            git -C site rm -q --cached --ignore-unmatch --pathspec-from-file=/tmp/lista --pathspec-file-nul
+            git -C site commit -q -m "Imagens guardadas no repositorio de imagens"
+            git -C site push -q origin HEAD:main && exit 0
+            git -C site fetch -q --depth 1 origin main
+            git -C site reset -q --soft FETCH_HEAD
+            sleep 10
+          done
+          exit 1
