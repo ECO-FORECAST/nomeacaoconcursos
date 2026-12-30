@@ -11,7 +11,7 @@ concurrency: provas
 jobs:
   lista:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     outputs:
       tem: ${{ steps.v.outputs.tem }}
     steps:
@@ -40,7 +40,7 @@ jobs:
     needs: lista
     if: needs.lista.outputs.tem != '0'
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
@@ -56,7 +56,7 @@ jobs:
         with:
           name: lista
           path: robo
-      - run: sudo apt-get install -y -q poppler-utils
+      - run: sudo apt-get install -y -q poppler-utils && pip install -q pillow
       - run: LOTE=$(sed -n 2p robo/auto_lote.txt) TMAX=$(sed -n 3p robo/auto_lote.txt) python robo/auto.py le ${{ matrix.i }} 4 > saida.log 2>&1 || true; tail -5 saida.log
       - uses: actions/upload-artifact@v4
         with:
