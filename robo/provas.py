@@ -184,7 +184,7 @@ def indice():
     import hashlib,materia
     L=json.load(open('robo/provas_lista.json'));ix=[]
     if os.path.exists('robo/auto_lista.json'):
-        ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};L+=[f for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
+        ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};import nomes;L+=[nomes.certo(f) for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
     for p in L:
         s=f"questoes/{p['arq']}.json"
         if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})

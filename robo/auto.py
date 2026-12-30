@@ -96,7 +96,7 @@ def lista():
             elif re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I):cg=nomeia(re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I)[1])
             if not cg or re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
             ano=int(dg[:4] or 0) or j.get('eventoAno') or 0
-            if ano<2014:continue
+            if ano<2010:continue
             a=re.sub(r'[^a-z0-9]+','-',sem(c+'-'+('c'+n[1] if n else 'o'+o[1] if o else hashlib.sha1(d.encode()).hexdigest()[:5]))).strip('-');b=a;i=2
             while b in ids:b=f'{a}-{i}';i+=1
             ids.add(b);car,at=carreira(org,cg,c);u=CDN+c+'/arquivos/'
