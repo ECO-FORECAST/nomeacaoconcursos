@@ -3811,9 +3811,9 @@
 },
 {
 "arq": "a-previc2010-c6",
-"nome": "Cebraspe, 2010, PREVIC, Conhecimentos básicos",
+"nome": "Cebraspe, 2010, Previc (Previdência Complementar), Conhecimentos básicos",
 "banca": "Cebraspe",
-"org": "PREVIC",
+"org": "Previc (Previdência Complementar)",
 "ano": 2010,
 "dt": "",
 "cargo": "Conhecimentos básicos",
@@ -4244,9 +4244,9 @@
 },
 {
 "arq": "a-ifb2010-c12",
-"nome": "Cebraspe, 2010, INSTITUTO FEDERAL, Tipo I",
+"nome": "Cebraspe, 2010, Instituto Federal de Brasília, Tipo I",
 "banca": "Cebraspe",
-"org": "INSTITUTO FEDERAL",
+"org": "Instituto Federal de Brasília",
 "ano": 2010,
 "dt": "",
 "cargo": "Tipo I",
@@ -4777,9 +4777,9 @@
 },
 {
 "arq": "a-antt-23-c1",
-"nome": "Cebraspe, 2024, ANTT, Especialista em Regulação de Serviços de Transportes Terrestres",
+"nome": "Cebraspe, 2024, Agência Nacional de Transportes Terrestres (ANTT), Especialista em Regulação de Serviços de Transportes Terrestres",
 "banca": "Cebraspe",
-"org": "ANTT",
+"org": "Agência Nacional de Transportes Terrestres (ANTT)",
 "ano": 2024,
 "dt": "2024-05-14",
 "cargo": "Especialista em Regulação de Serviços de Transportes Terrestres",
@@ -4959,9 +4959,9 @@
 },
 {
 "arq": "a-seed-pr-20-professor-129ab",
-"nome": "Cebraspe, 2021, SEED PR 20 PROFESSOR, Conhecimentos básicos",
+"nome": "Cebraspe, 2021, Secretaria da Educação do Paraná, Conhecimentos básicos",
 "banca": "Cebraspe",
-"org": "SEED PR 20 PROFESSOR",
+"org": "Secretaria da Educação do Paraná",
 "ano": 2021,
 "dt": "2021-01-28",
 "cargo": "Conhecimentos básicos",
@@ -15084,7 +15084,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_005_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 65,
+"total": 64,
 "b": 390000
 },
 {
@@ -56980,6 +56980,23 @@
 "b": 908200
 },
 {
+"arq": "f-alero25-b14ad",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Tecnologia da Informação - Banco de Dados)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Tecnologia da Informação - Banco de Dados)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal26-analista-legislativo-tecnologia-da-informacao-banco-de-dados-cnsal26-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 991200
+},
+{
 "arq": "f-sme-sp-01-df940",
 "nome": "FGV, 2023, SME-SP, Professor de Ensino Fundamental II e Médio - Geografia",
 "banca": "FGV",
@@ -58330,6 +58347,22 @@
 "b": 818400
 },
 {
+"arq": "f-alero25-506f2",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Assistente Legislativo (Técnico em Tradução e Interpretação de Libras)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Assistente Legislativo (Técnico em Tradução e Interpretação de Libras)",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnmas13-assistente-legislativo-tecnico-em-traducao-e-interpretacao-de-libras-cnmas13-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 989400
+},
+{
 "arq": "f-prefcaraguatatuba-3-a4059",
 "nome": "FGV, 2024, Prefeitura de Caraguatatuba, CE Médico Pneumologista",
 "banca": "FGV",
@@ -59193,6 +59226,23 @@
 "uf": "Pernambuco",
 "total": 50,
 "b": 825400
+},
+{
+"arq": "f-alero25-fbf2c",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Estatística)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Estatística)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 992000
 },
 {
 "arq": "f-cdeputados23-2-0862d",
@@ -61260,6 +61310,23 @@
 "b": 718200
 },
 {
+"arq": "f-alero25-34218",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Assistência Social)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Assistência Social)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal05-analista-legislativo-assistencia-social-cnsal05-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 989200
+},
+{
 "arq": "f-tcego24-59120",
 "nome": "FGV, 2024, Tribunal de Contas de Goiás, Analista de Controle Externo, Ciências Contábeis",
 "banca": "FGV",
@@ -61464,6 +61531,23 @@
 "b": 847800
 },
 {
+"arq": "f-alero25-80b81",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Apoio à Advocacia Geral)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Apoio à Advocacia Geral)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal21-analista-legislativo-apoio-a-advocacia-geral-cnsal21-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 70,
+"b": 990600
+},
+{
 "arq": "f-tjseservidor23-3de1a",
 "nome": "FGV, 2023, Tribunal de Justiça de Sergipe, Analista Judiciário - Contabilidade",
 "banca": "FGV",
@@ -61564,6 +61648,23 @@
 "uf": "Rondônia",
 "total": 70,
 "b": 591600
+},
+{
+"arq": "f-alero25-22aa6",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Administração)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Administração)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal02-analista-legislativo-administracao-cnsal02-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 988400
 },
 {
 "arq": "f-inea13-090f1",
@@ -62819,6 +62920,23 @@
 "b": 571600
 },
 {
+"arq": "f-alero25-6cc95",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Engenharia Eletrônica e Telecomunicação)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Engenharia Eletrônica e Telecomunicação)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal15-analista-legislativo-engenharia-eletronica-e-telecomunicacao-cnsal15-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 990000
+},
+{
 "arq": "f-inpe23-1-01ddb",
 "nome": "FGV, 2024, Instituto Nacional de Pesquisas Espaciais (INPE), Processamento de dados meteorológicos, modelos numéricos e desenvolvimento de produtos na escala subsazonal e sazonal. (TG34)",
 "banca": "FGV",
@@ -63189,6 +63307,23 @@
 "b": 828400
 },
 {
+"arq": "f-alero25-0a321",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Consultor Legislativo (Assessoramento Legislativo)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Consultor Legislativo (Assessoramento Legislativo)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnscl02-consultor-legislativo-assessoramento-legislativo-cnscl02-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 988200
+},
+{
 "arq": "f-cprm-fb644",
 "nome": "FGV, 2025, Companhia de Pesquisa de Recursos Minerais, Analista em Geociências - Letras",
 "banca": "FGV",
@@ -63255,6 +63390,22 @@
 "uf": "Santa Catarina",
 "total": 80,
 "b": 949800
+},
+{
+"arq": "f-alero25-7e7ee",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Assistente Legislativo (Técnico em Edificações)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Assistente Legislativo (Técnico em Edificações)",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnmas05-assistente-legislativo-tecnico-em-edificacoes-cnmas05-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 990200
 },
 {
 "arq": "f-sesto26-f7761",
@@ -63746,6 +63897,23 @@
 "uf": "Santa Catarina",
 "total": 80,
 "b": 806400
+},
+{
+"arq": "f-alero25-801d1",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Psicologia)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Psicologia)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal22-analista-legislativo-psicologia-cnsal22-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 990400
 },
 {
 "arq": "f-trt24-35fa9",
@@ -64540,6 +64708,23 @@
 "b": 599000
 },
 {
+"arq": "f-alero25-c2324",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Pedagogia)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Pedagogia)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal19-analista-legislativo-pedagogia-cnsal19-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 991600
+},
+{
 "arq": "f-pmac23-a9b41",
 "nome": "FGV, 2023, Polícia Militar do Acre, Aluno Oficial Combatente",
 "banca": "FGV",
@@ -64875,6 +65060,23 @@
 "uf": "Tocantins",
 "total": 60,
 "b": 979600
+},
+{
+"arq": "f-alero25-27e16",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Área Administrativa)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Área Administrativa)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal01-analista-legislativo-area-administrativa-cnsal01-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 70,
+"b": 988600
 },
 {
 "arq": "f-tjsc-4429d",
@@ -65773,6 +65975,23 @@
 "b": 640600
 },
 {
+"arq": "f-alero25-aad2b",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Tecnologia da Informação - Análise e Desenvolvimento de Sistemas)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Tecnologia da Informação - Análise e Desenvolvimento de Sistemas)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal25-analista-legislativo-tecnologia-da-informacao-analise-e-desenvolvimento-de-sistemas-cnsal25-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 991000
+},
+{
 "arq": "f-trt13-d69ae",
 "nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Serviço Social",
 "banca": "FGV",
@@ -65992,6 +66211,22 @@
 "uf": "Santa Catarina",
 "total": 60,
 "b": 582800
+},
+{
+"arq": "f-alero25-9552c",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Assistente Legislativo (Técnico em Contabilidade)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Assistente Legislativo (Técnico em Contabilidade)",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnmas03-assistente-legislativo-tecnico-em-contabilidade-cnmas03-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 990800
 },
 {
 "arq": "f-tjms24-476ec",
@@ -67464,6 +67699,22 @@
 "b": 716400
 },
 {
+"arq": "f-alero25-c740c",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Assistente Legislativo (Técnico em Logística)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Assistente Legislativo (Técnico em Logística)",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnmas09-assistente-legislativo-tecnico-em-logistica-cnmas09-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 991800
+},
+{
 "arq": "f-prefsjc-sa-c3-bade23-22654",
 "nome": "FGV, 2023, Prefeitura de São José dos Campos, Médico - Emergencista Adulto Distrito São Francisco Xavier",
 "banca": "FGV",
@@ -68379,6 +68630,23 @@
 "uf": "Nacional",
 "total": 80,
 "b": 876200
+},
+{
+"arq": "f-alero25-5ccfa",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Tecnologia da Informação - Infraestrutura de Redes e Comunicação)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Tecnologia da Informação - Infraestrutura de Redes e Comunicação)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal27-analista-legislativo-tecnologia-da-informacao-infraestrutura-de-redes-e-comunicacao-cnsal27-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 989800
 },
 {
 "arq": "f-prefcaraguatatuba-3-388a2",
@@ -71087,6 +71355,23 @@
 "b": 764400
 },
 {
+"arq": "f-alero25-2e4b8",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Taquigrafia)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Taquigrafia)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal24-analista-legislativo-taquigrafia-cnsal24-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 988800
+},
+{
 "arq": "f-tjgo14-6a033",
 "nome": "FGV, 2014, Tribunal de Justiça de Goiás, Assistente Social",
 "banca": "FGV",
@@ -72319,6 +72604,23 @@
 "uf": "São Paulo",
 "total": 70,
 "b": 894800
+},
+{
+"arq": "f-alero25-5c4f5",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Matemática)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Matemática)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal18-analista-legislativo-matematica-cnsal18-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 989600
 },
 {
 "arq": "f-dpe-ro-f221c",
@@ -73607,6 +73909,22 @@
 "b": 962800
 },
 {
+"arq": "f-alero25-32e21",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Assistente Legislativo (Técnico em Comunicação Visual )",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Assistente Legislativo (Técnico em Comunicação Visual )",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnmas11-assistente-legislativo-tecnico-em-comunicacao-visual-cnmas11-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 989000
+},
+{
 "arq": "f-seadap22-c005a",
 "nome": "FGV, 2022, Secretaria de Estado da Administração de Amapá, Professor da Educação Básica e Profissional - Língua Inglesa",
 "banca": "FGV",
@@ -73775,6 +74093,23 @@
 "uf": "Rio de Janeiro",
 "total": 70,
 "b": 826400
+},
+{
+"arq": "f-alero25-b260c",
+"nome": "FGV, 2026, Assembleia Legislativa de Rondônia, Analista Legislativo (Comunicação Social - Publicidade e Propaganda)",
+"banca": "FGV",
+"org": "Assembleia Legislativa de Rondônia",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Analista Legislativo (Comunicação Social - Publicidade e Propaganda)",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://conhecimento.fgv.br/concursos/alero25",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal09-analista-legislativo-comunicacao-social-publicidade-e-propaganda-cnsal09-tipo-1.pdf",
+"car": "Poder Legislativo",
+"uf": "Rondônia",
+"total": 80,
+"b": 991400
 },
 {
 "arq": "f-tcepe-403ad",

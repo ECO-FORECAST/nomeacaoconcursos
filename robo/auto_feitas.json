@@ -1488,7 +1488,7 @@
 "e": "a-univesp-25-pss-3b302 | aviso da banca: nenhum //    25 itens; 1 anulados; 0 comentados; problemas: [\"item 34: 2 alternativas: 'tão o comprimento da aresta \\\\x03\\\\x05 é igual a'\", \"item 38: 1 alternativas: ' valor de cos\\\\x1e3$\\\\x1f deverá ser \\\\x05 igual a √'\", \"item 40: 2 alternativas: '\\\\x1f \\\\x11 cotg\\\\x1e,\\\\x1f em função de \\\\x05 + é igual a \\\\x06'\"] 3"
 },
 "a-anp-22-pss-c1": {
-"v": "4",
+"v": "5",
 "e": "gabarito preliminar"
 },
 "a-emap-18-c11": {
@@ -3168,7 +3168,7 @@
 "q": 30
 },
 "a-ebserh-18-medica-c55": {
-"v": "4",
+"v": "5",
 "e": "caderno de outro cargo"
 },
 "a-tce-pe-17-c4": {
@@ -4337,7 +4337,7 @@
 "e": "a-agsus-25-ec-c1 | aviso da banca: nenhum //    gabarito ilegível: '            GABARITO DEFINITIVO\\n\\nBLOCO I1 | CARGO 1\\nPROVA DE CONHECIMENTOS ESPECÍFICOS\\n\\nCurso: Agência Brasileira de Apoio à Gestão do SUS EC\\n\\n\\n\\n                               NO QUE SE REFERE AOS FUNDAMENTOS DA ATENÇÃO PRIMÁRIA À\\n                               SAÚDE (APS), JULGUE O ITEM A SEGUIR.\\n '"
 },
 "a-pc-pb-21-c3": {
-"v": "4",
+"v": "5",
 "e": "gabarito de outra prova"
 },
 "a-tj-pa-25-servidor-c1": {
@@ -6942,7 +6942,7 @@
 "a-cpnuje-24-c5": {
 "v": "2",
 "fora": 5,
-"q": 65
+"q": 64
 },
 "a-banrisul-22-c4": {
 "v": "2",
@@ -9428,7 +9428,7 @@
 "q": 18
 },
 "a-pref-piresrio-go-21-c4-2": {
-"v": "4",
+"v": "5",
 "e": "gabarito preliminar"
 },
 "a-tce-sc-21-auditor-c2": {
@@ -10651,7 +10651,7 @@
 "e": "sobrou pouco: 6"
 },
 "a-pref-piresrio-go-21-c1-2": {
-"v": "4",
+"v": "5",
 "e": "gabarito preliminar"
 },
 "a-pref-maringa-22-ns-c21": {
@@ -30637,5 +30637,145 @@
 "im": 0,
 "pg": 5,
 "q": 50
+},
+"f-alero25-b14ad": {
+"v": "f3",
+"n": 80,
+"im": 3,
+"pg": 2,
+"q": 80
+},
+"f-alero25-506f2": {
+"v": "f3",
+"n": 80,
+"im": 10,
+"pg": 4,
+"q": 80
+},
+"f-alero25-fbf2c": {
+"v": "f3",
+"n": 80,
+"im": 23,
+"pg": 2,
+"q": 80
+},
+"f-alero25-34218": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 2,
+"q": 80
+},
+"f-alero25-80b81": {
+"v": "f3",
+"n": 70,
+"im": 0,
+"pg": 2,
+"q": 70
+},
+"f-alero25-22aa6": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 3,
+"q": 80
+},
+"f-alero25-6cc95": {
+"v": "f3",
+"n": 80,
+"im": 2,
+"pg": 2,
+"q": 80
+},
+"f-alero25-0a321": {
+"v": "f3",
+"n": 80,
+"im": 3,
+"pg": 2,
+"q": 80
+},
+"f-alero25-7e7ee": {
+"v": "f3",
+"n": 80,
+"im": 17,
+"pg": 3,
+"q": 80
+},
+"f-alero25-801d1": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 2,
+"q": 80
+},
+"f-alero25-c2324": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 3,
+"q": 80
+},
+"f-alero25-27e16": {
+"v": "f3",
+"n": 70,
+"im": 1,
+"pg": 2,
+"q": 70
+},
+"f-alero25-aad2b": {
+"v": "f3",
+"n": 80,
+"im": 3,
+"pg": 2,
+"q": 80
+},
+"f-alero25-9552c": {
+"v": "f3",
+"n": 80,
+"im": 4,
+"pg": 3,
+"q": 80
+},
+"f-alero25-c740c": {
+"v": "f3",
+"n": 80,
+"im": 15,
+"pg": 3,
+"q": 80
+},
+"f-alero25-5ccfa": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 2,
+"q": 80
+},
+"f-alero25-2e4b8": {
+"v": "f3",
+"n": 80,
+"im": 0,
+"pg": 4,
+"q": 80
+},
+"f-alero25-5c4f5": {
+"v": "f3",
+"n": 80,
+"im": 10,
+"pg": 2,
+"q": 80
+},
+"f-alero25-32e21": {
+"v": "f3",
+"n": 80,
+"im": 6,
+"pg": 5,
+"q": 80
+},
+"f-alero25-b260c": {
+"v": "f3",
+"n": 80,
+"im": 7,
+"pg": 2,
+"q": 80
 }
 }

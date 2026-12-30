@@ -1,5 +1,5 @@
-faxina: {}
-6464 na lista, 5443 lidas, 4255 aprovadas, 247460 questões, 11379 com recorte do caderno, 7536 com a página do caderno, 3153 na leitura nova
+faxina: {'cortada': 1}
+6464 na lista, 5463 lidas, 4275 aprovadas, 249039 questões, 11483 com recorte do caderno, 7588 com a página do caderno, 3053 na leitura nova
 245 ERRO <HTTPError #: 'Not Found'>
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 45 # questões de #; última: de uma dessas expressões por lingua
