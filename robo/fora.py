@@ -68,7 +68,7 @@ def tst(L,num):
         if re.match(rf'INSTRUÇÃO NORMATIVA Nº {num}/',t):on=True;continue
         if not on:continue
         if re.match(r'(Última alteração:|2024\.$|Este texto não substitui|Superior do Trabalho, (Brasília|p\. )|Fonte: Diário Eletr)',t):continue
-        if re.match(r'(Ministro IVES|JOÃO BATISTA BRITO)',t):break
+        if re.match(r'(Ministro IVES|JOÃO BATISTA BRITO)',t):O.append('Brasília, 1º de janeiro de 2000');break
         if x>300 and not (O and O[0]!='' and O[0].startswith('Art')):continue
         if x>140 and not (O and re.search(r' (e|a|o|de|do|da)$',O[-1])):O.append(t)
         else:O[-1]+=('' if re.search(r'[a-zç]-$',O[-1]) and not t.startswith('§') else ' ')+t
