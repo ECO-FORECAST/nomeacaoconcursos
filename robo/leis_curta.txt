@@ -1,12 +1,6 @@
-2026-12-29: 1 aprovadas, 1 reprovadas, 0 não abriram
+2026-12-29: 0 aprovadas, 1 reprovadas, 0 não abriram
 
-FORA stnu: Page.goto: net::ERR_CONNECTION_RESET at https://cjf.jus.br/phpdoc/virtus/listaSumulas.php
-Call log:
-  - navigating to "https://cjf.jus.br/phpdoc/virtu
-FORA ristj: 1 linhas, 10 letras | ['STATUS 404'] | 
-FORA intst39: 406 linhas, 25855 letras | ['@@1'] | 
-FORA intst41: 145 linhas, 9779 letras | ['@@1'] | 
-REPROVADA  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [144 partes, até ['decreto']] ['2713 linhas de fora: Dos Operadores Nacional de Registros Públicos / Art. 213. O Operador Nacional do Sistema Eletrônico dos Regi / Parágrafo único. As unidades do serviço de Registro Civil da / Art. 214. Os registradores civis das pessoas naturais e os r'] ver: ['68 III', '110-A com 159741 letras'] letras 262303 de 888010 fora da conta ['decreto']
+REPROVADA  Instrução Normativa TST 39/2016 CPC no Processo do Trabalho [18 partes, até ['18']] ['sem assinatura no fim'] ver: [] letras 12656 de 12656 fora da conta []
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -26,9 +20,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Decreto-lei 1.027/1939 Contratos com Reserva de Domínio [2 art., até o 2]
-OK  Resolução CNJ 60/2008 Código de Ética da Magistratura Nacional [42 partes, até ['42']] [] ver: [] letras 9830 de 9824 fora da conta []
-OK  Resolução CNJ 35/2007 Inventário, Partilha e Divórcio em Cartório [63 partes, até ['54']] [] ver: [] letras 24689 de 26058 fora da conta []
-OK  Resolução CNJ 125/2010 Conciliação e Mediação no Judiciário [32 partes, até ['19']] [] ver: [] letras 26849 de 54663 fora da conta []
-OK  Resolução CNJ 175/2013 Casamento entre Pessoas do Mesmo Sexo [3 partes, até ['3']] [] ver: [] letras 369 de 400 fora da conta []
-OK  Resolução CNJ 615/2025 Inteligência Artificial no Judiciário [48 partes, até ['anexo']] [] ver: [] letras 75714 de 75699 fora da conta ['anexo']
+
