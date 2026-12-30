@@ -155,7 +155,52 @@ def gera():
     fe.write_text(json.dumps(N, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
     (R / 'sitemap-questoes.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{D[c]}</lastmod></url>' for c in sorted(D, key=lambda c: (c.startswith('prova/'), c))) + '\n</urlset>\n', encoding='utf-8')
+    cada_questao(ix, rs, abre, {k: v[len(H):] for k, v in U.items()}, dia)
     print(len(F), 'páginas de questões;', len(Q), 'provas;', round(peso / 1e6), 'MB no site')
+
+
+RUIM = re.compile(r'\w-\s+[a-zà-ú]{2,}.*\w-\s+[a-zà-ú]{2,}.*\w-\s+[a-zà-ú]{2,}|\ufffd', re.S)
+PARTE = 10000      # igual ao _worker.js das páginas de cada questão
+
+
+def cada_questao(ix, rs, abre, U, dia):
+    """dados para a página de cada questão (/questao/NQ...): questoes/nq/<bloco>.json, mapa-<ano>.json e sitemap-nq.xml"""
+    d = R / 'questoes/nq'; d.mkdir(exist_ok=True)
+    grupo = {}      # a mesma questão em vários cargos: vale o menor número, que nunca muda
+    for p in ix:
+        for z in rs['p'].get(p['arq'], []):
+            if len(z) > 4 and p.get('b'): grupo[z[4]] = min(grupo.get(z[4], 10**9), p['b'] + z[0])
+    B, M, tot = {}, {}, 0
+    for p in ix:
+        if not p.get('b') or (p['b'] - 100000) % 200: continue
+        k = (p['b'] - 100000) // 200; Z = sorted(rs['p'].get(p['arq'], [])); ms, ss, q, dd, x = [], [], {}, {}, []
+        I = {i['n']: i for i in abre(p['arq'])}; ns = [z[0] for z in Z if z[0] in I]
+        for z in Z:
+            n = z[0]
+            if n not in I: continue
+            m = rs['m'][z[1]]; s = rs['s'][z[2]] if z[2] >= 0 else ''
+            a = [m, U.get(('m', m), '')]; c = [s, U.get(('s', s, m), '')]
+            if a not in ms: ms.append(a)
+            if s and c not in ss: ss.append(c)
+            q[n] = [ms.index(a), ss.index(c) if s else -1]
+            if len(z) > 4 and grupo[z[4]] != p['b'] + n: dd[n] = grupo[z[4]]
+            i = I[n]
+            if RUIM.search(i['q']) or len(i['q']) + len(i.get('tx') or '') < 30: x.append(n)
+        r = {c: p.get(c) for c in ('arq', 'banca', 'ano', 'org', 'cargo', 'car', 'uf', 'pdf') if p.get(c)}
+        r.update(n=ns, m=ms, s=ss, q=q, lb=U.get(('banca', p['banca']), ''), lc=U.get(('car', p.get('car')), ''), lu=U.get(('uf', p.get('uf')), ''))
+        if dd: r['d'] = dd
+        if x: r['x'] = x
+        B.setdefault(k // 50, {})[k] = r
+        v = [n for n in ns if n not in dd and n not in x]
+        if v: M.setdefault(p['ano'], []).append([p['b'], v]); tot += len(v)
+    J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
+    novo = {f'{b}.json': J(o) for b, o in B.items()} | {f'mapa-{a}.json': J(l) for a, l in M.items()}
+    for f in d.glob('*.json'):
+        if f.name not in novo: f.unlink()
+    for n, t in novo.items(): (d / n).write_text(t, encoding='utf-8')
+    L = [f'{SITE}questao/mapa-{a}-{i + 1}.xml' for a in sorted(M, reverse=True) for i in range(-(-sum(len(l) for _, l in M[a]) // PARTE))]
+    (R / 'sitemap-nq.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<sitemap><loc>{u}</loc></sitemap>' for u in L) + '\n</sitemapindex>\n', encoding='utf-8')
+    print(tot, 'questões na lista do Google, em', len(L), 'mapas;', round(sum(len(t.encode()) for t in novo.values()) / 1e6, 1), 'MB em questoes/nq')
 
 
 if __name__ == '__main__':
