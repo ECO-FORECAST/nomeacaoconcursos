@@ -5,7 +5,7 @@ import sys,re,os,html,json,time,hashlib,difflib,subprocess,urllib.request,urllib
 sys.path.insert(0,'robo');import provas,auto,fgv
 from auto import sem
 from fgv import tira
-B='https://sistemas.institutoverbena.ufg.br';V='u1';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
+B='https://sistemas.institutoverbena.ufg.br';V='u2';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
 def pega(u,t=45):
     time.sleep(1)
     for i in(1,2):
@@ -40,12 +40,14 @@ def lista():
             u=re.sub(r'^http:','https:',u.split('#')[0]).rstrip('/')+'/'
             if not u.startswith(B) or u in vistos:return L,S
             vistos.add(u);h=txt(pega(u))
-            A=[(urllib.parse.urljoin(u,html.unescape(a)),tira(b)) for a,b in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S|re.I)]
-            P=[x for x in A if re.search(r'gabarito|prova',sem(x[0].split('/')[-1]+' '+x[1])) and re.search(r'\.html?$',x[0]) and 'provas_gabaritos' in x[0]]
+            A=[(urllib.parse.urljoin(u,html.unescape(a)).replace('https://centrodeselecao.ufg.br/',B+'/').replace('http://centrodeselecao.ufg.br/',B+'/').replace('http://sistemas.','https://sistemas.'),tira(b)) for a,b in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S|re.I)]
+            P=[x for x in A if re.search(r'gabarito|prova',sem(x[0].split('/')[-1]+' '+x[1])) and re.search(r'\.html?$',x[0]) and re.search('provas_(?:e_)?gabaritos',x[0])]
             F=[x[0] for x in P if re.search(r'fina(?:l|is)|definitiv',sem(x[0].split('/')[-1]+' '+x[1]))];F=list(dict.fromkeys(F))
+            chk=not F and any(re.fullmatch(r'\W*provas e gabaritos?\W*',sem(x[1])) for x in P)
+            if chk:F=list(dict.fromkeys(x[0] for x in P if re.fullmatch(r'\W*provas e gabaritos?\W*',sem(x[1]))))
             if not F:S.append(f'{y} sem gabarito final: {nome[:80]} {u} | '+' / '.join(x[1][:40] for x in A if re.search('gabarit|prova',sem(x[1])))[:200]);return L,S
             n0=len(L)
-            for pu in F:L+=pagina(pu,y,nome,u,S)
+            for pu in F:L+=[dict(f,chk=1) if chk else f for f in pagina(pu,y,nome,u,S)]
             if len(L)==n0:S.append(f'{y} nada casou: {nome[:80]} {F}')
         except Exception as e:S.append(f'{y} {nome[:70]} {u} '+repr(e)[:120])
         if time.time()-t0>40:S.append(f'   demorou {time.time()-t0:.0f} s: {nome[:60]} {u}')
@@ -56,7 +58,7 @@ def lista():
     D={};[D.setdefault(f['pdf'],f) for f in L];L=list(D.values())
     L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/verbena_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
 MIN=lambda s:re.sub(r'\s+',' ',re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\((?:a|o|as|os)\)','',sem(s)))).strip()
-ORG=[('ufscar|sao carlos','Universidade Federal de São Carlos (UFSCar)'),('sebrae','Sebrae (Goiás)'),('cotec','Cotec (Colégios Tecnológicos de Goiás)'),('escolas? do futuro','Escolas do Futuro de Goiás'),('filarmonica','Orquestra Filarmônica de Goiás'),('tribunal de justica','Tribunal de Justiça de Goiás'),('defensor publico|defensoria','Defensoria Pública de Goiás'),(r'\bifg\b|instituto federal de goias','Instituto Federal de Goiás (IFG)'),('instituto federal goiano','Instituto Federal Goiano'),(r'tecnico.administrativ\w*.*\bufg\b|^concurso.*\bufg\b|universidade federal de goias','Universidade Federal de Goiás (UFG)'),(r'\bufj\b|federal de jatai','Universidade Federal de Jataí (UFJ)'),(r'\bufcat\b|federal de catalao','Universidade Federal de Catalão (UFCAT)')]
+ORG=[('ufscar|sao carlos','Universidade Federal de São Carlos (UFSCar)'),('sebrae','Sebrae (Goiás)'),('cotec','Cotec (Colégios Tecnológicos de Goiás)'),('escolas? do futuro','Escolas do Futuro de Goiás'),('filarmonica','Orquestra Filarmônica de Goiás'),('tribunal de justica.*goias|\\btj.?go','Tribunal de Justiça de Goiás'),('defensor publico|defensoria','Defensoria Pública de Goiás'),(r'\bifg\b|instituto federal de goias','Instituto Federal de Goiás (IFG)'),('instituto federal goiano|\\bif goiano','Instituto Federal Goiano'),(r'tecnico.administrativ\w*.*\bufg\b|^concurso.*\bufg\b|universidade federal de goias','Universidade Federal de Goiás (UFG)'),(r'\bufj\b|federal de jatai','Universidade Federal de Jataí (UFJ)'),(r'\bufcat\b|federal de catalao','Universidade Federal de Catalão (UFCAT)')]
 def orgao(t):
     """CONCURSO PÚBLICO DA PREFEITURA MUNICIPAL DE CARMO DO RIO VERDE - GO -> Prefeitura de Carmo do Rio Verde"""
     for r,n in ORG:
@@ -64,10 +66,12 @@ def orgao(t):
     s=re.sub(r'\s*[-–/]?\s*\(?(?:20\d\d|N\.?º.*|EDITAL.*)\)?\s*$','',t,flags=re.I).strip(' -–/');s=re.sub(r'\s*[-–/]\s*(?:GO|MT|MS|MG|TO|SP|BA|DF)$','',s)
     if s.isupper() or sum(c.isupper() for c in s)>len(s)*.5:s=' '.join(w if re.fullmatch(r'[A-Z]{2}|[A-Z]*(?:/[A-Z]{2})',w) and w not in('DA','DE','DO','EM','NO','NA') else w.lower() if sem(w) in auto.MIN else w[:1].upper()+w[1:].lower() for w in s.split())
     o=fgv.orgao(s);o=re.sub(r'\s*[-–/(]\s*(?:GO|Go|[A-Z]{2})\)?$','',o).strip(' -–/');o=re.sub(r'^Munic[íi]pio de ','Prefeitura de ',o);o=re.sub(r'^(Prefeitura|C[âa]mara) Municipal d[eo] ',r'\1 de ' if ' do ' not in o[:26] else r'\1 do ',o)
-    return o.replace('Câmara de ','Câmara Municipal de ')
+    o=o.replace('Câmara de ','Câmara Municipal de ')
+    if not re.match(r'Prefeitura|C[âa]mara',o) and re.sub(r'^(?:o |a )','',sem(o)) in fgv.CID:o='Prefeitura de '+o          # CONCURSO PÚBLICO CIDADE OCIDENTAL
+    return o
 def pagina(pu,y,nome,site,S):
     """cadernos e gabaritos da página de provas, casados pelo nome do cargo e pelo nível"""
-    t=re.sub(r'<!--.*?-->','',txt(pega(pu)),flags=re.S);sec=niv='';dia='';CD=[];GB=[];org=orgao(nome);uf=fgv.estado(org,nome+' - GO' if re.match('Prefeitura|Câmara|Instituto de Prev',org) and not re.search(r'[/–-]\s*[A-Z]{2}\b',nome) else nome)
+    t=re.sub(r'<!--.*?-->','',txt(pega(pu)),flags=re.S);sec=niv='';dia='';CD=[];GB=[];org=orgao(nome);uf='São Paulo' if 'UFSCar' in org else 'Goiás' if any(org==n for _,n in ORG) or re.match('Prefeitura|Câmara',org) and not re.search(r'[/–-]\s*(?!GO)[A-Z]{2}\b',nome) else fgv.estado(org,nome)
     h=re.search(r'<title>(.*?)</title>',t,re.S)
     for m in re.finditer(r'<a[^>]*href="([^"]+?\.pdf)[^"]*"[^>]*>(.*?)</a>|<(h\d|p|div|span|strong|b|legend|button|summary|th|td|li|label)\b[^>]*>([^<]{3,90})<',t,re.S|re.I):
         if not m[1]:
@@ -78,13 +82,14 @@ def pagina(pu,y,nome,site,S):
             k=re.search(r'(?:nivel|ensino)\s+(superior|medio|fundamental|tecnico|alfabetizado)',s)
             if k:niv={'superior':'Superior','medio':'Médio','tecnico':'Médio'}.get(k[1],'Fundamental')
             continue
-        a=urllib.parse.urljoin(pu,html.unescape(m[1]));b=tira(m[2]);sa=sem(urllib.parse.unquote(a));d=sa.split('/')[-2];fn=sa.split('/')[-1][:-4]
+        a=urllib.parse.urljoin(pu,html.unescape(m[1]).replace('\\','/'));a=re.sub(r'^https?://(?:centrodeselecao\.ufg\.br|sistemas\.institutoverbena\.ufg\.br)',B,a);b=tira(m[2]);sa=sem(urllib.parse.unquote(a));d=sa.split('/')[-2];fn=sa.split('/')[-1][:-4]
         if NAO.search(d+' '+fn+' '+sem(b)):continue
         tp='g' if 'gabarito' in d else 'p' if re.match(r'(?:provas?|cadernos?)',d) else sec
         if tp=='g':GB.append((b,a,niv))
         elif tp=='p' and re.search(r'[A-Za-z]{3}',b):CD.append((b,a,niv))
     R=[];cod=re.sub(r'[^a-z0-9]+','-',sem(urllib.parse.unquote(site.split('/')[-2]))).strip('-')[:46].strip('-')
     for b,a,nv in CD:
+        if len(b)>110:continue
         X=[g for g in GB if MIN(g[0])==MIN(b)];pasta=lambda z:re.sub(r'\D','',urllib.parse.unquote(z).split('/')[-2])
         if len(X)>1:X=[g for g in X if g[2]==nv] or X
         if len(X)>1:X=[g for g in X if pasta(g[1])==pasta(a)] or X
@@ -92,14 +97,16 @@ def pagina(pu,y,nome,site,S):
             Z=sorted(((difflib.SequenceMatcher(None,MIN(g[0]),MIN(b)).ratio(),g) for g in GB),key=lambda z:-z[0])
             if Z and Z[0][0]>.9 and (len(Z)<2 or Z[1][0]<Z[0][0]-.03) and re.findall(r'\b(?:[ivx]+|\d+)\b',MIN(Z[0][1][0]))==re.findall(r'\b(?:[ivx]+|\d+)\b',MIN(b)):X=[Z[0][1]]
         if len({g[1] for g in X})!=1:S.append(f'{y} {org}: {b[:60]}: {len(X)} gabaritos');continue
-        cg=auto.nomeia(b);car,at=fgv.carreira(org,cg)
-        f=dict(arq=f"u-{y%100}-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}",nome=f'{BANCA}, {y}, {org}, {cg}',banca=BANCA,org=org,ano=y,dt='',cargo=cg,nivel=nv or auto.nivel(cg),at=at,pag=pu,pdf=a,gab=X[0][1],car=car,uf=uf)
+        cg=auto.nomeia(re.sub(r'\s+[-–]\s+',', ',b));car,at=fgv.carreira(org,cg)
+        f=dict(arq=f"u-{y%100}-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}",nome=f'{BANCA}, {y}, {org}, {cg}',banca=BANCA,org=org,ano=y,dt='',cargo=cg,nivel=nv or auto.nivel(cg) or ('Superior' if re.match(r'Profissional de Educa|Prof\b',cg) else ''),at=at,pag=pu,pdf=a,gab=X[0][1],car=car,uf=uf)
         if not f['nivel']:f.pop('nivel')
         R.append(f)
     return R
 CEDO=r'(?:Leia|Observe|Considere|Analise|Examine|Para responder|As? quest(?:ão|ões)|Texto\b|Use |Utilize|Com base|O (?:texto|caso|quadro|gr[áa]fico)|A (?:figura|tabela|imagem))'
 FONTE=re.compile(r'Dispon[íi]vel em|Acesso em|\[?\(?Adaptado|\bFonte:|<https?|\bIn: |^\W*[A-ZÀ-Ý]{3,}, [A-ZÀ-Ý]\. ')
-QQ=re.compile(r'QUEST[ÃA]O\W+0?(\d{1,3})\W*$',re.I)
+QQ=re.compile(r'\W*QUEST[ÃA]O\W+0?(\d{1,3})\W*$',re.I)
+CAB=re.compile(r'(?:L[ÍI]NGUA |MATEM[ÁA]TICA|RACIOC[ÍI]NIO|CONHECIMENTOS |NO[ÇC][ÕO]ES |LEGISLA[ÇC][ÃA]O|ATUALIDADES|INFORM[ÁA]TICA|HIST[ÓO]RIA|DIREITO|ADMINISTRA[ÇC][ÃA]O|REALIDADE|FUNDAMENTOS|POL[ÍI]TICAS)[A-ZÀ-Ý ,/–-]*$')
+liga=lambda a,b:a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 FIMP=re.compile(r'^\W*(?:PROVA (?:DISCURSIVA|DE REDA|ESCRITA|DISSERT)|REDA[ÇC][ÃA]O\b|QUEST(?:ÃO|ÕES) DISCURSIVA|FOLHA DE|INSTRU[ÇC][ÕO]ES)')
 REC={}
 def itens(pdf,N,NA):
@@ -111,10 +118,11 @@ def itens(pdf,N,NA):
         for c in((0,) if uma else (0,1)):
             C=[w for w in P if uma or ((w[0]+w[2])/2>=W/2)==bool(c)]
             if not C:continue
-            col=provas.linhas(C);xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-5,42,W-20 if c or uma else W/2-1,794));yp=None;fb=40
+            col=provas.linhas(C);gs=sorted(round(b[0]-a[0],1) for a,b in zip(col,col[1:]) if 6<b[0]-a[0]<18);mg=max(cor*.95,min(gs[len(gs)//2],cor*1.6)) if gs else cor*1.1;xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-5,42,W-20 if c or uma else W/2-1,794));yp=None;fb=40
             for y,l in col:
                 x=l[0][0]-L;t=' '.join(w[4] for w in l);h=max(w[3]-w[1] for w in l);y0=min(w[1] for w in l);gap=(y-yp) if yp is not None else 0;yp=y;f0=fb;fb=max(w[3] for w in l)
                 if y0<66 and re.search(r'IV/UFG|INSTITUTO VERBENA|CS/UFG|CONCURSO P[ÚU]BLICO$|PROCESSO SELETIVO$',t):yp=None;continue
+                if CAB.match(t) and (cur is None or len(cur['o'])==NA) and x<60:cur=None;cmd=[];uc=None;continue
                 m=QQ.match(t)
                 if m:
                     if int(m[1])!=n+1 or n>=N:
@@ -134,19 +142,21 @@ def itens(pdf,N,NA):
                         z=cur['o'].pop();cur['o']+=[z[:k.start()].strip(),z[k.end():].strip()]
                     continue
                 if cur is not None:
-                    novo=len(cur['o'])==NA and (gap>cor*1.5 or re.match(CEDO,t) and x<8)
+                    meio=alt and re.match(r'[a-zà-ú]',t) and not re.search(r'[.;:!?]$',cur['o'][-1])          # a alternativa parou no meio da frase
+                    novo=len(cur['o'])==NA and not meio and (gap>mg*1.45 or re.match(CEDO,t) and x<8)
                     if not novo:
                         if alt:
                             if gap>cor*2.6:cur['_f']='leitura'
-                            cur['o'][-1]=(cur['o'][-1]+' '+t).strip();continue
+                            cur['o'][-1]=liga(cur['o'][-1],t);continue
                         if gap>cor*4.2 and cur['q']:cur['_g']=1
-                        col_=not cur['q'] or gap<cor*1.35 and not (FONTE.search(cur['q'].split('\n')[-1]) and gap>cor*1.2)
+                        ant=cur['q'].split('\n')[-1];col_=not cur['q'] or gap<mg*1.22 or gap<mg*1.6 and not re.search(r'[.:;?!”"’)\]]$',ant)
                         if FONTE.search(t) or cur.get('_fo') and h<cor*.93:cur['_fo']=1;FT[n]=(ci,fb)          # fim da fonte: daqui em diante é o comando
                         elif cur.get('_fo') and cur['_fo']==1:cur['_fo']=2;cur['q']+='\n@@\n'+t;continue
-                        cur['q']+=(' ' if cur['q'] and col_ and not re.match(r'(?:[IVX]+\s*[.)–-]|[-•–]\s|\d\s*[.)]\s|\(\s*\))',t) else '\n' if cur['q'] else '')+t;continue
+                        lst=re.match(r'(?:[IVX]+\s*[.)–-]|[-•–]\s|\d\s*[.)]\s|\(\s*\))',t)
+                        cur['q']=liga(cur['q'],t) if cur['q'] and col_ and not lst else cur['q']+('\n' if cur['q'] else '')+t;continue
                     cur=None;cmd=[]
                 if not cmd:uc=len(EV);EV.append(('c',0,ci,min(y0,f0+4)))
-                cmd.append(t) if not cmd or gap>=cor*1.35 else cmd.__setitem__(-1,cmd[-1]+' '+t)
+                cmd.append(t) if not cmd or gap>=mg*1.3 else cmd.__setitem__(-1,liga(cmd[-1],t))
                 r=re.search(r'quest(?:ões|ão)\s+(?:de\s+(?:n[úu]meros?\s+)?)?0?(\d{1,3})\s*(?:a|à|e|até|,)\s*(?:a\s+)?0?(\d{1,3})',' '.join(cmd),re.I)
                 if r:REC[int(r[1]),int(r[2])]=uc
     itens.ft=FT;return I,EV,COL
@@ -179,12 +189,14 @@ def prova(pdf,N,NA):
         if not q['tx']:q.pop('tx')
     return I,(R,S,G)
 le_txt=lambda p,*a:subprocess.run(['pdftotext',*a,'-enc','UTF-8',p,'-'],capture_output=True,text=True).stdout
-def gabarito(b):
+def gabarito(b,final=True):
     """(nome do cargo escrito no gabarito, {questão: letra})"""
     open('/tmp/g.pdf','wb').write(b);t=le_txt('/tmp/g.pdf','-layout');g={};num=None;top=[]
     if re.search(r'gabarito\s+preliminar',t,re.I) and not re.search(r'gabarito\s+(?:final|definitivo)',t,re.I):raise ValueError('gabarito preliminar')
+    if not final and not re.search(r'gabarito\s+(?:oficial\s+)?(?:final|definitivo)|(?:final|definitivo)\s+gabarito|p[óo]s.?recurso',t,re.I):raise ValueError('não diz se o gabarito é o final')
+    lg=re.search(r'(?m)(?:^|\s{2,})\W*\*+\W*([A-Za-zÀ-ÿ]{4}[^\n]{3,80})',t);alt=bool(lg and re.search(r'altera|retific|mud|corrig|troca',lg[1],re.I))
     for l in t.split('\n'):
-        w=l.split()
+        w=re.sub(r'(?<=[A-E]) ?\*|\* ?(?=[A-E]\b)','',l).split() if alt else l.split()
         if w and all(re.fullmatch(r'\d{1,3}',x) for x in w) and [int(x) for x in w]==list(range(int(w[0]),int(w[0])+len(w))):
             if int(w[0]) in g:raise ValueError('dois quadros no gabarito')
             num=[int(x) for x in w];continue
@@ -222,7 +234,7 @@ def bate(cargo,texto):
     if not A:return True
     ok=sum(w in Z or any(difflib.SequenceMatcher(None,w,z).ratio()>.86 for z in Z if abs(len(z)-len(w))<3) for w in A);return ok/len(A)>=.75
 def uma(f):
-    b=pega(f['gab']);assert b[:5]==b'%PDF-','gabarito não é PDF';top,g=gabarito(b)
+    b=pega(f['gab']);assert b[:5]==b'%PDF-','gabarito não é PDF';top,g=gabarito(b,not f.get('chk'))
     if not g or sorted(g)!=list(range(1,max(g)+1)):raise ValueError(f'gabarito com buraco ({len(g)})')
     if not bate(f['cargo'],top):raise ValueError('gabarito de outro cargo: '+top[-90:])
     N=max(g);b=pega(f['pdf']);assert b[:5]==b'%PDF-','não é PDF';open('/tmp/pdf.pdf','wb').write(b);t=re.sub(r'\s+',' ',le_txt('/tmp/pdf.pdf'))
