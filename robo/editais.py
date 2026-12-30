@@ -379,6 +379,18 @@ def fgv():
         org = re.sub(r'^(Concurso|Processo Seletivo)( Público)?( para)?( [oa]s?)?( provimento de vagas d[eoa])? ', '', t0)
         if re.search(r'gabarito|resultado definitivo de homologa', t, re.I):
             continue
+        subs = {}                                    # concurso dividido em uma página por cargo (ex.: Banco Central, 12/2026)
+        for z in (p.find('article') or p).select('a[href]') if not pdfs(p.find('article') or p, B + h) else []:
+            u = urljoin(B + h, z['href']).split('#')[0].rstrip('/')
+            if u.startswith(B + h + '/') and len(limpo(z.get_text(' '))) > 4:
+                subs.setdefault(u, limpo(z.get_text(' ')))
+        for u, cargo in list(subs.items())[:12]:
+            q = pagina(u)
+            k = pdfs(q.find('article') or q, u)
+            ed = [x for x in k if re.match(r'\s*edital', x[0], re.I)]
+            out.append(item('FGV', u, org, '', '', ed or k, texto(q.find('article') or q)[:3000], cargos=re.sub(r' d[oe]s? (?=[A-ZÀ-Ú]).*', '', cargo)))
+        if subs:
+            continue
         ed = [x for x in links if re.match(r'\s*edital', x[0], re.I)]
         out.append(item('FGV', B + h, org, '', '', ed or links, t[:3000]))
     return out

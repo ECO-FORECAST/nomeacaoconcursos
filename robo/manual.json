@@ -67,5 +67,35 @@
   "tipo": "c",
   "jur": 1,
   "desde": "2026-12-29"
+ },
+ {
+  "esf": "fed",
+  "uf": "BR",
+  "org": "Banco Central do Brasil",
+  "de": "2027-01-04",
+  "ate": "2027-02-04",
+  "banca": "FGV",
+  "tipo": "c",
+  "desde": "2026-12-30",
+  "cargos": "Auditor",
+  "vagas": "100",
+  "sal": "20.000,00",
+  "pag": "https://conhecimento.fgv.br/concursos/bcb26/auditor",
+  "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf"
+ },
+ {
+  "esf": "fed",
+  "uf": "BR",
+  "org": "Banco Central do Brasil",
+  "de": "2027-01-04",
+  "ate": "2027-02-04",
+  "banca": "FGV",
+  "tipo": "c",
+  "desde": "2026-12-30",
+  "cargos": "Técnico (nível médio)",
+  "vagas": "50",
+  "sal": "8.300,00",
+  "pag": "https://conhecimento.fgv.br/concursos/bcb26/tecnico",
+  "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf"
  }
 ]
