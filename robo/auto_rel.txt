@@ -1,4 +1,4 @@
-faxina: {'tabela ou código colado': 24, 'tabela': 14, 'verso ou tabela': 187, 'símbolo': 47, 'código': 7}
+faxina: {}
 2383 na lista, 2383 lidas, 2028 aprovadas, 97009 questões, 8889 itens deixados de fora
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
