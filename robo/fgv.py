@@ -4,7 +4,7 @@ Uso: fgv.py lista | fgv.py le I N   (a publicação é a do auto.py junta)"""
 import sys,re,os,html,json,time,glob,hashlib,difflib,subprocess,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas,auto
 from auto import sem
-B='https://conhecimento.fgv.br';V='f1';T0=time.time();LISTA='robo/fgv_lista.json'
+B='https://conhecimento.fgv.br';V='f2';T0=time.time();LISTA='robo/fgv_lista.json'
 def pega(u,t=90):
     time.sleep(1.2)
     for i in(1,2,3):
@@ -14,7 +14,7 @@ def pega(u,t=90):
             if i==3 or getattr(e,'code',0) in(400,403,404):raise
             time.sleep(6*i)
 tira=lambda s:re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s))).strip()
-NAO=re.compile(r'discursiv|pratica|sentenca|titulos|oral|redac|dissertativ|peca|espelho|padrao de resposta|braile|ampliad|ledor|resultado|edital|comunicado|resposta aos|recurso|justificativ|convoca|cronograma|aviso|relacao|lista|psicotec|taf\b|heteroident',re.I)
+NAO=re.compile(r'discursiv|\bpraticas?\b|\bsentenca|\btitulos\b|\boral\b|\bredac|dissertativ|\bpecas?\b|espelho|padrao de resposta|braile|ampliad|\bledor|\bresultados?\b|\bedital\b|\bcomunicado|resposta aos|\brecursos? contra|\bvista\b|justificativ|convoca|cronograma|\baviso\b|\brelacao\b|\blista\b|psicotec|\btaf\b|heteroident|questionario',re.I);lp=lambda x:re.sub(r'[-_%+]+',' ',x)
 FORA=re.compile(r'portfolio|certifica|exame|/cfc|enem|vestibular|residencia|reshu|psabdi|fempar|olimpiad|estagi',re.I)
 UFN=sorted(auto.UF.values(),key=len,reverse=True)
 def orgao(t):
@@ -24,7 +24,29 @@ def orgao(t):
     t=re.split(r'\s+[-–]\s+',t)[0].strip()
     if re.match(r'Outorga|Delega',t):n=next((n for n in UFN if sem(n) in sem(t)),'');t='Tribunal de Justiça de '+n if n else t
     t=re.sub(r'^Juiz Federal Substituto da','Tribunal Regional Federal da',t)
+    m=re.search(r'\b(?:Tribunal|Minist[ée]rio P[úu]blico|Secretaria|Prefeitura|C[âa]mara|Assembleia|Pol[íi]cia|Defensoria|Procuradoria|Controladoria|Funda[çc][ãa]o|Universidade|Empresa|Ag[êe]ncia|Receita|Banco|Conselho|Instituto|Corpo de|Companhia|Superintend[êe]ncia|Senado|Departamento|Autarquia|Guarda)\b.*',t)
+    t=m[0] if m else t;t=re.sub(r'\s+e (?:a|o|para|da|do) (?=Secretaria|Funda|Instituto).*$','',t);t=re.sub(r'\s*/\s*[A-Z]{2}$','',t)
+    t=re.sub(r'^((?:Tribunal|Minist[ée]rio|Defensoria|Pol[íi]cia|Assembleia|Secretaria|Corpo|Departamento)\b.*?) do Estado (?=d[eao] )',r'\1 ',t)
     return t[:1].upper()+t[1:]
+CID={}
+def cidades():
+    try:
+        for m in json.loads(pega('https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado')):CID.setdefault(sem(m['municipio-nome']),set()).add(auto.UF.get(m['UF-sigla'],''))
+    except Exception as e:print('IBGE',e)
+def estado(o,ti):
+    if not re.search(r'\bPará\b',o):o0=re.sub(r'\bpara\b','',o,flags=re.I)
+    else:o0=o
+    ti=ti if 'Pará' in ti else re.sub(r'\bpara\b','',ti,flags=re.I)
+    x=next((n for n in UFN if re.search(r'\b(?:estado )?d[eoa] '+sem(n)+r'$|\b'+sem(n)+r'\b',sem(o0))),'') if not re.match(r'Prefeitura|C[âa]mara|Secretaria Municipal|Guarda',o) else ''
+    if x:return x
+    m=re.search(r'[/(-]\s*([A-Z]{2})\b',ti)
+    if m and m[1] in auto.UF:return auto.UF[m[1]]
+    m=re.search(r'(?:prefeitura|camara municipal|municipio|municipal.*?)\s+d[eoa]s?\s+(?:municipio de\s+)?([a-z\' -]+)$',sem(o));p=m[1].split() if m else []
+    for n in range(len(p),0,-1):
+        u=CID.get(' '.join(p[:n]))
+        if u and len(u)==1:return next(iter(u))
+    if m and sem(m[1]) in('sao paulo','rio de janeiro'):return auto.UF['SP' if 'paulo' in m[1] else 'RJ']
+    return next((n for n in UFN if re.search(r'\b'+sem(n)+r'\b',sem(ti))),'Nacional')
 def carreira(o,c):
     k=sem(c);so=sem(o)
     if re.match(r'ju[ií]z',k) or 'juiz' in k and 'substitut' in k:return 'Magistratura','Judiciária'
@@ -35,7 +57,7 @@ def carreira(o,c):
     if re.search(r'^procurador',k) and re.search(r'procuradoria|municip|prefeitura|estado',so):return 'Procuradorias estaduais e municipais','Advocacia pública'
     return auto.carreira(o,c,'')
 def lista():
-    C={};ant=None
+    C={};cidades()
     for n in range(0,40):
         t=pega(f'{B}/concursos?page={n}').decode('utf8','ignore');novo=0
         for a,b in re.findall(r'href="((?:https://conhecimento\.fgv\.br)?/concursos?/[^"#?]+)"[^>]*>(.*?)</a>',t,re.S):
@@ -50,9 +72,13 @@ def lista():
         ti=tira((re.search(r'<title>(.*?)</title>',t,re.S) or [0,nome])[1]);org=orgao(ti)
         if FORA.search(sem(ti)):S.append('pulado: '+u+' '+ti[:80]);continue
         data='';bloco='';cargo='';niv='';CD=[];GB=[];usa=1
-        for m in re.finditer(r'datetime="(\d{4}-\d\d-\d\d)|<(p|li|h\d|td)\b[^>]*>(.*?)</\2>',t,re.S):
-            if m[1]:data=m[1];bloco=cargo='';usa=1;continue
-            tx=tira(m[3]);AS=re.findall(r'href="([^"]+?\.pdf[^"]*)"[^>]*>(.*?)</a>',m[3],re.S|re.I);s=sem(tx)
+        z=re.sub(r'<time[^>]*datetime="(\d{4}-\d\d-\d\d)[^>]*>.*?</time>',r'\n@@\1\n',t,flags=re.S);z=re.sub(r'\s*\n\s*',' ',z).replace('@@','\n@@');z=re.sub(r'(@@\d{4}-\d\d-\d\d)',r'\1\n',z)
+        z=re.sub(r'<(?:/?(?:p|li|ul|ol|h\d|div|tr|td|th|table|tbody|section)\b[^>]*|br\s*/?)>','\n',z,flags=re.I)
+        for ln in z.split('\n'):
+            m=re.match(r'\s*@@(\d{4}-\d\d-\d\d)',ln)
+            if m:data=m[1];bloco=cargo='';usa=1;continue
+            tx=tira(ln);AS=re.findall(r'href="([^"]+?\.pdf[^"]*)"[^>]*>(.*?)</a>',ln,re.S|re.I);s=sem(tx)
+            if not data:continue
             if not AS:
                 if not tx or len(tx)>170:continue
                 if re.search(r'^provas?\b|caderno',s):bloco=tx;usa=not NAO.search(s);cargo=''
@@ -60,18 +86,19 @@ def lista():
                 else:cargo=tx
                 continue
             for a,b in AS:
-                b=tira(b);sb=sem(b);a=urllib.parse.urljoin(B,html.unescape(a));sa=sem(urllib.parse.unquote(a.split('/')[-1]))
+                b=tira(b);sb=sem(b);a=urllib.parse.urljoin(B,html.unescape(a));sa=lp(sem(urllib.parse.unquote(a.split('/')[-1])))
+                if not b:continue
                 if 'gabarito' in sb or re.search(r'gabarito',sa) and not re.search('caderno|tipo',sb):
                     if not re.search(r'comunicado|resposta|recurso|julgamento|justific|interposi|edital',sb):GB.append(dict(u=a,t=b,d=data,df=bool(re.search('definitiv|final|pos.?recurso',sb+' '+sa)),pr=bool(re.search('prelimin',sb+' '+sa))))
                     continue
-                tp=re.search(r'tipo\W*0?(\d)|\bt(\d)\b|cor\W+branca|branca',sb) or re.search(r'tipo[-_ ]*0?(\d)|[-_]t(\d)\b',sa);k=int(tp[1] or tp[2] or 1) if tp and tp.lastindex else 1
-                if not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(re.sub('oral','',sa)) or re.search('prova oral',sb):continue
+                tp=re.search(r'tipo\W*0?(\d)|\bt(\d)\b|cor\W+branca|branca',sb) or re.search(r'tipo *0?(\d)| t(\d)\b',sa);k=int(tp[1] or tp[2] or 1) if tp and tp.lastindex else 1
+                if not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(sa):continue
                 nome_c=cargo if re.fullmatch(r'(?:prova )?(?:tipo|cor|caderno)?\W*(?:\d|branca|verde|amarela|azul|unico)?(?:\W+(?:branca|verde|amarela|azul))?\W*',sb) else re.sub(r'\s*[-–(]?\s*tipo\W*\d.*$','',b,flags=re.I)
                 if not (re.search(r'tipo|caderno|prova',sa+' '+sb+' '+sem(bloco)) and nome_c):continue
                 CD.append((k,re.sub(r'^\W*(?:\w?\d+\s*[-–.:]\s*)','',nome_c).strip(' :-–'),a,data))
-        df=[g for g in GB if g['df'] and not NAO.search(re.sub('recurso','',sem(g['t'])))]
+        df=[g for g in GB if g['df'] and not NAO.search(sem(g['t']))] or [g for g in GB if not g['pr'] and not NAO.search(sem(g['t'])) and re.match(r'gabarito oficial d',sem(g['t']))]
         if not CD or not df:S.append(f'sem caderno ou sem definitivo: {u} cadernos {len(CD)} gabaritos {[g["t"][:60] for g in GB][:4]}');continue
-        uf=next((n for n in UFN if re.search(r'\b'+sem(n)+r'\b',sem(org))),'Nacional');cod=re.sub(r'[^a-z0-9]+','-',u.split('/')[-1].lower());visto=set()
+        uf=estado(org,ti);cod=re.sub(r'[^a-z0-9]+','-',u.split('/')[-1].lower());visto=set()
         for k,c,a,d in CD:
             if k!=1 or a in visto or len(c)<4:continue
             visto.add(a);cg=auto.nomeia(c);ano=int(d[:4] or 0)
@@ -112,7 +139,7 @@ def itens(pdf,N,NA):
                     if titulo(t):m=titulo(t)
                     elif re.search(r'[A-Za-z]{4}',t) and not re.match(r'(?i)bloco|m[óo]dulo',t):m=''
                     cur=None;cmd=[];uc=None;continue
-                if re.fullmatch(r'0?\d{1,3}',t) and int(t)==n+1 and x<6 and n<N:
+                if re.fullmatch(r'(?:Quest[ãa]o\s+)?0?\d{1,3}\W?',t,re.I) and int(re.sub(r'\D','',t))==n+1 and x<14 and n<N:
                     n+=1;cur={'n':n,'q':'','o':[],'m':m,'_l':[]};I.append(cur);EV.append(('i',n,ci,y0));cur['_c']=uc if cmd else None;cur['tx']='\n'.join(cmd);cmd=[];alt=0;continue
                 a=re.match(r'\(([A-E])\)$',l[0][4]) or re.match(r'\(([A-E])\)',l[0][4])
                 if cur is not None and a and a[1]=='ABCDE'[len(cur['o']):][:1] and x<9 and cur['q']:
@@ -161,27 +188,32 @@ def prova(pdf,N,NA):
 def gabs(u,cache={}):
     """[(nome do cargo e tipo, {questão: letra})] do PDF de gabaritos"""
     if u in cache:return cache[u]
-    open('/tmp/g.pdf','wb').write(pega(u));t=subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/g.pdf','-'],capture_output=True,text=True).stdout;B_=[];nome='';num=None
+    open('/tmp/g.pdf','wb').write(pega(u));t=subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/g.pdf','-'],capture_output=True,text=True).stdout;B_=[];nome=[];num=None
     for l in t.split('\n'):
         w=l.split()
         if len(w)>1 and all(re.fullmatch(r'\d{1,3}',x) for x in w) and [int(x) for x in w]==list(range(int(w[0]),int(w[0])+len(w))):
             num=[int(x) for x in w]
-            if num[0]==1:B_.append((nome,{}))
+            if num[0]==1:B_.append((nome[-3:],{}));nome=[]
             continue
         if num and w and all(re.fullmatch(r'[A-E]|\*+|X|N|ANULADA',x,re.I) for x in w):
             if len(w)==len(num) and B_:B_[-1][1].update(zip(num,(x.upper() for x in w)))
             num=None;continue
-        if len(w)>0 and re.search(r'[A-Za-zÀ-ÿ]{3}',l) and not re.search(r'anulad|p[áa]gina|gabarito|edital|concurso p|aplicad|alterad|retificad',l,re.I):nome=(nome+' '+' '.join(w)) if re.match(r'\W*tipo\W*\d',' '.join(w),re.I) and not re.search(r'tipo',nome,re.I) else ' '.join(w)
+        if len(w)>0 and re.search(r'[A-Za-zÀ-ÿ]{3}|tipo',l,re.I) and not re.search(r'anulad|p[áa]gina|gabarito|\bedital\b|concurso p|aplicad|alterad|retificad|preliminar|definitiv',l,re.I):nome.append(' '.join(w))
     cache[u]=B_;return B_
-lim=lambda s:re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\btipo\W*\d+.*$|\b(?:manha|tarde|branca|nivel (?:superior|medio)|prova objetiva)\b|^\W*(?:c[a-z]{2})?\d{2,4}\b|\((?:[^)]*)\)','',sem(s)))
+lim=lambda s:re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\btipo\W*\d+.*$|\s[-–]\s*\d\s*(?:[-–].*)?$|\b(?:turno|manha|tarde|branca|nivel (?:superior|medio)|prova objetiva)\b|^\W*(?:c[a-z]{2})?\d{2,4}\b|\((?:[^)]*)\)','',sem(s)))
 def casa(f,nq=None):
     c=lim(f['cargo']);M=[]
     for gi,u in enumerate(f['gabs']):
-        for nome,g in gabs(u):
-            tp=re.search(r'tipo\W*0?(\d)',nome,re.I)
-            if tp and tp[1]!='1' or not g:continue
-            a,b=set(c.split()),set(lim(nome).split());j=len(a&b)/max(1,len(a|b));M.append((max(difflib.SequenceMatcher(None,' '.join(c.split()),' '.join(lim(nome).split())).ratio(),j),-gi,nome,g))
-        if M and max(M)[0]>.93:break
+        for ls,g in gabs(u):
+            jn=[' '.join(ls[-k:]) for k in range(1,len(ls)+1)] or [''];tp=re.search(r'tipo\W*0?(\d)|\s[-–]\s*(\d)\s*(?:[-–]|$)',jn[-1],re.I)
+            if tp and (tp[1] or tp[2])!='1' or not g:continue
+            sc,nome=0,jn[0]
+            for x in jn:
+                b=lim(x);A,Z=set(c.split()),set(b.split());v=max(difflib.SequenceMatcher(None,' '.join(c.split()),' '.join(b.split())).ratio(),len(A&Z)/max(1,len(A|Z)))
+                if A and len(A)>1 and A<=Z:v=max(v,.86-.02*min(4,len(Z-A)))          # o gabarito traz o cargo inteiro e a página só a especialidade
+                if v>sc:sc,nome=v,x
+            M.append((sc,-gi,nome,g))
+        if M and max(x[0] for x in M)>.93:break
     if not M:return None,'gabarito ilegível'
     M.sort(key=lambda x:(-x[0],-x[1]));t=M[0]
     if t[0]<.8:
@@ -208,7 +240,7 @@ def le(i,n):
                 t=re.sub(r'\s+',' ',subprocess.run(['pdftotext','-enc','UTF-8','/tmp/pdf.pdf','-'],capture_output=True,text=True).stdout)
                 if re.search(r'(?:proibid|vedad)[^.]{0,80}reprodu[çc]|reprodu[çc][^.]{0,80}(?:proibid|vedad)',t,re.I):r['e']='a banca proíbe a reprodução';R[f['arq']]=r;continue
                 I,cortes=prova('/tmp/pdf.pdf',N,NA)
-                if len(I)!=N:r['e']=f'{len(I)} questões de {N}; última: '+(I[-1]['q'][-60:] if I else '')
+                if len(I)!=N:r['e']=f'{len(I)} questões de {N}; última: '+(I[-1]['q'][-60:] if I else '')+' || '+' / '.join(' '.join(w[4] for w in l)[:40]+f'<{l[0][0]:.0f},{l[0][3]-l[0][1]:.0f}>' for _,l in (lambda P:provas.linhas(P[min(2,len(P)-1)][1])[:9])(provas.palavras('/tmp/pdf.pdf')))
                 else:
                     for q in I:
                         x=g[q['n']]

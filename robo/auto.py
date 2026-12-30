@@ -50,6 +50,42 @@ def nivel(c):
     if re.match(r'(?:tecnic[oa]|assistente(?! social)|auxiliar|agente (?:adm|de |pen|com)|escrivao|escrivan|soldado|motorista|operador|cuidador|guarda|recepcion|monitor)',k) and not re.search(r'superior|legislativo|cientific|tecnico[- ]cientif|especializad|agente de policia|escriva|controle externo|judiciari',k):return 'Médio'
     if re.search(r'analista|auditor|especialista|medic|enfermeir|engenheir|arquitet|professor|pesquisador|procurador|advogad|delegad|perit|psicolog|assistente social|nutricion|farmaceut|contador|economista|administrador|bibliotecari|arquivista|gestor|juiz|promotor|defensor|odont|dentista|fisioter|jornalist|estatistic|biolog|quimic[oa]\b|veterin',k):return 'Superior'
     return ''
+certo8=lambda s:(lambda b:b if b else s)(next((x for x in [_u8(s)] if x),''))
+def _u8(s):
+    try:return s.encode('latin-1').decode('utf-8')
+    except Exception:return ''
+CARGO_EV=(('AGENTE','Agente'),('ESCRIVAO','Escrivão'),('PAPILOSCOP','Papiloscopista'),('PERITO','Perito'),('DELEGADO','Delegado de Polícia'),('PROMOTOR','Promotor de Justiça'),('DEFENSOR','Defensor Público'),('PROCURADOR','Procurador'),('PGBC','Procurador'),('PGF','Procurador Federal'),('DIPLOMACIA','Diplomata'),('SOLDADO','Soldado'),('INSPETOR','Inspetor'),('NOTARIOS','Notários e registradores'),('JUIZ','Juiz Substituto'),('_ADV','Advogado'),('AUDITOR','Auditor'))
+from concurrent.futures import ThreadPoolExecutor
+def antigos(ja):
+    """acervo do Cebraspe com os concursos de 2010 a 2018, que não estão na lista nova: devolve o mesmo formato da lista nova"""
+    from html import unescape as U
+    b=pega('https://cdn.cebraspe.org.br/concursos/_antigos/',90).decode('latin-1');J={};L=[]
+    for h,x in re.findall(r'<a[^>]+href="\.\./([^"/]+)/?"[^>]*>(.*?)</a>',b,re.S|re.I):
+        x=re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',x))).strip();m=re.search(r'(20(?:0\d|1\d))(?!\d)',h) or re.search(r'_(\d\d)(?=_|$)',h);a=int(m[1]) if m else 0;a+=2000 if 0<a<100 else 0
+        if 2010<=a<=2018 and h.upper() not in ja and not PULA.search(h) and not re.search('bolsa|proficien|semecaf|estagi',h,re.I):ja.add(h.upper());L.append((h,a))
+    print(len(L),'concursos do acervo antigo',flush=True)
+    def um(z):
+        h,a=z
+        for i in(1,2,3):
+            for f in('/','/default.asp','/index.asp'):
+                try:
+                    r=pega(CDN+h+f,40).decode('latin-1')
+                    if 'arquivos/' in r:return h,a,r
+                except Exception:pass
+            time.sleep(4*i)
+        return h,a,''
+    with ThreadPoolExecutor(3) as X:
+        for h,a,r in X.map(um,L):
+            if not r:J[h]='acervo: a página não abriu';continue
+            A=[dict(nomeArquivo=urllib.parse.unquote(U(u)),descricaoArquivo=certo8(re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',x))).strip())) for u,x in re.findall(r'href="(?:\./)?arquivos/([^"]+)"[^>]*>(.*?)</a>',r,re.S|re.I)]
+            A=[x for x in A if not re.search(r'tipo\s+(?:II|III|IV|V|[2-9])\b|curso de forma',x['descricaoArquivo'],re.I) and not re.match(r'(?:edital|comunicado|rela[çc]|resultado|demanda|justific|capa|formul)',x['descricaoArquivo'],re.I)]
+            t=re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',re.sub(r'(?s)<(script|style).*?</\1>',' ',r))));t=t.split('Ajuda',1)[-1];o=certo8(t[:400]);m=re.match(r'\W*((?:[A-ZÀ-Ý0-9ª.º/()–-]+\s+){2,16})',o)
+            o=re.split(r'\s(?:CONCURSO|PROCESSO SELETIVO|SELE[ÇC][ÃA]O|EDITAL)\b',(m[1] if m else '').strip())[0];v=o.split()
+            k=next((k for k in range(3,len(v)-1) if v[k:k+2]==v[:2]),0)          # o nome vem repetido no título
+            if k:v=v[:k]
+            while v and re.fullmatch(r'[-–A-Z]{1,2}',v[-1]) and v[-1] not in('II',):v=v[:-1]
+            J[h]=dict(eventoNomeCompleto=' '.join(v).strip(' –-'),eventoNomeAbreviado=h,eventoAno=a,arquivosGabarito=A,eventoCargos=[],antigo=1)
+    return J
 def lista():
     man=json.load(open('robo/provas_lista.json'));tem={(P.get('gab') or '').split('/')[-1].upper() for p in man for P in p.get('partes') or [p]};nomes={p['pag'].split('/')[-1]:p['org'] for p in man}
     EV=[]
@@ -64,6 +100,8 @@ def lista():
         try:return c,json.loads(pega(API+urllib.parse.quote(c),30))
         except Exception as e:return c,repr(e)
     with ThreadPoolExecutor(4) as X:JS=dict(X.map(um,[c for c in EV if not PULA.search(c)]))
+    try:AN=antigos({c.upper() for c in EV});JS.update(AN);EV+=list(AN)
+    except Exception as e:S.append('acervo antigo: '+repr(e)[:200])
     print(len(JS),'lidos',round(time.time()-T0),'s',flush=True)
     for c in EV:
         if PULA.search(c):continue
@@ -77,7 +115,7 @@ def lista():
         org=nomes.get(c) or re.sub(r'\s+',' ',j.get('eventoNomeCompleto') or '').strip();ab=re.sub(r'[_ ]*(?:20)?\d\d$','',(j.get('eventoNomeAbreviado') or c).strip())
         if not org or re.fullmatch(r'[A-Z0-9_ ./-]+',org) and len(org)<22:org=re.sub(r'[_ ]*\d\d$','',(org or ab).replace('_',' ')).strip()
         elif org.isupper():org=nomeia(org)
-        m=re.search(r'_([A-Z]{2})(?=_|$)','_'+re.sub(r'_\d\d(?=_|$)','',c));uf=UF.get(m[1],'') if m else ''
+        m=re.search(r'_([A-Z]{2})(?=_|$)','_'+re.sub(r'_\d\d(?=_|$)|20\d\d$','',c));uf=UF.get(m[1],'') if m else ''
         if not uf:uf=next((n for n in sorted(UF.values(),key=len,reverse=True) if re.search(r'\b'+sem(n)+r'\b',sem(org))),'Nacional')
         N={a[0].upper():a for a in A};G=[a for a in A if re.search('DEFINITIVO',a[1]+a[0],re.I)];C=[a for a in A if a not in G and not re.match(r'\W*(?:GABARITO|JUSTIF)',a[1],re.I) and not re.match('gab_|just',a[0],re.I)]
         k0=lambda s:re.sub(r'^MATRIZ_?|^XX?|(?:_COM_?|_? ?COM ?)JUSTIF.*$|_?OK$|_?PAG_?\d+$|\.PDF$|[^A-Z0-9]','',re.sub(r'\.PDF$','',s.upper()));k1=lambda s:re.sub(r'[^a-z0-9]+',' ',re.sub(r'e? *gabaritos? (oficia(l|is) )?preliminar(es)?.*|prova e gabarito definitivo|gabaritos? (oficia(l|is) )?definitivos?|com justificativas?|cadernos? de prova|provas? objetivas?|\(p\d\)','',sem(s))).strip()
@@ -96,6 +134,8 @@ def lista():
             elif n:cg=CG.get(int(n[1]),'') or (nomeia(n[2]) if len(n[2])>4 else '')
             elif len(CG)==1:cg=next(iter(CG.values()))
             elif re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I):cg=nomeia(re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I)[1])
+            if not cg and j.get('antigo'):
+                x=re.sub(r'^\W*(?:gabaritos?|provas?|caderno)\W*(?:oficia\w+ )?definitivos?\W*|\btipo\s+I\b\W*|\s*[-–]\s*\d\d horas\b.*$|\s+e\s+Professor\b.*$|\bP\s?\d\b\W*','',d,flags=re.I).strip(' -–:');cg=nomeia(x) if len(x)>4 and not re.search('objetiva|quest',x,re.I) else next((n for k,n in CARGO_EV if k in c.upper()),'')
             if not cg or not ge and re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
             ano=int(dg[:4] or 0) or j.get('eventoAno') or 0
             if ano<2010:continue
@@ -283,7 +323,7 @@ def junta():
         for a,r in json.load(open(f)).items():
             if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':VA,'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
             FE[a]=r
-    for f in glob.glob('saida/**/a-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
+    for f in glob.glob('saida/**/[af]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
     if NV:
         LIM,M=materia.treina(print)
@@ -321,7 +361,7 @@ def junta():
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f1') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f2') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()

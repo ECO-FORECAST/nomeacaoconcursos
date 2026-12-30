@@ -24,11 +24,13 @@ def cargo(ev,c):
     c=re.sub(r'\((Ramo: |Foco de Atuação )','(',c);return re.sub(r'\s{2,}',' ',c).strip(' ,')
 IGUAL={'Agepar (Agência Reguladora do Paraná)':'Agência Reguladora do Paraná (Agepar)','Anatel':'Agência Nacional de Telecomunicações (Anatel)','Susep':'Superintendência de Seguros Privados (Susep)','Cagepa (Companhia de Água e Esgotos da Paraíba)':'Cagepa (Água e Esgotos da Paraíba)'}
 def certo(p):
-    ev=p['pag'].split('/')[-1]
+    ev=re.sub(r'(?<=[A-Za-z])(20\d\d)$',r'_\1',p['pag'].split('/')[-1]).upper()
     for x,n in ORG:
         if x.match(ev):p['org']=n;break
     else:
-        o=re.sub(r'\s*[-–(]\s*(?:[A-Z]{2,8}|[A-Z][a-z]{1,3}|Mpc/sc|Pc/pe|Sefaz/al|CBM/RO)\)?$','',p['org']).replace('Prefeitura Municipal de','Prefeitura de').replace('do pará','do Pará').replace('Do Estado De','do Estado de').replace('Munícipio','Município');p['org']=o
+        o=re.sub(r'\s*[-–(]\s*(?:[A-Z]{2,8}|[A-Z][a-z]{1,3}|Mpc/sc|Pc/pe|Sefaz/al|CBM/RO)\)?$','',p['org']).replace('Prefeitura Municipal de','Prefeitura de').replace('do pará','do Pará').replace('Do Estado De','do Estado de').replace('Munícipio','Município').replace('Departamento de Polícia Federal','Polícia Federal').replace('Departamento de Polícia Rodoviária Federal','Polícia Rodoviária Federal')
+        p['org']=re.sub(r'^((?:Tribunal|Ministério Público|Defensoria Pública|Polícia|Secretaria|Assembleia|Corpo de Bombeiros|Departamento)\b.*?) do Estado (?=d[eao] )',r'\1 ',o).replace('Defensoria Pública Geral','Defensoria Pública').strip(' -')
+    if p.get('uf') not in(None,'','Nacional') and re.match(r'Secretaria|Tribunal|Governo|Departamento|Instituto|Fundação|Companhia|Procuradoria|Polícia|Defensoria|Ministério',p['org']) and p['uf'].lower() not in p['org'].lower():p['org']+=f" ({p['uf']})"
     p['cargo']=cargo(ev,p['cargo']);p['nome']=f"{p['banca']}, {p['ano']}, {p['org']}, {p['cargo']}";return p
 if __name__=='__main__':
     for c in ('Tecnologista Pleno 2, 1, Bioeconomia (Código T11)','Perito Criminal Federal/Área 4 (*)(**)','B01, Escrivão de Polícia','Analista Judiciário, Apoio Especializado, Odontologia, (Ramo: Dentística)','Analista Administrativo, Relações Públicas Ou Comunicação Organizacional','Analista de Controle Externo, Área de Graduação/Ciências Contábeis (****)','Médico, Clínico do Posto de Saúde da Família (Psf)','Pesquisador em Propriedade Industrial, P2- Bioquímica / Imunologia','1 Tenente PM, Médico','Perfil de Assistente Pcd - Tipo 3','Analista de Planejamento, A4, Gestão e Suporte, Economia Ou Ciências','Agente de Combate Às Endemias','Auditor de Controle Externo (Ace), Arquitetura','Soldado do Quadro de Praças (Qp)','Analista Regulador, Ciências da Computação E(ou) Sistemas de Informação','Oficial de Inteligência, ÁREA 4'):print(cargo('X',c))
