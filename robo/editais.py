@@ -866,7 +866,7 @@ def main():
             except Exception as e:
                 log.append(f'{b}: FALHOU {str(e)[:140]}')
     try:
-        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/em-andamento', anda=1), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$')]
+        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/em-andamento', anda=1), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$'), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/novos', rx=r'/concursos/\d+$')]
         brutos += navegador(N)
     except Exception as e:
         log.append(f'Navegador: FALHOU {str(e)[:200]}')
