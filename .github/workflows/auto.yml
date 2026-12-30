@@ -1,0 +1,86 @@
+name: Robo das provas em serie
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+  push:
+    paths: ['robo/auto.py', 'robo/auto_lote.txt']
+permissions:
+  contents: write
+concurrency: provas
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      tem: ${{ steps.v.outputs.tem }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: test -f robo/auto_lista.json && test "$(find robo/auto_lista.json -size +100k)" && test "$(head -c 5 robo/auto_lote.txt)" != "lista" || python robo/auto.py lista
+      - id: v
+        run: |
+          python - <<'P' >> "$GITHUB_OUTPUT"
+          import json,os,sys
+          sys.path.insert(0,'robo');import auto
+          L=json.load(open('robo/auto_lista.json'));F=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {}
+          print('tem='+str(sum(F.get(f['arq'],{}).get('v')!=auto.VA for f in L)))
+          P
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lista
+          path: |
+            robo/auto_lista.json
+            robo/auto_fora.txt
+  le:
+    needs: lista
+    if: needs.lista.outputs.tem != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: lista
+          path: robo
+      - run: sudo apt-get install -y -q poppler-utils
+      - run: LOTE=$(sed -n 2p robo/auto_lote.txt) TMAX=$(sed -n 3p robo/auto_lote.txt) python robo/auto.py le ${{ matrix.i }} 4 > saida.log 2>&1 || true; tail -5 saida.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: saida-${{ matrix.i }}
+          path: saida
+  junta:
+    needs: [lista, le]
+    if: always() && needs.le.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q scikit-learn
+      - uses: actions/download-artifact@v4
+        with:
+          name: lista
+          path: robo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: saida-*
+          path: saida
+      - run: python robo/auto.py junta
+      - run: |
+          rm -rf saida robo/__pycache__
+          git config user.name robo-provas
+          git config user.email robo@users.noreply.github.com
+          git add -A questoes robo
+          git diff --cached --quiet || (git commit -q -m "Provas em série" && for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep 10; done; exit 1)
