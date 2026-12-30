@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '23 6 * * *'
   push:
-    paths: ['robo/auto.py', 'robo/auto_lote.txt']
+    paths: ['robo/auto_lote.txt']
 permissions:
   contents: write
 concurrency: provas
