@@ -39,6 +39,13 @@ service cloud.firestore {
           : resource.data.d < hoje() && n().n == 1);
       }
     }
+    // foto do perfil: opcional, pequena, e só os assinantes veem a dos outros
+    match /perfis/{u} {
+      allow read: if eu(u) || ativo();
+      allow create, update: if eu(u) && request.resource.data.keys().hasOnly(['foto']) && request.resource.data.foto is string
+        && request.resource.data.foto.size() <= 60000 && request.resource.data.foto.matches('data:image/jpeg;base64,[A-Za-z0-9+/=]+');
+      allow delete: if eu(u) || equipe();
+    }
     // validade do plano: ninguém grava pelo site
     match /acesso/{u} {
       allow read: if eu(u) || equipe();
