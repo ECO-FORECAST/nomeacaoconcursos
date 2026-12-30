@@ -352,7 +352,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20261230-1100';let verT=0;
+const VER='20261230-1200';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
@@ -401,9 +401,7 @@ async function donoAqui(){if(!CHV||!crypto.subtle)return false;const b=await cry
  await lerT().catch(()=>{});conta='ok';dono=S.dono=true;const V0=S.mk||{};for(const k in V0){const q=k.toLowerCase();if(!N[q]){dn(q).mk=1;guarda(q)}}S.mk={};save();try{navigator.storage?.persist?.()}catch(e){}
  all();if(chN){diz('Pronto. Site liberado neste aparelho para anotar e salvar.',1);setTimeout(()=>diz(''),7000)}return true}
 /* conta do aluno: o código do Google só é baixado quando a pessoa vai entrar ou já entrou antes. CONTA vazia = cadastro ainda fechado */
-/* cadastro em conferência: só abre no aparelho que entrou uma vez por ?conta=conferir */
-const cfC=(()=>{try{if(/[?&]conta=conferir\b/.test(location.search))localStorage.setItem('nomeacao-cf','1');return localStorage.getItem('nomeacao-cf')==='1'}catch(e){return false}})();
-const CONTA=window.__CONTA||(cfC?{js:'/conta/conta.js',cfg:{"apiKey":"AIzaSyCyxjFyIe50saX-x0KIeZeStphxiBG-TSA","authDomain":"nomeacaoconcursos.firebaseapp.com","projectId":"nomeacaoconcursos","storageBucket":"nomeacaoconcursos.firebasestorage.app","messagingSenderId":"657361633961","appId":"1:657361633961:web:db10c9890bc4e708e35fb8"}}:null),TERMOS='2026-12-30',temC=()=>{try{return localStorage.getItem('nomeacao-conta')==='1'}catch(e){return false}};
+const CONTA=window.__CONTA||{js:'/conta/conta.js',cfg:{"apiKey":"AIzaSyCyxjFyIe50saX-x0KIeZeStphxiBG-TSA","authDomain":"nomeacaoconcursos.firebaseapp.com","projectId":"nomeacaoconcursos","storageBucket":"nomeacaoconcursos.firebasestorage.app","messagingSenderId":"657361633961","appId":"1:657361633961:web:db10c9890bc4e708e35fb8"}},TERMOS='2026-12-30',temC=()=>{try{return localStorage.getItem('nomeacao-conta')==='1'}catch(e){return false}};
 let ligC,ctE='',ctOk='',tP;
 const ligaC=()=>ligC??=(async()=>{try{NC=await(await import(CONTA.js)).abre(CONTA.cfg);await new Promise(ok=>NC.ouvir(async u=>{const a=EU;EU=u;try{u?localStorage.setItem('nomeacao-conta','1'):localStorage.removeItem('nomeacao-conta')}catch(e){}
   if(!u){if(a){location.reload();return}conta='sem'}else if(!a||a.id!==u.id){conta='abrindo';const le=()=>NC.progresso(u.id).le().then(j=>{if(j)juntaP(JSON.parse(j))}).catch(()=>{});if(u.ativo){ligaM(NC.marcas(u.id),u.id);le()}else await Promise.all([le(),NC.uso().then(x=>{usoQ=x}).catch(()=>{})]).then(()=>{conta='sem'})}
