@@ -7,8 +7,8 @@ def pega(u,t=60):
     for i in(1,2,3):
         try:
             with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':provas.UA}),timeout=t) as r:return r.read()
-        except Exception:
-            if i==3:raise
+        except Exception as e:
+            if i==3 or getattr(e,'code',0) in(400,403,404):raise
             time.sleep(5*i)
 sem=lambda s:unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower()
 UF={'AC':'Acre','AL':'Alagoas','AP':'Amapá','AM':'Amazonas','BA':'Bahia','CE':'Ceará','DF':'Distrito Federal','ES':'Espírito Santo','GO':'Goiás','MA':'Maranhão','MT':'Mato Grosso','MS':'Mato Grosso do Sul','MG':'Minas Gerais','PA':'Pará','PB':'Paraíba','PR':'Paraná','PE':'Pernambuco','PI':'Piauí','RJ':'Rio de Janeiro','RN':'Rio Grande do Norte','RS':'Rio Grande do Sul','RO':'Rondônia','RR':'Roraima','SC':'Santa Catarina','SP':'São Paulo','SE':'Sergipe','TO':'Tocantins'}
@@ -56,11 +56,19 @@ def lista():
     for f in('encerrado','em-andamento'):
         for b in json.loads(pega(API+'tipo/concursos/fase/'+f)):EV+=[e['eventoURL'] for e in b.get('eventos') or [] if e.get('eventoURL')]
     EV=list(dict.fromkeys(EV));L=[];S=[];ids=set()
+    from concurrent.futures import ThreadPoolExecutor
+    k=[0]
+    def um(c):
+        k[0]+=1
+        if k[0]%25==1:print(k[0],c,round(time.time()-T0),'s',flush=True)
+        try:return c,json.loads(pega(API+urllib.parse.quote(c),30))
+        except Exception as e:return c,repr(e)
+    with ThreadPoolExecutor(4) as X:JS=dict(X.map(um,[c for c in EV if not PULA.search(c)]))
+    print(len(JS),'lidos',round(time.time()-T0),'s',flush=True)
     for c in EV:
         if PULA.search(c):continue
-        time.sleep(.3)
-        try:j=json.loads(pega(API+urllib.parse.quote(c)))
-        except Exception as e:S.append(c+' '+repr(e)[:80]);continue
+        j=JS.get(c)
+        if not isinstance(j,dict):S.append(c+' '+str(j)[:80]);continue
         A=[(x.get('nomeArquivo') or '',re.sub(r'\s+',' ',x.get('descricaoArquivo') or '').strip(),(x.get('dataArquivoObj') or '')[:10]) for x in j.get('arquivosGabarito') or []];A=[a for a in A if a[0].lower().endswith('.pdf') and not RUIM.search(a[1]+' '+a[0])]
         CG={}
         for x in j.get('eventoCargos') or []:
