@@ -11,7 +11,7 @@ import paginas as P
 R, SITE, mil, slug = P.RAIZ, P.SITE, P.mil, P.slug
 H = 'questoes-de-concurso/'
 POR, MINIMO = 12, 20
-DUV = ('', 'A conferir', 'Outras')
+DUV = ('', 'A conferir', 'Outras', 'Disciplina em conferência')
 CSS = '''
 .qs{padding:22px 0;border-top:1px solid var(--line)}.qs p{margin:8px 0;overflow-wrap:anywhere}.qs h3{font:600 15px/1.5 "Public Sans",Arial,sans-serif;color:var(--mut)}.qs h3 b{color:var(--ink)}
 .qs ol{list-style:upper-alpha;padding-left:26px;margin:10px 0}.qs ol li{margin:6px 0;padding-left:4px}.qs .go{margin-top:8px}
@@ -167,6 +167,7 @@ def cada_questao(ix, rs, abre, U, dia):
             n = z[0]
             if n not in I: continue
             m = rs['m'][z[1]]; s = rs['s'][z[2]] if z[2] >= 0 else ''
+            if m in DUV: m = 'A conferir'
             a = [m, U.get(('m', m), '')]; c = [s, U.get(('s', s, m), '')]
             if a not in ms: ms.append(a)
             if s and c not in ss: ss.append(c)
