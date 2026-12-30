@@ -1,11 +1,38 @@
-135 no prazo (73 com programa, 57 com data da prova); 36 encerrados com prova por vir (28 com programa)
+169 no prazo (75 com programa, 84 com data da prova); 37 encerrados com prova por vir (29 com programa)
+MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
+MANUAL Prefeitura de Birigui prova 2027-02-14 edital ? CONFERIR
+MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
+MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
+MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
+MANUAL Prefeitura de Guaraí prova 2027-01-31 edital ? CONFERIR
+MANUAL Prefeitura de Costa Rica prova 2027-01-31 edital ? CONFERIR
+MANUAL Câmara de Petrolina prova 2027-02-28 edital ? CONFERIR
+MANUAL Prefeitura de São Roque prova 2027-01-24 edital ? CONFERIR
+MANUAL IF Goiano, câmpus Catalão prova 2027-01-21 edital ? CONFERIR
+MANUAL Prefeitura de Mandaguaçu prova 2027-01-31 edital ? CONFERIR
+MANUAL Prefeitura de Sena Madureira prova 2027-02-14 edital ? CONFERIR
+MANUAL Câmara de Cachoeiro de Itapemirim prova 2027-02-28 edital ? CONFERIR
+MANUAL Prefeitura de Riqueza prova 2027-02-14 edital ? CONFERIR
+MANUAL Prefeitura de Sousa prova 2027-01-31 edital ? CONFERIR
+MANUAL Prefeitura e Câmara de Inaciolândia prova 2027-02-21 edital ? CONFERIR
+MANUAL Prefeitura de Lajeado Grande prova 2027-02-14 edital ? CONFERIR
+MANUAL Prefeitura de Borborema prova 2027-01-31 edital ? CONFERIR
+MANUAL Prefeitura de Campina Grande prova 2027-02-20 edital ? CONFERIR
+MANUAL Prefeitura de Campina Grande (Guarda Civil) prova 2027-02-28 edital ? CONFERIR
+MANUAL STTP de Campina Grande prova 2027-02-28 edital ? CONFERIR
+MANUAL Secretaria de Educação do Amazonas (SEDUC-AM) prova 2027-03-21 edital ? CONFERIR
+MANUAL Prefeitura de Mandaguaçu prova 2027-02-21 edital ? CONFERIR
+MANUAL Prefeitura de Mandaguaçu prova 2027-02-21 edital ? CONFERIR
 MANUAL Prefeitura de Valparaíso de Goiás prova 2027-03-14 edital ? CONFERIR
+MANUAL Prefeitura de Glória do Goitá prova 2027-03-14 edital ? CONFERIR
+MANUAL Prefeitura de Parnaíba prova 2027-04-11 edital ? CONFERIR
 MANUAL Prefeitura de Petrolina de Goiás prova 2027-01-10 edital ? CONFERIR
 MANUAL Prefeitura de Rio Verde prova 2027-01-17 edital ? CONFERIR
 MANUAL Prefeitura de São Luís de Montes Belos prova 2027-01-24 edital ? CONFERIR
 MANUAL Prefeitura de Aparecida de Goiânia (Educação) prova 2027-01-31 edital ? CONFERIR
 MANUAL IFG: técnico-administrativos prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Uirapuru prova 2027-02-28 edital ? CONFERIR
+MANUAL Câmara dos Deputados prova 2027-01-17 edital ? CONFERIR
 ENC fora: BR ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias inscr. até 2026-08-06 prova 2026-09-27
 ENC fora: SP Fundação para Conservação e a Produção Florestal de São Paulo inscr. até 2026-07-19 prova 2026-08-30
 ENC fora: SP Irmandade da Santa Casa de Misericórdia de São Paulo inscr. até 2026-11-04 prova 2026-12-05
@@ -48,6 +75,7 @@ ENC fora: AL Secretaria de Estado da Saúde de Alagoas inscr. até 2026-08-26 pr
 ENC fora: DF TC DF inscr. até 2026-09-17 prova 2026-11-22
 ENC fora: MA Tribunal de Contas do Estado do Maranhão - Tce Ma inscr. até 2026-08-21 prova 2026-11-29
 ENC fora: AL Universidade Estadual de Ciências da Saúde de Alagoas inscr. até 2026-08-21 prova ?
+MANUAL Tribunal de Contas do Estado de Goiás (TCE-GO) prova 2027-01-17 edital 2027-01-17
 ENC SP | Defensoria Pública do Estado de São Paulo |  | FCC | até 2026-11-11 | prova 2027-01-10 | 86 normas | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
 ENC MA | Perícia Oficial de Natureza Criminal do Maranhão | Perito, dentista, fonoaudiólogo, engenheiro e outros | Cebraspe | até 2026-10-05 | prova 2027-01-10 | 43 normas | https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26
 ENC SC | Prefeitura de Bocaina do Sul | Professor, médico, farmacêutico, fisioterapeuta e outros | Legalle | até 2026-12-27 | prova 2027-01-10 | 26 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2582
@@ -56,12 +84,14 @@ ENC SP | Prefeitura de Colina |  | CMM | até 2026-12-27 | prova 2027-01-10 | 0 
 ENC GO | Prefeitura de Petrolina de Goiás | Assistente social, enfermeiro, médico, professor, psicólogo e outros | Ganzaroli | até 2026-10-12 | prova 2027-01-10 | 36 normas | https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=75
 ENC SP | Prefeitura de São João das Duas Pontes |  | Fênix | até 2026-12-29 | prova 2027-01-10 | 10 normas | https://portal.fenix.selecao.site/edital/ver/138
 ENC AL | Secretaria de Estado da Fazenda de Alagoas | Auditor fiscal | Cebraspe | até 2026-10-21 | prova 2027-01-10 | 13 normas | https://www.cebraspe.org.br/concursos/SEFAZ_AL_26
+ENC BR | Câmara dos Deputados | Analista Legislativo | Cebraspe | até 2026-11-17 | prova 2027-01-17 | 14 normas | https://www.cebraspe.org.br/concursos/CD_26_ANALISTA
 ENC AL | Polícia Militar de Alagoas |  | Cebraspe | até 2026-10-16 | prova 2027-01-17 | 21 normas | https://www.cebraspe.org.br/concursos/PM_AL_26
 ENC SP | Prefeitura de Dracena |  | Instituto DOM | até 2026-12-29 | prova 2027-01-17 | 6 normas | https://institutodom.com/informacoes/136/
 ENC SP | Prefeitura de Ouro Verde |  | GL Consultoria | até 2026-12-28 | prova 2027-01-17 | 20 normas | https://portal.glconsultoria.com.br/edital/ver/361
 ENC SP | Prefeitura de Paraíso |  | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 37 normas | https://portal.glconsultoria.com.br/edital/ver/358
 ENC SP | Prefeitura de Piacatu |  | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 20 normas | https://portal.glconsultoria.com.br/edital/ver/352
 ENC GO | Prefeitura de Rio Verde | Auditor fiscal da receita municipal | UniRV | até 2026-10-22 | prova 2027-01-17 | 17 normas | https://concurso.vestibularunirv.com.br/pagina/index.php?id=364
+ENC GO | Tribunal de Contas do Estado de Goiás (TCE-GO) | Técnico de Controle Externo (nível médio) | FCC | até 2026-11-06 | prova 2027-01-17 | 16 normas | https://www.concursosfcc.com.br/concursos/tcego125/index.html
 ENC AL | Corpo de Bombeiros Militar do Estado de Alagoas | Psicólogo | Cebraspe | até 2026-10-26 | prova 2027-01-24 | 2 normas | https://www.cebraspe.org.br/concursos/CBM_AL_26
 ENC GO | Prefeitura de São Luís de Montes Belos | Professor, analista ambiental e outros | Instituto Verbena/UFG | até 2026-12-18 | prova 2027-01-24 | 26 normas | https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/
 ENC SP | Agência de Águas do Estado de São Paulo - SP Águas | Analista | FGV | até 2026-12-21 | prova 2027-01-31 | 13 normas | https://conhecimento.fgv.br/concursos/spaguas26
@@ -75,7 +105,6 @@ ENC GO | Prefeitura de Uirapuru | Técnico de controle interno, assistente socia
 ENC PE | Polícia Civil de Pernambuco | Delegado de Polícia, escrivão de Polícia, fonoaudiólogo | Cebraspe | até 2026-12-16 | prova 2027-03-14 | 60 normas | https://www.cebraspe.org.br/concursos/PC_PE_26
 ENC SC | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) |  | FGV | até 2026-11-26 | prova 2027-04-18 | 120 normas | https://conhecimento.fgv.br/concursos/tjscjuiz26
 ENC BR | CGU |  | Cebraspe | até 2026-11-04 | prova ? | 4 normas | https://www.cebraspe.org.br/concursos/CGU_26_AFFC
-ENC BR | Câmara dos Deputados | Analista legislativo | Cebraspe | até 2026-11-17 | prova ? | 14 normas | https://www.cebraspe.org.br/concursos/CD_26_ANALISTA
 ENC RS | Fundação Municipal de Saúde de São Leopoldo | Médico, enfermeiro, fonoaudiólogo | Legalle | até 2026-12-29 | prova ? | 0 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2578
 ENC MG | Hospital Municipal de Bocaiúva |  | Cotec | até 2026-12-28 | prova ? | 0 normas | https://www.cotec.fadenor.com.br/informacoes/34/
 ENC SP | Irmandade da Santa Casa de Misericórdia de São Paulo |  | FCC | até 2026-11-04 | prova ? | 0 normas | https://www.concursosfcc.com.br/concursos/scmsp226/index.html
@@ -114,6 +143,8 @@ ABE SP | Prefeitura de Taiúva | Avança SP | até 2027-01-04 | prova ? | 0 norm
 ABE SP | Prefeitura de Taiúva | Avança SP | até 2027-01-04 | prova ? | 0 normas  | falta 0 | -
 ABE MG | UFLA | UFLA | até 2027-01-04 | prova ? | 0 normas  | falta 0 | -
 ABE RS | UFRGS | UFRGS | até 2027-01-04 | prova ? | 0 normas  | falta 0 | -
+ABE AP | UNIFAP | Própria | até 2027-01-04 | prova 2027-02-27 | 0 normas  | falta 0 | -
+ABE ES | Prefeitura de Afonso Cláudio | Própria | até 2027-01-05 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Alumínio | IGECS | até 2027-01-05 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Dracena | Instituto DOM | até 2027-01-05 | prova 2027-01-24 | 6 normas cf l9394 l13005 cp l8069 l13146 | falta 1 | 48120
 ABE SP | Prefeitura de Pedra Bela | Indepac | até 2027-01-05 | prova ? | 0 normas  | falta 0 | -
@@ -123,12 +154,16 @@ ABE MG | Prefeitura de Luislândia | Cotec | até 2027-01-06 | prova ? | 0 norma
 ABE SC | Prefeitura de Sombrio | Legalle | até 2027-01-06 | prova ? | 18 normas ctb l8080 d7508 l8429 l12527 lc101 cf l8662 l8069 l10741 l11340 l11343 l10257 l12288 | falta 17 | 111679
 ABE PI | Universidade Federal do Delta do Parnaíba | Própria | até 2027-01-06 | prova ? | 0 normas  | falta 0 | 0
 ABE DF | Defensoria Pública do DF | Instituto Access | até 2027-01-07 | prova 2027-02-21 | 46 normas l11340 l9394 l13709 cf l8429 l9784 dl4657 cdc l6015 cpc l8245 l9099 l10216 l8072 | falta 22 | 149368
+ABE SP | Prefeitura de Birigui | Instituto ACCESS | até 2027-01-07 | prova 2027-02-14 | 0 normas  | falta 0 | -
 ABE SC | Prefeitura de Chapecó | Objetiva | até 2027-01-07 | prova ? | 59 normas cf l12527 l13709 d7508 l8080 l8142 l8069 l13146 l10741 l11340 l12288 l13935 l9394 l13431 | falta 19 | 177200
 ABE SP | Prefeitura de Divinolândia | Indepac | até 2027-01-07 | prova ? | 0 normas  | falta 0 | -
 ABE PB | Prefeitura de Gurjão | Objetiva | até 2027-01-07 | prova ? | 38 normas cf lc101 l8429 l14133 l4320 l12527 l12846 d11129 cp l9610 l9609 l12965 l13709 d7508 | falta 15 | 128396
 ABE SP | Prefeitura de Itapira | Instituto Mais | até 2027-01-07 | prova 2027-01-31 | 17 normas ctb l8069 l10741 l11340 l8429 lc101 l10257 l9394 l13146 l7498 l4947 l6015 l9393 l10931 | falta 17 | 211995
 ABE RN | Prefeitura de Jucurutu | IGEDUC | até 2027-01-07 | prova ? | 0 normas  | falta 0 | -
 ABE SC | Prefeitura de Major Gercino | FURB | até 2027-01-07 | prova 2027-01-31 | 7 normas cf l12527 l13709 l4320 ctn l6830 l8906 | falta 1 | 63762
+ABE PR | Prefeitura de Pinhais | Fafipa | até 2027-01-07 | prova 2027-01-24 | 0 normas  | falta 0 | -
+ABE PR | Prefeitura de Pinhais | Fafipa | até 2027-01-07 | prova 2027-01-24 | 0 normas  | falta 0 | -
+ABE PR | Prefeitura de Pinhais | Fafipa | até 2027-01-07 | prova 2027-01-24 | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Pompéia | CMM | até 2027-01-07 | prova 2027-01-17 | 4 normas l13146 l8069 cf l9394 | falta 0 | 22273
 ABE RN | Prefeitura de Santana do Seridó | IGEDUC | até 2027-01-07 | prova ? | 0 normas  | falta 0 | -
 ABE PE | Prefeitura de São Caetano | IGEDUC | até 2027-01-07 | prova ? | 0 normas  | falta 0 | -
@@ -139,8 +174,11 @@ ABE SP | Universidade Municipal de São Caetano do Sul – USCS | Instituto Mais
 ABE BR | AgSUS | Cebraspe | até 2027-01-08 | prova ? | 0 normas  | falta 0 | 0
 ABE SC | Câmara de Matos Costa | Instituto DOM | até 2027-01-08 | prova ? | 0 normas  | falta 0 | 0
 ABE PE | Prefeitura de Custódia | IGEDUC | até 2027-01-08 | prova ? | 0 normas  | falta 0 | -
+ABE PE | Prefeitura de Glória do Goitá (Educação) | Própria | até 2027-01-08 | prova ? | 0 normas  | falta 0 | -
+ABE TO | Prefeitura de Guaraí | Consep | até 2027-01-08 | prova 2027-01-31 | 0 normas  | falta 0 | -
 ABE PE | Prefeitura de Jurema | Facet | até 2027-01-08 | prova 2027-02-14 | 0 normas  | falta 0 | 0
 ABE RS | Prefeitura de Vitória das Missões | Objetiva | até 2027-01-08 | prova ? | 0 normas  | falta 0 | 0
+ABE MS | Prefeitura de Costa Rica | INEP Brasil | até 2027-01-10 | prova 2027-01-31 | 0 normas  | falta 0 | -
 ABE RS | Prefeitura de Jaquirana | Legalle | até 2027-01-10 | prova 2027-02-27 | 37 normas cf l8429 l12527 ctb l8069 l9784 lc101 l13709 l14133 d11462 l13460 l9394 l13146 l15434 | falta 20 | 176655
 ABE PE | Prefeitura de Petrolândia (Educação) | IGEDUC | até 2027-01-10 | prova ? | 0 normas  | falta 0 | -
 ABE MS | Prefeitura de Tacuru | Império | até 2027-01-10 | prova ? | 36 normas l8080 l10741 l8069 l8742 cf l8662 l12846 l12527 cpc l13019 l11107 l14133 l12462 l8987 | falta 10 | 116061
@@ -150,39 +188,56 @@ ABE SP | CETESB | FCC | até 2027-01-11 | prova 2027-02-21 | 56 normas l13709 cf
 ABE DF | COFEN (Conselho de Enfermagem) | Quadrix | até 2027-01-11 | prova 2027-02-28 | 29 normas cf l5905 d94406 l14133 l8429 l14230 l13709 l9784 l12846 dl4657 cc cpc l12527 clt | falta 5 | 84087
 ABE DF | CONFEF (Conselho de Educação Física) | Quadrix | até 2027-01-11 | prova ? | 20 normas cf l8429 l9784 l12527 l13709 l8159 l14133 l4320 lc101 l15263 l9610 l13146 clt l8212 | falta 12 | 161027
 ABE SP | COREN-SP (Conselho de Enfermagem) | Quadrix | até 2027-01-11 | prova ? | 14 normas l13146 l12527 l13709 l5905 l14133 cf l8443 l4320 ctn lc116 lc214 l7498 d94406 ctb | falta 16 | 94152
+ABE PE | Câmara de Petrolina | Idecan | até 2027-01-11 | prova 2027-02-28 | 0 normas  | falta 0 | -
 ABE SP | Câmara de Taboão da Serra | Avança SP | até 2027-01-11 | prova ? | 0 normas  | falta 0 | -
 ABE SC | FURB, Universidade Regional de Blumenau (edital 007) | FURB | até 2027-01-11 | prova 2027-01-31 | 0 normas  | falta 0 | 5503
 ABE SC | FURB, Universidade Regional de Blumenau (edital 008) | FURB | até 2027-01-11 | prova 2027-01-31 | 0 normas  | falta 0 | 3196
 ABE BR | Marinha do Brasil | Marinha | até 2027-01-11 | prova ? | 0 normas  | falta 0 | -
+ABE SP | Prefeitura de São Roque | ABCP | até 2027-01-11 | prova 2027-01-24 | 0 normas  | falta 0 | -
+ABE SP | Prefeitura de Álvares Florence | ABCP | até 2027-01-11 | prova ? | 0 normas  | falta 0 | -
+ABE GO | IF Goiano, câmpus Catalão | Própria | até 2027-01-12 | prova 2027-01-21 | 0 normas  | falta 0 | -
 ABE RJ | Polícia Militar do RJ | Cesgranrio | até 2027-01-12 | prova ? | 0 normas  | falta 0 | -
+ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-12 | prova 2027-01-31 | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de São Francisco | GL Consultoria | até 2027-01-12 | prova 2027-01-24 | 12 normas l9394 desarm l11343 d3298 l13146 ctb l8080 l8142 l11350 l11445 d7508 l13709 | falta 9 | 133868
 ABE RN | Defensoria Pública do RN | Cebraspe | até 2027-01-13 | prova 2027-05-16 | 63 normas l9394 cf adct crn l13709 l12527 l13460 l14133 lc80 l1060 l10216 l13146 l12850 ctb | falta 17 | 142007
 ABE RS | Prefeitura de Brochier | Legalle | até 2027-01-13 | prova ? | 5 normas cf l8429 l9394 l8069 l13146 | falta 3 | 31264
 ABE SP | Prefeitura de Penápolis | GL Consultoria | até 2027-01-13 | prova 2027-01-24 | 28 normas l11343 desarm l8069 cf ctb d3298 l13146 l12305 l11947 l8080 l8142 l11350 l9394 l13709 | falta 21 | 251728
+ABE AC | Prefeitura de Sena Madureira | IDIB | até 2027-01-13 | prova 2027-02-14 | 0 normas  | falta 0 | -
 ABE SP | CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista | GL Consultoria | até 2027-01-14 | prova 2027-02-14 | 15 normas l13146 d3298 d5296 d9508 desarm l11343 l8159 l6938 l12305 l11445 l14026 lc140 l11107 d6017 | falta 6 | 84145
 ABE PR | CRO-PR (Conselho de Odontologia) | FGV | até 2027-01-14 | prova 2027-02-28 | 14 normas cf l14133 l12527 l13709 ctb dl4657 l13019 l13146 l6830 ctn l4320 l8212 cpc clt | falta 8 | 64599
 ABE PR | Consórcio Intermunicipal Multifinalitário Vale do Piquiri (CIMVAP) | Legalle | até 2027-01-14 | prova ? | 39 normas l9868 l9882 cf l12016 l4717 hd l7347 l14133 d11462 l8987 l11107 l9784 l8429 l12527 | falta 17 | 45405
+ABE ES | Câmara de Cachoeiro de Itapemirim | Instituto ACCESS | até 2027-01-14 | prova 2027-02-28 | 0 normas  | falta 0 | -
 ABE MG | Câmara de Capela Nova | IBGP | até 2027-01-14 | prova ? | 0 normas  | falta 0 | -
 ABE BA | Câmara de Simões Filho | Consulplan | até 2027-01-14 | prova 2027-02-28 | 13 normas cf l8429 l14133 l9784 l12527 l13709 cp lc123 l12846 l4320 lc101 l14230 dl4657 | falta 6 | 47498
 ABE GO | IFG (Instituto Federal de Goiás) | Instituto AOCP | até 2027-01-14 | prova 2027-03-07 | 7 normas l9394 l11892 cpc cp l10436 l10098 l13726 | falta 15 | 122586
 ABE AC | Polícia Civil do Acre | Idecan | até 2027-01-14 | prova ? | 69 normas l14735 l9394 cac cf l8429 l14230 cp l9455 l13869 cpp l12037 l12030 l10257 l6766 | falta 19 | 163058
+ABE PE | Prefeitura de Bonito | IGEDUC | até 2027-01-14 | prova ? | 0 normas  | falta 0 | -
 ABE PE | Prefeitura de Bonito (Saúde) | IGEDUC | até 2027-01-14 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Rio Claro | Vunesp | até 2027-01-14 | prova 2027-03-07 | 14 normas l9394 cf cp l8069 l13005 l13146 d3956 l10098 l10436 d6949 l12764 l8112 l14063 l4320 | falta 25 | 222916
+ABE SC | Prefeitura de Riqueza | Fafipa | até 2027-01-14 | prova 2027-02-14 | 0 normas  | falta 0 | -
 ABE ES | Prefeitura de Santa Teresa | Instituto Access | até 2027-01-14 | prova 2027-02-14 | 49 normas cf l8080 l8142 l13709 l12965 l8662 l8742 l8069 l10741 l13146 l4320 lc101 l14133 l8429 | falta 9 | 254979
+ABE PB | Prefeitura de Sousa | CPCON/UEPB | até 2027-01-14 | prova 2027-01-31 | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Vitória Brasil | CEPASF | até 2027-01-14 | prova 2027-02-14 | 17 normas l13709 l12527 ctb cf ctn lc116 l7498 d94406 l8080 l14133 l8429 dl4657 l6830 l4320 | falta 13 | 51789
 ABE RJ | IFRJ (Instituto Federal do Rio de Janeiro) | Instituto Access | até 2027-01-15 | prova ? | 0 normas  | falta 0 | 0
 ABE MG | Prefeitura de Cláudio | IBGP | até 2027-01-15 | prova ? | 0 normas  | falta 0 | -
 ABE MG | Prefeitura de Patis | Cotec | até 2027-01-15 | prova ? | 0 normas  | falta 0 | -
 ABE MG | Prefeitura de Santa Luzia | Cotec | até 2027-01-15 | prova ? | 0 normas  | falta 0 | -
+ABE RO | Prefeitura de Vilhena | Própria | até 2027-01-15 | prova ? | 0 normas  | falta 0 | -
+ABE GO | Prefeitura e Câmara de Inaciolândia | IETEC/Fatec Caçu | até 2027-01-15 | prova 2027-02-21 | 18 normas cf l14133 lc101 l8429 l10741 l8069 cp l8662 l8742 l13935 l8080 l8142 d7508 clt | falta 26 | 150050
+ABE SC | Prefeitura de Lajeado Grande | Fafipa | até 2027-01-17 | prova 2027-02-14 | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Nipoa | Fênix | até 2027-01-17 | prova 2027-02-21 | 7 normas cf l14967 cp cpp l13709 l8069 l8080 | falta 3 | 49328
 ABE RJ | IFF (Instituto Federal Fluminense) | Instituto AOCP | até 2027-01-18 | prova ? | 0 normas  | falta 0 | 0
 ABE RJ | IFF (Instituto Federal Fluminense) | Instituto AOCP | até 2027-01-18 | prova ? | 6 normas l9394 cf l8112 l12527 l13709 cc | falta 1 | 83916
 ABE SP | Prefeitura de Aparecida | Avança SP | até 2027-01-18 | prova ? | 0 normas  | falta 0 | -
+ABE SP | Prefeitura de Borborema | ABCP | até 2027-01-18 | prova 2027-01-31 | 0 normas  | falta 0 | -
 ABE RS | Prefeitura de Coxilha | Fundatec | até 2027-01-18 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Osasco | Vunesp | até 2027-01-18 | prova ? | 0 normas  | falta 0 | -
 ABE PE | CRC-PE (Conselho de Contabilidade) | Quadrix | até 2027-01-19 | prova 2027-04-04 | 22 normas l8429 l9784 l12527 l13709 l13460 cf l8159 l12682 l14133 l11788 clt l4090 l8212 l8036 | falta 6 | 68440
 ABE SC | Prefeitura de Balneário Rincão | Legalle | até 2027-01-20 | prova ? | 39 normas cf l8429 l12527 lc101 l14133 d11462 l8987 l11107 l9784 cpm ctn lc214 lc116 lc123 | falta 15 | 104296
+ABE PB | Prefeitura de Campina Grande | Idecan | até 2027-01-20 | prova 2027-02-20 | 0 normas  | falta 0 | -
+ABE PB | Prefeitura de Campina Grande (Guarda Civil) | Idecan | até 2027-01-20 | prova 2027-02-28 | 0 normas  | falta 0 | -
 ABE MG | Prefeitura de Santa Rita de Jacutinga | IBGP | até 2027-01-20 | prova ? | 0 normas  | falta 0 | -
+ABE PB | STTP de Campina Grande | Idecan | até 2027-01-20 | prova 2027-02-28 | 0 normas  | falta 0 | -
 ABE GO | Prefeitura de Campo Limpo de Goiás | Itame | até 2027-01-21 | prova 2027-03-14 | 32 normas cf ctb l8069 l11350 l10741 l11340 l8080 l8142 lc101 l4320 l9784 l14133 l8429 l8159 | falta 15 | 124565
 ABE RS | Prefeitura de Capão Bonito do Sul | Legalle | até 2027-01-21 | prova 2027-03-21 | 44 normas cf l8429 l8069 ctb l9784 l12527 lc101 l14133 l13709 l4320 l13460 l8080 d7508 d6514 | falta 34 | 139779
 ABE SC | Prefeitura de Itapema | FURB | até 2027-01-21 | prova 2027-02-21 | 19 normas cf ctb l13709 l11350 l8069 l12608 l8742 l10741 l11340 l13431 l10257 l6766 l14133 l4320 | falta 16 | 54576
@@ -194,6 +249,11 @@ ABE MA | Prefeitura de Sambaíba | ICAP | até 2027-01-23 | prova 2027-03-06 | 4
 ABE BR | ANPD | Cebraspe | até 2027-01-25 | prova ? | 23 normas l9394 cf d1171 l8112 l12813 l9784 l13848 dl4657 l13874 l8429 l12527 d7724 d7845 l9986 | falta 7 | 109808
 ABE SP | Instituto de Previdência de Sertãozinho | Avança SP | até 2027-01-25 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de São Miguel Arcanjo | Avança SP | até 2027-01-25 | prova ? | 0 normas  | falta 0 | -
+ABE AM | Secretaria de Educação do Amazonas (SEDUC-AM) | Cesgranrio | até 2027-01-25 | prova 2027-03-21 | 0 normas  | falta 0 | -
+ABE AM | Secretaria de Educação do Amazonas (SEDUC-AM): educação indígena | Cesgranrio | até 2027-01-25 | prova ? | 0 normas  | falta 0 | -
+ABE GO | Prefeitura de Corumbaíba | Itame | até 2027-01-26 | prova 2027-03-07 | 44 normas l13460 l8159 l13709 l12527 cf l9394 l8069 l13146 l13185 l12305 ctb l10048 l14133 l4320 | falta 40 | 227187
+ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-26 | prova 2027-02-21 | 0 normas  | falta 0 | -
+ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-27 | prova 2027-02-21 | 0 normas  | falta 0 | -
 ABE MG | Prefeitura de Paraguaçu | IBDO | até 2027-01-27 | prova ? | 17 normas l8069 cf cp cpp l11343 l7716 l9605 ctb desarm l11340 l13869 l13022 l13675 l7498 | falta 8 | 37700
 ABE RS | Prefeitura de Gramado | Consulplan | até 2027-01-28 | prova 2027-03-07 | 17 normas cf l8069 l9394 l13146 l12764 l14254 l13257 l13185 l14811 ctb l15388 l14113 l11947 cp | falta 19 | 175695
 ABE SP | UFABC | UFABC | até 2027-01-28 | prova ? | 0 normas  | falta 0 | -
@@ -213,9 +273,12 @@ ABE DF | Secretaria de Economia do DF | Consulpam | até 2027-02-05 | prova 2027
 ABE PR | Prefeitura de São José dos Pinhais | Instituto AOCP | até 2027-02-11 | prova ? | 0 normas  | falta 0 | 0
 ABE SP | Prefeitura de Sorocaba | FCC | até 2027-02-12 | prova 2027-04-04 | 52 normas cdc l10962 d2181 l7347 l8137 ctb cf l8742 l8069 l10741 l13146 l14133 l13709 l12527 | falta 40 | 89004
 ABE MT | TRT da 23ª Região | FCC | até 2027-02-12 | prova 2027-05-16 | 50 normas l8429 l8730 l8112 cf d6949 l13146 l10098 d5296 l10048 dl4657 l13869 l9784 l14133 l13019 | falta 33 | 212058
+ABE PE | Prefeitura de Glória do Goitá | IGEDUC | até 2027-02-15 | prova 2027-03-14 | 0 normas  | falta 0 | -
 ABE SP | Prefeitura de Itu | IGECS | até 2027-02-15 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Secretaria da Educação de SP | FGV | até 2027-02-15 | prova 2027-04-25 | 2 normas l8429 cf | falta 13 | 133835
+ABE GO | Câmara de Jataí | Consulpam | até 2027-02-17 | prova ? | 0 normas  | falta 0 | -
 ABE BA | Procuradoria-Geral do Estado da Bahia | FCC | até 2027-02-19 | prova 2027-04-25 | 25 normas l10741 cf cba l12288 l7716 d65810 d10932 d4377 d1973 l11340 l14611 l14540 l8429 l4320 | falta 17 | 106899
+ABE PI | Prefeitura de Parnaíba | IGEDUC | até 2027-03-01 | prova 2027-04-11 | 0 normas  | falta 0 | -
 ABE DF | Secretaria de Educação do DF | Quadrix | até 2027-03-08 | prova 2027-05-16 | 53 normas l11340 l13709 l13146 l14254 l13185 cf cp l13431 l9784 l13460 l9394 l8069 l14344 l15388 | falta 40 | 285500
 ABE DF | Secretaria de Saúde do DF | Cebraspe | até 2027-03-09 | prova ? | 60 normas l11340 l8080 l8142 d7508 cf lc141 d1171 l13709 l12527 lc101 l4320 lc200 d9203 l14133 | falta 40 | 229170
 ABE MG | Prefeitura de Extrema | Consulplan | até 2027-03-11 | prova 2027-04-18 | 64 normas cf l8429 l14133 l9784 l12527 l13709 l8159 l14129 l11340 l8069 l8742 l8842 l10741 l13431 | falta 40 | 360697
