@@ -165,7 +165,8 @@ ALIAS={'l10826':'desarm','l9507':'hd','l8009':'bf','l15378':'pac'}   # leis que 
 C='https://www2.camara.leg.br/legin/fed/decret/'
 # endereços oficiais fora do padrão
 U0={'d2044':B+'decreto/historicos/dpl/DPL2044-1908.htm','dl58':B+'decreto-lei/1937-1946/Del058.htm','d65810':B+'decreto/1950-1969/D65810.html','d30822':B+'Atos/decretos/1952/D30822.html','d4410':B+'decreto/2002/D4410.htm','d3956':B+'decreto/2001/D3956.htm','d8793':B+'_ato2015-2018/2016/decreto/D8793.htm',
-    'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf','mp2172':B+'mpv/2172-32.htm'}
+    'd50215':C+'1960-1969/decreto-50215-28-janeiro-1961-389887-publicacaooriginal-1-pe.html','d57663':'https://www.bcb.gov.br/pre/leisedecretos/Port/dec57663.pdf','mp2172':B+'mpv/2172-32.htm','l810':B+'leis/1930-1949/l810-49.htm',
+    'dl1027':'https://www2.camara.leg.br/legin/fed/declei/1930-1939/decreto-lei-1027-2-janeiro-1939-349926-publicacaooriginal-1-pe.html'}
 TRAT={'d42628','d55929','d56435','d61078','d64362','d70946','d57595','d18871','d18956','d65810','d30822','d4410','d3956','d50215'}
 def arab(txt):
     """tratados numerados em romanos: Artigo XIV vira Artigo 14, para a leitura e a conferência"""
@@ -395,6 +396,9 @@ def main():
         try:
             import sumulas;sumulas.main(g,S,rel,so_id)
         except Exception as e:rel.append(f'SÚMULAS: {e!r}'[:300])
+        try:
+            import fora;fora.main(g,S,rel,so_id)
+        except Exception as e:rel.append(f'FORA: {e!r}'[:300])
         # prova: refaz todas as leis montadas antes do robô e compara, artigo por artigo
         for f in [x for x in S['leis'] if not x.get('conf')]:
             lid=f['id'];a={x['n']:nm(''.join(x['t'])) for x in json.load(open(f'lei-{lid}.json'))['itens'] if 'n' in x}
