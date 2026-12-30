@@ -24,7 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: test -f robo/fgv_lista.json && test "$(head -c 5 robo/fgv_lote.txt)" != "lista" || python robo/fgv.py lista
+      - run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -s robo/fgv_lista.json ]; then echo "lista ja feita"; else python robo/fgv.py lista; fi
       - id: v
         run: |
           python - <<'P' >> "$GITHUB_OUTPUT"
