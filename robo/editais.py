@@ -17,7 +17,7 @@ AGORA = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
 HOJE = AGORA.date().isoformat()
 S = requests.Session()
 S.headers.update({'User-Agent': 'Mozilla/5.0 (compatible; NomeacaoConcursos/1.0; leitura de editais publicos)', 'Accept-Language': 'pt-BR,pt;q=0.9'})
-log, duvida, prova = [], [], []
+log, duvida, prova, ENC = [], [], [], []
 EM_PROVA, APROVADAS, PADRAO = 1, {'Instituto Mais', 'FAPERP'}, {'Instituto Mais': 'SP', 'FAPERP': 'SP'}   # 1: o que vem das bancas de GERAIS só aparece no relatório, para conferência
 
 sem = lambda s: unicodedata.normalize('NFD', s or '').encode('ascii', 'ignore').decode().lower()
@@ -339,10 +339,10 @@ def gestor(banca, host):
 def fcc():
     out, B = [], 'https://www.concursosfcc.com.br/'
     vis = set()
-    for pg in ('concursoInscricaoAberta.html', 'concursoNovo.html'):
+    for pg in ('concursoInscricaoAberta.html', 'concursoNovo.html', 'concursoAndamento.html'):
         for a in pagina(B + pg).select('a[href*="concursos/"]'):
             m = re.search(r'concursos/([a-z]+\d+)/index', a['href'])
-            if not m or m[1] in vis:
+            if not m or m[1] in vis or pg == 'concursoAndamento.html' and not re.search(r'\d2[67]$', m[1]):
                 continue
             vis.add(m[1])
             u = f'{B}concursos/{m[1]}/index.html'
@@ -433,7 +433,7 @@ def geral(banca, lista, rx, lidos):
             q = re.search(r'inscri[cç][õo]es?:?[^\d]{0,60}(\d\d/\d\d/\d{4})[^\d]{1,25}(?:\d\d[:h]\d\d[^\d]{0,20})?(\d\d/\d\d/\d{4})', t, re.I)
             if q and not OUTRA.search(q[0]):
                 de, ate = iso(q[1]), iso(q[2])
-        if ate and ate < HOJE:
+        if ate and ate < (AGORA.date() - dt.timedelta(days=240)).isoformat():
             continue
         lk = pdfs(p, u)
         if not lk and not ate:
@@ -672,12 +672,16 @@ def navegador(fontes):
                 t = g.evaluate('()=>document.body.innerText')
                 L = []
                 if f['banca'] == 'Cebraspe':
-                    nov = t.split('Em Andamento')[0]
+                    nov = t.split('Em Andamento')[0] if not f.get('anda') else t
                     for a, h in g.evaluate(LK):
                         m = re.search(r'/concursos/([A-Za-z]+(?:_[A-Za-z0-9]+)+)$', h)
+                        if f.get('anda'):
+                            if m and re.search(r'_2[67](_|$)', m[1]) and h not in L:
+                                L.append(h)
+                            continue
                         if m and re.sub('_', ' ', m[1]).upper().split(' ')[0] in nov.upper() and h not in L:
                             L.append(h)
-                    L = L[:nov.count('MAIS INFORMAÇÕES')]
+                    L = L[:nov.count('MAIS INFORMAÇÕES')] if not f.get('anda') else L
                 elif f['banca'] == 'Vunesp':
                     c = g.evaluate("()=>[...document.querySelectorAll('article')].map(a=>[a.innerText.replace(/\\s+/g,' '),(a.querySelector('a')||{}).href||''])")
                     for t1, h in c:
@@ -703,7 +707,7 @@ def navegador(fontes):
                     if f.get('corta'):
                         n = max(1, len(re.findall('Mais Informações', (t.split(a)[-1] if a else t).split(z)[0])))
                         L = L[:n]
-                for x in L[:40]:
+                for x in L[:80 if f.get('anda') else 40]:
                     h = x[0] if isinstance(x, tuple) else x
                     abre(h, 1800)
                     t2 = limpo(g.evaluate('()=>(document.querySelector("main")||document.body).innerText'))
@@ -845,7 +849,7 @@ def main():
             except Exception as e:
                 log.append(f'{b}: FALHOU {str(e)[:140]}')
     try:
-        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$')]
+        N = [dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/'), dict(banca='Cebraspe', lista='https://www.cebraspe.org.br/concursos/em-andamento', anda=1), dict(banca='Instituto Avalia', lista='https://www.avalia.org.br/concursos/status/inscricoes-abertas', rx=r'/concursos/\d+$')]
         brutos += navegador(N)
     except Exception as e:
         log.append(f'Navegador: FALHOU {str(e)[:200]}')
@@ -899,6 +903,10 @@ def main():
             susp.append(dict(uf=uf, org=limp, banca=x['banca'], pag=x['pag'], obs='Suspenso, segundo a banca'))
             continue
         why = 'nome do órgão não ficou claro' if not a and not x.get('dou') and not (ORGAO.search(limp) or FED.search(sem(limp)) or MUN.search(sem(limp)) or x['banca'] in ('Cebraspe', 'FCC', 'FGV', 'FURB', 'Instituto Avalia')) else 'fora do escopo' if FORA.search(sem(x['org'])) else 'sem prazo' if not ate else 'encerrado' if ate < HOJE else 'sem estado' if not uf else 'sem nível superior confirmado' if not (a or x.get('dou') or r.get('sup') or SUP.search(x['corpo'])) else ''
+        if why == 'encerrado' and uf and ate and not FORA.search(sem(x['org'])) and (a or x.get('dou') or r.get('sup') or SUP.search(x['corpo'])):
+            c = [n for n, _ in CARGOS if n in (r.get('cargos') or {})]
+            cz = (a or {}).get('cargos') or (cg if len(cg) > 4 else '') or ', '.join(c[:1] + [n[0].lower() + n[1:] for n in c[1:4]]) + (' e outros' if len(c) > 4 else '')
+            ENC.append(dict(esf=esf, uf=uf, org=(a or {}).get('org') or limp, cargos=cz, vagas=x['vagas'], sal=x['sal'], de=de, ate=ate, banca=x['banca'], pag=x['pag'], ed=x['ed'], tipo='s' if x['tipo'] or SEL.search(sem(x['org'] + ' ' + x['corpo'][:260])) and 'concurso publico' not in sem(x['org']) else 'c', jur=1 if JUR & set(c) or re.search(r'defensor|polici|procurador|delegad|juiz|advogad|promotor', sem(cz + ' ' + limp)) else 0))
         if why:
             (duvida if why in ('sem prazo', 'sem estado', 'nome do órgão não ficou claro') else fora).append(f"{x['banca']} | {limp or x['org'][:60]} | {why} | {x['pag']}")
             continue
@@ -959,13 +967,20 @@ def main():
         print('Resultado pequeno demais; nada foi alterado.')
         sys.exit(1)
     novos.sort(key=lambda x: (x['ate'], x['org']))
-    SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
+    SAIDA.write_text(json.dumps(dict(atualizado=HOJE, hora=AGORA.strftime('%H:%M'), itens=novos, encerrados=velho.get('encerrados', []) + [x for x in velho['itens'] if x.get('ate', '') < HOJE], suspensos=[x for x in susp if x.get('uf')]), ensure_ascii=False, indent=1))
     lidos.pop('_qd', 0)
     lidos['_qd5'] = {u: v for u, v in lidos.get('_qd5', {}).items() if v['em'] > (AGORA.date() - dt.timedelta(days=60)).isoformat()}
     CACHE.write_text(json.dumps({u: v for u, v in lidos.items() if u in ('_dou', '_qd5', '_pista2') or u in U or v.get('em', '') > (AGORA.date() - dt.timedelta(days=60)).isoformat()}, ensure_ascii=False, indent=0))
     add = [x for x in novos if chave(x) not in antes]
     (RAIZ / 'robo' / 'ultimo.txt').write_text('\n'.join([f'Rodou em {AGORA:%d/%m/%Y %H:%M}', f'{len(novos)} editais, {len(add)} novos, {sum(1 for x in novos if x.get("ed"))} com link direto', '', '== Bancas', *sorted(log), '', '== Novos', *[f"{x['uf']} {x['esf']} | {x['org']} | {x.get('cargos','')} | {x['banca']} | {x.get('de','')} a {x['ate']} | {x.get('ed','SEM PDF')}" for x in add], '', '== Em prova', *sorted(prova), '', '== Faltando (pista sem confirmação oficial)', *lidos.get('_pista2', {}).get('faltam', []), '', '== Para conferir (não foram para o site por este dado)', *sorted(set(duvida)), '', '== Ficaram de fora', *sorted(fora), '', '== PDFs com erro', *[f'{u} {r["erro"]}' for u, r in U.items() if r and r.get('erro')]]))
     print((RAIZ / 'robo' / 'ultimo.txt').read_text())
+    try:
+        import programa
+        programa.gera(ENC, pega, chave, ident, HOJE, [])
+    except Exception:
+        import traceback
+        (RAIZ / 'robo' / 'programa.txt').write_text('ERRO ' + traceback.format_exc())
+        print(traceback.format_exc())
     try:
         import paginas
         print('páginas de concursos:', paginas.gera(True))
