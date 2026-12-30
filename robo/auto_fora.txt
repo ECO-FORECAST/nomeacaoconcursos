@@ -546,7 +546,6 @@ sem par: IRBR_14_DIPLOMACIA | Gab_Definitivo_IRBR14DIPL_001_01.PDF | Gabarito de
 sem par: MEC_14_TEMPORARIO | Gab_Definitivo_MEC14_CBNS01_01.PDF | Gabarito Definitivo - Conhecimentos Básicos para Todos os Postos de Trabalho
 sem par: MTE_14_NM_NS | Gab_Definitivo_MTE14_CBNM2_01.PDF | Gabarito definitivo - Conhecimentos Básicos para o Cargo de Agente Administrativo
 sem par: MTE_14_NM_NS | Gab_Definitivo_MTE14_CBNS1_01.PDF | Gabarito definitivo - Conhecimentos Básicos Para o Cargo de Contador
-sem cargo: PGE_PI_14 | Gabarito definitivo - Tipo I
 TJDFT_14_JUIZ acervo: a página não abriu
 TJ_SE_14_NOTARIOS acervo: a página não abriu
 TRE_GO_14 acervo: a página não abriu
@@ -583,7 +582,6 @@ sem par: DEPEN_13 | Gab_definitivo_DEPEN13_CBNM1_01.PDF | Gabarito definitivo - 
 sem par: DP_DF_13 | Gab_Definitivo_DPDF13_001_01.PDF | Gabarito definitivo - Tipo I
 sem par: DPF_13_ADMINISTRATIVO | Gab_Definitivo_DPF14_CBNS01_01.PDF | Gabarito definitivo conhecimentos básicos
 sem par: DPF_13_ADMINISTRATIVO | Gab_Definitivo_DPF14_CBNM01_01.PDF | Gabarito definitivo conhecimentos básicos
-sem cargo: DPRF_13 | Gabarito definitivo - Tipo I
 sem par: FUB_2013 | Gab_definitivo_FUB13_CB7_17.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 26
 sem par: FUB_2013 | Gab_definitivo_FUB13_CB6_15.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 25
 sem par: FUB_2013 | Gab_definitivo_FUB13_CB5_13.PDF | Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 20
@@ -628,8 +626,6 @@ sem par: MPU_13 | Gab_definitivo_MPU13_CBNS1_01.PDF | Gabarito definitivo - Conh
 sem par: MPU_13 | Gab_definitivo_MPU13_CBNM1_01.PDF | Gabarito definitivo - Conhecimentos básicos para o Nível Médio - Tipo I
 sem par: MDIC_13 | Gab_definitivo_MDIC13_CBNM_01.PDF | Gabarito definitivo Conhecimentos Basicos Cargo 2: Agente Administrativo
 sem par: MDIC_13 | Gab_definitivo_MDIC13_CBNS_01.PDF | Gabarito definitivo Conhecimentos Basicos Cargo 1: Analista Tecnico-administrativo
-sem cargo: MPE_AC_13 | Gabarito definitivo
-sem cargo: MPE_RO_13 | Gabarito definitivo - Tipo I
 sem par: MPU_13_2 | Gab_definitivo_MPU13_CB04_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 33
 sem par: MPU_13_2 | Gab_definitivo_MPU13_CB03_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 34 e 35
 sem par: MPU_13_2 | Gab_definitivo_MPU13_CB02_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de 11 a 26
@@ -657,7 +653,6 @@ sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_003_04.PDF | Gabarito Definitivo - T
 sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_002_03.PDF | Gabarito Definitivo - Tipo 1 - Cargo 2: Perito Criminal - Especialidade: Engenharia Elétri
 sem par: PEFO_AL_13 | Gab_Definitivo_POAL13_001_01.PDF | Gabarito Definitivo - Tipo 1 - Cargo 1: Perito Criminal - Especialidade: Ciências Contábei
 sem par: PM_CE_13 | Gab_Definitivo_PMCE14_CB_001_01.pdf | Gabarito Definitvo - Conhecimentos Básicos - Tipo I
-sem cargo: PM_CE_13 | Gabarito Definitivo - Tipo I
 sem par: SEBRAE_13_TRAINEE | Gab_Definitivo_SEBRAE_TRAINEE14_001_01.PDF | Gabarito Definitivo - Tipo I
 sem par: SEDUC_CE_13 | Gab_definitivo_SEDUCCE13_CBNS2_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 14
 sem par: SEDUC_CE_13 | Gab_definitivo_SEDUCCE13_CBNS1_01.PDF | Gabarito definitivo - Tipo I - Conhecimentos Básicos (exceto para o cargo 14)
@@ -827,7 +822,6 @@ sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_002_04.PDF | Gabarito definitiv
 sem par: DPF_12_PERITO | Gab_definitivo_DPF13PER_001_01.PDF | Gabarito definitivo - Tipo I - Cargo 1: Perito Criminal Federal / Área 1
 sem par: DPE_AC_12 | Gab_Definitivo_DPEAC12_001_01.PDF | Gabarito definitivo - Tipo I
 sem par: DPE_RO_12 | Gab_definitivo_DPERO12_001_01.PDF | Gabarito definitivo - Tipo I
-sem cargo: DPE_RR_12 | Gabarito definitivo - Tipo I
 sem par: DPE_SE_12_DEFENSOR | Gab_definitivo_DPESE12_001_01.PDF | Gabarito definitivo - Tipo I
 sem par: FNDE_12 | Gab_definitivo_FNDE12_002_06.PDF | Gabarito definitivo - Cargo 2 - Tipo I
 sem par: FNDE_12 | Gab_definitivo_FNDE12_001_01.PDF | Gabarito definitivo - Cargo 1 - Tipo I
@@ -966,9 +960,7 @@ sem par: MEC2011 | Gab_Definitivo_MEC11_004_07.PDF | Gabarito Definitivo - Posto
 sem par: MEC2011 | Gab_Definitivo_MEC11_003_06.PDF | Gabarito Definitivo - Posto de trabalho 3 - Conhecimentos específicos - Tipo I
 sem par: MEC2011 | Gab_Definitivo_MEC11_002_04.PDF | Gabarito Definitivo - Posto de trabalho 2 - Conhecimentos específicos - Tipo I
 sem par: MEC2011 | Gab_Definitivo_MEC11_001_01.PDF | Gabarito Definitivo - Posto de trabalho 1 - Conhecimentos específicos - Tipo I
-sem cargo: PMCE2011 | Gabarito definitivo - Tipo I
 sem par: PCCE_INSPETOR2011 | Gab_Definitivo_PCCE12_001_01.PDF | Gabarito definitivo - Tipo I
-sem cargo: SEBRAETRAINEES2011 | Gabarito definitivo - Tipo I
 SEGER_ES2011 acervo: a página não abriu
 SESA_ES2011 acervo: a página não abriu
 SESA_ESMEDICO2011 acervo: a página não abriu
@@ -981,9 +973,6 @@ ABIN2010 acervo: a página não abriu
 sem cargo: ANEEL2010 | Gabarito Definitivo - Todos os cargos de nível superior - Tipo I
 sem par: ANEEL2010 | Gab_Definitivo_ANEEL10_012_28.PDF | Gabarito Definitivo - Cargo 12 - Tipo I
 sem par: ANEEL2010 | Gab_Definitivo_ANEEL10_011_24.PDF | Gabarito Definitivo - Cargo 11 - Tipo I
-sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 1
-sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 2
-sem cargo: AGU_ADM2010 | Gabarito definitivo - Cargo 3
 sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_HOTEL_001_4.PDF | Gabarito definitivo - Caderno HOTEL
 sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_GOLF_001_3.PDF | Gabarito definitivo - Caderno GOLF
 sem par: caixanm22010 | CAIXANM02_Gab_Definitivo_FOXTROT_001_2.PDF | Gabarito definitivo - Caderno FOXTROT
@@ -1035,66 +1024,14 @@ MPE_RO2010 acervo: a página não abriu
 sem par: MPESE2010 | MP_SE_Gab_Definitivo_001_1.PDF | Gabarito definitivo - Tipo I
 PCES2010 acervo: a página não abriu
 PMES2010 acervo: a página não abriu
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 43
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 42
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 41
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 40
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 39
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 38
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 37
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 36
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 35
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 34
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 33
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 32
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 31
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 28
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 27
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 26
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 25
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 24
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 23
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 22
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 21
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 20
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 19
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 18
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 17
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 16
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 15
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 14
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 13
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 12
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 11
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 10
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 9
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 8
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 7
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 6
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 5
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 4
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 3
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 2
-sem cargo: PROSAUDE2010 | Gabarito definitivo - cargo 1
 SAEB_BA2010 acervo: a página não abriu
 sem par: SECGE_PE2010 | Gab_Definitivo_SECGEPE10_B01.PDF | gabarito Definitivo - todos os cargos - conhecimentos básicos - tipo 1
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AS1
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN8
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN7
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN6
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN5
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN4
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN3
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN2
-sem cargo: SEBRAE022010 | Gabarito definitivo - Cargo AN1
 SEDUPROFESSOR2010 acervo: a página não abriu
 sem par: SEFAZ_CONSULTOR2010 | Gab_Definitivo_SEFAZ_ES_FORMACAO_02.PDF | Gabarito definitivo - formação II
 sem par: SEFAZ_CONSULTOR2010 | Gab_Definitivo_SEFAZ_ES_FORMACAO_01.PDF | Gabarito definitivo - formação I
 STM2010 acervo: a página não abriu
-sem cargo: TCEBA2010 | Gabarito definitivo - tipo I
 TJ_ES2010 acervo: a página não abriu
 TJPB_JUIZ2010 acervo: a página não abriu
-sem cargo: TJPB_LEIGO2010 | Gabarito definitivo - Tipo I
 TRE_ES2010 acervo: a página não abriu
 sem par: trt1juiz2010 | GABARITO_MATRIZ_DEFINITIVO_TRT1 - PARTE I.pdf | Gabarito MODELO - Parte I
 sem par: trt1juiz2010 | GABARITO_MATRIZ_DEFINITIVO_TRT1 - PARTE II.pdf | Gabarito MODELO - Parte II
