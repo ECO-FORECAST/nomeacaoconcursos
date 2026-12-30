@@ -4490,7 +4490,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEMED_ARACAJU_24/arquivos/025_SEMED_005_01.PDF",
 "car": "Educação",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 391800
 },
 {
@@ -4506,7 +4506,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_003_01.PDF",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 83,
+"total": 90,
 "b": 129200
 },
 {
@@ -4540,7 +4540,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_012_01.PDF",
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
-"total": 41,
+"total": 42,
 "b": 208800
 },
 {
@@ -4557,7 +4557,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/038_ANM_010_01.PDF",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 62,
+"total": 70,
 "b": 407000
 },
 {
@@ -4574,8 +4574,74 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_004_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 37,
+"total": 40,
 "b": 470200
+},
+{
+"arq": "a-ebserh-18-administrativo-26369",
+"nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Serviços Hospitalares (Ebserh)",
+"ano": 2018,
+"dt": "2018-05-30",
+"cargo": "Conhecimentos básicos",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVACB1__PAG_3.PDF",
+"car": "Saúde",
+"uf": "Nacional",
+"total": 40,
+"b": 986200
+},
+{
+"arq": "a-pref-estancia-21-se-e914a",
+"nome": "Cebraspe, 2023, Prefeitura de Estância, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Prefeitura de Estância",
+"ano": 2023,
+"dt": "2023-10-20",
+"cargo": "Conhecimentos básicos",
+"at": "Municipal",
+"pag": "https://www.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_CG1_01.PDF",
+"car": "Prefeituras",
+"uf": "Sergipe",
+"total": 25,
+"b": 987200
+},
+{
+"arq": "a-tj-pa-19-servidor-c4",
+"nome": "Cebraspe, 2020, Tribunal de Justiça do Pará, Analista Judiciário, Análise de Sistema (Suporte)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Pará",
+"ano": 2020,
+"dt": "2020-02-14",
+"cargo": "Analista Judiciário, Análise de Sistema (Suporte)",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_PA_19_SERVIDOR/arquivos/MATRIZ_507_TJPA004_PAG_7.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Pará",
+"total": 40,
+"b": 986400
+},
+{
+"arq": "a-trf6-24-c22",
+"nome": "Cebraspe, 2025, Tribunal Regional Federal da 6ª Região, Analista Judiciário, Apoio Especializado, Tecnologia da Informação",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Federal da 6ª Região",
+"ano": 2025,
+"dt": "2025-02-17",
+"cargo": "Analista Judiciário, Apoio Especializado, Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRF6_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_022_01.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 987800
 },
 {
 "arq": "a-pref-camacari-ba-23-c54",
@@ -4607,8 +4673,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/BANRISUL_22/arquivos/726_BANRISUL_007_01.PDF",
 "car": "Bancos e fundos",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 233800
+},
+{
+"arq": "a-pref-joinville-22-c4",
+"nome": "Cebraspe, 2023, Prefeitura de Joinville, Professor, Ensino Fundamental, Língua Inglesa",
+"banca": "Cebraspe",
+"org": "Prefeitura de Joinville",
+"ano": 2023,
+"dt": "2023-01-03",
+"cargo": "Professor, Ensino Fundamental, Língua Inglesa",
+"nivel": "Superior",
+"at": "Municipal",
+"pag": "https://www.cebraspe.org.br/concursos/PREF_JOINVILLE_22",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PREF_JOINVILLE_22/arquivos/767_PREF_JOINVILLE_004_01.PDF",
+"car": "Prefeituras",
+"uf": "Nacional",
+"total": 20,
+"b": 987000
 },
 {
 "arq": "a-pref-maringa-22-ns-c34",
@@ -4640,8 +4723,74 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_21/arquivos/603_SESAU_025_01.PDF",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 64,
+"total": 70,
 "b": 260000
+},
+{
+"arq": "a-trt8-15-c4",
+"nome": "Cebraspe, 2015, Tribunal Regional do Trabalho da 8ª Região, Analista Judiciário, Apoio Especializado, Enfermagem",
+"banca": "Cebraspe",
+"org": "Tribunal Regional do Trabalho da 8ª Região",
+"ano": 2015,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Enfermagem",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRT8_15",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRT8_15/arquivos/231TRT8_004_01.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 985600
+},
+{
+"arq": "a-tre-ba-17-c8-2",
+"nome": "Cebraspe, 2017, Tribunal Regional Eleitoral da Bahia, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral da Bahia",
+"ano": 2017,
+"dt": "2017-09-11",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_BA_17",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_BA_17/arquivos/329_TREBA_CG1_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Bahia",
+"total": 20,
+"b": 985800
+},
+{
+"arq": "a-trt21rn2010-c11",
+"nome": "Cebraspe, 2010, TRIBUNAL REGIONAL DO TRABALHO DA 21ª REGIÃO, Tipo I",
+"banca": "Cebraspe",
+"org": "TRIBUNAL REGIONAL DO TRABALHO DA 21ª REGIÃO",
+"ano": 2010,
+"dt": "",
+"cargo": "Tipo I",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/trt21rn2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/trt21rn2010/arquivos/TRTRN10_011_25.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 120,
+"b": 985200
+},
+{
+"arq": "a-antt-23-c1",
+"nome": "Cebraspe, 2024, ANTT, Especialista em Regulação de Serviços de Transportes Terrestres",
+"banca": "Cebraspe",
+"org": "ANTT",
+"ano": 2024,
+"dt": "2024-05-14",
+"cargo": "Especialista em Regulação de Serviços de Transportes Terrestres",
+"nivel": "Superior",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANTT_23",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANTT_23/arquivos/951_ANTT_001_01.PDF",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 120,
+"b": 987400
 },
 {
 "arq": "a-sebrae-26-pse-1-5559e",
@@ -4673,8 +4822,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/606_SEDUC_AL_012_01.PDF",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 20,
+"total": 70,
 "b": 193800
+},
+{
+"arq": "a-fub-22-c5",
+"nome": "Cebraspe, 2022, Fundação Universidade de Brasília (FUB), Contador",
+"banca": "Cebraspe",
+"org": "Fundação Universidade de Brasília (FUB)",
+"ano": 2022,
+"dt": "2022-05-23",
+"cargo": "Contador",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FUB_22",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_005_01.PDF",
+"car": "Educação",
+"uf": "Nacional",
+"total": 70,
+"b": 986800
 },
 {
 "arq": "a-trf1-17-servidor-c1",
@@ -4690,7 +4856,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_001_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 66,
+"total": 70,
 "b": 120800
 },
 {
@@ -4711,6 +4877,22 @@
 "b": 388800
 },
 {
+"arq": "a-stj-24-c19",
+"nome": "Cebraspe, 2025, Superior Tribunal de Justiça, Conhecimentos básicos, cargos 19",
+"banca": "Cebraspe",
+"org": "Superior Tribunal de Justiça",
+"ano": 2025,
+"dt": "2025-01-10",
+"cargo": "Conhecimentos básicos, cargos 19",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/STJ_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/STJ_24/arquivos/018_STJ_CB4_01.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 50,
+"b": 987600
+},
+{
 "arq": "a-ebserh-18-assistencial-c41",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Fonoaudiólogo",
 "banca": "Cebraspe",
@@ -4727,6 +4909,22 @@
 "b": 147400
 },
 {
+"arq": "a-sesdf-multidisciplinar2010-08c72",
+"nome": "Cebraspe, 2010, Secretaria de Estado de Saúde, Programa de Residência: Cirurgia Bucomaxilofacial",
+"banca": "Cebraspe",
+"org": "Secretaria de Estado de Saúde",
+"ano": 2010,
+"dt": "",
+"cargo": "Programa de Residência: Cirurgia Bucomaxilofacial",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESDF_MULTIDISCIPLINAR2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESDF_MULTIDISCIPLINAR2010/arquivos/GDFMULT_0010_010.pdf",
+"car": "Saúde",
+"uf": "Nacional",
+"total": 50,
+"b": 985000
+},
+{
 "arq": "a-pref-estancia-21-se-c44",
 "nome": "Cebraspe, 2023, Prefeitura de Estância, Técnico Municipal de Nível Médio, Técnico de Enfermagem",
 "banca": "Cebraspe",
@@ -4740,8 +4938,40 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_ESTANCIA_21_SE/arquivos/645_PREF_ESTANCIA_SE_044_01.PDF",
 "car": "Prefeituras",
 "uf": "Sergipe",
-"total": 14,
+"total": 15,
 "b": 299800
+},
+{
+"arq": "a-trt21rn2010-c4",
+"nome": "Cebraspe, 2010, TRIBUNAL REGIONAL DO TRABALHO DA 21ª REGIÃO, Tipo I",
+"banca": "Cebraspe",
+"org": "TRIBUNAL REGIONAL DO TRABALHO DA 21ª REGIÃO",
+"ano": 2010,
+"dt": "",
+"cargo": "Tipo I",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/trt21rn2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/trt21rn2010/arquivos/TRTRN10_004_12.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 120,
+"b": 985400
+},
+{
+"arq": "a-seed-pr-20-professor-129ab",
+"nome": "Cebraspe, 2021, SEED PR 20 PROFESSOR, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "SEED PR 20 PROFESSOR",
+"ano": 2021,
+"dt": "2021-01-28",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR/arquivos/566_SEED_003_01.PDF",
+"car": "Educação",
+"uf": "Paraná",
+"total": 32,
+"b": 986600
 },
 {
 "arq": "a-pref-maringa-22-ns-c13",
@@ -4774,7 +5004,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_21/arquivos/648_FUNPRESP_EXE_008_01.PDF",
 "car": "Bancos e fundos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 207000
 },
 {
@@ -4790,8 +5020,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/UNIVESP_25_PSS/arquivos/082_UNIVESP_PSS_010_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 22,
+"total": 25,
 "b": 459200
+},
+{
+"arq": "a-ansa-26-c19",
+"nome": "Cebraspe, 2026, Araucária Nitrogenados S.A., Manutenção, Instrumentação",
+"banca": "Cebraspe",
+"org": "Araucária Nitrogenados S.A.",
+"ano": 2026,
+"dt": "2026-06-24",
+"cargo": "Manutenção, Instrumentação",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/ANSA_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANSA_26/arquivos/D7C386B30CDD75E5876879E620B27F1E83789694C8C4EF4486557C391E490736.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 988000
 },
 {
 "arq": "a-pf-18-c2",
@@ -4807,8 +5053,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPF002__PAG_4.PDF",
 "car": "Polícia Federal",
 "uf": "Nacional",
-"total": 63,
+"total": 70,
 "b": 170400
+},
+{
+"arq": "a-abin-17-c2-11",
+"nome": "Cebraspe, 2018, Agência Brasileira de Inteligência, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Agência Brasileira de Inteligência",
+"ano": 2018,
+"dt": "2018-04-17",
+"cargo": "Conhecimentos básicos",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ABIN_17",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_CB2_01.PDF",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 60,
+"b": 986000
 },
 {
 "arq": "a-ebserh-18-administrativo-c12",
@@ -4824,7 +5086,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVA012__PAG_4.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 43,
+"total": 60,
 "b": 137800
 },
 {
@@ -4841,7 +5103,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_21/arquivos/603_SESAU_031_01.PDF",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 65,
+"total": 70,
 "b": 261400
 },
 {

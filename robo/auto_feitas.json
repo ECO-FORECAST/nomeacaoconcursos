@@ -361,38 +361,53 @@
 "q": 35
 },
 "a-dpe-ro-21-servidor-c12": {
-"v": "2",
-"fora": 1,
-"q": 41
+"v": "4",
+"n": 42,
+"im": 0,
+"pg": 0,
+"q": 42
 },
 "a-trf6-24-c22": {
-"v": "2",
-"e": "class Easy {'\", \"item 101: 'WITH RECURSIVE t(n) AS ('\", \"item 102: 'ido em PostgreSQL 17, será o seguinte. resultado -----------'\", \"item 103: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'\", \"item 104: 'ue os próximos itens, relativos aos serviços de autenticação'\", \"item 105: comando 'Keycloak e OAuth 2.0.'\", \"item 106: comando 'Keycloak e OAuth 2.0.'\", \"item 107: comando 'Keycloak e OAuth 2.0.'\"] 8"
+"v": "4",
+"n": 70,
+"im": 13,
+"pg": 0,
+"q": 70
 },
 "a-pref-maringa-22-ns-c34": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 25,
+"im": 0,
+"pg": 0,
 "q": 25
 },
 "a-seduc-al-21-c12": {
-"v": "2",
-"fora": 50,
-"q": 20
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 50,
+"q": 70
 },
 "a-cpnuje-24-c16": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-funpresp-21-c8": {
-"v": "2",
-"fora": 1,
-"q": 69
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 0,
+"q": 70
 },
 "a-ebserh-18-administrativo-c12": {
-"v": "2",
-"fora": 17,
-"q": 43
+"v": "4",
+"n": 60,
+"im": 17,
+"pg": 0,
+"q": 60
 },
 "a-sesau-al-21-c34": {
 "v": "2",
@@ -3198,38 +3213,53 @@
 "q": 40
 },
 "a-dpdf-20-analista-c9": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-tj-pa-19-servidor-c4": {
-"v": "2",
-"e": "icos, desde que citada a fonte. //    de língua portuguesa, fora: [31] //    39 itens; 2 anulados; 0 comentados; problemas: [\"item 34: 0 alternativas: 's.\\\\nC registros.\\\\nD tabelas.\\\\nE transações.'\", \"item 35: 0 alternativas: 'o que aumenta a dificuldade de detecção.'\", \"item 36: 0 alternativas: 'o certos.\\\\nE Todos os itens estão certos.'\", \"item 37: 0 alternativas: 'melhoria contínua de serviço.\\\\n7N259899||'\"] 4"
+"v": "4",
+"n": 40,
+"im": 0,
+"pg": 15,
+"q": 40
 },
 "a-pref-joinville-22-c4": {
-"v": "2",
-"fora": 17,
-"e": "sobrou pouco: 3"
+"v": "4",
+"n": 20,
+"im": 2,
+"pg": 17,
+"q": 20
 },
 "a-sebrae-26-pse-1-5559e": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 35,
+"im": 0,
+"pg": 0,
 "q": 35
 },
 "a-trf1-17-servidor-c1": {
-"v": "2",
-"fora": 3,
-"q": 66
+"v": "4",
+"n": 70,
+"im": 3,
+"pg": 1,
+"q": 70
 },
 "a-pref-maringa-22-ns-c13": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 25,
+"im": 0,
+"pg": 0,
 "q": 25
 },
 "a-pf-18-c2": {
-"v": "2",
-"fora": 7,
-"q": 63
+"v": "4",
+"n": 70,
+"im": 7,
+"pg": 0,
+"q": 70
 },
 "a-tjdft-15-servidor-c4": {
 "v": "2",
@@ -6028,43 +6058,60 @@
 "q": 60
 },
 "a-semed-aracaju-24-c5": {
-"v": "2",
-"fora": 1,
-"q": 69
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 0,
+"q": 70
 },
 "a-anm-24-c10": {
-"v": "2",
-"fora": 8,
-"q": 62
+"v": "4",
+"n": 70,
+"im": 8,
+"pg": 8,
+"q": 70
 },
 "a-pref-camacari-ba-23-c54": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 30,
+"im": 0,
+"pg": 0,
 "q": 30
 },
 "a-sesau-al-21-c25": {
-"v": "2",
-"fora": 0,
-"q": 64
+"v": "4",
+"n": 70,
+"im": 6,
+"pg": 0,
+"q": 70
 },
 "a-fub-22-c5": {
-"v": "2",
-"e": "a-fub-22-c5 | aviso da banca: nenhum //    70 itens; 3 anulados; 0 comentados; problemas: [\"item 113: ' C 2.1.1.4.2.xx.xx Encargos Sociais a Pagar – Intra OFSS (P)'\", \"item 114: 'ão e Entradas Compensatórias C 8.2.1.1.4.xx.xx DDR Utilizada'\", \"item 115: 'a Liquidar C 6.2.2.1.3.02.xx Crédito Empenhado em Liquidação'\"] 3"
+"v": "4",
+"n": 70,
+"im": 3,
+"pg": 0,
+"q": 70
 },
 "a-ebserh-18-assistencial-c41": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 0,
 "q": 60
 },
 "a-univesp-25-pss-9016a": {
-"v": "2",
-"fora": 3,
-"q": 22
+"v": "4",
+"n": 25,
+"im": 1,
+"pg": 1,
+"q": 25
 },
 "a-sesau-al-21-c31": {
-"v": "2",
-"fora": 1,
-"q": 65
+"v": "4",
+"n": 70,
+"im": 5,
+"pg": 0,
+"q": 70
 },
 "a-trt7-17-analista-tecnico-c9": {
 "v": "2",
@@ -8885,36 +8932,50 @@
 "q": 70
 },
 "a-abin-17-c1-2": {
-"v": "2",
-"fora": 7,
-"q": 83
+"v": "4",
+"n": 90,
+"im": 0,
+"pg": 7,
+"q": 90
 },
 "a-caesb-24-c4": {
-"v": "2",
-"fora": 0,
-"q": 37
+"v": "4",
+"n": 40,
+"im": 0,
+"pg": 2,
+"q": 40
 },
 "a-banrisul-22-c7": {
-"v": "2",
-"fora": 1,
-"q": 69
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 0,
+"q": 70
 },
 "a-antt-23-c1": {
-"v": "2",
-"e": "a: nenhum //    120 itens; 3 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [26] a [107]; dizer ini na ficha. derão ser utilizados para rascunho. -- PROVA OBJETIVA -- -- CONHECIMENTOS ESPECÍFICOS -Julgue os próximos itens, em relação a aprendizado supervi', \"item 9: comando 'ESPECÍFICOS --'\", \"item 49: ' de depreciação C – Depreciação acumulada Valor de R$ 45.000'\"] 3"
+"v": "4",
+"n": 120,
+"im": 6,
+"pg": 0,
+"q": 120
 },
 "a-pc-ma-17-apc-c5": {
-"v": "2",
-"e": " A massa total do carro era de 2.000[28] / e o módulo de sua velocidade era igual a Vc. A moto tinha ma[28] / igual a 120 kg e era pilotada por um motociclista cuja massa[28] / 80 kg.[28] / Figura I[144]', \"item 23: 5 alternativas: 'm que foi inserido no ambiente descrito.'\", \"item 24: 5 alternativas: 'ambiente fechado, em condição isocórica.'\", \"item 25: 5 alternativas: 'nte à situação descrita no texto 5A1BBB.'\"] 4"
+"v": "4",
+"e": "emas: ['21 itens de 40; último: utura eucariótica que justifica essa teoria é o(s); colunas 19; início: Texto 5A1AAA[28] / A figura I, a seguir, ilustra uma colisão ocorrida entre um[64] / carro e uma moto parada. A massa total do carro era de 2.000[28] / e o módulo de sua velocidade era igual a Vc. A moto tinha ma[28] / igual a 120 kg e era pilotada por um motociclista cuja massa[28] / 80 kg.[28] / Figura I[144]'] 1"
 },
 "a-pref-estancia-21-se-c44": {
-"v": "2",
-"fora": 1,
-"q": 14
+"v": "4",
+"n": 15,
+"im": 0,
+"pg": 0,
+"q": 15
 },
 "a-ansa-26-c19": {
-"v": "2",
-"e": "viso da banca: nenhum //    70 itens; 6 anulados; 0 comentados; problemas: [\"item 66: 'ogramação por meio de texto estruturado. PROGRAM Lampada VAR'\", \"item 67: 'eve ser gravado em um CLP. |------[ ]------[ ]------( )----|'\", \"item 68: comando 'Rele1 Rele2 Lampada'\", \"item 69: comando 'Rele1 Rele2 Lampada'\", \"item 84: 'i E = 1 mA.'\", \"item 85: 'i C = 0,5 mA.'\", \"item 86: 'α = 1/50.'\", \"item 87: 'Se C = 1, F = 0.'\"] 8"
+"v": "4",
+"n": 70,
+"im": 27,
+"pg": 0,
+"q": 70
 },
 "a-tj-rj-20-analista-c9": {
 "v": "2",
@@ -30502,5 +30563,79 @@
 "im": 4,
 "pg": 2,
 "q": 80
+},
+"a-trt21rn2010-c11": {
+"v": "4",
+"n": 120,
+"im": 26,
+"pg": 10,
+"q": 120
+},
+"a-stj-24-c19": {
+"v": "4",
+"n": 50,
+"im": 1,
+"pg": 14,
+"q": 50
+},
+"a-trt21rn2010-c4": {
+"v": "4",
+"n": 120,
+"im": 16,
+"pg": 11,
+"q": 120
+},
+"a-tre-ba-17-c8-2": {
+"v": "4",
+"n": 20,
+"im": 0,
+"pg": 6,
+"q": 20
+},
+"a-abin-17-c2-11": {
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 28,
+"q": 60
+},
+"a-ebserh-18-administrativo-26369": {
+"v": "4",
+"n": 40,
+"im": 5,
+"pg": 13,
+"q": 40
+},
+"a-seed-pr-20-professor-129ab": {
+"v": "4",
+"n": 32,
+"im": 0,
+"pg": 28,
+"q": 32
+},
+"a-mp2010-c5": {
+"v": "4",
+"e": "a-mp2010-c5 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 150; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3"
+},
+"a-pref-estancia-21-se-e914a": {
+"v": "4",
+"n": 25,
+"im": 3,
+"pg": 9,
+"q": 25
+},
+"a-trt8-15-c4": {
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 0,
+"q": 60
+},
+"a-sesdf-multidisciplinar2010-08c72": {
+"v": "4",
+"n": 50,
+"im": 0,
+"pg": 5,
+"q": 50
 }
 }
