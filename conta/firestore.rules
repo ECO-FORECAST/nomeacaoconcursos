@@ -1,0 +1,74 @@
+rules_version = '2';
+// Nomeação Concursos: cada pessoa só lê e grava o que é dela; o plano só é gravado pelo servidor de pagamento.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function logado() { return request.auth != null; }
+    function eu(u) { return logado() && request.auth.uid == u; }
+    function equipe() { return logado() && request.auth.token.equipe == true; }
+    function verificado() { return logado() && request.auth.token.email_verified == true; }
+    function ativo() {
+      return equipe() || (exists(/databases/$(db)/documents/acesso/$(request.auth.uid))
+        && get(/databases/$(db)/documents/acesso/$(request.auth.uid)).data.ate > request.time);
+    }
+    function texto(t, n) { return t is string && t.size() > 0 && t.size() <= n; }
+
+    match /usuarios/{u} {
+      allow read: if eu(u) || equipe();
+      allow create: if eu(u) && request.resource.data.keys().hasOnly(['nome', 'criado', 'termos'])
+        && texto(request.resource.data.nome, 80) && request.resource.data.criado == request.time;
+      allow update: if eu(u) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nome', 'termos'])
+        && texto(request.resource.data.nome, 80);
+      allow delete: if eu(u);
+      // marcas, tinta e progresso: quem cancela o plano ainda consegue ler e apagar o que é seu
+      match /{parte}/{id} {
+        allow read: if eu(u);
+        allow delete: if eu(u) && parte != 'livre';
+        allow create, update: if eu(u) && (parte == 'progresso' || (parte in ['marcas', 'tinta'] && ativo()));
+      }
+      // conta grátis: no máximo 10 respostas por dia de Brasília, uma de cada vez
+      match /livre/cota {
+        function hoje() { return int((request.time.toMillis() - 10800000) / 86400000); }
+        function n() { return request.resource.data; }
+        function vale() { return n().keys().hasOnly(['d', 'q', 'n']) && n().d == hoje() && n().q is list && n().q.size() == n().n && n().n <= 10; }
+        allow read: if eu(u);
+        // só se apaga junto com a conta inteira
+        allow delete: if eu(u) && !existsAfter(/databases/$(db)/documents/usuarios/$(u));
+        allow create: if eu(u) && vale() && n().n == 1;
+        allow update: if eu(u) && vale() && (resource.data.d == hoje()
+          ? n().n == resource.data.n + 1 && n().q.hasAll(resource.data.q)
+          : resource.data.d < hoje() && n().n == 1);
+      }
+    }
+    // validade do plano: ninguém grava pelo site
+    match /acesso/{u} {
+      allow read: if eu(u) || equipe();
+      allow write: if false;
+    }
+    // comentários dos alunos nas questões
+    match /comentarios/{c} {
+      allow read: if logado() && (resource.data.uid == request.auth.uid || ativo());
+      allow create: if verificado() && ativo()
+        && request.resource.data.keys().hasOnly(['q', 'pai', 'uid', 'nome', 't', 'd', 'uteis'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.nome == get(/databases/$(db)/documents/usuarios/$(request.auth.uid)).data.nome
+        && texto(request.resource.data.q, 80) && request.resource.data.pai is string && request.resource.data.pai.size() <= 40
+        && texto(request.resource.data.t, 3000) && request.resource.data.d == request.time
+        && request.resource.data.uteis == [];
+      // editar o próprio texto, ou marcar e desmarcar como útil (só a própria marca)
+      allow update: if ativo() && (
+        (resource.data.uid == request.auth.uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['t', 'ed'])
+          && texto(request.resource.data.t, 3000) && request.resource.data.ed == request.time)
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uteis'])
+          && request.resource.data.uteis.toSet().difference(resource.data.uteis.toSet()).hasOnly([request.auth.uid])
+          && resource.data.uteis.toSet().difference(request.resource.data.uteis.toSet()).hasOnly([request.auth.uid])));
+      allow delete: if equipe() || (logado() && resource.data.uid == request.auth.uid);
+    }
+    // denúncias e pedidos de correção: a pessoa envia, só a equipe lê
+    match /avisos/{a} {
+      allow create: if verificado() && request.resource.data.keys().hasOnly(['tipo', 'alvo', 'uid', 't', 'd'])
+        && request.resource.data.tipo in ['denuncia', 'correcao'] && request.resource.data.uid == request.auth.uid
+        && texto(request.resource.data.alvo, 120) && texto(request.resource.data.t, 3000) && request.resource.data.d == request.time;
+      allow read, update, delete: if equipe();
+    }
+  }
+}
