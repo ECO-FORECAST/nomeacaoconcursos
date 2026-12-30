@@ -6,13 +6,13 @@ sys.path.insert(0,'robo');import provas,auto,fgv
 from auto import sem
 from fgv import tira
 B='https://sistemas.institutoverbena.ufg.br';V='u1';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
-def pega(u,t=90):
+def pega(u,t=45):
     time.sleep(1)
-    for i in(1,2,3):
+    for i in(1,2):
         try:
             with urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(u,safe=':/?&=%#+'),headers={'User-Agent':provas.UA}),timeout=t) as r:return r.read()
         except Exception as e:
-            if i==3 or getattr(e,'code',0) in(400,403,404):raise
+            if i==2 or getattr(e,'code',0) in(400,403,404):raise
             time.sleep(6*i)
 def txt(b):
     try:return b.decode('utf8')
@@ -30,23 +30,29 @@ def lista():
     am=int(os.environ.get('AMOSTRA') or 0);C=[c for c in C if not FORA.search(sem(c[1])) or S.append('pulado: '+c[1][:90])]
     if am:C=C[::max(1,len(C)//am)]
     print(len(C),'concursos')
-    for y,nome,v,u in C:
+    def um(c):
+        y,nome,v,u=c;L=[];S=[];t0=time.time()
         try:
             if v:
                 t=txt(pega(f'{B}/cms/home?ano_ps={y}&id_ps={v}'));m=re.search(r'<a[^>]*href="([^"]+)"[^>]*>[^<]*(?:<[^a/][^>]*>[^<]*)*ir direto ao site',t,re.I)
-                if not m:S.append(f'{y} sem o endereço do concurso: {nome[:90]}');continue
+                if not m:S.append(f'{y} sem o endereço do concurso: {nome[:90]}');return L,S
                 u=urllib.parse.urljoin(B,html.unescape(m[1]))
             u=re.sub(r'^http:','https:',u.split('#')[0]).rstrip('/')+'/'
-            if not u.startswith(B) or u in vistos:continue
+            if not u.startswith(B) or u in vistos:return L,S
             vistos.add(u);h=txt(pega(u))
             A=[(urllib.parse.urljoin(u,html.unescape(a)),tira(b)) for a,b in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S|re.I)]
             P=[x for x in A if re.search(r'gabarito|prova',sem(x[0].split('/')[-1]+' '+x[1])) and re.search(r'\.html?$',x[0]) and 'provas_gabaritos' in x[0]]
             F=[x[0] for x in P if re.search(r'fina(?:l|is)|definitiv',sem(x[0].split('/')[-1]+' '+x[1]))];F=list(dict.fromkeys(F))
-            if not F:S.append(f'{y} sem gabarito final: {nome[:80]} {u} | '+' / '.join(x[1][:40] for x in A if re.search('gabarit|prova',sem(x[1])))[:200]);continue
+            if not F:S.append(f'{y} sem gabarito final: {nome[:80]} {u} | '+' / '.join(x[1][:40] for x in A if re.search('gabarit|prova',sem(x[1])))[:200]);return L,S
             n0=len(L)
             for pu in F:L+=pagina(pu,y,nome,u,S)
             if len(L)==n0:S.append(f'{y} nada casou: {nome[:80]} {F}')
         except Exception as e:S.append(f'{y} {nome[:70]} {u} '+repr(e)[:120])
+        if time.time()-t0>40:S.append(f'   demorou {time.time()-t0:.0f} s: {nome[:60]} {u}')
+        print(len(L),nome[:70],f'{time.time()-t0:.0f} s',flush=True);return L,S
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        for a,b in ex.map(um,C):L+=a;S+=b
     D={};[D.setdefault(f['pdf'],f) for f in L];L=list(D.values())
     L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/verbena_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
 MIN=lambda s:re.sub(r'\s+',' ',re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\((?:a|o|as|os)\)','',sem(s)))).strip()
