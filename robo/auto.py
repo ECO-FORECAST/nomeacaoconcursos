@@ -2,7 +2,7 @@
 e só publica a prova em que o caderno e o gabarito batem item por item.  Uso: auto.py lista | auto.py le I N | auto.py junta"""
 import json,os,re,sys,time,glob,hashlib,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas
-API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='1'
+API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='2'
 def pega(u,t=60):
     for i in(1,2,3):
         try:
@@ -108,12 +108,23 @@ def lista():
 # item que depende de figura, fórmula ou texto que não veio inteiro fica de fora
 FIG=re.compile(r'\b(?:figuras?|gr[áa]ficos?|imagem|imagens|diagramas?|fotografias?|charge|tirinha|esquema|croqui|mapa|ilustra\w+|desenho|planta baixa|circuito)\b[^.]{0,60}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?|apresentad\w+|mostrad\w+|ilustrad\w+|exibid\w+)|\b(?:tabela|quadro)\b[^.]{0,50}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?)|(?:figura|gr[áa]fico|imagem|tabela|quadro|c[óo]digo|script|trecho de c[óo]digo) (?:a seguir|abaixo|acima|precedente|anterior|seguinte)|espa[çc]o livre',re.I)
 EST=re.compile(r'[\uE000-\uF8FF\uFFFD\u0000-\u0008]|[∫∑∏√∂∇≡⊂⊃∪∩∀∃⇒⇔↔∧∨¬]|\(cid:|\b\w\s\d\s[+=]\s|[=+×÷<>≤≥]\s*[=+×÷<>≤≥]')
+# questão que fala de um texto, figura ou caso que não está junto dela
+FIG2=re.compile(r'(?:figuras?|gr[áa]ficos?|tabelas?|quadros?|imagem|imagens|mapa|esquema|diagrama)\s+(?:[IVX]+|\d+)\w*\b|\b(?:precedentes?|seguintes?|apresentad[ao]s?|mostrad[ao]s?|ilustrad[ao]s?|esquematizad[ao]s?|esbo[çc]ad[ao]s?|representad[ao]s?)[^.]{0,25}\b(?:figuras?|gr[áa]ficos?|tabelas?|imagem|imagens|diagramas?|esquema|croqui|mapa|equa[çc][ãa]o|express[ãa]o)\b|\b(?:figuras?|gr[áa]ficos?|imagem|diagramas?|croqui) (?:em quest[ãa]o|em apre[çc]o|do texto|hipot)|(?:equa[çc][ãa]o|express[ãa]o|f[óo]rmula|c[óo]digo|comando|consulta|script)[^.]{0,40}\b(?:a seguir|abaixo|acima|precedente|seguinte)\b',re.I)
+SEMTX=re.compile(r'\btextos? (?:precedente|anterior|acima|apresentad|em quest|em apre|CG|CB|[IVX]+\b|\d)|\b(?:n[oa]|d[oa]|ao|pelo) texto\b(?! (?:constitucional|legal|da lei|normativo|da constitui|do art|do projeto|de lei|original|expresso))|\bpar[áa]grafo do texto|\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|[úu]ltimo) (?:par[áa]grafo|per[íi]odo)\b|\b(?:referid[oa]|mencionad[oa]|descrit[oa]|hipot[ée]tic[oa]|citad[oa]|supracitad[oa]) (?:caso|situa[çc]|paciente|texto|trecho)|\b(?:caso cl[íi]nico|situa[çc][ãa]o hipot[ée]tica|hip[óo]tese|paciente|empresa|servidor) (?:em (?:quest|apre|tela)|referid|mencionad|descrit|apresentad|citad)',re.I)
+SOLTA=re.compile(r'^(?:Ainda )?(?:Nessa|Nesse|Nesta|Neste|N[ao] referid[oa]|N[ao] (?:hip[óo]tese|situa[çc][ãa]o|caso) (?:em|apresentad|descrit|referid|mencionad))\b|^Ainda (?:na|no|em|com|[àa]|de acordo|a respeito|acerca|sobre)',re.I)
+NO=re.compile(r'\bn\. ?o (?=\d)')
+def arruma(q):
+    f=lambda t:re.sub(r'(?<=\w) \.(?=\s|$)','.',NO.sub('n.º ',t)) if t else t
+    q['q']=f(q['q'])
+    if q.get('tx'):q['tx']=f(q['tx'])
+    if q.get('o'):q['o']=[f(x) for x in q['o']]
 ING=re.compile(r'\b(?:the|and|of|is|are|which|that|with|from|been|their)\b');ESPN=re.compile(r'\b(?:el|los|las|una|pero|también|según|más|está|hay)\b')
 def limpa(I):
     fora={}
     for q in I:
+        arruma(q);T=q.get('tx') or '';curto=len(T)<(200 if not q.get('o') else 120)
         t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);w=len(t.split()) or 1
-        r='figura' if FIG.search(t) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
+        r='figura' if FIG.search(t) or FIG2.search(t) or re.fullmatch(r'(?:Figura|Texto|Quadro|Tabela|Imagem) \w[\w-]*\s*',T) else 'sem o texto' if curto and SEMTX.search(q['q']+' '+T+' '+' '.join(q.get('o') or [])) or not T and SOLTA.search(q['q']) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
         if r:fora[q['n']]=r
     return [q for q in I if q['n'] not in fora],fora
 def le(i,n):
@@ -137,7 +148,7 @@ def le(i,n):
     ok=[r for r in R.values() if r.get('q')];print(f"{len(R)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {time.time()-T0:.0f} s")
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
-    import materia
+    import materia,cmd_mat
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):FE.update(json.load(open(f)))
     for f in glob.glob('saida/**/a-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
@@ -148,8 +159,10 @@ def junta():
             ar=area(L[a]['cargo']) if a in L else '';dr=bool(re.search(r'advogad|procurador|jur[íi]dic|direito|delegad|ju[íi]z|promotor|defensor|judici[áa]ria$',L.get(a,{}).get('cargo',''),re.I));TX=[materia.txt(q) for q in I];OU=[materia.outra(t) for t in TX]
             for i,(q,(m,c)) in enumerate(zip(I,M.diz(TX))):
                 if q.get('m'):continue
-                h=len(LEI.findall(TX[i]));q['m']=OU[i] or (m if c>=max(LIM,.9) and (h>=2 or dr and h) else ar if ar and not h else materia.DUV)
+                h=len(LEI.findall(TX[i]));q['m']=cmd_mat.comando(q) or OU[i] or (m if c>=max(LIM,.9) and (h>=2 or dr and h) else '') or cmd_mat.comando(q,True) or (ar if ar and not h else '' if h else 'Conhecimentos específicos') or materia.DUV
             json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'))
+    for a,r in FE.items():
+        if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0);provas.indice()
     ok=[r for r in FE.values() if r.get('q')];er={}
     for r in FE.values():
