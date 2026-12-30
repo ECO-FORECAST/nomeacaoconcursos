@@ -1,5 +1,5 @@
-Rodou em 29/12/2026 22:08
-141 editais, 0 novos, 95 com link direto
+Rodou em 30/12/2026 00:12
+135 editais, 0 novos, 91 com link direto
 
 == Bancas
 CEPASF: 2
@@ -10,13 +10,13 @@ Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 11 edições com concurso, 0 para ler
+Diários municipais: 13 edições com concurso, 2 para ler
 Diários municipais: 3
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertura%22+%2B+%22
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
-FGV: 8
+FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
 FURB: 6
 Facet: 1
@@ -29,10 +29,10 @@ GL Consultoria: 7
 IBDO: 1
 ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
-Império: 4
+Império: 3
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
 Instituto Avalia: 2 páginas
-Instituto DOM: 8
+Instituto DOM: 7
 Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 8
@@ -40,7 +40,7 @@ MB Gestão Pública: 0
 MS Concursos: 36 endereços, 35 lidos, 15 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 1
 página FAPERP: 10
@@ -65,8 +65,6 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 
 == Para conferir (não foram para o site por este dado)
 FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
-FGV | Banco Central do Brasil | sem prazo | https://conhecimento.fgv.br/concursos/bcb26
-FGV | Ministério Público do Estado de São Paulo | sem prazo | https://conhecimento.fgv.br/concursos/mpsp
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
 Instituto Avalia | Instituto Honorp | sem estado | https://www.avalia.org.br/concursos/647
@@ -145,6 +143,8 @@ FCC | Procuradoria Geral do Município de Manaus | encerrado | https://www.concu
 FCC | Secretaria da Fazenda e Planejamento do Estado de São Paulo | encerrado | https://www.concursosfcc.com.br/concursos/fazsp126/index.html
 FCC | Secretaria de Estado da Fazenda de Santa Catarina | encerrado | https://www.concursosfcc.com.br/concursos/sefsc126/index.html
 FGV | Agência de Águas do Estado de São Paulo - SP Águas | encerrado | https://conhecimento.fgv.br/concursos/spaguas26
+FGV | Ministério Público do Estado de São Paulo | encerrado | https://conhecimento.fgv.br/concursos/mpsp/1
+FGV | Ministério Público do Estado de São Paulo | encerrado | https://conhecimento.fgv.br/concursos/mpsp/2
 FGV | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) | encerrado | https://conhecimento.fgv.br/concursos/tjscjuiz26
 FUNVAPI | Câmara de Alto do Rodrigues | encerrado | https://funvapi.com.br/index.php/2026/11/10/camara-municipal-de-alto-do-rodrigues-rn/
 FUNVAPI | Prefeitura de Caraubas | sem nível superior confirmado | https://funvapi.com.br/index.php/2026/12/15/prefeitura-municipal-de-caraubas-rn/

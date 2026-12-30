@@ -5984,5 +5984,86 @@
 "prova": "",
 "nl": 984,
 "em": "2026-12-29"
+},
+"https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf": {
+"v": 2,
+"tam": 108450,
+"leis": [
+"l13709",
+"l8429",
+"d7845",
+"l8112",
+"cf",
+"l12846",
+"cpc",
+"l9613",
+"l6024",
+"l7492",
+"l14286",
+"l9784",
+"l13506",
+"l4595",
+"lc179",
+"l9609",
+"l13974",
+"lc105",
+"l6404",
+"l4728",
+"l6385",
+"cc",
+"l5764",
+"l11101",
+"l5474",
+"l13775",
+"l10931",
+"l13097",
+"l11076"
+],
+"falta": [
+"Instrução Normativa 261/2025",
+"Resolução 4.924/2021",
+"Lei 10.214/2001",
+"Lei 12.865/2013",
+"Resolução 4.893/2021",
+"Decreto 91.152/1985",
+"Decreto 1.935/1996",
+"Lei Complementar 130/2009",
+"Lei 12.249/2010",
+"Lei 12.543/2011"
+],
+"mat": [
+"Direito Administrativo",
+"Contabilidade",
+"Estatística"
+],
+"prova": "2027-04-11",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf": {
+"v": 2,
+"tam": 55691,
+"leis": [
+"l13709",
+"l8429",
+"d7845",
+"l8112",
+"cf",
+"d1171",
+"l14133",
+"lc101"
+],
+"falta": [
+"Instrução Normativa 261/2025"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Contabilidade",
+"Estatística"
+],
+"prova": "2027-04-11",
+"nl": 984,
+"em": "2026-12-30"
 }
 }

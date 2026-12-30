@@ -1,4 +1,4 @@
-141 no prazo (76 com programa, 59 com data da prova); 30 encerrados com prova por vir (23 com programa)
+135 no prazo (73 com programa, 57 com data da prova); 36 encerrados com prova por vir (28 com programa)
 MANUAL Prefeitura de Valparaíso de Goiás prova 2027-03-14 edital ? CONFERIR
 MANUAL Prefeitura de Petrolina de Goiás prova 2027-01-10 edital ? CONFERIR
 MANUAL Prefeitura de Rio Verde prova 2027-01-17 edital ? CONFERIR
@@ -54,9 +54,13 @@ ENC SC | Prefeitura de Bocaina do Sul | Professor, médico, farmacêutico, fisio
 ENC MG | Prefeitura de Carmo do Rio Claro |  | GL Consultoria | até 2026-12-28 | prova 2027-01-10 | 11 normas | https://portal.glconsultoria.com.br/edital/ver/359
 ENC SP | Prefeitura de Colina |  | CMM | até 2026-12-27 | prova 2027-01-10 | 0 normas | https://portal.cmmconcursos.com.br/edital/ver/351
 ENC GO | Prefeitura de Petrolina de Goiás | Assistente social, enfermeiro, médico, professor, psicólogo e outros | Ganzaroli | até 2026-10-12 | prova 2027-01-10 | 36 normas | https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=75
+ENC SP | Prefeitura de São João das Duas Pontes |  | Fênix | até 2026-12-29 | prova 2027-01-10 | 10 normas | https://portal.fenix.selecao.site/edital/ver/138
 ENC AL | Secretaria de Estado da Fazenda de Alagoas | Auditor fiscal | Cebraspe | até 2026-10-21 | prova 2027-01-10 | 13 normas | https://www.cebraspe.org.br/concursos/SEFAZ_AL_26
 ENC AL | Polícia Militar de Alagoas |  | Cebraspe | até 2026-10-16 | prova 2027-01-17 | 21 normas | https://www.cebraspe.org.br/concursos/PM_AL_26
+ENC SP | Prefeitura de Dracena |  | Instituto DOM | até 2026-12-29 | prova 2027-01-17 | 6 normas | https://institutodom.com/informacoes/136/
 ENC SP | Prefeitura de Ouro Verde |  | GL Consultoria | até 2026-12-28 | prova 2027-01-17 | 20 normas | https://portal.glconsultoria.com.br/edital/ver/361
+ENC SP | Prefeitura de Paraíso |  | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 37 normas | https://portal.glconsultoria.com.br/edital/ver/358
+ENC SP | Prefeitura de Piacatu |  | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 20 normas | https://portal.glconsultoria.com.br/edital/ver/352
 ENC GO | Prefeitura de Rio Verde | Auditor fiscal da receita municipal | UniRV | até 2026-10-22 | prova 2027-01-17 | 17 normas | https://concurso.vestibularunirv.com.br/pagina/index.php?id=364
 ENC AL | Corpo de Bombeiros Militar do Estado de Alagoas | Psicólogo | Cebraspe | até 2026-10-26 | prova 2027-01-24 | 2 normas | https://www.cebraspe.org.br/concursos/CBM_AL_26
 ENC GO | Prefeitura de São Luís de Montes Belos | Professor, analista ambiental e outros | Instituto Verbena/UFG | até 2026-12-18 | prova 2027-01-24 | 26 normas | https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/
@@ -72,20 +76,14 @@ ENC PE | Polícia Civil de Pernambuco | Delegado de Polícia, escrivão de Polí
 ENC SC | Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2026) |  | FGV | até 2026-11-26 | prova 2027-04-18 | 120 normas | https://conhecimento.fgv.br/concursos/tjscjuiz26
 ENC BR | CGU |  | Cebraspe | até 2026-11-04 | prova ? | 4 normas | https://www.cebraspe.org.br/concursos/CGU_26_AFFC
 ENC BR | Câmara dos Deputados | Analista legislativo | Cebraspe | até 2026-11-17 | prova ? | 14 normas | https://www.cebraspe.org.br/concursos/CD_26_ANALISTA
+ENC RS | Fundação Municipal de Saúde de São Leopoldo | Médico, enfermeiro, fonoaudiólogo | Legalle | até 2026-12-29 | prova ? | 0 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2578
 ENC MG | Hospital Municipal de Bocaiúva |  | Cotec | até 2026-12-28 | prova ? | 0 normas | https://www.cotec.fadenor.com.br/informacoes/34/
 ENC SP | Irmandade da Santa Casa de Misericórdia de São Paulo |  | FCC | até 2026-11-04 | prova ? | 0 normas | https://www.concursosfcc.com.br/concursos/scmsp226/index.html
 ENC SC | Prefeitura de Correia Pinto | Professor | Legalle | até 2026-12-27 | prova ? | 6 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2573
 ENC MS | Prefeitura de Costa Rica |  | MS Concursos | até 2026-11-10 | prova ? | 0 normas | https://msconcursos.com.br/concurso/64/processo-seletivo-simplificado-municipio-de-costa-rica-ms
 ENC SP | Prefeitura de Engenheiro Coelho |  | Avança SP | até 2026-12-28 | prova ? | 0 normas | https://www.avancasp.org.br/informacoes/295/
+ENC MT | Prefeitura de Guarantã do Norte | Nutricionista | Império | até 2026-12-29 | prova ? | 6 normas | https://portal.imperioconcursos.com.br/edital/ver/183
 ENC SP | Prefeitura de Santana de Parnaíba |  | MS Concursos | até 2026-11-02 | prova ? | 0 normas | https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp
-ABE MG | Câmara de Lajinha | IBGP | até 2026-12-29 | prova ? | 0 normas  | falta 0 | -
-ABE RS | Fundação Municipal de Saúde de São Leopoldo | Legalle | até 2026-12-29 | prova ? | 0 normas  | falta 0 | 0
-ABE SP | Prefeitura de Dracena | Instituto DOM | até 2026-12-29 | prova 2027-01-17 | 6 normas cf l9394 l13005 cp l8069 l13146 | falta 1 | 63655
-ABE MT | Prefeitura de Guarantã do Norte | Império | até 2026-12-29 | prova ? | 6 normas ctb l8069 cf l9394 l15388 l8080 | falta 2 | 37625
-ABE MT | Prefeitura de Guarantã do Norte | Império | até 2026-12-29 | prova ? | 0 normas  | falta 0 | -
-ABE SP | Prefeitura de Paraíso | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 37 normas l11343 l8069 d3298 l13146 ctb l8080 l8142 l11350 l10048 cf l12527 l13709 l8159 l13022 | falta 25 | 291072
-ABE SP | Prefeitura de Piacatu | GL Consultoria | até 2026-12-29 | prova 2027-01-17 | 20 normas l11343 cf l8662 d3298 l13146 ctb l8159 l9394 l8742 l8069 l12852 l10741 d7053 l10216 | falta 15 | 163257
-ABE SP | Prefeitura de São João das Duas Pontes | Fênix | até 2026-12-29 | prova 2027-01-10 | 10 normas l8080 cf l8069 l9394 l13146 cp l12764 l7498 d94406 l8142 | falta 6 | 12394
 ABE SP | Prefeitura de Capela do Alto | GL Consultoria | até 2026-12-30 | prova 2027-01-17 | 12 normas l9394 desarm l11343 cf d3298 l13146 l15388 l13005 l8069 l8080 l8142 d7508 | falta 12 | 129205
 ABE SP | Prefeitura de Herculândia | CMM | até 2026-12-30 | prova 2027-01-10 | 7 normas l13146 l8069 cf l8742 l9394 l13709 ctb | falta 2 | 58164
 ABE MG | Prefeitura de Ouro Branco | IBGP | até 2026-12-30 | prova ? | 0 normas  | falta 0 | -
@@ -206,6 +204,8 @@ ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 23
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 13 normas cpp l12030 cf lc101 ctn cc l14133 l12965 l9605 l5197 l9985 l11105 cp | falta 3 | 171520
 ABE RS | Prefeitura de Hulha Negra | Fundatec | até 2027-02-01 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Consórcio de Saúde CONISCA | Indepac | até 2027-02-03 | prova ? | 0 normas  | falta 0 | -
+ABE BR | Banco Central do Brasil | FGV | até 2027-02-04 | prova 2027-04-11 | 29 normas l13709 l8429 d7845 l8112 cf l12846 cpc l9613 l6024 l7492 l14286 l9784 l13506 l4595 | falta 10 | 108450
+ABE BR | Banco Central do Brasil | FGV | até 2027-02-04 | prova 2027-04-11 | 8 normas l13709 l8429 d7845 l8112 cf d1171 l14133 lc101 | falta 1 | 55691
 ABE MG | IF Sudeste MG | Instituto Access | até 2027-02-04 | prova 2027-03-21 | 28 normas l9784 l15142 d9508 cf l8112 d1171 l8429 l14133 lc101 l12527 d7724 l13709 l14540 l12288 | falta 8 | 120138
 ABE BR | Receita Federal | FGV | até 2027-02-04 | prova 2027-03-21 | 17 normas cf adct l11107 l8112 l9784 l8429 l14133 l13709 l12527 l6404 lc105 contrib d70235 l8137 | falta 4 | 145501
 ABE GO | Prefeitura de Valparaíso de Goiás | Instituto Verbena/UFG | até 2027-02-05 | prova 2027-03-14 | 24 normas cf l9394 l8069 ctb d3298 d5296 l14126 l12764 l14230 l12527 l13709 l4320 l14133 l13146 | falta 34 | 201422

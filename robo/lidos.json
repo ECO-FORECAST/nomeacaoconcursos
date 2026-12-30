@@ -3743,6 +3743,14 @@
 "https://data.queridodiario.ok.org.br/5005400/2026-12-28/b89ba1952133bbd1121eb9472315bc3d057ce314.pdf": {
 "em": "2026-12-29",
 "a": []
+},
+"https://data.queridodiario.ok.org.br/3527702/2026-12-29/1abbe0b4c32fb1a59c73b98dc756f5cfde0a25df.pdf": {
+"em": "2026-12-30",
+"a": []
+},
+"https://data.queridodiario.ok.org.br/3534401/2026-12-29/d28a354706a29e13e4159a5c2fe60501599dc7e6.pdf": {
+"em": "2026-12-30",
+"a": []
 }
 },
 "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf": {
@@ -4405,5 +4413,37 @@
 },
 "de": "2026-07-20",
 "ate": "2026-08-21"
+},
+"https://conhecimento.fgv.br/sites/default/files/concursos/mpsp-2o-edital-retificado-analista.pdf": {
+"v": 5,
+"em": "2026-12-30",
+"pag": 62,
+"sup": 1,
+"cargos": {
+"Analista": 6,
+"Assistente social": 4,
+"Psicólogo": 4,
+"Médico": 3
+},
+"de": "2022-12-15",
+"ate": "2023-01-19"
+},
+"https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf": {
+"v": 5,
+"em": "2026-12-30",
+"pag": 50,
+"sup": 1,
+"cargos": {},
+"de": "2027-01-04",
+"ate": "2027-02-04"
+},
+"https://conhecimento.fgv.br/sites/default/files/concursos/mpsp-2o-edital-retificado-oficial-de-promotoria.pdf": {
+"v": 5,
+"em": "2026-12-30",
+"pag": 54,
+"sup": 1,
+"cargos": {},
+"de": "2022-12-15",
+"ate": "2023-01-19"
 }
 }
