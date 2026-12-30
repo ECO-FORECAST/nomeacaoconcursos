@@ -1,5 +1,5 @@
 faxina: {}
-3062 na lista, 2388 lidas, 2037 aprovadas, 97529 questões, 98 com recorte do caderno, 87 com a página do caderno, 29 na leitura nova
+4145 na lista, 2428 lidas, 2063 aprovadas, 99204 questões, 196 com recorte do caderno, 151 com a página do caderno, 45 na leitura nova
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
 21 sobrou pouco: #
@@ -412,3 +412,17 @@ a-sebrae-24-c5 |  atividade', "item 1: 0 alternativas: 's sobre as demais parcel
 a-petrobras-21-ns-c22 |  | aviso da banca: nenhum //    70 itens; 13 anulados; 0 comentados; problemas: ["item 65: ' superposição das ondas 1 e 2 pode ser descrita pela equação'", "item 94: 'Utilizando-se uma aproximação quadrática para cos \\x1e,'", "item 96: 'A área do total da superfície do alvéolo é mínima somente'"] 3
 a-sebrae-24-psi-c2 | , 6, 8, 10] //    46 itens; 0 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [4] a [48]; dizer ini na ficha. as poderão ser utilizados para rascunho. -- PROVA OBJETIVA -LÍNGUA PORTUGUESA Questão 2 Os aspectos conteudísticos e relacionais da comun'] 1
 a-slu-df-19-c10 | m 93: 'o 40 mm, pela área de bacia hidrográfica, no caso 7.000 km²:'", "item 103: 'cessamento e destino final de resíduos tóxicos ou perigosos;'", "item 111: 'a, quando couber, de acordo com a regulamentação pertinente;'", "item 112: 'tudos ambientais pertinentes, dando-se a devida publicidade;'"] 6
+f-pgmcmrio-9eec6 | cargo não achado no gabarito: PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.48 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.48 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.45
+f-seducmt25-87797 | cargo não achado no gabarito: Professor de Educação Básica - Ciências - 1 - Turno Tarde 0.79 // Professor de Educação Básica - Biologia - 1 - Turno Tarde 0.74 // Professor de Educação Básica - História - 1 - Turno Tarde 0.74
+f-pbhadministrativo23-9c2f4 | gabarito ilegível
+f-stn-46282 | ERRO TypeError("'>' not supported between instances of 'dict' and 'dict'")
+f-navbrasil26-c7706 | cargo não achado no gabarito: Advogado (Superior) - 1 - Turno Tarde 0.67 // Advogado (Superior) - 2 - Turno Tarde 0.67 // Pedagogo (Superior) - 1 - Turno Tarde 0.33
+f-ebserh26-ec33f | 0 questões de 60; última: 
+f-amazul-a80bf | cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.26 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.19 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.19
+f-amazul-87e67 | cargo não achado no gabarito: Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30
+f-mpu2025-e37a1 | dois gabaritos para o cargo: Técnico do MPU - Enfermagem - 1 // Técnico do MPU - Enfermagem - 2
+f-mpes25promotor-cfcd3 | dois gabaritos para o cargo: Promotor de Justiça Substituto - 1 - Turno Tarde // Promotor de Justiça Substituto - 2 - Turno Tarde
+f-seasic25-25105 | dois gabaritos para o cargo: Assistente Social - 1 // Assistente Social - 2
+f-tcepe-2fef1 | dois gabaritos para o cargo: Auditor de Controle Externo - Contas Públicas de Saúde - 1 - // Auditor de Controle Externo - Contas Públicas de Saúde - 2 -
+f-sesmt23-e412b | 7 questões de 80; última: adjetivo sublinhado é classificado como adjetivo de relação.
+f-nittrans25-9a230 | dois gabaritos para o cargo: Assistente Administrativo - 1 - Turno Manhã // Assistente Administrativo - 2 - Turno Manhã

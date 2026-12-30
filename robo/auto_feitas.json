@@ -1403,7 +1403,7 @@
 "e": "a-univesp-25-pss-3b302 | aviso da banca: nenhum //    25 itens; 1 anulados; 0 comentados; problemas: [\"item 34: 2 alternativas: 'tão o comprimento da aresta \\\\x03\\\\x05 é igual a'\", \"item 38: 1 alternativas: ' valor de cos\\\\x1e3$\\\\x1f deverá ser \\\\x05 igual a √'\", \"item 40: 2 alternativas: '\\\\x1f \\\\x11 cotg\\\\x1e,\\\\x1f em função de \\\\x05 + é igual a \\\\x06'\"] 3"
 },
 "a-anp-22-pss-c1": {
-"v": "3",
+"v": "4",
 "e": "gabarito preliminar"
 },
 "a-emap-18-c11": {
@@ -3083,7 +3083,7 @@
 "q": 30
 },
 "a-ebserh-18-medica-c55": {
-"v": "3",
+"v": "4",
 "e": "caderno de outro cargo"
 },
 "a-tce-pe-17-c4": {
@@ -4231,7 +4231,7 @@
 "e": "a-agsus-25-ec-c1 | aviso da banca: nenhum //    gabarito ilegível: '            GABARITO DEFINITIVO\\n\\nBLOCO I1 | CARGO 1\\nPROVA DE CONHECIMENTOS ESPECÍFICOS\\n\\nCurso: Agência Brasileira de Apoio à Gestão do SUS EC\\n\\n\\n\\n                               NO QUE SE REFERE AOS FUNDAMENTOS DA ATENÇÃO PRIMÁRIA À\\n                               SAÚDE (APS), JULGUE O ITEM A SEGUIR.\\n '"
 },
 "a-pc-pb-21-c3": {
-"v": "3",
+"v": "4",
 "e": "gabarito de outra prova"
 },
 "a-tj-pa-25-servidor-c1": {
@@ -9277,7 +9277,7 @@
 "q": 18
 },
 "a-pref-piresrio-go-21-c4-2": {
-"v": "3",
+"v": "4",
 "e": "gabarito preliminar"
 },
 "a-tce-sc-21-auditor-c2": {
@@ -10500,7 +10500,7 @@
 "e": "sobrou pouco: 6"
 },
 "a-pref-piresrio-go-21-c1-2": {
-"v": "3",
+"v": "4",
 "e": "gabarito preliminar"
 },
 "a-pref-maringa-22-ns-c21": {
@@ -11654,5 +11654,243 @@
 "im": 5,
 "pg": 8,
 "q": 20
+},
+"f-pgmcmrio-9eec6": {
+"v": "f1",
+"e": "cargo não achado no gabarito: PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.48 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.48 // PROCURADORIA-GERAL DO MUNICÍPIO - Analista de Procuradoria - 0.45"
+},
+"f-seducmt25-87797": {
+"v": "f1",
+"e": "cargo não achado no gabarito: Professor de Educação Básica - Ciências - 1 - Turno Tarde 0.79 // Professor de Educação Básica - Biologia - 1 - Turno Tarde 0.74 // Professor de Educação Básica - História - 1 - Turno Tarde 0.74"
+},
+"f-smacanaacarajas24-74cf5": {
+"v": "f1",
+"n": 30,
+"im": 3,
+"pg": 0,
+"q": 30
+},
+"f-smacanaacarajas24-f5d85": {
+"v": "f1",
+"n": 60,
+"im": 7,
+"pg": 3,
+"q": 60
+},
+"f-pbhadministrativo23-9c2f4": {
+"v": "f1",
+"e": "gabarito ilegível"
+},
+"f-sesto26-e0094": {
+"v": "f1",
+"n": 60,
+"im": 3,
+"pg": 1,
+"q": 60
+},
+"f-sesto26-bae7a": {
+"v": "f1",
+"n": 60,
+"im": 4,
+"pg": 0,
+"q": 60
+},
+"f-stn-46282": {
+"v": "f1",
+"e": "ERRO TypeError(\"'>' not supported between instances of 'dict' and 'dict'\")"
+},
+"f-navbrasil26-c7706": {
+"v": "f1",
+"e": "cargo não achado no gabarito: Advogado (Superior) - 1 - Turno Tarde 0.67 // Advogado (Superior) - 2 - Turno Tarde 0.67 // Pedagogo (Superior) - 1 - Turno Tarde 0.33"
+},
+"f-prefsjc-administrativo23-8aec3": {
+"v": "f1",
+"n": 60,
+"im": 9,
+"pg": 0,
+"q": 60
+},
+"f-pms2026-6b596": {
+"v": "f1",
+"n": 70,
+"im": 5,
+"pg": 2,
+"q": 70
+},
+"f-dpero25-77025": {
+"v": "f1",
+"n": 70,
+"im": 8,
+"pg": 3,
+"q": 70
+},
+"f-ebserh26-ec33f": {
+"v": "f1",
+"e": "0 questões de 60; última: "
+},
+"f-amazul-a80bf": {
+"v": "f1",
+"e": "cargo não achado no gabarito: Informação (CBO: 212410) - 1 - Turno Manhã 0.26 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.19 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.19"
+},
+"f-amazul-87e67": {
+"v": "f1",
+"e": "cargo não achado no gabarito: Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.30"
+},
+"f-alema23-a5eaa": {
+"v": "f1",
+"n": 60,
+"im": 1,
+"pg": 0,
+"q": 60
+},
+"f-mpes26-2b1f3": {
+"v": "f1",
+"n": 60,
+"im": 6,
+"pg": 1,
+"q": 60
+},
+"f-prefsjc-educacao23-58bd2": {
+"v": "f1",
+"n": 70,
+"im": 0,
+"pg": 0,
+"q": 70
+},
+"f-prefsjc-sa-c3-bade23-c03e2": {
+"v": "f1",
+"n": 70,
+"im": 3,
+"pg": 0,
+"q": 70
+},
+"f-seec-rn24-45cbc": {
+"v": "f1",
+"n": 65,
+"im": 1,
+"pg": 6,
+"q": 65
+},
+"f-mpu2025-e37a1": {
+"v": "f1",
+"e": "dois gabaritos para o cargo: Técnico do MPU - Enfermagem - 1 // Técnico do MPU - Enfermagem - 2"
+},
+"f-mpes25promotor-cfcd3": {
+"v": "f1",
+"e": "dois gabaritos para o cargo: Promotor de Justiça Substituto - 1 - Turno Tarde // Promotor de Justiça Substituto - 2 - Turno Tarde"
+},
+"f-semevitoria24-e0918": {
+"v": "f1",
+"n": 60,
+"im": 0,
+"pg": 3,
+"q": 60
+},
+"f-prefsjceducacao25-71634": {
+"v": "f1",
+"n": 70,
+"im": 4,
+"pg": 18,
+"q": 70
+},
+"f-trt24-9b268": {
+"v": "f1",
+"n": 60,
+"im": 3,
+"pg": 1,
+"q": 60
+},
+"f-prefeiturademacae26-ed00a": {
+"v": "f1",
+"n": 80,
+"im": 0,
+"pg": 5,
+"q": 80
+},
+"f-prefeiturademacae26-f74af": {
+"v": "f1",
+"n": 70,
+"im": 0,
+"pg": 2,
+"q": 70
+},
+"f-seasic25-25105": {
+"v": "f1",
+"e": "dois gabaritos para o cargo: Assistente Social - 1 // Assistente Social - 2"
+},
+"f-seemg23-cbe3a": {
+"v": "f1",
+"n": 50,
+"im": 0,
+"pg": 0,
+"q": 50
+},
+"f-tcepe-2fef1": {
+"v": "f1",
+"e": "dois gabaritos para o cargo: Auditor de Controle Externo - Contas Públicas de Saúde - 1 - // Auditor de Controle Externo - Contas Públicas de Saúde - 2 -"
+},
+"f-sesmt23-a2da9": {
+"v": "f1",
+"n": 80,
+"im": 4,
+"pg": 3,
+"q": 80
+},
+"f-sesmt23-27832": {
+"v": "f1",
+"n": 80,
+"im": 5,
+"pg": 0,
+"q": 80
+},
+"f-sesmt23-e412b": {
+"v": "f1",
+"e": "7 questões de 80; última: adjetivo sublinhado é classificado como adjetivo de relação."
+},
+"f-tjms24-5776a": {
+"v": "f1",
+"n": 60,
+"im": 1,
+"pg": 2,
+"q": 60
+},
+"f-smsnovaiguacu-f0cd1": {
+"v": "f1",
+"n": 40,
+"im": 4,
+"pg": 0,
+"q": 40
+},
+"f-fhemig23-8353c": {
+"v": "f1",
+"n": 45,
+"im": 0,
+"pg": 1,
+"q": 45
+},
+"f-fhemig23-17277": {
+"v": "f1",
+"n": 45,
+"im": 0,
+"pg": 1,
+"q": 45
+},
+"f-tcu21-3800e": {
+"v": "f1",
+"n": 100,
+"im": 20,
+"pg": 9,
+"q": 100
+},
+"f-nittrans25-9a230": {
+"v": "f1",
+"e": "dois gabaritos para o cargo: Assistente Administrativo - 1 - Turno Manhã // Assistente Administrativo - 2 - Turno Manhã"
+},
+"f-tcepa24-67ae9": {
+"v": "f1",
+"n": 100,
+"im": 7,
+"pg": 3,
+"q": 100
 }
 }
