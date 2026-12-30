@@ -959,7 +959,7 @@ def main():
     for x in novos:
         q = (x['uf'], re.sub(r'[^a-z0-9]', '', sem(x['org'])), x['ate'], x.get('tipo', 'c'), '' if x['esf'] == 'mun' else sem(x.get('cargos', ''))[:14])
         y = unicos.get(q)
-        if y and (chave(x) == chave(y) and x['org'] == y['org'] or x['banca'] != y['banca'] or not (x.get('ed') and y.get('ed'))):
+        if y and not (x.get('man') and y.get('man')) and (chave(x) == chave(y) and x['org'] == y['org'] or x['banca'] != y['banca'] or not (x.get('ed') and y.get('ed'))):
             m, o = (x, y) if x.get('ed') and not y.get('ed') else (y, x)
             unicos[q] = {**o, **{a1: v for a1, v in m.items() if v}, 'desde': min(x.get('desde') or '0', y.get('desde') or '0').replace('0', '') if '0' in (x.get('desde') or '0', y.get('desde') or '0') else min(x['desde'], y['desde'])}
         else:
@@ -1008,3 +1008,4 @@ def main():
 if __name__ == '__main__':
     main()
 # leitura dos programas, versão 2 (29/12)
+# Goiás conferido à mão em 30/12

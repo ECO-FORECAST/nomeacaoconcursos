@@ -94,5 +94,39 @@
   "banca": "Instituto AOCP",
   "pag": "https://www.institutoaocp.org.br/concursos/724",
   "tipo": "c"
+ },
+ {
+  "esf": "est",
+  "uf": "GO",
+  "org": "Tribunal de Contas do Estado de Goiás (TCE-GO)",
+  "cargos": "Técnico de Controle Externo (nível médio)",
+  "vagas": "16",
+  "sal": "11.862,19",
+  "de": "2026-10-05",
+  "ate": "2026-11-06",
+  "prova": "2027-01-17",
+  "prova_m": 1,
+  "cid": "Goiânia",
+  "banca": "FCC",
+  "pag": "https://www.concursosfcc.com.br/concursos/tcego125/index.html",
+  "ed": "https://www.concursosfcc.com.br/concursos/tcego125/edital_de_abertura_versaex771_o_15_09_2026_-_consolidado_com_retificacoes__1_.pdf",
+  "tipo": "c"
+ },
+ {
+  "esf": "fed",
+  "uf": "BR",
+  "org": "Câmara dos Deputados",
+  "cargos": "Analista Legislativo",
+  "vagas": "66",
+  "cr": 118,
+  "sal": "32.070,88",
+  "de": "2026-10-15",
+  "ate": "2026-11-17",
+  "prova": "2027-01-17",
+  "prova_m": 1,
+  "cid": "Todas as capitais",
+  "banca": "Cebraspe",
+  "pag": "https://www.cebraspe.org.br/concursos/CD_26_ANALISTA",
+  "tipo": "c"
  }
 ]
