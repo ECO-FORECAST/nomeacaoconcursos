@@ -262,6 +262,29 @@ def concursos(dia, feitas):
         feitas[c] = (J['atualizado'], pagina(c, f'Concursos {n} {ano}: editais abertos | Nomeação', f'Concursos públicos abertos {em} {n} em {ano}: inscrição, vagas, salário, banca e link do edital. Consulta grátis, atualizada todos os dias.', co, [('Concursos abertos', 'concursos/'), (n, c)]))
 
 
+def grupos_uf(G, L):
+    """leis e constituições dos estados e do DF num grupo só, separadas por estado (igual ao ufg do index.html)"""
+    R, U, pos = [], {}, None
+    for g in G:
+        it = [i for i in g['itens'] if i[3] in L]
+        c = g['nome'] == 'Constituições estaduais'
+        m = re.match(r'Leis d[eoa]s? (.+)', g['nome'])
+        if not it:
+            continue
+        if not c and not m:
+            R.append((g['nome'], it, None))
+            continue
+        pos = len(R) if pos is None else pos
+        for i in it:
+            t = c and i[1].endswith(', transitórias')
+            u = i[1].replace(', transitórias', '') if c else m[1]
+            r = ('Disposições transitórias' if t else 'Lei Orgânica' if u == 'Distrito Federal' else 'Constituição') if c else None
+            U.setdefault(u, []).append(((1 if t else 0) if c else 2, i, r))
+    if U:
+        R.insert(pos, ('Leis e constituições estaduais', [1], [(u, [(i, r) for _, i, r in sorted(U[u], key=lambda x: x[0])]) for u in sorted(U, key=slug)]))
+    return R
+
+
 def gera(so_concursos=False):
     os.chdir(RAIZ)
     dia = time.strftime('%Y-%m-%d', time.gmtime(time.time() - 10800))
@@ -298,11 +321,16 @@ def gera(so_concursos=False):
             feitas[c] = (None, h)
         tot = sum(l['n'] for l in S['leis'])
         gr = ''
-        for g in S['grupos']:
-            it = [i for i in g['itens'] if i[3] in L]
-            if it:
-                gr += f'<h2 id="{slug(g["nome"])}">{E(g["nome"])}</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{E(i[1])}, {quantos(L[i[3]])}</span></a></li>' for i in it) + '</ul>'
-        corpo = f'<h1>Vade-mécum online grátis</h1><p class="lead">{len(L)} leis, códigos, constituições e súmulas com o texto atualizado, em {mil(tot)} artigos e enunciados. Para qualquer concurso, da OAB à magistratura, sem cadastro.</p><p><a class="go" href="/#vade">Pesquisar, grifar e anotar</a></p><details><summary>Assuntos</summary><ul>' + ''.join(f'<li><a href="#{slug(g["nome"])}">{E(g["nome"])}</a></li>' for g in S['grupos']) + '</ul></details>' + gr
+        li = lambda i, r=None: f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{E(i[1] if r is None else r)}, {quantos(L[i[3]])}</span></a></li>'
+        GR = grupos_uf(S['grupos'], L)
+        for nome, it, ufs in GR:
+            gr += f'<h2 id="{slug(nome)}">{E(nome)}</h2>'
+            if ufs:
+                for u, x in ufs:
+                    gr += f'<h3 id="{slug(u)}">{E(u)}</h3><ul class="li">' + ''.join(li(i, r) for i, r in x) + '</ul>'
+            else:
+                gr += '<ul class="li">' + ''.join(map(li, it)) + '</ul>'
+        corpo = f'<h1>Vade-mécum online grátis</h1><p class="lead">{len(L)} leis, códigos, constituições e súmulas com o texto atualizado, em {mil(tot)} artigos e enunciados. Para qualquer concurso, da OAB à magistratura, sem cadastro.</p><p><a class="go" href="/#vade">Pesquisar, grifar e anotar</a></p><details><summary>Assuntos</summary><ul>' + ''.join(f'<li><a href="#{slug(n)}">{E(n)}</a></li>' for n, *_ in GR) + '</ul></details>' + gr
         feitas['vade-mecum/'] = (None, pagina('vade-mecum/', f'Vade-mécum online grátis {dia[:4]}: leis, códigos e súmulas', f'Vade mecum online, grátis e atualizado: Constituição, códigos, {len(L)} leis e súmulas do STF, STJ, TST, TSE e STM. Pesquise, grife e anote, sem cadastro.', corpo, [('Vade-mécum', 'vade-mecum/')], 'vade-mecum/'))
         su, te = ([i for g in S['grupos'] if g['nome'] == n for i in g['itens'] if i[3] in L] for n in ('Súmulas', 'Teses do STF e do STJ'))
         lis = lambda X: '<ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{N[i[3]]}"><b>{E(L[i[3]]["nome"])}</b><span>{quantos(L[i[3]])}</span></a></li>' for i in X) + '</ul>'
