@@ -179,6 +179,31 @@ def le(p):
     diz('  ',len(I),'itens;',sum(1 for q in I if q.get('anu')),'anulados;',sum(1 for q in I if q.get('com')),'comentados; problemas:',e[:9] or 'nenhum',len(e))
     x=f"robo/espera/{p['arq']}.json";os.path.exists(x) and os.remove(x)
     return None if e else I
+def indice():
+    """junta as provas escolhidas à mão e as da série automática nos arquivos que o site abre"""
+    import hashlib,materia
+    L=json.load(open('robo/provas_lista.json'));ix=[]
+    if os.path.exists('robo/auto_lista.json'):
+        ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};L+=[f for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
+    for p in L:
+        s=f"questoes/{p['arq']}.json"
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})
+    # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
+    import unicodedata;GR={};QT={};TD=0
+    nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
+    for p in ix:
+        for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']:
+            k=nk(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));QT[p['arq'],q['n']]=k=hashlib.sha1(f"{p['banca']}|{p['ano']}|{q.get('c')}|{q.get('anu')}|{k}".encode()).hexdigest() if len(k)>50 else (p['arq'],q['n']);GR[k]=GR.get(k,0)+1
+    GN={k:i for i,k in enumerate(k for k,n in GR.items() if n>1)};TD=len(GR)
+    MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
+    for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)]+([GN[QT[p['arq'],q['n']]]] if QT[p['arq'],q['n']] in GN else []) for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
+    json.dump({'m':MS,'s':SS,'p':{p['arq']:z for p,z in zip(ix,RZ)}},open('questoes/resumo.json','w'),ensure_ascii=False,separators=(',',':'))
+    CA={}
+    CP={p['arq']:p.get('car') or p['cargo'] for p in ix}
+    for (a,_),k in QT.items():CA.setdefault(CP[a],set()).add(k)
+    json.dump({'q':TD,'p':len(ix),'car':sorted(([c,len(v)] for c,v in CA.items()),key=lambda x:-x[1])},open('questoes/total.json','w'),ensure_ascii=False)
+    json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0)
+    diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas; sem contar a mesma questão duas vezes:',TD)
 VER='3'   # mude quando a leitura mudar: refaz todas as provas
 if __name__=='__main__':
     import hashlib,materia
@@ -211,22 +236,5 @@ if __name__=='__main__':
                 json.dump({'itens':I},open(f'questoes/{a}.json','w'),ensure_ascii=False,separators=(',',':'));FE[a]=h
         except Exception as e:
             import traceback;diz('ERRO disciplinas',traceback.format_exc()[-900:])
-    for p in L:
-        s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})
-    # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
-    import unicodedata;GR={};QT={};TD=0
-    nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
-    for p in ix:
-        for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']:
-            k=nk(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));QT[p['arq'],q['n']]=k=hashlib.sha1(f"{p['banca']}|{p['ano']}|{q.get('c')}|{q.get('anu')}|{k}".encode()).hexdigest() if len(k)>50 else (p['arq'],q['n']);GR[k]=GR.get(k,0)+1
-    GN={k:i for i,k in enumerate(k for k,n in GR.items() if n>1)};TD=len(GR)
-    MS=[];SS=[];pos=lambda l,x:l.index(x) if x in l else (l.append(x) or len(l)-1);RZ=[]
-    for p in ix:RZ.append([[q['n'],pos(MS,q.get('m') or materia.DUV),pos(SS,q['s']) if q.get('s') else -1,(1 if q.get('anu') else 0)|(2 if q.get('des') else 0)|(4 if q.get('com') else 0)|(8 if q.get('o') else 0)]+([GN[QT[p['arq'],q['n']]]] if QT[p['arq'],q['n']] in GN else []) for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']])
-    json.dump({'m':MS,'s':SS,'p':{p['arq']:z for p,z in zip(ix,RZ)}},open('questoes/resumo.json','w'),ensure_ascii=False,separators=(',',':'))
-    CA={}
-    for p in ix:CA.setdefault(p.get('car') or p['cargo'],set()).update(k for (a,_),k in QT.items() if a==p['arq'])
-    json.dump({'q':TD,'p':len(ix),'car':sorted(([c,len(v)] for c,v in CA.items()),key=lambda x:-x[1])},open('questoes/total.json','w'),ensure_ascii=False)
-    json.dump({'provas':ix},open('questoes/indice.json','w'),ensure_ascii=False,indent=0);json.dump(FE,open('robo/feitas.json','w'),indent=0)
-    diz('TOTAL',sum(p['total'] for p in ix),'questões em',len(ix),'provas; sem contar a mesma questão duas vezes:',TD)
+    json.dump(FE,open('robo/feitas.json','w'),indent=0);indice()
     open('robo/rel_provas.txt','w').write('\n'.join(R))
