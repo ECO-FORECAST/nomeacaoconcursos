@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://nomeacaoconcursos.com.br/sitemap.xml
 Sitemap: https://nomeacaoconcursos.com.br/sitemap-questoes.xml
+Sitemap: https://nomeacaoconcursos.com.br/sitemap-nq.xml
