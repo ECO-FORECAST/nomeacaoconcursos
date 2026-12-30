@@ -2,7 +2,7 @@ name: Robo das provas em serie
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '23 6 * * *'
   push:
     paths: ['robo/auto.py', 'robo/auto_lote.txt']
 permissions:
@@ -16,6 +16,8 @@ jobs:
       tem: ${{ steps.v.outputs.tem }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -45,6 +47,8 @@ jobs:
         i: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -65,6 +69,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
