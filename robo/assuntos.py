@@ -763,7 +763,7 @@ Meio ambiente: ambienta\w+|desmatament\w+|aquecimento
 ''',
 'História':r'''
 Brasil Colônia: coloni\w+|capitania\w*|bandeirante\w*|jesuit\w+|escrav\w+|minera\w+|inconfidencia
-Brasil Império: imperi\w+|d\. pedro|segundo reinado|regencia\w*|regencia\w+|independencia|abolic\w+|paraguai
+Brasil Império: brasil imperi\w+|imperio (?:do brasil|brasileiro)|periodo imperial|d\. pedro|primeiro reinado|segundo reinado|periodo regencial|regencias?|independencia do brasil|abolic\w+|guerra do paraguai
 Brasil República: republica\w*|vargas|coronelism\w+|tenentism\w+|estado novo|juscelino|\bjk\b|ditadura|regime militar|canudos|redemocratiz\w+|1964
 Antiguidade e Idade Média: greg\w+|roma\w*|egit\w+|feuda\w+|medieva\w+|idade media|bizan\w+
 Idade Moderna: renasciment\w+|reforma protestante|absolutis\w+|mercantilis\w+|iluminis\w+|revoluc\w+ francesa|navegac\w+

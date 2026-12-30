@@ -243,13 +243,21 @@ def indice():
     import hashlib,materia
     L=json.load(open('robo/provas_lista.json'));ix=[]
     if os.path.exists('robo/auto_lista.json'):
-        ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};import nomes;L+=[nomes.certo(f) for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
+        ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};import nomes,auto
+        FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {}
+        for f in json.load(open('robo/auto_lista.json')):
+            if f['gab'].upper() in ja:continue
+            cg=FE.get(f['arq'],{}).get('cg')
+            if cg:
+                f['cargo']=cg;f['car'],f['at']=auto.carreira(f['org'],cg,f['pag'].split('/')[-1]);nv=auto.nivel(cg)
+                if nv:f['nivel']=nv
+            L.append(nomes.certo(f))
     if os.path.exists('robo/fgv_lista.json'):L+=json.load(open('robo/fgv_lista.json'))
     for p in L:
         import nomes;o=nomes.IGUAL.get(p['org'])
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs','ler')}|{'total':len(json.load(open(s))['itens'])})
     # número fixo de cada questão (Q100201): a prova ganha uma faixa de 200 e nunca mais muda; questão = faixa + número no caderno
     NU=json.load(open('questoes/numeros.json')) if os.path.exists('questoes/numeros.json') else {};pr=NU.pop('_',100000)
     for p in sorted(ix,key=lambda p:(p['ano'],p.get('dt') or '',p['arq'])):

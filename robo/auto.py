@@ -2,7 +2,7 @@
 e só publica a prova em que o caderno e o gabarito batem item por item.  Uso: auto.py lista | auto.py le I N | auto.py junta"""
 import json,os,re,sys,time,glob,hashlib,shutil,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas
-API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='4'
+API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='5'
 def pega(u,t=60):
     for i in(1,2,3):
         try:
@@ -62,7 +62,7 @@ def antigos(ja):
     b=pega('https://cdn.cebraspe.org.br/concursos/_antigos/',90).decode('latin-1');J={};L=[]
     for h,x in re.findall(r'<a[^>]+href="\.\./([^"/]+)/?"[^>]*>(.*?)</a>',b,re.S|re.I):
         x=re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',x))).strip();m=re.search(r'(20(?:0\d|1\d))(?!\d)',h) or re.search(r'_(\d\d)(?=_|$)',h);a=int(m[1]) if m else 0;a+=2000 if 0<a<100 else 0
-        if 2010<=a<=2018 and h.upper() not in ja and not PULA.search(h) and not re.search('bolsa|proficien|semecaf|estagi',h,re.I):ja.add(h.upper());L.append((h,a))
+        if 2010<=a<=2018 and h.upper() not in ja and not PULA.search(h) and not re.search('bolsa|proficien|semecaf|estagi|revalid',h,re.I):ja.add(h.upper());L.append((h,a))
     print(len(L),'concursos do acervo antigo',flush=True)
     def um(z):
         h,a=z
@@ -139,7 +139,12 @@ def lista():
             elif re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I):cg=nomeia(re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I)[1])
             if not cg and j.get('antigo'):
                 x=re.sub(r'^\W*(?:gabaritos?|provas?|caderno)\W*(?:oficia\w+ )?definitivos?\W*|\btipo\s+I\b\W*|\s*[-–]\s*\d\d horas\b.*$|\s+e\s+Professor\b.*$|\bP\s?\d\b\W*','',d,flags=re.I).strip(' -–:');cg=nomeia(x) if len(x)>4 and not re.search('objetiva|quest',x,re.I) else next((n for k,n in CARGO_EV if k in c.upper()),'')
-            if not cg or not ge and re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
+            ler=0
+            if j.get('antigo'):
+                cg=re.sub(r'\s*[-–,]?\s*\btipo\s+(?:\d+|I)\b\W*$','',cg,flags=re.I).strip(' -–,')
+                if not cg or re.match(r'gabarito|prova\b|P\s?\d',cg,re.I):cg=next((n for k,n in CARGO_EV if k in c.upper()),'')
+                if not cg:cg='Cargo a ler';ler=1
+            if not cg or not ge and not ler and re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
             ano=int(dg[:4] or 0) or j.get('eventoAno') or 0
             if ano<2010:continue
             a=re.sub(r'[^a-z0-9]+','-',sem(c+'-'+('c'+n[1] if n else 'o'+o[1] if o else hashlib.sha1(d.encode()).hexdigest()[:5]))).strip('-');b=a;i=2
@@ -147,12 +152,13 @@ def lista():
             ids.add(b);car,at=carreira(org,cg,c);u=CDN+c+'/arquivos/'
             f=dict(arq='a-'+b,nome=f'Cebraspe, {ano}, {org}, {cg}',banca='Cebraspe',org=org,ano=ano,dt=dg,cargo=cg,nivel=nivel(cg),form='',at=at,pag='https://www.cebraspe.org.br/concursos/'+c,pdf=u+urllib.parse.quote(p[0]),gab=u+urllib.parse.quote(g),car=car,uf=uf)
             if not f['nivel']:f.pop('nivel')
+            if ler:f['ler']=1
             f.pop('form');L.append(f)
     # grava a ordem do sorteio fixo, para cada máquina pegar um pouco de tudo
     L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open('robo/auto_lista.json','w'),ensure_ascii=False,indent=0);open('robo/auto_fora.txt','w').write('\n'.join(S));print(len(EV),'concursos;',len(L),'provas;',len(S),'de fora')
 # item que depende de figura, fórmula ou texto que não veio inteiro fica de fora
 FIG=re.compile(r'\b(?:figuras?|gr[áa]ficos?|imagem|imagens|diagramas?|fotografias?|charge|tirinha|esquema|croqui|mapa|ilustra\w+|desenho|planta baixa|circuito)\b[^.]{0,60}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?|apresentad\w+|mostrad\w+|ilustrad\w+|exibid\w+)|\b(?:tabela|quadro)\b[^.]{0,50}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?)|(?:figura|gr[áa]fico|imagem|tabela|quadro|c[óo]digo|script|trecho de c[óo]digo) (?:a seguir|abaixo|acima|precedente|anterior|seguinte)|espa[çc]o livre',re.I)
-EST=re.compile(r'[\uE000-\uF8FF\uFFFD\u0000-\u0008]|[∫∑∏√∂∇≡⊂⊃∪∩∀∃⇒⇔↔∧∨¬]|\(cid:|\b\w\s\d\s[+=]\s|[=+×÷<>≤≥]\s*[=+×÷<>≤≥]')
+EST=re.compile(r'[\uE000-\uF8FF\uFFFD\u0000-\u0008]|[∫∑∏√∂∇≡⊂⊃∪∩∀∃⇒⇔↔∧∨¬]|\(cid:|\|\s*\)|\(\s*\||[=≤≥×÷]\s*[,.;)]|\bSe denota\b|\bentre e\b|\b\w\s\d\s[+=]\s|[=+×÷<>≤≥]\s*[=+×÷<>≤≥]')
 # questão que fala de um texto, figura ou caso que não está junto dela
 FIG2=re.compile(r'(?:figuras?|gr[áa]ficos?|tabelas?|quadros?|imagem|imagens|mapa|esquema|diagrama)\s+(?:[IVX]+|\d+)\w*\b|\b(?:precedentes?|seguintes?|apresentad[ao]s?|mostrad[ao]s?|ilustrad[ao]s?|esquematizad[ao]s?|esbo[çc]ad[ao]s?|representad[ao]s?)[^.]{0,25}\b(?:figuras?|gr[áa]ficos?|tabelas?|imagem|imagens|diagramas?|esquema|croqui|mapa|equa[çc][ãa]o|express[ãa]o)\b|\b(?:figuras?|gr[áa]ficos?|imagem|diagramas?|croqui) (?:em quest[ãa]o|em apre[çc]o|do texto|hipot)|(?:equa[çc][ãa]o|express[ãa]o|f[óo]rmula|c[óo]digo|comando|consulta|script)[^.]{0,40}\b(?:a seguir|abaixo|acima|precedente|seguinte)\b',re.I)
 SEMTX=re.compile(r'\btextos? (?:precedente|anterior|acima|apresentad|em quest|em apre|CG|CB|[IVX]+\b|\d)|\b(?:n[oa]|d[oa]|ao|pelo) texto\b(?! (?:constitucional|legal|da lei|normativo|da constitui|do art|do projeto|de lei|original|expresso))|\bpar[áa]grafo do texto|\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|[úu]ltimo) (?:par[áa]grafo|per[íi]odo)\b|\b(?:referid[oa]|mencionad[oa]|descrit[oa]|hipot[ée]tic[oa]|citad[oa]|supracitad[oa]) (?:caso|situa[çc]|paciente|texto|trecho)|\b(?:caso cl[íi]nico|situa[çc][ãa]o hipot[ée]tica|hip[óo]tese|paciente|empresa|servidor) (?:em (?:quest|apre|tela)|referid|mencionad|descrit|apresentad|citad)',re.I)
@@ -180,15 +186,35 @@ def ultimo(t):
     for x in P[::-1]:
         if len(x)<520 and not CITA.search(x) and re.search(r'julgue|assinale|com base|considerando|acerca|a respeito|no que se refere|com relação|em relação|tendo como|de acordo|judge|based on|considering|según|juzgue',x,re.I):return x
     return ''
+def semlixo(t):
+    """instrução da capa, rodapé e marca de página que se misturaram ao comando"""
+    t=re.sub(r'FimDoTexto\s*','',t or '');t=re.sub(r'(?i)(^|\n)\s*espaço livre\s+(?=[A-ZÀ-Ý])',r'\1',t);t=re.sub(r'(^|\n)\s*[-–—]\s*\d{1,2}\s*[-–—]\s*',r'\1',t)
+    if re.search(r'folhas? de respostas|campo designado|código [CE], caso julgue|cada um dos itens a seguir se refira|único documento válido',t,re.I):
+        m=re.findall(r'(?:^|[.\n])\s*([A-ZÀ-Ý][^.\n]{10,420}?\bjulgue[^.\n]{0,160}\.)(?=\s|$)',t);m=[x for x in m if not re.search(r'folhas? de resp|campo designado|caso julgue|se refira',x,re.I)]
+        t=m[-1] if m else ''
+    return re.sub(r'(?m)^\s*(?:Cargo \d+: .*|CESPE/UnB\s*[–-].{0,40})$\n?','',t).strip()
+CAPA=re.compile(r'\bCargos?\s+\d+\s*:\s*([A-ZÀ-Ý][^\n]{4,150}?)\s*(?:\n|–\s*\d+\s*–|CESPE|Cebraspe|$)',re.I)
+def cargo_capa(pdf='/tmp/pdf.pdf'):
+    """nome do cargo escrito no próprio caderno, para as provas antigas em que a página da banca não diz"""
+    from collections import Counter
+    t=subprocess.run(['pdftotext','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout;C=Counter(re.sub(r'\s+',' ',x).strip(' .–-') for x in CAPA.findall(t))
+    if not C:return ''
+    x,n=C.most_common(1)[0];return nomeia(x) if n>1 or len(C)==1 else ''
 def completa(f,I,cortes=None):
     """a prova entra inteira: o que não se lê bem como texto vai com o recorte do caderno; o que depende de texto de outro autor vai com a página do caderno oficial"""
     import copy
     ME=any(q.get('o') for q in I);RC,SO,PG=cortes or provas.recortes(ME,{q['n']:q.get('tx') for q in I});N0=len(I);nim=npg=nf=0;TX={}
+    for q in I:
+        if q.get('tx'):
+            q['tx']=semlixo(q['tx'])
+            if not q['tx']:q.pop('tx');q['_f']=q.get('_f') or 'instrução ou justificativa no texto'
+    TO={q['n']:q.get('tx') or '' for q in I};SY=set()
     OK,fora=limpa(copy.deepcopy([q for q in I]));PT={q.get('tx') for q in I if q.get('_f')=='português' and len(q.get('tx') or '')>300}
     lim={q['n']:q for q in OK};o=[]
     for q in I:
         n=q['n'];r=q.pop('_f','') or fora.get(n,'');T=q.get('tx') or '';todo=' '.join([T,q['q'],*(q.get('o') or [])]);w=len(todo.split()) or 1
         if r=='texto longo' and not CITA.search(T):r=''
+        if r=='símbolo' and T:SY.add(T)
         perto=T in PT;port=bool(provas.PORT.search(T+' '+q['q']));dotx=bool(DOTX.search(q['q']+' '+T[-300:]))
         if r=='sem o texto' and ME and not dotx:r=''          # na múltipla escolha o caso está no próprio enunciado
         z=copy.deepcopy(lim.get(n) or q)
@@ -220,6 +246,14 @@ def completa(f,I,cortes=None):
         if ME and not q.get('im') and (len(q.get('o') or [])!=provas.NA[0] or not all(q['o'])):
             q['o']=['']*provas.NA[0]
         o.append(q)
+    # a fórmula do comando vale para todos os itens dele: se um foi com o recorte, os irmãos também vão
+    for q in o:
+        n=q['n']
+        if not q.get('im') and not q.get('pg') and TO[n] in SY and RC.get(n):
+            d=provas.imagem('/tmp/pdf.pdf',RC[n],f"saida/img/{f['arq']}/{n}.webp")
+            if d:
+                q['im']=d;nim+=1
+                if ME:q['o']=(list(q.get('o') or [])+['']*5)[:provas.NA[0]]
     assert len(o)==N0;return o,{'n':N0,'im':nim,'pg':npg}
 def le(i,n):
     L=json.load(open('robo/auto_lista.json'));FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};os.makedirs('saida',exist_ok=True);lim=int(os.environ.get('LOTE') or 9999);tmax=int(os.environ.get('TMAX') or 3000);R={};D=[f for f in L if FE.get(f['arq'],{}).get('v')!=VA][i::n][:lim]
@@ -232,6 +266,9 @@ def le(i,n):
             if 'JUSTIF' in f['pdf'].upper():p['just']=1
             I=provas.le(p)
             if I:
+                if f.get('ler'):
+                    r['cg']=cargo_capa()
+                    if not r['cg'] or re.match(r'tipo\b|gabarito',r['cg'],re.I):r.pop('cg');r['e']='sem o nome do cargo no caderno';R[f['arq']]=r;continue
                 I,k=completa(f,I);r.update(k,q=len(I));json.dump({'itens':I},open(f"saida/{f['arq']}.json",'w'),ensure_ascii=False,separators=(',',':'))
             else:r['e']=' // '.join(provas.R[k0:])[-420:]
         except Exception as e:r['e']='ERRO '+repr(e)[:200]
@@ -244,7 +281,7 @@ TIT=re.compile(r'^(?:(?:[A-ZÀ-Ý()\[\],/–-]{2,}|[EO]|\d{1,2})\s+){2,}(?=[A-Z�
 def faxina(q,auto):
     """tira o que é da página e não da questão; devolve o motivo quando a questão não se salva"""
     def f(t):
-        t=(t or '').replace('\u2e3a','—').replace('ﬁ','fi').replace('ﬂ','fl').replace('●','•')
+        t=semlixo(t).replace('\u2e3a','—').replace('ﬁ','fi').replace('ﬂ','fl').replace('●','•')
         t=re.sub(r'(?:CEBRASPE|CESPE(?: ?\| ?CEBRASPE)?) – [^\n]{0,60}?(?:Aplicação|Edital): ?\d{4}','',t);t=re.sub(r'\|\|[^|\n]{0,40}\|\||\b\d*N\d+\|\||\|\|\d\w*\b','',t)
         return re.sub(r'[ \t]{2,}',' ',t).strip()
     tx=f(q.get('tx'));m=re.match(r'[\s\S]{0,900}?-- ?',tx)
@@ -331,6 +368,7 @@ def junta():
     if NV:
         LIM,M=materia.treina(print)
         for a,I in NV.items():
+            if a in L and FE.get(a,{}).get('cg'):L[a]['cargo']=FE[a]['cg']
             ar=area(L[a]['cargo']) if a in L else '';dr=bool(re.search(r'advogad|procurador|jur[íi]dic|direito|delegad|ju[íi]z|promotor|defensor|judici[áa]ria$',L.get(a,{}).get('cargo',''),re.I));TX=[materia.txt(q) for q in I];OU=[materia.outra(t) for t in TX]
             for i,(q,(m,c)) in enumerate(zip(I,M.diz(TX))):
                 if q.get('m'):continue
