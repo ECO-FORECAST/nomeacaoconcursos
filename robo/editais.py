@@ -1009,3 +1009,4 @@ if __name__ == '__main__':
     main()
 # leitura dos programas, versão 2 (29/12)
 # Goiás conferido à mão em 30/12
+

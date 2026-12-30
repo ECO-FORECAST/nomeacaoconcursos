@@ -8,7 +8,7 @@ Lê o que já está conferido no site (leis.json, lei-*.json, editais.json e jur
   sitemap.xml
 Não muda nenhum texto de lei: só copia.
 """
-import json, os, re, subprocess, sys, time, unicodedata, pathlib
+import json, os, re, subprocess, sys, time, unicodedata, pathlib, urllib.parse
 from html import escape as E
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
@@ -239,7 +239,32 @@ def edital(e):
     p = [x for x in (e.get('cargos') and E(str(e['cargos'])), (e.get('vagas') or e.get('cr')) and 'Vagas: ' + vagas(e), e.get('sal') and f"Salário: até R$ {E(str(e['sal']))}", e.get('banca') and f"Banca: {E(str(e['banca']))}") if x]
     ins = f"Inscrições de {data(e['de'])} a {data(e['ate'])}" if e.get('de') and e.get('ate') else f"Inscrições até {data(e['ate'])}" if e.get('ate') else ''
     p += [E(e['obs'])] if e.get('obs') else []
-    return f'<div class="ed"><h3>{cab}</h3>' + (f'<p><b>{ins}</b></p>' if ins else '') + ''.join(f'<p>{x}</p>' for x in p) + f'<p><a href="/#e-{E(e["id"])}">Ver o concurso</a></p></div>'
+    return f'<div class="ed"><h3>{cab}</h3>' + (f'<p><b>{ins}</b></p>' if ins else '') + ''.join(f'<p>{x}</p>' for x in p) + f'<p><a href="/edital/{E(e["id"])}">Ver o concurso</a></p></div>'
+
+
+def do_edital(e, hoje, at, P, feitas):
+    """uma página para cada concurso, para compartilhar e para as pesquisas do Google"""
+    i = e['id']
+    if not re.fullmatch(r'[a-z0-9-]{3,120}', i):
+        return
+    n = UFS.get(e.get('uf'), ('Brasil', 'no'))[0]
+    c = str(e.get('cargos') or '')
+    nome = e['org'] + (f': {c}' if c and len(c) < 90 else '')
+    enc = (e.get('ate') or '9') < hoje
+    ins = f"{data(e['de'])} a {data(e['ate'])}" if e.get('de') and e.get('ate') else f"até {data(e['ate'])}" if e.get('ate') else ''
+    L = [(a, b) for a, b in (('Cargos', c), ('Vagas', re.sub('<[^>]+>', '', vagas(e)) if e.get('vagas') or e.get('cr') else ''), ('Salário', f"até R$ {e['sal']}" if e.get('sal') else ''), ('Banca', e.get('banca')), ('Inscrição', ins + (f", às {e['hora']}" if e.get('hora') and not enc else '')), ('Pagamento da taxa', 'até ' + data(e['pg']) if e.get('pg') and not enc else ''), ('Prova', data(e['prova']) if e.get('prova') else ''), ('Local da prova', e.get('cid')), ('Estado', n)) if b]
+    http = lambda u: E(u) if re.match(r'https?://', str(u or '')) else ''
+    nor = [x for x in P.get(i, {}).get('leis', []) if x in NOMES]
+    ln = f'<h2>Normas que o edital cobra</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{NOMES[x][0]}"><b>{E(NOMES[x][1])}</b><span>Ler no vade-mécum</span></a></li>' for x in nor) + '</ul>' if nor else ''
+    url = SITE + 'edital/' + i
+    zap = 'https://wa.me/?text=' + urllib.parse.quote(f'{nome}\n{"Inscrição " + ins if ins else ""}\n{url}')
+    sit = 'Inscrições encerradas' if enc else f"Inscrição de {ins}" if e.get('de') else f'Inscrição {ins}' if ins else ''
+    corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'<a href="{E(zap)}" rel="noopener">Compartilhar no WhatsApp</a></p>{ln}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
+    uf = [(n, 'concursos/' + slug(n))] if e.get('uf') in UFS else []
+    feitas['edital/' + i] = (at, pagina('edital/' + i, f'Concurso {nome} {(e.get("ate") or hoje)[:4]} | Nomeação'[:140], f'Concurso {nome}: {", ".join(f"{a.lower()} {b}" for a, b in L[1:5])}. Edital e normas para estudar.'[:300], corpo, [('Concursos abertos', 'concursos/')] + uf + [(e['org'], 'edital/' + i)], 'concursos/'))
+
+
+NOMES = {}
 
 
 def concursos(dia, feitas):
@@ -253,6 +278,14 @@ def concursos(dia, feitas):
     ano, at = hoje[:4], data(J['atualizado'])
     por = {u: [e for e in V if e.get('uf') == u] for u in UFS}
     nac = [e for e in V if e.get('uf') not in UFS]
+    fp, fe, fl = RAIZ / 'programas.json', RAIZ / 'robo' / 'enderecos.json', RAIZ / 'leis.json'
+    P = json.loads(fp.read_text(encoding='utf-8')) if fp.exists() else {}
+    if fe.exists() and fl.exists():
+        Z = json.loads(fe.read_text(encoding='utf-8'))
+        NOMES.update({l['id']: (Z[l['id']], l['nome']) for l in json.loads(fl.read_text(encoding='utf-8'))['leis'] if l['id'] in Z})
+    for e in J['itens'] + J.get('encerrados', []):
+        if (e.get('ate') or '9') >= hoje or (e.get('prova') or '') >= hoje or e in J.get('encerrados', []):
+            do_edital(e, hoje, at, P, feitas)
     lk = ''.join(f'<li><a href="/concursos/{slug(UFS[u][0])}"><b>{UFS[u][0]}</b><span>{len(por[u])} {"concurso aberto" if len(por[u]) == 1 else "concursos abertos"}</span></a></li>' for u in sorted(UFS, key=lambda u: sem(UFS[u][0])))
     corpo = f'<h1>Concursos abertos</h1><p class="lead">{len(V)} concursos públicos de nível superior com inscrição aberta ou prevista, separados por estado. Atualizado em {at}.</p><p><a class="go" href="/#editais">Pesquisar nos editais</a></p><h2>Por estado</h2><ul class="li">{lk}</ul><h2>Nacionais e federais</h2>' + (''.join(map(edital, nac)) or '<p>Nenhum com inscrição aberta hoje.</p>') + '<h2>Todos, pelo fim da inscrição</h2>' + ''.join(edital(e) for e in V if e not in nac)
     feitas['concursos/'] = (J['atualizado'], pagina('concursos/', f'Concursos abertos {ano}: editais por estado | Nomeação', f'Concursos públicos abertos em {ano}, por estado: inscrição, vagas, salário, banca e link do edital. Consulta grátis, atualizada todos os dias.', corpo, [('Concursos abertos', 'concursos/')], 'concursos/'))
@@ -346,6 +379,11 @@ def gera(so_concursos=False):
                     x.unlink()
                     D.pop(f'{p}/{x.stem}', None)
         (RAIZ / 'vade-mecum' / 'estilo.css').write_text(estilo(), encoding='utf-8')
+    (RAIZ / 'edital').mkdir(exist_ok=True)
+    for x in (RAIZ / 'edital').glob('*.html'):      # concurso que já passou sai do site e do mapa
+        if f'edital/{x.stem}' not in feitas:
+            x.unlink()
+            D.pop(f'edital/{x.stem}', None)
     corte = lambda h: re.sub(r'Conferido em [\d/]+|Atualizado em [\d/]+', '', h)
     for c, (d, h) in feitas.items():
         f = RAIZ / (c + 'index.html' if c.endswith('/') else c + '.html')
@@ -356,7 +394,7 @@ def gera(so_concursos=False):
     fd.write_text(json.dumps(D, indent=0, sort_keys=True), encoding='utf-8')
     M = [('', dia)] + sorted(D.items(), key=lambda x: (x[0].count('/') and not x[0].endswith('/'), x[0]))
     (RAIZ / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(f'<url><loc>{SITE}{c}</loc><lastmod>{d}</lastmod></url>' for c, d in M) + '\n</urlset>\n', encoding='utf-8')
-    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'teses', 'concursos', 'jurisprudencia.html', 'sitemap.xml', 'robo'] + [x for x in ('informativos', 'julgados') if (RAIZ / x).exists()], capture_output=True)
+    subprocess.run(['git', 'add', '-A', '--', 'vade-mecum', 'teses', 'concursos', 'edital', 'jurisprudencia.html', 'sitemap.xml', 'robo'] + [x for x in ('informativos', 'julgados') if (RAIZ / x).exists()], capture_output=True)
     return len(feitas)
 
 

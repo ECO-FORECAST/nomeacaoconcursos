@@ -2,7 +2,7 @@
 e só publica a prova em que o caderno e o gabarito batem item por item.  Uso: auto.py lista | auto.py le I N | auto.py junta"""
 import json,os,re,sys,time,glob,hashlib,shutil,subprocess,unicodedata,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas
-API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='3'
+API='https://apis.cebraspe.org.br/cebraspe/eventos/';CDN='https://cdn.cebraspe.org.br/concursos/';T0=time.time();VA='4'
 def pega(u,t=60):
     for i in(1,2,3):
         try:
@@ -129,6 +129,7 @@ def limpa(I):
         r='figura' if FIG.search(t) or FIG2.search(t) or re.fullmatch(r'(?:Figura|Texto|Quadro|Tabela|Imagem) \w[\w-]*\s*',T) else 'sem o texto' if curto and SEMTX.search(q['q']+' '+T+' '+' '.join(q.get('o') or [])) or not T and SOLTA.search(q['q']) else 'símbolo' if EST.search(t) else 'língua' if len(ING.findall(t))>max(4,w/12) or len(ESPN.findall(t))>max(5,w/10) else 'espaço' if len(re.findall(r'(?:\b\w ){5,}',t)) else 'curto' if len(q['q'])<35 and not q.get('o') else 'texto longo' if len(q.get('tx') or '')>2600 else 'texto de fora' if re.search(r'Internet:|<www|\bIn: |Op\. cit|\(com adapta[çc]|Acesso em:',q.get('tx') or '') else ''
         if r:fora[q['n']]=r
     return [q for q in I if q['n'] not in fora],fora
+DOTX=re.compile(r'\btextos? (?:[A-Z]*\d\w*|[IVX]+\b|precedente|anterior|acima|apresentad)|\b(?:n[oa]|d[oa]|ao|pelo) texto\b(?! (?:constitucional|legal|da lei|normativo|da constitui|do art|do projeto|de lei|original|expresso))')
 CITA=re.compile(r'Internet:|<www|<https?|\bIn: |Op\. cit|adapta[çc]|Acesso em:|\bEd\.|\bEditora\b|\bcharge|\btirinha|quadrinho|can[çc][ãa]o|poema|cr[ôo]nica|fotografi',re.I)
 def ultimo(t):
     """só o comando, sem o texto de outro autor que vem antes dele"""
@@ -136,35 +137,40 @@ def ultimo(t):
     for x in P[::-1]:
         if len(x)<520 and not CITA.search(x) and re.search(r'julgue|assinale|com base|considerando|acerca|a respeito|no que se refere|com relação|em relação|tendo como|de acordo|judge|based on|considering|según|juzgue',x,re.I):return x
     return ''
-def completa(f,I):
+def completa(f,I,cortes=None):
     """a prova entra inteira: o que não se lê bem como texto vai com o recorte do caderno; o que depende de texto de outro autor vai com a página do caderno oficial"""
     import copy
-    ME=any(q.get('o') for q in I);RC,SO,PG=provas.recortes(ME);N0=len(I);nim=npg=nf=0;TX={}
-    OK,fora=limpa(copy.deepcopy([q for q in I]));PT=[q['n'] for q in I if q.get('_f')=='português' or provas.PORT.search((q.get('tx') or '')+' '+q['q'])]
+    ME=any(q.get('o') for q in I);RC,SO,PG=cortes or provas.recortes(ME,{q['n']:q.get('tx') for q in I});N0=len(I);nim=npg=nf=0;TX={}
+    OK,fora=limpa(copy.deepcopy([q for q in I]));PT={q.get('tx') for q in I if q.get('_f')=='português' and len(q.get('tx') or '')>300}
     lim={q['n']:q for q in OK};o=[]
     for q in I:
         n=q['n'];r=q.pop('_f','') or fora.get(n,'');T=q.get('tx') or '';todo=' '.join([T,q['q'],*(q.get('o') or [])]);w=len(todo.split()) or 1
         if r=='texto longo' and not CITA.search(T):r=''
+        perto=T in PT;port=bool(provas.PORT.search(T+' '+q['q']));dotx=bool(DOTX.search(q['q']+' '+T[-300:]))
+        if r=='sem o texto' and ME and not dotx:r=''          # na múltipla escolha o caso está no próprio enunciado
         z=copy.deepcopy(lim.get(n) or q)
+        if n not in lim:arruma(z)
         if not r:r=faxina(z,True)
-        z.pop('_m',None);perto=len(T)>300 and any(abs(n-k)<4 for k in PT) and len(PT)>2
+        z.pop('_m',None)
         ing=len(ING.findall(todo))>max(4,w/12);esp=len(ESPN.findall(todo))>max(5,w/10)
-        alheio=bool(CITA.search(T)) or perto or r in('português','sem o texto','língua','texto de fora','verso ou tabela') or ing or esp
+        alheio=bool(CITA.search(T)) or perto or r in('português','língua','texto de fora') or r=='sem o texto' and (ME or port) or r=='verso ou tabela' and port or ing or esp
         if not r and not alheio:o.append(z);continue
-        nf+=1;q=z if n in lim else q;faxina(q,False);q.pop('_m',None)
+        nf+=1;q=z;faxina(q,False);q.pop('_m',None)
         if ing:q['m']='Língua Inglesa'
         elif esp:q['m']='Língua Espanhola'
-        elif r=='português' or perto:q['m']='Língua Portuguesa'
-        ruimtx=r in('leitura','cortada','alternativa vazia','tabela ou código colado','símbolo','figura','espaço','tabela','código','instrução ou justificativa no texto','curto')
+        elif r=='português' or perto or dotx and port:q['m']='Língua Portuguesa'
+        ruimtx=r in('sem o texto','verso ou tabela','leitura','cortada','alternativa vazia','tabela ou código colado','símbolo','figura','espaço','tabela','código','instrução ou justificativa no texto','curto')
         if alheio:
             q['tx']=ultimo(T);q['pg']=PG.get(n) or 1;npg+=1
             if not q['tx']:q.pop('tx')
-            if ruimtx and RC.get(n):          # o texto é de outro autor e o item não se lê: recorta só o item
+            if ruimtx and r not in('sem o texto','verso ou tabela') and RC.get(n):          # o texto é de outro autor e o item não se lê: recorta só o item
                 d=provas.imagem('/tmp/pdf.pdf',SO.get(n) or [],f"saida/img/{f['arq']}/{n}.webp")
                 if d:q['im']=d;nim+=1
         elif RC.get(n):
             d=provas.imagem('/tmp/pdf.pdf',RC[n],f"saida/img/{f['arq']}/{n}.webp")
-            if d:q['im']=d;nim+=1
+            if d:
+                q['im']=d;nim+=1
+                if dotx and ME:q['pg']=PG.get(n) or 1;npg+=1
             else:q['pg']=PG.get(n) or 1;npg+=1
         else:q['pg']=1;npg+=1
         if q.get('im') and ME:q['o']=(list(q.get('o') or [])+['']*5)[:provas.NA[0]]
@@ -224,7 +230,7 @@ def materias(diz=print):
     from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
     from sklearn.linear_model import SGDClassifier
     X=[];Y=[];Z=[];A=[];R=[];visto=set()
-    for f in sorted(glob.glob('questoes/a-*.json')):
+    for f in sorted(glob.glob('questoes/[af]-*.json')):
         for i,q in enumerate(json.load(open(f))['itens']):
             t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);m=q['m'];sem_m=m in('Conhecimentos específicos',materia.DUV);h=hashlib.sha1(t.encode()).hexdigest()
             if sem_m:R.append((f,i,t,hashlib.sha1((q.get('tx') or t).encode()).hexdigest()))
@@ -272,7 +278,7 @@ def assuntos_todos():
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
-    L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
+    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
             if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':VA,'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
@@ -296,7 +302,7 @@ def junta():
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
         for q in J['itens']:
-            r=faxina(q,a.startswith('a-'));mu|=q.pop('_m',False)
+            r=faxina(q,a[:2] in('a-','f-'));mu|=q.pop('_m',False)
             if r:mot[r]=mot.get(r,0)+1;mu=1
             else:N.append(q)
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
@@ -315,7 +321,7 @@ def junta():
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v')==VA for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f1') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()

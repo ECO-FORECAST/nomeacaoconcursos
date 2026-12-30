@@ -56,16 +56,20 @@ def colunas(pdf):
                 if C:o.append(linhas(C));cx(C,W/2+2 if c else 0,W if c else W/2-2)
         if o:return o
     return []
+def seq(col,ci,fim):
+    for y,l in col:
+        yield y,l
+        fim[:]=[ci,max(w[3] for w in l)]
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 def itens_ce(pdf,N,n=0):
-    I=[];cmd=[];cur=None;rec=0;EV.clear();topo=lambda l:min(w[1] for w in l)
+    I=[];cmd=[];cur=None;rec=0;EV.clear();topo=lambda l:min(w[1] for w in l);fim=[-1,0];ini=lambda ci,l:fim[1]+4 if fim[0]==ci and fim[1]+4<topo(l)+3 else topo(l) if fim[0]==ci else COLM[ci][3]+3
     CO=list(colunas(pdf));mg=lambda col:(lambda xs:min(x for x in xs if x>xs[max(0,len(xs)//25)]-3))(sorted(l[0][0] for _,l in col))
     J=any('JUSTIFICATIVA' in w[4] for col in CO for _,l in col for w in l)   # caderno com a justificativa da banca: a margem vale para o caderno todo
     ML=[min([mg(col) for col in CO if (mg(col)>200)==bool(k)] or [0]) for k in(0,1)]
     for ci,col in enumerate(CO):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         if J:L=ML[mg(col)>200]
-        for y,l in col:
+        for y,l in seq(col,ci,fim):
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
             if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
             if x<7 and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
@@ -74,21 +78,25 @@ def itens_ce(pdf,N,n=0):
                 continue
             if cur is not None and x>7 and (not rec or abs(x-rec)<5):cur['q']=junta(cur['q'],t);continue
             if cur is not None:cur=None;cmd=[]
-            if not cmd:EV.append(('c',0,ci,topo(l)))
+            if not cmd:EV.append(('c',0,ci,ini(ci,l)))
             if not cmd or x>7:cmd.append(t)
             else:cmd[-1]=junta(cmd[-1],t)
     for q in I:q['q']=re.sub(r'\s*JUSTIFICATIVAS?\s*[-–—:]\s*(?:Cert|Errad|Anulad|Item).*$','',q['q'],flags=re.S)   # a justificativa da banca, impressa junto do item, não entra no enunciado
     return I
 NA=[5]
-def recortes(ME):
+BOM=re.compile(r'julgu|julgad|assinale|iten[s ]|item|considerando|respeito|acerca|judge',re.I)
+def recortes(ME,TX={}):
     """n -> trechos do caderno [(página,x0,y0,x1,y1)] com o comando e o item; e n -> página do começo"""
-    E=list(EV);C=list(COLM);T=[]
-    for k,e in enumerate(E):
-        f=E[k+1] if k+1<len(E) else (0,0,e[2],99999);r=[]
+    E=list(EV);C=list(COLM)
+    if not ME and TX:      # começo de comando falso (resto de fórmula ou de lista do item anterior) não separa nada
+        E=[e for k,e in enumerate(E) if e[0]=='i' or (lambda i:i is None or BOM.search(TX.get(i[1]) or ''))(next((x for x in E[k+1:] if x[0]=='i'),None))]
+    def trecho(e,f):
+        r=[]
         for c in range(e[2],min(f[2],len(C)-1)+1):
             pg,xa,xb,ya,yb=C[c];a=e[3]-3 if c==e[2] else ya;b=min(yb,f[3]-3) if c==f[2] else yb
             if b-a>6:r.append((pg,xa,a,xb,b))
-        T.append(r)
+        return r
+    T=[trecho(e,E[k+1] if k+1<len(E) else (0,0,e[2],99999)) for k,e in enumerate(E)]
     R={};P={};S={};uc=None
     for k,e in enumerate(E):
         if e[0]=='c':uc=k;continue
@@ -118,10 +126,10 @@ def imagem(pdf,trechos,sai,cache={}):
 PORT=re.compile(r'correção gramatical|sentidos? (?:originais |original )?do (?:texto|primeiro|segundo|último)|coerência (?:do|e) |Texto C[A-Z]\w*\d|sinal indicativo de crase|vírgula|(?:primeiro|segundo|terceiro|quarto|último) parágrafo do texto|ideias (?:do|veiculadas)|forma verbal|classe gramatical|[Nn]o texto (?:CB|CG|1A)|oração |estrutura linguística|aspectos linguísticos',re.I)
 def itens_me(pdf,N,n=0):
     """Múltipla escolha: QUESTÃO n, enunciado e alternativas A a E. O que vem depois da última alternativa, na margem, é texto da questão seguinte."""
-    I=[];cur=None;cmd=[];alt=None;rec=0;just=False;EV.clear();topo=lambda l:min(w[1] for w in l)
+    I=[];cur=None;cmd=[];alt=None;rec=0;just=False;EV.clear();topo=lambda l:min(w[1] for w in l);fim=[-1,0];ini=lambda ci,l:fim[1]+4 if fim[0]==ci and fim[1]+4<topo(l)+3 else topo(l) if fim[0]==ci else COLM[ci][3]+3
     for ci,col in enumerate(list(colunas(pdf))):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
-        for y,l in col:
+        for y,l in seq(col,ci,fim):
             x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+|\W\s+)?(\d+)\W*$',t,re.I)
             if m and int(m[1])==n+1 and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);EV.append(('i',n,ci,topo(l)));cmd=[];alt=None;just=False;continue
@@ -140,13 +148,13 @@ def itens_me(pdf,N,n=0):
                 if len(l)>1:rec=l[1][0]-L
                 continue
             if cur is None:
-                if not cmd:EV.append(('c',0,ci,topo(l)))
+                if not cmd:EV.append(('c',0,ci,ini(ci,l)))
                 if not cmd or x>7:cmd.append(t)
                 else:cmd[-1]=junta(cmd[-1],t)
             elif alt is None:
                 q=cur['q'];cur['q']=t if not q else q+'\n'+t if x>7 and re.search(r'[.:;?!”"]$',q) else junta(q,t)
             elif x>7 and (not rec or abs(x-rec)<6):cur['o'][-1]=junta(cur['o'][-1],t)
-            else:cur=None;cmd=[t];EV.append(('c',0,ci,topo(l)))
+            else:cur=None;cmd=[t];EV.append(('c',0,ci,ini(ci,l)))
     for q in I:
         if re.fullmatch(r'\W*\d{1,3}\W*',q['tx']):q['tx']=''   # número de página
         q['q']=re.sub(r'\bm 2\b ?(?=[,.;)])','m²',q['q']);q['q']=re.sub(r'\bm 2\b','m²',q['q']);q['o']=[re.sub(r'\bm 2\b','m²',re.sub(r'\bm 2 (?=[,.;)])','m²',x)) for x in q['o']]
@@ -236,11 +244,12 @@ def indice():
     L=json.load(open('robo/provas_lista.json'));ix=[]
     if os.path.exists('robo/auto_lista.json'):
         ja={(P.get('gab') or '').upper() for p in L for P in p.get('partes') or [p]};import nomes;L+=[nomes.certo(f) for f in json.load(open('robo/auto_lista.json')) if f['gab'].upper() not in ja]
+    if os.path.exists('robo/fgv_lista.json'):L+=json.load(open('robo/fgv_lista.json'))
     for p in L:
         import nomes;o=nomes.IGUAL.get(p['org'])
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs')}|{'total':len(json.load(open(s))['itens'])})
     # resumo leve para os filtros: o texto de cada prova só é baixado quando a questão aparece na tela
     import unicodedata;GR={};QT={};TD=0
     nk=lambda x:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',x.lower()).encode('ascii','ignore').decode())
