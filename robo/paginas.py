@@ -41,7 +41,7 @@ details{margin:18px 0;border:1px solid var(--line);border-radius:4px;padding:4px
 '''
 
 
-NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('jurisprudencia', 'Jurisprudência'), ('vade-mecum/sumulas-vinculantes-do-stf', 'Súmulas')]
+NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('questoes-de-concurso/', 'Questões'), ('jurisprudencia', 'Jurisprudência')]
 
 
 def pagina(cam, tit, desc, corpo, trilha, aqui=''):
@@ -64,7 +64,7 @@ def pagina(cam, tit, desc, corpo, trilha, aqui=''):
 <main><div class="w"><p class="mi">{migalha}</p>
 {corpo}
 </div></main>
-<footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a></div></div></footer>
+<footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/questoes-de-concurso/">Questões de concurso</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a></div></div></footer>
 </body></html>
 '''
 
