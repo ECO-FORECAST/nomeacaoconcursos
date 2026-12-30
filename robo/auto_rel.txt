@@ -1,5 +1,5 @@
 faxina: {}
-4145 na lista, 2428 lidas, 2063 aprovadas, 99204 questões, 196 com recorte do caderno, 151 com a página do caderno, 45 na leitura nova
+4563 na lista, 2475 lidas, 2097 aprovadas, 101584 questões, 304 com recorte do caderno, 211 com a página do caderno, 53 na leitura nova
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
 21 sobrou pouco: #
@@ -36,6 +36,8 @@ faxina: {}
 2 a-stj-#-c# | aviso da banca: nenhum //    # itens; # anulado
 2 a-anatel-#-c# | aviso da banca: nenhum //    # itens; # anul
 2 a-anm-#-c# | aviso da banca: nenhum //    # itens; # anulado
+2 gabarito ilegível
+2 cargo não achado no gabarito: Analista em Desenvolvimento de
 1 a-tc-df-#-auditor-sub-d#d# | aviso da banca: nenhum //    de
 1  es, com #,# mm de espessura e até #,# m² de área.; colunas 
 1 a-funpresp-#-c# | aviso da banca: nenhum //    # itens; # an
@@ -58,8 +60,6 @@ faxina: {}
 1 item #: "guinte. SELECT nome FROM empregados WHERE nome like
 1 '", "item #: # alternativas: 'mar que a estatística \\x# \\x
 1 a-trf#-#-servidor-c# | aviso da banca: nenhum //    # itens;
-1 a-pc-se-#-c# | aviso da banca: nenhum //    # itens; # anula
-1 tens; # anulados; # comentados; problemas: ["item #: 'r igua
 
 a-tc-df-20-auditor-sub-d31d8 | , fora: [97] //    74 itens; 3 anulados; 0 comentados; problemas: ["item 141: 'rio, o nível de produção das firmas 1 e 2 será ଵ \\x08 , 1/2 . ଶ'", "item 146: 'ra prestação ( ) a ser paga pelo mutuário será equivalente a'", "item 147: ' ele nos primeiros seis meses de contrato será equivalente a'"] 3
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
@@ -426,3 +426,16 @@ f-seasic25-25105 | dois gabaritos para o cargo: Assistente Social - 1 // Assiste
 f-tcepe-2fef1 | dois gabaritos para o cargo: Auditor de Controle Externo - Contas Públicas de Saúde - 1 - // Auditor de Controle Externo - Contas Públicas de Saúde - 2 -
 f-sesmt23-e412b | 7 questões de 80; última: adjetivo sublinhado é classificado como adjetivo de relação.
 f-nittrans25-9a230 | dois gabaritos para o cargo: Assistente Administrativo - 1 - Turno Manhã // Assistente Administrativo - 2 - Turno Manhã
+f-seducmt25-9f864 | 4> / Juliana, estudante do 6º ano do Ensino F<312,9> / Legislação Básica da Educação e Diretriz<43,13> / comportamento, como retraimento e evitaç<312,9> / 1 (M1CDPG0100_01) De acordo com o artigo<43,9> / Criança e do Adolescente), após esgotada<312,9> / Com base nos artigos 27 e 28 da Lei Bras<43,9>
+f-pbhadministrativo23-b3301 | gabarito ilegível
+f-dnit23-6d69a | ostila de Noções de Correição aborda<312,9> / administrativas praticadas por pessoas j<312,9> / 1<43,9> / 12.846/2013 (conhecida como Lei Anticorr<312,9> / O Sistema de Correição do Poder Executiv<43,9> / pelo Decreto nº 5.480/2005, é composto p<43,9> / prevenção e apuração de irregularidades.<43,9>
+f-cgesp2025-876f4 | cargo não achado no gabarito: Auditor Estadual de Controle CGE - Tecnologia da Informação  0.78 // Auditor Estadual de Controle CGE - Tecnologia da Informação  0.78 // Auditor Estadual de Controle CGE - Contabilidade Pública e F 0.36
+f-amazul-641f4 | cargo não achado no gabarito: Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.78 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.38 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.36
+f-amazul-4e398 | cargo não achado no gabarito: Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.78 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.42 // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  0.42
+f-alero25-0a81f | dois gabaritos para o cargo: Assistente Legislativo - Sem especialidade - 1 - Turno Manhã // Assistente Legislativo - Técnico em Logística - 1 - Turno Ma
+f-smfrj-apo-72c37 | dois gabaritos para o cargo: Analista de Planejamento e Orçamento (APO) - TIPO 1 - MANHÃ // Analista de Planejamento e Orçamento (APO) - TIPO 1 - TARDE
+f-mpes25promotor-ba6d8 | A SUBSTITUTO DO MPES<164,9> / PROVA DE TRIBUNA<164,9> / Prova de Tribuna do Grupo III<48,16> / Tema transversal<48,11> / 24 de setembro de 2026<48,13> / Manhã | Início às 8h | Horário de Brasíl<48,11> / Caio, Promotor de Justiça no diminuto Mu<48,11> / diferentes investigações em curso, relat<48,11>
+f-dpgerj2023-35f3a | Convenções que ten<103,11> / decreto (Ex: Convenções da OIT 97, 169, <121,11> / b) Protocolos internacionais que sejam a<103,11> / brasileira<121,11> / c) Carta da ONU (recepcionada pelo Decre<103,11> / Os materiais (códigos e vade mecum) que <85,11> / na sua parte final devem ter essas parte<85,11>
+f-sesmt23-24271 | MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>
+f-fhemig23-408eb | cargo não achado no gabarito: AGAS - Assistente Social - I - TIPO 1 0.54 // MED - Ginecologia e Obstetrícia - III - TIPO 1 0.37 // FUNDAÇÃO HOSPITALAR DO ESTADO DE MINAS GERAIS – FHEMIG TOS - 0.37
+f-fhemig23-fd6fd | cargo não achado no gabarito: PENF - Enfermeiro (30 Horas) - IV - TIPO 1 0.54 // PENF - Enfermeiro (40 Horas) - IV - TIPO 1 0.54 // PENF - Técnico de Enfermagem (30 Horas) - II - TIPO 1 0.51

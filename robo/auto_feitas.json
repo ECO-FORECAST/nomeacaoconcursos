@@ -11711,7 +11711,7 @@
 "q": 60
 },
 "f-pms2026-6b596": {
-"v": "f1",
+"v": "f2",
 "n": 70,
 "im": 5,
 "pg": 2,
@@ -11890,6 +11890,296 @@
 "v": "f1",
 "n": 100,
 "im": 7,
+"pg": 3,
+"q": 100
+},
+"f-pgmcmrio-673fa": {
+"v": "f2",
+"n": 80,
+"im": 0,
+"pg": 1,
+"q": 80
+},
+"f-seducmt25-9f864": {
+"v": "f2",
+"e": "20 questões de 50; última: ------------------------------------------------- Realização || CONCURSO PÚBLICO PARA O CARGO DE PROFESS<43,7> / Módulo I Conhecimentos Didático- 3 (M1CD<43,14> / Pedagógicos Generalistas Os professores <43,14> / Juliana, estudante do 6º ano do Ensino F<312,9> / Legislação Básica da Educação e Diretriz<43,13> / comportamento, como retraimento e evitaç<312,9> / 1 (M1CDPG0100_01) De acordo com o artigo<43,9> / Criança e do Adolescente), após esgotada<312,9> / Com base nos artigos 27 e 28 da Lei Bras<43,9>"
+},
+"f-smacanaacarajas24-12f3b": {
+"v": "f2",
+"n": 60,
+"im": 6,
+"pg": 3,
+"q": 60
+},
+"f-smacanaacarajas24-1d815": {
+"v": "f2",
+"n": 50,
+"im": 2,
+"pg": 1,
+"q": 50
+},
+"f-pbhadministrativo23-b3301": {
+"v": "f2",
+"e": "gabarito ilegível"
+},
+"f-cprm-a4b99": {
+"v": "f2",
+"n": 70,
+"im": 3,
+"pg": 2,
+"q": 70
+},
+"f-sesto26-d6f24": {
+"v": "f2",
+"n": 60,
+"im": 2,
+"pg": 1,
+"q": 60
+},
+"f-sesto26-bfa39": {
+"v": "f2",
+"n": 60,
+"im": 1,
+"pg": 1,
+"q": 60
+},
+"f-dnit23-6d69a": {
+"v": "f2",
+"e": "40 questões de 80; última: ativos entre esses sistemas, assinale a alternativa correta: || DEPARTAMENTO NACIONAL DE INFRAESTRUTURA <43,6> / Noções de Correição 4<43,14> / A apostila de Noções de Correição aborda<312,9> / administrativas praticadas por pessoas j<312,9> / 1<43,9> / 12.846/2013 (conhecida como Lei Anticorr<312,9> / O Sistema de Correição do Poder Executiv<43,9> / pelo Decreto nº 5.480/2005, é composto p<43,9> / prevenção e apuração de irregularidades.<43,9>"
+},
+"f-navbrasil26-8aa2c": {
+"v": "f2",
+"n": 70,
+"im": 8,
+"pg": 3,
+"q": 70
+},
+"f-cgesp2025-876f4": {
+"v": "f2",
+"e": "cargo não achado no gabarito: Auditor Estadual de Controle CGE - Tecnologia da Informação  0.78 // Auditor Estadual de Controle CGE - Tecnologia da Informação  0.78 // Auditor Estadual de Controle CGE - Contabilidade Pública e F 0.36"
+},
+"f-trt13-67d60": {
+"v": "f2",
+"n": 70,
+"im": 5,
+"pg": 0,
+"q": 70
+},
+"f-semefnovaiguacu-b7bd8": {
+"v": "f2",
+"n": 100,
+"im": 3,
+"pg": 0,
+"q": 100
+},
+"f-tjseservidor23-7409a": {
+"v": "f2",
+"n": 70,
+"im": 1,
+"pg": 5,
+"q": 70
+},
+"f-ebserh26-30772": {
+"v": "f2",
+"n": 60,
+"im": 0,
+"pg": 1,
+"q": 60
+},
+"f-amazul-641f4": {
+"v": "f2",
+"e": "cargo não achado no gabarito: Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.78 // Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.38 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.36"
+},
+"f-amazul-4e398": {
+"v": "f2",
+"e": "cargo não achado no gabarito: Especialista em Desenvolvimento de Tecnologia Nuclear e Defe 0.78 // Analista em Desenvolvimento de Tecnologia Nuclear e Defesa - 0.42 // Técnico em Desenvolvimento de Tecnologia Nuclear e Defesa -  0.42"
+},
+"f-alema23-cc04f": {
+"v": "f2",
+"n": 60,
+"im": 2,
+"pg": 0,
+"q": 60
+},
+"f-mpes26-b6d63": {
+"v": "f2",
+"n": 60,
+"im": 6,
+"pg": 1,
+"q": 60
+},
+"f-prefsjc-educacao23-c2096": {
+"v": "f2",
+"n": 70,
+"im": 0,
+"pg": 0,
+"q": 70
+},
+"f-trf1servidor24-e22e6": {
+"v": "f2",
+"n": 80,
+"im": 3,
+"pg": 1,
+"q": 80
+},
+"f-prefsjc-sa-c3-bade23-b3499": {
+"v": "f2",
+"n": 70,
+"im": 3,
+"pg": 0,
+"q": 70
+},
+"f-alero25-0a81f": {
+"v": "f2",
+"e": "dois gabaritos para o cargo: Assistente Legislativo - Sem especialidade - 1 - Turno Manhã // Assistente Legislativo - Técnico em Logística - 1 - Turno Ma"
+},
+"f-smfrj-apo-72c37": {
+"v": "f2",
+"e": "dois gabaritos para o cargo: Analista de Planejamento e Orçamento (APO) - TIPO 1 - MANHÃ // Analista de Planejamento e Orçamento (APO) - TIPO 1 - TARDE"
+},
+"f-mpu2025-d268c": {
+"v": "f2",
+"n": 80,
+"im": 6,
+"pg": 2,
+"q": 80
+},
+"f-mpu2025-f1b51": {
+"v": "f2",
+"n": 80,
+"im": 6,
+"pg": 2,
+"q": 80
+},
+"f-mpes25promotor-ba6d8": {
+"v": "f2",
+"e": "0 questões de 100; última:  || EDITAL Nº 01/2025 –CONCURSO PÚBLICO PARA<164,9> / JUSTIÇA SUBSTITUTO DO MPES<164,9> / PROVA DE TRIBUNA<164,9> / Prova de Tribuna do Grupo III<48,16> / Tema transversal<48,11> / 24 de setembro de 2026<48,13> / Manhã | Início às 8h | Horário de Brasíl<48,11> / Caio, Promotor de Justiça no diminuto Mu<48,11> / diferentes investigações em curso, relat<48,11>"
+},
+"f-semevitoria24-b65bb": {
+"v": "f2",
+"n": 60,
+"im": 14,
+"pg": 0,
+"q": 60
+},
+"f-prefsjceducacao25-b0eb1": {
+"v": "f2",
+"n": 70,
+"im": 4,
+"pg": 7,
+"q": 70
+},
+"f-trt24-00c7e": {
+"v": "f2",
+"n": 60,
+"im": 4,
+"pg": 4,
+"q": 60
+},
+"f-prefeiturademacae26-5826d": {
+"v": "f2",
+"n": 80,
+"im": 0,
+"pg": 2,
+"q": 80
+},
+"f-prefeiturademacae26-552e9": {
+"v": "f2",
+"n": 80,
+"im": 1,
+"pg": 3,
+"q": 80
+},
+"f-dpgerj2023-35f3a": {
+"v": "f2",
+"e": "0 questões de 90; última:  || 9) Pontos do concurso<85,11> / Alguns exemplos de materiais que podem s<85,11> / a) Pactos, Tratados e Convenções que ten<103,11> / decreto (Ex: Convenções da OIT 97, 169, <121,11> / b) Protocolos internacionais que sejam a<103,11> / brasileira<121,11> / c) Carta da ONU (recepcionada pelo Decre<103,11> / Os materiais (códigos e vade mecum) que <85,11> / na sua parte final devem ter essas parte<85,11>"
+},
+"f-seemg23-26b70": {
+"v": "f2",
+"n": 50,
+"im": 3,
+"pg": 0,
+"q": 50
+},
+"f-seemg23-152af": {
+"v": "f2",
+"n": 50,
+"im": 0,
+"pg": 1,
+"q": 50
+},
+"f-sesmt23-2340d": {
+"v": "f2",
+"n": 80,
+"im": 6,
+"pg": 3,
+"q": 80
+},
+"f-sesmt23-82f6c": {
+"v": "f2",
+"n": 80,
+"im": 5,
+"pg": 3,
+"q": 80
+},
+"f-sesmt23-24271": {
+"v": "f2",
+"e": "79 questões de 80; última:  uma semana sem se alimentar adequadamente.\nNesse caso, você || SECRETARIA DE ESTADO DE SAÚDE DO MATO GR<43,6> / 4<312,9> / C ONHECIMENTOS G ERAIS<43,16> / Analise a frase a seguir.<312,9> / Língua Portuguesa<43,14> / É claro que a justiça, sendo cega, não v<312,9> / cora. (Machado de Assis)<312,9> / 1 As opções a seguir apresentam formas d<43,9> / Leia o texto a seguir. sem modificação d<43,9>"
+},
+"f-tjms24-64b71": {
+"v": "f2",
+"n": 60,
+"im": 0,
+"pg": 2,
+"q": 60
+},
+"f-smsnovaiguacu-af44a": {
+"v": "f2",
+"n": 40,
+"im": 4,
+"pg": 2,
+"q": 40
+},
+"f-fhemig23-408eb": {
+"v": "f2",
+"e": "cargo não achado no gabarito: AGAS - Assistente Social - I - TIPO 1 0.54 // MED - Ginecologia e Obstetrícia - III - TIPO 1 0.37 // FUNDAÇÃO HOSPITALAR DO ESTADO DE MINAS GERAIS – FHEMIG TOS - 0.37"
+},
+"f-fhemig23-fd6fd": {
+"v": "f2",
+"e": "cargo não achado no gabarito: PENF - Enfermeiro (30 Horas) - IV - TIPO 1 0.54 // PENF - Enfermeiro (40 Horas) - IV - TIPO 1 0.54 // PENF - Técnico de Enfermagem (30 Horas) - II - TIPO 1 0.51"
+},
+"f-rfb22-ee93e": {
+"v": "f2",
+"n": 60,
+"im": 0,
+"pg": 0,
+"q": 60
+},
+"f-tcesc26-dcfb6": {
+"v": "f2",
+"n": 100,
+"im": 4,
+"pg": 2,
+"q": 100
+},
+"f-aleam25-3d583": {
+"v": "f2",
+"n": 80,
+"im": 2,
+"pg": 3,
+"q": 80
+},
+"f-alesc24-e24e8": {
+"v": "f2",
+"n": 80,
+"im": 1,
+"pg": 1,
+"q": 80
+},
+"f-tcepa24-a4c78": {
+"v": "f2",
+"n": 100,
+"im": 3,
 "pg": 3,
 "q": 100
 }
