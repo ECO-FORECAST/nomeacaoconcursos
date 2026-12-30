@@ -3810,6 +3810,22 @@
 "b": 551800
 },
 {
+"arq": "a-previc2010-c6",
+"nome": "Cebraspe, 2010, PREVIC, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "PREVIC",
+"ano": 2010,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/PREVIC2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PREVIC2010/arquivos/PREVIC10_CB_002_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 552600
+},
+{
 "arq": "a-trf6-24-c4",
 "nome": "Cebraspe, 2025, Tribunal Regional Federal da 6ª Região, Analista Judiciário, Apoio Especializado, Arquitetura",
 "banca": "Cebraspe",
@@ -3823,8 +3839,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_004_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 68,
+"total": 70,
 "b": 400800
+},
+{
+"arq": "a-sefin-fortaleza-ce-23-c2",
+"nome": "Cebraspe, 2023, Secretaria das Finanças de Fortaleza (Ceará), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria das Finanças de Fortaleza (Ceará)",
+"ano": 2023,
+"dt": "2023-08-18",
+"cargo": "Conhecimentos básicos",
+"at": "Fiscal",
+"pag": "https://www.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+"car": "Fiscal",
+"uf": "Ceará",
+"total": 100,
+"b": 553800
 },
 {
 "arq": "a-trt8-22-c16",
@@ -3840,8 +3872,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRT8_22/arquivos/759_TRT8_016_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 35,
+"total": 40,
 "b": 247200
+},
+{
+"arq": "a-trf6-24-c13",
+"nome": "Cebraspe, 2025, Tribunal Regional Federal da 6ª Região, Analista Judiciário, Apoio Especializado, Governança e Gestão de Tecnologia da Informação",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Federal da 6ª Região",
+"ano": 2025,
+"dt": "2025-02-17",
+"cargo": "Analista Judiciário, Apoio Especializado, Governança e Gestão de Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRF6_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRF6_24/arquivos/034_TRF6_013_01.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 554400
 },
 {
 "arq": "a-cpnuje-24-c20",
@@ -3873,8 +3922,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/UNE_AL_26/arquivos/0E621058417426CE958867D049F56817DBE0D2804FF92D7D812119A8EA94AC85.pdf",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 68,
+"total": 70,
 "b": 535800
+},
+{
+"arq": "a-tc-df-23-c3-3",
+"nome": "Cebraspe, 2024, Tribunal de Contas do Distrito Federal, Auditor de Controle Externo, Área Especializada, Especialidade Tecnologia da Informação, Orientação Sistemas de TI",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Distrito Federal",
+"ano": 2024,
+"dt": "2024-01-19",
+"cargo": "Auditor de Controle Externo, Área Especializada, Especialidade Tecnologia da Informação, Orientação Sistemas de TI",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TC_DF_23",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_003_01_COM_JUSTIFICATIVA.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Distrito Federal",
+"total": 65,
+"b": 554000
 },
 {
 "arq": "a-pref-maringa-22-ns-c17",
@@ -3890,7 +3956,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_MARINGA_22_NS/arquivos/743_PREF_DE_MARINGA_017_01.PDF",
 "car": "Prefeituras",
 "uf": "Nacional",
-"total": 23,
+"total": 25,
 "b": 240600
 },
 {
@@ -3911,6 +3977,22 @@
 "b": 448600
 },
 {
+"arq": "a-fnde-24-pss-analista-5f33a",
+"nome": "Cebraspe, 2024, Fundo Nacional de Desenvolvimento da Educação (FNDE), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+"ano": 2024,
+"dt": "2024-10-16",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/FNDE_24_PSS_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FNDE_24_PSS_ANALISTA/arquivos/997_FNDEANALISTA_CB1_01.PDF",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 554200
+},
+{
 "arq": "a-ebserh-18-assistencial-c35",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Fisioterapeuta, Fisioterapia Cardiovascular",
 "banca": "Cebraspe",
@@ -3928,6 +4010,22 @@
 "b": 146000
 },
 {
+"arq": "a-pf-25-c17",
+"nome": "Cebraspe, 2025, Polícia Federal, Papiloscopista Policial Federal",
+"banca": "Cebraspe",
+"org": "Polícia Federal",
+"ano": 2025,
+"dt": "2025-08-20",
+"cargo": "Papiloscopista Policial Federal",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PF_25",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/106_PF_017_01.pdf",
+"car": "Polícia Federal",
+"uf": "Nacional",
+"total": 24,
+"b": 555200
+},
+{
 "arq": "a-see-pe-22-c4",
 "nome": "Cebraspe, 2022, Secretaria de Educação de Pernambuco, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -3940,8 +4038,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEE_PE_22/arquivos/736_SEEPEANALISTAASSISTENTE_CG2_01.PDF",
 "car": "Educação",
 "uf": "Pernambuco",
-"total": 70,
+"total": 50,
 "b": 236600
+},
+{
+"arq": "a-trt8-15-c9",
+"nome": "Cebraspe, 2015, Tribunal Regional do Trabalho da 8ª Região, Analista Judiciário, Apoio Especializado, Psicologia",
+"banca": "Cebraspe",
+"org": "Tribunal Regional do Trabalho da 8ª Região",
+"ano": 2015,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Psicologia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRT8_15",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRT8_15/arquivos/231TRT8_009_01.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 552800
 },
 {
 "arq": "a-infrasa-26-analista-c1",
@@ -3961,6 +4076,23 @@
 "b": 510200
 },
 {
+"arq": "a-embrapa-24-o40000237-2",
+"nome": "Cebraspe, 2025, Embrapa, Analista",
+"banca": "Cebraspe",
+"org": "Embrapa",
+"ano": 2025,
+"dt": "2025-04-29",
+"cargo": "Analista",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/EMBRAPA_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_061_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 30,
+"b": 555000
+},
+{
 "arq": "a-ipaam-25-c2",
 "nome": "Cebraspe, 2026, Instituto de Proteção Ambiental do Amazonas (Ipaam), Analista Ambiental, Análise de Sistemas",
 "banca": "Cebraspe",
@@ -3974,8 +4106,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amazonas",
-"total": 40,
+"total": 50,
 "b": 516600
+},
+{
+"arq": "a-funpresp-21-c2",
+"nome": "Cebraspe, 2022, Funpresp-Exe, Analista de Previdência Complementar, Atuária",
+"banca": "Cebraspe",
+"org": "Funpresp-Exe",
+"ano": 2022,
+"dt": "2022-02-23",
+"cargo": "Analista de Previdência Complementar, Atuária",
+"nivel": "Superior",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/FUNPRESP_21",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_21/arquivos/648_FUNPRESP_EXE_002_01.PDF",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 70,
+"b": 553000
 },
 {
 "arq": "a-cau-br-23-c6",
@@ -4008,7 +4157,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/038_ANM_007_01.PDF",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 64,
+"total": 70,
 "b": 410800
 },
 {
@@ -4029,6 +4178,23 @@
 "b": 360800
 },
 {
+"arq": "a-cnmp-23-c3-2",
+"nome": "Cebraspe, 2023, Conselho Nacional do Ministério Público, Analista do CNMP, Apoio Técnico Especializado, Comunicação Social",
+"banca": "Cebraspe",
+"org": "Conselho Nacional do Ministério Público",
+"ano": 2023,
+"dt": "2023-05-12",
+"cargo": "Analista do CNMP, Apoio Técnico Especializado, Comunicação Social",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/CNMP_23",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/814_CNMP_003_01.PDF",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"b": 553600
+},
+{
 "arq": "a-apex-brasil-22-1-c5",
 "nome": "Cebraspe, 2022, ApexBrasil, Tecnologia da Informação e Comunicação (TIC), Infraestrutura e Operações de TIC",
 "banca": "Cebraspe",
@@ -4041,8 +4207,56 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/APEX_BRASIL_22_1/arquivos/710_APEX_BRASIL_005_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 225400
+},
+{
+"arq": "a-embrapa-24-6f7de",
+"nome": "Cebraspe, 2025, Embrapa, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Embrapa",
+"ano": 2025,
+"dt": "2025-04-29",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/EMBRAPA_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_C17_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 30,
+"b": 554800
+},
+{
+"arq": "a-bdmg-24-59e96",
+"nome": "Cebraspe, 2025, Banco de Desenvolvimento de Minas Gerais (BDMG), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco de Desenvolvimento de Minas Gerais (BDMG)",
+"ano": 2025,
+"dt": "2025-04-11",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BDMG_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BDMG_24/arquivos/031_BDMG_CG1_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Minas Gerais",
+"total": 48,
+"b": 554600
+},
+{
+"arq": "a-ifb2010-c12",
+"nome": "Cebraspe, 2010, INSTITUTO FEDERAL, Tipo I",
+"banca": "Cebraspe",
+"org": "INSTITUTO FEDERAL",
+"ano": 2010,
+"dt": "",
+"cargo": "Tipo I",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/IFB2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/IFB2010/arquivos/IFB10_012_16.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"total": 70,
+"b": 552400
 },
 {
 "arq": "a-fub-25-c3",
@@ -4058,7 +4272,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_003_01.pdf",
 "car": "Educação",
 "uf": "Nacional",
-"total": 64,
+"total": 70,
 "b": 473400
 },
 {
@@ -4075,8 +4289,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MCTI_LNA_23_TECNOLOGISTA/arquivos/941_LNA_TECNOLOGISTA_001_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 40,
+"total": 50,
 "b": 356400
+},
+{
+"arq": "a-anp-22-pss-c6",
+"nome": "Cebraspe, 2022, Agência Nacional do Petróleo (ANP), Atividades de Regulação de Novas Atribuições III",
+"banca": "Cebraspe",
+"org": "Agência Nacional do Petróleo (ANP)",
+"ano": 2022,
+"dt": "2022-10-31",
+"cargo": "Atividades de Regulação de Novas Atribuições III",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANP_22_PSS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 70,
+"b": 553400
 },
 {
 "arq": "a-embrapa-24-o40000202",
@@ -4109,7 +4339,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/038_ANM_008_01.PDF",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 58,
+"total": 70,
 "b": 411000
 },
 {
@@ -4126,7 +4356,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_21/arquivos/606_SEDUC_AL_011_01.PDF",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 53,
+"total": 70,
 "b": 193600
 },
 {
@@ -4160,7 +4390,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEPLAG_AL_26_ESPECIALISTA/arquivos/9F4D4873A5553A00DEF0D6D3E6100B367821EF1E2766424A6544AB7F0D3FD9C4.pdf",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 69,
+"total": 70,
 "b": 534000
 },
 {
@@ -4176,7 +4406,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/UNIVESP_25_PSS/arquivos/082_UNIVESP_PSS_005_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 23,
+"total": 25,
 "b": 459400
 },
 {
@@ -4193,8 +4423,24 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ASSISTENCIAL/arquivos/394_EBSERHASSISTENCIAL011__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 55,
+"total": 60,
 "b": 140800
+},
+{
+"arq": "a-petrobras-21-ns-c21",
+"nome": "Cebraspe, 2022, Petrobras, Engenharia Naval",
+"banca": "Cebraspe",
+"org": "Petrobras",
+"ano": 2022,
+"dt": "2022-03-23",
+"cargo": "Engenharia Naval",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/PETROBRAS_21_NS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_021_01.PDF",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 553200
 },
 {
 "arq": "a-finep-23-c1",
@@ -4210,8 +4456,25 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_001_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 339400
+},
+{
+"arq": "a-seduc-pi-25-professor-c12",
+"nome": "Cebraspe, 2026, Secretaria de Educação do Piauí, Professor da Educação Básica - Disciplina: Português",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Piauí",
+"ano": 2026,
+"dt": "2026-04-24",
+"cargo": "Professor da Educação Básica - Disciplina: Português",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_PI_25_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_PI_25_PROFESSOR/arquivos/44DB7B7B86AFE59891B2C843637D8BBD2F2CBAEB9F7747874B4F8223B6FBEF85.pdf",
+"car": "Educação",
+"uf": "Piauí",
+"total": 35,
+"b": 555400
 },
 {
 "arq": "a-semed-aracaju-24-c5",

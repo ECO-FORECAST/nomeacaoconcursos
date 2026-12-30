@@ -1,21 +1,21 @@
 faxina: {}
-4917 na lista, 2479 lidas, 2101 aprovadas, 101906 questões, 354 com recorte do caderno, 294 com a página do caderno, 45 na leitura nova
+4917 na lista, 2489 lidas, 2117 aprovadas, 102880 questões, 528 com recorte do caderno, 420 com a página do caderno, 85 na leitura nova
 59 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 34 parte geral junto (texto de terceiros): português nos itens 
-20 sobrou pouco: #
+19 sobrou pouco: #
 6 a-itaipu-#-c# | aviso da banca: nenhum //    # itens; # anul
 6 nança, e a ação (iv) é de caráter ambiental. CONHECIMENTOS E
-5 a-trf#-#-c# | aviso da banca: nenhum //    # itens; # anulad
 5 a-agsus-#-sesmt-c# | aviso da banca: nenhum //    gabarito i
-4 a-petrobras-#-ns-c# | aviso da banca: nenhum //    # itens; 
 4 a-agsus-#-ec-c# | aviso da banca: nenhum //    gabarito ileg
-3 a-pf-#-c# | aviso da banca: nenhum //    # itens; # anulados
+4 a-trf#-#-c# | aviso da banca: nenhum //    # itens; # anulad
+3 a-petrobras-#-ns-c# | aviso da banca: nenhum //    # itens; 
 3 a-dataprev-#-c# | aviso da banca: nenhum //    # itens; # an
 3 gabarito preliminar
 3 a-fub-#-c# | aviso da banca: nenhum //    # itens; # anulado
 3  e o artesão. CEBRASPE – SEBRAE – Edital: # CONHECIMENTOS ES
 3 a-slu-df-#-c# | aviso da banca: nenhum //    # itens; # anul
 2 a-tce-sc-#-auditor-c# | aviso da banca: nenhum //    # itens
+2 a-pf-#-c# | aviso da banca: nenhum //    # itens; # anulados
 2 a-pc-df-#-adm-c# | aviso da banca: nenhum //    # itens; # a
 2 a-embrapa-#-o# | aviso da banca: nenhum //    # itens; # anu
 2 a-dpdf-#-analista-c# | aviso da banca: nenhum //    # itens;
@@ -39,7 +39,6 @@ faxina: {}
 2 gabarito ilegível
 2 cargo não achado no gabarito: Analista em Desenvolvimento de
 1  es, com #,# mm de espessura e até #,# m² de área.; colunas 
-1 a-funpresp-#-c# | aviso da banca: nenhum //    # itens; # an
 1 class Easy {'", "item #: 'WITH RECURSIVE t(n) AS ('", "item 
 1 ha que seja uma variável aleatória contínua com'", "item #: 
 1 e entrada, o módulo da admitância de entrada de'", "item #: 
@@ -60,12 +59,9 @@ faxina: {}
 1 '", "item #: # alternativas: 'mar que a estatística \\x# \\x
 1 a-trf#-#-servidor-c# | aviso da banca: nenhum //    # itens;
 1 a-pc-se-#-c# | aviso da banca: nenhum //    # itens; # anula
+1 tens; # anulados; # comentados; problemas: ["item #: 'r igua
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
-a-trf6-24-c13 | ort java.io.*; class Easy {'", "item 111: 'WITH RECURSIVE t(n) AS ('", "item 112: 'ido em PostgreSQL 17, será o seguinte. resultado -----------'", "item 113: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'", "item 114: '. SET @ROWID ON IBGE = 3170206; DEL ON TABCIDADES IN @ROWID;'"] 5
-a-pf-25-c17 | iso da banca: nenhum //    24 itens; 1 anulados; 0 comentados; problemas: ["item 105: 'omponentes eletrônicos, a corrente I e a tensão V, para cada'", "item 106: 'inicial da partícula for diferente de zero, o seu período de'", "item 107: 'Se uma tensão V for aplicada entre os terminais A e B do'"] 3
-a-funpresp-21-c2 | problemas: ["item 59: '3 q 50 = 0,45.'", "item 76: 'a reserva matemática considerando-se a idade de \\x04 \\x05 \\x06 \\x05 1 é:'", "item 80: comando 'n n (xy) + n'", "item 89: 'i 2 < i 3 .'", "item 90: 'i 1 < i 2 .'", "item 92: '.'", "item 93: '.'", "item 96: comando 'm'", "item 97: comando 'm'"] 9
-a-seduc-pi-25-professor-c12 | sobrou pouco: 4
 a-trf6-24-c22 | --------'", "item 103: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'", "item 104: 'ue os próximos itens, relativos aos serviços de autenticação'", "item 105: comando 'Keycloak e OAuth 2.0.'", "item 106: comando 'Keycloak e OAuth 2.0.'", "item 107: comando 'Keycloak e OAuth 2.0.'"] 8
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
 a-agsus-26-rd-c54 |                                                GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C54 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão'
@@ -326,8 +322,6 @@ a-agsus-26-rd-c34 |                                                    GABARITO 
 a-stj-24-c11 | : ["item 84: 'ores positivos. Nesse caso, a máxima tensão de cisalhamento,'", "item 87: 'A equação da linha elástica de uma viga submetida à flexão,'", "item 88: 'O elemento de tensão na figura a seguir mostra as tensões'", "item 94: 'seguir, os componentes da aceleração no ponto A sejam dados,'"] 4
 a-itaipu-23-c16 | item 43: 1 alternativas: ' geral da equação diferencial dada é \\x06 \\x05'", "item 44: 1 alternativas: 'ro de massa ! do poste está no ponto \\x08 \\x07'", "item 45: 1 alternativas: 'ante presente no tanque é igual a 30 kg.'", "item 46: 2 alternativas: ' fatores de contração e(ou) de extensão.'"] 4
 a-sebrae-24-psi-c1-3 | , 6, 8, 10] //    46 itens; 0 anulados; 0 comentados; problemas: ['parte geral junto (texto de terceiros): português nos itens [4] a [34]; dizer ini na ficha. as poderão ser utilizados para rascunho. -- PROVA OBJETIVA -LÍNGUA PORTUGUESA Questão 2 Os aspectos conteudísticos e relacionais da comun'] 1
-a-anp-22-pss-c6 | emas: ["item 61: 'bem, a curva de Engel do bem \\x06 será uma reta com coeficiente'", "item 69: '#\\x1e\\x1a ௧ \\x1f \\x08 2,5.'", "item 74: 'Var \\x06\\x03 + \\x02\\x08 < 5 .'", "item 75: 'A média de \\x02 é igual a 1.'", "item 115: 'exports. Environmental and economic impacts of crude oil and'"] 5
-a-petrobras-21-ns-c21 | anca: nenhum //    70 itens; 11 anulados; 0 comentados; problemas: ["item 87: 'p 3 – b p m3 )/12, em que (b) é a boca, (p) é o pontal, (b )'", "item 88: 'ngular oca), pela relação W = I/(p/2) = (bp 3 \\uf02d b p m3 )/6p,'", "item 98: 'a equação F = (1+ c/d) × 52,5 × (Vsenα) 2 × A e pela equação'"] 3
 a-antt-23-c1 | itens [26] a [107]; dizer ini na ficha. derão ser utilizados para rascunho. -- PROVA OBJETIVA -- -- CONHECIMENTOS ESPECÍFICOS -Julgue os próximos itens, em relação a aprendizado supervi', "item 9: comando 'ESPECÍFICOS --'", "item 49: ' de depreciação C – Depreciação acumulada Valor de R$ 45.000'"] 3
 a-pc-ma-17-apc-c5 | 0 kg e era pilotada por um motociclista cuja massa[28] / 80 kg.[28] / Figura I[144]', "item 23: 5 alternativas: 'm que foi inserido no ambiente descrito.'", "item 24: 5 alternativas: 'ambiente fechado, em condição isocórica.'", "item 25: 5 alternativas: 'nte à situação descrita no texto 5A1BBB.'"] 4
 a-ansa-26-c19 | turado. PROGRAM Lampada VAR'", "item 67: 'eve ser gravado em um CLP. |------[ ]------[ ]------( )----|'", "item 68: comando 'Rele1 Rele2 Lampada'", "item 69: comando 'Rele1 Rele2 Lampada'", "item 84: 'i E = 1 mA.'", "item 85: 'i C = 0,5 mA.'", "item 86: 'α = 1/50.'", "item 87: 'Se C = 1, F = 0.'"] 8

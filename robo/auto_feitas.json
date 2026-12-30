@@ -56,23 +56,31 @@
 "q": 75
 },
 "a-cpnuje-24-c20": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-ebserh-18-assistencial-c35": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 6,
 "q": 60
 },
 "a-ipaam-25-c2": {
-"v": "2",
-"fora": 10,
-"q": 40
+"v": "4",
+"n": 50,
+"im": 1,
+"pg": 8,
+"q": 50
 },
 "a-pref-cachoeiro-24-c21": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 40,
+"im": 0,
+"pg": 0,
 "q": 40
 },
 "a-emap-18-c10": {
@@ -129,23 +137,32 @@
 "q": 70
 },
 "a-trf6-24-c13": {
-"v": "2",
-"e": "a-trf6-24-c13 | aviso da banca: nenhum //    70 itens; 2 anulados; 0 comentados; problemas: [\"item 108: 'import java.io.*; class Easy {'\", \"item 111: 'WITH RECURSIVE t(n) AS ('\", \"item 112: 'ido em PostgreSQL 17, será o seguinte. resultado -----------'\", \"item 113: 'GE. SET @COLUMN = IBGE DROP COLUMN ON TABCIDADES IN @COLUMN;'\", \"item 114: '. SET @ROWID ON IBGE = 3170206; DEL ON TABCIDADES IN @ROWID;'\"] 5"
+"v": "4",
+"n": 70,
+"im": 9,
+"pg": 0,
+"q": 70
 },
 "a-embrapa-24-o40002139": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 30,
+"im": 0,
+"pg": 0,
 "q": 30
 },
 "a-infrasa-26-analista-c1": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 0,
 "q": 60
 },
 "a-anm-24-c7": {
-"v": "2",
-"fora": 6,
-"q": 64
+"v": "4",
+"n": 70,
+"im": 6,
+"pg": 0,
+"q": 70
 },
 "a-fub-18-c12": {
 "v": "4",
@@ -197,27 +214,39 @@
 "q": 50
 },
 "a-trf6-24-c4": {
-"v": "2",
-"fora": 1,
-"q": 68
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 1,
+"q": 70
 },
 "a-une-al-26-c1": {
-"v": "2",
-"fora": 0,
-"q": 68
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 0,
+"q": 70
 },
 "a-pf-25-c17": {
-"v": "2",
-"e": "a-pf-25-c17 | aviso da banca: nenhum //    24 itens; 1 anulados; 0 comentados; problemas: [\"item 105: 'omponentes eletrônicos, a corrente I e a tensão V, para cada'\", \"item 106: 'inicial da partícula for diferente de zero, o seu período de'\", \"item 107: 'Se uma tensão V for aplicada entre os terminais A e B do'\"] 3"
+"v": "4",
+"n": 24,
+"im": 7,
+"pg": 0,
+"q": 24
 },
 "a-funpresp-21-c2": {
-"v": "2",
-"e": "a-funpresp-21-c2 | aviso da banca: nenhum //    70 itens; 0 anulados; 0 comentados; problemas: [\"item 59: '3 q 50 = 0,45.'\", \"item 76: 'a reserva matemática considerando-se a idade de \\\\x04 \\\\x05 \\\\x06 \\\\x05 1 é:'\", \"item 80: comando 'n n (xy) + n'\", \"item 89: 'i 2 < i 3 .'\", \"item 90: 'i 1 < i 2 .'\", \"item 92: '.'\", \"item 93: '.'\", \"item 96: comando 'm'\", \"item 97: comando 'm'\"] 9"
+"v": "4",
+"n": 70,
+"im": 16,
+"pg": 0,
+"q": 70
 },
 "a-apex-brasil-22-1-c5": {
-"v": "2",
-"fora": 1,
-"q": 39
+"v": "4",
+"n": 40,
+"im": 1,
+"pg": 0,
+"q": 40
 },
 "a-funpresp-24-exe-c1": {
 "v": "4",
@@ -276,44 +305,60 @@
 "q": 60
 },
 "a-trt8-22-c16": {
-"v": "2",
-"fora": 5,
-"q": 35
+"v": "4",
+"n": 40,
+"im": 1,
+"pg": 0,
+"q": 40
 },
 "a-pref-maringa-22-ns-c17": {
-"v": "2",
-"fora": 2,
-"q": 23
+"v": "4",
+"n": 25,
+"im": 0,
+"pg": 1,
+"q": 25
 },
 "a-see-pe-22-c4": {
-"v": "2",
-"fora": 0,
-"q": 70
+"v": "4",
+"n": 50,
+"im": 0,
+"pg": 13,
+"q": 50
 },
 "a-cau-br-23-c6": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 0,
 "q": 70
 },
 "a-fub-25-c3": {
-"v": "2",
-"fora": 0,
-"q": 64
+"v": "4",
+"n": 70,
+"im": 4,
+"pg": 0,
+"q": 70
 },
 "a-anm-24-c8": {
-"v": "2",
-"fora": 12,
-"q": 58
+"v": "4",
+"n": 70,
+"im": 3,
+"pg": 9,
+"q": 70
 },
 "a-univesp-25-pss-c0fe7": {
-"v": "2",
-"fora": 2,
-"q": 23
+"v": "4",
+"n": 25,
+"im": 1,
+"pg": 1,
+"q": 25
 },
 "a-seduc-pi-25-professor-c12": {
-"v": "2",
-"fora": 25,
-"e": "sobrou pouco: 4"
+"v": "4",
+"n": 35,
+"im": 3,
+"pg": 31,
+"q": 35
 },
 "a-dpe-ro-21-servidor-c12": {
 "v": "2",
@@ -3132,19 +3177,25 @@
 "q": 43
 },
 "a-embrapa-24-o40000202": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 30,
+"im": 0,
+"pg": 0,
 "q": 30
 },
 "a-seplag-al-26-especialista-c1": {
-"v": "2",
-"fora": 1,
-"q": 69
+"v": "4",
+"n": 70,
+"im": 1,
+"pg": 0,
+"q": 70
 },
 "a-finep-23-c1": {
-"v": "2",
-"fora": 0,
-"q": 39
+"v": "4",
+"n": 40,
+"im": 0,
+"pg": 1,
+"q": 40
 },
 "a-dpdf-20-analista-c9": {
 "v": "2",
@@ -5956,19 +6007,25 @@
 "q": 53
 },
 "a-mcti-lna-23-tecnologista-c1": {
-"v": "2",
-"fora": 10,
-"q": 40
+"v": "4",
+"n": 50,
+"im": 9,
+"pg": 0,
+"q": 50
 },
 "a-seduc-al-21-c11": {
-"v": "2",
-"fora": 17,
-"q": 53
+"v": "4",
+"n": 70,
+"im": 0,
+"pg": 17,
+"q": 70
 },
 "a-ebserh-18-assistencial-c11": {
-"v": "2",
-"fora": 0,
-"q": 55
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 5,
+"q": 60
 },
 "a-semed-aracaju-24-c5": {
 "v": "2",
@@ -8807,17 +8864,25 @@
 "q": 69
 },
 "a-anp-22-pss-c6": {
-"v": "2",
-"e": "a-anp-22-pss-c6 | aviso da banca: nenhum //    70 itens; 1 anulados; 0 comentados; problemas: [\"item 61: 'bem, a curva de Engel do bem \\\\x06 será uma reta com coeficiente'\", \"item 69: '#\\\\x1e\\\\x1a ௧ \\\\x1f \\\\x08 2,5.'\", \"item 74: 'Var \\\\x06\\\\x03 + \\\\x02\\\\x08 < 5 .'\", \"item 75: 'A média de \\\\x02 é igual a 1.'\", \"item 115: 'exports. Environmental and economic impacts of crude oil and'\"] 5"
+"v": "4",
+"n": 70,
+"im": 17,
+"pg": 10,
+"q": 70
 },
 "a-sebrae-25-pse-1-c1-2": {
-"v": "2",
-"fora": 0,
+"v": "4",
+"n": 35,
+"im": 0,
+"pg": 0,
 "q": 35
 },
 "a-petrobras-21-ns-c21": {
-"v": "2",
-"e": "a-petrobras-21-ns-c21 | aviso da banca: nenhum //    70 itens; 11 anulados; 0 comentados; problemas: [\"item 87: 'p 3 – b p m3 )/12, em que (b) é a boca, (p) é o pontal, (b )'\", \"item 88: 'ngular oca), pela relação W = I/(p/2) = (bp 3 \\\\uf02d b p m3 )/6p,'\", \"item 98: 'a equação F = (1+ c/d) × 52,5 × (Vsenα) 2 × A e pela equação'\"] 3"
+"v": "4",
+"n": 70,
+"im": 7,
+"pg": 0,
+"q": 70
 },
 "a-abin-17-c1-2": {
 "v": "2",
@@ -12229,5 +12294,75 @@
 "im": 0,
 "pg": 18,
 "q": 50
+},
+"a-sefin-fortaleza-ce-23-c2": {
+"v": "4",
+"n": 100,
+"im": 18,
+"pg": 1,
+"q": 100
+},
+"a-fnde-24-pss-analista-5f33a": {
+"v": "4",
+"n": 50,
+"im": 0,
+"pg": 0,
+"q": 50
+},
+"a-trt8-15-c9": {
+"v": "4",
+"n": 60,
+"im": 0,
+"pg": 1,
+"q": 60
+},
+"a-cnmp-23-c3-2": {
+"v": "4",
+"n": 70,
+"im": 8,
+"pg": 0,
+"q": 70
+},
+"a-ifb2010-c12": {
+"v": "4",
+"n": 70,
+"im": 4,
+"pg": 0,
+"q": 70
+},
+"a-bdmg-24-59e96": {
+"v": "4",
+"n": 48,
+"im": 15,
+"pg": 6,
+"q": 48
+},
+"a-tc-df-23-c3-3": {
+"v": "4",
+"n": 65,
+"im": 10,
+"pg": 1,
+"q": 65
+},
+"a-previc2010-c6": {
+"v": "4",
+"n": 50,
+"im": 11,
+"pg": 14,
+"q": 50
+},
+"a-embrapa-24-o40000237-2": {
+"v": "4",
+"n": 30,
+"im": 20,
+"pg": 0,
+"q": 30
+},
+"a-embrapa-24-6f7de": {
+"v": "4",
+"n": 30,
+"im": 0,
+"pg": 0,
+"q": 30
 }
 }
