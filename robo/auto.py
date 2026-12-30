@@ -310,7 +310,7 @@ def materias(diz=print):
     from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
     from sklearn.linear_model import SGDClassifier
     X=[];Y=[];Z=[];A=[];R=[];visto=set()
-    for f in sorted(glob.glob('questoes/[af]-*.json')):
+    for f in sorted(glob.glob('questoes/[afu]-*.json')):
         for i,q in enumerate(json.load(open(f))['itens']):
             t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);m=q['m'];sem_m=m in('Conhecimentos específicos',materia.DUV);h=hashlib.sha1(t.encode()).hexdigest()
             if sem_m:R.append((f,i,t,hashlib.sha1((q.get('tx') or t).encode()).hexdigest()))
@@ -358,12 +358,12 @@ def assuntos_todos():
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
-    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
+    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
             if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':r.get('v',VA),'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
             FE[a]=r
-    for f in glob.glob('saida/**/[af]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
+    for f in glob.glob('saida/**/[afu]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
     if NV:
         LIM,M=materia.treina(print)
@@ -383,7 +383,7 @@ def junta():
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
         for q in J['itens']:
-            r=faxina(q,a[:2] in('a-','f-'));mu|=q.pop('_m',False)
+            r=faxina(q,a[:2] in('a-','f-','u-'));mu|=q.pop('_m',False)
             if r:mot[r]=mot.get(r,0)+1;mu=1
             else:N.append(q)
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
@@ -402,7 +402,7 @@ def junta():
     for r in FE.values():
         if r.get('e'):
             k=re.sub(r'\d+','#',re.sub(r".*problemas: \['",'',r['e']))[:60];er[k]=er.get(k,0)+1
-    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f4') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
+    open('robo/auto_rel.txt','w').write(f"faxina: {mot}\n{len(L)} na lista, {len(FE)} lidas, {len(ok)} aprovadas, {sum(r['q'] for r in ok)} questões, {sum(r.get('im',0) for r in FE.values())} com recorte do caderno, {sum(r.get('pg',0) for r in FE.values())} com a página do caderno, {sum(r.get('v') in(VA,'f4','u4') for r in FE.values())} na leitura nova\n"+'\n'.join(f'{n} {k}' for k,n in sorted(er.items(),key=lambda x:-x[1])[:60])+'\n\n'+'\n'.join(f'{a} | {r["e"][-300:]}' for a,r in list(FE.items()) if r.get('e'))[:200000])
     print(open('robo/auto_rel.txt').read()[:1500])
 if __name__=='__main__':
     c=sys.argv[1];lista() if c=='lista' else le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else junta()

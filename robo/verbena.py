@@ -5,7 +5,7 @@ import sys,re,os,html,json,time,glob,hashlib,difflib,subprocess,unicodedata,urll
 sys.path.insert(0,'robo');import provas,auto,fgv
 from auto import sem
 from fgv import tira
-B='https://sistemas.institutoverbena.ufg.br';V='u3';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
+B='https://sistemas.institutoverbena.ufg.br';V='u4';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
 def pega(u,t=45):
     time.sleep(1)
     for i in(1,2):
@@ -106,7 +106,7 @@ CEDO=r'(?:Leia|Observe|Considere|Analise|Examine|Para responder|As? quest(?:ão|
 FONTE=re.compile(r'Dispon[íi]vel em|Acesso em|\[?\(?Adaptado|\bFonte:|<https?|\bIn: |(?:^|[.!?”"\]>] )\W*[A-ZÀ-Ý][A-ZÀ-Ý’\'-]{2,}(?: [A-ZÀ-Ý]{2,})*, [A-ZÀ-Ý](?:\.|[a-zà-ú]+)|\b[A-ZÀ-Ý][\w ]{2,24}: [A-ZÀ-Ý0-9][^.:;]{2,40}, (?:19|20)\d\d\b')
 QQ=re.compile(r'\W*QUEST[ÃA]O\W+0?(\d{1,3})\W*$',re.I)
 CAB=re.compile(r'(?:L[ÍI]NGUA |MATEM[ÁA]TICA|RACIOC[ÍI]NIO|CONHECIMENTOS |NO[ÇC][ÕO]ES |LEGISLA[ÇC][ÃA]O|ATUALIDADES|INFORM[ÁA]TICA|HIST[ÓO]RIA|DIREITO|ADMINISTRA[ÇC][ÃA]O|REALIDADE|FUNDAMENTOS|POL[ÍI]TICAS)[A-ZÀ-Ý ,/–-]*$')
-liga=lambda a,b:a+'\u2060'+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
+liga=lambda a,b:a+'\u2060'+b if re.search(r'\w-$',a) and re.match(r'[A-Za-zÀ-ú]',b) else (a+' '+b).strip()
 FIMP=re.compile(r'^\W*(?:PROVA (?:DISCURSIVA|DE REDA|ESCRITA|DISSERT)|REDA[ÇC][ÃA]O\b|QUEST(?:ÃO|ÕES) DISCURSIVA|FOLHA DE|INSTRU[ÇC][ÕO]ES)')
 REC={}
 def itens(pdf,N,NA):
@@ -151,7 +151,7 @@ def itens(pdf,N,NA):
                             cur['o'][-1]=liga(cur['o'][-1],t);continue
                         if gap>cor*4.2 and cur['q']:cur['_g']=1
                         ant=cur['q'].split('\n')[-1];col_=not cur['q'] or gap<mg*1.22 or gap<mg*1.6 and not re.search(r'[.:;?!”"’)\]]$',ant)
-                        if FONTE.search(t) or cur.get('_fo') and h<cor*.93:cur['_fo']=1;FT[n]=(ci,fb)          # fim da fonte: daqui em diante é o comando
+                        if FONTE.search(t) or cur.get('_fo')==1 and h<cor*.93 and gap<mg*1.45:cur['_fo']=1;FT[n]=(ci,fb)          # fim da fonte: daqui em diante é o comando
                         elif cur.get('_fo') and cur['_fo']==1:cur['_fo']=2;cur['q']+='\n@@\n'+t;continue
                         lst=re.match(r'(?:[IVX]+\s*[.)–-]|[-•–]\s|\d\s*[.)]\s|\(\s*\))',t)
                         cur['q']=liga(cur['q'],t) if cur['q'] and col_ and not lst else cur['q']+('\n' if cur['q'] else '')+t;continue
@@ -223,6 +223,7 @@ def capa():
 def disciplina(s):
     s1=sem(s)
     if re.search(r'especific|legislac',s1) and not re.search(r'transito',s1):return ''
+    if re.search(r'saude|\bsus\b',s1) and not re.search('atualidade|historia',s1):return 'Saúde Pública'
     if re.search(r'atualidade|conhecimentos gerais|realidade|historia.*geografia|goias',s1):return 'Atualidades e Conhecimentos Gerais'
     m=fgv.titulo(s)
     if m:return m
@@ -240,13 +241,13 @@ def vocab(t):
         for a in sorted(glob.glob('questoes/*.json'))[::60][:90]:
             for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}(?:-[A-Za-zÀ-ÿ]+)*',open(a,errors='ignore').read()):w=w.lower();VOC[w]=VOC.get(w,0)+1
         VOC['']=1
-    for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}(?:-[A-Za-zÀ-ÿ]+)*',re.sub(r'- ','-\u2060',t)):w=w.lower();VOC[w]=VOC.get(w,0)+1
+    for w in re.findall(r'[A-Za-zÀ-ÿ]{3,}(?:-[A-Za-zÀ-ÿ]+)*',re.sub(r'-\s','-\u2060 ',t)):w=w.lower();VOC[w]=VOC.get(w,0)+1
 CLIT=set('se lo la los las me te nos vos lhe lhes o a os as na no'.split());PREF=set('pós pré pró recém bem mal meio ex vice sem auto anti contra extra infra inter intra micro mini multi semi sobre sub super ultra além aquém guarda médico técnico sócio físico não'.split())
 def junta_hifen(t):
     """palavra partida no fim da linha: "gestacio-nal" vira gestacional; "refere-se" e "médico-hospitalar" ficam"""
     def f(m):
         a,b=m[1],m[2];j=(a+b).lower();h=(a+'-'+b).lower()
-        if '-' in a or b.lower() in CLIT:return a+'-'+b
+        if '-' in a or b[0].isupper() or b.lower() in CLIT:return a+'-'+b
         if VOC.get(j,0)>=1 and VOC.get(j,0)>=VOC.get(h,0):return a+b
         if VOC.get(h,0) or a.lower() in PREF or VOC.get(a.lower(),0)>2 and VOC.get(b.lower(),0)>2:return a+'-'+b
         return a+b
@@ -280,7 +281,7 @@ def uma(f):
     if not bate(f['cargo'],cp):raise ValueError('caderno de outro cargo: '+cp[:120])
     NA=5 if any(x=='E' for x in g.values()) or len(re.findall(r'\(E\) ',t))>N*.6 else 4;provas.NA[0]=NA;I,cortes=prova('/tmp/pdf.pdf',N,NA)
     if len(I)!=N:raise ValueError(f'{len(I)} questões de {N}')
-    TR=set();NC=set();vocab(t)
+    TR=set();NC=set();vocab(le_txt('/tmp/pdf.pdf','-layout'))
     for q in I:
         x=g[q['n']]
         if x in 'ABCDE':q['c']='ABCDE'.index(x)

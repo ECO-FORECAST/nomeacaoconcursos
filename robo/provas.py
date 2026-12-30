@@ -287,6 +287,8 @@ def indice():
                 if nv:f['nivel']=nv
             L.append(nomes.certo(f))
     if os.path.exists('robo/fgv_lista.json'):L+=json.load(open('robo/fgv_lista.json'))
+    if os.path.exists('robo/verbena_lista.json'):
+        import verbena;FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};L+=[verbena.ficha(f,FE.get(f['arq'],{})) for f in json.load(open('robo/verbena_lista.json'))]
     for p in L:
         import nomes;o=nomes.IGUAL.get(p['org'])
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
