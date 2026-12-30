@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "06:55",
+ "hora": "09:57",
  "itens": [
   {
    "esf": "mun",
@@ -102,7 +102,6 @@
    "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Cedral",
-   "cargos": "Fonoaudiólogo, nutricionista",
    "de": "2026-12-04",
    "ate": "2027-01-03",
    "banca": "FAPERP",
@@ -2497,6 +2496,20 @@
    "desde": "2026-12-30",
    "jur": 1,
    "id": "go-camara-de-jatai"
+  },
+  {
+   "esf": "fed",
+   "uf": "AM",
+   "org": "Conselho Regional de Engenharia e Agronomia do Amazonas",
+   "de": "2027-01-12",
+   "ate": "2027-02-18",
+   "banca": "Instituto Access",
+   "pag": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428",
+   "ed": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428",
+   "tipo": "c",
+   "desde": "2026-12-30",
+   "id": "am-conselho-regional-de-engenharia-e-agronomia-do-amazonas",
+   "prova": "2027-04-04"
   },
   {
    "esf": "est",

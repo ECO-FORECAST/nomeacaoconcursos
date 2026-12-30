@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 06:55
-171 editais, 0 novos, 94 com link direto
+Rodou em 30/12/2026 09:57
+172 editais, 1 novos, 95 com link direto
 
 == Bancas
 CEPASF: 2
@@ -8,15 +8,10 @@ Cebraspe: 37 páginas
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
-DOU 2026-12-25: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
-DOU 2026-12-28: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
-DOU 2026-12-29: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
-DOU 2026-12-30: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
-DOU: 4 dias, 0 editais abertos para leitura
-Diário Oficial da União: 0
-Diários municipais: 17 edições com concurso, 2 para ler
+DOU: 4 dias, 7 editais abertos para leitura
+Diário Oficial da União: 1
+Diários municipais: 17 edições com concurso, 0 para ler
 Diários municipais: 3
-FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
@@ -45,7 +40,7 @@ Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados
 Versátil: 1
 página Comperve: 1
-página FAPERP: 10
+página FAPERP: FALHOU HTTPSConnectionPool(host='portalfaperp.com.br', port=443): Max retries exceeded with url: /site/concursos/ (Caused by NameResolutionError("H
 página FUNVAPI: 7
 página Fadesp: 0
 página Fepese: 0
@@ -59,6 +54,7 @@ página MS Concursos: 15
 página RBO: 0
 
 == Novos
+AM fed | Conselho Regional de Engenharia e Agronomia do Amazonas |  | Instituto Access | 2027-01-12 a 2027-02-18 | https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -82,6 +78,7 @@ Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutom
 Instituto Mais | Prefeitura de Itapeva | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10637
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10633
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
+Ministério da Educação/Universidade Federal de Minas Gerais | prazo não ficou claro | https://www.in.gov.br/web/dou/-/edital-n-2903-de-28-de-dezembro-de-2026-753313692
 
 == Ficaram de fora
 Cebraspe | ADEAL | encerrado | https://www.cebraspe.org.br/concursos/ADEAL_26
@@ -90,6 +87,7 @@ Cebraspe | AgSUS | encerrado | https://www.cebraspe.org.br/concursos/AGSUS_26_SE
 Cebraspe | Alagoas Previdência | encerrado | https://www.cebraspe.org.br/concursos/ALPREV_26
 Cebraspe | Araucária Nitrogenados S.a | encerrado | https://www.cebraspe.org.br/concursos/ANSA_26
 Cebraspe | CGU | encerrado | https://www.cebraspe.org.br/concursos/CGU_26_AFFC
+Cebraspe | Concurso para Provimento do Cargo Efetivo de Conselheiro Substituto (auditor) do Tce | encerrado | https://www.cebraspe.org.br/concursos/TCE_AC_26
 Cebraspe | Corpo de Bombeiros Militar do Estado de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/CBM_AL_26
 Cebraspe | Corpo de Bombeiros do Maranhão | encerrado | https://www.cebraspe.org.br/concursos/CBM_MA_26
 Cebraspe | Câmara de Ponta Porã (ms) | encerrado | https://www.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26
@@ -121,14 +119,6 @@ Cebraspe | UDESC | encerrado | https://www.cebraspe.org.br/concursos/UDESC_26
 Cebraspe | UNE AL | encerrado | https://www.cebraspe.org.br/concursos/UNE_AL_26
 Cebraspe | Universidade Estadual de Ciências da Saúde de Alagoas | encerrado | https://www.cebraspe.org.br/concursos/UNCISAL_26
 Comperve | Conselho Regional de Educaãão Fãsica - Cref 16 | encerrado | https://www.comperve.ufrn.br/conteudo/concursos/cref_202601/informacoes.php
-FAPERP | Câmara de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2025/10/14/concurso-publico-01-2025-camara-municipal-de-santa-fe-do-sul/
-FAPERP | Fundação Municipal de Educação e Cultura | encerrado | https://portalfaperp.com.br/site/2025/10/09/concurso-publico-01-2025/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-01-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Fundação Municipal de Educação e Cultura – FUNEC | encerrado | https://portalfaperp.com.br/site/2024/01/19/concurso-publico-02-24-fundacao-municipal-de-educacao-e-cultura-funec/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2023/11/17/concurso-publico-01-23-municipio-de-cedral/
-FAPERP | Prefeitura de Cedral | encerrado | https://portalfaperp.com.br/site/2026/10/15/processo-seletivo-01-2026-prefeitura-municipal-de-cedral/
-FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/04/16/concurso-publico-02-24-prefeitura-de-santa-fe-do-sul/
-FAPERP | Prefeitura de Santa Fé do Sul | encerrado | https://portalfaperp.com.br/site/2024/06/18/processo-seletivo-02-2024-agentes-comunitarios-de-saude-e-agente-de-combate-a-endemias-prefeitura-municipal-de-santa-fe-do-sul/
 FCC | ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias | encerrado | https://www.concursosfcc.com.br/concursos/abgfg126/index.html
 FCC | Banco do Estado do Espírito Santo - BANESTES / BANESCOR | encerrado | https://www.concursosfcc.com.br/concursos/banes226/index.html
 FCC | Banco do Estado do Espírito Santo - BANESTES / BANESTES SEGUROS | encerrado | https://www.concursosfcc.com.br/concursos/banes126/index.html
