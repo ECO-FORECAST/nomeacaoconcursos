@@ -4,7 +4,7 @@ Saída: programas.json (por id do edital) e a lista "encerrados" dentro de edita
 import re,io,json,os,subprocess,collections,datetime as dt,concurrent.futures as cf
 import artigos
 from pathlib import Path
-RAIZ=Path(__file__).resolve().parent.parent;V=1;sem=artigos.sem
+RAIZ=Path(__file__).resolve().parent.parent;V=2;sem=artigos.sem
 MES='janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 DATA=re.compile(r'(?<!\d)(\d{1,2})\s?(?:[/.](\d{1,2})[/.](20\d\d)|o?\s*(?:de\s+)?('+'|'.join(MES)+r')\s+de\s+(20\d\d))(?!\d)')
 def data(m):
@@ -18,7 +18,7 @@ def prova(t,ate):
         w=t[m.end():m.end()+230];p=0
         for d in DATA.finditer(w):
             x=data(d);meio=w[:d.start()]
-            if x and x>ate and x<(dt.date.fromisoformat(ate)+dt.timedelta(days=420)).isoformat() and not NAO.search(meio[-110:]) and not NAO.search(t[max(0,m.start()-45):m.start()]) and not re.search(r'[;]|\. [a-z]',meio[-90:]):
+            if x and dt.date.fromisoformat(x).weekday()>4 and x>ate and x<(dt.date.fromisoformat(ate)+dt.timedelta(days=420)).isoformat() and not NAO.search(meio[-110:]) and not NAO.search(t[max(0,m.start()-45):m.start()]) and not re.search(r'[;]|\. [a-z]',meio[-90:]):
                 C[x]+=3 if 'objetiva' in m[0] or 'objetiva' in meio else 2 if re.search(r'aplicad|realizad|data provavel|prevista',meio) else 1
                 break
     if not C:return ''
@@ -35,17 +35,18 @@ def programa(T):
     return T[K[0]:] if K else ''
 FALTA=re.compile(r'\b(lei complementar|lei|decreto-lei|decreto|resolucao|instrucao normativa|portaria|provimento)((?: [a-z/\-]{2,14}){0,3})\s*(?:n\s*\.?\s*o?s?\.?\s*)?(\d{1,3}(?:\.\d{3})+|\d{2,5})\s*(?:/|,? de (?:\d{1,2}o? de [a-z]+ de )?)\s*((?:19|20)\d\d|\d\d)\b')
 NM={'lei complementar':'Lei Complementar','lei':'Lei','decreto-lei':'Decreto-lei','decreto':'Decreto','resolucao':'Resolução','instrucao normativa':'Instrução Normativa','portaria':'Portaria','provimento':'Provimento'}
+FORA=re.compile(r'candidat|inscri|jurado|desempate|carteira de|porte de arma|isencao d|homologac')      # regra do concurso, não matéria da prova
 def analisa(T,B,MAT):
     L,N,EST,ANO,TT=B;P=programa(T);R=dict(v=V,tam=len(P))
     if len(P)<600:return R
-    t=re.sub(r'\s+',' ',sem(P));C=artigos.citadas(t,N,EST,2026);c=collections.Counter(x[2] for x in C);pos={}
+    t=re.sub(r'\s+',' ',sem(P));C=[x for x in artigos.citadas(t,N,EST,2026) if not FORA.search(t[max(0,x[0]-220):x[0]+220])];c=collections.Counter(x[2] for x in C);pos={}
     for a,_,i in C:pos.setdefault(i,a)
     if re.search(r'sumulas? vinculantes?',t):c['sv']+=1;pos.setdefault('sv',9e9)
     if re.search(r'(?:nocoes de )?direito constitucional',t) and 'cf' not in c:c['cf']+=1;pos.setdefault('cf',-1)
     R['leis']=[i for i in sorted(c,key=lambda i:pos[i]) if i in L]
     achou={(a//1) for a,_,_ in C};F=collections.OrderedDict()
     for m in FALTA.finditer(t):
-        if m.start() in achou:continue
+        if m.start() in achou or FORA.search(t[max(0,m.start()-220):m.start()+220]):continue
         n=m[3].replace('.','');a=m[4] if len(m[4])==4 else ('20' if int(m[4])<40 else '19')+m[4]
         if not 1800<int(a)<2028 or m[1] in('lei','decreto') and len(n)<3 and not re.search('munic|estad',m[2]):continue
         esf=' estadual' if 'estad' in m[2] else ' municipal' if 'munic' in m[2] else ''
@@ -96,8 +97,9 @@ def gera(ENC,pega,chave,ident,hoje,rel):
     M={}
     for x in list(velhos.values())+ENC:
         if chave(x) in vivos or x.get('ate','')>=hoje or not x.get('ate') or x['ate']<(dt.date.fromisoformat(hoje)-dt.timedelta(days=300)).isoformat():continue
+        if x['banca']=='MB Gestão Pública' and not x['pag'].endswith('/120') or re.search(r'E CURSOS|PÚBLICOS|Inscrições|\d\d:\d\d',x['org']):continue      # leituras antigas erradas
         a=M.get(chave(x),{});M[chave(x)]={**a,**{k:v for k,v in x.items() if v not in('',None,0)}}
-    for x in M.values():x['org']=re.sub(r'\s*/\s*[A-Za-z]{2}$','',x['org'])
+    for x in M.values():x['org']=re.sub(r'\s*(?:/\s*[A-Za-z]{2}|,?\s*\([A-Za-z]{2}\),?|,|- Prefeitura)$','',x['org'])
     B=artigos.carrega()
     try:MAT=[m for m in json.load(open(RAIZ/'questoes'/'resumo.json'))['m'] if 'conferência' not in m]
     except Exception:MAT=[]
