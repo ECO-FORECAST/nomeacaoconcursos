@@ -1,5 +1,5 @@
-Rodou em 30/12/2026 00:31
-169 editais, 0 novos, 93 com link direto
+Rodou em 30/12/2026 06:55
+171 editais, 0 novos, 94 com link direto
 
 == Bancas
 CEPASF: 2
@@ -8,11 +8,14 @@ Cebraspe: 37 páginas
 Cebraspe: 9 páginas
 Comperve: 5 endereços, 5 lidos, 1 aproveitados
 Cotec: 3
+DOU 2026-12-25: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
+DOU 2026-12-28: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
+DOU 2026-12-29: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
+DOU 2026-12-30: HTTPSConnectionPool(host='www.in.gov.br', port=443): Max retries exceeded with u
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 10 edições com concurso, 0 para ler
+Diários municipais: 17 edições com concurso, 2 para ler
 Diários municipais: 3
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9

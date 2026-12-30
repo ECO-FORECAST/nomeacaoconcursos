@@ -1,4 +1,4 @@
-169 no prazo (75 com programa, 84 com data da prova); 37 encerrados com prova por vir (29 com programa)
+171 no prazo (75 com programa, 85 com data da prova); 37 encerrados com prova por vir (29 com programa)
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Birigui prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Pinhais prova 2027-01-24 edital ? CONFERIR
@@ -26,13 +26,15 @@ MANUAL Prefeitura de Mandaguaçu prova 2027-02-21 edital ? CONFERIR
 MANUAL Prefeitura de Valparaíso de Goiás prova 2027-03-14 edital ? CONFERIR
 MANUAL Prefeitura de Glória do Goitá prova 2027-03-14 edital ? CONFERIR
 MANUAL Prefeitura de Parnaíba prova 2027-04-11 edital ? CONFERIR
+MANUAL Prefeitura de Silvânia prova 2027-04-04 edital ? CONFERIR
 MANUAL Prefeitura de Petrolina de Goiás prova 2027-01-10 edital ? CONFERIR
+MANUAL Câmara dos Deputados prova 2027-01-17 edital ? CONFERIR
 MANUAL Prefeitura de Rio Verde prova 2027-01-17 edital ? CONFERIR
+MANUAL Tribunal de Contas do Estado de Goiás (TCE-GO) prova 2027-01-17 edital 2027-01-17
 MANUAL Prefeitura de São Luís de Montes Belos prova 2027-01-24 edital ? CONFERIR
 MANUAL Prefeitura de Aparecida de Goiânia (Educação) prova 2027-01-31 edital ? CONFERIR
 MANUAL IFG: técnico-administrativos prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Uirapuru prova 2027-02-28 edital ? CONFERIR
-MANUAL Câmara dos Deputados prova 2027-01-17 edital ? CONFERIR
 ENC fora: BR ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias inscr. até 2026-08-06 prova 2026-09-27
 ENC fora: SP Fundação para Conservação e a Produção Florestal de São Paulo inscr. até 2026-07-19 prova 2026-08-30
 ENC fora: SP Irmandade da Santa Casa de Misericórdia de São Paulo inscr. até 2026-11-04 prova 2026-12-05
@@ -75,7 +77,6 @@ ENC fora: AL Secretaria de Estado da Saúde de Alagoas inscr. até 2026-08-26 pr
 ENC fora: DF TC DF inscr. até 2026-09-17 prova 2026-11-22
 ENC fora: MA Tribunal de Contas do Estado do Maranhão - Tce Ma inscr. até 2026-08-21 prova 2026-11-29
 ENC fora: AL Universidade Estadual de Ciências da Saúde de Alagoas inscr. até 2026-08-21 prova ?
-MANUAL Tribunal de Contas do Estado de Goiás (TCE-GO) prova 2027-01-17 edital 2027-01-17
 ENC SP | Defensoria Pública do Estado de São Paulo |  | FCC | até 2026-11-11 | prova 2027-01-10 | 86 normas | https://www.concursosfcc.com.br/concursos/dpesp126/index.html
 ENC MA | Perícia Oficial de Natureza Criminal do Maranhão | Perito, dentista, fonoaudiólogo, engenheiro e outros | Cebraspe | até 2026-10-05 | prova 2027-01-10 | 43 normas | https://www.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26
 ENC SC | Prefeitura de Bocaina do Sul | Professor, médico, farmacêutico, fisioterapeuta e outros | Legalle | até 2026-12-27 | prova 2027-01-10 | 26 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2582
@@ -262,6 +263,7 @@ ABE RN | Câmara de Pendências | FUNVAPI | até 2027-01-31 | prova 2027-02-14 |
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 50 normas l9394 cp cf l9605 d6514 dl4657 d7030 d4388 l13675 l12830 l14735 cpm dl3688 dl6259 | falta 4 | 173498
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 23 normas cf l12965 d8771 l13709 l12737 d11491 l14735 l8072 l7716 l13869 l9455 l8069 l12850 ctb | falta 2 | 143723
 ABE TO | Polícia Civil do Tocantins | Cebraspe | até 2027-02-01 | prova ? | 13 normas cpp l12030 cf lc101 ctn cc l14133 l12965 l9605 l5197 l9985 l11105 cp | falta 3 | 171520
+ABE GO | Prefeitura de Cavalcante | Império | até 2027-02-01 | prova ? | 0 normas  | falta 0 | -
 ABE RS | Prefeitura de Hulha Negra | Fundatec | até 2027-02-01 | prova ? | 0 normas  | falta 0 | -
 ABE SP | Consórcio de Saúde CONISCA | Indepac | até 2027-02-03 | prova ? | 0 normas  | falta 0 | -
 ABE BR | Banco Central do Brasil | FGV | até 2027-02-04 | prova 2027-04-11 | 29 normas l13709 l8429 d7845 l8112 cf l12846 cpc l9613 l6024 l7492 l14286 l9784 l13506 l4595 | falta 10 | 108450
@@ -279,6 +281,7 @@ ABE SP | Secretaria da Educação de SP | FGV | até 2027-02-15 | prova 2027-04-
 ABE GO | Câmara de Jataí | Consulpam | até 2027-02-17 | prova ? | 0 normas  | falta 0 | -
 ABE BA | Procuradoria-Geral do Estado da Bahia | FCC | até 2027-02-19 | prova 2027-04-25 | 25 normas l10741 cf cba l12288 l7716 d65810 d10932 d4377 d1973 l11340 l14611 l14540 l8429 l4320 | falta 17 | 106899
 ABE PI | Prefeitura de Parnaíba | IGEDUC | até 2027-03-01 | prova 2027-04-11 | 0 normas  | falta 0 | -
+ABE GO | Prefeitura de Silvânia | Fundação Aroeira | até 2027-03-04 | prova 2027-04-04 | 0 normas  | falta 0 | 45189
 ABE DF | Secretaria de Educação do DF | Quadrix | até 2027-03-08 | prova 2027-05-16 | 53 normas l11340 l13709 l13146 l14254 l13185 cf cp l13431 l9784 l13460 l9394 l8069 l14344 l15388 | falta 40 | 285500
 ABE DF | Secretaria de Saúde do DF | Cebraspe | até 2027-03-09 | prova ? | 60 normas l11340 l8080 l8142 d7508 cf lc141 d1171 l13709 l12527 lc101 l4320 lc200 d9203 l14133 | falta 40 | 229170
 ABE MG | Prefeitura de Extrema | Consulplan | até 2027-03-11 | prova 2027-04-18 | 64 normas cf l8429 l14133 l9784 l12527 l13709 l8159 l14129 l11340 l8069 l8742 l8842 l10741 l13431 | falta 40 | 360697
