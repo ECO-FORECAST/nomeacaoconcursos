@@ -1,5 +1,5 @@
 faxina: {}
-6496 na lista, 6562 lidas, 5463 aprovadas, 321544 questões, 22733 com recorte do caderno, 24469 com a página do caderno, 6496 na leitura nova
+6530 na lista, 6581 lidas, 5469 aprovadas, 322024 questões, 22737 com recorte do caderno, 24473 com a página do caderno, 6579 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
