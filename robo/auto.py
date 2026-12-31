@@ -417,26 +417,12 @@ DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagram
 def justif():
     """limpa a justificativa impressa e o recorte de imagem que a mostrava; o que não se salva sai do site"""
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};R=[];sai=0;lim=0
-    # 31/12: a primeira passada foi larga demais; volta ao que era antes dela e aplica a regra certa
-    try:v=open('robo/just_rel.txt').read()
-    except Exception:v=''
-    if v.startswith('2542 mexidas'):
-        A=sorted({x.split(' | ')[1].split(' ')[0] for x in v.split('\n')[1:] if ' | ' in x})
-        def volta(a):
-            for k in range(4):
-                try:
-                    b=urllib.request.urlopen(f'https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/26abc55e7fe149a72eca7ac0937af9625e313c10/questoes/{a}.json',timeout=60).read()
-                    json.loads(b);open(f'questoes/{a}.json','wb').write(b);return 1
-                except Exception as e:time.sleep(3*(k+1))
-            return 0
-        from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(8) as X:K=list(X.map(volta,A))
-        print('voltaram',sum(K),'de',len(A));R.append(f'voltaram {sum(K)} de {len(A)}')
     for f in sorted(glob.glob('questoes/*.json')):
         a=os.path.basename(f)[:-5]
         if a[:2] not in('a-','f-','u-'):continue
         J=json.load(open(f));ju='JUSTIF' in L.get(a,{}).get('pdf','').upper();N=[];mu=0
         for q in J['itens']:
+            if q.get('k'):N.append(q);continue
             a0=json.dumps(q)
             for k in('tx','q'):
                 if q.get(k):q[k]=q[k].translate(SIMB)
@@ -453,7 +439,7 @@ def justif():
                 q['q']=re.split(r'\s*\bJUSTIFICATIVA',q['q'])[0].strip()
             h=(q.get('im') or [0,999])[1];T=' '.join([q.get('tx') or '',q['q'],*(o or [])])
             tirou=False
-            if q.get('im') and (ju or h<(110 if o else 40)):
+            if q.get('im') and ju:
                 q.pop('im');tirou=True
                 if DEPEN.search(q['q']) or re.search(r'(?<![\w.])(?:\d[\d.,]*%?\s+){5}',T):mot='depende da figura'
             if ju and not mot:
@@ -467,12 +453,11 @@ def justif():
                 if tirou and not o and not re.search(r'[.!?…”"\')\]]\s*$',q['q']):mot=mot or 'enunciado cortado'
                 if (ju or tirou) and o and (len(o) not in((5,) if ju else (4,5)) or not all(x.strip() for x in o) or len({x.strip() for x in o})<len(o)):mot=mot or 'alternativa'
             if json.dumps(q)!=a0 or mot:
-                mu=1;lim+=1;R.append(f"{'SAI '+mot if mot else 'LIMPA'} | {a} #{q['n']} | c={q.get('c')} | pg={q.get('pg')} | TX {(q.get('tx') or '')[:90]!r} | {q['q'][:150]!r} | {(o or [''])[-1][-110:]!r}")
-            if mot:sai+=1
-            else:N.append(q)
+                mu=1;lim+=1;R.append(f"{'DEFEITO '+mot if mot else 'LIMPA'} | {a} #{q['n']} | c={q.get('c')} | pg={q.get('pg')} | TX {(q.get('tx') or '')[:90]!r} | {q['q'][:150]!r} | {(o or [''])[-1][-110:]!r}")
+            sai+=bool(mot);N.append(q)          # nada sai do site: o conserta.py acha a que tem defeito e traz o recorte do caderno
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
-    if R:open('robo/just_rel.txt','w').write(f'{lim} mexidas, {sai} saíram\n'+'\n'.join(R))
-    print('justificativa:',lim,'mexidas,',sai,'saíram')
+    if R:open('robo/just_rel2.txt','w').write(f'{lim} mexidas, {sai} com defeito\n'+'\n'.join(R))
+    print('justificativa:',lim,'mexidas,',sai,'com defeito')
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
@@ -495,17 +480,19 @@ def junta():
     for d in glob.glob('saida/**/img/*',recursive=True):
         a=os.path.basename(d);shutil.rmtree('questoes/img/'+a,ignore_errors=True);os.makedirs('questoes/img',exist_ok=True);shutil.move(d,'questoes/img/'+a)
     for a,m in EXC.items():FE[a]={'v':VA,'e':m}
+    try:
+        import conserta;conserta.aplica()
+    except Exception as e:print('conserto: não rodou',repr(e)[:300]);open('robo/conserta_feito.txt','w').write('ERRO '+repr(e))
     try:justif()
-    except Exception as e:print('justificativa: não rodou',repr(e)[:300]);open('robo/just_rel.txt','w').write('ERRO '+repr(e))
+    except Exception as e:print('justificativa: não rodou',repr(e)[:300]);open('robo/just_rel2.txt','w').write('ERRO '+repr(e))
     mot={}
     for f in sorted(glob.glob('questoes/*.json')):
         J=json.load(open(f))
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
         for q in J['itens']:
-            r=faxina(q,a[:2] in('a-','f-','u-'));mu|=q.pop('_m',False)
-            if r:mot[r]=mot.get(r,0)+1;mu=1
-            else:N.append(q)
+            r='' if q.get('k') else faxina(q,a[:2] in('a-','f-','u-'));mu|=q.pop('_m',False);N.append(q)
+            if r:mot[r]=mot.get(r,0)+1
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
         if a in FE and FE[a].get('q'):FE[a]['q']=len(N)
         if a in FE and len(N)<8:FE[a]={'v':VA,'e':'sobrou pouco: '+str(len(N))}

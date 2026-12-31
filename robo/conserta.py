@@ -1,0 +1,209 @@
+"""Conserto das questões. Nenhuma questão sai do site: a que está com defeito é lida de novo no caderno oficial e volta com o recorte da página.
+Uso: conserta.py pede | conserta.py le I N   (quem grava é aplica(), chamada pelo auto.py junta)
+pede: junta o que saiu, o que falta na numeração de cada prova e o que parece defeituoso -> robo/conserta_pede.json {prova:{n:motivo}}"""
+import sys,re,os,json,time,glob,copy,subprocess,urllib.request,urllib.parse
+sys.path.insert(0,'robo');import provas,auto
+T0=time.time();VELHO='https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/26abc55e7fe149a72eca7ac0937af9625e313c10/questoes/%s.json'
+def fichas():
+    L={}
+    for a,k in(('robo/provas_lista.json','m'),('robo/auto_lista.json','a'),('robo/fgv_lista.json','f'),('robo/verbena_lista.json','u')):
+        if os.path.exists(a):
+            for f in json.load(open(a)):L.setdefault(f['arq'],{**f,'_k':k})
+    return L
+LS=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
+CORTADA=re.compile(r'\b(?:de|da|do|que|e|a|o|os|as|em|para|com|por|um|uma|ao|à|no|na|pelo|pela|se)\s*$')
+SOLTAS=re.compile(r'(?<!\S)[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
+def suspeita(q,serie=False):
+    """motivo quando a questão que está no ar em texto parece defeituosa"""
+    if q.get('im') or q.get('k'):return ''
+    if serie:
+        r=auto.faxina(copy.deepcopy(q),True)
+        if r:return r
+    o=q.get('o');t=LS(q)
+    if auto.RUIMT.search(t):return 'fórmula perdida'
+    if auto.MATI.search(t) and any(auto.PARTI.search(x) for x in [q['q'],*(o or [])]):return 'fórmula partida'
+    if o is not None and any(o) and (not all(x.strip() for x in o) or len({x.strip() for x in o})<len(o)):return 'alternativa vazia ou repetida'
+    if o is not None and not any(o) and not q.get('pg'):return 'sem alternativas'
+    if o is None and not re.search(r'[.!?…”"\'’)\]:;%]\s*$',q['q']):return 'enunciado cortado'
+    if o is None and len(q['q'])<30:return 'enunciado curto'
+    if o and CORTADA.search(o[-1]) and len(o[-1])>25:return 'alternativa cortada'
+    if auto.JM.search(t):return 'justificativa no texto'
+    if len(SOLTAS.findall(t))>3 and len(SOLTAS.findall(t))/max(1,len(t.split()))>.03:return 'palavras partidas'
+    if not q.get('pg') and auto.FIG.search(q['q']) and not re.search(r'\b(?:tabela|quadro)\b',q['q'],re.I) and not q.get('tx'):return 'figura faltando'
+    return ''
+def pede():
+    from collections import Counter
+    L=fichas();FE=json.load(open('robo/auto_feitas.json'));P={};C=Counter();EX={}
+    def poe(a,n,m,ex=''):
+        if str(n) not in P.setdefault(a,{}):P[a][str(n)]=m;C[m]+=1;ex and EX.setdefault(m,[]).append(f'{a} #{n} {ex[:220]!r}')
+    if os.path.exists('robo/just_rel.txt'):
+        for l in open('robo/just_rel.txt'):
+            m=re.match(r'SAI (.*?) \| (\S+) #(\d+)',l)
+            if m:poe(m[2],int(m[3]),'saiu: '+m[1])
+    for f in sorted(glob.glob('questoes/*.json')):
+        a=os.path.basename(f)[:-5]
+        if a not in L:continue
+        J=json.load(open(f))
+        if not isinstance(J,dict) or not J.get('itens'):continue
+        I=J['itens'];N={q['n'] for q in I};fe=FE.get(a,{}).get('n') or 0
+        for n in range(min(N),max(N)):
+            if n not in N:poe(a,n,'buraco na numeração')
+        if fe>len(N)+sum(1 for n in P.get(a,{}) if int(n) not in N):poe(a,0,'faltam questões no começo ou no fim')
+        for q in I:
+            r=suspeita(q,a[:2] in('a-','f-','u-'))
+            if r:poe(a,q['n'],r,LS(q)[-220:])
+    FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
+    P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<2} for a,d in P.items()};P={a:d for a,d in P.items() if d}
+    json.dump(P,open('robo/conserta_pede.json','w'),ensure_ascii=False,indent=0);import random;random.seed(4)
+    open('robo/conserta_rel.txt','w').write(f'{sum(map(len,P.values()))} questões em {len(P)} provas\n'+'\n'.join(f'{n} {m}' for m,n in C.most_common())+'\n\n'+'\n'.join(f'== {m}\n'+'\n'.join(random.sample(x,min(14,len(x)))) for m,x in EX.items()))
+    print(open('robo/conserta_rel.txt').read()[:6000])
+# ---------------- leitura
+def tem_just(pdf='/tmp/pdf.pdf'):
+    t=subprocess.run(['pdftotext','-enc','UTF-8',pdf,'-'],capture_output=True,text=True).stdout
+    return len(re.findall(r'JUSTIFICATIVA\s*[-–—:]|_\s*(?:IN)?CORRETA|[-–]\s?(?:Inc|C)orreta\s*\.',t))>4
+CI={}
+def limpo(f):
+    """caderno do mesmo concurso sem a justificativa impressa, se a banca publicou"""
+    u=f['pdf'];b=urllib.parse.unquote(u.split('/')[-1]);base=u[:u.rindex('/')+1];ev=u.split('/concursos/')[1].split('/')[0];T=[]
+    n=re.sub(r'(?:_? ?COM_? ?)?JUSTIFICATIVAS?|_?JUST(?=\.)','',re.sub(r'\.pdf$','',b,flags=re.I),flags=re.I).strip('_ ')
+    if ev not in CI:
+        try:
+            j=json.loads(auto.pega(auto.API+urllib.parse.quote(ev),40));CI[ev]=[(k,x.get('nomeArquivo') or '',x.get('descricaoArquivo') or '') for k,v in j.items() if isinstance(v,list) for x in v if isinstance(x,dict) and (x.get('nomeArquivo') or '').lower().endswith('.pdf')]
+        except Exception as e:CI[ev]=[];print('evento',ev,repr(e)[:100])
+    k0=lambda s:re.sub(r'^MATRIZ_?|(?:_COM_?|_? ?COM ?)JUSTIF.*$|_?OK$|\.PDF$|[^A-Z0-9]','',re.sub(r'\.PDF$','',s.upper()))
+    T=[base+urllib.parse.quote(x[1]) for x in CI[ev] if k0(x[1])==k0(b) and 'JUST' not in (x[1]+x[2]).upper()]+[base+urllib.parse.quote(n+s) for s in('.PDF','.pdf')]
+    for t in dict.fromkeys(T):
+        if t==u:continue
+        try:
+            z=auto.pega(t,60)
+            if z[:5]!=b'%PDF-':continue
+            open('/tmp/lim.pdf','wb').write(z)
+            if not tem_just('/tmp/lim.pdf'):return t
+        except Exception:pass
+    return ''
+CJ=re.compile(r'JUSTIFICATIVA|_\s*(?:IN)?CORRET[AO]|\b(?:IN)?CORRETA\s*[.:]|^\W*[-–]\s*(?:Inc|C)orreta|^\s*[-–]\s*\d{1,2}(?:\.\d+)*\.?\s|^\s*[-–]\s*(?:ERRAD|CERT)[OA]|\*/')
+def sem_just(TR,PG,ME):
+    """corta o recorte na primeira linha da justificativa; devolve None se ela continuar aparecendo"""
+    o=[];alt=not ME
+    for pg,x0,y0,x1,y1 in TR:
+        W=[w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1];corta=None
+        for y,l in provas.linhas(W):
+            t=' '.join(w[4] for w in l)
+            if re.match(r'\(?E\)?(?:\s|$)',t):alt=True
+            if CJ.search(t) and alt:corta=min(w[1] for w in l)-1;break
+            if CJ.search(t):return None
+        if corta is None:o.append((pg,x0,y0,x1,y1));continue
+        if corta-y0>8:o.append((pg,x0,y0,x1,corta))
+        break
+    return o or None
+def abre(f):
+    """questões do caderno e os trechos de cada uma, pelo leitor da banca"""
+    k=f['_k'];lj=''
+    if k in'am':
+        p={**f,'tudo':1,'ok':1};p.pop('pula',None)
+        if p.get('partes'):raise ValueError('prova em mais de um caderno')
+        if 'JUSTIF' in f['pdf'].upper():
+            lj=limpo(f)
+            if lj:p['pdf']=lj
+            else:p['just']=1
+        kk=len(provas.R);I=provas.le(p)
+        if not I:raise ValueError('leitura: '+' // '.join(provas.R[kk:])[-300:])
+        ME=any(q.get('o') for q in I);RC=provas.recortes(ME,{q['n']:q.get('tx') for q in I});d=min(q['n'] for q in I)-min(RC[0]) if RC[0] else 0
+        if d:RC=tuple({n+d:v for n,v in x.items()} for x in RC)
+        return I,RC,lj
+    if k=='f':
+        import fgv
+        g,e=fgv.casa(f)
+        if not g:raise ValueError(e)
+        N=max(g);NA=5 if any(x=='E' for x in g.values()) else 4;provas.NA[0]=NA;open('/tmp/pdf.pdf','wb').write(fgv.pega(f['pdf']));I,RC=fgv.prova('/tmp/pdf.pdf',N,NA)
+        if len(I)!=N:raise ValueError(f'{len(I)} questões de {N}')
+        for q in I:
+            x=g[q['n']];q.update(c='ABCDE'.index(x)) if x in 'ABCDE' else q.update(anu=1,c=None)
+            if len(q['o'])!=NA or not all(q['o']) or len(q['q'])<8:q['_f']='leitura'
+        return I,RC,''
+    import verbena
+    I,_=verbena.uma(f);NA=provas.NA[0];_,RC=verbena.prova('/tmp/pdf.pdf',len(I),NA);return I,RC,''
+def le(i,n):
+    import shutil,hashlib
+    P=json.load(open('robo/conserta_pede.json'));L=fichas();os.makedirs('saida',exist_ok=True);tmax=int(os.environ.get('TMAX') or 6000);R={}
+    D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
+    lote=int(os.environ.get('LOTE') or 9999);D=D[::max(1,len(D)//lote)][:lote] if lote<9999 else D
+    for a in D:
+        if time.time()-T0>tmax:break
+        f=L[a];r={};S=[];J=[]
+        try:
+            I,RC,lj=abre(f);ME=any(q.get('o') for q in I);J={q['n']:q for q in I};no={q['n'] for q in json.load(open(f'questoes/{a}.json'))['itens']} if os.path.exists(f'questoes/{a}.json') else set()
+            A={int(x):m for x,m in P[a].items() if int(x)}
+            if '0' in P[a]:A.update({q:'falta' for q in J if q not in no and q not in A})
+            ju=f['_k'] in 'am' and tem_just();PG=provas.palavras('/tmp/pdf.pdf') if ju else None
+            if lj:r['limpo']=lj;r['pgs']={x:v for x,v in RC[2].items()}
+            pasta=f'saida/img/{a}';NA=provas.NA[0]
+            for x,m in A.items():
+                q=J.get(x)
+                if not q:r.setdefault('nao',[]).append(x);continue
+                z={k:v for k,v in q.items() if k in('n','tx','q','o','c','anu','m')};z['tx']=provas.html.unescape(auto.semlixo(z.get('tx') or ''))
+                if ju:
+                    t=z['tx'];k=t.rfind('*/');t=t[k+2:].strip(' -–\n') if k>=0 else t;z['tx']='' if auto.JM.search(t) or len(t)<70 and not re.search(r'[.:;,?]',t) else t
+                    if z.get('o'):z['o'][-1]=auto.JN.sub('',auto.JE.sub('',auto.JT.sub('',auto.JC.sub('',z['o'][-1])))).strip()
+                    z['q']=re.split(r'\s*\bJUSTIFICATIVA',z['q'])[0].strip()
+                T=z['tx'];dep=bool(auto.DETX.search(z['q']) or auto.SEMTX.search(z['q']+' '+T[-300:]));alheio=bool(auto.CITA.search(T)) or dep and (len(T)<200 or bool(provas.PORT.search(T+' '+z['q']))) or bool(re.search(r'\btexto\s+(?:C[BG]\w*|\d+[A-Z]\d*)',z['q']+T[-300:]))
+                tr=(RC[1] if alheio or ju and ME and not T else RC[0]).get(x) or []
+                if ju and tr:
+                    it=RC[1].get(x) or [];pre=tr[:len(tr)-len(it)];tem=any(CJ.search(' '.join(w[4] for w in l)) for pg,x0,y0,x1,y1 in pre for _,l in provas.linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1]))
+                    tr=sem_just(it,PG,ME)
+                    if tr and pre and not tem:tr=pre+tr
+                    elif tr and z['tx']:z['tv']=1          # o comando fica em texto, em cima do recorte
+                    if not tr:r.setdefault('just',[]).append(x)
+                d=None
+                if tr:
+                    try:d=provas.imagem('/tmp/pdf.pdf',tr,f'{pasta}/{x}.webp')
+                    except Exception as e:r['ie']=repr(e)[:120]
+                if d:z['im']=d
+                if alheio:
+                    z['pg']=RC[2].get(x) or 1;z['tx']=auto.ultimo(T)
+                if ju and alheio:z['gj']=1
+                if ME:z['o']=(list(z.get('o') or [])+['']*5)[:NA]
+                if not z['tx']:z.pop('tx')
+                if not d and not z.get('pg'):z['pg']=(RC[2].get(x) or 1)
+                z['k']=1;S.append(z);r['im']=r.get('im',0)+bool(d);r['q']=r.get('q',0)+1
+        except Exception as e:r['e']=repr(e)[:320]
+        if S:json.dump({'itens':S},open(f'saida/cons_{a}.json','w'),ensure_ascii=False,separators=(',',':'))
+        R[a]=r;json.dump(R,open(f'saida/cons-{i}.txt','w'),ensure_ascii=False)
+    print(len(R),'provas,',sum(r.get('q',0) for r in R.values()),'questões,',sum(r.get('im',0) for r in R.values()),'com recorte,',sum('e' in r for r in R.values()),'com erro,',round(time.time()-T0),'s')
+# ---------------- gravação
+def aplica():
+    P=json.load(open('robo/conserta_pede.json')) if os.path.exists('robo/conserta_pede.json') else {};R={}
+    for f in glob.glob('saida/**/cons-*.txt',recursive=True):R.update(json.load(open(f)))
+    N={os.path.basename(f)[5:-5]:{q['n']:q for q in json.load(open(f))['itens']} for f in glob.glob('saida/**/cons_*.json',recursive=True)}
+    if not R and not N:return
+    FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {};LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {};O=[];nv=tr=vt=0
+    for a in sorted(set(P)&set(R)|set(N)):
+        s=f'questoes/{a}.json';J=json.load(open(s)) if os.path.exists(s) else {'itens':[]};E={q['n']:q for q in J['itens']};V={}
+        if any(m.startswith('saiu') for m in P.get(a,{}).values()):
+            try:V={q['n']:q for q in json.loads(urllib.request.urlopen(VELHO%a,timeout=60).read())['itens']}
+            except Exception as e:O.append(f'{a} | sem a versão antiga {e!r}')
+        if R.get(a,{}).get('limpo'):LI[a]=R[a]['limpo']
+        for n,q in E.items():          # caderno trocado pelo limpo: a página do texto muda junto
+            if q.get('pg') and R.get(a,{}).get('pgs',{}).get(str(n)):q['pg']=R[a]['pgs'][str(n)]
+        for n,z in N.get(a,{}).items():
+            b=E.get(n) or V.get(n)
+            if b:
+                if b.get('c')!=z.get('c') and z.get('c') is not None and b.get('c') is not None:O.append(f"{a} #{n} | gabarito era {b.get('c')} e a leitura nova deu {z.get('c')}: ficou o que estava");z['c']=b['c']
+                for k in('m','s','sr','w','com','des','anu'):
+                    if k in b:z[k]=b[k]
+                if z.get('im') is None and n in E and not z.get('pg'):continue
+            z.setdefault('m','Disciplina em conferência');nv+=n not in E;tr+=n in E;E[n]=z
+        for n,m in P.get(a,{}).items():          # não deu para ler de novo: volta como estava, com a página do caderno, e fica na fila
+            n=int(n)
+            if n and n not in E and n in V:
+                z=V[n];z.pop('im',0);z['pg']=z.get('pg') or 1;z['o']=[x or '' for x in z['o']] if z.get('o') else z.get('o')
+                if z['o'] is None:z.pop('o')
+                E[n]=z;vt+=1;O.append(f'{a} #{n} | voltou em texto, falta o recorte ({m}) {str(R.get(a,{}).get("e",""))[:160]}')
+            elif n and n not in E:O.append(f'{a} #{n} | AINDA FALTA ({m}) {str(R.get(a,{}).get("e",""))[:200]}')
+            if a in R:FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
+        json.dump({**J,'itens':[E[n] for n in sorted(E)]},open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
+    er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
+    open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))
+if __name__=='__main__':
+    c=sys.argv[1];pede() if c=='pede' else le(int(sys.argv[2]),int(sys.argv[3]))

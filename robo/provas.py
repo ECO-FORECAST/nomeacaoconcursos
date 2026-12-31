@@ -289,7 +289,9 @@ def indice():
     if os.path.exists('robo/fgv_lista.json'):L+=json.load(open('robo/fgv_lista.json'))
     if os.path.exists('robo/verbena_lista.json'):
         import verbena;FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};L+=[verbena.ficha(f,FE.get(f['arq'],{})) for f in json.load(open('robo/verbena_lista.json'))]
+    LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {}
     for p in L:
+        if p['arq'] in LI:p['pdf']=LI[p['arq']]
         import nomes;o=nomes.IGUAL.get(p['org'])
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
