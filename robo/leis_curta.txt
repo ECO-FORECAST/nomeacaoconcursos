@@ -1,6 +1,5 @@
-2026-12-31: 0 aprovadas, 1 reprovadas, 0 não abriram
+2026-12-31: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Resolução CNJ 696/2026 Concursos de Cartório (Outorga de Delegações) [117 partes, até ['118']] ['faltam artigos [106]', '9 linhas de fora: § 1º A outorga será expedida no prazo máximo de trinta dias  / § 2º Do ato de outorga constarão, obrigatoriamente: / I - identificação do candidato, contendo nome completo, insc / II - identificação da serventia, contendo denominação, códig'] ver: [] letras 124088 de 134469 fora da conta []
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -19,4 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-
+OK  Resolução CNJ 696/2026 Concursos de Cartório (Outorga de Delegações) [118 partes, até ['118']] [] ver: [] letras 124945 de 134470 fora da conta []
