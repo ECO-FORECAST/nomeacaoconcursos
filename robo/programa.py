@@ -4,7 +4,7 @@ Saída: programas.json (por id do edital) e a lista "encerrados" dentro de edita
 import re,io,json,os,subprocess,collections,datetime as dt,concurrent.futures as cf
 import artigos
 from pathlib import Path
-RAIZ=Path(__file__).resolve().parent.parent;V=3;sem=artigos.sem
+RAIZ=Path(__file__).resolve().parent.parent;V=4;sem=artigos.sem
 MES='janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 DATA=re.compile(r'(?<!\d)(\d{1,2})\s?(?:[/.](\d{1,2})[/.](20\d\d)|o?\s*(?:de\s+)?('+'|'.join(MES)+r')\s+de\s+(20\d\d))(?!\d)')
 def data(m):
@@ -63,6 +63,8 @@ PROF=r'advogad\w+|procurador\w*|analista|assistente|tecnic[oa]|agente|auxiliar|c
 RPROF=re.compile(r'^(?:'+PROF+r')\b')
 NIVEL=re.compile(r'(?:ensino|nivel|escolaridade|cargos? de|empregos? de)[^a-z]{0,4}(?:de )?(?:nivel )?(superior|medio|tecnico|fundamental|alfabetizad)')
 COMUM=re.compile(r'conhecimentos? (?:basicos?|gerais|comuns?)|comu(?:m|ns) (?:a|para) todos|todos os (?:cargos|empregos)|parte comum|modulo i\b(?!i)|lingua portuguesa|raciocinio logico|^matematica|nocoes de informatica|^informatica')
+RUIM=re.compile(r'(?:^|[ -])(?:de|da|do|das|dos|e|em|a|o|para|com|no|na|dos|formacao|especialidade|area|apoio|recursos|quadro)$|fiscal de sala|consultoria|\bgl\b|secretari[ao] (?:municipal|de estado)|oficial eletronico|medica oficial|professores|^tecnica d|^orientador de prova|^coordenador d[eo] (?:prova|local)|fase|etapa')
+GEN={'tecnico','tecnica','oficial','guarda','agente','analista','assistente','auxiliar','monitor','assessor','especialista','secretario','secretaria','gestor','operador','fisico','coordenador','supervisor','instrutor','analista judiciario','tecnico judiciario','auditoria'}
 def arruma_cargo(l):
     """linha de título -> nome do cargo; '' se não é título de cargo"""
     x=re.sub(r'\s+',' ',l).strip();x=re.sub(r'^(?:ANEXO [IVX]+\s*[-–—]?\s*)?(?:\d{1,2}(?:\.\d{1,3})*\.?\)?\s*[-–—.]?\s*|[a-zA-Z]\)\s*|[•▪●-]\s*)?','',x)
@@ -70,13 +72,15 @@ def arruma_cargo(l):
     x=re.sub(r'(?i)^(?:cargos?|empregos?|fun[çc](?:[ãa]o|[õo]es)|especialidade|perfil|c[óo]digo)\s*(?:n?[º°.]*\s*\d+)?\s*[-–—:]?\s*(?:de\s+)?','',x);x=re.sub(r'^[A-Z]?\d{2,4}\s*[-–—:.]\s*','',x)
     m=re.match(r'([^:.;]{4,95}?)\s*(?:\((?:c[óo]digos?|cargo|c[óo]d)\b[^)]*\))?\s*(?:[:;.]|$)',x,re.I)
     if not m:return ''
-    n=m[1].strip(' -–—');ch=[c for c in n if c.isalpha()]
+    n=re.sub(r'\s*\(?\*+\)?\s*$','',m[1]).strip(' -–—/');ch=[c for c in n if c.isalpha()]
     if not ch or not RPROF.match(sem(n)) or re.search(r'\b(?:deve|devera|sera|sao|foi|para o exercicio|conforme|segundo|entre|quando|que)\b',sem(n)):return ''
+    z=sem(n)
+    if ch[0].islower() or RUIM.search(z) or n.count('(')!=n.count(')') or z in GEN or sum(bool(RPROF.match(y.strip())) for y in re.split(r',| e ',z))>1:return ''
     alto=sum(c.isupper() for c in ch)/len(ch)
     if alto<.8 and not re.match(r'(?i)\s*(?:\d[\d.]*\s*)?(?:cargo|emprego|fun[çc][ãa]o)\b',l) and len(x)>len(n)+3:return ''
     return n
-MINU={'de','da','do','das','dos','e','em','a','o','para','com','no','na','ao'}
-SIG=re.compile(r'^(?:TI|TIC|SUS|EJA|AEE|ITR|II|III|IV|VI|I|V|PEB|UTI|ESF|PSF|CRAS|CREAS|LIBRAS|SAMU|RH|CLT|MT|GO)$')
+MINU={'de','da','do','das','dos','e','em','a','o','para','com','no','na','ao','à','às','aos','as','os'}
+SIG=re.compile(r'^(?:TI|TIC|SUS|EJA|AEE|ITR|II|III|IV|VI|I|V|PEB|UTI|ESF|PSF|CRAS|CREAS|LIBRAS|SAMU|RH|CLT|MT|GO|IA|ADI|ACE|ACS|SUAS|ABA|AEDES|CAPS|NASF)$')
 def bonito(n):
     if sum(c.isupper() for c in n if c.isalpha())<.6*sum(c.isalpha() for c in n):return n
     o=[]
@@ -91,7 +95,7 @@ def cargos(P,antes,ler):
             k=arruma_cargo(l.strip()+' '+L[i+1].strip()) if re.match(r'^\W*(?:\d[\d.]*\s*)?[A-ZÀ-Ý][A-ZÀ-Ý ,/()-]+$',l.strip()) and re.match(r'^[A-ZÀ-Ý ,/()-]{3,}[:.]?$',L[i+1].strip()) else ''
             if k and re.sub(r'[^a-z0-9]+',' ',sem(k)).strip() in A:n=k;i+=1
         q=re.sub(r'[^a-z0-9]+',' ',sem(n)).strip() if n else ''
-        if n and q in A:
+        if n and q in A and not (alvo[0]=='g' and sem(alvo[1])==sem(n)):
             alvo=('g',bonito(n));S.setdefault(alvo,[nv]);S[alvo].append(l);i+=1;continue
         t=len(s)<150 and sum(c.isupper() for c in l if c.isalpha())>=.7*max(1,sum(c.isalpha() for c in l))
         m=NIVEL.search(s) if t else None
