@@ -1,5 +1,6 @@
 2026-12-31: 0 aprovadas, 0 reprovadas, 0 não abriram
 
+FORA rcnj696:     ^^^^^^^^   File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/fora.py", line 47, in cnj     if k=='rcnj696' and not re.search(r'RESOLU[CÇ][AÃ]O\s*N\W*\s*696',' '.join(L),re.I):raise ValueError('não é a Resolução 696')                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ValueError: não é a Resolução 696 
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -18,4 +19,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [928 partes, até ['anexo']] [] ver: ['68 III', '145 IV', '176 §2', '183 II', '208 V', '212 III', '256-Y II', '293 XIII'] letras 843316 de 870386 fora da conta ['anexo']
+
