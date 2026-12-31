@@ -1,6 +1,6 @@
-41 provas do site com algo a olhar
-41 imagem sem todas as alternativas
-5 igual à questão N
+150 provas do site com algo a olhar
+149 faltam as afirmativas
+35 imagem sem todas as alternativas
 3 sem o recorte
 1 alternativa cortada
 1 palavras partidas
@@ -28,22 +28,131 @@ a-pc-pb-21-c6 | 1 | #57 imagem sem todas as alternativas
 a-ipaam-25-c11 | 1 | #32 imagem sem todas as alternativas
 a-pc-df-24-adm-c17 | 1 | faltam as questões [61, 62, 63, 64, 65]
 a-mpe-ro-23-c8 | 1 | #42 imagem sem todas as alternativas
+f-seasic25-e0984 | 1 | #26 faltam as afirmativas
+f-pcpi25-2-9335c | 1 | #52 faltam as afirmativas
+f-prefeiturademacae24-1-92619 | 3 | #33 faltam as afirmativas; #51 faltam as afirmativas; #68 faltam as afirmativas
+f-prefcaraguatatuba-3-15a2a | 1 | #27 faltam as afirmativas
+f-iphan24-5da0c | 1 | #71 faltam as afirmativas
 f-cmfor-66361 | 1 | #66 imagem sem todas as alternativas
+f-pssfamema21-da73d | 1 | #47 faltam as afirmativas
+f-fhemig23-1187d | 1 | #41 faltam as afirmativas
+f-prefcaraguatatuba-3-441e7 | 1 | #27 faltam as afirmativas
+f-seasic25-5ef86 | 1 | #26 faltam as afirmativas
+f-aleam25-e6b95 | 2 | #55 faltam as afirmativas; #59 faltam as afirmativas
 f-alema23-12338 | 2 | #34 imagem sem todas as alternativas; #53 imagem sem todas as alternativas
 f-mpu2025-eaf90 | 3 | #73 imagem sem todas as alternativas; #74 imagem sem todas as alternativas; #75 imagem sem todas as alternativas
+f-prefcaraguatatuba-3-7390d | 3 | #43 faltam as afirmativas; #53 faltam as afirmativas; #55 faltam as afirmativas
+f-sme-sp16-67d56 | 1 | #26 faltam as afirmativas
+f-sme-sp16-a6b3a | 2 | #26 faltam as afirmativas; #48 faltam as afirmativas
+f-prefcaraguatatuba-3-7258d | 1 | #27 faltam as afirmativas
+f-alero25-317e7 | 1 | #48 faltam as afirmativas
+f-smesaolourencodamata24-1286c | 3 | #20 faltam as afirmativas; #32 faltam as afirmativas; #41 faltam as afirmativas
 f-prefeiturademacae26-ddaa7 | 3 | #77 imagem sem todas as alternativas; #78 imagem sem todas as alternativas; #79 imagem sem todas as alternativas
-f-dataprev24-c356d | 1 | #69 igual à questão 68
-f-tjrr24-299be | 1 | #62 igual à questão 61
-f-ebserh24-3-ccce6 | 1 | #53 igual à questão 52
+f-seducsp23-84104 | 1 | #29 faltam as afirmativas
+f-aleto-1-ec63f | 1 | #35 faltam as afirmativas
+f-prefeiturademacae24-1-ab910 | 1 | #33 faltam as afirmativas
+f-prefeiturademacae24-1-9a434 | 2 | #33 faltam as afirmativas; #66 faltam as afirmativas
+f-sme-sp16-de271 | 3 | #26 faltam as afirmativas; #31 faltam as afirmativas; #38 faltam as afirmativas
+f-seasic25-0e868 | 1 | #26 faltam as afirmativas
+f-cdeputados23-4-ad40e | 1 | #45 faltam as afirmativas
+f-seasic25-2dcff | 2 | #26 faltam as afirmativas; #46 faltam as afirmativas
+f-prefsjc-agentes23-2-70c5a | 1 | #34 faltam as afirmativas
+f-seapba24-cfb9e | 1 | #25 faltam as afirmativas
+f-aleam25-7a9a9 | 1 | #67 faltam as afirmativas
+f-seasic25-25105 | 1 | #26 faltam as afirmativas
+f-pcmg24-02-70f74 | 1 | #58 faltam as afirmativas
+f-seasic25-ef97e | 1 | #26 faltam as afirmativas
+f-smejaboatao23-37fa3 | 1 | #68 faltam as afirmativas
+f-aleam25-5574b | 1 | #41 faltam as afirmativas
+f-pmac23-9b3ed | 1 | #41 faltam as afirmativas
+f-fhemig23-54819 | 1 | #40 faltam as afirmativas
+f-prefcaraguatatuba-1-9fdd5 | 1 | #27 faltam as afirmativas
+f-prefcaraguatatuba-3-13a8f | 1 | #27 faltam as afirmativas
+f-tcepa24-c1092 | 1 | #94 faltam as afirmativas
+f-semevitoria24-13e6a | 1 | #60 faltam as afirmativas
+f-cbmam21-2f339 | 1 | #12 faltam as afirmativas
+f-pmam21-c0c4c | 1 | #19 faltam as afirmativas
+f-ebserh24-3-ccce6 | 2 | #52 faltam as afirmativas; #53 faltam as afirmativas
+f-prefcaraguatatuba-3-56f42 | 1 | #27 faltam as afirmativas
+f-seec-rn24-e9a5a | 3 | #42 faltam as afirmativas; #46 faltam as afirmativas; #48 faltam as afirmativas
+f-prefcaraguatatuba-3-92349 | 1 | #27 faltam as afirmativas
+f-smesaolourencodamata24-9d768 | 1 | #20 faltam as afirmativas
+f-semevitoria24-d549a | 1 | #59 faltam as afirmativas
+f-prefsjceducacao25-19136 | 1 | #38 faltam as afirmativas
+f-prefeiturademacae24-1-15be4 | 1 | #33 faltam as afirmativas
 f-semevitoria24-8717d | 1 | #57 imagem sem todas as alternativas
-f-sme-sp-01-df940 | 1 | #60 igual à questão 59
-f-prefcaraguatatuba-3-446ea | 1 | #53 igual à questão 34
-f-rfb22-a498a | 1 | #26 imagem sem todas as alternativas
+f-prefsjceducacao25-da096 | 2 | #43 faltam as afirmativas; #47 faltam as afirmativas
+f-smsnovaiguacu-81222 | 1 | #25 faltam as afirmativas
+f-prefcaraguatatuba-3-804a0 | 1 | #27 faltam as afirmativas
+f-pgmcmrio-673fa | 1 | #31 faltam as afirmativas
+f-smesaolourencodamata24-1b706 | 2 | #20 faltam as afirmativas; #23 faltam as afirmativas
+f-prefcaraguatatuba-3-89255 | 1 | #27 faltam as afirmativas
+f-cprm-6adae | 1 | #42 faltam as afirmativas
+f-prefsjc-sa-c3-bade23-a1da5 | 1 | #56 faltam as afirmativas
+f-prefeiturademacae24-1-531d5 | 1 | #33 faltam as afirmativas
+f-smejaboatao23-b968b | 1 | #55 faltam as afirmativas
+f-sme-sp16-9b295 | 1 | #26 faltam as afirmativas
+f-smesaolourencodamata24-8c133 | 2 | #20 faltam as afirmativas; #21 faltam as afirmativas
+f-sme-sp-01-df940 | 2 | #59 faltam as afirmativas; #60 faltam as afirmativas
+f-senado22-1-6367e | 1 | #66 faltam as afirmativas
+f-cdeputados23-4-b7dd1 | 1 | #35 faltam as afirmativas
+f-pmam21-5d23c | 1 | #47 faltam as afirmativas
+f-prefcaraguatatuba-3-ac779 | 1 | #27 faltam as afirmativas
+f-pmam21-ae44c | 1 | #12 faltam as afirmativas
+f-sme-sp16-1c268 | 1 | #26 faltam as afirmativas
+f-smesaolourencodamata24-ccb57 | 1 | #20 faltam as afirmativas
+f-cdeputados23-2-0862d | 1 | #48 faltam as afirmativas
+f-cprm-80295 | 1 | #40 faltam as afirmativas
+f-prefcaraguatatuba-3-446ea | 2 | #34 faltam as afirmativas; #53 faltam as afirmativas
+f-tcepa24-7c0f6 | 2 | #41 faltam as afirmativas; #56 faltam as afirmativas
+f-smesaolourencodamata24-5bccd | 2 | #20 faltam as afirmativas; #32 faltam as afirmativas
+f-tcepa24-67ae9 | 2 | #41 faltam as afirmativas; #56 faltam as afirmativas
+f-fhemig23-fa024 | 1 | #42 faltam as afirmativas
+f-prefeiturademacae24-1-49928 | 1 | #33 faltam as afirmativas
+f-tcepa24-c2db7 | 2 | #41 faltam as afirmativas; #56 faltam as afirmativas
+f-dpe-pe-4410d | 1 | #94 faltam as afirmativas
+f-prefsjc-sa-c3-bade23-37364 | 1 | #60 faltam as afirmativas
+f-ebserh24-2-31c34 | 1 | #35 faltam as afirmativas
+f-alero25-22aa6 | 1 | #71 faltam as afirmativas
+f-aleto-1-f4dda | 1 | #44 faltam as afirmativas
+f-smesaolourencodamata24-825d3 | 1 | #20 faltam as afirmativas
+f-smacanaacarajas24-1d815 | 1 | #44 faltam as afirmativas
+f-prefeiturademacae24-1-905d0 | 1 | #33 faltam as afirmativas
+f-tjgo14-ab3ff | 1 | #45 faltam as afirmativas
+f-prefcaraguatatuba-3-b4201 | 1 | #58 faltam as afirmativas
+f-prefcaraguatatuba-3-2bc1c | 1 | #27 faltam as afirmativas
+f-smejaboatao23-0f117 | 1 | #57 faltam as afirmativas
+f-smesaolourencodamata24-84087 | 1 | #20 faltam as afirmativas
+f-prefeiturademacae24-1-aace2 | 1 | #33 faltam as afirmativas
+f-tjba-b9025 | 1 | #64 faltam as afirmativas
+f-tcepa24-28e3d | 2 | #41 faltam as afirmativas; #56 faltam as afirmativas
+f-tcego24-688b0 | 1 | #93 faltam as afirmativas
+f-prefeiturademacae24-1-5bd44 | 1 | #43 faltam as afirmativas
+f-prefcaraguatatuba-3-25e02 | 1 | #27 faltam as afirmativas
+f-sesmt23-531d8 | 1 | #71 faltam as afirmativas
+f-prefcaraguatatuba-3-49ada | 1 | #27 faltam as afirmativas
+f-aleto-1-a7333 | 1 | #49 faltam as afirmativas
 f-tcu21-3800e | 1 | #59 imagem sem todas as alternativas
-f-sme-sp16-92596 | 1 | #53 imagem sem todas as alternativas
+f-tcepa24-a4c78 | 2 | #41 faltam as afirmativas; #56 faltam as afirmativas
+f-sesmt23-35b3a | 2 | #48 faltam as afirmativas; #76 faltam as afirmativas
+f-smesaolourencodamata24-bb4ef | 1 | #20 faltam as afirmativas
+f-seemg23-eb391 | 1 | #37 faltam as afirmativas
+f-sme-sp16-92596 | 2 | #26 faltam as afirmativas; #53 imagem sem todas as alternativas
+f-prefeiturademacae24-1-cd8ac | 1 | #33 faltam as afirmativas
+f-ebserh24-4-57023 | 1 | #43 faltam as afirmativas
+f-seducsp26edbasica-94c3d | 1 | #40 faltam as afirmativas
+f-prefsjc-sa-c3-bade23-c7ea6 | 1 | #48 faltam as afirmativas
 f-tcepe-aa59f | 1 | #80 imagem sem todas as alternativas
-f-compesa2016-cb114 | 1 | #55 imagem sem todas as alternativas
-u-24-tj-ac-4ede8 | 1 | #35 imagem sem todas as alternativas
-u-24-concurso-ifs-tae-ea6cd | 1 | #48 imagem sem todas as alternativas
-u-22-concurso-itiquira-e395a | 1 | #50 imagem sem todas as alternativas
-u-25-prefeitura-flores-goias-1a063 | 1 | #40 imagem sem todas as alternativas
+f-sme-sp16-e7125 | 1 | #26 faltam as afirmativas
+f-smejaboatao23-a3f80 | 1 | #52 faltam as afirmativas
+f-aleam25-52eb9 | 1 | #63 faltam as afirmativas
+f-prefsjc-sa-c3-bade23-b7a3e | 1 | #56 faltam as afirmativas
+f-prefcaraguatatuba-3-9d7f5 | 1 | #27 faltam as afirmativas
+f-prefsjc-educacao23-f6c77 | 1 | #38 faltam as afirmativas
+f-cmsp23-1-d5fb9 | 2 | #71 faltam as afirmativas; #87 faltam as afirmativas
+f-prefeiturademacae24-1-1cabc | 1 | #33 faltam as afirmativas
+f-cdeputados23-2-cc9fe | 1 | #57 faltam as afirmativas
+f-prefeiturademacae24-1-138ef | 1 | #33 faltam as afirmativas
+f-pmam21-871bc | 1 | #62 faltam as afirmativas
+f-prefcaraguatatuba-3-bf64a | 1 | #27 faltam as afirmativas
+f-pgmcmrio-6185e | 1 | #64 faltam as afirmativas
