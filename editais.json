@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "22:05",
+ "hora": "22:17",
  "itens": [
   {
    "esf": "mun",
@@ -497,9 +497,17 @@
    "ate": "2027-01-05",
    "banca": "Império",
    "pag": "https://portal.imperioconcursos.com.br/edital/ver/187",
-   "tipo": "c",
+   "tipo": "s",
    "desde": "2026-12-28",
-   "id": "mt-prefeitura-de-terra-nova-do-norte"
+   "cargos": "Professor, enfermeiro, farmacêutico, médico, psicólogo, nutricionista, assistente social e outros",
+   "vagas": "38",
+   "cr": 1,
+   "sal": "16.104,50",
+   "pg": "2027-01-06",
+   "hora": "23h59",
+   "ed": "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf",
+   "id": "mt-prefeitura-de-terra-nova-do-norte",
+   "np": 16
   },
   {
    "esf": "mun",
@@ -1065,14 +1073,14 @@
    "uf": "DF",
    "org": "CONFEF (Conselho de Educação Física)",
    "cargos": "Níveis médio e superior",
-   "vagas": "24",
+   "vagas": "32",
    "de": "2026-12-02",
    "ate": "2027-01-11",
    "banca": "Quadrix",
    "pag": "https://quadrix.org.br/concurso/3077-conselho-federal-de-educacao-fisica-confef",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/711c1a8a-29eb-42e5-a0a3-d9f51a5c8959.pdf",
    "tipo": "c",
-   "cr": 1000,
+   "cr": 968,
    "id": "df-confef-conselho-de-educacao-fisica",
    "sal": "9.350,00",
    "np": 20
@@ -1791,7 +1799,7 @@
    "pag": "https://quadrix.org.br/concurso/3074-conselho-regional-de-contabilidade-de-pernambuco-crc-pe",
    "ed": "https://anexos-r2.selecao.net.br/uploads/861/concursos/3074/anexos/e3894c97-4ef4-47fd-bbbb-a7030e8e5405.pdf",
    "tipo": "c",
-   "cr": 360,
+   "cr": 356,
    "id": "pe-crc-pe-conselho-de-contabilidade",
    "sal": "4.908,39",
    "prova": "2027-04-04",
@@ -1878,20 +1886,6 @@
   },
   {
    "esf": "mun",
-   "uf": "GO",
-   "org": "Prefeitura de Campo Limpo de Goiás",
-   "de": "2026-12-21",
-   "ate": "2027-01-21",
-   "banca": "Itame",
-   "pag": "https://itame.selecao.net.br/informacoes/39/",
-   "ed": "https://anexos-r2.selecao.net.br/uploads/807/concursos/39/anexos/f62368de-b785-4ae3-8a07-d0bbaf48bcca.pdf",
-   "tipo": "c",
-   "id": "go-prefeitura-de-campo-limpo-de-goias",
-   "prova": "2027-03-14",
-   "np": 32
-  },
-  {
-   "esf": "mun",
    "uf": "RS",
    "org": "Prefeitura de Capão Bonito do Sul",
    "cargos": "Auditor fiscal, professor, enfermeiro, dentista e outros",
@@ -1936,6 +1930,27 @@
    "id": "am-prefeitura-de-parintins",
    "prova": "2027-05-16",
    "np": 22
+  },
+  {
+   "esf": "mun",
+   "uf": "GO",
+   "org": "Prefeitura e Câmara de Campo Limpo de Goiás",
+   "de": "2026-12-21",
+   "ate": "2027-01-21",
+   "banca": "Itame",
+   "pag": "https://itame.selecao.net.br/informacoes/39/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/807/concursos/39/anexos/f62368de-b785-4ae3-8a07-d0bbaf48bcca.pdf",
+   "tipo": "c",
+   "id": "go-prefeitura-e-camara-de-campo-limpo-de-goias",
+   "cargos": "Professor, controlador interno, fiscal, auxiliar administrativo, agente de saúde e outros",
+   "vagas": "105",
+   "cr": 338,
+   "sal": "4.042,61",
+   "pg": "2027-01-25",
+   "hora": "23h59",
+   "man": 1,
+   "prova": "2027-03-14",
+   "np": 32
   },
   {
    "esf": "mun",
