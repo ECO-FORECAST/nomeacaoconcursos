@@ -69489,6 +69489,26 @@
 "b": 1197400
 },
 {
+"arq": "a-tre-ms-12-c2-2",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Analista Judiciário, Apoio Especializado, Análise de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Análise de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_002_04.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"bas": [
+"a-tre-ms-12-c2"
+],
+"b": 1695200
+},
+{
 "arq": "a-tj-rj-20-analista-c931c",
 "nome": "Cebraspe, 2022, Tribunal de Justiça do Rio de Janeiro, Conhecimentos básicos",
 "banca": "Cebraspe",

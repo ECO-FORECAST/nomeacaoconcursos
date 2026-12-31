@@ -1,882 +1,1280 @@
-0 questões voltaram, 7438 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+0 questões voltaram, 400 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
 
 
 ERROS
 
 
 RELATO
-f-alba-24034 {"im": 1, "q": 1}
-f-alba-784d8 {"im": 2, "q": 2}
-f-alba-78ccf {"im": 1, "q": 1}
-f-alba-7d648 {"im": 1, "q": 1}
-f-alba-8ac17 {"im": 1, "q": 1}
-f-alba-94218 {"im": 1, "q": 1}
-f-alba-b3683 {"im": 1, "q": 1}
-f-alba-b59f8 {"im": 2, "q": 2}
-f-alba-c276c {"im": 1, "q": 1}
-f-inea13-00c44 {"im": 2, "q": 2}
-f-inea13-090f1 {"im": 5, "q": 5}
-f-inea13-1aa8e {"im": 2, "q": 2}
-f-inea13-289c0 {"im": 2, "q": 2}
-f-inea13-31070 {"im": 3, "q": 3}
-f-inea13-388fb {"im": 3, "q": 3}
-f-inea13-39c4b {"im": 2, "q": 2}
-f-inea13-5cc2d {"im": 5, "q": 5}
-f-inea13-5fbdd {"im": 3, "q": 3}
-f-inea13-6084c {"im": 2, "q": 2}
-f-inea13-6adfd {"im": 3, "q": 3}
-f-inea13-72352 {"im": 2, "q": 2}
-f-inea13-98076 {"im": 2, "q": 2}
-f-inea13-a5029 {"im": 3, "q": 3}
-f-inea13-a53f3 {"im": 2, "q": 2}
-f-inea13-aee80 {"im": 2, "q": 2}
-f-inea13-b3c5c {"im": 2, "q": 2}
-f-inea13-b4d0b {"im": 3, "q": 3}
-f-inea13-b8b54 {"im": 1, "q": 1}
-f-inea13-c079d {"im": 3, "q": 3}
-f-inea13-c201d {"im": 2, "q": 2}
-f-inea13-c54f7 {"im": 4, "q": 4}
-f-inea13-cc642 {"im": 5, "q": 5}
-f-inea13-ce2a6 {"im": 2, "q": 2}
-f-inea13-d43e4 {"im": 1, "q": 1}
-f-inea13-d5776 {"im": 2, "q": 2}
-f-inea13-d8fe2 {"im": 2, "q": 2}
-f-inea13-da8fd {"im": 2, "q": 2}
-f-inea13-dadd2 {"im": 3, "q": 3}
-f-inea13-e6efa {"im": 2, "q": 2}
-f-inea13-ed37a {"im": 2, "q": 2}
-f-inea13-fb079 {"im": 3, "q": 3}
-f-procempa-79076 {"im": 2, "q": 2}
-u-25-prefeitura-flores-goias-1a063 {"semalt": [40]}
-a-aeb-24-c4 {"olho": [30], "alt": [30], "im": 1, "q": 1}
-a-al-ce-20-c12 {"olho": [46], "alt": [46], "im": 1, "q": 1}
-a-anac-12-30021 {"im": 4, "q": 4}
-a-anac-12-9b9a2 {"im": 7, "q": 7}
-a-anac-12-9e594 {"im": 4, "q": 4}
-a-anac-12-be2eb {"im": 2, "q": 2}
-a-anac-12-c1-2 {"im": 26, "q": 26}
-a-anac-12-c1-3 {"im": 3, "q": 3}
-a-anac-12-c2-3 {"im": 10, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-anac-12-c3-2 {"im": 4, "q": 4}
-a-anac-12-c3-3 {"im": 1, "q": 1}
-a-anac-12-c3 {"im": 9, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-anac-12-c4 {"im": 6, "q": 6}
-a-anac-12-c5-2 {"im": 9, "q": 9}
-a-anac-12-c5-3 {"im": 1, "q": 1}
-a-anac-12-c5 {"im": 2, "q": 2}
-a-anac-12-c6 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 5, "q": 10}
-a-ancine-12-c2 {"im": 8, "q": 8}
-a-banco-da-amazonia-12-11fbb {"im": 3, "q": 3}
-a-banco-da-amazonia-12-983c3 {"im": 3, "q": 3}
-a-banco-da-amazonia-12-c10 {"im": 70, "q": 70}
-a-banco-da-amazonia-12-c11 {"im": 15, "q": 15}
-a-banco-da-amazonia-12-c12 {"im": 28, "q": 28}
-a-banco-da-amazonia-12-c13 {"im": 5, "q": 5}
-a-banco-da-amazonia-12-c16 {"im": 5, "q": 5}
-a-banco-da-amazonia-12-c17 {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banco-da-amazonia-12-c18 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 19, "q": 22}
-a-banco-da-amazonia-12-c19 {"im": 17, "q": 20, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banco-da-amazonia-12-c2 {"im": 16, "q": 23, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banco-da-amazonia-12-c20 {"im": 1, "q": 1}
-a-banco-da-amazonia-12-c21 {"im": 23, "q": 26, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banco-da-amazonia-12-c22 {"im": 8, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banco-da-amazonia-12-c24 {"im": 7, "q": 7}
-a-banco-da-amazonia-12-c3 {"im": 2, "q": 2}
-a-banco-da-amazonia-12-c4 {"im": 8, "q": 8}
-a-banco-da-amazonia-12-c6 {"im": 6, "q": 6}
-a-banco-da-amazonia-12-c7 {"im": 4, "q": 4}
-a-banco-da-amazonia-12-c8 {"im": 2, "q": 2}
-a-banco-da-amazonia-12-c9 {"im": 11, "q": 11}
-a-cade-13-bcdb4 {"im": 4, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cade-13-c3 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 3}
-a-cade-13-c4 {"im": 15, "q": 15}
-a-cade-13-c5 {"im": 6, "q": 6}
-a-cade-13-fcdc5 {"im": 5, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-capes-12-3831d {"im": 1, "q": 1}
-a-depen-13-a431e {"im": 4, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-depen-13-c10 {"im": 2, "q": 2}
-a-depen-13-c11 {"im": 5, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-depen-13-c4 {"im": 1, "q": 1}
-a-depen-13-c7 {"im": 3, "q": 3}
-a-depen-13-c8 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 4}
-a-funasa-13-001f8 {"im": 10, "q": 10}
-a-funasa-13-d3fa2 {"im": 1, "q": 1}
-a-funasa-13-d9de4 {"im": 20, "q": 20}
-a-funasa-13-dd56c {"im": 2, "q": 2}
-a-funasa-13-f19dd {"im": 4, "q": 4}
-a-ifb2010-4f4d6 {"im": 9, "q": 12, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ifb2010-c12 {"im": 4, "q": 4}
-a-ifb2010-cb1b7 {"im": 7, "q": 7}
-a-mdic-13-c1 {"im": 3, "q": 3}
-a-mdic-13-c2 {"im": 1, "q": 1}
-a-mj-13-32c8c {"im": 3, "q": 3}
-a-mj-13-c1 {"im": 3, "q": 3}
-a-mpe-to-12-promotor-9b640 {"im": 4, "q": 4}
-a-mps-simplificado2010-04733 {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-3f58c {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-44c2b {"im": 6, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-a4eb5 {"im": 17, "q": 21, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-c6812 {"im": 7, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-cf374 {"im": 7, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-d09b9 {"im": 10, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mps-simplificado2010-e995d {"im": 8, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ms-13-c2 {"im": 5, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ms-13-c6 {"im": 9, "q": 9}
-a-ms-13-c7 {"im": 13, "q": 13}
-a-ms-13-c8 {"im": 22, "q": 22}
-a-mte-14-nm-ns-3af52 {"im": 2, "q": 2}
-a-mte-14-nm-ns-c1 {"im": 6, "q": 6}
-a-mte-2013-0e0fc {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 7, "q": 8}
-a-mte-2013-d40a7 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 14, "q": 32}
-a-pc-pb-21-c6 {"semalt": [57]}
-a-pefoce2011-62a51 {"im": 4, "q": 4}
-a-pge-ba-13-procurador-05c39 {"im": 1, "q": 1}
-a-seduc-am2011-068bf {"im": 2, "q": 2}
-a-seduc-am2011-16516 {"im": 37, "q": 40, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-am2011-19be8 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 22, "q": 28}
-a-seduc-am2011-1d484 {"im": 18, "q": 18}
-a-seduc-am2011-2005a {"im": 4, "q": 4}
-a-seduc-am2011-28ea8 {"im": 5, "q": 5}
-a-seduc-am2011-357dd {"im": 40, "q": 40}
-a-seduc-am2011-3b0e1 {"im": 4, "q": 4}
-a-seduc-am2011-466d4 {"im": 11, "q": 11}
-a-seduc-am2011-4793d {"im": 2, "q": 2}
-a-seduc-am2011-494cc {"im": 1, "q": 1}
-a-seduc-am2011-4b9a7 {"im": 6, "q": 6}
-a-seduc-am2011-4ee9e {"im": 8, "q": 8}
-a-seduc-am2011-6c4ec {"im": 6, "q": 6}
-a-seduc-am2011-7a1b5 {"im": 70, "q": 70}
-a-seduc-am2011-8bdff {"im": 2, "q": 2}
-a-seduc-am2011-9e1a4 {"im": 3, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-am2011-a87c0 {"im": 11, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-am2011-aa731 {"im": 12, "q": 12}
-a-seduc-am2011-bacea {"im": 38, "q": 40, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-am2011-cf8d4 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 3}
-a-seduc-am2011-d3dd8 {"im": 3, "q": 3}
-a-seduc-am2011-e2bd8 {"im": 4, "q": 4}
-a-seduc-am2011-f06dc {"im": 20, "q": 20}
-a-seduc-am2011-faca3 {"im": 13, "q": 13}
-a-see-al-13-c1 {"im": 5, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-see-al-13-c13 {"im": 50, "q": 50}
-a-see-al-13-c16 {"im": 1, "q": 1}
-a-see-al-13-c17 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 14, "q": 16}
-a-see-al-13-c2 {"im": 5, "q": 5}
-a-see-al-13-c3 {"im": 8, "q": 8}
-a-see-al-13-c6 {"im": 2, "q": 2}
-a-see-al-13-c7 {"im": 47, "q": 50, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-see-al-13-c9 {"im": 50, "q": 50}
-a-see-al-13-de581 {"im": 14, "q": 14}
-a-see-al-13-e9a97 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 4, "q": 12}
-a-sesa-es-13-064bf {"im": 7, "q": 8, "olho": [29], "alt": [29], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c1 {"im": 8, "q": 8}
-a-sesa-es-13-c10 {"im": 8, "q": 8}
-a-sesa-es-13-c11 {"im": 7, "q": 7}
-a-sesa-es-13-c12 {"im": 9, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c13 {"im": 7, "q": 7}
-a-sesa-es-13-c14 {"im": 7, "q": 7}
-a-sesa-es-13-c15 {"im": 10, "q": 10}
-a-sesa-es-13-c16 {"im": 7, "q": 7}
-a-sesa-es-13-c17 {"im": 6, "q": 6}
-a-sesa-es-13-c18 {"im": 9, "q": 9}
-a-sesa-es-13-c19 {"im": 6, "q": 6}
-a-sesa-es-13-c2 {"im": 7, "q": 7}
-a-sesa-es-13-c20 {"im": 11, "q": 11}
-a-sesa-es-13-c21 {"im": 6, "q": 6}
-a-sesa-es-13-c22 {"im": 9, "q": 10, "alt": [47], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "vao": [47]}
-a-sesa-es-13-c24 {"im": 8, "q": 8}
-a-sesa-es-13-c25 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 7, "q": 8}
-a-sesa-es-13-c26 {"im": 6, "q": 6}
-a-sesa-es-13-c27 {"im": 7, "q": 7}
-a-sesa-es-13-c28 {"im": 7, "q": 7}
-a-sesa-es-13-c29 {"im": 14, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "olho": [41, 42], "alt": [41, 42]}
-a-sesa-es-13-c3 {"im": 9, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c30 {"im": 11, "q": 11}
-a-sesa-es-13-c31 {"im": 9, "q": 9}
-a-sesa-es-13-c32 {"im": 8, "q": 8}
-a-sesa-es-13-c33 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c34 {"im": 7, "q": 7}
-a-sesa-es-13-c35 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c36 {"im": 9, "q": 9}
-a-sesa-es-13-c37 {"im": 7, "q": 7}
-a-sesa-es-13-c38 {"im": 15, "q": 15}
-a-sesa-es-13-c39 {"im": 8, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c4 {"im": 9, "q": 9}
-a-sesa-es-13-c40 {"im": 11, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c41 {"im": 8, "q": 8}
-a-sesa-es-13-c42 {"im": 6, "q": 6}
-a-sesa-es-13-c43 {"im": 7, "q": 7}
-a-sesa-es-13-c44 {"im": 5, "q": 5}
-a-sesa-es-13-c45 {"im": 7, "q": 7}
-a-sesa-es-13-c46 {"im": 6, "q": 6}
-a-sesa-es-13-c47 {"im": 8, "q": 8}
-a-sesa-es-13-c48 {"im": 6, "q": 6}
-a-sesa-es-13-c49 {"im": 7, "q": 7}
-a-sesa-es-13-c5 {"im": 5, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c50 {"im": 7, "q": 7}
-a-sesa-es-13-c51 {"im": 8, "q": 8}
-a-sesa-es-13-c52 {"im": 14, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c53 {"im": 12, "q": 12}
-a-sesa-es-13-c54 {"im": 7, "q": 7}
-a-sesa-es-13-c55 {"im": 14, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c56 {"im": 10, "q": 10}
-a-sesa-es-13-c59 {"im": 7, "q": 7}
-a-sesa-es-13-c6 {"im": 7, "q": 7}
-a-sesa-es-13-c60 {"im": 12, "q": 12, "alt": [49]}
-a-sesa-es-13-c61 {"im": 13, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c62 {"im": 7, "q": 7}
-a-sesa-es-13-c63 {"im": 8, "q": 8}
-a-sesa-es-13-c64 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c65 {"im": 12, "q": 12}
-a-sesa-es-13-c66 {"im": 6, "q": 6}
-a-sesa-es-13-c67 {"im": 13, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c68 {"im": 6, "q": 6}
-a-sesa-es-13-c69 {"im": 9, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c7 {"im": 7, "q": 7}
-a-sesa-es-13-c70 {"im": 9, "q": 10, "alt": [70, 72, 73], "semalt": [71], "olho": [72, 73], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sesa-es-13-c71 {"im": 9, "q": 9}
-a-sesa-es-13-c8 {"im": 10, "q": 10}
-a-sesa-es-13-c9 {"im": 7, "q": 7}
-a-suframa-13-2d85c {"im": 1, "q": 1}
-a-suframa-13-394da {"im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-suframa-13-ac631 {"im": 1, "q": 1}
-a-suframa-13-c10 {"im": 24, "q": 26, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-suframa-13-c11 {"im": 9, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-suframa-13-c15 {"im": 26, "q": 26}
-a-suframa-13-c18 {"im": 1, "q": 1}
-a-suframa-13-c19 {"im": 10, "q": 10}
-a-suframa-13-c2 {"im": 8, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-suframa-13-c7 {"im": 5, "q": 5}
-a-suframa-13-c8 {"im": 12, "q": 12}
-a-suframa-13-c9 {"im": 10, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tce-es-12-auditorcontroleexterno-55c26 {"im": 17, "q": 27, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tce-es-12-auditorcontroleexterno-c5 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 2, "q": 3}
-a-tce-es-13-analista-9226d {"im": 5, "q": 5}
-a-tce-es-13-analista-c1 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 2, "q": 4}
-a-tce-es-13-analista-c2 {"im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tce-es-13-analista-c3 {"im": 1, "q": 1}
-a-tce-es-13-analista-c4 {"im": 1, "q": 1}
-a-tce-es-13-analista-c5 {"im": 4, "q": 4}
-a-tce-es-13-analista-c7 {"im": 3, "q": 4, "olho": [47], "alt": [47], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tc-df-13-analista-c2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 16}
-a-tc-df-13-analista-c4 {"im": 2, "q": 2}
-a-tc-df-13-analista-c6 {"im": 5, "q": 5}
-a-tc-df-13-analista-c8 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 6, "q": 16}
-a-tc-df-13-tecnico-61b00 {"im": 8, "q": 8}
-a-tj-es-13-notarios-fbb33 {"im": 5, "q": 5}
-a-trt10-12-8cd2e {"im": 10, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt10-12-c12-2 {"im": 8, "q": 8}
-a-trt10-12-c7-2 {"im": 5, "q": 5}
-a-trt5-12-juiz-537d3 {"im": 3, "q": 3}
-a-trf1juiz2011-9b640 {"im": 1, "q": 1}
-f-alema23-12338 {"semalt": [34, 53]}
-f-camaracaruaru-aaa57 {"im": 1, "q": 1}
-f-camaracaruaru-d1b51 {"im": 1, "q": 1}
-f-compesa2016-23f3f {"im": 1, "q": 1}
-f-compesa2016-2eae2 {"im": 2, "q": 2}
-f-compesa2016-4cbd4 {"im": 1, "q": 1}
-f-compesa2016-7626d {"alt": [47], "im": 1, "q": 1}
-f-compesa2016-8edec {"im": 1, "q": 1}
-f-compesa2016-cb114 {"semalt": [55]}
-f-dpmt-34b61 {"im": 1, "q": 1}
-f-dpmt-58f63 {"im": 1, "q": 1}
-f-dpmt-a4bd4 {"im": 1, "q": 1}
-f-dpmt-abc98 {"im": 1, "q": 1}
-f-dpmt-fd9a7 {"im": 1, "q": 1}
-f-prefeituradepaulinia2016-0180b {"im": 1, "q": 1}
-f-prefeituradepaulinia2016-8cf94 {"im": 1, "q": 1}
-f-prefeituradepaulinia2016-95125 {"im": 2, "q": 2}
-f-prefeituradepaulinia2016-a40de {"im": 1, "q": 1}
-f-prefeituradepaulinia2016-df80f {"im": 1, "q": 1}
-u-22-concurso-itiquira-e395a {"semalt": [50]}
-u-24-concurso-ifs-tae-ea6cd {"semalt": [48]}
-a-agu-adm2010-c1 {"im": 14, "q": 14}
-a-agu-adm2010-c2 {"im": 12, "q": 12}
-a-agu-adm2010-c3 {"im": 2, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-anatel-12-c1 {"im": 1, "q": 2, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-anatel-12-c2 {"im": 7, "q": 7}
-a-aneel2010-c10 {"im": 2, "q": 2}
-a-aneel2010-c2 {"im": 3, "q": 3}
-a-aneel2010-c5 {"im": 5, "q": 5}
-a-aneel2010-c7 {"im": 4, "q": 4}
-a-aneel2010-c8 {"im": 1, "q": 1}
-a-anp-12-331eb {"im": 14, "q": 14}
-a-anp-12-c10 {"im": 5, "q": 5}
-a-anp-12-c11 {"im": 17, "q": 17}
-a-anp-12-c12 {"im": 20, "q": 20}
-a-anp-12-c13 {"im": 10, "q": 10}
-a-anp-12-c14 {"im": 8, "q": 8}
-a-anp-12-c15 {"im": 8, "q": 8}
-a-anp-12-c16 {"im": 2, "q": 2}
-a-anp-12-c17 {"im": 3, "q": 3}
-a-anp-12-c18 {"im": 33, "q": 33}
-a-anp-12-c2 {"im": 7, "q": 7}
-a-anp-12-c3 {"im": 11, "q": 11}
-a-anp-12-c5 {"im": 4, "q": 4}
-a-anp-12-c6 {"im": 4, "q": 4}
-a-anp-12-c7 {"im": 21, "q": 21}
-a-anp-12-c9 {"im": 14, "q": 14}
-a-ans-13-c2-2 {"im": 4, "q": 4}
-a-ans-13-c3 {"im": 15, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ans-13-c4 {"im": 13, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-antt-13-073de {"im": 2, "q": 2}
-a-antt-13-3d125 {"im": 3, "q": 3}
-a-antt-13-a5fc0 {"im": 4, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-antt-13-c1 {"im": 5, "q": 5}
-a-antt-13-c11 {"im": 6, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-antt-13-c13 {"im": 4, "q": 4}
-a-antt-13-c14 {"im": 15, "q": 15}
-a-antt-13-c15 {"im": 70, "q": 70}
-a-antt-13-c2 {"im": 1, "q": 1}
-a-antt-13-c5 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 4}
-a-antt-13-c6 {"im": 3, "q": 3}
-a-antt-13-c7 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 9, "q": 10}
-a-antt-13-c8 {"im": 3, "q": 3}
-a-bacen-13-analista-tecnico-6af5d {"im": 8, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-bacen-13-analista-tecnico-8f8c6 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-bacen-13-analista-tecnico-c1-2 {"im": 13, "q": 13}
-a-bacen-13-analista-tecnico-c1 {"im": 4, "q": 4}
-a-bacen-13-analista-tecnico-c2-2 {"im": 7, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-bacen-13-analista-tecnico-c3-2 {"im": 4, "q": 4}
-a-bacen-13-analista-tecnico-c3 {"im": 10, "q": 12, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-bacen-13-analista-tecnico-c4 {"im": 14, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-bacen-13-analista-tecnico-c5 {"im": 7, "q": 7}
-a-bacen-13-analista-tecnico-c6-2 {"im": 2, "q": 2}
-a-bacen-13-analista-tecnico-c6 {"im": 8, "q": 8}
-a-bacen-13-pgbc-9b640 {"im": 2, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-banrisul-25-c1 {"olho": [57], "alt": [57], "im": 1, "q": 1, "semalt": [58, 59]}
-a-bsf-14-spu-2978d {"im": 5, "q": 5}
-a-bsf-14-spu-cb74f {"im": 5, "q": 5}
-a-bsf-14-uni-2978d {"im": 6, "q": 6}
-a-bsf-14-uni-cb74f {"im": 7, "q": 7}
-a-cagepa-24-c12 {"semalt": [46]}
-a-cnj-12-15cf2 {"im": 2, "q": 2}
-a-cnj-12-6ebe0 {"im": 3, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cnj-12-b6920 {"im": 2, "q": 2}
-a-cnj-12-c1 {"im": 1, "q": 1}
-a-cnj-12-c10 {"im": 43, "q": 44, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cnj-12-c14 {"im": 11, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cnj-12-c2 {"im": 2, "q": 2}
-a-cnj-12-c4 {"im": 1, "q": 1}
-a-cnj-12-c5 {"im": 5, "q": 5}
-a-cnj-12-c6 {"im": 23, "q": 24, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cnj-12-c7 {"im": 5, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cnj-12-ecb54 {"im": 2, "q": 2}
-a-cprm-13-0997b {"im": 1, "q": 1}
-a-cprm-13-63da7 {"im": 19, "q": 19}
-a-cprm-13-9c76e {"im": 6, "q": 6}
-a-cprm-13-c1 {"im": 2, "q": 2}
-a-cprm-13-c12 {"im": 2, "q": 2}
-a-cprm-13-c13 {"im": 13, "q": 13}
-a-cprm-13-c14 {"im": 9, "q": 9}
-a-cprm-13-c15 {"im": 25, "q": 25}
-a-cprm-13-c16 {"im": 2, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-cprm-13-c17 {"im": 5, "q": 5}
-a-cprm-13-c2 {"im": 20, "q": 20}
-a-cprm-13-c3 {"im": 9, "q": 9}
-a-cprm-13-c4 {"im": 10, "q": 10}
-a-cprm-13-c5 {"im": 7, "q": 7}
-a-cprm-13-c8 {"im": 10, "q": 10}
-a-cprm-13-c9 {"im": 5, "q": 5}
-a-dpf-13-administrativo-c1 {"im": 6, "q": 6}
-a-dpf-13-administrativo-c2 {"im": 5, "q": 5}
-a-dpf-13-administrativo-c3 {"im": 4, "q": 4}
-a-dpf-13-administrativo-c4 {"im": 5, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-13-administrativo-c5 {"im": 10, "q": 10}
-a-dpf-13-administrativo-c6 {"im": 31, "q": 37, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "just": [71, 73, 119]}
-a-dpf-13-administrativo-c7 {"im": 24, "q": 32, "just": [52], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-13-administrativo-c8 {"im": 1, "q": 1}
-a-ebc2011-9b3b0 {"im": 13, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ebc2011-c16 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 10, "q": 19}
-a-ebc2011-c27-2 {"im": 3, "q": 3}
-a-ebc2011-c27 {"im": 15, "q": 15}
-a-ebc2011-c4-2 {"im": 4, "q": 4}
-a-ebc2011-c4 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 5, "q": 7}
-a-ebc-gestor2011-09c55 {"im": 2, "q": 2}
-a-inpi-12-48f57 {"im": 8, "q": 8}
-a-inpi-12-66348 {"im": 10, "q": 10}
-a-inpi-12-c6 {"im": 3, "q": 3}
-a-mc-13-25bf2 {"im": 1, "q": 1}
-a-mc-13-85d18 {"im": 1, "q": 1}
-a-mc-13-bcb1b {"im": 1, "q": 1}
-a-mi-13-c2 {"im": 8, "q": 8}
-a-mi-13-c720f {"im": 8, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mme-12-temporario-1b31e {"im": 4, "q": 4}
-a-mme-12-temporario-c5 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 1, "q": 2}
-a-mme-12-temporario-c6 {"im": 1, "q": 2, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mp2012-6b3b8 {"im": 1, "q": 1}
-a-mp2012-6b7fc {"im": 13, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mp2012-91b2c {"im": 3, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mp2012-a57f8 {"im": 2, "q": 2}
-a-mp2012-e894d {"im": 18, "q": 19, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mp2012-fbd1f {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 3}
-a-mpe-pi2011-c11 {"im": 3, "q": 3}
-a-mpu-13-c1 {"im": 1, "q": 1}
-a-mpu-13-c2 {"im": 5, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-c99f3 {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-df7e9 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 4}
-a-mp-13-temporario-7f633 {"im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mp-13-temporario-8f802 {"im": 3, "q": 3}
-a-mp-13-temporario-9f331 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 6, "q": 8}
-a-mp-13-temporario-b746a {"im": 3, "q": 3}
-a-mp-13-temporario-ce4fe {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 7, "q": 14}
-a-mp-13-temporario-f2fa8 {"im": 7, "q": 7}
-a-pc-al-12-8115d {"im": 12, "q": 12}
-a-politec-ro-22-c7 {"semalt": [98, 99]}
-a-politec-ro-22-c8 {"semalt": [78]}
-a-seduc-ce-13-c1 {"im": 9, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-ce-13-c10 {"im": 9, "q": 9}
-a-seduc-ce-13-c11 {"im": 48, "q": 50, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-ce-13-c12 {"im": 20, "q": 20}
-a-seduc-ce-13-c13 {"im": 7, "q": 7}
-a-seduc-ce-13-c14 {"im": 6, "q": 6}
-a-seduc-ce-13-c2 {"im": 15, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-ce-13-c3 {"im": 10, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-ce-13-c4 {"im": 14, "q": 14}
-a-seduc-ce-13-c5 {"im": 18, "q": 18}
-a-seduc-ce-13-c6 {"im": 13, "q": 14, "olho": [71], "alt": [71], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-seduc-ce-13-c7 {"im": 13, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tce-mg-25-c1 {"olho": [48], "alt": [48], "im": 1, "q": 1}
-a-telebras-13-9b0fe {"im": 6, "q": 6}
-a-telebras-13-c1 {"im": 7, "q": 7}
-a-telebras-13-c10 {"im": 8, "q": 8}
-a-telebras-13-c11 {"im": 42, "q": 49, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-telebras-13-c12 {"im": 11, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-telebras-13-c13 {"im": 4, "q": 4}
-a-telebras-13-c3 {"im": 4, "q": 4}
-a-telebras-13-c4 {"im": 4, "q": 4}
-a-telebras-13-c5 {"im": 64, "q": 70, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-telebras-13-c6 {"im": 15, "q": 15}
-a-telebras-13-c7 {"im": 2, "q": 2}
-a-telebras-13-c8 {"im": 3, "q": 3}
-a-telebras-13-c9 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-tjdft-13-c1 {"im": 8, "q": 8}
-a-tjdft-13-c4 {"im": 3, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tjdft-13-notarios-cc7a6 {"im": 1, "q": 1}
-a-tj-pi-13-notarios-5de72 {"im": 18, "q": 18}
-a-tj-pi-13-notarios-f8a8d {"im": 24, "q": 24}
-a-tj-se-14-servidor-2c228 {"im": 1, "q": 1}
-a-tj-se-14-servidor-c1 {"im": 3, "q": 3}
-a-tj-se-14-servidor-c14 {"im": 9, "q": 9}
-a-tj-se-14-servidor-c20-2 {"im": 3, "q": 3}
-a-tj-se-14-servidor-c4 {"im": 3, "q": 3}
-a-tj-se-14-servidor-db2c6 {"im": 1, "q": 1}
-a-tre-rj-12-a1036 {"im": 1, "q": 1}
-a-tre-rj-12-c1 {"im": 7, "q": 7}
-a-tre-rj-12-c10 {"im": 16, "q": 16}
-a-tre-rj-12-c2 {"im": 5, "q": 5}
-a-tre-rj-12-c3-2 {"im": 6, "q": 6}
-a-tre-rj-12-c3 {"im": 1, "q": 1}
-a-tre-rj-12-c4 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 2, "q": 11}
-a-tre-rj-12-c5 {"im": 4, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tre-rj-12-c6 {"im": 34, "q": 34}
-a-tre-rj-12-c7 {"im": 6, "q": 6}
-a-tre-rj-12-c8 {"im": 14, "q": 14}
-a-trf2-12-juiz-9b640 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-unipampa-13-11134 {"im": 4, "q": 4}
-a-unipampa-13-1a672 {"im": 4, "q": 4}
-a-unipampa-13-1dd03 {"im": 30, "q": 33, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-33fb3 {"im": 40, "q": 42, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-4035c {"im": 6, "q": 6}
-a-unipampa-13-5f96f {"im": 6, "q": 6}
-a-unipampa-13-62091 {"im": 33, "q": 33}
-a-unipampa-13-71eea {"im": 10, "q": 10}
-a-unipampa-13-75f85 {"im": 7, "q": 7}
-a-unipampa-13-77416 {"im": 4, "q": 4}
-a-unipampa-13-84367 {"im": 10, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-87f57 {"im": 3, "q": 3}
-a-unipampa-13-880dd {"im": 3, "q": 3}
-a-unipampa-13-9df38 {"im": 5, "q": 5}
-a-unipampa-13-b04ed {"im": 5, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-b165a {"im": 18, "q": 22, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-bff57 {"im": 1, "q": 1}
-a-unipampa-13-c3752 {"im": 4, "q": 4}
-a-unipampa-13-d01b0 {"im": 4, "q": 4}
-a-unipampa-13-d31a9 {"im": 29, "q": 32, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-e15fd {"im": 3, "q": 3}
-a-unipampa-13-e2d3e {"im": 34, "q": 40, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-unipampa-13-e4da8 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 16, "q": 21}
-a-unipampa-13-edcc3 {"im": 11, "q": 11}
-a-unipampa-13-f0836 {"im": 12, "q": 12}
-a-unipampa-13-fdbcf {"im": 3, "q": 3}
+f-aleam25-52eb9 {"im": 1, "q": 1}
+f-aleam25-5574b {"im": 1, "q": 1}
+f-aleam25-7a9a9 {"im": 1, "q": 1}
+f-aleam25-e6b95 {"im": 2, "q": 2}
+f-aleto-1-a7333 {"im": 1, "q": 1}
+f-aleto-1-ec63f {"im": 1, "q": 1}
+f-aleto-1-f4dda {"im": 1, "q": 1}
+f-fhemig23-1187d {"im": 1, "q": 1}
+f-fhemig23-54819 {"im": 1, "q": 1}
+f-fhemig23-fa024 {"im": 1, "q": 1}
+f-pcmg24-02-70f74 {"im": 1, "q": 1}
+f-pcpi25-2-9335c {"im": 1, "q": 1}
+f-pmac23-9b3ed {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-13a8f {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-15a2a {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-25e02 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-2bc1c {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-441e7 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-446ea {"im": 2, "q": 2}
+f-prefcaraguatatuba-3-49ada {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-56f42 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-7258d {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-7390d {"im": 3, "q": 3}
+f-prefcaraguatatuba-3-804a0 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-89255 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-92349 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-9d7f5 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-ac779 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-b4201 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-bf64a {"im": 1, "q": 1}
+f-seducsp26edbasica-94c3d {"im": 1, "q": 1}
+f-sesmt23-35b3a {"im": 2, "q": 2}
+f-sesmt23-531d8 {"im": 1, "q": 1}
+f-smsnovaiguacu-81222 {"im": 1, "q": 1}
+f-tcepa24-28e3d {"im": 2, "q": 2}
+f-tcepa24-67ae9 {"im": 2, "q": 2}
+f-tcepa24-7c0f6 {"im": 2, "q": 2}
+f-tcepa24-a4c78 {"im": 2, "q": 2}
+f-tcepa24-c1092 {"im": 1, "q": 1}
+f-tcepa24-c2db7 {"im": 2, "q": 2}
+f-cmfor-66361 {"semalt": [66]}
+f-tcu21-3800e {"semalt": [59]}
+a-anac-23-129f7 {"ok": 4}
+a-anac-23-c1 {"ok": 1}
+a-anac-23-c3 {"ok": 14}
+a-anatel-24-129f7 {"ok": 6}
+a-anatel-24-c1 {"ok": 9}
+a-anatel-24-c2 {"ok": 27}
+a-anatel-24-c4 {"ok": 41}
+a-anatel-24-c5 {"ok": 22}
+a-ansa-26-05966 {"ok": 1}
+a-ansa-26-c1 {"ok": 4}
+a-ansa-26-c12 {"ok": 4}
+a-ansa-26-c13 {"ok": 1}
+a-ansa-26-c14 {"ok": 1}
+a-ansa-26-c15 {"ok": 8}
+a-ansa-26-c17 {"ok": 10}
+a-ansa-26-c18 {"ok": 15}
+a-ansa-26-c19 {"ok": 27}
+a-ansa-26-c20 {"ok": 13}
+a-ansa-26-c22 {"ok": 13}
+a-ansa-26-c24 {"ok": 16}
+a-ansa-26-c25 {"ok": 3}
+a-ansa-26-c26 {"ok": 19}
+a-ansa-26-c3 {"ok": 3}
+a-ansa-26-cb6ff {"ok": 6}
+a-banese-21-c1 {"ok": 8}
+a-banese-21-c2 {"ok": 9}
+a-bdmg-24-59e96 {"ok": 15}
+a-bdmg-24-c1 {"ok": 3}
+a-bdmg-24-c2 {"ok": 4}
+a-bdmg-24-c4 {"ok": 2}
+a-cge-rj-23-68925 {"ok": 7}
+a-dataprev-23-7256d {"ok": 3}
+a-dataprev-23-b7e72 {"ok": 5}
+a-dataprev-23-c1 {"ok": 3}
+a-dataprev-23-c10 {"ok": 21}
+a-dataprev-23-c11 {"ok": 7}
+a-dataprev-23-c12 {"ok": 1}
+a-dataprev-23-c14 {"ok": 3}
+a-dataprev-23-c15 {"ok": 6}
+a-dataprev-23-c16 {"ok": 19}
+a-dataprev-23-c17 {"ok": 34}
+a-dataprev-23-c19 {"ok": 2}
+a-dataprev-23-c20 {"ok": 4}
+a-dataprev-23-c21 {"ok": 15}
+a-dataprev-23-c23 {"ok": 6}
+a-dataprev-23-c24 {"ok": 1}
+a-dataprev-23-c5 {"ok": 3}
+a-dataprev-23-c7 {"ok": 4}
+a-dataprev-23-c8 {"ok": 23}
+a-dataprev-23-c9 {"ok": 16}
+a-depen-20-c2 {"ok": 4}
+a-depen-20-c4 {"ok": 6}
+a-depen-20-c5 {"ok": 1}
+a-depen-20-c6 {"ok": 4}
+a-depen-20-c8-2 {"ok": 1}
+a-ebserh-18-administrativo-26369 {"ok": 5}
+a-ebserh-18-administrativo-c10 {"ok": 2}
+a-ebserh-18-administrativo-c11 {"ok": 19}
+a-ebserh-18-administrativo-c12 {"ok": 17}
+a-ebserh-18-administrativo-c13 {"ok": 5}
+a-ebserh-18-administrativo-c14 {"ok": 6}
+a-ebserh-18-administrativo-c17 {"ok": 5}
+a-ebserh-18-administrativo-c18 {"ok": 8}
+a-ebserh-18-administrativo-c3 {"ok": 2}
+a-ebserh-18-administrativo-c4 {"ok": 3}
+a-ebserh-18-administrativo-c5 {"ok": 7}
+a-ebserh-18-administrativo-c9 {"ok": 2}
+a-ebserh-18-administrativo-e2ab2 {"ok": 4}
+a-ebserh-18-medica-b0167 {"ok": 5}
+a-ebserh-18-medica-c10 {"ok": 9}
+a-ebserh-18-medica-c14 {"ok": 1}
+a-ebserh-18-medica-c18 {"ok": 4}
+a-ebserh-18-medica-c26 {"ok": 1}
+a-ebserh-18-medica-c28 {"ok": 3}
+a-ebserh-18-medica-c29 {"ok": 5}
+a-ebserh-18-medica-c31 {"ok": 5}
+a-ebserh-18-medica-c35 {"ok": 1}
+a-ebserh-18-medica-c36 {"ok": 1}
+a-ebserh-18-medica-c38 {"ok": 3}
+a-ebserh-18-medica-c50 {"ok": 8}
+a-ebserh-18-medica-c52 {"ok": 8}
+a-ebserh-18-medica-c54 {"ok": 5}
+a-ebserh-18-medica-c56 {"ok": 4}
+a-ebserh-18-medica-c6 {"ok": 4}
+a-ebserh-18-medica-c60 {"ok": 1}
+a-ebserh-18-medica-c66 {"ok": 1}
+a-ebserh-18-medica-c69 {"ok": 5}
+a-ebserh-18-medica-c7 {"ok": 2}
+a-ebserh-18-medica-c76 {"ok": 2}
+a-ebserh-18-medica-c77 {"ok": 5}
+a-ebserh-18-medica-c78 {"ok": 5}
+a-ebserh-18-medica-c79 {"ok": 4}
+a-ebserh-18-medica-c8 {"ok": 4}
+a-ebserh-18-medica-c80 {"ok": 1}
+a-embrapa-24-4aab8 {"ok": 6}
+a-embrapa-24-625f1 {"ok": 6}
+a-embrapa-24-7eea6 {"ok": 3}
+a-embrapa-24-846a2 {"ok": 3}
+a-embrapa-24-ae36c {"ok": 7}
+a-embrapa-24-bc408 {"ok": 2}
+a-embrapa-24-c00f2 {"ok": 4}
+a-embrapa-24-c30bf {"ok": 15}
+a-embrapa-24-o40000035 {"ok": 3}
+a-embrapa-24-o40000043 {"ok": 1}
+a-embrapa-24-o40000141 {"ok": 11}
+a-embrapa-24-o40000150 {"ok": 9}
+a-embrapa-24-o40000175 {"ok": 1}
+a-embrapa-24-o40000176-2 {"ok": 6}
+a-embrapa-24-o40000176 {"ok": 5}
+a-embrapa-24-o40000237-2 {"ok": 20}
+a-embrapa-24-o40000237 {"ok": 2}
+a-embrapa-24-o40000288 {"ok": 7}
+a-embrapa-24-o40000332 {"ok": 10}
+a-embrapa-24-o40000339 {"ok": 1}
+a-embrapa-24-o40000353-2 {"ok": 4}
+a-embrapa-24-o40000373 {"ok": 2}
+a-embrapa-24-o40000383 {"ok": 1}
+a-embrapa-24-o40000405-2 {"ok": 8}
+a-embrapa-24-o40000405 {"ok": 1}
+a-embrapa-24-o40000463 {"ok": 8}
+a-embrapa-24-o40000497 {"ok": 1}
+a-embrapa-24-o40000564 {"ok": 14}
+a-embrapa-24-o40000642 {"ok": 5}
+a-embrapa-24-o40000648 {"ok": 3}
+a-embrapa-24-o40000682 {"ok": 5}
+a-embrapa-24-o40000724 {"ok": 3}
+a-embrapa-24-o40000775 {"ok": 2}
+a-embrapa-24-o40000878 {"ok": 5}
+a-embrapa-24-o40000981 {"ok": 7}
+a-embrapa-24-o40001045 {"ok": 1}
+a-embrapa-24-o40001150 {"ok": 9}
+a-embrapa-24-o40001151 {"ok": 11}
+a-embrapa-24-o40001348 {"ok": 4}
+a-embrapa-24-o40001388 {"ok": 5}
+a-embrapa-24-o40001465 {"ok": 7}
+a-embrapa-24-o40001642 {"ok": 3}
+a-embrapa-24-o40001672 {"ok": 12}
+a-embrapa-24-o40001733 {"ok": 1}
+a-embrapa-24-o40002022 {"ok": 17}
+a-embrapa-24-o40002098 {"ok": 6}
+a-embrapa-24-o40002198 {"ok": 13}
+a-embrapa-24-o40002220 {"ok": 10}
+a-embrapa-24-o40002278 {"ok": 9}
+a-embrapa-24-o40002289 {"ok": 1}
+a-embrapa-24-o40002348 {"ok": 18}
+a-embrapa-24-o40002408 {"ok": 4}
+a-embrapa-24-o40002449 {"ok": 14}
+a-embrapa-24-o40002553 {"ok": 19}
+a-embrapa-24-o40003340 {"ok": 4}
+a-embrapa-24-o40003965-2 {"ok": 7}
+a-embrapa-24-o40003965 {"ok": 16}
+a-embrapa-24-o40004441 {"ok": 3}
+a-embrapa-24-o40004461 {"ok": 1}
+a-embrapa-24-o40008640 {"ok": 2}
+a-embrapa-24-o40009493 {"ok": 4}
+a-funpresp-26-jud-c1 {"ok": 1}
+a-funpresp-26-jud-c10 {"ok": 7}
+a-funpresp-26-jud-c11 {"ok": 3}
+a-funpresp-26-jud-c12 {"ok": 1}
+a-funpresp-26-jud-c6 {"ok": 3}
+a-funpresp-26-jud-c8 {"ok": 2}
+a-inoversasul-24-39082 {"ok": 1}
+a-inoversasul-24-c1 {"ok": 5}
+a-inoversasul-24-c10 {"ok": 1}
+a-inoversasul-24-c11 {"ok": 1}
+a-inoversasul-24-c15 {"ok": 49}
+a-inoversasul-24-c16 {"ok": 2}
+a-inoversasul-24-c18 {"ok": 1}
+a-inoversasul-24-c19 {"ok": 7}
+a-inoversasul-24-c20 {"ok": 8}
+a-inoversasul-24-c21 {"ok": 1}
+a-inoversasul-24-c22 {"ok": 28}
+a-inoversasul-24-c23 {"ok": 3}
+a-inoversasul-24-c25 {"ok": 2}
+a-inoversasul-24-c26 {"ok": 5}
+a-inoversasul-24-c27 {"ok": 5}
+a-inoversasul-24-c29 {"ok": 5}
+a-inoversasul-24-c6 {"ok": 1}
+a-inoversasul-24-c8 {"ok": 11}
+a-inoversasul-24-c9 {"ok": 2}
+a-mcom-22-c1-2 {"ok": 9}
+a-mcom-22-c1 {"ok": 9}
+a-mcom-22-c2 {"ok": 6}
+a-mcom-22-c3 {"ok": 5}
+a-mcom-22-d5f16 {"ok": 9}
+a-mp-pi-18-a7934 {"ok": 5}
+a-mp-pi-18-c1 {"ok": 5}
+a-mp-pi-18-c2-2 {"ok": 1}
+a-mp-pi-18-c2 {"ok": 1}
+a-mp-pi-18-c5 {"ok": 9}
+a-mp-pi-18-c6 {"ok": 13}
+a-mp-to-24-servidor-7256d {"ok": 1}
+a-mp-to-24-servidor-b7e72 {"ok": 5}
+a-mp-to-24-servidor-c10 {"ok": 3}
+a-mp-to-24-servidor-c11 {"ok": 9}
+a-mp-to-24-servidor-c12 {"ok": 18}
+a-mp-to-24-servidor-c13 {"ok": 3}
+a-mp-to-24-servidor-c16 {"ok": 17}
+a-mp-to-24-servidor-c18 {"ok": 13}
+a-mp-to-24-servidor-c19 {"ok": 2}
+a-mp-to-24-servidor-c2 {"ok": 1}
+a-mp-to-24-servidor-c20 {"ok": 5}
+a-mp-to-24-servidor-c3 {"ok": 10}
+a-mp-to-24-servidor-c4 {"ok": 12}
+a-mp-to-24-servidor-c5 {"ok": 2}
+a-mp-to-24-servidor-c7 {"ok": 6}
+a-mp-to-24-servidor-c8 {"ok": 15}
+a-mp-to-24-servidor-c9 {"ok": 2}
+a-pc-al-22-delegado-77939 {"ok": 2}
+a-pc-df-24-adm-c17 {}
+a-pc-df-24-adm-0ee99 {"im": 4, "q": 4}
+a-pc-df-24-adm-b6a6a {"im": 6, "q": 6}
+a-pc-df-24-adm-c1 {"im": 2, "q": 2}
+a-pc-df-24-adm-c11 {"im": 1, "q": 1}
+a-pc-df-24-adm-c12 {"im": 10, "q": 10}
+a-pc-df-24-adm-c13 {"im": 1, "q": 1}
+a-pc-df-24-adm-c2 {"im": 9, "q": 9}
+a-pc-df-24-adm-c3 {"im": 3, "q": 3}
+a-pc-df-24-adm-c6 {"im": 4, "q": 4}
+a-pc-df-24-adm-c7 {"im": 7, "q": 7}
+a-pc-df-24-adm-c8 {"im": 5, "q": 5}
+a-pc-df-24-adm-c9 {"im": 10, "q": 10}
+a-pf-25-adm-8d51b {"ok": 1}
+a-pf-25-adm-c10 {"ok": 1}
+a-pf-25-adm-c14 {"ok": 3}
+a-pf-25-adm-c15 {"ok": 1}
+a-pf-25-adm-c3 {"ok": 4}
+a-pf-25-adm-c4 {"ok": 1}
+a-pf-25-adm-c5 {"ok": 47}
+a-pf-25-adm-c6 {"ok": 13}
+a-pf-25-adm-c7 {"ok": 10}
+a-pf-25-adm-c9 {"ok": 1}
+pge-rr-23-procurador {"ok": 3}
+a-pm-ma-26-c1-2 {"ok": 4}
+a-pref-sao-cristovao-se-19-prof-c7 {"ok": 17}
+a-pref-sao-cristovao-se-19-prof-c8 {"ok": 7}
+a-pref-sao-cristovao-se-19-prof-c9 {"ok": 14}
+a-seduc-al-17-c1 {"ok": 1}
+a-seduc-al-17-c10 {"ok": 61}
+a-seduc-al-17-c11 {"ok": 4}
+a-seduc-al-17-c3 {"ok": 9}
+a-seduc-al-17-c4 {"ok": 2}
+a-seduc-al-17-c6 {"ok": 37}
+a-seduc-al-17-c8 {"ok": 5}
+a-seduc-al-17-c9 {"ok": 4}
+a-seduc-al-21-c12 {"ok": 4}
+a-seduc-al-21-c13 {"ok": 37}
+a-seduc-al-21-c14 {"ok": 6}
+a-seduc-al-21-c15 {"ok": 33}
+a-seduc-al-21-c3 {"ok": 3}
+a-seduc-al-21-c4 {"ok": 8}
+a-seduc-al-21-c5 {"ok": 26}
+a-seduc-al-21-c6 {"ok": 5}
+a-seduc-al-21-c8 {"ok": 1}
+a-seduc-al-21-c9 {"ok": 30}
+a-semec-porto-velho-ro-26-c1 {"semalt": [23]}
+a-serpro-23-0f5b8 {"ok": 8}
+a-slu-df-19-c1 {"im": 4, "q": 4}
+a-slu-df-19-c11 {"im": 8, "q": 8}
+a-slu-df-19-c12 {"im": 6, "q": 6}
+a-slu-df-19-c13 {"im": 34, "q": 35, "just": [63]}
+a-slu-df-19-c14 {"im": 20, "q": 20}
+a-slu-df-19-c15 {"im": 23, "q": 23}
+a-slu-df-19-c16 {"im": 12, "q": 12}
+a-slu-df-19-c17 {"im": 1, "q": 1}
+a-slu-df-19-c18 {"im": 4, "q": 4}
+a-slu-df-19-c3 {"im": 8, "q": 8}
+a-slu-df-19-c4 {"im": 3, "q": 3}
+a-slu-df-19-c5 {"im": 11, "q": 11}
+a-slu-df-19-c8 {"im": 9, "q": 10, "just": [67]}
+a-slu-df-19-f5749 {"im": 13, "q": 13}
+a-stm-17-analista-tecnico-10056 {"ok": 1}
+a-stm-17-analista-tecnico-c1-2 {"ok": 2}
+a-stm-17-analista-tecnico-c10 {"ok": 6}
+a-stm-17-analista-tecnico-c2-2 {"ok": 1}
+a-stm-17-analista-tecnico-c2 {"ok": 3}
+a-stm-17-analista-tecnico-c5 {"ok": 65}
+a-stm-17-analista-tecnico-c6 {"ok": 3}
+a-stm-17-analista-tecnico-c8-2 {"ok": 2}
+a-tce-rs-25-8c6a0 {"ok": 6}
+a-tce-rs-25-c1 {"ok": 15}
+a-tce-rs-25-c2 {"ok": 7}
+a-tce-rs-25-c3 {"ok": 5}
+a-tce-rs-25-c4 {"ok": 4}
+a-tcu-15-aufc-c1 {"ok": 8}
+a-tcu-15-aufc-c2 {"ok": 8}
+a-tcu-15-aufc-eb716 {"ok": 4}
+tc-df-26-analista {"im": 5, "q": 5}
+a-tj-es-23-129f7 {"ok": 11}
+a-tj-es-23-c10 {"ok": 4}
+a-tj-es-23-c11 {"ok": 5}
+a-tj-es-23-c12 {"ok": 9}
+a-tj-es-23-c13 {"ok": 22}
+a-tj-es-23-c14 {"ok": 40}
+a-tj-es-23-c15 {"ok": 24}
+a-tj-es-23-c20 {"ok": 19}
+a-tj-es-23-c5 {"ok": 1}
+a-tj-es-23-c7 {"ok": 1}
+a-tre-ms-12-c2-2 {"olho": [70], "alt": [70], "im": 1, "q": 1}
+a-une-al-26-c1 {"ok": 1}
+a-une-al-26-c3 {"ok": 2}
+a-une-al-26-c4 {"ok": 3}
+a-une-al-26-c6-2 {"ok": 5}
+a-une-al-26-c6-3 {"ok": 5}
+a-une-al-26-c6 {"ok": 4}
+a-une-al-26-c8 {"ok": 4}
+f-cbmam21-2f339 {"im": 1, "q": 1}
+f-cmsp23-1-d5fb9 {"im": 2, "q": 2}
+f-dpe-pe-4410d {"im": 1, "q": 1}
+f-ebserh24-3-ccce6 {"im": 2, "q": 2}
+f-iphan24-5da0c {"im": 1, "q": 1}
+f-prefcaraguatatuba-1-9fdd5 {"im": 1, "q": 1}
+f-prefsjceducacao25-19136 {"im": 1, "q": 1}
+f-prefsjceducacao25-da096 {"im": 2, "q": 2}
+f-pssfamema21-da73d {"im": 1, "q": 1}
+f-seapba24-cfb9e {"im": 1, "q": 1}
+f-seasic25-0e868 {"im": 1, "q": 1}
+f-seasic25-25105 {"im": 1, "q": 1}
+f-seasic25-2dcff {"im": 2, "q": 2}
+f-seasic25-5ef86 {"im": 1, "q": 1}
+f-seasic25-e0984 {"im": 1, "q": 1}
+f-seasic25-ef97e {"im": 1, "q": 1}
+f-seemg23-eb391 {"im": 1, "q": 1}
+f-semevitoria24-13e6a {"im": 1, "q": 1}
+f-semevitoria24-d549a {"im": 1, "q": 1}
+f-senado22-1-6367e {"im": 1, "q": 1}
+f-sme-sp16-1c268 {"im": 1, "q": 1}
+f-sme-sp16-67d56 {"im": 1, "q": 1}
+f-sme-sp16-92596 {"semalt": [53], "im": 1, "q": 1}
+f-sme-sp16-9b295 {"im": 1, "q": 1}
+f-sme-sp16-a6b3a {"im": 2, "q": 2}
+f-sme-sp16-de271 {"im": 3, "q": 3}
+f-sme-sp16-e7125 {"im": 1, "q": 1}
 f-mpu2025-eaf90 {"semalt": [73, 74, 75]}
-f-pcr-aadee-85ae7 {"im": 1, "q": 1}
 f-prefeiturademacae26-ddaa7 {"semalt": [77, 78, 79]}
 f-semevitoria24-8717d {"semalt": [57]}
-f-sme-sp16-45939 {"im": 1, "q": 1}
-f-sme-sp16-92596 {"semalt": [53]}
 f-tcepe-aa59f {"semalt": [80]}
-a-al-ce2011-c8 {"im": 1, "q": 1}
-a-al-ce2011-e5f2b {"im": 2, "q": 2}
-a-cbm-ce-13-soldado-64c29 {"im": 26, "q": 26}
-a-cbm-ce-13-tenente-64c29 {"im": 12, "q": 12}
-a-correios2011-00a9c {"im": 3, "q": 3}
-a-correios2011-0119d {"im": 4, "q": 4}
-a-correios2011-1a08a {"im": 8, "q": 8}
-a-correios2011-24932 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 1, "q": 10}
-a-correios2011-25d5b {"im": 1, "q": 1}
-a-correios2011-2f5c7 {"im": 56, "q": 70, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-39d40 {"im": 2, "q": 2}
-a-correios2011-3d2e0 {"im": 67, "q": 70, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-4210b {"im": 2, "q": 2}
-a-correios2011-5abcb {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-correios2011-6f18c {"im": 1, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-74b3f {"im": 6, "q": 6}
-a-correios2011-79f5d {"im": 14, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-91ae9 {"im": 10, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-92536 {"im": 2, "q": 2}
-a-correios2011-97925 {"im": 9, "q": 9}
-a-correios2011-a4e39 {"im": 8, "q": 8}
-a-correios2011-a5ee2 {"im": 11, "q": 11}
-a-correios2011-a6ab7 {"im": 8, "q": 8}
-a-correios2011-be98f {"im": 6, "q": 6}
-a-correios2011-c5f7a {"im": 17, "q": 17}
-a-correios2011-d9a61 {"im": 9, "q": 9}
-a-correios2011-e680f {"im": 12, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-fa00e {"im": 7, "q": 7}
-a-correios2011-fc8f1 {"im": 6, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-correios2011-fe633 {"im": 3, "q": 3}
-a-dprf-12-administrativo-15157 {"im": 5, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ebc-jornalista2011-c1 {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
+agu-15-adv {"ok": 2}
+a-ana-24-9f7b7 {"ok": 3}
+a-ana-24-c1 {"ok": 15}
+a-ana-24-c2 {"ok": 2}
+a-ana-24-c3 {"ok": 1}
+a-antt-23-c1 {"ok": 2}
+a-antt-23-c2 {"ok": 2}
+a-antt-23-c3 {"ok": 60}
+a-antt-23-c4 {"ok": 3}
+a-anvisa-16-7de9e {"ok": 11}
+a-anvisa-16-8931d {"ok": 2}
+a-banco-do-nordeste-22-90db4 {"ok": 9}
+a-banco-do-nordeste-22-c1 {"ok": 19}
+a-banco-do-nordeste-22-c2 {"ok": 15}
+a-banrisul-22-129f7 {"ok": 9}
+a-banrisul-22-c2 {"ok": 4}
+a-banrisul-22-c3 {"ok": 2}
+a-banrisul-22-c5 {"ok": 7}
+a-banrisul-22-c7 {"ok": 1}
+a-camara-municipal-pontapora-ms-26-5c265 {"ok": 3}
+a-camara-municipal-pontapora-ms-26-8dbf2 {"ok": 3}
+cm-ponta-pora-26-c5 {"ok": 1}
+a-cau-mg-25-c2 {"ok": 3}
+a-cbm-al-21-c1 {"ok": 29}
+a-cbm-al-21-c2 {"ok": 29}
+a-cnj-24-c2 {"ok": 11}
+a-cnj-24-c3 {"ok": 7}
+a-cnj-24-c4 {"ok": 10}
+a-cnj-24-c5 {"ok": 14}
+a-cnj-24-c7-2 {"ok": 4}
+a-cnj-24-c7 {"ok": 14}
+a-cnj-24-c8-2 {"ok": 4}
+a-cnj-24-c8 {"ok": 13}
+a-cti-23-090cc {"ok": 10}
+a-cti-23-3288a {"ok": 15}
+a-cti-23-9eaa8 {"ok": 10}
+a-cti-23-a2693 {"ok": 10}
+a-cti-23-aec14 {"ok": 9}
+a-cti-23-c12 {"ok": 6}
+a-cti-23-c17 {"ok": 4}
+a-cti-23-c18 {"ok": 8}
+a-cti-23-c19 {"ok": 3}
+a-ebserh-18-assistencial-48885 {"ok": 4}
+a-ebserh-18-assistencial-c10 {"ok": 4}
+a-ebserh-18-assistencial-c13 {"ok": 4}
+a-ebserh-18-assistencial-c15 {"ok": 5}
+a-ebserh-18-assistencial-c2 {"ok": 13}
+a-ebserh-18-assistencial-c20 {"ok": 2}
+a-ebserh-18-assistencial-c22 {"ok": 1}
+a-ebserh-18-assistencial-c26 {"ok": 3}
+a-ebserh-18-assistencial-c28 {"ok": 1}
+a-ebserh-18-assistencial-c3 {"ok": 5}
+a-ebserh-18-assistencial-c30 {"ok": 7}
+a-ebserh-18-assistencial-c33 {"ok": 7}
+a-ebserh-18-assistencial-c34 {"ok": 7}
+a-ebserh-18-assistencial-c36 {"ok": 4}
+a-ebserh-18-assistencial-c37 {"ok": 5}
+a-ebserh-18-assistencial-c38 {"ok": 16}
+a-ebserh-18-assistencial-c4 {"ok": 4}
+a-ebserh-18-assistencial-c40 {"ok": 4}
+a-ebserh-18-assistencial-c42 {"ok": 5}
+a-ebserh-18-assistencial-c43 {"ok": 5}
+a-ebserh-18-assistencial-c48 {"ok": 12}
+a-ebserh-18-assistencial-c5 {"ok": 6}
+a-ebserh-18-assistencial-c50 {"ok": 3}
+a-ebserh-18-assistencial-c51 {"ok": 12}
+a-ebserh-18-assistencial-c52 {"ok": 13}
+a-ebserh-18-assistencial-c55 {"ok": 2}
+a-ebserh-18-assistencial-c56 {"ok": 2}
+a-ebserh-18-assistencial-c8 {"ok": 3}
+a-ebserh-18-assistencial-c9 {"ok": 1}
+a-ebserh-18-assistencial-e5ce9 {"ok": 5}
+a-fub-22-b0167 {"ok": 5}
+a-fub-22-c1 {"ok": 3}
+a-fub-22-c11 {"ok": 1}
+a-fub-22-c13 {"ok": 19}
+a-fub-22-c14 {"ok": 1}
+a-fub-22-c15 {"ok": 20}
+a-fub-22-c16 {"ok": 4}
+a-fub-22-c17 {"ok": 8}
+a-fub-22-c2 {"ok": 1}
+a-fub-22-c3 {"ok": 3}
+a-fub-22-c4 {"ok": 2}
+a-fub-22-c5 {"ok": 3}
+a-fub-22-c7 {"ok": 49}
+a-fub-22-c8 {"ok": 1}
+a-fub-22-c9 {"ok": 3}
+a-funpresp-24-exe-9f7b7 {"ok": 6}
+a-funpresp-24-exe-c10 {"ok": 7}
+a-funpresp-24-exe-c11 {"ok": 7}
+a-funpresp-24-exe-c3 {"ok": 1}
+a-funpresp-24-exe-c4 {"ok": 2}
+a-funpresp-24-exe-c5 {"ok": 10}
+a-funpresp-24-exe-c7 {"ok": 14}
+a-funpresp-24-exe-c8 {"ok": 1}
 a-ipaam-25-c11 {"semalt": [32]}
-a-mcti-12-03145 {"im": 8, "q": 8}
-a-mcti-12-1d05d {"im": 21, "q": 21}
-a-mcti-12-4395c {"im": 2, "q": 2}
-a-mcti-12-45361 {"im": 15, "q": 15}
-a-mcti-12-9a5a8 {"im": 8, "q": 8}
-a-mcti-12-ab40a {"im": 1, "q": 1}
-a-mcti-12-b6b46 {"im": 3, "q": 3}
-a-mcti-12-e753e {"im": 2, "q": 2}
-a-mcti-12-f740e {"im": 4, "q": 4}
-a-mec2011-32c23 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 8, "q": 14}
-a-mec-14-temporario-39983 {"im": 5, "q": 5}
-a-mec-14-temporario-74255 {"im": 3, "q": 3}
-a-mec-14-temporario-8b9b5 {"im": 1, "q": 1}
-a-mec-14-temporario-c23fd {"im": 3, "q": 3}
-a-mec-14-temporario-f840c {"im": 4, "q": 4}
+a-mjsp-21-pss-68925 {"ok": 1}
 a-mpe-ro-23-c8 {"semalt": [42]}
+a-mp-ce-25-servidor-28649 {"ok": 7}
+a-mp-ce-25-servidor-c2 {"ok": 10}
+a-mp-ce-25-servidor-c3 {"ok": 1}
+a-mp-ce-25-servidor-c4 {"ok": 6}
+a-mp-ce-25-servidor-c5 {"ok": 12}
+a-mp-go-24-servidor-9c95a {"ok": 6}
+a-mp-go-24-servidor-c1 {"ok": 3}
+a-mp-go-24-servidor-c2 {"ok": 1}
+a-mp-go-24-servidor-c3 {"ok": 15}
+a-mp-go-24-servidor-c4 {"ok": 3}
+a-mp-go-24-servidor-c5-2 {"ok": 7}
+a-mp-go-24-servidor-c5 {"ok": 6}
+mp-sc-20-promotor-p1 {"ok": 10}
+a-pc-al-21-c1 {"ok": 1}
+a-pc-al-21-c2 {"ok": 5}
 a-pc-ro-22-c2 {"semalt": [19]}
 a-pc-ro-22-c4-2 {"semalt": [33]}
 a-pc-ro-22-c5 {"semalt": [14]}
-a-saeb-12-sei-0059c {"im": 10, "q": 10}
-a-saeb-12-sei-91a41 {"im": 30, "q": 30}
-a-saeb-12-sei-91e90 {"im": 12, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-saeb-12-sei-b4698 {"im": 3, "q": 3}
-a-sedu-es-12-professor-14981 {"im": 7, "q": 7}
-a-sedu-es-12-professor-1abe8 {"im": 60, "q": 60}
-a-sedu-es-12-professor-2e6b2 {"im": 58, "q": 60, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sedu-es-12-professor-5d74a {"im": 14, "q": 14}
-a-sedu-es-12-professor-66a4a {"im": 1, "q": 1}
-a-sedu-es-12-professor-6e997 {"im": 2, "q": 2}
-a-sedu-es-12-professor-b95da {"im": 2, "q": 2}
-a-sedu-es-12-professor-df4b7 {"im": 47, "q": 60, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-sedu-es-12-professor-edda6 {"im": 18, "q": 18}
-a-seger-es-12-0a5d3 {"im": 2, "q": 2}
-a-seger-es-12-4ff94 {"im": 1, "q": 1}
-a-seger-es-12-852bf {"im": 1, "q": 1}
-a-seger-es-12-8816c {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 3, "q": 4}
-a-seger-es-12-c4 {"im": 3, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-stj2012-c1 {"im": 8, "q": 8}
-a-stj2012-c2 {"im": 5, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-stj2012-c3 {"im": 5, "q": 5}
-a-stj2012-c4 {"im": 6, "q": 6}
-a-stj2012-c5 {"im": 7, "q": 7}
-a-stj2012-c6-2 {"im": 22, "q": 22}
-a-stj2012-c6 {"im": 5, "q": 5}
-a-tce-ro-13-c1 {"im": 1, "q": 1}
-a-tce-ro-13-c3 {"im": 3, "q": 3}
-a-tce-ro-13-c8 {"im": 1, "q": 1}
-a-tce-ro-13-e1e1a {"im": 1, "q": 1}
-a-tcu2011-c1-2 {"im": 28, "q": 28}
-a-tcu2011-c1 {"im": 25, "q": 25}
-a-tcu2011-c2-2 {"im": 19, "q": 19}
-a-tcu2011-c2 {"im": 17, "q": 17}
-a-tcu2011-c3-2 {"im": 14, "q": 14}
-a-tc-df-13-ace-9226d {"im": 6, "q": 6}
-a-tc-df-13-ace-9e4e7 {"im": 8, "q": 8}
-a-tjdft-13-juiz-9b640 {"im": 1, "q": 2, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-al-12-servidor-c1 {"im": 4, "q": 4}
-a-tj-al-12-servidor-c10 {"im": 4, "q": 4}
-a-tj-al-12-servidor-c11-2 {"im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-al-12-servidor-c11-3 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c11 {"im": 6, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-al-12-servidor-c12 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c13 {"im": 11, "q": 11}
-a-tj-al-12-servidor-c14 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c16 {"im": 4, "q": 4}
-a-tj-al-12-servidor-c17 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c18-2 {"im": 6, "q": 6}
-a-tj-al-12-servidor-c18 {"im": 9, "q": 9}
-a-tj-al-12-servidor-c19-2 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c19 {"im": 9, "q": 9}
-a-tj-al-12-servidor-c2 {"im": 8, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-al-12-servidor-c3 {"im": 10, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "alt": [54, 58]}
-a-tj-al-12-servidor-c4 {"im": 3, "q": 3}
-a-tj-al-12-servidor-c5 {"im": 5, "q": 5}
-a-tj-al-12-servidor-c6 {"im": 6, "q": 6}
-a-tj-al-12-servidor-c7 {"im": 7, "q": 7}
-a-tj-al-12-servidor-c8 {"im": 7, "q": 7}
-a-tj-al-12-servidor-c9 {"im": 6, "q": 6}
-a-tj-ro-2012-41d8e {"im": 3, "q": 3}
-a-tj-ro-2012-c1 {"im": 6, "q": 6}
-a-tj-ro-2012-c10 {"im": 7, "q": 7}
-a-tj-ro-2012-c12 {"im": 19, "q": 19, "alt": [39]}
-a-tj-ro-2012-c14 {"im": 40, "q": 40, "alt": [25, 27, 29]}
-a-tj-ro-2012-c15 {"im": 9, "q": 10, "semalt": [56, 57, 58], "olho": [59, 60], "alt": [59, 60], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-ro-2012-c16 {"im": 14, "q": 14}
-a-tj-ro-2012-c17 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 6, "q": 7}
-a-tj-ro-2012-c18 {"im": 7, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-ro-2012-c19 {"im": 7, "q": 7}
-a-tj-ro-2012-c2 {"im": 7, "q": 7}
-a-tj-ro-2012-c20 {"im": 7, "q": 7}
-a-tj-ro-2012-c21 {"im": 7, "q": 7}
-a-tj-ro-2012-c23 {"im": 11, "q": 11}
-a-tj-ro-2012-c3 {"im": 11, "q": 11}
-a-tj-ro-2012-c5 {"im": 9, "q": 9}
-a-tj-ro-2012-c6 {"im": 7, "q": 7}
-a-tj-ro-2012-c7 {"im": 5, "q": 5}
-a-tj-ro-2012-c8 {"im": 8, "q": 8}
-a-tj-rr-12-c2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 4, "q": 5}
-a-tj-rr-12-c3 {"im": 6, "q": 6}
-a-tj-rr-12-c4 {"im": 17, "q": 20, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-rr-12-c5 {"im": 2, "q": 2}
-a-trt17-13-c1 {"im": 2, "q": 2}
-a-trt17-13-c10-3 {"im": 3, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt17-13-c13 {"im": 8, "q": 8}
-a-trt17-13-c14-2 {"im": 15, "q": 20, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt17-13-c14 {"im": 7, "q": 7}
-a-trt17-13-c2 {"im": 11, "q": 11}
-a-trt17-13-c4 {"im": 3, "q": 3}
-a-trt17-13-c5 {"im": 6, "q": 6}
-a-trt17-13-c6 {"im": 33, "q": 33}
-a-trt17-13-c7 {"im": 70, "q": 70}
-a-trt17-13-c8 {"im": 2, "q": 2}
-a-trt17-13-c9 {"im": 2, "q": 2}
+a-pc-se-21-68925 {"ok": 4}
+a-pc-se-21-c1 {"ok": 8}
+a-pc-se-21-c2 {"ok": 6}
+a-petrobras-23-nm-c10 {"ok": 17}
+a-petrobras-23-nm-c2 {"ok": 19}
+a-petrobras-23-nm-c4 {"ok": 13}
+a-petrobras-23-nm-c5 {"ok": 5}
+a-petrobras-23-nm-c6 {"ok": 6}
+a-petrobras-23-nm-c7 {"ok": 28}
+a-petrobras-23-nm-c8 {"ok": 20}
+a-petrobras-23-nm-c9 {"ok": 8}
+a-petrobras-23-nm-d0c12 {"ok": 10}
+a-petrobras-23-ntj-c1 {"ok": 1}
+a-petrobras-23-ntj-c10 {"ok": 5}
+a-petrobras-23-ntj-c11 {"ok": 12}
+a-petrobras-23-ntj-c12 {"ok": 11}
+a-petrobras-23-ntj-c13 {"ok": 6}
+a-petrobras-23-ntj-c14 {"ok": 22}
+a-petrobras-23-ntj-c2 {"ok": 21}
+a-petrobras-23-ntj-c4 {"ok": 13}
+a-petrobras-23-ntj-c5 {"ok": 8}
+a-petrobras-23-ntj-c7 {"ok": 10}
+a-petrobras-23-ntj-c8 {"ok": 16}
+a-petrobras-23-ntj-c9 {"ok": 38}
+a-petrobras-23-ntj-d0c12 {"ok": 18}
+a-pf-25-48c5d {"ok": 6}
+a-pf-25-aa3c0 {"ok": 3}
+a-pf-25-b7616 {"ok": 20}
+a-pf-25-c10 {"ok": 4}
+a-pf-25-c11 {"ok": 4}
+a-pf-25-c13 {"ok": 1}
+a-pf-25-c15 {"ok": 2}
+a-pf-25-c16 {"ok": 4}
+a-pf-25-c17 {"ok": 8}
+a-pf-25-c2 {"ok": 13}
+a-pf-25-c3 {"ok": 10}
+a-pf-25-c4 {"ok": 4}
+a-pf-25-c7 {"ok": 6}
+a-pf-25-c9 {"ok": 31}
+a-pge-rj-22-47965 {"ok": 1}
+a-pge-rj-22-c1 {"ok": 10}
+a-pge-rj-22-c2 {"ok": 4}
+a-pref-cachoeiro-24-guarda-5f33a {"ok": 5}
+a-pref-jp-17-cgm-c1 {"ok": 6}
+a-pref-mossoro-rn-24-6459b {"ok": 3}
+a-pref-mossoro-rn-24-68155 {"ok": 1}
+a-pref-mossoro-rn-24-c1 {"ok": 2}
+a-pref-mossoro-rn-24-c3 {"ok": 2}
+a-pref-mossoro-rn-24-c4 {"ok": 1}
+a-pref-mossoro-rn-24-c7 {"ok": 4}
+pref-mossoro-rn-24-c8 {"ok": 1}
+a-seduc-recife-23-professor-c1 {"ok": 1}
+a-seduc-recife-23-professor-c3 {"ok": 17}
+a-seduc-recife-23-professor-c5 {"ok": 3}
+a-seduc-recife-23-professor-c7 {"ok": 10}
+a-seduc-recife-23-professor-c8 {"ok": 17}
+a-seduc-recife-23-professor-c9 {"ok": 40}
+a-sefaz-ce-21-c1 {"ok": 9}
+a-sefaz-ce-21-c2 {"ok": 12}
+a-sefaz-ce-21-c4 {"ok": 13}
+a-semed-aracaju-24-a5c08 {"ok": 4}
+a-semed-aracaju-24-c1 {"ok": 3}
+a-semed-aracaju-24-c10 {"ok": 1}
+a-semed-aracaju-24-c2 {"ok": 17}
+a-semed-aracaju-24-c3 {"ok": 4}
+a-semed-aracaju-24-c5 {"ok": 1}
+a-semed-aracaju-24-c7 {"ok": 1}
+a-semed-aracaju-24-c8 {"ok": 4}
+a-semed-aracaju-24-c9 {"ok": 64}
+a-seplag-ce-24-9f7b7 {"ok": 3}
+a-seplag-ce-24-c1 {"ok": 2}
+a-seplag-ce-24-c2 {"ok": 7}
+a-seplag-ce-24-c3 {"ok": 3}
+a-seplag-ce-24-c4 {"ok": 2}
+a-seplag-ce-24-c5 {"ok": 2}
+a-stj-24-960c9 {"ok": 5}
+a-stj-24-c1-2 {"ok": 4}
+a-stj-24-c1 {"ok": 5}
+a-stj-24-c10 {"ok": 7}
+a-stj-24-c11 {"ok": 28}
+a-stj-24-c12 {"ok": 4}
+a-stj-24-c13 {"ok": 8}
+a-stj-24-c15 {"ok": 3}
+a-stj-24-c17 {"ok": 10}
+a-stj-24-c18-2 {"ok": 9}
+a-stj-24-c18 {"ok": 9}
+a-stj-24-c19 {"ok": 1}
+a-stj-24-c3 {"ok": 1}
+a-stj-24-c4 {"ok": 3}
+a-stj-24-c5 {"ok": 2}
+a-stj-24-c6 {"ok": 4}
+a-stj-24-c7 {"ok": 10}
+a-stj-24-c9 {"ok": 9}
+a-stj-24-f0dfd {"ok": 5}
+a-tce-rj-20-c1 {"ok": 4}
+a-tce-rj-20-c2 {"ok": 1}
+a-tce-rj-20-c4 {"ok": 12}
+a-tce-sc-21-auditor-c2 {"ok": 5}
+a-tce-sc-21-auditor-c3 {"ok": 6}
+a-tce-sc-21-auditor-c4 {"ok": 15}
+a-tc-df-20-auditor-sub-d31d8 {"ok": 9}
+a-tc-df-24-auditor-6e216 {"im": 4, "q": 4}
+a-tjdft-15-servidor-42734 {"ok": 1}
+a-tjdft-15-servidor-7a24e {"ok": 1}
+a-tjdft-15-servidor-c1 {"ok": 8}
+a-tjdft-15-servidor-c15 {"ok": 12}
+a-tjdft-15-servidor-c4 {"ok": 7}
+a-tj-am-19-servidor-c1 {"ok": 3}
+a-tj-am-19-servidor-c13 {"ok": 10}
+a-tj-am-19-servidor-c14 {"ok": 3}
+a-tj-am-19-servidor-c15 {"ok": 13}
+a-tj-am-19-servidor-c2 {"ok": 1}
+a-tj-am-19-servidor-c3 {"ok": 4}
+a-tj-am-19-servidor-c4 {"ok": 16}
+a-tj-am-19-servidor-c7 {"ok": 29}
+a-tj-am-19-servidor-c8 {"ok": 3}
+a-tj-ro-2012-c15 {"semalt": [56, 57, 58]}
 a-trt8-22-ade06 {"semalt": [7]}
-a-stf-13-972b0 {"im": 4, "q": 4}
-a-stf-13-c10-2 {"im": 7, "q": 7}
-a-stf-13-c10 {"im": 10, "q": 10}
-a-stf-13-c11-2 {"im": 3, "q": 3}
-a-stf-13-c11 {"im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-stf-13-c12-2 {"im": 5, "q": 5}
-a-stf-13-c13-2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 3}
-a-stf-13-c13 {"im": 4, "q": 4}
-a-stf-13-c2 {"im": 13, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-stf-13-c3 {"im": 8, "q": 8}
-a-stf-13-c4 {"im": 37, "q": 37}
-a-stf-13-c5 {"im": 70, "q": 70}
-a-stf-13-c6 {"im": 2, "q": 4, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-stf-13-c8 {"im": 2, "q": 2}
-a-stf-13-c9 {"im": 2, "q": 2}
-f-cmfor-66361 {"semalt": [66]}
-f-compesa-0214a {"im": 2, "q": 2}
-f-compesa-1c974 {"im": 2, "q": 2}
-f-compesa-4708f {"im": 4, "q": 4}
-f-compesa-635f4 {"im": 3, "q": 3}
-f-compesa-695fa {"im": 3, "q": 3}
-f-compesa-7159c {"im": 4, "q": 4}
-f-compesa-76a83 {"im": 3, "q": 3}
-f-compesa-884c8 {"im": 3, "q": 3}
-f-compesa-9b223 {"im": 4, "q": 4}
-f-compesa-acee3 {"im": 1, "q": 1}
-f-compesa-d6a42 {"im": 2, "q": 2}
-f-compesa-db48f {"im": 3, "q": 3}
-f-compesa-de923 {"im": 3, "q": 3}
-f-conder-023ec {"im": 1, "q": 1}
-f-conder-31409 {"im": 2, "q": 2}
-f-conder-3c9d7 {"im": 1, "q": 1}
-f-conder-56379 {"im": 1, "q": 1}
-f-conder-72573 {"im": 1, "q": 1}
-f-conder-759a5 {"im": 3, "q": 3}
-f-conder-8e8ee {"im": 1, "q": 1}
-f-conder-a2166 {"im": 2, "q": 2}
-f-conder-a3532 {"im": 2, "q": 2}
-f-conder-d18c8 {"im": 1, "q": 1}
-f-conder-d666c {"im": 2, "q": 2}
-f-conder-d947a {"im": 2, "q": 2}
-f-conder-e6ec4 {"im": 1, "q": 1}
-f-conder-efb5f {"im": 1, "q": 1}
-f-conder-f45f6 {"im": 1, "q": 1}
-f-rfb22-a498a {"semalt": [26]}
-f-sudene-1a7d1 {"im": 2, "q": 2}
-f-sudene-28d82 {"im": 1, "q": 1}
-f-sudene-35189 {"im": 1, "q": 1}
-f-sudene-9c1ff {"im": 2, "q": 2}
-f-sudene-bd34b {"im": 1, "q": 1}
-f-sudene-d7be6 {"im": 2, "q": 2}
-f-tcu21-3800e {"semalt": [59]}
-u-24-tj-ac-4ede8 {"semalt": [35]}
-a-ancine-13-2394f {"im": 5, "q": 5}
-a-ancine-13-7874b {"im": 1, "q": 1}
-a-ancine-13-8fd9f {"im": 2, "q": 3, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ancine-13-c1 {"im": 1, "q": 1}
-a-ancine-13-c2 {"im": 4, "q": 4}
-a-ancine-13-c3 {"im": 8, "q": 8}
-a-brb2011-c2 {"im": 17, "q": 29, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-brb2011-c8 {"im": 3, "q": 3}
-a-camara2012-04078 {"im": 7, "q": 7}
-a-camara2012-15016 {"im": 18, "q": 19, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-camara2012-235fc {"im": 1, "q": 1}
-a-camara2012-2552f {"im": 15, "q": 15}
-a-camara2012-4e624 {"im": 18, "q": 21, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-camara2012-7bada {"im": 14, "q": 14}
-a-camara2012-b71f5 {"im": 1, "q": 1}
-a-camara2012-f94d2 {"im": 27, "q": 27}
-a-cbmdfcomplementar-saude2011-a5b04 {"im": 3, "q": 3}
-a-cbmdfcomplementar-saude2011-c11 {"im": 11, "q": 11}
-a-cbmdfcomplementar-saude2011-c13 {"im": 15, "q": 15}
-a-cbmdfcomplementar-saude2011-c14 {"im": 50, "q": 50}
-a-cbmdfcomplementar-saude2011-c15 {"im": 1, "q": 1}
-a-cbmdfcomplementar-saude2011-e4320 {"im": 10, "q": 10}
-a-cbmdfcomplementar-saude2011-ef9e9 {"im": 12, "q": 12}
-a-dpf-12-perito-95e76 {"im": 5, "q": 5}
-a-dpf-12-perito-c1 {"im": 15, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-12-perito-c10 {"im": 1, "q": 1}
-a-dpf-12-perito-c12 {"im": 23, "q": 27, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-12-perito-c13 {"im": 18, "q": 23, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-12-perito-c2 {"im": 23, "q": 28, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "vao": [54]}
-a-dpf-12-perito-c3 {"im": 11, "q": 11}
-a-dpf-12-perito-c4 {"im": 1, "q": 1}
-a-dpf-12-perito-c5 {"im": 9, "q": 9}
-a-dpf-12-perito-c6 {"im": 49, "q": 57, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-12-perito-c7 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 10, "q": 16}
-a-dpf-12-perito-c8 {"im": 4, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-dpf-12-perito-c9 {"im": 8, "q": 8}
-a-fnde-12-c1 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 15, "q": 16}
-a-fnde-12-c2 {"im": 7, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-15147 {"im": 7, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-a0960 {"im": 12, "q": 12}
-a-fub-2013-c1 {"im": 3, "q": 3}
-a-fub-2013-c10 {"im": 66, "q": 70, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-c12 {"im": 9, "q": 9}
-a-fub-2013-c18 {"im": 12, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-c19 {"im": 12, "q": 12}
-a-fub-2013-c2 {"im": 10, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-c20-2 {"im": 1, "q": 1}
-a-fub-2013-c20 {"im": 2, "q": 2}
-a-fub-2013-c21 {"im": 1, "q": 1}
-a-fub-2013-c25-2 {"im": 2, "q": 2}
-a-fub-2013-c25 {"im": 11, "q": 11}
-a-fub-2013-c26 {"im": 10, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-c3 {"im": 9, "q": 21, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-fub-2013-c6 {"im": 4, "q": 4}
-a-fub-2013-c7 {"im": 6, "q": 6}
-a-fub-2013-c8 {"im": 16, "q": 16}
-a-fub-2013-c9 {"im": 57, "q": 57}
-a-fub-2013-e05a3 {"im": 8, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ibama-12-analista-ambiental-2d78b {"im": 6, "q": 6}
-a-ibama-12-analista-ambiental-3fb66 {"im": 7, "q": 7}
-a-ibama-12-analista-ambiental-96045 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 3, "q": 6}
-a-icmbio-14-8148b {"im": 1, "q": 1}
-a-icmbio-14-c2 {"im": 5, "q": 5}
-a-icmbio-14-c3 {"im": 5, "q": 5}
-a-icmbio-14-c4 {"im": 2, "q": 2}
-a-ijsn2010-7cf71 {"im": 8, "q": 11, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-ijsn2010-b7631 {"im": 8, "q": 8}
-a-ijsn2010-d9bc9 {"im": 16, "q": 16}
-a-ijsn2010-ebe5d {"im": 29, "q": 30, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpe-pi-12-promotor-9b640 {"im": 1, "q": 1}
-a-mpu2010-c24 {"im": 12, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu2010-c25 {"im": 17, "q": 17}
-a-mpu2010-c26 {"im": 19, "q": 21, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu2010-c27 {"im": 11, "q": 12, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu2010-c45 {"im": 10, "q": 16, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu2010-c46 {"im": 2, "q": 2}
-a-mpu2010-c47 {"im": 3, "q": 3}
-a-mpu2010-c49 {"im": 2, "q": 2}
-a-mpu2010-c51 {"im": 2, "q": 2}
-a-mpu2010-c53 {"im": 2, "q": 2}
-a-mpu-13-2-88b76 {"im": 6, "q": 6}
-a-mpu-13-2-88cda {"im": 4, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-9f04f {"im": 4, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c11 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-mpu-13-2-c12 {"im": 11, "q": 14, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c13 {"im": 7, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c14 {"im": 8, "q": 8}
-a-mpu-13-2-c15 {"im": 7, "q": 7}
-a-mpu-13-2-c16 {"im": 5, "q": 6, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c17 {"im": 9, "q": 9}
-a-mpu-13-2-c18 {"im": 9, "q": 9}
-a-mpu-13-2-c19 {"im": 19, "q": 23, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c20 {"im": 10, "q": 10}
-a-mpu-13-2-c21 {"im": 25, "q": 28, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c22 {"im": 5, "q": 5}
-a-mpu-13-2-c23 {"im": 16, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c24 {"im": 6, "q": 6}
-a-mpu-13-2-c25 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 5, "q": 19}
-a-mpu-13-2-c26 {"im": 8, "q": 10, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c27 {"im": 2, "q": 2}
-a-mpu-13-2-c29 {"im": 3, "q": 3}
-a-mpu-13-2-c3 {"im": 4, "q": 7, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-mpu-13-2-c31 {"im": 9, "q": 9}
-a-mpu-13-2-c33-2 {"im": 6, "q": 6}
-a-mpu-13-2-c33 {"im": 2, "q": 2}
-a-mpu-13-2-c35 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 5, "q": 10}
-a-mpu-13-2-c4 {"im": 4, "q": 4}
-a-mpu-13-2-c5 {"im": 70, "q": 70}
-a-mpu-13-2-c6 {"im": 6, "q": 6}
-a-mpu-13-2-c9 {"im": 6, "q": 6}
-a-pc-df-13-agente-9b640 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 8, "q": 12}
-a-pefo-al-13-4b510 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 4, "q": 5}
-a-pefo-al-13-7591e {"im": 15, "q": 19, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-pefo-al-13-c10 {"im": 67, "q": 70, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-pefo-al-13-c12 {"im": 2, "q": 2}
-a-pefo-al-13-c13 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-pefo-al-13-c14 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 8, "q": 13}
-a-pefo-al-13-c2 {"im": 42, "q": 42}
-a-pefo-al-13-c3 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 2}
-a-pefo-al-13-c4 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 3}
-a-pefo-al-13-c5 {"im": 13, "q": 13}
-a-pefo-al-13-c6 {"im": 44, "q": 44}
-a-pefo-al-13-c7 {"im": 2, "q": 2}
-a-pefo-al-13-c8 {"im": 23, "q": 27, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-pefo-al-13-c9 {"im": 17, "q": 17}
-a-previc2010-a824f {"im": 12, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-previc2010-c6 {"im": 15, "q": 15}
-a-saeb-12-semainema-c1-2 {"im": 8, "q": 8}
-a-saeb-12-semainema-c1-5 {"im": 11, "q": 11, "olho": [74], "alt": [74]}
-a-saeb-12-semainema-c1-7 {"im": 7, "q": 7}
-a-saeb-12-semainema-c1-8 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-saeb-12-semainema-c1 {"im": 12, "q": 13, "alt": [38, 40, 41, 42], "olho": [40, 41, 42], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-saeb-12-semainema-c2-2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 7, "q": 8}
-a-semec-porto-velho-ro-26-c1 {"semalt": [23]}
-a-sesdf-multidisciplinar2010-1bec6 {"im": 1, "q": 1}
-a-sesdf-multidisciplinar2010-b9018 {"im": 5, "q": 5}
-a-sesdf-multidisciplinar2010-c4a58 {"im": 6, "q": 6}
-a-sesdf-multidisciplinar2010-fb511 {"im": 9, "q": 9}
-a-tcu-13-auditor-2cd3c {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 8, "q": 14}
-a-tcu-13-auditor-c9099 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-tjba-juiz2012-537d3 {"im": 1, "q": 1}
-a-tj-ba-13-notarios-00ae1 {"im": 1, "q": 1}
-a-tj-ce-13-servidor-c12 {"im": 14, "q": 15, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tj-ce-13-servidor-c13 {"im": 9, "q": 13, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "alt": [61], "vao": [61]}
-a-tj-ce-13-servidor-c3 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 0, "q": 1}
-a-tj-ce-13-servidor-c4 {"im": 10, "q": 11, "alt": [52], "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "vao": [52]}
-a-tj-ce-13-servidor-c5 {"im": 4, "q": 4, "alt": [79]}
-a-tj-ce-13-servidor-c6-2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 1, "q": 3}
-a-tj-ce-13-servidor-c6-3 {"im": 3, "q": 3}
-a-tj-ce-13-servidor-c7 {"im": 5, "q": 5}
-a-tre-ms-12-842e7 {"im": 1, "q": 2, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tre-ms-12-c2-2 {"ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "im": 6, "q": 8, "semalt": [70]}
-a-tre-ms-12-c4-2 {"im": 7, "q": 7, "alt": [36]}
-a-tre-ms-12-c4 {"im": 6, "q": 9, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "alt": [17], "vao": [17]}
-a-tre-ms-12-c5 {"im": 1, "q": 2, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-tre-ms-12-c6-2 {"im": 7, "q": 8, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")", "alt": [49]}
-a-tre-ms-12-c6 {"im": 2, "q": 2, "alt": [22]}
-a-trt8-13-c2 {"im": 1, "q": 1}
-a-trt8-13-c6 {"im": 11, "q": 11}
-a-trt8-13-c8 {"im": 10, "q": 10}
-a-al-es2011-436e1 {"im": 3, "q": 3}
-a-al-es2011-c1 {"im": 1, "q": 1}
-a-trt21rn2010-c1 {"im": 16, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c10 {"im": 20, "q": 26, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c11 {"im": 26, "q": 26}
-a-trt21rn2010-c12 {"im": 22, "q": 22}
-a-trt21rn2010-c13 {"im": 47, "q": 47}
-a-trt21rn2010-c2 {"im": 17, "q": 18, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c3 {"im": 15, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c4 {"im": 19, "q": 21, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c5 {"im": 16, "q": 19, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c6 {"im": 15, "q": 17, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c7 {"im": 22, "q": 23, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c8 {"im": 33, "q": 37, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-a-trt21rn2010-c9 {"im": 21, "q": 31, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
+f-cdeputados23-2-0862d {"im": 1, "q": 1}
+f-cdeputados23-2-cc9fe {"im": 1, "q": 1}
+f-cdeputados23-4-ad40e {"im": 1, "q": 1}
+f-cdeputados23-4-b7dd1 {"im": 1, "q": 1}
+f-cprm-6adae {"im": 1, "q": 1}
+f-cprm-80295 {"im": 1, "q": 1}
+f-ebserh24-2-31c34 {"im": 1, "q": 1}
+f-pgmcmrio-6185e {"im": 1, "q": 1}
+f-pgmcmrio-673fa {"im": 1, "q": 1}
+f-seducsp23-84104 {"im": 1, "q": 1}
+f-smacanaacarajas24-1d815 {"im": 1, "q": 1}
+f-sme-sp-01-df940 {"im": 2, "q": 2}
+f-smesaolourencodamata24-1286c {"im": 3, "q": 3}
+f-smesaolourencodamata24-1b706 {"im": 2, "q": 2}
+f-smesaolourencodamata24-5bccd {"im": 2, "q": 2}
+f-smesaolourencodamata24-825d3 {"im": 1, "q": 1}
+f-smesaolourencodamata24-84087 {"im": 1, "q": 1}
+f-smesaolourencodamata24-8c133 {"im": 2, "q": 2}
+f-smesaolourencodamata24-9d768 {"im": 1, "q": 1}
+f-smesaolourencodamata24-bb4ef {"im": 1, "q": 1}
+f-smesaolourencodamata24-ccb57 {"im": 1, "q": 1}
+f-tjgo14-ab3ff {"im": 1, "q": 1}
+a-abin-17-c1-3 {"ok": 5}
+a-abin-17-c1-5 {"ok": 1}
+a-abin-17-c1 {"ok": 7}
+a-abin-17-c2-3 {"ok": 4}
+a-abin-17-c2-4 {"ok": 87}
+a-abin-17-c2-7 {"ok": 2}
+a-abin-17-c3-2 {"ok": 7}
+a-alprev-26-b4ff0 {"ok": 4}
+a-alprev-26-c1 {"ok": 2}
+a-alprev-26-c2 {"ok": 8}
+a-alprev-26-c3 {"ok": 10}
+a-anm-24-52abd {"ok": 1}
+a-anm-24-c10 {"ok": 8}
+a-anm-24-c11-2 {"ok": 1}
+a-anm-24-c11 {"ok": 1}
+a-anm-24-c12 {"ok": 6}
+a-anm-24-c13-2 {"ok": 1}
+a-anm-24-c16 {"ok": 24}
+a-anm-24-c17 {"ok": 5}
+a-anm-24-c2 {"ok": 1}
+a-anm-24-c21 {"ok": 20}
+a-anm-24-c22-2 {"ok": 14}
+a-anm-24-c23 {"ok": 5}
+a-anm-24-c24 {"ok": 4}
+a-anm-24-c25 {"ok": 4}
+a-anm-24-c26 {"ok": 3}
+a-anm-24-c5 {"ok": 1}
+a-anm-24-c7 {"ok": 3}
+a-anm-24-c8 {"ok": 3}
+a-anvisa-24-9f7b7 {"ok": 11}
+a-anvisa-24-c1 {"ok": 5}
+a-anvisa-24-c2 {"ok": 4}
+a-arsal-26-c2 {"ok": 3}
+a-arsal-26-c3-3 {"ok": 1}
+a-arsal-26-c4 {"ok": 7}
+a-arsal-26-c6 {"ok": 16}
+a-arsal-26-c7 {"ok": 6}
+a-banco-do-nordeste-18-c2 {"ok": 6}
+a-capes-23-a5c08 {"ok": 2}
+a-capes-23-c1 {"ok": 1}
+a-capes-23-c2 {"ok": 1}
+a-capes-23-c3 {"ok": 6}
+a-capes-23-c4 {"ok": 44}
+a-capes-23-c5 {"ok": 2}
+a-cd-26-pl-e3212 {"ok": 5}
+cd-26-policial-legislativo {"ok": 1}
+a-cnmp-23-c3-2 {"ok": 8}
+a-cnmp-23-c4 {"ok": 7}
+a-cnmp-23-c6 {"ok": 50}
+cnmp-23-c1 {"ok": 1}
+a-cnpq-23-709c8 {"ok": 1}
+a-cnpq-23-c2 {"ok": 1}
+a-cnpq-23-c3 {"ok": 4}
+a-cnpq-23-c5 {"ok": 2}
+a-cnpq-23-c6 {"ok": 4}
+a-cnpq-23-c7 {"ok": 6}
+a-dpdf-20-analista-129f7 {"ok": 5}
+a-dpdf-20-analista-c10 {"ok": 5}
+a-dpdf-20-analista-c11 {"ok": 6}
+a-dpdf-20-analista-c4 {"ok": 10}
+a-dpdf-20-analista-c5 {"ok": 1}
+a-dpdf-20-analista-c7 {"ok": 7}
+a-dpdf-20-analista-c8 {"ok": 4}
+a-ebserh-18-administrativa-26369 {"ok": 5}
+a-ebserh-18-administrativa-e2ab2 {"ok": 4}
+a-emap-18-c1 {"ok": 1}
+a-emap-18-c10 {"ok": 3}
+a-emap-18-c11 {"ok": 16}
+a-emap-18-c12 {"ok": 4}
+a-emap-18-c3 {"ok": 9}
+a-emap-18-c5 {"ok": 5}
+a-emap-18-c7 {"ok": 9}
+a-emap-18-c9 {"ok": 8}
+a-emap-18-e54d0 {"ok": 2}
+a-emap-18-e5ce9 {"ok": 2}
+a-fapeal-26-c2 {"ok": 3}
+a-fapeal-26-c3 {"ok": 10}
+a-fapeal-26-c4 {"ok": 8}
+a-fapeal-26-c5 {"ok": 2}
+a-fnde-23-especialista-519c6 {"ok": 11}
+a-funpresp-21-129f7 {"ok": 15}
+a-funpresp-21-c10 {"ok": 7}
+a-funpresp-21-c2 {"ok": 70}
+a-funpresp-21-c3 {"ok": 7}
+a-funpresp-21-c4 {"ok": 20}
+a-funpresp-21-c5 {"ok": 8}
+a-funpresp-21-c6 {"ok": 5}
+a-funpresp-21-c7 {"ok": 23}
+a-funpresp-21-c8 {"ok": 1}
+a-ibama-21-c2 {"ok": 5}
+a-ibama-21-c4 {"ok": 9}
+a-ibama-21-c5 {"ok": 8}
+a-icmbio-21-8737f {"ok": 6}
+a-icmbio-21-88713 {"ok": 5}
+a-icmbio-24-c1 {"ok": 6}
+a-icmbio-24-c2 {"ok": 1}
+a-infrasa-26-analista-a5c08 {"ok": 6}
+a-infrasa-26-analista-c10 {"ok": 7}
+a-infrasa-26-analista-c11 {"ok": 2}
+a-infrasa-26-analista-c2 {"ok": 6}
+a-infrasa-26-analista-c3 {"ok": 8}
+a-infrasa-26-analista-c5 {"ok": 6}
+a-infrasa-26-analista-c6 {"ok": 7}
+a-infrasa-26-analista-c7 {"ok": 8}
+a-infrasa-26-analista-c8 {"ok": 1}
+a-infrasa-26-analista-c9 {"ok": 7}
+a-inss-22-1ff04 {"ok": 2}
+a-inss-22-6179f {"ok": 3}
+a-mcti-insa-24-9f7b7 {"ok": 7}
+a-mcti-insa-24-c1 {"ok": 6}
+a-mcti-insa-24-c10 {"ok": 9}
+a-mcti-insa-24-c11 {"ok": 10}
+a-mcti-insa-24-c13 {"ok": 9}
+a-mcti-insa-24-c15 {"ok": 5}
+a-mcti-insa-24-c3 {"ok": 9}
+a-mcti-insa-24-c6 {"ok": 5}
+a-mec-23-0f5b8 {"ok": 4}
+a-mpc-sc-22-servidor-6459b {"ok": 1}
+a-mpc-sc-22-servidor-688a2 {"ok": 5}
+a-mpc-sc-22-servidor-c2 {"ok": 7}
+a-mpu-18-c1 {"ok": 4}
+a-mpu-18-c2-2 {"ok": 3}
+a-pc-pb-21-c6 {"semalt": [57]}
+a-pc-se-18-delegado-8d18f {"ok": 2}
+a-pf-18-c11 {"ok": 28}
+a-pf-18-c12 {"ok": 17}
+a-pf-18-c13 {"ok": 13}
+a-pf-18-c14 {"ok": 16}
+a-pf-18-c2 {"ok": 7}
+a-pf-18-c3 {"ok": 8}
+a-pf-18-c4 {"ok": 16}
+a-pf-18-c6 {"ok": 5}
+a-pf-18-c7 {"ok": 17}
+a-pf-18-c8 {"ok": 13}
+a-pf-18-c9 {"ok": 8}
+a-pf-18-f89b6 {"ok": 2}
+a-pf-21-c2 {"ok": 27}
+a-pf-21-c3 {"ok": 22}
+a-pf-21-c4 {"ok": 25}
+a-pge-pe-18-servidor-52022 {"ok": 1}
+a-pge-pe-18-servidor-c1 {"ok": 2}
+a-pge-pe-18-servidor-c2 {"ok": 4}
+a-pge-pe-18-servidor-c4 {"ok": 1}
+a-pge-pe-18-servidor-c5 {"ok": 7}
+a-pge-pe-18-servidor-c6 {"ok": 1}
+a-pm-al-21-c1 {"ok": 14}
+a-pm-al-21-c2 {"ok": 15}
+a-pref-cachoeiro-24-procurador-b1e09 {"ok": 2}
+a-pref-piresrio-go-21-6e332 {"ok": 8}
+a-pref-piresrio-go-21-c1 {"ok": 4}
+a-pref-piresrio-go-21-e838f {"ok": 4}
+a-pref-sao-cristovao-se-22-68925 {"ok": 5}
+a-secont-es-22-129f7 {"ok": 8}
+a-secont-es-22-c2 {"ok": 5}
+a-secont-es-22-c3 {"ok": 26}
+a-secont-es-22-c5 {"ok": 2}
+a-secont-es-22-c6 {"ok": 4}
+a-secont-es-22-ea677 {"ok": 4}
+secont-es-22-c4 {"ok": 5}
+a-see-pe-22-c1 {"ok": 6}
+a-see-pe-22-c10-2 {"ok": 5}
+a-see-pe-22-c10 {"ok": 1}
+a-see-pe-22-c2 {"ok": 7}
+a-see-pe-22-c3 {"ok": 9}
+a-see-pe-22-c5 {"ok": 1}
+a-see-pe-22-c6 {"ok": 6}
+a-see-pe-22-c7 {"ok": 1}
+a-see-pe-22-c9 {"ok": 2}
+a-see-pe-22-educacao-basica-c1 {"ok": 13}
+a-see-pe-22-educacao-basica-c10 {"ok": 1}
+a-see-pe-22-educacao-basica-c11 {"ok": 38}
+a-see-pe-22-educacao-basica-c12 {"ok": 14}
+a-see-pe-22-educacao-basica-c13 {"ok": 5}
+a-see-pe-22-educacao-basica-c2 {"ok": 8}
+a-see-pe-22-educacao-basica-c3 {"ok": 5}
+a-see-pe-22-educacao-basica-c4 {"ok": 6}
+a-see-pe-22-educacao-basica-c5 {"ok": 22}
+a-see-pe-22-educacao-basica-c8 {"ok": 3}
+a-see-pe-22-educacao-basica-c9 {"ok": 8}
+a-see-pe-22-especial-musica-3dada {"ok": 23}
+a-see-pe-22-especial-musica-c1 {"ok": 8}
+a-sefaz-se-21-auditor-e7fac {"ok": 4}
+a-sefaz-se-21-auditor-ea1d4 {"ok": 4}
+a-sefin-fortaleza-ce-23-92d0f {"ok": 1}
+a-sefin-fortaleza-ce-23-c1 {"ok": 1}
+a-sefin-fortaleza-ce-23-c2 {"ok": 20}
+a-sefin-fortaleza-ce-23-c3 {"ok": 10}
+a-sefin-fortaleza-ce-23-c6 {"ok": 30}
+a-sefin-fortaleza-ce-23-c7 {"ok": 6}
+a-sefin-fortaleza-ce-23-c9-2 {"ok": 18}
+a-sefin-fortaleza-ce-23-c9 {"ok": 1}
+a-seplan-rr-22-6459b {"ok": 5}
+a-seplan-rr-22-c2 {"ok": 6}
+a-sesa-es-13-c70 {"semalt": [71]}
+a-stj-18-223fc {"ok": 5}
+a-stj-18-3ebac {"ok": 5}
+a-stj-18-6a956 {"ok": 2}
+a-stj-18-ab71a {"ok": 2}
+a-stj-18-c1-2 {"ok": 2}
+a-stj-18-c10 {"ok": 4}
+a-stj-18-c11 {"ok": 3}
+a-stj-18-c12 {"ok": 3}
+a-stj-18-c13 {"ok": 16}
+a-stj-18-c2 {"ok": 6}
+a-stj-18-c4 {"ok": 1}
+a-stj-18-c5 {"ok": 9}
+a-stj-18-c9-2 {"ok": 6}
+a-stm-25-3223d {"ok": 5}
+a-stm-25-71d40 {"ok": 8}
+a-stm-25-c1 {"ok": 3}
+a-stm-25-c10 {"ok": 2}
+a-stm-25-c1e10 {"ok": 3}
+a-stm-25-c3 {"ok": 11}
+a-stm-25-c4 {"ok": 1}
+a-stm-25-c5 {"ok": 12}
+a-stm-25-c6 {"ok": 5}
+a-stm-25-c8 {"ok": 3}
+a-tce-pe-17-c1-2 {"ok": 1}
+a-tce-pe-17-c2-2 {"ok": 1}
+a-tce-pe-17-c2 {"ok": 13}
+a-tce-pe-17-c3 {"ok": 1}
+a-tcu-15-tfce-6ef2f {"ok": 5}
+a-tcu-25-aufc-5f33a {"ok": 1}
+a-telebras-25-c1 {"ok": 1}
+a-telebras-25-c11 {"ok": 11}
+a-telebras-25-c12 {"ok": 5}
+a-telebras-25-c14 {"ok": 26}
+a-telebras-25-c15 {"ok": 10}
+a-telebras-25-c2 {"ok": 1}
+a-telebras-25-c4 {"ok": 11}
+a-telebras-25-c6 {"ok": 37}
+a-trf6-24-3a3f6 {"ok": 1}
+a-trf6-24-815be {"ok": 1}
+a-trf6-24-c10 {"ok": 19}
+a-trf6-24-c11 {"ok": 22}
+a-trf6-24-c12 {"ok": 46}
+a-trf6-24-c13 {"ok": 9}
+a-trf6-24-c15 {"ok": 6}
+a-trf6-24-c16 {"ok": 2}
+a-trf6-24-c19 {"ok": 1}
+a-trf6-24-c2 {"ok": 5}
+a-trf6-24-c22 {"ok": 15}
+a-trf6-24-c26 {"ok": 11}
+a-trf6-24-c27 {"ok": 10}
+a-trf6-24-c3 {"ok": 7}
+a-trf6-24-c4 {"ok": 1}
+a-trf6-24-c6 {"ok": 7}
+a-trf6-24-c8 {"ok": 4}
+a-trf6-24-c9 {"ok": 25}
+a-trf6-24-f18ff {"ok": 1}
+a-udesc-26-26fcd {"ok": 1}
+a-udesc-26-c11 {"ok": 1}
+a-udesc-26-c12 {"ok": 1}
+a-udesc-26-c3 {"ok": 6}
+a-udesc-26-c4 {"ok": 17}
+a-udesc-26-c5 {"ok": 25}
+a-udesc-26-c6 {"ok": 9}
+a-udesc-26-c7 {"ok": 1}
+a-udesc-26-c9 {"ok": 32}
+f-alero25-22aa6 {"im": 1, "q": 1}
+f-alero25-317e7 {"im": 1, "q": 1}
+f-ebserh24-4-57023 {"im": 1, "q": 1}
+f-pmam21-5d23c {"im": 1, "q": 1}
+f-pmam21-871bc {"im": 1, "q": 1}
+f-pmam21-ae44c {"im": 1, "q": 1}
+f-pmam21-c0c4c {"im": 1, "q": 1}
+f-prefeiturademacae24-1-138ef {"im": 1, "q": 1}
+f-prefeiturademacae24-1-15be4 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-1cabc {"im": 1, "q": 1}
+f-prefeiturademacae24-1-49928 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-531d5 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-5bd44 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-905d0 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-92619 {"im": 3, "q": 3}
+f-prefeiturademacae24-1-9a434 {"im": 2, "q": 2}
+f-prefeiturademacae24-1-aace2 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-ab910 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-cd8ac {"im": 1, "q": 1}
+f-prefsjc-agentes23-2-70c5a {"im": 1, "q": 1}
+f-prefsjc-educacao23-f6c77 {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-37364 {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-a1da5 {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-b7a3e {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c7ea6 {"im": 1, "q": 1}
+f-seec-rn24-e9a5a {"im": 3, "q": 3}
+f-smejaboatao23-0f117 {"im": 1, "q": 1}
+f-smejaboatao23-37fa3 {"im": 1, "q": 1}
+f-smejaboatao23-a3f80 {"im": 1, "q": 1}
+f-smejaboatao23-b968b {"im": 1, "q": 1}
+f-tcego24-688b0 {"im": 1, "q": 1}
+f-tjba-b9025 {"im": 1, "q": 1}
+f-alema23-12338 {"semalt": [34, 53]}
+a-anp-22-pss-68925 {"ok": 7}
+a-anp-22-pss-c4 {"ok": 2}
+a-anp-22-pss-c5 {"ok": 17}
+a-anp-22-pss-c6 {"ok": 17}
+a-anp-22-pss-c7 {"ok": 33}
+a-anp-22-pss-c8 {"ok": 9}
+a-banrisul-25-c1 {"semalt": [58, 59]}
+a-bcb-24-9f7b7 {"ok": 16}
+a-bcb-24-c1 {"ok": 11}
+a-bcb-24-c2 {"ok": 8}
+a-cagepa-24-c12 {"semalt": [46]}
+a-camara-municipal-maceio-24-c3 {"ok": 2}
+a-camara-municipal-maceio-24-c4 {"ok": 1}
+a-cau-br-23-09b50 {"ok": 5}
+a-cau-br-23-23663 {"ok": 6}
+a-cau-br-23-c1 {"ok": 6}
+a-cau-br-23-c10-2 {"ok": 3}
+a-cau-br-23-c11 {"ok": 16}
+a-cau-br-23-c2 {"ok": 10}
+a-cau-br-23-c3 {"ok": 3}
+a-cau-br-23-c4 {"ok": 4}
+a-cau-br-23-c7 {"ok": 11}
+a-cau-br-23-c8 {"ok": 5}
+a-cau-br-23-c9 {"ok": 2}
+a-cd-25-ns-0d478 {"ok": 5}
+a-codevasf-24-9f7b7 {"ok": 1}
+a-codevasf-24-c10 {"ok": 1}
+a-codevasf-24-c11 {"ok": 2}
+a-codevasf-24-c2 {"ok": 4}
+a-codevasf-24-c3 {"ok": 21}
+a-codevasf-24-c5 {"ok": 22}
+a-codevasf-24-c7 {"ok": 62}
+a-codevasf-24-c8 {"ok": 2}
+a-codevasf-24-c9 {"ok": 5}
+a-cpnuje-24-bc720 {"ok": 2}
+a-cpnuje-24-c10 {"ok": 43}
+a-cpnuje-24-c11 {"ok": 12}
+a-cpnuje-24-c14 {"ok": 5}
+a-cpnuje-24-c17 {"ok": 9}
+a-cpnuje-24-c18 {"ok": 4}
+a-cpnuje-24-c19-2 {"ok": 1}
+a-cpnuje-24-c19 {"ok": 4}
+a-cpnuje-24-c2 {"ok": 3}
+a-cpnuje-24-c21 {"ok": 23}
+a-cpnuje-24-c2a5e {"ok": 1}
+a-cpnuje-24-c3 {"ok": 4}
+a-cpnuje-24-c5 {"ok": 1}
+a-cpnuje-24-c7 {"ok": 2}
+a-cpnuje-24-c8 {"ok": 15}
+a-cpnuje-24-c9 {"ok": 21}
+a-der-al-26-5f33a {"ok": 7}
+a-detran-al-26-91d05 {"ok": 4}
+a-detran-al-26-c4 {"ok": 4}
+a-detran-al-26-c5 {"ok": 1}
+a-detran-al-26-c6 {"ok": 13}
+a-detran-al-26-c8-2 {"ok": 1}
+a-fnde-24-pss-c1 {"ok": 4}
+a-fnde-24-pss-c2 {"ok": 17}
+a-fnde-24-pss-c3 {"ok": 21}
+a-fub-18-b0167 {"ok": 7}
+a-fub-18-c12 {"ok": 9}
+a-fub-18-c13 {"ok": 3}
+a-fub-18-c14 {"ok": 7}
+a-fub-18-c15-2 {"ok": 6}
+a-fub-18-c15-3 {"ok": 4}
+a-fub-18-c15 {"ok": 1}
+a-fub-18-c19 {"ok": 19}
+a-fub-18-c21 {"ok": 1}
+a-fub-19-c1 {"ok": 10}
+a-fub-19-c2 {"ok": 44}
+a-fub-19-c4-2 {"ok": 2}
+a-fub-19-c7 {"ok": 22}
+a-fub-19-c8 {"ok": 19}
+a-fub-19-c9 {"ok": 11}
+a-fub-19-f1fb6 {"ok": 9}
+a-fub-25-0144e {"ok": 1}
+a-fub-25-c11 {"ok": 6}
+a-fub-25-c13 {"ok": 4}
+a-fub-25-c14 {"ok": 9}
+a-fub-25-c15-2 {"ok": 3}
+a-fub-25-c16 {"ok": 1}
+a-fub-25-c18-2 {"ok": 12}
+a-fub-25-c19 {"ok": 7}
+a-fub-25-c2 {"ok": 6}
+a-fub-25-c3 {"ok": 4}
+a-fub-25-c6 {"ok": 2}
+a-fub-25-c8 {"ok": 26}
+a-fub-25-c9 {"ok": 1}
+a-ibama-25-c1 {"ok": 1}
+a-ibama-25-c2 {"ok": 2}
+a-ibama-25-d2340 {"ok": 1}
+a-inpi-23-62003 {"ok": 9}
+a-inpi-23-c11 {"ok": 1}
+a-inpi-23-c12 {"ok": 3}
+a-inpi-23-c13 {"ok": 5}
+a-inpi-23-c14 {"ok": 5}
+a-inpi-23-c15 {"ok": 27}
+a-inpi-23-c16 {"ok": 10}
+a-inpi-23-c17 {"ok": 12}
+a-inpi-23-c3 {"ok": 3}
+a-inpi-23-c4 {"ok": 5}
+a-inpi-23-c5 {"ok": 4}
+a-inpi-23-c6 {"ok": 31}
+a-inpi-23-c8 {"ok": 10}
+a-inpi-23-c9 {"ok": 4}
+a-mma-23-8e215 {"ok": 1}
+a-mpo-24-aeb15 {"ok": 10}
+a-mpo-24-c4 {"ok": 9}
+a-mpo-24-c5 {"ok": 11}
+a-mpo-24-c6 {"ok": 11}
+a-petrobras-21-ns-c1 {"ok": 16}
+a-petrobras-21-ns-c10 {"ok": 11}
+a-petrobras-21-ns-c11 {"ok": 39}
+a-petrobras-21-ns-c12 {"ok": 26}
+a-petrobras-21-ns-c14 {"ok": 23}
+a-petrobras-21-ns-c15 {"ok": 29}
+a-petrobras-21-ns-c16 {"ok": 54}
+a-petrobras-21-ns-c17 {"ok": 19}
+a-petrobras-21-ns-c18 {"ok": 14}
+a-petrobras-21-ns-c19 {"ok": 7}
+a-petrobras-21-ns-c2 {"ok": 27}
+a-petrobras-21-ns-c20 {"ok": 2}
+a-petrobras-21-ns-c21 {"ok": 7}
+a-petrobras-21-ns-c22 {"ok": 69}
+a-petrobras-21-ns-c23 {"ok": 30}
+a-petrobras-21-ns-c24 {"ok": 18}
+a-petrobras-21-ns-c4 {"ok": 6}
+a-petrobras-21-ns-c5 {"ok": 6}
+a-petrobras-21-ns-c6 {"ok": 13}
+a-petrobras-21-ns-c7 {"ok": 45}
+a-petrobras-21-ns-c8 {"ok": 32}
+a-petrobras-21-ns-c9 {"ok": 2}
+a-pgm-rr-19-procurador-427cf {"ok": 1}
+a-polc-al-22-02248 {"ok": 7}
+a-polc-al-22-82f64 {"ok": 6}
+a-polc-al-22-c1 {"ok": 16}
+a-polc-al-22-c10 {"ok": 9}
+a-polc-al-22-c11 {"ok": 19}
+a-polc-al-22-c13 {"ok": 2}
+a-polc-al-22-c15 {"ok": 3}
+a-polc-al-22-c17 {"ok": 6}
+a-polc-al-22-c2 {"ok": 9}
+a-polc-al-22-c4 {"ok": 7}
+a-polc-al-22-c6 {"ok": 5}
+a-polc-al-22-c7 {"ok": 17}
+a-polc-al-22-c8 {"ok": 15}
+a-polc-al-22-dfd84 {"ok": 6}
+a-politec-ro-22-c7 {"semalt": [98, 99]}
+a-politec-ro-22-c8 {"semalt": [78]}
+a-pref-cachoeiro-24-63f74 {"ok": 1}
+a-pref-cachoeiro-24-7d4da {"ok": 5}
+a-pref-cachoeiro-24-c10 {"ok": 2}
+a-pref-cachoeiro-24-c12 {"ok": 5}
+a-pref-cachoeiro-24-c15 {"ok": 2}
+a-pref-cachoeiro-24-c17 {"ok": 1}
+a-pref-cachoeiro-24-c18 {"ok": 1}
+a-pref-cachoeiro-24-c19 {"ok": 22}
+a-pref-cachoeiro-24-c6 {"ok": 9}
+a-pref-cachoeiro-24-f19fb {"ok": 6}
+a-pref-cachoeiro-24-adm-067ed {"ok": 16}
+a-pref-cachoeiro-24-adm-48885 {"ok": 3}
+a-pref-cachoeiro-24-adm-c1 {"ok": 1}
+a-pref-cachoeiro-24-adm-c11 {"ok": 1}
+a-pref-cachoeiro-24-adm-c12 {"ok": 3}
+a-pref-cachoeiro-24-adm-c14 {"ok": 10}
+a-pref-cachoeiro-24-adm-c16 {"ok": 3}
+a-pref-cachoeiro-24-adm-c20 {"ok": 21}
+a-pref-cachoeiro-24-adm-c25 {"ok": 5}
+a-pref-cachoeiro-24-adm-c26 {"ok": 2}
+a-pref-cachoeiro-24-adm-c27 {"ok": 3}
+a-pref-cachoeiro-24-adm-c8 {"ok": 2}
+a-seduc-al-26-60bec {"ok": 3}
+a-seduc-al-26-c1 {"ok": 14}
+a-seduc-al-26-c10 {"ok": 1}
+a-seduc-al-26-c11 {"ok": 11}
+a-seduc-al-26-c2 {"ok": 18}
+a-seduc-al-26-c5 {"ok": 40}
+a-seduc-al-26-c8 {"ok": 2}
+a-seduc-al-26-c9 {"ok": 31}
+a-sefaz-al-21-auditor-c1 {"ok": 4}
+a-sefaz-al-21-auditor-c2 {"ok": 7}
+a-seplag-al-26-especialista-c1 {"ok": 1}
+a-seplag-al-26-especialista-c2 {"ok": 15}
+a-seplag-al-26-especialista-c5 {"ok": 7}
+a-seris-al-21-68925 {"ok": 6}
+a-serpro-21-c1 {"ok": 5}
+a-serpro-21-c2 {"ok": 9}
+a-sesau-al-21-c10 {"ok": 3}
+a-sesau-al-21-c12 {"ok": 5}
+a-sesau-al-21-c13 {"ok": 4}
+a-sesau-al-21-c15 {"ok": 1}
+a-sesau-al-21-c19 {"ok": 6}
+a-sesau-al-21-c2 {"ok": 4}
+a-sesau-al-21-c21 {"ok": 6}
+a-sesau-al-21-c25 {"ok": 6}
+a-sesau-al-21-c26 {"ok": 4}
+a-sesau-al-21-c27 {"ok": 3}
+a-sesau-al-21-c28 {"ok": 10}
+a-sesau-al-21-c29 {"ok": 3}
+a-sesau-al-21-c3 {"ok": 13}
+a-sesau-al-21-c30 {"ok": 1}
+a-sesau-al-21-c31 {"ok": 5}
+a-sesau-al-21-c32 {"ok": 3}
+a-sesau-al-21-c33 {"ok": 5}
+a-sesau-al-21-c34 {"ok": 4}
+a-sesau-al-21-c35 {"ok": 7}
+a-sesau-al-21-c37 {"ok": 4}
+a-sesau-al-21-c38 {"ok": 3}
+a-sesau-al-21-c39 {"ok": 1}
+a-sesau-al-21-c40 {"ok": 4}
+a-sesau-al-21-c41 {"ok": 3}
+a-sesau-al-21-c42 {"ok": 1}
+a-sesau-al-21-c43 {"ok": 10}
+a-sesau-al-21-c44 {"ok": 5}
+a-sesau-al-21-c45 {"ok": 50}
+a-sesau-al-21-c46 {"ok": 5}
+a-sesau-al-21-c47 {"ok": 5}
+a-sesau-al-21-c48 {"ok": 6}
+a-sesau-al-21-c51 {"ok": 5}
+a-sesau-al-21-c53 {"ok": 25}
+a-sesau-al-21-c54 {"ok": 10}
+a-sesau-al-21-c6 {"ok": 24}
+a-sesau-al-21-c7 {"ok": 1}
+a-sesau-al-21-c8 {"ok": 6}
+a-sesau-al-21-c9 {"ok": 6}
+a-sesau-al-26-c1 {"ok": 5}
+a-sesau-al-26-c13 {"ok": 2}
+a-sesau-al-26-c14 {"ok": 4}
+a-sesau-al-26-c2 {"ok": 6}
+a-sesau-al-26-c3 {"ok": 1}
+a-sesau-al-26-c4 {"ok": 17}
+a-susep-25-a5c08 {"ok": 11}
+a-susep-25-c1 {"ok": 3}
+a-susep-25-c3 {"ok": 20}
+a-susep-25-c4 {"ok": 10}
+susep-25-c2 {"ok": 6}
+a-tbg-23-c10 {"ok": 4}
+a-tbg-23-c11 {"ok": 10}
+a-tbg-23-c13 {"ok": 6}
+a-tbg-23-c14 {"ok": 14}
+a-tbg-23-c15 {"ok": 14}
+a-tbg-23-c16 {"ok": 16}
+a-tbg-23-c17 {"ok": 19}
+a-tbg-23-c18 {"ok": 4}
+a-tbg-23-c19 {"ok": 16}
+a-tbg-23-c2 {"ok": 1}
+a-tbg-23-c20 {"ok": 13}
+a-tbg-23-c21 {"ok": 2}
+a-tbg-23-c22 {"ok": 4}
+a-tbg-23-c23 {"ok": 6}
+a-tbg-23-c24 {"ok": 9}
+a-tbg-23-c3 {"ok": 6}
+a-tbg-23-c4 {"ok": 13}
+a-tbg-23-c5 {"ok": 8}
+a-tbg-23-c6 {"ok": 4}
+a-tbg-23-c8-2 {"ok": 1}
+a-tbg-23-fb19e {"ok": 9}
+a-tce-ac-24-18bee {"ok": 6}
+a-tce-ac-24-395e1 {"ok": 1}
+a-tce-ac-24-b083f {"ok": 6}
+a-tce-ac-24-c10 {"ok": 2}
+a-tce-ac-24-c11 {"ok": 7}
+a-tce-ac-24-c16 {"ok": 3}
+a-tce-ac-24-c18 {"ok": 6}
+a-tce-ac-24-c19 {"ok": 6}
+a-tce-ac-24-c2 {"ok": 1}
+a-tce-ac-24-c20-2 {"ok": 5}
+a-tce-ac-24-c20 {"ok": 8}
+a-tce-ac-24-c6 {"ok": 7}
+a-tce-ac-24-c8 {"ok": 2}
+a-tce-ac-24-c9 {"ok": 2}
+tce-ac-24-c17 {"ok": 1}
+a-tce-pb-22-medico-0f5b8 {"ok": 4}
+a-tce-rn-25-ae90c {"ok": 9}
+a-tce-rn-25-c10 {"ok": 2}
+a-tce-rn-25-c11 {"ok": 16}
+a-tce-rn-25-c12-2 {"ok": 3}
+a-tce-rn-25-c12 {"ok": 9}
+a-tce-rn-25-c13-2 {"ok": 4}
+a-tce-rn-25-c13 {"ok": 4}
+a-tce-rn-25-c14 {"ok": 3}
+a-tce-rn-25-c3 {"ok": 3}
+a-tce-rn-25-c4 {"ok": 3}
+a-tce-rn-25-c8 {"ok": 10}
+a-tce-rn-25-c9 {"ok": 11}
+a-tcu-25-tefc-5f33a {"ok": 1}
+a-tc-df-20-ace-0f5b8 {"ok": 3}
+a-tc-df-20-ace-c384c {"ok": 2}
+a-tc-df-23-c2-3 {"im": 6, "q": 6}
+a-tc-df-23-c2 {"im": 5, "q": 5}
+a-tc-df-23-c3-2 {"im": 1, "q": 1}
+a-tc-df-23-c3-3 {"im": 11, "q": 11}
+a-tc-df-23-c3 {"limpo": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF", "ok": 2}
+a-tj-pa-25-servidor-3d768 {"ok": 5}
+a-tj-pa-25-servidor-74102 {"ok": 6}
+a-tj-pa-25-servidor-c1 {"ok": 1}
+a-tj-pa-25-servidor-c10 {"ok": 4}
+a-tj-pa-25-servidor-c11 {"ok": 1}
+a-tj-pa-25-servidor-c12 {"ok": 7}
+a-tj-pa-25-servidor-c13 {"ok": 32}
+a-tj-pa-25-servidor-c14 {"ok": 3}
+a-tj-pa-25-servidor-c15 {"ok": 45}
+a-tj-pa-25-servidor-c17 {"ok": 5}
+a-tj-pa-25-servidor-c2 {"ok": 4}
+a-tj-pa-25-servidor-c20 {"ok": 4}
+a-tj-pa-25-servidor-c3 {"ok": 18}
+a-tj-pa-25-servidor-c4 {"ok": 9}
+a-tj-pa-25-servidor-c5 {"ok": 6}
+a-tj-pa-25-servidor-c6 {"ok": 2}
+a-tj-pa-25-servidor-c8 {"ok": 1}
+a-trf1-17-servidor-c1-2 {"ok": 1}
+a-trf1-17-servidor-c1 {"ok": 3}
+a-trf1-17-servidor-c2 {"ok": 1}
+a-trf1-17-servidor-c3-2 {"ok": 1}
+a-trf1-17-servidor-c3 {"ok": 4}
+a-trf1-17-servidor-c4-2 {"ok": 1}
+a-trf1-17-servidor-c4 {"ok": 5}
+a-trf1-17-servidor-c5 {"ok": 1}
+a-trf1-17-servidor-c6 {"ok": 2}
+a-trf1-17-servidor-c7-2 {"ok": 2}
+a-trf1-17-servidor-c8-2 {"ok": 2}
+trf1-17-servidor-c6 {"ok": 5}
+a-trt10-24-c11-2 {"ok": 15}
+a-trt10-24-c11 {"ok": 6}
+a-trt10-24-c2 {"ok": 7}
+a-trt10-24-c6 {"ok": 5}
+a-trt10-24-c7 {"ok": 39}
+a-trt10-24-c8 {"ok": 1}
+a-trt10-24-dfd84 {"ok": 1}
+a-uncisal-26-c1 {"ok": 13}
+a-uncisal-26-c14 {"ok": 1}
+a-uncisal-26-c16 {"ok": 11}
+a-uncisal-26-c18 {"ok": 2}
+a-uncisal-26-c19 {"ok": 7}
+a-uncisal-26-c2 {"ok": 4}
+a-uncisal-26-c20 {"ok": 11}
+a-uncisal-26-c22 {"ok": 2}
+a-uncisal-26-c23 {"ok": 5}
+a-uncisal-26-c27 {"ok": 10}
+a-uncisal-26-c31 {"ok": 8}
+a-uncisal-26-c32 {"ok": 1}
+a-uncisal-26-c4 {"ok": 6}
+a-uncisal-26-c5 {"ok": 11}
+a-uncisal-26-c6 {"ok": 1}
+a-uncisal-26-c8 {"ok": 1}
+a-uncisal-26-c9 {"ok": 1}
