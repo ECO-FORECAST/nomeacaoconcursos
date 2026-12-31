@@ -1,4 +1,4 @@
-34 mexidas, 33 com defeito
+33 mexidas, 33 com defeito
 DEFEITO fórmula perdida | a-anp-12-c9 #68 | c=0 | pg=None | TX 'RASCUNHO\nPágina 4 Acerca dos problemas econométricos associados ao modelo clássico de regr' | 'Considerando o resultado da estatística \x19 do modelo MQO, os valores obtidos são inconsistentes sob a presença de heterocedasticidade.' | ''
 DEFEITO fórmula perdida | a-camara2012-f94d2 #83 | c=1 | pg=None | TX 'Considere que os seguintes eventos tenham sido registrados em uma entidade durante determi' | 'A despesa de pessoal só poderá ser liquidada após o seu efetivo pagamento.' | ''
 DEFEITO fórmula perdida | a-camara2012-f94d2 #84 | c=0 | pg=None | TX 'Considere que os seguintes eventos tenham sido registrados em uma entidade durante determi' | 'No momento em que a despesa de pessoal for empenhada, será criada uma obrigação de pagamento para o Estado, pendente ou não de implemento de condição.' | ''
@@ -32,4 +32,3 @@ DEFEITO fórmula perdida | a-trt17-13-c7 #74 | c=0 | pg=None | TX '⎪ p(1−p)\
 DEFEITO fórmula perdida | a-trt17-13-c7 #75 | c=1 | pg=None | TX '⎪ p(1−p)\nx<0\n⎪ ⎩ 2\nválidaparaumavariávelaleatóriadiscretaX 0.' | 'OsaxiomasdeKolmogorovafirmamqueaprobabilidadeda uniãodeeventoséigualàsomadasrespectivasprobabilidades.' | ''
 DEFEITO fórmula perdida | a-trt17-13-c7 #76 | c=1 | pg=None | TX '⎪ p(1−p)\nx<0\n⎪ ⎩ 2\nválidaparaumavariávelaleatóriadiscretaX 0.' | 'Todososeventosindependentessãodisjuntos.' | ''
 DEFEITO fórmula perdida | a-trt17-13-c7 #79 | c=1 | pg=None | TX '⎧x\n+c x≥0\n⎪ 3\nprobabilidadeacumuladaseja F(x)=⎨ ,\nx+1\n⎪ x<0\n⎩ 3\naprobabilidadedeX=0ésuperi' | 'ConsideremoseventosAeB,taisqueP(A*B)=k A P(B*A).' | ''
-LIMPA | i-0022-1078 #37 | c=1 | pg=None | TX '' | 'A MSGÁS avalia a viabilidade econômica de conectar um novo cliente industrial. Dados: • Consumo médio estimado: 95.000 m³/mês. • Preço de venda ao cli' | 'íquido = R$ 546.000,00; Payback simples ≈ 11,50 meses; Payback descontado = 12 meses. – Edital 001/2025 TIPO I'

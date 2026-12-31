@@ -1,4 +1,4 @@
-faxina: {}
+faxina: {'verso ou tabela': 8}
 9400 na lista, 9457 lidas, 7792 aprovadas, 447329 questões, 32953 com recorte do caderno, 49101 com a página do caderno, 9383 na leitura nova
 477 sem o nome do cargo no caderno
 258 ERRO <HTTPError #: 'Not Found'>

@@ -1,267 +1,257 @@
-276 provas novas esperando correção
-a-bacen-13-analista-tecnico-c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 1 defeitos: #6 palavras fora do lugar
-a-tj-ro-2012-c2 | Cebraspe, 2012, TJ RO, Analista Judiciário, Analista de Sistemas - Desenvolvimento | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c31 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Neurologista | 2 defeitos: imagens ainda não conferidas; #53 alternativa cortada
-a-tj-am-19-servidor-c7 | Cebraspe, 2019, Tribunal de Justiça do Amazonas - Servidor, Analista Judiciário, Estatística | 5 defeitos: #86 palavras partidas; #90 palavras partidas; #97 comando partido; #99 comando partido; #100 comando partido
-a-sesa-es-13-c20 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Hematologista e Hemoterapeuta | 1 defeitos: imagens ainda não conferidas
+266 provas novas esperando correção
+a-bacen-13-analista-tecnico-c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 2 defeitos: #6 palavras fora do lugar; #37 texto sem começo
+a-tj-ro-2012-c2 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Analista de Sistemas - Desenvolvimento | 2 defeitos: imagens ainda não conferidas; #34 texto sem começo
+a-sesa-es-13-c31 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurologista | 2 defeitos: imagens ainda não conferidas; #53 alternativa cortada
+a-tj-am-19-servidor-c7 | Cebraspe, 2019, Tribunal de Justiça do Amazonas, Analista Judiciário, Estatística | 5 defeitos: #86 palavras partidas; #90 palavras partidas; #97 comando partido; #99 comando partido; #100 comando partido
+a-sesa-es-13-c20 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Hematologista e Hemoterapeuta | 1 defeitos: imagens ainda não conferidas
 a-antt-13-c15 | Cebraspe, 2013, Agência Nacional de Transportes Terrestres (ANTT), Especialista em regulação de serviços de Transportes Terrestres, Estatística | 33 defeitos: #52 palavras coladas; #53 palavras coladas; #58 palavras coladas; #59 palavras coladas; #64 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas
-a-bacen-13-analista-tecnico-8f8c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 1 defeitos: #2 palavras fora do lugar
-a-sesa-es-13-c56 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Enfermeiro | 1 defeitos: imagens ainda não conferidas
-a-tj-rr-12-c2 | Cebraspe, 2012, Tribunal de Justiça de Roraima (Tj/rr), Analista Processual | 1 defeitos: #111 comando partido
-a-telebras-13-c7 | Cebraspe, 2013, Telebras, Especialista em Gestão de Telecomunicações - Ocupação: Analista Superior - Subatividade: <em>Marketing</em> | 2 defeitos: #118 comando partido; #119 comando partido
+a-bacen-13-analista-tecnico-8f8c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 4 defeitos: #2 palavras fora do lugar; #45 texto sem começo; #46 texto sem começo; #47 texto sem começo
+a-sesa-es-13-c56 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Enfermeiro | 1 defeitos: imagens ainda não conferidas
+a-tj-rr-12-c2 | Cebraspe, 2012, Tribunal de Justiça de Roraima, Analista Processual | 4 defeitos: #111 comando partido; #112 comando partido; #113 comando partido; #114 comando partido
+a-telebras-13-c7 | Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Analista Superior, Marketing | 2 defeitos: #118 comando partido; #119 comando partido
 a-al-es2011-c1 | Cebraspe, 2011, Assembleia Legislativa do Espírito Santo, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-mpu-13-c99f3 | Cebraspe, 2013, Ministério Público da União, Conhecimentos básicos | 6 defeitos: #8 comando partido; #9 comando partido; #10 comando partido; #11 comando partido; #12 comando partido; #13 comando partido
+a-mpu-13-c99f3 | Cebraspe, 2013, Ministério Público da União, Conhecimentos básicos | 3 defeitos: #36 texto sem começo; #37 texto sem começo; #38 texto sem começo
 a-tce-es-13-analista-c7 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Informática | 1 defeitos: imagens ainda não conferidas
-a-unipampa-13-11134 | Cebraspe, 2013, UNIPAMPA, Tipo I - Curso 3: Arqueólogo | 1 defeitos: #63 palavras fora do lugar
-a-tj-ro-2012-c5 | Cebraspe, 2012, TJ RO, Analista Judiciário, Arquiteto | 1 defeitos: imagens ainda não conferidas
-a-see-al-13-c7 | Cebraspe, 2013, Secretaria de Estado e da Educação e do Esporte de Alagoas, Professor Espanhol | 32 defeitos: #71 palavras coladas; #73 palavras coladas; #74 palavras coladas; #77 palavras coladas; #78 comando partido; #79 comando partido; #80 comando partido; #81 comando partido; #82 comando partido; #83 comando partido; #84 comando partido; #85 palavras coladas
+a-unipampa-13-11134 | Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Arqueólogo | 1 defeitos: #63 palavras fora do lugar
+a-tj-ro-2012-c5 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Arquiteto | 1 defeitos: imagens ainda não conferidas
+a-see-al-13-c7 | Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Espanhol | 29 defeitos: #71 palavras coladas; #73 palavras coladas; #74 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #85 palavras coladas; #86 palavras coladas; #87 palavras coladas
 a-tce-es-13-analista-c3 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Arquivologia | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c2 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Análise de Sistemas | 1 defeitos: imagens ainda não conferidas
-a-tce-ro-19-c6 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Auditor de Controle Externo, Engenharia Civil | 1 defeitos: imagens ainda não conferidas
-a-telebras-13-c5 | Cebraspe, 2013, Telebras, Especialista em Gestão de Telecomunicações - Ocupação: Analista Superior - Subatividade: Estatística | 36 defeitos: #56 palavras coladas; #57 palavras coladas; #58 palavras coladas; #60 palavras coladas; #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #64 palavras coladas; #65 palavras coladas; #67 palavras coladas; #68 palavras coladas; #71 palavras coladas
-a-cbm-ce-13-soldado-64c29 | Cebraspe, 2013, Corpo de Bombeiros Militar do Ceará - Soldado, Conhecimentos específicos | 1 defeitos: #91 enunciado curto
-a-sesa-es-13-c66 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Imobilização Ortopédica | 1 defeitos: imagens ainda não conferidas
-a-mp2012-6b3b8 | Cebraspe, 2012, MP, Conhecimentos básicos | 1 defeitos: #7 comando partido
-a-sesa-es-13-c37 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Ortopedista e Traumatologista | 1 defeitos: imagens ainda não conferidas
+a-tce-ro-19-c6 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Engenharia Civil | 1 defeitos: imagens ainda não conferidas
+a-telebras-13-c5 | Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Analista Superior, Estatística | 36 defeitos: #56 palavras coladas; #57 palavras coladas; #58 palavras coladas; #60 palavras coladas; #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #64 palavras coladas; #65 palavras coladas; #67 palavras coladas; #68 palavras coladas; #71 palavras coladas
+a-cbm-ce-13-soldado-64c29 | Cebraspe, 2013, Corpo de Bombeiros Militar do Ceará, Conhecimentos específicos | 3 defeitos: #91 enunciado curto; #92 comando partido; #93 comando partido
+a-sesa-es-13-c66 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Imobilização Ortopédica | 1 defeitos: imagens ainda não conferidas
+a-mp2012-6b3b8 | Cebraspe, 2012, Ministério do Planejamento, Orçamento e Gestão, Conhecimentos básicos | 1 defeitos: #7 texto sem começo
+a-sesa-es-13-c37 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ortopedista e Traumatologista | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c2 | Cebraspe, 2013, Secretaria de Educação do Ceará, Biologia | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c19 | Cebraspe, 2012, TJ RO, Analista Judiciário, Oficial de Justiça | 1 defeitos: imagens ainda não conferidas
-a-bsf-14-spu-cb74f | Cebraspe, 2014, Programa Brasília Sem Fronteiras 2014, Servidores Públicos, Conhecimentos básicos | 7 defeitos: #8 comando partido; #9 comando partido; #10 comando partido; #11 comando partido; #12 comando partido; #13 comando partido; #50 palavras fora do lugar
-a-tce-ro-19-c2 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Auditor de Controle Externo, Administração | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c3 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cardiologista | 1 defeitos: imagens ainda não conferidas
-a-bacen-13-pgbc-9b640 | Cebraspe, 2013, Procuradoria-geral do Banco Central, Departamento de Gestão de Pessoas, Procurador | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c19 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Oficial de Justiça | 1 defeitos: imagens ainda não conferidas
+a-bsf-14-spu-cb74f | Cebraspe, 2014, Programa Brasília sem Fronteiras, Conhecimentos básicos | 1 defeitos: #50 palavras fora do lugar
+a-tce-ro-19-c2 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Administração | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c3 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cardiologista | 1 defeitos: imagens ainda não conferidas
+a-bacen-13-pgbc-9b640 | Cebraspe, 2013, Banco Central do Brasil, Procurador | 1 defeitos: imagens ainda não conferidas
 a-antt-13-c5 | Cebraspe, 2013, Agência Nacional de Transportes Terrestres (ANTT), Analista Administrativo, Comunicação Social | 4 defeitos: #70 comando partido; #71 comando partido; #72 comando partido; #73 comando partido
 a-tj-al-12-servidor-c16 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Psicologia | 1 defeitos: imagens ainda não conferidas
-a-seduc-am2011-aa731 | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Conhecimentos básicos | 8 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido
 a-tj-al-12-servidor-c4 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Arquivologia | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c8 | Cebraspe, 2012, TJ RO, Analista Judiciário, Contador | 1 defeitos: imagens ainda não conferidas
-a-anac-12-c2 | Cebraspe, 2012, Agência Nacional de Aviação Civil (Anac), Conhecimentos básicos | 5 defeitos: #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido; #10 comando partido
+a-tj-ro-2012-c8 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Contador | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c13 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Medicina do Trabalho | 2 defeitos: imagens ainda não conferidas; #46 palavras coladas
 a-ibama-12-analista-ambiental-2d78b | Cebraspe, 2012, Ibama, Tema 1: Licenciamento Ambiental | 1 defeitos: #75 palavras fora do lugar
-a-sesa-es-13-c30 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Neurocirurgião, Neurocirurgia Pediátrica | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c70 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em órtese e Prótese | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c30 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurocirurgião, Neurocirurgia Pediátrica | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c70 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em órtese e Prótese | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c8 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Economia | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c4 | Cebraspe, 2012, TRE MS, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-banco-da-amazonia-12-c10 | Cebraspe, 2012, BANCO, Técnico Científico, Engenharia Elétrica | 50 defeitos: #51 palavras coladas; #61 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas
-a-seger-es-12-4ff94 | Cebraspe, 2012, Secretaria de Estado de Gestão e Recursos Humanos (Espírito Santo), Área de Formação 2: Ciências Contábeis | 1 defeitos: imagens ainda não conferidas
+a-tre-ms-12-c4 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-banco-da-amazonia-12-c10 | Cebraspe, 2012, Banco da Amazônia, Técnico Científico, Engenharia Elétrica | 50 defeitos: #51 palavras coladas; #61 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 rodapé no texto
+a-seger-es-12-4ff94 | Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Ciências Contábeis | 1 defeitos: imagens ainda não conferidas
 a-depen-13-c4 | Cebraspe, 2013, Departamento Penitenciário Nacional (Depen), Especialista em Assistência Penitenciária, Odontologia | 1 defeitos: #66 palavras coladas
-a-sedu-es-12-professor-df4b7 | Cebraspe, 2012, Secretaria de Estado da Educação (Espírito Santo), Conhecimentos básicos | 41 defeitos: #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #64 palavras coladas; #66 palavras coladas; #67 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas
+a-sedu-es-12-professor-df4b7 | Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Conhecimentos básicos | 41 defeitos: #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #66 texto sem começo; #67 texto sem começo; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas
 a-pc-al-21-c2 | Cebraspe, 2021, Polícia Civil de Alagoas, Escrivão de Polícia | 5 defeitos: #51 comando partido; #52 comando partido; #53 comando partido; #54 comando partido; #110 palavras fora do lugar
 a-mpu-13-2-c5 | Cebraspe, 2013, Ministério Público da União, Analista do MPU, Apoio Técnico-Administrativo, Estatística | 26 defeitos: #51 palavras coladas; #52 palavras coladas; #64 palavras coladas; #65 palavras coladas; #66 palavras coladas; #67 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #74 palavras coladas; #76 palavras coladas
-a-tce-ro-19-c5 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Auditor de Controle Externo, Economia | 4 defeitos: imagens ainda não conferidas; #21 palavras partidas; #22 palavras partidas; #27 palavras partidas
+a-tce-ro-19-c5 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Economia | 4 defeitos: imagens ainda não conferidas; #21 palavras partidas; #22 palavras partidas; #27 palavras partidas
 a-fub-2013-a0960 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Conhecimentos básicos | 3 defeitos: #20 comando partido; #21 comando partido; #22 comando partido
-a-sesa-es-13-c42 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Proctologista | 1 defeitos: imagens ainda não conferidas
-a-inpi-12-a4a0a | Cebraspe, 2012, Instituto Nacional da Propriedade Industrial (INPI), Conhecimentos básicos | 8 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido
-a-correios2011-97925 | Cebraspe, 2011, Ministério das Comunicações - Empresa Brasileira de Correios e Telégrafos Empresa Brasileira de Correios e Telégrafos, Tipo I - Analista de Correios / Contador | 1 defeitos: #81 palavras fora do lugar
+a-sesa-es-13-c42 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Proctologista | 1 defeitos: imagens ainda não conferidas
+a-correios2011-97925 | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Contador | 1 defeitos: #81 palavras fora do lugar
 a-tjdft-13-notarios-cc7a6 | Cebraspe, 2013, Tribunal de Justiça do Distrito Federal e dos Territórios, Notários e registradores (provimento) | 1 defeitos: imagens ainda não conferidas
 a-anac-12-c4 | Cebraspe, 2012, Agência Nacional de Aviação Civil (Anac), Técnico em Regulação de Aviação Civil, Área 4 | 1 defeitos: #81 palavras fora do lugar
-a-tj-am-19-servidor-c14 | Cebraspe, 2019, Tribunal de Justiça do Amazonas - Servidor, Assistente Judiciário, Suporte ao Usuário de Informática | 2 defeitos: #61 comando partido; #62 comando partido
 a-seduc-ce-13-c1 | Cebraspe, 2013, Secretaria de Educação do Ceará, Arte-Educação | 1 defeitos: imagens ainda não conferidas
 a-bacen-13-analista-tecnico-c3 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 8 defeitos: #8 palavras fora do lugar; #11 comando partido; #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido
-a-fub-2013-c25 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Conhecimentos básicos | 4 defeitos: #11 comando partido; #12 comando partido; #13 comando partido; #14 comando partido
-a-sesa-es-13-c50 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Urologista | 2 defeitos: imagens ainda não conferidas; #61 alternativa cortada
-a-sesa-es-13-c26 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Médico do Trabalho | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c47 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Reumatologista, Reumatologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #54 palavras coladas
-a-saeb-12-semainema-c1-2 | Cebraspe, 2012, Secretaria da Administração da Bahia, Especialista em Meio Ambiente e Recursos Hídricos - Tema 7: Gestão Ambiental e de Recursos Hídricos | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c61 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Nutricionista | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c1 | Cebraspe, 2012, TJ RO, Analista Judiciário, Administrador | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c54 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Assistente Social | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c59 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Fisioterapeuta | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c21 | Cebraspe, 2012, TJ RO, Analista Judiciário, Psicólogo | 1 defeitos: imagens ainda não conferidas
-a-seduc-am2011-7a1b5 | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Estatístico | 13 defeitos: #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #86 palavras coladas; #87 palavras coladas; #89 palavras coladas; #90 palavras coladas; #91 palavras coladas
-a-mp-13-temporario-9f331 | Cebraspe, 2013, Ministério, Categoria Profissional 7: Técnico de nível superior V - GAB/UCP/CIII | 2 defeitos: #76 comando partido; #78 comando partido
-a-tj-ro-2012-c14 | Cebraspe, 2012, TJ RO, Analista Judiciário, Estatístico | 18 defeitos: imagens ainda não conferidas; #23 palavras coladas; #24 palavras coladas; #26 palavras coladas; #30 palavras coladas; #31 palavras coladas; #32 palavras coladas; #35 palavras coladas; #40 palavras coladas; #42 palavras coladas; #44 palavras coladas; #46 palavras coladas
+a-sesa-es-13-c50 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Urologista | 2 defeitos: imagens ainda não conferidas; #61 alternativa cortada
+a-sesa-es-13-c26 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Médico do Trabalho | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c47 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Reumatologista, Reumatologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #54 palavras coladas
+a-saeb-12-semainema-c1-2 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 7: Gestão Ambiental e de Recursos Hídricos | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c61 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Nutricionista | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c1 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Administrador | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c54 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Assistente Social | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c59 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Fisioterapeuta | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c21 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Psicólogo | 1 defeitos: imagens ainda não conferidas
+a-seduc-am2011-7a1b5 | Cebraspe, 2011, Secretaria de Educação do Amazonas, Estatístico | 13 defeitos: #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #86 palavras coladas; #87 palavras coladas; #89 texto sem começo; #90 texto sem começo; #91 palavras coladas
+a-mp-13-temporario-9f331 | Cebraspe, 2013, Ministério do Planejamento, Orçamento e Gestão, Categoria Profissional 7: Técnico de nível superior V - GAB/UCP/CIII | 2 defeitos: #76 comando partido; #78 comando partido
+a-tj-ro-2012-c14 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Estatístico | 18 defeitos: imagens ainda não conferidas; #23 palavras coladas; #24 palavras coladas; #26 texto sem começo; #30 texto sem começo; #31 palavras coladas; #32 palavras coladas; #35 palavras coladas; #40 palavras coladas; #42 palavras coladas; #44 palavras coladas; #46 palavras coladas
 a-seduc-ce-13-c7 | Cebraspe, 2013, Secretaria de Educação do Ceará, História | 1 defeitos: imagens ainda não conferidas
 a-tc-df-13-tecnico-61b00 | Cebraspe, 2013, Tribunal de Contas do Distrito Federal, Conhecimentos básicos | 1 defeitos: #26 palavras fora do lugar
-a-seduc-am2011-bacea | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Professor - Espanhol | 27 defeitos: #82 palavras coladas; #83 palavras coladas; #84 palavras coladas; #85 palavras coladas; #86 palavras coladas; #87 palavras coladas; #90 palavras coladas; #91 palavras coladas; #94 palavras coladas; #95 palavras coladas; #96 palavras coladas; #97 palavras coladas
-a-sesa-es-13-c55 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Biólogo | 1 defeitos: imagens ainda não conferidas
-a-tce-ro-19-c4 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Auditor de Controle Externo, Direito | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c6 | Cebraspe, 2012, TRE MS, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-seduc-am2011-bacea | Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Espanhol | 27 defeitos: #82 palavras coladas; #83 palavras coladas; #84 palavras coladas; #85 palavras coladas; #86 palavras coladas; #87 palavras coladas; #90 palavras coladas; #91 palavras coladas; #94 palavras coladas; #95 palavras coladas; #96 palavras coladas; #97 palavras coladas
+a-sesa-es-13-c55 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Biólogo | 1 defeitos: imagens ainda não conferidas
+a-tce-ro-19-c4 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Direito | 1 defeitos: imagens ainda não conferidas
+a-tre-ms-12-c6 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c17 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Serviço Social | 1 defeitos: imagens ainda não conferidas
 a-ancine-13-7874b | Cebraspe, 2013, Agência Nacional do Cinema (Ancine), Conhecimentos básicos | 1 defeitos: #10 palavras fora do lugar
-a-seduc-am2011-faca3 | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Professor - Ciências | 1 defeitos: #118 palavras coladas
-a-cnj-12-c10 | Cebraspe, 2012, Conselho Nacional de Justiça, Analista Judiciário, Apoio Especializado, Estatística | 6 defeitos: #66 fórmula perdida; #67 fórmula perdida; #68 fórmula perdida; #69 fórmula perdida; #70 fórmula perdida; #92 palavras fora do lugar
-a-sesa-es-13-c6 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Crânio-Maxilo-Facial | 2 defeitos: imagens ainda não conferidas; #64 palavras coladas
+a-seduc-am2011-faca3 | Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Ciências | 1 defeitos: #118 palavras coladas
+a-cnj-12-c10 | Cebraspe, 2012, Conselho Nacional de Justiça, Analista Judiciário, Apoio Especializado, Estatística | 19 defeitos: #66 verso ou tabela; #67 verso ou tabela; #68 verso ou tabela; #69 verso ou tabela; #70 verso ou tabela; #75 texto sem começo; #76 texto sem começo; #77 texto sem começo; #78 texto sem começo; #79 texto sem começo; #81 texto sem começo; #82 texto sem começo
+a-sesa-es-13-c6 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Crânio-Maxilo-Facial | 2 defeitos: imagens ainda não conferidas; #64 palavras coladas
 a-tj-al-12-servidor-c11 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c25 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Intensivista Pediátrico | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c18 | Cebraspe, 2012, TJ RO, Analista Judiciário, Médico Clínico Geral | 1 defeitos: imagens ainda não conferidas
-a-see-al-13-de581 | Cebraspe, 2013, Secretaria de Estado e da Educação e do Esporte de Alagoas, Conhecimentos básicos | 6 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido
-a-sesa-es-13-c67 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Laboratório | 2 defeitos: imagens ainda não conferidas; #79 alternativa cortada
-a-sesa-es-13-c63 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Psicólogo | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c7 | Cebraspe, 2012, TJ RO, Analista Judiciário, Biblioteconomista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c25 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Intensivista Pediátrico | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c18 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Médico Clínico Geral | 1 defeitos: imagens ainda não conferidas
+a-see-al-13-de581 | Cebraspe, 2013, Secretaria de Educação de Alagoas, Conhecimentos básicos | 6 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido
+a-sesa-es-13-c67 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Laboratório | 2 defeitos: imagens ainda não conferidas; #79 alternativa cortada
+a-sesa-es-13-c63 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Psicólogo | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c7 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Biblioteconomista | 1 defeitos: imagens ainda não conferidas
 a-tce-es-13-analista-c5 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Ciências Contábeis | 1 defeitos: imagens ainda não conferidas
 a-mp-ap-21-servidor-c3 | Cebraspe, 2021, Ministério Público do Amapá, Analista Ministerial, Tecnologia da Informação | 1 defeitos: imagens ainda não conferidas
 a-tj-ce-13-servidor-c7 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  engenharia civil | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c34 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Oftalmologista | 1 defeitos: imagens ainda não conferidas
-a-saeb-12-sei-91a41 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb) Superintendência de Estudos Econômicos e Sociais da Bahia, Área de atuação III | 3 defeitos: #108 fórmula perdida; #109 fórmula perdida; #110 fórmula perdida
-a-seger-es-12-852bf | Cebraspe, 2012, Secretaria de Estado de Gestão e Recursos Humanos (Espírito Santo), Área de Formação 3: Ciências Econômicas | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c34 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Oftalmologista | 1 defeitos: imagens ainda não conferidas
+a-saeb-12-sei-91a41 | Cebraspe, 2012, Superintendência de Estudos Econômicos e Sociais da Bahia (SEI), Área de atuação III | 3 defeitos: #108 fórmula perdida; #109 fórmula perdida; #110 fórmula perdida
+a-seger-es-12-852bf | Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Ciências Econômicas | 1 defeitos: imagens ainda não conferidas
 a-tj-ce-13-servidor-c12 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Técnico judiciário  técnico-administrativa  desenho auxiliado por computador | 1 defeitos: imagens ainda não conferidas
-a-sedu-es-12-professor-1abe8 | Cebraspe, 2012, Secretaria de Estado da Educação (Espírito Santo), Matemática | 34 defeitos: #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #66 palavras coladas; #67 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas
-a-sesa-es-13-c16 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Fisiatra | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c33 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Nutrólogo | 1 defeitos: imagens ainda não conferidas
+a-sedu-es-12-professor-1abe8 | Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Matemática | 34 defeitos: #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #66 palavras coladas; #67 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas
+a-sesa-es-13-c16 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Fisiatra | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c33 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nutrólogo | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c10 | Cebraspe, 2013, Secretaria de Educação do Ceará, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
 a-al-es2011-436e1 | Cebraspe, 2011, Assembleia Legislativa do Espírito Santo, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c6 | Cebraspe, 2012, TJ RO, Analista Judiciário, Assistente Social | 1 defeitos: imagens ainda não conferidas
-a-saeb-12-semainema-c1 | Cebraspe, 2012, Secretaria da Administração da Bahia, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c9 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Plástico | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c6-2 | Cebraspe, 2012, TRE MS, Técnico Judiciário, Apoio Especializado, Programação de Sistemas | 1 defeitos: imagens ainda não conferidas
-a-seger-es-12-8816c | Cebraspe, 2012, Secretaria de Estado de Gestão e Recursos Humanos (Espírito Santo), Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-saeb-12-semainema-c1-7 | Cebraspe, 2012, Secretaria da Administração da Bahia, Especialista em Meio Ambiente e Recursos Hídricos - Tema 2: Conservação de Biodiversidade | 2 defeitos: imagens ainda não conferidas; #77 alternativa cortada
+a-tj-ro-2012-c6 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Assistente Social | 1 defeitos: imagens ainda não conferidas
+a-saeb-12-semainema-c1 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c9 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Plástico | 1 defeitos: imagens ainda não conferidas
+a-tre-ms-12-c6-2 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Técnico Judiciário, Apoio Especializado, Programação de Sistemas | 2 defeitos: imagens ainda não conferidas; #35 texto sem começo
+a-seger-es-12-8816c | Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-saeb-12-semainema-c1-7 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 2: Conservação de Biodiversidade | 2 defeitos: imagens ainda não conferidas; #77 alternativa cortada
 a-tj-al-12-servidor-c18 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c6 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Comunicação Social | 1 defeitos: imagens ainda não conferidas
-a-ibama-12-analista-ambiental-3fb66 | Cebraspe, 2012, Ibama, Conhecimentos básicos | 9 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido
-a-mpe-to-12-promotor-9b640 | Cebraspe, 2012, Ministério Público do Tocantins - Mpe/to, Promotor de Justiça | 4 defeitos: #44 alternativa cortada; #56 alternativa cortada; #59 alternativa cortada; #69 alternativa cortada
-a-sesa-es-13-c40 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Pediatra | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c12 | Cebraspe, 2012, TJ RO, Analista Judiciário, Engenheiro Eletricista | 1 defeitos: imagens ainda não conferidas
+a-mpe-to-12-promotor-9b640 | Cebraspe, 2012, Ministério Público do Tocantins, Promotor de Justiça | 4 defeitos: #44 alternativa cortada; #56 alternativa cortada; #59 alternativa cortada; #69 alternativa cortada
+a-sesa-es-13-c40 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Pediatra | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c12 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Engenheiro Eletricista | 1 defeitos: imagens ainda não conferidas
 a-mme-12-temporario-c5 | Cebraspe, 2012, Ministério de Minas e Energia, Assistente Administrativo | 1 defeitos: imagens ainda não conferidas
-a-anac-12-f81f5 | Cebraspe, 2012, Agência Nacional de Aviação Civil (Anac), Conhecimentos básicos | 5 defeitos: #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido; #10 comando partido
 a-tj-al-12-servidor-c19 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c10 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Engenharia | 1 defeitos: imagens ainda não conferidas
-a-unipampa-13-fdbcf | Cebraspe, 2013, UNIPAMPA, Tipo I - Curso 19: Médico Veterinário | 1 defeitos: #108 palavras coladas
-a-pefo-al-13-c10 | Cebraspe, 2013, Secretaria de Estado da Gestão Pública - Po/al (Alagoas), Perito Criminal, Física | 48 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #55 palavras coladas; #56 palavras coladas; #57 palavras coladas; #58 palavras coladas; #59 palavras coladas; #60 palavras coladas; #61 palavras coladas; #62 palavras coladas
-a-sesa-es-13-c68 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Necrópsia | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c20 | Cebraspe, 2012, TJ RO, Analista Judiciário, Pedagogo | 2 defeitos: imagens ainda não conferidas; #34 alternativa vazia ou repetida
+a-unipampa-13-fdbcf | Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Médico Veterinário | 1 defeitos: #108 palavras coladas
+a-pefo-al-13-c10 | Cebraspe, 2013, Perícia Oficial de Alagoas, Perito Criminal, Física | 48 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #55 palavras coladas; #56 palavras coladas; #57 palavras coladas; #58 palavras coladas; #59 palavras coladas; #60 palavras coladas; #61 palavras coladas; #62 palavras coladas
+a-sesa-es-13-c68 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Necrópsia | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c20 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Pedagogo | 2 defeitos: imagens ainda não conferidas; #34 alternativa vazia ou repetida
 a-mp-ap-21-servidor-c4 | Cebraspe, 2021, Ministério Público do Amapá, Técnico Ministerial, Auxiliar Administrativo | 1 defeitos: imagens ainda não conferidas
 a-mpe-pi-12-promotor-9b640 | Cebraspe, 2012, Ministério Público do Piauí, Promotor de Justiça | 1 defeitos: #56 alternativa cortada
 a-tj-al-12-servidor-c7 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Contabilidade | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c32 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Neurologista, Neurologia Pediátrica | 1 defeitos: imagens ainda não conferidas
-a-correios2011-e680f | Cebraspe, 2011, Ministério das Comunicações - Empresa Brasileira de Correios e Telégrafos Empresa Brasileira de Correios e Telégrafos, Tipo I - Analista de Correios / Outros Profissionais de Nível Superior, Letras | 3 defeitos: #51 palavras fora do lugar; #76 comando partido; #77 comando partido
-a-sesa-es-13-c1 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Alergista | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c53 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Supervisor | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c35 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Hematologista, Hematologia e Hemoterapia Pediátrica | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c12 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Clínico Geral | 1 defeitos: imagens ainda não conferidas
-a-tj-es-13-notarios-fbb33 | Cebraspe, 2013, TJ ES 13 NOTARIOS, Notários e registradores (provimento) | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c5 | Cebraspe, 2012, TRE MS, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-tjdft-13-15157 | Cebraspe, 2013, Tribunal de Justiça do Distrito Federal e dos Territórios, Conhecimentos básicos | 10 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #18 comando partido; #19 comando partido; #20 comando partido; #21 comando partido; #22 comando partido
-a-fnde-12-c1 | Cebraspe, 2012, Fundo Nacional de Desenvolvimento da Educação (FNDE), Especialista em Financiamento e Execução de Programas e Projetos Educacionais | 1 defeitos: #29 palavras partidas
+a-sesa-es-13-c32 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurologista, Neurologia Pediátrica | 1 defeitos: imagens ainda não conferidas
+a-correios2011-e680f | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Letras | 1 defeitos: #51 palavras fora do lugar
+a-sesa-es-13-c1 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Alergista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c53 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Supervisor | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c35 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Hematologista, Hematologia e Hemoterapia Pediátrica | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c12 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Clínico Geral | 1 defeitos: imagens ainda não conferidas
+a-tj-es-13-notarios-fbb33 | Cebraspe, 2013, Tribunal de Justiça do Espírito Santo, Notários e registradores (provimento) | 1 defeitos: imagens ainda não conferidas
+a-tre-ms-12-c5 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-fnde-12-c1 | Cebraspe, 2012, Fundo Nacional de Desenvolvimento da Educação (FNDE), Especialista em Financiamento e Execução de Programas e Projetos Educacionais | 4 defeitos: #26 texto sem começo; #27 texto sem começo; #28 texto sem começo; #29 palavras partidas
 a-fub-2013-c2 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Analista de Tecnologia da Informação | 2 defeitos: #99 comando partido; #100 comando partido
-a-tj-ro-2012-c3 | Cebraspe, 2012, TJ RO, Analista Judiciário, Analista de Sistemas - Suporte | 2 defeitos: imagens ainda não conferidas; #21 alternativa vazia ou repetida
+a-tj-ro-2012-c3 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Analista de Sistemas - Suporte | 2 defeitos: imagens ainda não conferidas; #21 alternativa vazia ou repetida
 a-tj-ce-13-servidor-c5 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  ciências contábeis | 1 defeitos: imagens ainda não conferidas
-a-seger-es-12-c4 | Cebraspe, 2012, Secretaria de Estado de Gestão e Recursos Humanos (Espírito Santo), Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-tj-pi-13-notarios-f8a8d | Cebraspe, 2013, TJ PI 13 NOTARIOS, Notários e registradores (remoção) | 2 defeitos: imagens ainda não conferidas; #36 alternativa cortada
-a-sesa-es-13-c10 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Torácico | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c71 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Radiologia | 1 defeitos: imagens ainda não conferidas
-a-seger-es-12-0a5d3 | Cebraspe, 2012, Secretaria de Estado de Gestão e Recursos Humanos (Espírito Santo), Área de Formação 1: Administração | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c46 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Reumatologista | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c23 | Cebraspe, 2012, TJ RO, Técnico Judiciário | 1 defeitos: imagens ainda não conferidas
+a-seger-es-12-c4 | Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-tj-pi-13-notarios-f8a8d | Cebraspe, 2013, Tribunal de Justiça do Piauí, Notários e registradores (remoção) | 2 defeitos: imagens ainda não conferidas; #36 alternativa cortada
+a-sesa-es-13-c10 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Torácico | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c71 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Radiologia | 1 defeitos: imagens ainda não conferidas
+a-seger-es-12-0a5d3 | Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Administração | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c46 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Reumatologista | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c23 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Técnico Judiciário | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c4 | Cebraspe, 2013, Secretaria de Educação do Ceará, Filosofia | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c14 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Endocrinologista | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c45 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Radiologista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c14 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Endocrinologista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c45 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Radiologista | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c11 | Cebraspe, 2013, Secretaria de Educação do Ceará, Matemática | 28 defeitos: imagens ainda não conferidas; #32 palavras coladas; #33 palavras coladas; #36 palavras coladas; #37 palavras coladas; #38 palavras coladas; #39 palavras coladas; #40 palavras coladas; #41 palavras coladas; #43 alternativa vazia ou repetida; #45 palavras coladas; #46 palavras coladas
-a-see-al-13-c9 | Cebraspe, 2013, Secretaria de Estado e da Educação e do Esporte de Alagoas, Professor Fisica | 25 defeitos: #77 palavras coladas; #86 palavras coladas; #94 palavras coladas; #95 palavras coladas; #97 fórmula perdida; #101 palavras coladas; #102 palavras coladas; #103 palavras coladas; #104 palavras coladas; #105 palavras coladas; #106 palavras coladas; #107 palavras coladas
-a-sesa-es-13-c38 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Otorrinolaringologista | 2 defeitos: imagens ainda não conferidas; #70 palavras coladas
+a-see-al-13-c9 | Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Fisica | 25 defeitos: #77 texto sem começo; #86 texto sem começo; #94 palavras coladas; #95 palavras coladas; #97 fórmula perdida; #101 palavras coladas; #102 palavras coladas; #103 palavras coladas; #104 palavras coladas; #105 palavras coladas; #106 palavras coladas; #107 palavras coladas
+a-sesa-es-13-c38 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Otorrinolaringologista | 2 defeitos: imagens ainda não conferidas; #70 palavras coladas
 a-mme-12-temporario-c6 | Cebraspe, 2012, Ministério de Minas e Energia, Assistente Financeiro | 1 defeitos: imagens ainda não conferidas
-a-suframa-13-394da | Cebraspe, 2013, Superintendência da Zona Franca de Manaus (Suframa) Ministério da Indústria e Comércio Exterior, Conhecimentos básicos | 4 defeitos: #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido
+a-suframa-13-394da | Cebraspe, 2013, Superintendência da Zona Franca de Manaus (Suframa), Conhecimentos básicos | 4 defeitos: #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido
 a-mpu-13-2-c21 | Cebraspe, 2013, Ministério Público da União, Analista do MPU, Perícia, Engenharia Mecânica | 1 defeitos: #66 palavras fora do lugar
-a-tj-pi-13-notarios-5de72 | Cebraspe, 2013, TJ PI 13 NOTARIOS, Notários e registradores (provimento) | 1 defeitos: imagens ainda não conferidas
-a-saeb-12-semainema-c2-2 | Cebraspe, 2012, Secretaria da Administração da Bahia, Técnico em Meio Ambiente e Recursos Hídricos | 1 defeitos: imagens ainda não conferidas
-a-correios2011-c5f7a | Cebraspe, 2011, Ministério das Comunicações - Empresa Brasileira de Correios e Telégrafos Empresa Brasileira de Correios e Telégrafos, Tipo I - Analista de Correios / Engenharia, Engenharia Elétrica | 2 defeitos: #69 comando partido; #70 comando partido
-a-saeb-12-semainema-c1-8 | Cebraspe, 2012, Secretaria da Administração da Bahia, Especialista em Meio Ambiente e Recursos Hídricos - Tema 1: Ordenamento de Recursos Florestais | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c29 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Neurocirurgião | 1 defeitos: imagens ainda não conferidas
-a-tre-rj-12-c10 | Cebraspe, 2012, Tribunal Regional Eleitoral do Rio de Janeiro (Tre/rj), Técnico Judiciário, Apoio Especializado, Programação de Sistemas | 5 defeitos: #8 comando partido; #9 comando partido; #10 comando partido; #11 comando partido; #12 comando partido
+a-tj-pi-13-notarios-5de72 | Cebraspe, 2013, Tribunal de Justiça do Piauí, Notários e registradores (provimento) | 1 defeitos: imagens ainda não conferidas
+a-saeb-12-semainema-c2-2 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Técnico em Meio Ambiente e Recursos Hídricos | 1 defeitos: imagens ainda não conferidas
+a-correios2011-c5f7a | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Engenharia, Engenharia Elétrica | 2 defeitos: #69 comando partido; #70 comando partido
+a-saeb-12-semainema-c1-8 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 1: Ordenamento de Recursos Florestais | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c29 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurocirurgião | 1 defeitos: imagens ainda não conferidas
+a-tre-rj-12-c10 | Cebraspe, 2012, Tribunal Regional Eleitoral do Rio de Janeiro, Técnico Judiciário, Apoio Especializado, Programação de Sistemas | 11 defeitos: #1 texto sem começo; #2 texto sem começo; #3 texto sem começo; #4 texto sem começo; #5 texto sem começo; #6 texto sem começo; #8 comando partido; #9 comando partido; #10 comando partido; #11 comando partido; #12 comando partido
 a-mme-12-temporario-1b31e | Cebraspe, 2012, Ministério de Minas e Energia, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c16 | Cebraspe, 2012, TJ RO, Analista Judiciário, Matemático | 3 defeitos: imagens ainda não conferidas; #23 alternativa vazia ou repetida; #38 alternativa vazia ou repetida
+a-tj-ro-2012-c16 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Matemático | 3 defeitos: imagens ainda não conferidas; #23 alternativa vazia ou repetida; #38 alternativa vazia ou repetida
 a-seduc-ce-13-c6 | Cebraspe, 2013, Secretaria de Educação do Ceará, Geografia | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c62 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Odontólogo Cirurgião Bucomaxilofacial | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c4 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cardiologista, Cardiologia Pediátrica | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c7 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Geral | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c62 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Odontólogo Cirurgião Bucomaxilofacial | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c4 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cardiologista, Cardiologia Pediátrica | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c7 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Geral | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c14 | Cebraspe, 2013, Secretaria de Educação do Ceará, Conhecimentos básicos | 2 defeitos: imagens ainda não conferidas; #24 alternativa cortada
-a-sesa-es-13-c43 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Psiquiatra | 1 defeitos: imagens ainda não conferidas
-a-seduc-am2011-16516 | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Professor - Física | 16 defeitos: #81 palavras coladas; #82 palavras coladas; #83 palavras coladas; #84 palavras coladas; #85 palavras coladas; #101 palavras coladas; #102 palavras coladas; #103 palavras coladas; #104 palavras coladas; #105 palavras coladas; #106 palavras coladas; #107 palavras coladas
-a-trf2-12-juiz-9b640 | Cebraspe, 2012, JUIZ FEDERAL SUBSTITUTO – 2ª REGIÃO, Juiz Substituto | 1 defeitos: #76 alternativa cortada
+a-sesa-es-13-c43 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Psiquiatra | 1 defeitos: imagens ainda não conferidas
+a-seduc-am2011-16516 | Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Física | 16 defeitos: #81 palavras coladas; #82 palavras coladas; #83 palavras coladas; #84 palavras coladas; #85 palavras coladas; #101 palavras coladas; #102 palavras coladas; #103 palavras coladas; #104 palavras coladas; #105 palavras coladas; #106 palavras coladas; #107 palavras coladas
+a-trf2-12-juiz-9b640 | Cebraspe, 2012, Tribunal Regional Federal da 2ª Região, Juiz Substituto | 1 defeitos: #76 alternativa cortada
 a-tj-al-12-servidor-c9 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Enfermagem | 1 defeitos: imagens ainda não conferidas
-a-banco-da-amazonia-12-983c3 | Cebraspe, 2012, BANCO, Conhecimentos básicos | 8 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido
+a-banco-da-amazonia-12-983c3 | Cebraspe, 2012, Banco da Amazônia, Conhecimentos básicos | 3 defeitos: #45 texto sem começo; #46 texto sem começo; #47 texto sem começo
 a-tj-al-12-servidor-c18-2 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Auxiliar Judiciário | 1 defeitos: imagens ainda não conferidas
-a-fub-2013-c10 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Físico | 44 defeitos: #59 palavras coladas; #63 palavras coladas; #65 palavras coladas; #66 palavras coladas; #67 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas; #79 palavras coladas; #85 palavras coladas
+a-fub-2013-c10 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Físico | 46 defeitos: #59 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #65 palavras coladas; #66 palavras coladas; #67 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #71 palavras coladas; #72 palavras coladas
 a-tj-al-12-servidor-c11-3 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Judiciária | 1 defeitos: imagens ainda não conferidas
-a-cbmdfcomplementar-saude2011-c14 | Cebraspe, 2011, CBMDFCOMPLEMENTAR SAUDE, Estatística | 21 defeitos: #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #87 palavras coladas; #89 palavras coladas; #90 palavras coladas; #92 palavras coladas; #95 palavras coladas; #96 palavras coladas; #97 palavras coladas; #99 palavras coladas
+a-cbmdfcomplementar-saude2011-c14 | Cebraspe, 2011, Corpo de Bombeiros Militar do Distrito Federal, Estatística | 21 defeitos: #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #87 palavras coladas; #89 palavras coladas; #90 palavras coladas; #92 palavras coladas; #95 texto sem começo; #96 palavras coladas; #97 palavras coladas; #99 texto sem começo
 a-tj-ba-13-notarios-00ae1 | Cebraspe, 2013, Tribunal de Justiça da Bahia, Notários e registradores (remoção) | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c15 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Endocrinologista, Endocrinologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #69 alternativa cortada
-a-sesa-es-13-c18 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Geriatra | 1 defeitos: imagens ainda não conferidas
-a-anac-12-be2eb | Cebraspe, 2012, Agência Nacional de Aviação Civil (Anac), Conhecimentos básicos | 5 defeitos: #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido; #10 comando partido
-a-tc-df-13-ace-9226d | Cebraspe, 2013, Tribunal de Contas do Distrito Federal, Conhecimentos básicos | 9 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido; #9 comando partido
-a-mdic-13-c2 | Cebraspe, 2013, Ministério, Conhecimentos básicos | 1 defeitos: #7 comando partido
-a-tce-ro-19-c3 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Auditor de Controle Externo, Ciências Contábeis | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c44 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Psiquiatra Infantil | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c15 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Endocrinologista, Endocrinologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #69 alternativa cortada
+a-sesa-es-13-c18 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Geriatra | 1 defeitos: imagens ainda não conferidas
+a-tc-df-13-ace-9226d | Cebraspe, 2013, Tribunal de Contas do Distrito Federal, Conhecimentos básicos | 5 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido
+a-mdic-13-c2 | Cebraspe, 2013, Ministério do Desenvolvimento, Indústria e Comércio Exterior, Conhecimentos básicos | 1 defeitos: #7 texto sem começo
+a-tce-ro-19-c3 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Ciências Contábeis | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c44 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Psiquiatra Infantil | 1 defeitos: imagens ainda não conferidas
 a-tjdft-13-juiz-9b640 | Cebraspe, 2013, Tribunal de Justiça do Distrito Federal e dos Territórios, Juiz Substituto | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c2 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Anestesiologista | 1 defeitos: imagens ainda não conferidas
-a-tj-am-19-servidor-c8 | Cebraspe, 2019, Tribunal de Justiça do Amazonas - Servidor, Analista Judiciário, Médico do Trabalho | 3 defeitos: #41 comando partido; #42 comando partido; #43 comando partido
-a-seduc-am2011-357dd | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Professor - Matemática | 25 defeitos: #81 palavras coladas; #82 palavras coladas; #84 palavras coladas; #85 palavras coladas; #86 palavras coladas; #87 palavras coladas; #88 palavras coladas; #89 palavras coladas; #91 palavras coladas; #92 palavras coladas; #95 palavras coladas; #96 fórmula perdida
+a-sesa-es-13-c2 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Anestesiologista | 1 defeitos: imagens ainda não conferidas
+a-tj-am-19-servidor-c8 | Cebraspe, 2019, Tribunal de Justiça do Amazonas, Analista Judiciário, Médico do Trabalho | 3 defeitos: #41 comando partido; #42 comando partido; #43 comando partido
+a-seduc-am2011-357dd | Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Matemática | 26 defeitos: #81 palavras coladas; #82 palavras coladas; #84 texto sem começo; #85 texto sem começo; #86 texto sem começo; #87 palavras coladas; #88 palavras coladas; #89 palavras coladas; #91 palavras coladas; #92 palavras coladas; #94 texto sem começo; #95 texto sem começo
 a-tj-ce-13-servidor-c6-3 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  ciências da computação | 2 defeitos: imagens ainda não conferidas; #32 alternativa cortada
-a-correios2011-2f5c7 | Cebraspe, 2011, Ministério das Comunicações - Empresa Brasileira de Correios e Telégrafos Empresa Brasileira de Correios e Telégrafos, Tipo I - Analista de Correios / Estatístico | 29 defeitos: #51 palavras coladas; #52 palavras coladas; #53 fórmula perdida; #54 fórmula perdida; #55 palavras coladas; #56 palavras coladas; #59 palavras coladas; #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #70 palavras coladas; #71 palavras coladas
-a-pefo-al-13-4b510 | Cebraspe, 2013, Secretaria de Estado da Gestão Pública - Po/al (Alagoas), Conhecimentos básicos | 3 defeitos: #1 comando partido; #2 comando partido; #3 comando partido
+a-correios2011-2f5c7 | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Estatístico | 33 defeitos: #51 palavras coladas; #52 palavras coladas; #53 fórmula perdida; #54 fórmula perdida; #55 palavras coladas; #56 palavras coladas; #59 palavras coladas; #61 palavras coladas; #62 palavras coladas; #63 palavras coladas; #70 texto sem começo; #71 palavras coladas
+a-pefo-al-13-4b510 | Cebraspe, 2013, Perícia Oficial de Alagoas, Conhecimentos básicos | 1 defeitos: #13 texto sem começo
 a-pc-al-21-c1 | Cebraspe, 2021, Polícia Civil de Alagoas, Agente de Polícia | 1 defeitos: #110 palavras fora do lugar
 a-tce-es-13-analista-9226d | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c13 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Dermatologista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c13 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Dermatologista | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c5 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Biblioteconomia | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c13 | Cebraspe, 2013, Secretaria de Educação do Ceará, Sociologia | 1 defeitos: imagens ainda não conferidas
 a-depen-13-c8 | Cebraspe, 2013, Departamento Penitenciário Nacional (Depen), Especialista em Assistência Penitenciária, Serviço Social | 4 defeitos: #103 comando partido; #104 comando partido; #105 comando partido; #106 comando partido
-a-saeb-12-semainema-c1-5 | Cebraspe, 2012, Secretaria da Administração da Bahia, Especialista em Meio Ambiente e Recursos Hídricos - Tema 4: Ciências da Terra e Meio Ambiente | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-064bf | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Conhecimentos básicos | 2 defeitos: imagens ainda não conferidas; #21 alternativa vazia ou repetida
-a-tre-ms-12-842e7 | Cebraspe, 2012, TRE MS, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c21 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Homeopata | 1 defeitos: imagens ainda não conferidas
+a-saeb-12-semainema-c1-5 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 4: Ciências da Terra e Meio Ambiente | 2 defeitos: imagens ainda não conferidas; #72 texto sem começo
+a-sesa-es-13-064bf | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Conhecimentos básicos | 2 defeitos: imagens ainda não conferidas; #21 alternativa vazia ou repetida
+a-tre-ms-12-842e7 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c21 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Homeopata | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c1 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Administrativa | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c12 | Cebraspe, 2013, Secretaria de Educação do Ceará, Química | 1 defeitos: imagens ainda não conferidas
-a-camara2012-f94d2 | Cebraspe, 2012, CAMARA, Conhecimentos básicos | 3 defeitos: #83 fórmula perdida; #84 fórmula perdida; #85 fórmula perdida
-a-ebc-gestor2011-09c55 | Cebraspe, 2011, Empresa Brasil de Comunicação - Gestor, Conhecimentos básicos | 1 defeitos: #10 comando partido
+a-camara2012-f94d2 | Cebraspe, 2012, Câmara dos Deputados, Conhecimentos básicos | 13 defeitos: #67 texto sem começo; #68 texto sem começo; #69 texto sem começo; #70 texto sem começo; #71 texto sem começo; #72 texto sem começo; #73 texto sem começo; #74 texto sem começo; #75 texto sem começo; #76 texto sem começo; #83 fórmula perdida; #84 fórmula perdida
+a-ebc-gestor2011-09c55 | Cebraspe, 2011, Empresa Brasil de Comunicação (EBC), Conhecimentos básicos | 1 defeitos: #10 texto sem começo
 a-anp-12-c9 | Cebraspe, 2012, Agência Nacional do Petróleo (ANP), Especialista em Regulação de Petróleo e Derivados, Álcool Combustível e Gás Natural, Área II | 1 defeitos: #68 fórmula perdida
-a-sesa-es-13-c27 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Nefrologista | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-c17 | Cebraspe, 2012, TJ RO, Analista Judiciário, Médico Cardiologista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c27 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nefrologista | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-c17 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Médico Cardiologista | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c5 | Cebraspe, 2013, Secretaria de Educação do Ceará, Física | 2 defeitos: imagens ainda não conferidas; #48 alternativa vazia ou repetida
 a-tce-es-13-analista-c1 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Administração / Economia | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c14 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Psiquiatria | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c4-2 | Cebraspe, 2012, TRE MS, Técnico Judiciário, Administrativa, Contabilidade | 1 defeitos: imagens ainda não conferidas
+a-tre-ms-12-c4-2 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Técnico Judiciário, Administrativa, Contabilidade | 2 defeitos: imagens ainda não conferidas; #37 texto sem começo
 a-tj-al-12-servidor-c19-2 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Técnico Judiciário | 1 defeitos: imagens ainda não conferidas
-a-banco-da-amazonia-12-11fbb | Cebraspe, 2012, BANCO, Conhecimentos básicos | 8 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido
-a-tj-ro-2012-c10 | Cebraspe, 2012, TJ RO, Analista Judiciário, Enfermeiro | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c24 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Intensivista Neonatal | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c11 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Vascular | 1 defeitos: imagens ainda não conferidas
-a-ebc2011-9b3b0 | Cebraspe, 2011, Empresa Brasil de Comunicação - Analista e Técnico, Conhecimentos básicos | 6 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido
-a-sesa-es-13-c17 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Gastroenterologista | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c5 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Cabeça e Pescoço | 2 defeitos: imagens ainda não conferidas; #55 palavras coladas
-a-telebras-13-c11 | Cebraspe, 2013, Telebras, Especialista em Gestão de Telecomunicações - Ocupação: Engenheiro Eletricista | 2 defeitos: #115 palavras partidas; #116 palavras partidas
-a-unipampa-13-edcc3 | Cebraspe, 2013, UNIPAMPA, Tipo I - Curso 31: Técnico de Laboratório - Curso: Edificações | 4 defeitos: #112 palavras fora do lugar; #118 comando partido; #119 comando partido; #120 comando partido
-a-mec-14-temporario-74255 | Cebraspe, 2014, MEC 14 TEMPORARIO, Conhecimentos básicos | 1 defeitos: #5 palavras fora do lugar
+a-banco-da-amazonia-12-11fbb | Cebraspe, 2012, Banco da Amazônia, Conhecimentos básicos | 3 defeitos: #45 texto sem começo; #46 texto sem começo; #47 texto sem começo
+a-tj-ro-2012-c10 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Enfermeiro | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c24 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Intensivista Neonatal | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c11 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Vascular | 1 defeitos: imagens ainda não conferidas
+a-ebc2011-9b3b0 | Cebraspe, 2011, Empresa Brasil de Comunicação (EBC), Conhecimentos básicos | 10 defeitos: #5 palavras fora do lugar; #8 texto sem começo; #9 texto sem começo; #10 texto sem começo; #11 texto sem começo; #12 texto sem começo; #13 texto sem começo; #14 texto sem começo; #15 texto sem começo; #16 texto sem começo
+a-sesa-es-13-c17 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Gastroenterologista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c5 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Cabeça e Pescoço | 2 defeitos: imagens ainda não conferidas; #55 palavras coladas
+a-telebras-13-c11 | Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Engenheiro Eletricista | 2 defeitos: #115 palavras partidas; #116 palavras partidas
+a-unipampa-13-edcc3 | Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Técnico de Laboratório, Edificações | 4 defeitos: #112 palavras fora do lugar; #118 comando partido; #119 comando partido; #120 comando partido
+a-mec-14-temporario-74255 | Cebraspe, 2014, Ministério da Educação, Conhecimentos básicos | 1 defeitos: #5 palavras fora do lugar
 a-tj-al-12-servidor-c12 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Clinica Médica | 1 defeitos: imagens ainda não conferidas
-a-trt5-12-juiz-537d3 | Cebraspe, 2012, TRIBUNAL REGIONAL DO TRABALHO DA 5ª REGIÃO, Juiz Substituto | 1 defeitos: imagens ainda não conferidas
+a-trt5-12-juiz-537d3 | Cebraspe, 2012, Tribunal Regional do Trabalho da 5ª Região, Juiz Substituto | 1 defeitos: imagens ainda não conferidas
 a-tce-es-13-analista-c2 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Arquitetura | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c48 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Socorrista | 2 defeitos: imagens ainda não conferidas; #55 palavras coladas
+a-sesa-es-13-c48 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Socorrista | 2 defeitos: imagens ainda não conferidas; #55 palavras coladas
 a-tj-ce-13-servidor-c6-2 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Conhecimentos básicos | 2 defeitos: imagens ainda não conferidas; #28 alternativa cortada
-a-sesa-es-13-c28 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Nefrologista, Nefrologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #73 alternativa cortada
-a-tj-ro-2012-c15 | Cebraspe, 2012, TJ RO, Analista Judiciário, Fisioterapeuta | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c28 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nefrologista, Nefrologia Pediátrica | 2 defeitos: imagens ainda não conferidas; #73 alternativa cortada
+a-tj-ro-2012-c15 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Fisioterapeuta | 1 defeitos: imagens ainda não conferidas
 a-tj-ce-13-servidor-c3 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  administração | 1 defeitos: imagens ainda não conferidas
-a-tre-ms-12-c2-2 | Cebraspe, 2012, TRE MS, Analista Judiciário, Apoio Especializado, Análise de Sistemas | 2 defeitos: imagens ainda não conferidas; #69 fórmula perdida
+a-tre-ms-12-c2-2 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Analista Judiciário, Apoio Especializado, Análise de Sistemas | 2 defeitos: imagens ainda não conferidas; #69 fórmula perdida
 a-tj-al-12-servidor-c3 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Arquitetura | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c8 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cirurgião Pediátrico | 1 defeitos: imagens ainda não conferidas
-a-tj-ro-2012-41d8e | Cebraspe, 2012, TJ RO, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
-a-sedu-es-12-professor-14981 | Cebraspe, 2012, Secretaria de Estado da Educação (Espírito Santo), Educação Física | 7 defeitos: #79 comando partido; #80 comando partido; #81 comando partido; #82 comando partido; #88 comando partido; #89 comando partido; #90 comando partido
-a-sesa-es-13-c64 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Terapeuta Ocupacional | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c8 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Pediátrico | 1 defeitos: imagens ainda não conferidas
+a-tj-ro-2012-41d8e | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
+a-sedu-es-12-professor-14981 | Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Educação Física | 7 defeitos: #79 comando partido; #80 comando partido; #81 comando partido; #82 comando partido; #88 comando partido; #89 comando partido; #90 comando partido
+a-sesa-es-13-c64 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Terapeuta Ocupacional | 1 defeitos: imagens ainda não conferidas
 a-tj-al-12-servidor-c11-2 | Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos | 1 defeitos: imagens ainda não conferidas
 a-seduc-ce-13-c3 | Cebraspe, 2013, Secretaria de Educação do Ceará, Educação Física | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c52 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Regulador | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c19 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Ginecologista e Obstetra | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c22 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Infectologista | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c49 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Ultrassonografista | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c65 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Enfermagem | 2 defeitos: imagens ainda não conferidas; #41 alternativa cortada
-a-tce-ro-19-c1 | Cebraspe, 2019, Tribunal de Contas de Rondônia - Servidor, Analista de Tecnologia da Informação, Desenvolvimento de Sistemas | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c69 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Técnico em Nutrição | 1 defeitos: imagens ainda não conferidas
-a-stf-13-c5 | Cebraspe, 2013, Supremo Tribunal Federal, Analista Judiciário, Apoio Especializado, Estatística | 35 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #55 palavras coladas; #56 palavras coladas; #57 palavras coladas; #62 palavras coladas; #63 palavras coladas; #64 palavras coladas; #78 palavras coladas; #82 palavras coladas
-a-sesa-es-13-c39 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Patologista | 1 defeitos: imagens ainda não conferidas
-a-trt17-13-c7 | Cebraspe, 2013, TRIBUNAL REGIONAL DO TRABALHO DA 17Âª, Analista Judiciário, Apoio Especializado, Estatística | 27 defeitos: #51 palavras coladas; #52 palavras coladas; #65 palavras coladas; #70 palavras coladas; #71 palavras coladas; #74 fórmula perdida; #75 fórmula perdida; #76 fórmula perdida; #79 fórmula perdida; #86 palavras coladas; #87 palavras coladas; #88 palavras coladas
+a-sesa-es-13-c52 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Regulador | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c19 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ginecologista e Obstetra | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c22 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Infectologista | 2 defeitos: imagens ainda não conferidas; #48 texto sem começo
+a-sesa-es-13-c49 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ultrassonografista | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c65 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Enfermagem | 2 defeitos: imagens ainda não conferidas; #41 alternativa cortada
+a-tce-ro-19-c1 | Cebraspe, 2019, Tribunal de Contas de Rondônia, Analista de Tecnologia da Informação, Desenvolvimento de Sistemas | 1 defeitos: imagens ainda não conferidas
+a-sesa-es-13-c69 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Nutrição | 1 defeitos: imagens ainda não conferidas
+a-stf-13-c5 | Cebraspe, 2013, Supremo Tribunal Federal, Analista Judiciário, Apoio Especializado, Estatística | 36 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #55 palavras coladas; #56 palavras coladas; #57 palavras coladas; #62 palavras coladas; #63 palavras coladas; #64 palavras coladas; #78 palavras coladas; #82 texto sem começo
+a-sesa-es-13-c39 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Patologista | 1 defeitos: imagens ainda não conferidas
+a-trt17-13-c7 | Cebraspe, 2013, Tribunal Regional do Trabalho da 17ª Região, Analista Judiciário, Apoio Especializado, Estatística | 27 defeitos: #51 palavras coladas; #52 palavras coladas; #65 palavras coladas; #70 palavras coladas; #71 palavras coladas; #74 fórmula perdida; #75 fórmula perdida; #76 fórmula perdida; #79 fórmula perdida; #86 palavras coladas; #87 palavras coladas; #88 palavras coladas
 a-tj-ce-13-servidor-c13 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Técnico judiciário  técnico-administrativa  edificação | 2 defeitos: imagens ainda não conferidas; #77 alternativa cortada
 a-icmbio-14-8148b | Cebraspe, 2014, ICMBio, Conhecimentos básicos | 1 defeitos: #47 palavras fora do lugar
-a-sesa-es-13-c36 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Cancerologista, Cancerologia Pediátrica | 1 defeitos: imagens ainda não conferidas
-a-seduc-am2011-9e1a4 | Cebraspe, 2011, Secretaria de Estado de Educação e Qualidade do Ensino (Amazonas), Assistente Administrativo | 1 defeitos: #82 palavras fora do lugar
+a-sesa-es-13-c36 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cancerologista, Cancerologia Pediátrica | 1 defeitos: imagens ainda não conferidas
+a-seduc-am2011-9e1a4 | Cebraspe, 2011, Secretaria de Educação do Amazonas, Assistente Administrativo | 1 defeitos: #82 palavras fora do lugar
 a-tj-ce-13-servidor-c4 | Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  arquitetura | 2 defeitos: imagens ainda não conferidas; #42 alternativa cortada
-a-fub-2013-c9 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Estatístico | 2 defeitos: #119 fórmula perdida; #120 fórmula perdida
-a-sesa-es-13-c51 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Auditor | 1 defeitos: imagens ainda não conferidas
+a-fub-2013-c9 | Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Estatístico | 2 defeitos: #119 texto sem começo; #120 texto sem começo
+a-sesa-es-13-c51 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Auditor | 1 defeitos: imagens ainda não conferidas
 a-mpu-13-2-c16 | Cebraspe, 2013, Ministério Público da União, Analista do MPU, Perícia, Engenharia Ambiental | 1 defeitos: #115 palavras coladas
-a-sedu-es-12-professor-2e6b2 | Cebraspe, 2012, Secretaria de Estado da Educação (Espírito Santo), Conhecimentos básicos | 39 defeitos: #62 palavras coladas; #66 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas
-a-sesa-es-13-c41 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Pneumologista | 1 defeitos: imagens ainda não conferidas
+a-sedu-es-12-professor-2e6b2 | Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Conhecimentos básicos | 39 defeitos: #62 palavras coladas; #66 palavras coladas; #68 palavras coladas; #69 palavras coladas; #70 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas
+a-sesa-es-13-c41 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Pneumologista | 1 defeitos: imagens ainda não conferidas
 a-tce-es-13-analista-c4 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Biblioteconomia | 1 defeitos: imagens ainda não conferidas
-a-sesa-es-13-c60 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Fonoaudiólogo | 2 defeitos: imagens ainda não conferidas; #60 palavras coladas
-a-mpu-13-df7e9 | Cebraspe, 2013, Ministério Público da União, Conhecimentos básicos | 5 defeitos: #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido
-a-see-al-13-c13 | Cebraspe, 2013, Secretaria de Estado e da Educação e do Esporte de Alagoas, Professor Matematica | 32 defeitos: #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas
-a-correios2011-3d2e0 | Cebraspe, 2011, Ministério das Comunicações - Empresa Brasileira de Correios e Telégrafos Empresa Brasileira de Correios e Telégrafos, Tipo I - Analista de Correios / Engenharia, Engenharia Eletrônica | 39 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #72 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #83 palavras coladas; #84 palavras coladas
+a-sesa-es-13-c60 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Fonoaudiólogo | 2 defeitos: imagens ainda não conferidas; #60 palavras coladas
+a-see-al-13-c13 | Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Matematica | 35 defeitos: #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas
+a-correios2011-3d2e0 | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Engenharia, Engenharia Eletrônica | 39 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #72 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #83 palavras coladas; #84 palavras coladas
 f-enac-3exame-f4a03 | FGV, 2026, Conselho Nacional de Justiça, 3º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
 f-enac-4exame-3b975 | FGV, 2026, Conselho Nacional de Justiça, 4º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
 f-enac-2exame-65987 | FGV, 2025, Conselho Nacional de Justiça, 2º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
