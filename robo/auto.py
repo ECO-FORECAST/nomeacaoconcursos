@@ -404,6 +404,51 @@ def assuntos_todos():
                     if not ja:q['sr']=1
         if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     open('robo/ass_rel.txt','w').write(f'conferência com as classificadas à mão: {cert} de {tot}\n'+'\n'.join(f'{m}: {S[m]} de {n}' for m,n in T.most_common())+'\n\n'+'\n'.join(AM));print('assuntos:',sum(S.values()),'de',sum(T.values()),'; conferência',cert,tot)
+# caderno "com justificativa": a explicação da banca vem impressa junto da questão e entregava a resposta (NQ342017, 31/12)
+JM=re.compile(r'_\s*(?:IN)?CORRET[AO]|\b(?:IN)?CORRETA\s*[.:]|[-–]\s?(?:Inc|C)orreta\s*\.|\*/|\bO item I+V? est[áa] (?:errado|certo)|JUSTIFICATIVA',re.I)
+JC=re.compile(r'\s*(?:[-–]\s*)?(?:_\s*)?(?:(?:IN)?CORRET[AO]\b\s*[.:_]?|[-–]\s?(?:Inc|C)orreta\s*\.)[\s\S]*$')
+JT=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)*\.?\s+(?=[A-ZÀ-Ý])[\s\S]*$');JE=re.compile(r'\s+[-–]\s*(?:Errad|Cert)[oa]\.?\s*$')
+RUIMT=re.compile('[\x01-\x08\x0e-\x1f\ue000-\uf8ff\U0001D400-\U0001D7FF]|√|⎧|⎨|⎩')
+DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagrama|esquema|ilustra)',re.I);DETX=re.compile(r'\btexto\s+(?:C[BG]\s?)?\d+\s?[A-Z]\d|\b(?:do|no|ao|pelo) texto\b|\btexto (?:precedente|anterior|apresentado)|\b(?:first|second|third|fourth|last) (?:sentence|paragraph)|\bthe text\b',re.I)
+def justif():
+    """limpa a justificativa impressa e o recorte de imagem que a mostrava; o que não se salva sai do site"""
+    L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};R=[];sai=0;lim=0
+    for f in sorted(glob.glob('questoes/*.json')):
+        a=os.path.basename(f)[:-5]
+        if a[:2] not in('a-','f-','u-'):continue
+        J=json.load(open(f));ju='JUSTIF' in L.get(a,{}).get('pdf','').upper();N=[];mu=0
+        for q in J['itens']:
+            a0=json.dumps(q);o=q.get('o');mot=''
+            if ju:
+                t=q.get('tx') or '';k=t.rfind('*/')
+                if k>=0:t=re.sub(r'^[\s\-–]+','',t[k+2:])
+                if len(t)<70 and not re.search(r'[.:;,?]',t) or JM.search(t):t=''
+                if t!=(q.get('tx') or ''):
+                    if t:q['tx']=t
+                    else:q.pop('tx',0)
+                if o:o[-1]=JE.sub('',JT.sub('',JC.sub('',o[-1]))).strip()
+                q['q']=re.split(r'\s*\bJUSTIFICATIVA',q['q'])[0].strip()
+            h=(q.get('im') or [0,999])[1];T=' '.join([q.get('tx') or '',q['q'],*(o or [])])
+            tirou=False
+            if q.get('im') and (ju or h<(110 if o else 40)):
+                q.pop('im');tirou=True
+                if DEPEN.search(q['q']) or re.search(r'(?<![\w.])(?:\d[\d.,]*%?\s+){5}',T):mot='depende da figura'
+            if ju and not mot:
+                dep=DETX.search(q['q']) and not q.get('tx')
+                if dep:q['pg']=q.get('pg') or 1
+                elif q.get('pg'):q.pop('pg')
+            if not q.get('im'):
+                if RUIMT.search(T):mot=mot or 'fórmula perdida'
+                if ju and JM.search(T):mot=mot or 'ainda tem justificativa'
+                if tirou and not o and not re.search(r'[.!?…”"\')\]]\s*$',q['q']):mot=mot or 'enunciado cortado'
+                if (ju or tirou) and o and (len(o) not in((5,) if ju else (4,5)) or not all(x.strip() for x in o) or len({x.strip() for x in o})<len(o)):mot=mot or 'alternativa'
+            if json.dumps(q)!=a0 or mot:
+                mu=1;lim+=1;R.append(f"{'SAI '+mot if mot else 'LIMPA'} | {a} #{q['n']} | c={q.get('c')} | pg={q.get('pg')} | TX {(q.get('tx') or '')[:90]!r} | {q['q'][:150]!r} | {(o or [''])[-1][-110:]!r}")
+            if mot:sai+=1
+            else:N.append(q)
+        if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    if R:open('robo/just_rel.txt','w').write(f'{lim} mexidas, {sai} saíram\n'+'\n'.join(R))
+    print('justificativa:',lim,'mexidas,',sai,'saíram')
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
@@ -426,6 +471,8 @@ def junta():
     for d in glob.glob('saida/**/img/*',recursive=True):
         a=os.path.basename(d);shutil.rmtree('questoes/img/'+a,ignore_errors=True);os.makedirs('questoes/img',exist_ok=True);shutil.move(d,'questoes/img/'+a)
     for a,m in EXC.items():FE[a]={'v':VA,'e':m}
+    try:justif()
+    except Exception as e:print('justificativa: não rodou',repr(e)[:300]);open('robo/just_rel.txt','w').write('ERRO '+repr(e))
     mot={}
     for f in sorted(glob.glob('questoes/*.json')):
         J=json.load(open(f))
