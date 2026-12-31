@@ -184,6 +184,6 @@ sefaz-rj-25-auditor-p1 sem mudança
 sefaz-rj-25-auditor-p2 sem mudança
 pc-es-22-delegado sem mudança
 pc-ro-22-delegado sem mudança
-pente fino: 0 provas novas em espera
+pente fino: 3 provas novas em espera
 básicas: 2211 casadas; 142 sem par
-TOTAL 405616 questões em 7038 provas; sem contar a mesma questão duas vezes: 287280
+TOTAL 405716 questões em 7039 provas; sem contar a mesma questão duas vezes: 287367
