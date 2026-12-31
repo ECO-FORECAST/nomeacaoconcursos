@@ -628,6 +628,8 @@ def junta():
     print('faxina:',mot)
     for a,r in FE.items():
         if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')
+    for r in FE.values():          # relação de candidatos lida por engano: nenhum nome de pessoa fica guardado
+        if re.search(r'\d{8,}, [A-ZÀ-Ú]',r.get('e') or ''):r['e']='não é caderno de prova'
     refaz(FE)
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()

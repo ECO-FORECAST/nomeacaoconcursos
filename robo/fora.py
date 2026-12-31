@@ -1,7 +1,7 @@
 """Normas que não ficam no Planalto, lidas no site oficial de quem as publicou (CNJ, STJ, CJF, ONU/UNICEF, TST)."""
 import re,os,io
 A='https://atos.cnj.jus.br/atos/detalhar/'
-F={'rcnj35':A+'179','rcnj125':A+'156','rcnj175':A+'1754','rcnj615':A+'6001','cem':A+'127','pcnj149':A+'5243',
+F={'rcnj35':A+'179','rcnj125':A+'156','rcnj175':A+'1754','rcnj615':A+'6001','cem':A+'127','pcnj149':A+'5243','rcnj696':A+'7011',
    'in39':'https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/81692/2016_res0203_in0039_vigente.pdf?sequence=2&isAllowed=y'}
 # ainda em estudo: só a leitura, sem publicar
 SO={'stnu':'https://cjf.jus.br/phpdoc/virtus/listaSumulas.php','ristj':'https://www.stj.jus.br/publicacaoinstitucional/index.php/Regimento/article/download/3115/3839',
@@ -38,11 +38,13 @@ N={'cem':('Código de Ética da Magistratura','Código de Ética da Magistratura
    'rcnj175':('Resolução CNJ 175','Casamento entre Pessoas do Mesmo Sexo','Resolução CNJ 175/2013'),
    'rcnj615':('Resolução CNJ 615','Inteligência Artificial no Judiciário','Resolução CNJ 615/2025'),
    'pcnj149':('Provimento CNJ 149','Código Nacional de Normas: Cartórios','Provimento CNJ 149/2023'),
+   'rcnj696':('Resolução CNJ 696','Concursos de Cartório (Outorga de Delegações)','Resolução CNJ 696/2026'),
    'in39':('Instrução Normativa TST 39','CPC no Processo do Trabalho','Instrução Normativa TST 39/2016')}
 def cnj(L,k):
     """do quadro de identificação fica só o ato; o riscado sai na leitura das leis"""
     i=max((i for i,l in enumerate(L) if l in('Texto Original','Texto Compilado')),default=None)
     if i is None:raise ValueError('sem o quadro do CNJ')
+    if k=='rcnj696' and not re.search(r'RESOLU[CÇ][AÃ]O\s*N\W*\s*696',' '.join(L),re.I):raise ValueError('não é a Resolução 696')
     L=L[i+1:];O=[]
     if k=='cem':L=L[next(i for i,l in enumerate(L) if re.match(r'^CAP[IÍ]TULO I$',l)):]
     else:

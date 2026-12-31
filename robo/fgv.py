@@ -101,6 +101,7 @@ def lista():
                 if not enam and(not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(sa)):continue
                 nome_c=cargo if re.fullmatch(r'(?:prova )?(?:tipo|cor|caderno)?\W*(?:\d|branca|verde|amarela|azul|unico)?(?:\W+(?:branca|verde|amarela|azul))?\W*',sb) else re.sub(r'\s*[-–(]?\s*tipo\W*\d.*$','',b,flags=re.I)
                 if enam:nome_c=('Enac' if enac else 'Enam')+(', reaplicação' if 'reaplica' in sem(bloco+' '+b) else '')
+                if re.search(r'resultado|convoca|classific|homologa',sa):continue          # relação de nomes não é caderno
                 if not (re.search(r'tipo|caderno|prova',sa+' '+sb+' '+sem(bloco)) and nome_c):continue
                 CD.append((k,re.sub(r'^\W*(?:\w?\d+\s*[-–.:]\s*)','',nome_c).strip(' :-–'),a,data,niv))
         df=[g for g in GB if g['df'] and not NAO.search(sem(g['t']))] or [g for g in GB if not g['pr'] and not NAO.search(sem(g['t'])) and re.match(r'gabarito oficial d',sem(g['t']))]
