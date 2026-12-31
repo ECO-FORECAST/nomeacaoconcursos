@@ -405,20 +405,43 @@ def assuntos_todos():
         if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     open('robo/ass_rel.txt','w').write(f'conferência com as classificadas à mão: {cert} de {tot}\n'+'\n'.join(f'{m}: {S[m]} de {n}' for m,n in T.most_common())+'\n\n'+'\n'.join(AM));print('assuntos:',sum(S.values()),'de',sum(T.values()),'; conferência',cert,tot)
 # caderno "com justificativa": a explicação da banca vem impressa junto da questão e entregava a resposta (NQ342017, 31/12)
-JM=re.compile(r'_\s*(?:IN)?CORRET[AO]|\b(?:IN)?CORRETA\s*[.:]|[-–]\s?(?:Inc|C)orreta\s*\.|\*/|\bO item I+V? est[áa] (?:errado|certo)|JUSTIFICATIVA',re.I)
+JM=re.compile(r'_\s*(?:IN)?CORRET[AO]|\b(?:IN)?CORRETA\s*[.:]|[-–]\s?(?:Inc|C)orreta\s*\.|\*/|\bO item I+V? est[áa] (?:errado|certo|ERRADO|CERTO)|JUSTIFICATIVA')
 JC=re.compile(r'\s*(?:[-–]\s*)?(?:_\s*)?(?:(?:IN)?CORRET[AO]\b\s*[.:_]?|[-–]\s?(?:Inc|C)orreta\s*\.)[\s\S]*$')
-JT=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)*\.?\s+(?=[A-ZÀ-Ý])[\s\S]*$');JE=re.compile(r'\s+[-–]\s*(?:Errad|Cert)[oa]\.?\s*$')
-RUIMT=re.compile('[\x01-\x08\x0e-\x1f\ue000-\uf8ff\U0001D400-\U0001D7FF]|√|⎧|⎨|⎩')
-DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagrama|esquema|ilustra)',re.I);DETX=re.compile(r'\btexto\s+(?:C[BG]\s?)?\d+\s?[A-Z]\d|\b(?:do|no|ao|pelo) texto\b|\btexto (?:precedente|anterior|apresentado)|\b(?:first|second|third|fourth|last) (?:sentence|paragraph)|\bthe text\b',re.I)
+JT=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)*\.?\s+(?=[A-ZÀ-ÖØ-Ý])[\s\S]*$');JE=re.compile(r'\s+[-–]\s*(?:Errad|Cert)[oa]\.?\s*$')
+RUIMT=re.compile(r'[\x01-\x08\x0e-\x1f\ue000-\uf8ff⎧⎨⎩⎛⎝⎞⎠⎡⎣⎤⎦]|√(?=\s|$|[.,;)])')
+SIMB=dict(zip(map(ord,'\uf02d\uf02b\uf03d\uf0b7\uf0a7\uf0b4\uf0a3\uf0b3\uf0b0\uf070\uf0d7\uf0b1\uf061\uf062\uf044\uf06d\uf073\uf071\uf06c\uf020\uf0ae\uf0e0\uf0ce\uf0a5\uf0b9\uf0bb'),'−+=••×≤≥°π·±αβΔμσθλ →→∈∞≠≈'))
+MATI=re.compile('[\U0001D400-\U0001D7FF]')
+PARTI=re.compile(r'\(\s*[∙·×+=]|[∙·×+−=]\s*[),.;](?!\d)|^\d+\s+[A-ZÀ-ÖØ-Ý]|\b(?:é|por|de|igual a)\s*[.,;](?!\d)|=\s*$|=\s+(?:é|são|um|uma|e|que)\s|⌊\s*⌋|\(\s*\)|\{[^{}]*$|(?:^|\n)\s*\d+ \d+ \d+\s*\n|\b\d+\s+\d+\s*$|^\s*[.,]\s*\d|^\s*$')
+JN=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)+\.?\s*$|(?<=\.)\s+[-–]\s*\d{1,2}\s*$')
+DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagrama|esquema|ilustra)',re.I);DETX=re.compile(r'\btexto\s+(?:C[BG]\s?)?\d+\s?[A-Z]\d|\b(?:do|no|ao|pelo) texto\b|\btexto (?:precedente|anterior|apresentado)|\b(?:first|second|third|fourth|last) (?:sentence|paragraph)|\bthe text\b|\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|último) parágrafo(?! d[oe]s? art)',re.I)
 def justif():
     """limpa a justificativa impressa e o recorte de imagem que a mostrava; o que não se salva sai do site"""
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};R=[];sai=0;lim=0
+    # 31/12: a primeira passada foi larga demais; volta ao que era antes dela e aplica a regra certa
+    try:v=open('robo/just_rel.txt').read()
+    except Exception:v=''
+    if v.startswith('2044 mexidas'):
+        A=sorted({x.split(' | ')[1].split(' ')[0] for x in v.split('\n')[1:] if ' | ' in x})
+        def volta(a):
+            for k in range(4):
+                try:
+                    b=urllib.request.urlopen(f'https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/26abc55e7fe149a72eca7ac0937af9625e313c10/questoes/{a}.json',timeout=60).read()
+                    json.loads(b);open(f'questoes/{a}.json','wb').write(b);return 1
+                except Exception as e:time.sleep(3*(k+1))
+            return 0
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(8) as X:K=list(X.map(volta,A))
+        print('voltaram',sum(K),'de',len(A));R.append(f'voltaram {sum(K)} de {len(A)}')
     for f in sorted(glob.glob('questoes/*.json')):
         a=os.path.basename(f)[:-5]
         if a[:2] not in('a-','f-','u-'):continue
         J=json.load(open(f));ju='JUSTIF' in L.get(a,{}).get('pdf','').upper();N=[];mu=0
         for q in J['itens']:
-            a0=json.dumps(q);o=q.get('o');mot=''
+            a0=json.dumps(q)
+            for k in('tx','q'):
+                if q.get(k):q[k]=q[k].translate(SIMB)
+            if q.get('o'):q['o']=[x.translate(SIMB) for x in q['o']]
+            o=q.get('o');mot=''
             if ju:
                 t=q.get('tx') or '';k=t.rfind('*/')
                 if k>=0:t=re.sub(r'^[\s\-–]+','',t[k+2:])
@@ -426,7 +449,7 @@ def justif():
                 if t!=(q.get('tx') or ''):
                     if t:q['tx']=t
                     else:q.pop('tx',0)
-                if o:o[-1]=JE.sub('',JT.sub('',JC.sub('',o[-1]))).strip()
+                if o:o[-1]=JN.sub('',JE.sub('',JT.sub('',JC.sub('',o[-1])))).strip()
                 q['q']=re.split(r'\s*\bJUSTIFICATIVA',q['q'])[0].strip()
             h=(q.get('im') or [0,999])[1];T=' '.join([q.get('tx') or '',q['q'],*(o or [])])
             tirou=False
@@ -435,10 +458,11 @@ def justif():
                 if DEPEN.search(q['q']) or re.search(r'(?<![\w.])(?:\d[\d.,]*%?\s+){5}',T):mot='depende da figura'
             if ju and not mot:
                 dep=DETX.search(q['q']) and not q.get('tx')
-                if dep:q['pg']=q.get('pg') or 1
+                if dep:mot='texto só no caderno que traz a resposta'
                 elif q.get('pg'):q.pop('pg')
             if not q.get('im'):
                 if RUIMT.search(T):mot=mot or 'fórmula perdida'
+                if MATI.search(T) and any(PARTI.search(x) for x in [q['q'],*(o or [])]):mot=mot or 'fórmula partida'
                 if ju and JM.search(T):mot=mot or 'ainda tem justificativa'
                 if tirou and not o and not re.search(r'[.!?…”"\')\]]\s*$',q['q']):mot=mot or 'enunciado cortado'
                 if (ju or tirou) and o and (len(o) not in((5,) if ju else (4,5)) or not all(x.strip() for x in o) or len({x.strip() for x in o})<len(o)):mot=mot or 'alternativa'
