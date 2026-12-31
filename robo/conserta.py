@@ -15,6 +15,10 @@ LS=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
 CORTADA=re.compile(r'\b(?:de|da|do|que|e|a|o|os|as|em|para|com|por|um|uma|ao|à|no|na|pelo|pela|se)\s*$')
 SOLTAS=re.compile(r'(?<!\S)(?<!\d )[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
 COLADAS=re.compile(r'(?<![\w-])[a-zà-ú]{25,}(?![\w-])|[a-zà-ú]{3},[a-zà-ú]{4,}[a-zà-ú,]{6,}')
+def denso(q):
+    """caderno que perdeu os espaços: palavras compridas demais em média"""
+    w=re.sub(r'\S*(?:www|http|@|/|\\|_)\S*','',LS(q)).split()
+    return len(w)>7 and sum(map(len,w))/len(w)>8.2
 def suspeita(q,serie=False):
     """motivo quando a questão que está no ar em texto parece defeituosa"""
     if q.get('im'):return ''
@@ -61,7 +65,9 @@ def pede():
         if a[:2]=='a-' and a not in CF:
             for q in I:
                 if q.get('im'):poe(a,q['n'],'recorte a conferir')
+        cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
         for q in I:
+            if cola and not q.get('im') and a[:2]=='a-':poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
             r=suspeita(q,a[0] if a[:2] in('a-','f-','u-') else '')
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
