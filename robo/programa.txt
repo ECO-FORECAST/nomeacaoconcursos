@@ -1,8 +1,4 @@
 191 no prazo (84 com programa, 113 com data da prova); 39 encerrados com prova por vir (31 com programa)
-PROGRAMA sem texto: https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/ ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='concursos.ufopa.edu.br', port=443): Max retr
-PROGRAMA sem texto: https://www.fateccacu.edu.br/static/docs/concursos/inaciolandia/edital-001-2026.pdf ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='www.fateccacu.edu.br', port=443): Max retrie
-PROGRAMA sem texto: https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf HTTPError('403 Client Error: Forbidden for url: https://arquivos-site.institutoaocp.org.br/publicaco
-PROGRAMA sem texto: https://concursos.ufopa.edu.br/concursos/publicacoes/5/download/ ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='concursos.ufopa.edu.br', port=443): Max retr
 MANUAL Prefeitura de Santana do Acaraú prova 2027-01-31 edital ? CONFERIR
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Terra Nova do Norte prova 2027-01-17 edital ? CONFERIR
@@ -71,6 +67,15 @@ ENC fora: AM Procuradoria Geral do Município de Manaus inscr. até 2026-08-04 p
 ENC fora: SP Secretaria da Fazenda e Planejamento do Estado de São Paulo inscr. até 2026-11-05 prova 2026-12-13
 ENC fora: SC Secretaria de Estado da Fazenda de Santa Catarina inscr. até 2026-10-07 prova 2026-11-22
 ENC fora: RN Prefeitura de Equador inscr. até 2026-09-27 prova 2026-11-01
+ENC fora: PR Prefeitura de Itaperuçu inscr. até 2026-07-29 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-07-12 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-05-10 prova ?
+ENC fora: BA Consórcio Regional Intermunicipal de Saúde (cris) - Cuidador e Médico Psf inscr. até 2026-05-31 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-05-12 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-07-08 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-08-06 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-09-13 prova ?
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-09-30 prova ?
 ENC fora: PR AGEPAR PR inscr. até 2026-08-21 prova ?
 ENC fora: BR AgSUS inscr. até 2026-09-22 prova ?
 ENC fora: AL Alagoas Previdência inscr. até 2026-07-31 prova 2026-09-27
