@@ -1,6 +1,5 @@
-2026-12-31: 1 aprovadas, 1 reprovadas, 0 não abriram
+2026-12-31: 0 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [927 partes, até ['anexo']] ['10 linhas de fora: (Seção renumerada pelo Provimento n. 190, de 25.4.2025) / (Subseção renumerada pelo Provimento n. 180, de 16.8.2024) / (Subseção renumerada pelo Provimento n. 180, de 16.8.2024) / (Subseção renumerada pelo Provimento n. 180, de 16.8.2024)', 'artigo dentro do art. 397-B: Art. 397- C. A propriedade fiduciária confere ao c'] ver: ['68 III', '145 IV', '176 §2', '183 II', '208 V', '212 III', '256-Y II', '293 XIII'] letras 843268 de 870903 fora da conta ['anexo']
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -19,4 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 6.739/1979 Cancelamento de Registro de Imóvel Rural [12 art., até o 9]
+OK  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [928 partes, até ['anexo']] [] ver: ['68 III', '145 IV', '176 §2', '183 II', '208 V', '212 III', '256-Y II', '293 XIII'] letras 843316 de 870386 fora da conta ['anexo']
