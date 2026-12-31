@@ -1,5 +1,5 @@
-faxina: {'tabela ou código colado': 4, 'tabela': 2, 'símbolo': 11, 'cortada': 2, 'código': 1, 'verso ou tabela': 2}
-7899 na lista, 7950 lidas, 6800 aprovadas, 383802 questões, 26609 com recorte do caderno, 43759 com a página do caderno, 7948 na leitura nova
+faxina: {'tabela ou código colado': 4, 'tabela': 2, 'símbolo': 11, 'cortada': 2, 'código': 1, 'verso ou tabela': 3}
+7899 na lista, 7950 lidas, 6800 aprovadas, 385004 questões, 26609 com recorte do caderno, 43759 com a página do caderno, 7948 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
