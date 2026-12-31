@@ -11,7 +11,7 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:f
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.small{font-size:14px;color:var(--mut)}
 select,input[type=search]{min-height:46px;font-size:16px;background:var(--card);border:1.5px solid var(--mut);border-radius:4px;padding:8px 12px;max-width:100%}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
+.qnv{margin-top:26px}.qnv .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px}.qnv .row .alt{justify-content:center;text-align:center;padding-inline:8px}.qnv h3{margin:34px 0 12px;font-size:22px}.qnv .smn{margin:12px 0 0}.qnv .smn>*{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 8px;box-sizing:border-box;text-decoration:none;color:var(--link);border:1px solid var(--line);border-radius:3px;background:none;font:inherit;cursor:pointer}.qnv .smn .c{border-color:var(--ok);color:var(--ok);font-weight:700}.qnv .smn .e{border-color:var(--no);color:var(--no);font-weight:700}.qnv .smn [aria-current]{background:var(--rub);border-color:var(--rub);color:#fff;font-weight:700}
 
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:28px;min-height:66px}

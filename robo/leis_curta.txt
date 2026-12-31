@@ -1,10 +1,12 @@
-2026-12-31: 0 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-31: 9 aprovadas, 2 reprovadas, 0 não abriram
 
+REPROVADA  Lei 6.739/1979 Cancelamento de Registro de Imóvel Rural [9 art.] https://www.planalto.gov.br/ccivil_03/leis/l6739.htm
+    artigo dentro do art. 8: Art. 8oA A União, o Estado, o Distrito Federal ou 
+REPROVADA  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [144 partes, até ['anexo']] ['2621 linhas de fora: Dos Operadores Nacional de Registros Públicos / Art. 213. O Operador Nacional do Sistema Eletrônico dos Regi / Parágrafo único. As unidades do serviço de Registro Civil da / Art. 214. Os registradores civis das pessoas naturais e os r'] ver: ['68 III', '110-A com 159741 letras'] letras 273259 de 870930 fora da conta ['anexo']
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
 PROVA com: não abriu
-PROVA comtu: não abriu
 PROVA cpc: não abriu
 PROVA cp: não abriu
 PROVA cpp: não abriu
@@ -17,7 +19,14 @@ PROVA cdc: não abriu
 PROVA ctb: não abriu
 PROVA cfl: não abriu
 PROVA clt: não abriu
-COMERCIAL: 340 artigos [[457, 796]]
 
 == APROVADAS ==
-
+OK  Lei 5.868/1972 Cadastro Rural [12 art., até o 12]
+OK  Decreto 4.449/2002 Regulamento do Cadastro Rural [17 art., até o 17]
+OK  Lei 10.267/2001 Georreferenciamento de Imóveis Rurais [6 art., até o 6]
+OK  Lei 6.634/1979 Faixa de Fronteira [13 art., até o 12]
+OK  Lei 5.972/1973 Registro de Imóveis da União [7 art., até o 7]
+OK  Decreto 93.240/1986 Requisitos das Escrituras Públicas [6 art., até o 6]
+OK  Lei 11.441/2007 Inventário e Divórcio em Cartório [5 art., até o 5]
+OK  Lei 13.484/2017 Ofícios da Cidadania [2 art., até o 2]
+OK  Lei 5.433/1968 Microfilmagem de Documentos [6 art., até o 6]
