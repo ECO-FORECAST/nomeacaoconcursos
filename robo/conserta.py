@@ -39,6 +39,27 @@ def suspeita(q,serie=False):
     if len(SOLTAS.findall(t))>3 and len(SOLTAS.findall(t))/max(1,len(t.split()))>.03:return 'palavras partidas'
     if not q.get('pg') and auto.FIG.search(q['q']) and not re.search(r'\b(?:tabela|quadro)\b',q['q'],re.I) and not q.get('tx'):return 'figura faltando'
     return ''
+def pente(a,I,n=0):
+    """pente fino da prova nova: devolve os defeitos; com um só, a prova não entra no site"""
+    from collections import Counter
+    D=[];N=[q['n'] for q in I];se=a[0] if a[:2] in('a-','f-','u-') else ''
+    if len(set(N))<len(N):D.append('número repetido')
+    f=sorted(set(range(min(N),max(N)+1))-set(N))
+    if f:D.append(f'faltam as questões {f[:12]}')
+    if n and n>len(N):D.append(f'tem {len(N)} questões e o gabarito tem {n}')
+    al=Counter(len(q['o']) if q.get('o') else 0 for q in I).most_common(1)[0][0];VE={}
+    AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set();SA=json.load(open('robo/conserta_semalt.json')).get(a,[]) if os.path.exists('robo/conserta_semalt.json') else []
+    if any(q.get('im') and q.get('o') for q in I) and a not in AL:D.append('imagens ainda não conferidas')
+    for q in I:
+        x=suspeita(q,se);t=re.sub(r'\W','',LS(q)).lower()
+        if not x and q['n'] in SA:x='imagem sem todas as alternativas'
+        if not x and q.get('c') is None and not q.get('anu'):x='sem gabarito'
+        if not x and (len(q['o']) if q.get('o') else 0)!=al:x='número de alternativas diferente do resto da prova'
+        if not x and q.get('o') and q.get('c') is not None and not 0<=q['c']<len(q['o']):x='gabarito fora das alternativas'
+        if not x and not q.get('im') and len(t)>60 and t in VE:x=f'igual à questão {VE[t]}'
+        VE.setdefault(t,q['n'])
+        if x:D.append(f"#{q['n']} {x}")
+    return D
 def pede():
     from collections import Counter
     L=fichas();FE=json.load(open('robo/auto_feitas.json'));P={};C=Counter();EX={}
@@ -286,6 +307,11 @@ def aplica():
         json.dump({**J,'itens':[E[n] for n in sorted(E)]},open(s,'w'),ensure_ascii=False,separators=(',',':'))
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set();CF|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};OL={a:r.pop('olha') for a,r in R.items() if r.get('olha')};open('robo/conserta_olha.txt','w').write('\n\n'.join('### '+a+'\n'+'\n'.join(x) for a,x in OL.items())) if OL else 0;json.dump(sorted(CF),open('robo/conserta_ok.json','w'),indent=0)
     AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set();AL|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};json.dump(sorted(AL),open('robo/conserta_alt.json','w'),indent=0)
+    SA=json.load(open('robo/conserta_semalt.json')) if os.path.exists('robo/conserta_semalt.json') else {}
+    for a,r in R.items():
+        if r.get('semalt'):SA[a]=r['semalt']
+        elif not r.get('e'):SA.pop(a,0)
+    json.dump(SA,open('robo/conserta_semalt.json','w'),indent=0)
     json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
     er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
     open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))

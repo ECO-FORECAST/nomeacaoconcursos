@@ -309,6 +309,22 @@ def indice():
     if os.path.exists('robo/verbena_lista.json'):
         import verbena;FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};L+=[verbena.ficha(f,FE.get(f['arq'],{})) for f in json.load(open('robo/verbena_lista.json'))]
     LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {}
+    # pente fino: prova que nunca esteve no site só entra sem nenhum defeito; enquanto isso espera em robo/espera_novas.txt
+    PR=[];JN=json.load(open('questoes/numeros.json')) if os.path.exists('questoes/numeros.json') else {};FX=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};ES=[];nl=[]
+    import conserta
+    for p in L:
+        s=f"questoes/{p['arq']}.json"
+        if os.path.exists(s):
+            try:D=conserta.pente(p['arq'],json.load(open(s))['itens'],FX.get(p['arq'],{}).get('n') or 0)
+            except Exception as e:D=['conferência não rodou: '+repr(e)[:120]]
+            if D and p['arq'] in JN:PR.append(f"{p['arq']} | {len(D)} | "+'; '.join(D[:40]))
+            elif D:ES.append(f"{p['arq']} | {p.get('nome','')} | {len(D)} defeitos: "+'; '.join(D[:12]))
+            if D and p['arq'] not in JN:continue
+        nl.append(p)
+    from collections import Counter
+    CT=Counter(re.sub(r'\d+','N',re.sub(r'^#\d+ ','',re.sub(r'\[.*\]','',d))) for l in PR for d in l.split(' | ',2)[2].split('; '))
+    open('robo/pente_rel.txt','w').write(f'{len(PR)} provas do site com algo a olhar\n'+'\n'.join(f'{n} {k}' for k,n in CT.most_common())+'\n\n'+'\n'.join(PR))
+    L=nl;open('robo/espera_novas.txt','w').write(f'{len(ES)} provas novas esperando correção\n'+'\n'.join(ES));diz('pente fino:',len(ES),'provas novas em espera')
     for p in L:
         if p['arq'] in LI:p['pdf']=LI[p['arq']]
         import nomes;o=nomes.IGUAL.get(p['org'])
