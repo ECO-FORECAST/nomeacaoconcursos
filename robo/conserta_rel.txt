@@ -1,0 +1,122 @@
+1755 questões em 950 provas
+406 palavras partidas
+369 alternativa vazia ou repetida
+178 enunciado cortado
+133 saiu: fórmula partida
+122 saiu: texto só no caderno que traz a resposta
+117 alternativa cortada
+83 saiu: depende da figura
+81 buraco na numeração
+78 saiu: fórmula perdida
+70 saiu: enunciado cortado
+45 saiu: alternativa
+40 figura faltando
+17 enunciado curto
+10 justificativa no texto
+4 faltam questões no começo ou no fim
+2 fórmula perdida
+
+== palavras partidas
+f-conder-8e8ee #21 'o do ca minho entre Sa lvador e Feira de Santana. no caminho entre Salvado r e Feira de Santana, a u ma distância D/3 de Salvador. no caminho entre Salvado r e Feira de Santana, a u ma distância D/3 de Feira de San tana.'
+f-inea13-289c0 #21 'e biológica. Aumentar o acesso à ág ua potável e ao esgotame nto sanitário. Diminuir a proporção da população u rbana assent ada precariamente. Avançar no d esenvolvimen to de um sist ema comercia l e financeiro abe rto.'
+a-seed-se-25-professor-c14 #47 'ciadas, respectivamente, às leis de Proust, Richter, Dalton e Lavoisier. Dalton, Lavoisier, Richter e Proust. Proust, Richter, Lavoisier e Dalton. Lavoisier, Proust, Dalton e Richter. Richter, Proust, Lavoisier e Dalton.'
+u-23-concurso-tae-ufg-1dc41 #11 ' refere à base dessa pirâmide, aproximadamente, um triângulo retângulo isósceles, as medidas dos lados desse triângulo da base são em torno de: 30 m, 30 m e 42 m. 36 m, 36 m e 90 m. 42 m, 42 m e 60 m. 50 m, 50 m e 120 m.'
+f-inea13-a53f3 #23 ' adotadas para Medidas m itigadoras reduzir os imp actos negativos e potencializa r os positivos. Descrição e aval iação dos recurso s ambientais e suas interações, Monito ração prévias à im plantação do empree ndimento.'
+f-inea13-ce2a6 #28 'd a OTAN, no M ali desde janeiro de 2013, pa ra impedir a invasão nigeri ana daquele país. Repressão m ilitar franc esa aos m ovimentos pela independência do Mali, colô nia da França desde o fina l do século XIX (18 90).'
+f-alba-78ccf #26 'irmativa I est iver correta. se somente a afirmativa II es tiver correta. se somente a afirmativa III es tiver correta. se somente as afirmativas I e III estiverem c orretas. se todas as afi rmativas estive rem corretas.'
+a-sds-pe-16-cientifica-c10 #59 'Métodos de controle físicos baseados em calor podem lisar bactérias liberando endotoxinas, endotoxinas essas que, por serem resistentes ao calor, constituem risco potencial, mesmo em líquidos esterilizados em autoclaves.'
+a-pref-sao-cristovao-se-19-prof-c7 #93 's do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. In the sentences ‘First chop the onions. Then fry them in oil.’ (R.10), the verbs “chop” and “fry” are used in the present continuous.'
+a-cbm-ro-22-c2 #26 'corda tivesse ficado paralela à corda que estava unindo os pontos P e B, então, o ponto C localizar-se-ia sobre o segmento OB a 4 m do ponto O. a 4 m do ponto B. a 18 m do ponto O. a 7,5 m do ponto O. a 7,5 m do ponto B.'
+f-inea13-a53f3 #27 'para reduzir as em issões de gas es causadores de efeito estufa e investir em de senvolvimento sustentável. Saída dos país es membros d os demais fóru ns multilaterai s de negociação, p rivilegiando as cúpulas do BRI CS.'
+f-inea13-fb079 #24 'I es tiver correta. se somente a afirmativa III es tiver correta. se somente as afirmativas I e II estiverem co rretas. se somente as afirmativas I e III estiverem c orretas. se todas as afi rmativas estive rem corretas.'
+f-inea13-1aa8e #26 ' apelo eró tico, em lingu agem objetiv a e coloquial. A produção voltada par a o público infantil, co mo Os saltimban cos, na qual o autor simu la experiência s e emoções infa ntis por meio de músicas‐po emas de elev ada'
+u-24-concurso-ifs-tae-6dbad #45 ' crítico em nutrição enteral, estando no terceiro dia de internação? Até 1,2 g de proteína/kg de peso/dia. Até 1,3 g de proteína/kg de peso/dia. Até 1,5 g de proteína/kg de peso/dia. Até 1,7 g de proteína/kg de peso/dia.'
+== enunciado cortado
+a-abin-17-c3-2 #1 'Texto CB3A6AAA ¿Tiene sentido emular las expediciones científicas del'
+a-see-16-df-c1-2 #1 ' Qualquer língua, escrita ou não, tem uma gramática'
+a-tce-ro-13-c1 #7 'or celular. É aceito em 200 mil estabelecimentos, entre restaurantes, bares, cafés, salões de beleza, spas, lojas e até agências funerárias. Para usá-lo, o cliente precisa instalar um programa no celular, criar uma conta'
+a-tce-ro-13-c8 #1 ' A ousadia e a engenhosidade dos cibercriminosos têm'
+a-see-16-df-c8-2 #1 ' Qualquer língua, escrita ou não, tem uma gramática'
+a-see-16-df-c22-2 #1 ' Qualquer língua, escrita ou não, tem uma gramática'
+a-pge-ba-13-procurador-05c39 #120 'es, bem como os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las bem como proteger e fazer respeitar todos os seus bens. GRUPO IV – DIREITO PENAL E DIREITO PROCESSUAL PENAL'
+a-mc-13-25bf2 #7 ' de redes sociais e de serviços de email e busca. Para um grupo de especialistas e professores de direito, não há dúvidas de que é crime, pelas leis brasileiras, a eventual entrega de informações de cidadãos a um governo'
+a-see-16-df-c2-2 #1 ' Um estudo coordenado pela Fundação Getúlio Vargas'
+a-pref-sao-cristovao-se-19-prof-c8 #108 's acertadores de 5 números ou de 4 números. A partir dessas informações, julgue os itens que se seguem. A probabilidade de se acertar os 6 números sorteados na Mega Sena com a aposta de um volante com 6 números é igual a'
+a-abin-17-c1 #89 'web ocorreu por meio de substituição de valor de uma variável e inserção de outra, conforme a manipulação de URL a seguir. de http://www.site.com.br/script?variavel=X para http://www.site.com.br/script?variavel=ABC&varia'
+a-tjdft-15-servidor-7a24e #1 ' O objetivo do direito é a paz. A luta é o meio de'
+a-see-16-df-c19-2 #1 ' Qualquer língua, escrita ou não, tem uma gramática'
+a-see-16-df-c21-2 #1 ' Qualquer língua, escrita ou não, tem uma gramática'
+== enunciado curto
+a-abin-17-c2-7 #132 'A EaD é considerada um modelo pedagógico.'
+a-abin-17-c2-4 #117 ', a partir de 20 amostras, os seguintes somatórios (calculadossobreosvintevaloresdecadavariável): 3X=300;3Y=400;3X2=6.000;3Y2=12.800e3(XY)=8.400 Apartirdessesresultados,julgueositensaseguir. ParaX=10,aestimativadeYé =12.'
+a-abin-17-c2-4 #116 'smínimosquadrados, encontrou, a partir de 20 amostras, os seguintes somatórios (calculadossobreosvintevaloresdecadavariável): 3X=300;3Y=400;3X2=6.000;3Y2=12.800e3(XY)=8.400 Apartirdessesresultados,julgueositensaseguir. .'
+a-stm-17-analista-tecnico-c5 #67 'rocesso judicial sem julgamentodeméritoé ,emqueoseventos e sãoeventosmutuamenteexcludentesedenotam,respectivamente, oseventoscomplementaresdoseventosAeB. Comreferênciaa essasituaçãohipotética,julgueositensquese seguem. .'
+a-pref-sao-cristovao-se-19-prof-c8 #66 'ESPECÍFICOS Tendo como referência as funções f(x) = x² – 5x + 4 e g(x) = x² – 3, em que –4 < x < +4, julgue os itens que se seguem. No intervalo.'
+a-stm-17-analista-tecnico-c5 #56 'doque,nessasituaçãohipotética,Y 1 eY 2 sejamvariáveis aleatóriasindependentes,seguindoumamesmadistribuiçãoY,cuja funçãodeprobabilidadeéP(Y=y)=0,1×0,9 y ,paray=0,1,2,..., julgueosseguintesitens. AvariânciadeYéinferiora87.'
+a-tj-se-14-servidor-c14 #71 'Considerando que X seja uma variável aleatória contínua, tal que E(X) = 1 e E(X² ) = 4, julgue os itens seguintes. Var(X) = 2.'
+a-abin-17-c2-4 #89 'itapela curva parametrizada diferenciável de R3 definida por:\nem que t 0 R indica o tempoemsegundos,easdistânciassãodadasemmetros. Considerando essa situação hipotética, julgue os itens que se seguem. Acurvac(t)éregular.'
+a-stm-17-analista-tecnico-c5 #65 'rocesso judicial sem julgamentodeméritoé ,emqueoseventos e sãoeventosmutuamenteexcludentesedenotam,respectivamente, oseventoscomplementaresdoseventosAeB. Comreferênciaa essasituaçãohipotética,julgueositensquese seguem. .'
+a-tj-se-14-servidor-c14 #73 'Considerando que X seja uma variável aleatória contínua, tal que E(X) = 1 e E(X² ) = 4, julgue os itens seguintes. P(X > 4) .'
+a-stm-17-analista-tecnico-c5 #66 'rocesso judicial sem julgamentodeméritoé ,emqueoseventos e sãoeventosmutuamenteexcludentesedenotam,respectivamente, oseventoscomplementaresdoseventosAeB. Comreferênciaa essasituaçãohipotética,julgueositensquese seguem. .'
+a-pref-sao-cristovao-se-19-prof-c8 #64 'ESPECÍFICOS Tendo como referência as funções f(x) = x² – 5x + 4 e g(x) = x² – 3, em que –4 < x < +4, julgue os itens que se seguem. A função g(x) é ímpar.'
+a-pref-sao-cristovao-se-19-prof-c8 #54 'CONHECIMENTOS Considerando as propriedades e as operações fundamentais dos números inteiros, racionais, irracionais e reais, julgue os itens a seguir. .'
+a-abin-17-c2-7 #135 'A EaD é considerada um recurso de instrução.'
+== alternativa vazia ou repetida
+f-tjgo14-944f5 #27 'urança, o diâmetro do eixo calculado apresentava o valor d para a tensão cisalhante no limite de escoamento. Considerando o fator de segurança 1,5, o diâmetro do eixo deve ser: d 1 , 5 1 , 5 d 1 , 5 d 3 1 , 5 d 4 1 , 5 d'
+f-prefsjc-sa-c3-bade23-c17f5 #19 'ão iguais a. 8 As probabilidades de ocorrência de cada uma das outras 4 faces são iguais entre si.\nQuando esse dado é lançado, a probabilidade de ocorrer um número maior do que 4 é igual a 5 . 16 3 . 16 3 . 8 1 . 4 1 . 2'
+f-aleam25-b81cc #52 ' Um motor de indução trifásico de 4 polos é alimentado por uma rede de 50 Hz. Quando em plena carga, sua velocidade medida é de 1.470 rpm.\nO escorregamento desse motor é: 1,0%. 1,5%. 2,0%. 2,5%. 2,5%.'
+u-23-concurso-morrinhos-0fcc5 #12 ' A distância entre dois números é dada pelo valor absoluto da diferença entre eles. Qual é a distância entre os números a= e b= ? / / − . − . . .'
+f-procempa-79076 #43 'mativa I estiver correta. se somente a afirmativa II estiver correta. se somente a afirmativa III estiver correta. se somente as afirmativas I e II estiverem corretas. se somente as afirmativas I e II estiverem corretas.'
+a-coren-se-21-c2 #21 ' Para editar o estilo de um ou mais tópicos ou itens de um documento, de modo que possam receber a mesma formatação ou sequência de numeração, deve-se selecionar a opção . . . .'
+f-prefsjc-sa-c3-bade23-ddc00 #19 'ão iguais a. 8 As probabilidades de ocorrência de cada uma das outras 4 faces são iguais entre si.\nQuando esse dado é lançado, a probabilidade de ocorrer um número maior do que 4 é igual a 5 . 16 3 . 16 3 . 8 1 . 4 1 . 2'
+u-23-concurso-morrinhos-5f1d2 #12 'inquedos para que ele pudesse escolher 2 carrinhos. Na prateleira havia 9 carrinhos vermelhos, 12 brancos e 17 pretos. Qual é a probabilidade desse garoto escolher ao acaso 2 carrinhos de cores distintas? . . . . . . . .'
+u-24-concurso-rio-quente-42b3a #33 'al é o público-alvo para imunização? Crianças e adolescentes entre 10 e 14 anos. Bebês e crianças a partir de 6 meses a 14 anos. Crianças e adolescentes entre 10 e 12 anos. Bebês e crianças a partir de 6 meses a 14 anos.'
+f-seasic25-0e868 #12 'rtir daí começou a desenvolver sua economia muito baseada na produção agrícola Sergipe significa rio de siris e é resultado da contração das palavras siri e ype, em tupi-guarani No geral, Sergipe tem terras muito planas.'
+u-22-concurso-tae-ufg-7c4d1 #11 'zados Dispositivos implantáveis Sistema transdérmico ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ atual da tecnologia referente ao tratamento de cânceres, controlada de fármacos no organismo humano, bem como uma década.'
+f-guardavitoria24-5db2f #5 'nos não trazem mais!” e assinale a opção em que se destacou o pronome relativo. Da minha infância querida. Oh! Que saudade que eu tenho. Da aurora da minha vida. Que os anos não trazem mais. Oh! Que saudade que eu tenho.'
+f-sme-sp16-e7125 #13 'suplementar às atividades escolares.\n( ) O encaminhamento dos educandos para o AEE dar-se-á após avaliação pedagógica/estudo de caso.\nAs afirmativas são, respectivamente, F, V e F. V, V e V. V, F e V. V, V e V. F, V e V.'
+f-smsnovaiguacu-67087 #34 'ia em Fisioterapia, assinale a opção que apresenta as situações que configuram irregularidades sanitárias e/ou ético- legais. I e II, apenas. I, III e IV, apenas. I e III, apenas. I, II e IV, apenas. I, III e IV, apenas.'
+== alternativa cortada
+f-inea13-c201d #39 ' após processo administrativo disciplinar conduzido pela Corregedoria e decisão do Presidente. É cabível a suspensão, sem prejuízo dos vencimentos, de até 30 (trinta) dias, aplicada pela diretoria à qual está vinculado o'
+f-camaradorecife-173e8 #55 ' t1(a))\nÉ correto concluir que as tabelas T1 e T2 têm entre si: um relacionamento 1:n um relacionamento n:1 um relacionamento n:m um relacionamento 1:1 qualquer tipo de relacionamento, dependendo da instância de cada uma'
+f-conder-070ce #39 'dicalistas contrários à participação de corporações estrangeiras na exploração do óleo do pré‐sal. A exploração do pré‐sal vai ocorrer no regime de concessão, pelo qual os riscos da produção e a propriedade do petróleo e'
+f-conselhotutelardf-c4e8b #13 'Distrito Federal de Direitos da Criança e do Adolescente. estar isento de responder pelas obrigações funcionais e administrativas junto ao órgão ao qual está vinculado. decidir de forma plena, condicionada sua execução à'
+a-sema-am-25-c1 #73 'uncionários previamente designados para atividade fiscalizatória em órgãos integrantes do SISNAMA. agentes da administração pública cuja função seja de matéria ambiental. agentes com função técnica e lotação em órgãos do'
+a-trt8-15-c14 #7 ' pública direta. A proibição de nomear parentes para ocupar cargos comissionados na administração pública é expressão da aplicação do princípio da moralidade. O princípio da publicidade não está expressamente previsto na'
+f-cdeputados23-4-79cd0 #68 'er as liberdades fundamentais, em conformidade com a legislação nacional e os acordos internacionais. Eliminar todas as formas de violência contra mulheres e meninas nas esferas públicas e privadas, incluindo o tráfico e'
+f-alba-c276c #80 'Público, os estudos e as estimativas das receitas para o exercício subsequente, com exceção da corrente líquida. As previsões de receitas devem ser acompanhadas de demonstrativo de sua evolução nos últimos dois anos e da'
+f-tcepe-403ad #64 'bem, embora seja dispensável. tem efeito sinérgico, ao valorizar também os bens no entorno. pode causar prejuízos a imóveis no entorno de onde se situa o bem. visa simples deleite ou recreio, sem aumentar o uso normal do'
+f-sudene-bd34b #66 'imitação da extensão da contaminaçãodeummeio(água,aresolo). Pluma de contaminação: são os pontos, em uma área contaminada,ondesãodetectadasasmaioresconcentrações do(s) contaminante(s), na maioria das vezes relacionados à'
+a-politec-ro-22-c10 #92 'diofrequência irradiado ou recebido, que é amplificado 200 vezes em relação a uma antena isotrópica simples. As antenas com refletor parabólico e diâmetro maior que 3 metros normalmente são usadas nos enlaces na faixa de'
+a-pref-camacari-ba-23-c51 #28 'sinos da LIBRAS, dos demais conteúdos em LIBRAS e da língua portuguesa escrita. o ensino da LIBRAS, a estimulação do português oral e o ensino dos demais conteúdos. os ensinos do português oral, do português escrito e da'
+f-conselhotutelardf-c4e8b #47 'urídica, pois foi detido em flagrante, sendo desnecessária a preparação e apresentação de sua defesa. J. terá a causa decidida por autoridade ou órgão judicial competente, em audiência justa conforme a lei, sem direito a'
+f-inea13-ce2a6 #39 ' após processo administrativo disciplinar conduzido pela Corregedoria e decisão do Presidente. É cabível a suspensão, sem prejuízo dos vencimentos, de até 30 (trinta) dias, aplicada pela diretoria à qual está vinculado o'
+== figura faltando
+a-caesb-24-c25 #52 ' será inferior ou igual a 86 W. superior a 86 W e inferior ou igual a 180 W. superior a 180 W e inferior ou igual a 860 W. superior a 860 W e inferior ou igual a 1.720 W. superior a 1.720 W e inferior ou igual a 1.892 W.'
+pge-ro-21 #91 'o extremidade, pois o rio Madeira, após banhar a capital, segue seu curso para o leste. A Chapada dos Parecis possui altitudes modestas em Rondônia e se situa na direção sudeste, em fronteira com o estado do Mato Grosso.'
+pge-ro-21 #98 'o de salubridade e respeito à segurança dos trabalhadores. Atualmente, a ferrovia Madeira-Mamoré se encontra abandonada em seus 350 quilômetros de extensão, mas as partes sucateadas ainda servem para visitação turística.'
+a-caesb-24-c9 #38 ' transferência de calor por convecção é de 10 W/m² ·K. A temperatura T s na superfície da face ABCD é uniforme. Com base nas informações precedentes, é correto afirmar que T s é igual a 10 °C. 20 °C. 30 °C. 40 °C. 50 °C.'
+a-caesb-24-c26 #54 'a cor da solução é verde. No ponto C da curva, a cor da solução é verde. No ponto S da curva, a solução resultante contém NaCl e No ponto D da curva, a cor da solução é rosa. No ponto E da curva, a cor da solução é rosa.'
+a-caesb-24-c22 #34 'ansformadores só possuem perda por correntes de Foucault. As conexões entre os transformadores devem levar em conta as polaridades das bobinas. Os transformadores do arranjo apresentado têm permeabilidade magnética nula.'
+a-caesb-24-c22 #54 'igura precedente ilustra um circuito amplificador inversor de entrada única aterrada. amplificador não inversor com ganho positivo. que amplifica a diferença entre duas entradas. amplificador somador. seguidor de tensão.'
+a-caesb-24-c19 #65 'mático, a observável fundamental é a fase da portadora e a pseudodistância da solução das ambiguidades. Os sistemas de controle ativo (SCA) permitem a realização de levantamento cinemático com o uso de um único receptor.'
+a-caesb-24-c5 #57 ' apresentada, assinale a opção em que estão representadas as vazões de projeto dos segmentos 1 e 2 indicados na figura precedente. 100 L/s e 120 L/s 100 L/s e 150 L/s 120 L/s e 150 L/s 120 L/s e 180 L/s 150 L/s e 180 L/s'
+a-caesb-24-c9 #36 'erda de carga de 0,5 m de coluna d’água. de S₂ para S₁ , com perda de carga de 1 m de coluna d’água. de S₁ para S₂ , com perda de carga de 1 m de coluna d’água. de S₁ para S₂ , com perda de carga de 2 m de coluna d’água.'
+a-caesb-24-c2 #46 ' <R>Internet: <medway.com.br>. Assinale a opção que apresenta antibiótico que age de acordo com o mecanismo de ação ilustrado na figura precedente. vancomicina sulfametoxazol rifampicina eritromicina cefalosporina'
+a-caesb-24-c26 #49 'ico tem ponto de ebulição maior que o do butanol. O etilenoglicol aumenta o ponto de congelamento do líquido dos radiadores de automóveis. A abertura do anel da molécula de óxido de etileno independe das condições de pH.'
+a-caesb-24-c7 #69 'potência disponível nos terminais da antena de recepção é inferior a 1,00 nW. superior a 1,00 nW e inferior a 2,00 nW. superior a 2,00 nW e inferior a 3,00 nW. superior a 3,00 nW e inferior a 4,00 nW. superior a 4,00 nW.'
+a-caesb-24-c25 #31 ' tolerância de rugosidade; (3) tolerância dimensional (1) tolerância geométrica; (3) tolerância de rugosidade (2) tolerância de rugosidade; (3) tolerância dimensional (2) tolerância dimensional; (3) tolerância geométrica'
+== justificativa no texto
+f-prefsjc-educacao23-28f73 #61 'rentes das relações entre nações europeias e suas ex-colônias africanas. O conceito que melhor interpreta este fenômeno contemporâneo é lugar de fala. globalização. reparação histórica. democracia racial. guerra híbrida.'
+f-pgm-niteroi23-2-fd5a5 #43 ' uso da notação polonesa posfixa é comum quando é necessário representar expressões aritméticas, como a que segue.\nA*(B+C)/D-E\nA expressão correta na referida notação é: A*BC*/D/E- A+BC*D/E- ABC+*D/E- ABC+D*/E- ABCD/*+E-'
+f-senado22-1-e5f34 #59 'INDEX (tl.id idx_nome) */ tl.nome FROM tabelaLocal tl, tabelaRemota@dblink.gov.br tr WHERE tl.id = tr.id. SELECT/*+INDEX (tr.id idx_nome) */ t1.nome FROM tabelaLocal tl, tabelaRemota@dblink.gov.br tr WHERE tl.id = tr.id.'
+f-prefcaraguatatuba-3-bf64a #50 'esentados na formulação WP. Produto A = 16,0kg; Produto B = 12,0kg. Produto A = 11,2kg; Produto B = 8,4kg. Produto A = 1,6kg; Produto B = 1,2kg. Produto A = 5,6kg; Produto B = 4,2kg. Produto A = 3,2kg; Produto B = 2,4kg.'
+f-tjro-601f0 #23 'manda inversa de um bem é dada por P(Q) = 25 – 5Q, e em equilíbrio a quantidade demandada e o preço são (Q*, P*), então a elasticidade-preço da demanda em equilíbrio é: Q*/(5Q*); (25Q*)/P*; P*/(25Q*); P*/(5Q*); (5P*)/Q*.'
+u-24-tj-ac-aed10 #60 "digo aqui */ });’ ‘$app->route('/produtos', 'GET', function () { /* código aqui */ });’ ‘$app->request('GET', '/produtos', function () { /* código aqui */ });’ ‘$app->get('/produtos', function () { /* código aqui */ });’"
+u-24-tj-ac-aed10 #52 '.querySelector("#myButton").onClick(function () { /* código aqui */ });’ ‘$("#myButton").addEventListener("click", function() { /* código aqui */ });’ ‘getElementById("myButton").click(function() { /* código aqui */ });’'
+f-sesmt23-33297 #65 'esse contexto emergencial, assinale o exame que definirá a conduta a ser adotada. Biopsia renal. Dosagem de complemento, sorologias e fatores reumatológicos. Ecocardiograma, preferencialmente transesofágico. Fundoscopia.'
+a-tj-se-14-servidor-c4 #120 'endif O comando em linguagem C apresentado abaixo é um tipo de laço que pode ser finalizado com o comando break ; portanto, esse comando não tem garantia de laço infinito. for (;;) printf ("Exemplo de laço infinito.\\n");'
+f-alema23-cf5af #43 "am adicionados para ajudar na compreensão dos documentos XML.\nO fragmento que representa um comentário permitido pela gramática XML é /* comentário */ // comentário ''' comentário ''' (* comentário *) <!-- comentário -->"
+== fórmula perdida
+sefaz-rj-25-auditor-p2 #57 'sabendo que o preenchimento por aplicativo computacional representa 90% dos casos, assinale a opção em que é apresentada a probabilidade de um processo ser preenchido corretamente, ou seja, \x02\x03\x04\x07. 0,28 0,40 0,55 0,67 0,70'
+sefaz-rj-25-auditor-p2 #58 'jam \x02\x03\x0e\x07 \x08 0,4 e \x02\x03\x0f\x07 \x08 0,6, e considerando que \x0e \u0bd6 e \x0f \u0bd6 denotem, respectivamente, os eventos complementares a \x0e e \x0f, assinale a opção correta. \x02\x03\x0e|\x0f\x07 \x08 0,6 \x02\x03\x0e ∪ \x0f\x07 \x08 1 \x02\x03\x0e ∩ \x0f\x07 \x08 0 \x02\x03\x0e \u0bd6 ∩ \x0f \u0bd6 \x07 \x08 0,24 \x02\x03\x0f \u0bd6 |\x0e\x07 \x08 0,6'
