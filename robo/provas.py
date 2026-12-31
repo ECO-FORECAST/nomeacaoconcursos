@@ -216,6 +216,20 @@ def gabarito(pdf):
     for a,b in re.findall(r'^\s*(?:Item|Quest[ãa]o)\s+([\d ]+)\n\s*Gabarito\s+([A-EX0* ]+)$',t,re.M):
         a,b=a.split(),b.split();b=b[:len(a)];assert len(a)==len(b),(a,b);g.update((int(i),x) for i,x in zip(a,b) if x not in'0*' and int(i))
     return g,bool(re.search('DEFINITIVO',t))
+COL=re.compile(r'^(\d{1,3})\s+[A-Z]\d{5,8}\s*[-–]\s*((?:[A-ZÇÃÕÁÉÍÓÚ]+\s+){0,3}?(?:CORRETO|CERTO|ERRADO|ANULAD[OA]))\s*\|\s*(.*)$')
+def itens_colados(pdf):
+    """caderno em que cada item já traz a resposta na frente ("1 B0702506 - ERRADO | texto"), com o comando repetido em cima de cada um. Sem recorte: a imagem mostraria a resposta."""
+    I=[];cmd='';cur=None;PG=palavras(pdf);EV.clear();COLM.clear()
+    if not any(COL.match(' '.join(w[4] for w in l)) for _,P in PG[:2] for _,l in linhas(P)):return []
+    for W,P in PG:
+        for y,l in linhas(P):
+            t=' '.join(w[4] for w in l);x=l[0][0];m=COL.match(t)
+            if y<64 and re.search(r'GABARITO|BLOCO|PROVA DE',t) or re.fullmatch(r'\W*(?:\d+|P[áa]gina \d+.*)\W*',t) or y>800:continue
+            if m:
+                cur={'n':int(m[1]),'tx':cmd.strip(),'q':m[3],'_g':'X' if 'ANULAD' in m[2] else 'E' if m[2].endswith('ERRADO') else 'C'};I.append(cur);cmd=''
+            elif cur is not None and x>40:cur['q']=junta(cur['q'],t)
+            elif I or re.search(r'julgue|considerando|acerca|respeito|rela[çc]|com base|no que|a seguir',t,re.I) or cmd:cur=None;cmd=junta(cmd,t) if cmd else t
+    return I
 def le(p):
     I=[];g={};e=[];n0=p.get('ini',0);ME=p.get('tipo')=='ME'
     for P in p.get('partes') or [p]:
@@ -227,6 +241,14 @@ def le(p):
         if p.get('olha'):   # só mostra como o caderno é por dentro, para ajustar a leitura
             C=list(colunas('/tmp/pdf.pdf'));open('robo/diag.txt','a').write('\n### '+p['arq']+f' {len(C)} colunas, gabarito {len(G)}\n'+'\n'.join(f'{i}|{l[0][0]:.0f}|{y:.0f}|'+' '.join(w[4] for w in l) for i in(0,1,2,len(C)//2) if i<len(C) for y,l in C[i])[:9000]);continue
         if 'n' not in P:   # tamanho e tipo saem do gabarito
+            if not G:
+                K=itens_colados('/tmp/pdf.pdf')
+                if K:
+                    N=[q['n'] for q in K];ru=[q['n'] for q in K if len(q['q'])<30 or not re.search(r'[.?!”"]$',q['q']) or not re.search(r'julgue|julgad',q['tx'],re.I)]
+                    if N!=list(range(1,len(N)+1)) or len(N)<8 or ru:diz('   itens colados: numeração',N[:4],N[-3:],len(N),'mal lidos',ru[:10],[(q['tx'][-60:],q['q'][-60:]) for q in K if q['n'] in ru[:3]]);return None
+                    for q in K:
+                        x=q.pop('_g');q['gj']=1;q.update(anu=1,c=None) if x=='X' else q.update(c={'C':0,'E':1}[x])
+                    diz('  ',len(K),'itens colados; problemas: nenhum');return K
             if not G:diz('   gabarito ilegível:',repr(subprocess.run(['pdftotext','-layout','-enc','UTF-8','/tmp/gab.pdf','-'],capture_output=True,text=True).stdout[:300]));return None
             ME=bool(set(G.values())&set('ABD'));n0=P.get('ini') or min(G)-1;P['n']=max(G)-n0
         NA[0]=4 if ME and 'E' not in G.values() else 5
@@ -235,7 +257,8 @@ def le(p):
         if not ME and len(K)!=P['n']:          # texto com linhas numeradas confunde a contagem: lê de novo só com a margem exata
             for a0,d0 in((n0,0),(0,n0)):
                 K2=itens_ce('/tmp/pdf.pdf',N if not d0 else P['n'],a0,True)
-                if len(K2)==P['n']:K,d=K2,d0;break
+                if len(K2)==P['n'] or len(K2)>len(K) and len(K)<P['n']:K,d=K2,d0
+                if len(K)==P['n']:break
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
         if n0==0 and K and not p.get('geral') and not p.get('tudo') and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):
