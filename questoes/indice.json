@@ -2123,7 +2123,7 @@
 "uf": "Ceará",
 "total": 70,
 "bas": [
-"a-mp-ce-25-servidor-28649"
+"a-mp-ce-25-servidor-7a0be"
 ],
 "b": 383000
 },
@@ -2708,9 +2708,6 @@
 "car": "Fiscal",
 "uf": "Espírito Santo",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 311600
 },
 {
@@ -2882,9 +2879,6 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 249600
 },
 {
@@ -3464,9 +3458,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 168000
 },
 {
@@ -3536,9 +3527,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 323000
 },
 {
@@ -3836,9 +3824,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 282200
 },
 {
@@ -4039,9 +4024,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 246400
 },
 {
@@ -4187,9 +4169,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 247200
 },
 {
@@ -4344,9 +4323,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 146000
 },
 {
@@ -4855,9 +4831,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 140800
 },
 {
@@ -4953,6 +4926,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c1-5"
+],
 "b": 129200
 },
 {
@@ -5119,9 +5095,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 322800
 },
 {
@@ -5158,9 +5131,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 987000
 },
 {
@@ -5990,9 +5960,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 551200
 },
 {
@@ -6135,6 +6102,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 130800
 },
 {
@@ -6191,6 +6161,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 129800
 },
 {
@@ -6358,9 +6331,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 345200
 },
 {
@@ -6378,9 +6348,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 246200
 },
 {
@@ -6434,9 +6401,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ibama-21-e54d0"
-],
 "b": 208200
 },
 {
@@ -6583,9 +6547,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 352600
 },
 {
@@ -6825,9 +6786,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 282400
 },
 {
@@ -6845,9 +6803,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 353200
 },
 {
@@ -6885,9 +6840,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 248800
 },
 {
@@ -6905,9 +6857,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 549800
 },
 {
@@ -7031,9 +6980,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 146800
 },
 {
@@ -7417,9 +7363,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-48885"
-],
 "b": 283000
 },
 {
@@ -7657,6 +7600,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 202600
 },
 {
@@ -7919,9 +7865,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 290600
 },
 {
@@ -8434,6 +8377,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 203000
 },
 {
@@ -8607,9 +8553,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 290800
 },
 {
@@ -8682,9 +8625,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 352000
 },
 {
@@ -8701,9 +8641,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-ade06"
-],
 "b": 248000
 },
 {
@@ -8796,9 +8733,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 343400
 },
 {
@@ -9498,9 +9432,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 355800
 },
 {
@@ -9861,9 +9792,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 290400
 },
 {
@@ -9953,9 +9881,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 281600
 },
 {
@@ -10130,9 +10055,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 350600
 },
 {
@@ -10235,9 +10157,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 1161200
 },
 {
@@ -10988,9 +10907,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 345800
 },
 {
@@ -11148,6 +11064,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 203400
 },
 {
@@ -11927,6 +11846,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 203600
 },
 {
@@ -12219,9 +12141,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 255800
 },
 {
@@ -12577,9 +12496,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 151000
 },
 {
@@ -13398,9 +13314,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 321200
 },
 {
@@ -13488,9 +13401,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 344800
 },
 {
@@ -13709,9 +13619,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 149600
 },
 {
@@ -13761,9 +13668,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 148400
 },
 {
@@ -13841,9 +13745,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 342600
 },
 {
@@ -13942,9 +13843,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 292600
 },
 {
@@ -14073,9 +13971,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ibama-21-e5ce9"
-],
 "b": 207600
 },
 {
@@ -14342,9 +14237,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 1096400
 },
 {
@@ -14491,9 +14383,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 151200
 },
 {
@@ -15158,9 +15047,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 169200
 },
 {
@@ -15215,9 +15101,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 147000
 },
 {
@@ -15350,9 +15233,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 149400
 },
 {
@@ -15851,9 +15731,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 145000
 },
 {
@@ -16023,9 +15900,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 144600
 },
 {
@@ -16080,9 +15954,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 247000
 },
 {
@@ -16175,9 +16046,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 1132600
 },
 {
@@ -16546,9 +16414,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 291200
 },
 {
@@ -16617,6 +16482,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-c3"
+],
 "b": 367000
 },
 {
@@ -16987,9 +16855,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 254200
 },
 {
@@ -17080,9 +16945,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 1144400
 },
 {
@@ -17100,9 +16962,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 146600
 },
 {
@@ -17155,9 +17014,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 343800
 },
 {
@@ -17215,9 +17071,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 142200
 },
 {
@@ -17578,9 +17431,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 143800
 },
 {
@@ -18059,9 +17909,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 169400
 },
 {
@@ -18079,9 +17926,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 1162600
 },
 {
@@ -18272,9 +18116,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
-"bas": [
-"a-mp-pi-18-a7934"
-],
 "b": 172400
 },
 {
@@ -18396,9 +18237,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 141800
 },
 {
@@ -18508,6 +18346,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 205200
 },
 {
@@ -18907,9 +18748,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 291800
 },
 {
@@ -19378,9 +19216,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 289000
 },
 {
@@ -19776,9 +19611,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 169000
 },
 {
@@ -19813,9 +19645,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 344400
 },
 {
@@ -20052,9 +19881,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 249200
 },
 {
@@ -20413,9 +20239,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 145800
 },
 {
@@ -20706,9 +20529,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 1144200
 },
 {
@@ -20930,9 +20750,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 141400
 },
 {
@@ -21160,9 +20977,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 150000
 },
 {
@@ -21471,9 +21285,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 147200
 },
 {
@@ -21491,9 +21302,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 255200
 },
 {
@@ -22324,9 +22132,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 550600
 },
 {
@@ -22476,9 +22281,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 143000
 },
 {
@@ -22891,6 +22693,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c1-5"
+],
 "b": 129400
 },
 {
@@ -23023,9 +22828,6 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 169600
 },
 {
@@ -23043,9 +22845,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 1094400
 },
 {
@@ -23365,9 +23164,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-7256d"
-],
 "b": 291400
 },
 {
@@ -23495,9 +23291,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 345000
 },
 {
@@ -23766,9 +23559,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 143600
 },
 {
@@ -24130,9 +23920,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 354600
 },
 {
@@ -24419,9 +24206,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 352400
 },
 {
@@ -25119,9 +24903,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 146200
 },
 {
@@ -25273,6 +25054,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-c3"
+],
 "b": 366800
 },
 {
@@ -25422,9 +25206,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 344000
 },
 {
@@ -25441,6 +25222,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 130000
 },
 {
@@ -25773,9 +25557,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 141000
 },
 {
@@ -25887,9 +25668,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 346000
 },
 {
@@ -25947,9 +25725,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 548800
 },
 {
@@ -26656,6 +26431,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 1091400
 },
 {
@@ -26729,9 +26507,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 254800
 },
 {
@@ -26834,9 +26609,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 144400
 },
 {
@@ -27016,9 +26788,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ibama-21-e5ce9"
-],
 "b": 208000
 },
 {
@@ -27298,9 +27067,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 168600
 },
 {
@@ -27318,9 +27084,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 140600
 },
 {
@@ -27464,9 +27227,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 141200
 },
 {
@@ -27933,9 +27693,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 1143800
 },
 {
@@ -27973,9 +27730,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 1161000
 },
 {
@@ -28050,9 +27804,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 168200
 },
 {
@@ -28070,9 +27821,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 168800
 },
 {
@@ -28799,9 +28547,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 355200
 },
 {
@@ -29146,9 +28891,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 144200
 },
 {
@@ -29186,9 +28928,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 1131200
 },
 {
@@ -29679,9 +29418,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 254000
 },
 {
@@ -29828,9 +29564,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 246000
 },
 {
@@ -29920,9 +29653,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 351400
 },
 {
@@ -30460,9 +30190,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 351200
 },
 {
@@ -30518,9 +30245,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 247800
 },
 {
@@ -30612,6 +30336,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 202800
 },
 {
@@ -31857,9 +31584,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 342800
 },
 {
@@ -31877,9 +31601,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 140400
 },
 {
@@ -31897,9 +31618,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 292200
 },
 {
@@ -31934,6 +31652,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 204800
 },
 {
@@ -32240,9 +31961,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 322400
 },
 {
@@ -32300,9 +32018,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 289600
 },
 {
@@ -32336,6 +32051,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 205400
 },
 {
@@ -32517,9 +32235,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 344600
 },
 {
@@ -33195,9 +32910,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 143200
 },
 {
@@ -33330,6 +33042,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 130400
 },
 {
@@ -33632,6 +33347,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 130200
 },
 {
@@ -33859,9 +33577,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 549000
 },
 {
@@ -33898,9 +33613,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 343600
 },
 {
@@ -34230,9 +33942,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 10,
-"bas": [
-"a-pref-joinville-22-48885"
-],
 "b": 254400
 },
 {
@@ -34405,9 +34114,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 355400
 },
 {
@@ -34597,9 +34303,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e54d0"
-],
 "b": 168400
 },
 {
@@ -34708,9 +34411,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 354000
 },
 {
@@ -34747,9 +34447,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-7256d"
-],
 "b": 291600
 },
 {
@@ -34839,9 +34536,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 351600
 },
 {
@@ -35134,9 +34828,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 142400
 },
 {
@@ -36532,6 +36223,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 204600
 },
 {
@@ -36792,9 +36486,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 145400
 },
 {
@@ -36958,9 +36649,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 550400
 },
 {
@@ -37296,9 +36984,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 246800
 },
 {
@@ -37413,9 +37098,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 322600
 },
 {
@@ -38248,9 +37930,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 548600
 },
 {
@@ -38305,9 +37984,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 10,
-"bas": [
-"a-pref-joinville-22-48885"
-],
 "b": 1132800
 },
 {
@@ -38361,9 +38037,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 289800
 },
 {
@@ -38556,6 +38229,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 203800
 },
 {
@@ -38633,9 +38309,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 353000
 },
 {
@@ -38731,6 +38404,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 204200
 },
 {
@@ -38823,9 +38499,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 342400
 },
 {
@@ -38961,9 +38634,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 150200
 },
 {
@@ -39201,6 +38871,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c1-5"
+],
 "b": 129600
 },
 {
@@ -39485,9 +39158,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-48885"
-],
 "b": 282800
 },
 {
@@ -40137,6 +39807,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 1091000
 },
 {
@@ -40244,6 +39917,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 131000
 },
 {
@@ -40316,9 +39992,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 291000
 },
 {
@@ -40471,9 +40144,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 550000
 },
 {
@@ -41005,9 +40675,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 345400
 },
 {
@@ -41104,9 +40771,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-13e5c"
-],
 "b": 549600
 },
 {
@@ -41239,9 +40903,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 550800
 },
 {
@@ -41838,9 +41499,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 353800
 },
 {
@@ -42354,9 +42012,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 321400
 },
 {
@@ -42467,9 +42122,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 352800
 },
 {
@@ -42507,9 +42159,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 289200
 },
 {
@@ -42780,9 +42429,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 1151400
 },
 {
@@ -42960,9 +42606,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 149000
 },
 {
@@ -43392,9 +43035,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 352200
 },
 {
@@ -43431,9 +43071,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 254600
 },
 {
@@ -43604,9 +43241,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 351000
 },
 {
@@ -43926,9 +43560,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 145200
 },
 {
@@ -44154,9 +43785,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 150400
 },
 {
@@ -44209,9 +43837,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 322200
 },
 {
@@ -44420,9 +44045,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 281800
 },
 {
@@ -44459,9 +44081,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 289400
 },
 {
@@ -44519,9 +44138,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 145600
 },
 {
@@ -45351,6 +44967,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 1091200
 },
 {
@@ -45428,9 +45047,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 142800
 },
 {
@@ -45731,9 +45347,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 143400
 },
 {
@@ -45770,9 +45383,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-7256d"
-],
 "b": 344200
 },
 {
@@ -45934,9 +45544,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 282600
 },
 {
@@ -45954,9 +45561,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 248200
 },
 {
@@ -46451,9 +46055,6 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
-"bas": [
-"a-pref-sao-cristovao-se-23-e5ce9"
-],
 "b": 282000
 },
 {
@@ -46619,9 +46220,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 548400
 },
 {
@@ -46812,9 +46410,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 245800
 },
 {
@@ -47152,9 +46747,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 148200
 },
 {
@@ -47339,9 +46931,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 142600
 },
 {
@@ -47486,9 +47075,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 1143600
 },
 {
@@ -47881,9 +47467,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 247400
 },
 {
@@ -48324,9 +47907,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-ade06"
-],
 "b": 247600
 },
 {
@@ -48713,9 +48293,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 353400
 },
 {
@@ -48964,9 +48541,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 167800
 },
 {
@@ -49458,9 +49032,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 343200
 },
 {
@@ -49478,9 +49049,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 354400
 },
 {
@@ -49956,6 +49524,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-b4c76"
+],
 "b": 204400
 },
 {
@@ -50655,9 +50226,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 290200
 },
 {
@@ -50907,9 +50475,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 150800
 },
 {
@@ -51440,9 +51005,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 248400
 },
 {
@@ -51460,9 +51022,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 355000
 },
 {
@@ -51542,9 +51101,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 292000
 },
 {
@@ -51683,9 +51239,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 351800
 },
 {
@@ -51890,9 +51443,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 148000
 },
 {
@@ -52232,9 +51782,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 248600
 },
 {
@@ -52338,9 +51885,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ibama-21-e5ce9"
-],
 "b": 207800
 },
 {
@@ -52514,9 +52058,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 255600
 },
 {
@@ -52589,9 +52130,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 246600
 },
 {
@@ -52719,9 +52257,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ibama-21-e5ce9"
-],
 "b": 207400
 },
 {
@@ -52928,9 +52463,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 322000
 },
 {
@@ -52988,9 +52520,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 151400
 },
 {
@@ -53522,9 +53051,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 253800
 },
 {
@@ -53804,9 +53330,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-13e5c"
-],
 "b": 549400
 },
 {
@@ -54035,6 +53558,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c2-11"
+],
 "b": 130600
 },
 {
@@ -54177,9 +53703,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 141600
 },
 {
@@ -54308,9 +53831,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 292400
 },
 {
@@ -54838,9 +54358,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 355600
 },
 {
@@ -55191,9 +54708,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 150600
 },
 {
@@ -55329,9 +54843,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 1144000
 },
 {
@@ -55710,9 +55221,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-13e5c"
-],
 "b": 549200
 },
 {
@@ -56550,9 +56058,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 551000
 },
 {
@@ -56791,9 +56296,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 146400
 },
 {
@@ -56926,9 +56428,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 142000
 },
 {
@@ -57022,9 +56521,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 149200
 },
 {
@@ -57097,9 +56593,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 350800
 },
 {
@@ -57692,9 +57185,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 255400
 },
 {
@@ -58018,6 +57508,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
+"bas": [
+"a-abin-17-c1-5"
+],
 "b": 129000
 },
 {
@@ -58167,9 +57660,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 345600
 },
 {
@@ -58452,9 +57942,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-dataprev-23-b7e72"
-],
 "b": 290000
 },
 {
@@ -58604,9 +58091,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 20,
-"bas": [
-"a-pref-joinville-22-e5ce9"
-],
 "b": 255000
 },
 {
@@ -59298,9 +58782,6 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
-"bas": [
-"a-mp-to-24-servidor-b7e72"
-],
 "b": 343000
 },
 {
@@ -59426,9 +58907,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-e5ce9"
-],
 "b": 354800
 },
 {
@@ -60014,9 +59492,6 @@
 "car": "Prefeituras",
 "uf": "Bahia",
 "total": 30,
-"bas": [
-"a-pref-camacari-ba-23-6b0a9"
-],
 "b": 321600
 },
 {
@@ -60091,9 +59566,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 144000
 },
 {
@@ -60777,9 +60249,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-emap-18-e5ce9"
-],
 "b": 169800
 },
 {
@@ -61149,9 +60618,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-cachoeiro-24-adm-48885"
-],
 "b": 353600
 },
 {
@@ -61185,9 +60651,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-48885"
-],
 "b": 149800
 },
 {
@@ -61205,9 +60668,6 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
-"bas": [
-"a-ebserh-18-assistencial-e5ce9"
-],
 "b": 144800
 },
 {
@@ -61371,9 +60831,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-trt8-22-686c3"
-],
 "b": 249000
 },
 {
@@ -62014,9 +61471,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-sesau-al-26-7f8e8"
-],
 "b": 550200
 },
 {
@@ -101568,7 +101022,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_engenharia_mecanica_percriem_tipo_1.pdf",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rio de Janeiro",
-"total": 99,
+"total": 100,
 "b": 617000
 },
 {
@@ -101976,7 +101430,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Amapá",
-"total": 79,
+"total": 80,
 "b": 763400
 },
 {

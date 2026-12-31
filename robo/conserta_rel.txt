@@ -1,132 +1,44 @@
-11401 questões em 1720 provas
-10869 recorte a conferir
-133 palavras coladas
+17 questões em 14 provas
 122 saiu: texto só no caderno que traz a resposta
-88 enunciado cortado
 39 saiu: depende da figura
-24 palavras partidas
-21 fórmula perdida
 20 saiu: fórmula perdida
-18 enunciado curto
-17 buraco na numeração
-13 alternativa vazia ou repetida
-13 alternativa cortada
+13 buraco na numeração
+12 fórmula perdida
+11 olhar
 9 saiu: alternativa
-9 fórmula partida
+7 fórmula partida
 4 saiu: fórmula partida
-1 faltam questões: a prova toda
+4 recorte a conferir
+2 palavras partidas
 1 saiu: enunciado cortado
+1 alternativa vazia ou repetida
+1 alternativa cortada
 
-== palavras partidas
-a-pref-sao-cristovao-se-19-prof-c7 #89 'e refugiados em um campo de refugiados de Calais. A respeito das ideias e informações do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. The vocabulary used in recipes can be anticipated.'
-a-pref-sao-cristovao-se-19-prof-c7 #91 'is. A respeito das ideias e informações do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. The pronoun “It”, in the sentence “It was very primitive” (R.17) refers to the Sudanese cooking.'
-a-abin-17-c2-3 #68 'xpressão a seguir especifica que: 1 será adicionado a x , se x for maior que 0; 1 será subtraído de x , se x for menor que 0; o valor de x será mantido, se x for igual a zero. Se (x > 0) então x++; senão if (x < 0) x-- ;'
-a-pref-sao-cristovao-se-19-prof-c7 #94 'dos em um campo de refugiados de Calais. A respeito das ideias e informações do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. The word “shopping” (R.28) is an adjective in the sentence.'
-a-pref-saoluis-16-c1 #45 'inante, podendo contribuir para amenizar a seletividade social. há uma subordinação entre a cultura erudita e a cultura popular. os conteúdos são constituídos de realidades exteriores ao aluno, sendo um saber artificial.'
-a-mpe-pi2011-c11 #32 'quele mês, sendo 0 # x # 21. Indicando por N x a quantidade de elementos do conjunto S x , julgue os itens a seguir. Há dois números inteiros a e b, com 0 # a # 21 e 0 # b # 21, tais que o conjunto S a 1 S b é não vazio.'
-a-abin-17-c1-3 #150 '0,5X t ! 1 + a t ! 2a t ! 1 , na qual a t e a t ! 1 representam ruídos aleatórios com média nula e variância unitária. A respeito dessa situação, julgue os itens subsequentes. A autocorrelação entre X t e X t ! 1 é nula.'
-a-pref-saoluis-16-c11 #45 ' 1 = 11, a₄ = a₃ + s₄ = 11 + 2 = 13 etc. Nesse caso, a altura do 26.º degrau — a₂₆ —, em cm, será superior a 15 e inferior a 19. superior a 19 e inferior a 23. superior a 23 e inferior a 27. superior a 27. inferior a 15.'
-a-abin-17-c1-3 #82 'uponha que o preço de x seja 200 UM (unidades monetárias), que o preço de y seja 50 UM, e que a restrição orçamentária seja igual a 1.000 UM. Nesse caso, João irá demandar 20 unidades do bem y e nenhuma unidade do bem x.'
-a-pref-sao-cristovao-se-19-prof-c7 #88 'respeito das ideias e informações do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. The refugees in the Calais camp wanted to learn English and French by means of grammar and vocabulary.'
-a-pref-sao-cristovao-se-19-prof-c7 #90 'e informações do texto precedente e de seus aspectos linguísticos, julgue os itens que se seguem. The cooking recipes are authentic materials that allow, among other things, the work with word pronunciation in classroom.'
-a-sds-pe-16-cientifica-c10 #59 'Métodos de controle físicos baseados em calor podem lisar bactérias liberando endotoxinas, endotoxinas essas que, por serem resistentes ao calor, constituem risco potencial, mesmo em líquidos esterilizados em autoclaves.'
-a-sds-pe-16-cientifica-c11 #60 '! Assinale a opção que corresponde à forma pós-fixa da expressão infixa ( a * b - ( c + d ) ) * ( e + f ) . (a b) - (c d) + +(e f) + a b * c d + + e f + * a b * c d + - e f + * a b * c d + e f + - * a b c d e f * + - + *'
-a-tc-df-20-ace-c384c #109 'seguir. A apresentação de um balanço patrimonial com saldo na conta a tiv o d ife rid o , em 3 1 /1 2 /2 0 1 9 , não d e m o n s tr a incompatibilidade com as normas vigentes, desde que submetido à análise de impairment.'
-== enunciado cortado
-a-tj-se-14-servidor-c1 #81 ' π nome (σ (processo.codigo=1010) v (codadv=advogado.codigo) ) (processo × advogado)) corresponde ao comando SQL abaixo. select nome from processo cross join advogado where processo.codigo=1010 and codadv=advogado.codigo'
-a-tj-se-14-servidor-c14 #107 'm relação à inferência para os parâmetros de modelos de regressão linear, julgue os seguintes itens. Se o coeficiente de inclinação da reta de um modelo de regressão linear simples pode ser escrito como em que para então'
-a-stm-17-analista-tecnico-c5 #82 'oqueosdadosseguemuma distribuiçãonormal,julgueositenssubsequentes. Uma forma de verificar a normalidade dos dados seria pelo testedeKolmogorov-Smirnov,calculando-seovalorcrítico, para n pequeno (n < 10), pela aproximação'
-a-stm-17-analista-tecnico-c10 #88 'Acerca de Bootstrap e Javascript, julgue os próximos itens. Utilizando-se o Bootstrap, a expressão a seguir insere o ícone no leiaute. <span class="glyphicon-search"></span>'
-a-mpe-pi2011-c11 #35 'N₄\njulho de 2011 é igual a .\n21 Se cada servidor que não faltou ao trabalho em nenhum dia útil de julho de 2011 ganhasse um dia de folga nos primeiros cinco dias úteis de janeiro de 2012, e se N₀ = 10, então'
-a-abin-17-c3-2 #49 ' 3 V F V 4 F F V 5 V V F 6 F V F 7 V F F 8 F F F Julgue os itens que se seguem, completando a tabela, se necessário. Na tabela, a coluna referente à proposição lógica P v (Q w R), escrita na posição horizontal, é igual a'
-a-stm-17-analista-tecnico-c1-2 #17 'so, adequado para compor uma redação oficial. No momento que o infrator se apresenta ou é recapturado em 10 dias, é desclassificado para o art. 187 do CPM, a deserção especial prevista no art. 190 do mesmo diploma legal,'
-a-pref-jp-17-cgm-c1 #86 ' variação patrimonial diminutiva Natureza da informação: orçamentária D 6.2.2.1.3.02.xx crédito empenhado em liquidação C 6.2.2.1.3.01.xx crédito empenhado a liquidar De acordo com os procedimentos contábeis patrimoniais'
-a-abin-17-c1 #83 'o afirmar que, no código I, foi realizada obfuscação, ou ofuscação, que tem, entre outros objetivos, o de tornar o código mais difícil de ser lido mediante a utilização de técnicas como mudar nomes de variáveis. código I'
-a-tre-rj-12-a1036 #7 'ue remete a ideia de soberania popular constitui uma unidade, e não, a soma de indivíduos. Jurídica e constitucionalmente, a representação “representa” o povo (e não, todos os indivíduos). Além disso, não há propriamente'
-a-stm-17-analista-tecnico-c10 #82 'Em relação aos fundamentos de PHP 5, julgue os itens a seguir. Em CSS, comentários são inseridos como na seguinte forma. /* comentário */'
-a-pc-al-12-8115d #15 ' “Como garantiam o domínio sobre a Índia, os ingleses não se opuseram à penetração francesa na Ásia” (R.12): Porque garantiam o domínio da Índia, a Inglaterra não se posicionou contra a presença francesa na Ásia'
-a-mpe-pi2011-c11 #34 'o S x , julgue os itens a seguir. Se os conjuntos S₀ , S₁ , S₂ , S₃ e S₄ forem não vazios, então a probabilidade de um servidor da repartição, selecionado ao acaso, ter faltado ao serviço no máximo 4 dias úteis no mês de'
-a-stm-17-analista-tecnico-c10 #106 ' comandos usados na ferramenta SVN, muito utilizada para manter cópia e controle de modificação de códigos em ambientes de desenvolvimento Linux. O comando a seguir lista a raiz de um projeto. svn list <servidor/caminho>'
-== palavras coladas
-a-abin-17-c2-4 #149 'Considerandocriptossistemasdechavepública,julgueositensa seguir. OalgoritmoDH(Diffie-Hellman)efetuatrocadechavesenão suportaassinaturadigital.'
-a-stm-17-analista-tecnico-c5 #80 'e, a partir do teste de independência entre as referidas variáveis, o valor calculado da estatística qui-quadrado for superior a 60, então será correto concluir com 95% de confiançaqueexisteassociaçãoentreessasvariáveis.'
-a-abin-17-c2-4 #88 'rizada diferenciável de R3 definida por:\nem que t 0 R indica o tempoemsegundos,easdistânciassãodadasemmetros. Considerando essa situação hipotética, julgue os itens que se seguem. Otraçodacurvac(t)estácontidoemumplanoR3.'
-a-stm-17-analista-tecnico-c5 #71 ' a seguir, considerando que, para a distribuição normal padrão Z, P(Z>1,28)=0,10;P(Z>1,645)=0,05;eP(Z>1,96)=0,025. O teste t de Student seria apropriado para testar se, nesse tribunal,pémaiorque50%,com29grausdeliberdade.'
-a-stm-17-analista-tecnico-c5 #86 'ue x 1 , þ ,x n representem as réplicas de X e que e sejam as estimativasdosparâmetrosdomodelo,julgueositensaseguir. Nométododemínimosquadrados,acondiçãodeestimativas nãoviesadassignificaqueoserrosterãovariânciapositiva.'
-a-stm-17-analista-tecnico-c5 #118 '.000 2.000 – – Considerandoqueoobjetivodoestudosejaestimarotempomédio populacional(emanos)deguardadosautosfindos,julgueositens aseguir. O erro padrão referente à estimação do tempo médio x no estratoDfoimenorouiguala0,1.'
-a-abin-17-c2-4 #137 'Comrelaçãoaprotocolosealgoritmoscriptográficos,julgueos itensseguintes. ComoalgoritmoRSA,éinviável,pormeiocomputacional, determinar a chave de decriptação conhecendo apenas o algoritmodecriptografiaedachavedeencriptação.'
-a-abin-17-c2-4 #118 'uem,relativosaanálisemultivariada. Emumaanálisedecomponenteprincipal(PCA),oprimeiro componenteprincipalseráaqueledeterminadopeloautovetor domaiorautovalorentreaquelesdamatrizdevariânciase covariânciasdoconjuntoemanálise.'
-a-stm-17-analista-tecnico-c5 #109 ',U(uniformenointervalo[0,1])e Q(qui-quadrado,comkgrausdeliberdade). Considerando que Y, U e Q sejam mutuamente independentes, julgueospróximositens. A transformação proporciona uma realização da distribuiçãonormalpadrão.'
-a-abin-17-c2-4 #146 'Arespeitodemodosdeoperaçãodecifra,julgueositensquese seguem. Os blocos de bites de texto claro são independentemente codificados,utilizando-sechavesdistintaseinéditas.'
-a-pref-saoluis-16-c20 #65 'vectoeletronistagmografia, é possível colher dados sugestivos de lesão periférica ou central. A calibração dos movimentos oculares é utilizada para avaliar a coordenação dos movimentos oculares como regular ou irregular.'
-a-abin-17-c2-4 #64 '+y), econsiderando,ainda,queasmatrizesassociadasàstransformações P e T nas bases canônicas sejam indicadas, respectivamente, porPeT,julgueositensqueseseguem. AimagemdatransformaçãoTéumsubespaçovetorialdeR 3 comdimensão2.'
-a-stm-17-analista-tecnico-c5 #59 'ntes,seguindoumamesmadistribuiçãoY,cuja funçãodeprobabilidadeéP(Y=y)=0,1×0,9 y ,paray=0,1,2,..., julgueosseguintesitens. Se E[T] = quantidade média de clientes atendidos em cada minutoporessesdoisempregados,entãoE[T]<17.'
-a-stm-17-analista-tecnico-c5 #119 'lgueositens aseguir. No desenho amostral em tela há duas unidades amostrais: a primeira (unidade primária) corresponde à classe de cada processo, e a segunda (unidade secundária) refere-se a auto findopresentenalistagem.'
-== enunciado curto
-a-abin-17-c2-7 #132 'A EaD é considerada um modelo pedagógico.'
-a-stm-17-analista-tecnico-c5 #65 'rocesso judicial sem julgamentodeméritoé ,emqueoseventos e sãoeventosmutuamenteexcludentesedenotam,respectivamente, oseventoscomplementaresdoseventosAeB. Comreferênciaa essasituaçãohipotética,julgueositensquese seguem. .'
-a-tj-se-14-servidor-c14 #71 'Considerando que X seja uma variável aleatória contínua, tal que E(X) = 1 e E(X² ) = 4, julgue os itens seguintes. Var(X) = 2.'
-a-pref-sao-cristovao-se-19-prof-c8 #54 'CONHECIMENTOS Considerando as propriedades e as operações fundamentais dos números inteiros, racionais, irracionais e reais, julgue os itens a seguir. .'
-a-abin-17-c2-4 #116 'smínimosquadrados, encontrou, a partir de 20 amostras, os seguintes somatórios (calculadossobreosvintevaloresdecadavariável): 3X=300;3Y=400;3X2=6.000;3Y2=12.800e3(XY)=8.400 Apartirdessesresultados,julgueositensaseguir. .'
-a-tj-se-14-servidor-c14 #73 'Considerando que X seja uma variável aleatória contínua, tal que E(X) = 1 e E(X² ) = 4, julgue os itens seguintes. P(X > 4) .'
-a-abin-17-c2-7 #135 'A EaD é considerada um recurso de instrução.'
-a-abin-17-c2-4 #99 'edistribuiçãodavariávelYéexpressa porp(y)=P(Y=y)=0,5y+1,paray0{0,1,2,þ};adistribuição condicionaldeXdadoYép(x*y)=P(X=x*Y=y)=[1!p(y)]×p(y)x, parax0{0,1,2,þ}. Comreferênciaaessasvariáveis,julgueospróximositens. P(X=0)>0,6.'
-a-abin-17-c2-4 #100 'tribuiçãodavariávelYéexpressa porp(y)=P(Y=y)=0,5y+1,paray0{0,1,2,þ};adistribuição condicionaldeXdadoYép(x*y)=P(X=x*Y=y)=[1!p(y)]×p(y)x, parax0{0,1,2,þ}. Comreferênciaaessasvariáveis,julgueospróximositens. P(X=0,Y=1)<0,5.'
-a-stm-17-analista-tecnico-c5 #67 'rocesso judicial sem julgamentodeméritoé ,emqueoseventos e sãoeventosmutuamenteexcludentesedenotam,respectivamente, oseventoscomplementaresdoseventosAeB. Comreferênciaa essasituaçãohipotética,julgueositensquese seguem. .'
-a-cpnuje-24-c2a5e #1 ' voto.'
-a-stm-17-analista-tecnico-c5 #56 'doque,nessasituaçãohipotética,Y 1 eY 2 sejamvariáveis aleatóriasindependentes,seguindoumamesmadistribuiçãoY,cuja funçãodeprobabilidadeéP(Y=y)=0,1×0,9 y ,paray=0,1,2,..., julgueosseguintesitens. AvariânciadeYéinferiora87.'
-a-abin-17-c2-4 #75 'epresentaoconjuntodosinteirosmódulon equeM n representaoconjuntodasmatrizesquadradasn×n,cada umcomasoperaçõesdeadiçãoemultiplicaçãousuais,julgueos itensseguintes,arespeitodaálgebradecorpos,anéisegrupos. OanelZ₂ éumcorpo.'
-a-abin-17-c2-4 #117 ', a partir de 20 amostras, os seguintes somatórios (calculadossobreosvintevaloresdecadavariável): 3X=300;3Y=400;3X2=6.000;3Y2=12.800e3(XY)=8.400 Apartirdessesresultados,julgueositensaseguir. ParaX=10,aestimativadeYé =12.'
-== fórmula perdida
-a-caesb-24-c7 #69 'potência disponível nos terminais da antena de recepção é inferior a 1,00 nW. superior a 1,00 nW e inferior a 2,00 nW. superior a 2,00 nW e inferior a 3,00 nW. superior a 3,00 nW e inferior a 4,00 nW. superior a 4,00 nW.'
-f-tjpi-7ff67 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-a-trt8-13-c2 #29 'elha trapezoidal. IV― treliça confeccionada com tubos metálicos h = 1,00 m. V ― pilar de concreto. I ― calha de chapa \uf023 18 galvanizada de 25 cm x 30 cm. II ― terça: perfil C dobrado a frio de 10 cm x 20 cm a cada 5,00 m.'
-f-tjpi-81a4e #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-807b8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-inea13-a5029 #62 ' Para estimar o parâmetro \uf06c\uf020de uma distribuição Poisson, uma amostra aleatória X₁ , X₂ , ..., X₁₀₀ , de tamanho 100, foi obser‐     '
-a-caesb-24-c9 #38 ' transferência de calor por convecção é de 10 W/m² \uf0d7K. A temperatura T s na superfície da face ABCD é uniforme. Com base nas informações precedentes, é correto afirmar que T s é igual a 10 °C. 20 °C. 30 °C. 40 °C. 50 °C.'
-f-tjpi-968a8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-a-tc-df-20-ace-0f5b8 #60 'Tendo como referência essa situação hipotética, e considerando que o desvio padrão populacional da distribuição das idades seja igual a 2 anos, julgue os itens que se seguem. A variância do estimador X é inferior a 0,04.'
-f-tjpi-d4300 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-a-tce-ro-13-c3 #22 '+D3/3 \uf0ab\ndigitar e teclar . Com base na figura acima, que mostra uma janela do Word 2010 contendo um documento em processo de edição, julgue os próximos itens. No documento em edição, ao clicar-se entre as letras a e t da'
-f-tjpi-1e1e1 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-a-tce-ro-13-c3 #23 'to à palavra Relatório e ao número 2013 , é suficiente realizar a seguinte sequência de ações: selecionar a palavra Relatório , clicar o botão , clicar o botão e, finalmente, clicar entre dois algarismos do número 2013 .'
-a-tc-df-20-ace-0f5b8 #61 'm apreço, (x₁ , ... , x₁₀₀ ) representa uma possível realização de X₁ , ... , X₁₀₀ e se P(X₁ = x₁ , ... , X₁₀₀ = x₁₀₀ ) denota sua probabilidade de ocorrência, é correto afirmar que P(X₁ = x₁ , ... , X₁₀₀ = x₁₀₀ ) = 0,1.'
 == alternativa vazia ou repetida
-a-pref-saoluis-16-c11 #63 'es corre com velocidade V e a tartaruga, com velocidade . Se Aquiles inicia a corrida na posição inicial P = 0 e a tartaruga, em vantagem, na posição P = d > 0, então Aquiles alcançará a tartaruga na posição . d. . 2d. .'
-a-sds-pe-16-cientifica-c14 #98 ' Considerando-se as informações do texto 11A5BBB, é correto afirmar que a densidade de um elemento químico de número de massa A, em unidades de massa atômica u, é dada por . . . . .'
-a-sds-pe-16-cientifica-c7 #41 ' A partir do circuito apresentado e das correntes de malha nele indicadas, assinale a opção que apresenta a equação matricial cuja solução fornece o valor correto dessas correntes. q = q = q = q = q ='
-a-sds-pe-16-cientifica-c7 #79 'nsão nominal. Considerando-se essas informações e a ocorrência de uma falta monofásica no barramento do sistema, assinale a opção que apresenta corretamente, em kA, a corrente de curto-circuito fase-terra. 30 10 10 20 20'
-a-trt8-15-c6 #7 ' A figura abaixo representa corretamente o circuito equivalente para a porta. Se a entrada a for 1 e a entrada b for 1, então a saída Y será 0. A figura abaixo representa corretamente o circuito equivalente para a porta.'
-a-sds-pe-16-cientifica-c14 #55 'a para 350 K. Em seguida, a temperatura desse gás subiu para 375 K devido a um processo isovolumétrico. Nesse caso, após esses processos, a razão entre o módulo do trabalho e o calor transferido a esse gás é 2. 1. . 4. .'
-f-smejaboatao23-37fa3 #55 'adarias. Amazônico – Cerrado – Mares de Morros – Caatinga. Amazônico – Mares de Morros – Caatinga - Araucárias. Mares de Morros – Cerrado – Caatinga – Pradarias. Cerrado – Araucária – Mata Atlântica – Floresta Amazônica.'
 a-emprel-23-c4-2 #47 ' Se uma mensagem de texto encriptada for enviada de um usuário para um usuário pela Internet, utilizando um sistema   '
-a-sds-pe-16-cientifica-c7 #48 't. Se , o latch estará no estado set e as saídas serão dadas por . Se , a saída do latch permanecerá inalterada. Se , o latch estará no estado reset e será, portanto, zerado. Se , a saída do latch permanecerá inalterada.'
-a-pref-saoluis-16-c11 #46 ' No azulejo mostrado no texto 11A2BBB, a tangente do ângulo em C no triângulo BCE é igual a . . . . .'
-a-sds-pe-16-cientifica-c7 #42 ' A transadmitância de curto-circuito, em siemens, do circuito elétrico linear de duas portas apresentado na figura, também conhecido como quadripolo, é igual a . . 1. . .'
-a-sds-pe-16-cientifica-c14 #95 '!! No modelo de Bohr de quantização das órbitas eletrônicas, o menor raio permitido é r₁ = 0,53 Å. Assim, a razão entre as órbitas permitidas r n e r₁ , ou seja, , sendo n um inteiro positivo, é igual a n² . n. . . n 3 .'
-a-sds-pe-16-cientifica-c8 #60 ' A relação correta entre as taxas de variações das concentrações das espécies envolvidas na reação apresentada no texto 5A3AAA, desconsiderando a ocorrência de intermediários, é . . . . .'
-== alternativa cortada
-a-trt8-13-c6 #43 'ça do trabalho. Os limites de tolerância para os agentes biológicos estão bem estabelecidos no PPRA. O uso de EPI tem sempre preferência em relação às medidas de proteção coletiva para controle de riscos identificados no'
-a-sds-pe-16-cientifica-c6 #96 'tratação de serviço externo de fiscalização para obras públicas. errada, pois somente engenheiro civil ou arquiteto podem fiscalizar tecnicamente a referida obra. certa, desde que o engenheiro agrônomo possua registro no'
-a-trt7-17-analista-tecnico-c5 #51 ' dos AINE, que são apenas sintomáticos, os anti-inflamatórios esteroides alteram a evolução da doença. Quanto à eficácia, os anti-inflamatórios esteroides suplantam os AINE e são recomendados em casos não responsivos com'
-a-trt8-15-c3 #29 'eve ser elaborado e executado por profissional legalmente habilitado na área de segurança do trabalho. Exigem-se de todos os estabelecimentos, independentemente do número de trabalhadores, a elaboração e o cumprimento do'
-a-pref-saoluis-16-c12 #35 'rem no desenvolvimento neuropsicomotor. Os fatores que determinam susceptibilidade ao atraso no DNPM podem ser de natureza biológica, social e familiar ou ambiental. A pobreza é considerada um fator de risco ao atraso do'
-a-trt8-15-c6 #16 ' seguir representam dois sinais lineares e invariantes no tempo. Nesse caso, o resultado da convolução x(n) × h(n) é corretamente representado pela figura a seguir. O sistema linear e invariante no tempo representado por'
-tcu-15-procurador #3 'atos estranhos ao exercício de suas funções. É de observância obrigatória para o controle abstrato de constitucionalidade instituído nos estados a norma da CF que estabelece o rol de legitimados para propor ADI perante o'
-tj-pa-19-juiz #70 'manda autorização judicial, sob pena de declaração da nulidade absoluta da investigação criminal. não demanda autorização judicial, assim como as requisições de investigação contra autoridades com prerrogativa de foro no'
-mp-rr-17-promotor #72 'responsabilidade ou crime comum, conforme o autor da infração esteja ou não exercendo mandato eletivo. pode dar causa a persecução penal contra pessoa jurídica. praticado por juiz de TRE será julgado originariamente pelo'
-a-trt8-15-c14 #7 ' pública direta. A proibição de nomear parentes para ocupar cargos comissionados na administração pública é expressão da aplicação do princípio da moralidade. O princípio da publicidade não está expressamente previsto na'
-a-trf1juiz2011-9b640 #43 'al do mandado de segurança coletivo, de relação nominal e endereço dos associados substituídos. Caso o dano ocorrido abranja mais de uma localidade ou seja de âmbito nacional, a ação civil pública terá de ser proposta no'
-a-pref-saoluis-16-c14 #61 ' sinais referentes a duração em horas: HORA-DOIS e HORA-TRÊS, por exemplo. O sinal AÇOUGUE é um sinal monomorfêmico. A incorporação da negação é um processo produtivo na formação de novos sinais, como ocorre em NÃO-TER e'
-pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
+== palavras partidas
+tc-df-26-analista #79 'n×0,9 n\nx i x i\nx ̅ = ∑ + ∑\nn n\ni=1 i=n×0,9 + 1\n100 70\nx ̅ > 0,9 × n × +0,1 × n × = 97.\nn n\nLogo, x ̅ > 97. O desvio padrão dos preços observados no levantamento é igual a R$ 130.'
+a-seduc-pi-25-professor-c4 #31 'xicana las palabras ‹‹Nacieron›› y ‹‹amaneció›› se encuentran, respectivamente, en pretérito perfecto y futuro perfecto. futuro y condicional. subjuntivo y pretérito. imperativo y pluscuamperfecto. presente e imperfecto.'
+== fórmula perdida
+f-tjpi-d4300 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-807b8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-81a4e #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-042aa #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-inea13-a5029 #62 ' Para estimar o parâmetro \uf06c\uf020de uma distribuição Poisson, uma amostra aleatória X₁ , X₂ , ..., X₁₀₀ , de tamanho 100, foi obser‐     '
+f-alero25-fbf2c #65 ' Se X₁ , X₂ ,..., X n é uma amostra aleatória simples de uma distribuição Normal com média \uf06d e variância \uf073 2 , então a variável 𝑋 𝑖 − \uf06d     '
+f-tjpi-cf952 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-1e1e1 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-968a8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-7ff67 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-32611 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+f-tjpi-a876e #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
 == fórmula partida
-f-prefsjceducacao25-aef20 #56 ' 30−2𝑥     '
-f-prefsjceducacao25-aef20 #49 ' 𝑥 3 −𝑥 2 −4𝑥+4     '
 f-epe22-f410c #69 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
 f-epe22-e7301 #60 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
-f-prefsjc-educacao23-24b89 #45 ' 𝑛     '
 f-epe22-a764b #37 ' O valor de ∞ −2𝑥     '
-f-smejaboatao23-05a1d #56 ' Seja 𝑄 = 101,111. .. uma dízima periódica e 𝑅 a centésima parte 𝑄−𝑅 de 𝑄. O valor de vale 99 999 . 10 1001 . 10 1000 . 90 1001 . 90 1001 . 99'
-f-smejaboatao23-05a1d #55 'escrita pelas seguintes equações paramétricas:\n𝑥 =3−𝑘 { 𝑦 = 2𝑘 + 1 com 𝑘 ∈ ℝ. 𝑧 =𝑘+2 Assinale a opção que indica um plano perpendicular a 𝑟. 𝑥 − 𝑦 − 2𝑧 = 0. 3𝑥 + 2𝑦 + 𝑧 = 1. 𝑥 + 𝑦 + 𝑧 = 2. 𝑥 − 2𝑦 − 𝑧 = 4. 2𝑥 − 𝑦 + 𝑧 = 5.'
 f-seadap-peritos22-d9814 #47 ' A tensão de saída 𝑣 𝑜 de um amplificador é 𝑣 𝑜 = 6,3 + 4,5𝑣 𝑖 −     '
+f-prefsjceducacao25-aef20 #49 ' 𝑥 3 −𝑥 2 −4𝑥+4     '
+f-prefsjc-educacao23-24b89 #45 ' 𝑛     '
+f-prefsjceducacao25-aef20 #56 ' 30−2𝑥     '
+== alternativa cortada
+pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
