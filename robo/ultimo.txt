@@ -1,32 +1,30 @@
-Rodou em 30/12/2026 23:56
-193 editais, 13 novos, 109 com link direto
+Rodou em 31/12/2026 06:57
+190 editais, 1 novos, 108 com link direto
 
 == Bancas
 CEPASF: 2
-CMM: 3
+CMM: 2
 Cebraspe: 16 páginas
 Cebraspe: 36 páginas
 Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
-DOU: 4 dias, 0 editais abertos para leitura
-Diário Oficial da União: 0
+DOU: 4 dias, 3 editais abertos para leitura
+Diário Oficial da União: 1
 Diários municipais: 10 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
 FURB: 6
-Facet: 1
+Facet: 2
 Fadesp: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação de Amparo e Desenvolvimento da Pesquisa 2026 - FADESP FADESP - Fundação de Amparo e Desenvolvimento da Pesquisa Acessar o conteúdo 
 Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 1 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
 Fênix: 1
-GL Consultoria: 6
+GL Consultoria: 5
 IBDO: 1
 ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
@@ -39,7 +37,7 @@ Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 8
 MB Gestão Pública: 0
-MS Concursos: 36 endereços, 35 lidos, 15 aproveitados
+MS Concursos: 36 endereços, 35 lidos, 14 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
 RBO: 5 endereços, 3 lidos, 0 aproveitados
@@ -55,23 +53,11 @@ página IESES: 0
 página Instituto AOCP: 0
 página Instituto Mais: 27
 página Instituto Unicampo: 0
-página MS Concursos: 15
+página MS Concursos: 14
 página RBO: 0
 
 == Novos
-GO fed | UFG (Faculdade de História) | Professor substituto (História Moderna e das Américas) | UFG | 2026-12-21 a 2027-01-06 | SEM PDF
-MS mun | Prefeitura de Bandeirantes (Educação) | Professor | Prefeitura | 2027-01-05 a 2027-01-07 | SEM PDF
-SP mun | Prefeitura de Lavrinhas | Professor e monitor de transporte | Instituto INDEC | 2026-12-09 a 2027-01-07 | SEM PDF
-SC est | Instituto do Meio Ambiente de Santa Catarina (IMA) | Analista e assistente de controle e fiscalização ambiental, analista de controle administrativo | FURB | 2027-01-05 a 2027-01-11 | SEM PDF
-AC mun | Prefeitura de Cruzeiro do Sul (Educação) | Professor, nutricionista, intérprete de Libras, mediador de aluno, agente administrativo e outros | Decorp | 2027-01-04 a 2027-01-11 | SEM PDF
-SC mun | Prefeitura de Balneário Camboriú | Guarda municipal | FURB | 2027-01-05 a 2027-02-03 | https://anexos-r2.selecao.net.br/uploads/342/concursos/595/anexos/fe04cced-9b57-4f58-8af2-4e523f36d6f5.pdf
-MG mun | Câmara de Laranjal |  | IBGP | 2027-01-06 a 2027-02-04 | SEM PDF
-MG mun | Prefeitura de Piedade do Rio Grande | Agente comunitário de saúde e agente de combate às endemias | Exame Consultores | 2027-01-27 a 2027-02-25 | https://anexos-r2.selecao.net.br/uploads/140/concursos/549/anexos/5dde6370-1dc5-432f-bbdf-deca74886d5e.pdf
-BA mun | Prefeitura de Serrinha | Médico, assistente social, fiscal de rendas, professor, guarda municipal, agente de trânsito e outros | IPGE | 2027-01-11 a 2027-02-28 | SEM PDF
-MG mun | Câmara de Itamonte | Contador, controlador interno, agente de contratação, auxiliar de serviços gerais e zelador | Exame Consultores | 2027-02-03 a 2027-03-04 | https://anexos-r2.selecao.net.br/uploads/140/concursos/550/anexos/2de7c694-6233-48d9-ae04-a8e3be3e2eb4.pdf
-MG mun | Prefeitura de Cambuí | Advogado | ABCP | 2027-02-04 a 2027-03-08 | https://anexos-r2.selecao.net.br/uploads/567/concursos/2880/anexos/8a92e8eb-9051-4e98-b850-39427803b07b.pdf
-MG mun | Prefeitura de Passa Quatro | Almoxarife, bombeiro, motorista, auxiliar de serviços gerais e outros | ABCP | 2027-02-04 a 2027-03-08 | https://anexos-r2.selecao.net.br/uploads/567/concursos/2879/anexos/c67f872f-89dd-4959-8f5a-1b7c27a87674.pdf
-MG mun | Câmara de Pedra do Indaiá | Contador legislativo, agente administrativo e auxiliar de serviços gerais | Exame Consultores | 2027-02-22 a 2027-03-23 | https://anexos-r2.selecao.net.br/uploads/140/concursos/547/anexos/829f4fe2-d18c-4455-a091-c238fee29968.pdf
+RN mun | Câmara de Maxaranguape |  | Facet | 2026-12-31 a 2027-01-15 | https://anexos-r2.selecao.net.br/uploads/781/concursos/55/anexos/d4b2e126-dcb6-40db-b02e-3ef7f712133d.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -79,6 +65,7 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 == Faltando (pista sem confirmação oficial)
 
 == Para conferir (não foram para o site por este dado)
+Cebraspe | Defensoria Pública da União | sem estado | https://www.in.gov.br/web/dou/-/edital-dpu/gabdpgf-dpgu-n-1-de-30-de-dezembro-de-2026-753620841
 FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
@@ -188,7 +175,6 @@ MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos
 MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/54/concurso-publico-para-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp-edital-no-05-2026
 MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/55/concurso-publico-para-agente-de-transito-prefeitura-de-santana-de-parnaiba-sp-edital-no-06-2026
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/44/concurso-publico-varios-cargos-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/45/processo-seletivo-varias-funcoes-prefeitura-de-santana-de-parnaiba-sp
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/47/concurso-publico-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/49/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
 MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/50/processo-seletivo-para-professor-prefeitura-de-santana-de-parnaiba-sp
@@ -203,7 +189,6 @@ https://msconcursos.com.br/concurso/65/arquivos/ps0226/documentos/7-edital-compl
 https://msconcursos.com.br/concurso/35/arquivos/itap01/documentos/1-edital-n-o-001-2026-concurso-publico.pdf não é PDF
 https://msconcursos.com.br/concurso/36/arquivos/itap02/documentos/6-edital-complementar-n-o-03-2026-processo-seletivo.pdf não é PDF
 https://msconcursos.com.br/concurso/44/arquivos/cp0326/documentos/3-edital-de-abertura-n-03-2026-concurso-publico-retificado.pdf não é PDF
-https://msconcursos.com.br/concurso/45/arquivos/ps0326/documentos/1-edital-de-abertura-n-o-03-2026-processo-seletivo-diversas-funcoes.pdf não é PDF
 https://msconcursos.com.br/concurso/47/arquivos/cp0226/documentos/2-edital-de-abertura-n-o-02-concurso-publico-para-medico-retificado.pdf não é PDF
 https://msconcursos.com.br/concurso/48/arquivos/cris03/documentos/1-edital-n-o-02-2026-concurso-publico-cuidador-e-medico-psf-tupa.pdf não é PDF
 https://msconcursos.com.br/concurso/49/arquivos/psm0426/documentos/1-edital-de-abertura-n-o-04-2026-processo-seletivo-simplificado-medico.pdf não é PDF
