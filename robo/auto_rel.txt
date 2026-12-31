@@ -1,11 +1,12 @@
 faxina: {}
-9328 na lista, 9385 lidas, 7770 aprovadas, 446489 questões, 32930 com recorte do caderno, 48954 com a página do caderno, 9383 na leitura nova
+9400 na lista, 9457 lidas, 7792 aprovadas, 447329 questões, 32953 com recorte do caderno, 49101 com a página do caderno, 9383 na leitura nova
 477 sem o nome do cargo no caderno
 258 ERRO <HTTPError #: 'Not Found'>
 62 # itens de #; último: ; colunas #; início: ', 'linhas: ', 't
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 53 gabarito ilegível
 45 # questões de #; última: de uma dessas expressões por lingua
+42 o gabarito não diz se é o definitivo
 36  e incrementar[#] / a eficiência, a produtividade e a compet
 29 # questões de #; última: adjetivo sublinhado é classificado 
 21 # questões de #; última:  || Amazônia Azul Tecnologias de De
@@ -18,6 +19,7 @@ faxina: {}
 8 dois gabaritos para o cargo: Auditor Estadual de Controle CG
 8 # questões de #; última: o propósito do recurso SmartArt, di
 8 cargo não achado no gabarito: Analista Judiciário - Analista
+8 # questões de #
 7 <HTTPError #: 'Not Found'>
 6 cargo não achado no gabarito: Auditor Municipal de Controle 
 6 # questões de #; última: ínuo tom irônico. O segmento abaixo
@@ -59,8 +61,6 @@ Sobre essa distinção, assina
 2 dois gabaritos para o cargo: Aluno Oficial De Saúde PM- Ofic
 2 dois gabaritos para o cargo: Analista Judiciário - Área Admi
 2 cargo não achado no gabarito: Analista Judiciário - Tecnolog
-2 dois gabaritos para o cargo: Assistente de Saneamento e Gest
-2 cargo não achado no gabarito: Informação (CBO: #) - # - Turn
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'

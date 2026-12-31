@@ -1,0 +1,110 @@
+0001 Prefeitura de Gaspar: 2 cadernos, 1 gabaritos
+   sem gabarito: 2024 Apuração de Votos dos Planos de Gestão Escolar 2024 https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2024/pmgaspar/votos_apuracao.pdf
+0002 Prefeitura de Biguaçu: 31 cadernos, 32 gabaritos
+0003 Companhia de Gás de Santa Catarina (SCGÁS): 1 cadernos, 1 gabaritos
+0004 Companhia de Gás de Santa Catarina (SCGÁS): 1 cadernos, 1 gabaritos
+0005 Prefeitura de Gaspar: 0 cadernos, 0 gabaritos
+0006 Conselho Regional de Contabilidade de Santa Catarina (CRC-SC): 0 cadernos, 7 gabaritos
+0007 Sergipe Gás (Sergas): 0 cadernos, 0 gabaritos
+0008 Companhia de Gás de Mato Grosso do Sul (MSGÁS): 0 cadernos, 0 gabaritos
+0009 Tribunal de Justiça do Amazonas: 1 cadernos, 0 gabaritos
+   sem gabarito: 2018 Apelação Cível 0620872-69.2018.8.04.0001 https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2023/tjam_001_2023/documentos/ac_06208726920188040001.pdf
+0010 Companhia de Gás de Santa Catarina (SCGÁS): 1 cadernos, 1 gabaritos
+0011 Prefeitura de Gaspar: 0 cadernos, 0 gabaritos
+0012 Prefeitura de Gaspar: 0 cadernos, 0 gabaritos
+0013 Prefeitura de Gaspar: 0 cadernos, 0 gabaritos
+0014 Tribunal de Justiça do Pará: 2 cadernos, 2 gabaritos
+0015 Prefeitura de Biguaçu: 0 cadernos, 0 gabaritos
+0016 Prefeitura de Biguaçu: 0 cadernos, 0 gabaritos
+0017 Prefeitura de Biguaçu: 0 cadernos, 0 gabaritos
+0018 Prefeitura de Biguaçu: 0 cadernos, 0 gabaritos
+0019 Prefeitura de Biguaçu: 0 cadernos, 0 gabaritos
+0020 Companhia de Gás de Santa Catarina (SCGÁS): 1 cadernos, 1 gabaritos
+0021 Companhia de Gás de Santa Catarina (SCGÁS): 0 cadernos, 0 gabaritos
+0022 Companhia de Gás de Mato Grosso do Sul (MSGÁS): 18 cadernos, 18 gabaritos
+0023 Companhia de Gás de Santa Catarina (SCGÁS): 2 cadernos, 2 gabaritos
+0024 Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases): 14 cadernos, 14 gabaritos
+0025 Conselho Regional de Medicina Veterinária de Santa Catarina (CRMV-SC): 6 cadernos, 0 gabaritos
+   sem gabarito: 1016 Advogado https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/1016_-_Advogado_-_Prova_Tipo_1_20260601_093357.pdf
+   sem gabarito: 1020 Agente de Orientação Profissional https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/1020__Agente_de_Orientacao_Profissional_-_Prova_Tipo_1_20260601_093514.pdf
+   sem gabarito: 1078 Analista de TI https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/1078_-_Analista_de_TI_-_Prova_Tipo_1_20260601_093632.pdf
+   sem gabarito: 1081 Contador https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/1081_-_Contador_-_Prova_Tipo_1_20260601_093805.pdf
+   sem gabarito: 2018 Agente de Fiscalização https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/2018_-_Agente_de_Fiscalizacao_-_Prova_Tipo_1_20260601_093919.pdf
+   sem gabarito: 2021 Assistente Administrativo https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/crmvsc/documentos/2021_-_Assistente_Administrativo_-_Prova_Tipo_1_20260601_094024.pdf
+0026 Companhia de Gás de Santa Catarina (SCGÁS): 2 cadernos, 0 gabaritos
+   sem gabarito: 2018 Técnico de Gás Natural - Elétrica https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/scgas0012026/documentos/2018t1_20261012_100940.pdf
+   sem gabarito: 2021 Técnico Gás Natural - Mecânica https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/scgas0012026/documentos/2021t1_20261012_101210.pdf
+0027 Companhia de Gás de Santa Catarina (SCGÁS): 0 cadernos, 0 gabaritos
+
+i-0001-1016 | Prefeitura de Gaspar | Diretor Escolar | 2024 | def 0 | Prefeituras
+i-0002-1016 | Prefeitura de Biguaçu | Assistente Social | 2024 | def 0 | Prefeituras
+i-0002-1020 | Prefeitura de Biguaçu | Auxiliar de Ensino | 2024 | def 0 | Prefeituras
+i-0002-1047 | Prefeitura de Biguaçu | Bibliotecário | 2024 | def 0 | Prefeituras
+i-0002-1050 | Prefeitura de Biguaçu | Especialista em Assuntos Educacionais | 2024 | def 0 | Prefeituras
+i-0002-1064 | Prefeitura de Biguaçu | Nutricionista II | 2024 | def 0 | Prefeituras
+i-0002-1078 | Prefeitura de Biguaçu | Segundo Professor | 2024 | def 0 | Prefeituras
+i-0002-1081 | Prefeitura de Biguaçu | Professor II, Educação de Jovens e Adultos (EJA) | 2024 | def 0 | Prefeituras
+i-0002-1095 | Prefeitura de Biguaçu | Professor II, Educação Infantil | 2024 | def 0 | Prefeituras
+i-0002-1107 | Prefeitura de Biguaçu | Professor II, Ensino Fundamental, Anos Iniciais | 2024 | def 0 | Prefeituras
+i-0002-1119 | Prefeitura de Biguaçu | Professor III, Artes | 2024 | def 0 | Prefeituras
+i-0002-1122 | Prefeitura de Biguaçu | Professor III, Ciências | 2024 | def 0 | Prefeituras
+i-0002-1136 | Prefeitura de Biguaçu | Professor III, Educação Especial | 2024 | def 0 | Prefeituras
+i-0002-1140 | Prefeitura de Biguaçu | Professor III, Educação Física | 2024 | def 0 | Prefeituras
+i-0002-1153 | Prefeitura de Biguaçu | Professor III, Ensino Religioso | 2024 | def 0 | Prefeituras
+i-0002-1167 | Prefeitura de Biguaçu | Professor III, Espanhol | 2024 | def 0 | Prefeituras
+i-0002-1173 | Prefeitura de Biguaçu | Professor III, Filosofia | 2024 | def 0 | Prefeituras
+i-0002-1184 | Prefeitura de Biguaçu | Professor III, Geografia | 2024 | def 0 | Prefeituras
+i-0002-1198 | Prefeitura de Biguaçu | Professor III, História | 2024 | def 0 | Prefeituras
+i-0002-1208 | Prefeitura de Biguaçu | Professor III, Inglês | 2024 | def 0 | Prefeituras
+i-0002-1211 | Prefeitura de Biguaçu | Professor III, LIBRAS | 2024 | def 0 | Prefeituras
+i-0002-1225 | Prefeitura de Biguaçu | Professor III, Língua Portuguesa | 2024 | def 0 | Prefeituras
+i-0002-1239 | Prefeitura de Biguaçu | Professor III, Matemática | 2024 | def 0 | Prefeituras
+i-0002-1242 | Prefeitura de Biguaçu | Psicólogo | 2024 | def 0 | Prefeituras
+i-0002-1253 | Prefeitura de Biguaçu | Técnico em Educação | 2024 | def 0 | Prefeituras
+i-0002-1260 | Prefeitura de Biguaçu | Tradutor e Intérprete de Libras | 2024 | def 0 | Prefeituras
+i-0002-2018 | Prefeitura de Biguaçu | Monitor de Transporte Escolar | 2024 | def 0 | Prefeituras
+i-0002-2027 | Prefeitura de Biguaçu | Professor Auxiliar de Sala | 2024 | def 0 | Prefeituras
+i-0002-2035 | Prefeitura de Biguaçu | Técnico em Nutrição e Dietética | 2024 | def 0 | Prefeituras
+i-0002-3010 | Prefeitura de Biguaçu | Motorista III | 2024 | def 0 | Prefeituras
+i-0002-4011 | Prefeitura de Biguaçu | Auxiliar de Serviços Gerais, Merendeira | 2024 | def 0 | Prefeituras
+i-0002-4025 | Prefeitura de Biguaçu | Auxiliar de Serviços Gerais, Servente | 2024 | def 0 | Prefeituras
+i-0003-2018 | Companhia de Gás de Santa Catarina (SCGÁS) | Técnico de Gás Natural | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0004-1016 | Companhia de Gás de Santa Catarina (SCGÁS) | Advogado | 2024 | def 0 | Advogado de empresas e conselhos
+i-0010-1016 | Companhia de Gás de Santa Catarina (SCGÁS) | Analista Organizacional | 2025 | def 1 | Empresas públicas e outros órgãos
+i-0014-6015 | Tribunal de Justiça do Pará | Notário e registrador (provimento) | 2026 | def 0 | Cartórios
+i-0014-6104 | Tribunal de Justiça do Pará | Notário e registrador (remoção) | 2026 | def 0 | Cartórios
+i-0020-2018 | Companhia de Gás de Santa Catarina (SCGÁS) | Assistente Administrativo | 2025 | def 1 | Empresas públicas e outros órgãos
+i-0022-1016 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Contabilidade | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1020 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Direito | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1033 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Negócios | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1047 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Organizacional | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1050 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Planejamento Estratégico | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1064 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | Analista de Processos Organizacionais, Tecnologia da Informação | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1078 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | APT, Comercial | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1081 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | APT, Engenharia e Tecnologia, Produção | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1095 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | APT, Meio Ambiente | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1107 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | APT, Operação e Manutenção | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-1114 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | APT, Segurança do Trabalho | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2018 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPO, Contabilidade | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2021 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPO, Organizacional | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2035 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPO, Tecnologia da Informação | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2049 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPT, Comercial | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2052 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPT, Engenharia e Tecnologia | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2066 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPT, Operação e manutenção | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0022-2070 | Companhia de Gás de Mato Grosso do Sul (MSGÁS) | TPT, Segurança do trabalho | 2025 | def 0 | Empresas públicas e outros órgãos
+i-0023-1016 | Companhia de Gás de Santa Catarina (SCGÁS) | Engenheiro | 2026 | def 1 | Empresas públicas e outros órgãos
+i-0023-1020 | Companhia de Gás de Santa Catarina (SCGÁS) | Contador | 2026 | def 1 | Empresas públicas e outros órgãos
+i-0024-1016 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Assistente Social | 2026 | def 1 | Educação
+i-0024-1020 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Enfermeiro | 2026 | def 1 | Educação
+i-0024-1033 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Enfermeiro Regulador | 2026 | def 1 | Educação
+i-0024-1047 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Farmacêutico | 2026 | def 1 | Educação
+i-0024-1050 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Psicólogo | 2026 | def 1 | Educação
+i-0024-2018 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Auxiliar Administrativo | 2026 | def 1 | Educação
+i-0024-2021 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Auxiliar de Farmácia | 2026 | def 1 | Educação
+i-0024-2035 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Condutor de Veículo de Emergência | 2026 | def 1 | Educação
+i-0024-2049 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Motorista de Carro | 2026 | def 1 | Educação
+i-0024-2052 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Técnico de Enfermagem | 2026 | def 1 | Educação
+i-0024-2066 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Técnico Auxiliar de Regulação Médica | 2026 | def 1 | Educação
+i-0024-2070 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Técnico de Segurança do Trabalho | 2026 | def 1 | Educação
+i-0024-3010 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Auxiliar de Manutenção | 2026 | def 1 | Educação
+i-0024-3023 | Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases) | Auxiliar de Serviços Gerais | 2026 | def 1 | Educação

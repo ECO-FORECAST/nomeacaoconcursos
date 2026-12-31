@@ -1,265 +1,263 @@
-1085 trocadas
-Biologia > Medicina: 170
-Engenharia Elétrica > Conhecimentos específicos: 69
-Biologia > Conhecimentos específicos: 36
-Tecnologia da Informação > Medicina: 34
-Biologia > Disciplina em conferência: 30
-Estatística > Medicina: 25
-Biologia > Engenharia Ambiental: 24
-Tecnologia da Informação > Conhecimentos específicos: 24
-básica: Medicina > Disciplina em conferência: 18
-Direito Tributário > Contabilidade: 17
-Tecnologia da Informação > Disciplina em conferência: 16
-Biologia > Nutrição: 15
-Estatística > Conhecimentos específicos: 13
-Legislação de Trânsito > Conhecimentos específicos: 13
-Biologia > Geologia: 12
-básica: Contabilidade > Disciplina em conferência: 12
-Estatística > Engenharia Elétrica: 12
-Biologia > Enfermagem: 12
-Estatística > Engenharia Ambiental: 11
-Direito Administrativo > Engenharia Civil: 11
-Auditoria e Controle > Conhecimentos específicos: 11
-Tecnologia da Informação > Psicologia: 11
-Estatística > Matemática: 11
-Biologia > Odontologia: 10
-Tecnologia da Informação > Pedagogia: 10
-básica: Enfermagem > Disciplina em conferência: 10
-Tecnologia da Informação > Arquitetura e Urbanismo: 9
-Engenharia Cartográfica e Geoprocessamento > Engenharia Ambiental: 8
-Tecnologia da Informação > Biblioteconomia: 8
-básica: Economia > Disciplina em conferência: 8
+255 trocadas
+Engenharia Elétrica > Conhecimentos específicos: 65
+Legislação de Trânsito > Conhecimentos específicos: 15
+Tecnologia da Informação > Disciplina em conferência: 12
+Tecnologia da Informação > Conhecimentos específicos: 11
+Biologia > Conhecimentos específicos: 10
+básica: Medicina > Disciplina em conferência: 8
 Comunicação Social > Conhecimentos específicos: 8
-básica: Engenharia Ambiental > Disciplina em conferência: 7
-Estatística > Engenharia Civil: 7
-Estatística > Engenharia Mecânica: 7
-Tecnologia da Informação > Arquivologia: 7
-Direito Administrativo > Medicina: 7
-Engenharia Cartográfica e Geoprocessamento > Conhecimentos específicos: 7
-Engenharia Cartográfica e Geoprocessamento > Geologia: 7
-Engenharia Cartográfica e Geoprocessamento > Agronomia: 7
+básica: Enfermagem > Disciplina em conferência: 7
 Química > Matemática: 7
-básica: Serviço Social > Disciplina em conferência: 6
-Biologia > Geografia: 6
-Estatística > Biologia: 6
-Estatística > Geologia: 5
-Direito Tributário > Biblioteconomia: 5
-Biologia > Farmácia: 5
-Direito da Criança e do Adolescente > Serviço Social: 5
-Direito Empresarial > Medicina: 5
-Contabilidade > Conhecimentos específicos: 5
-Auditoria e Controle > Engenharia Ambiental: 4
-Estatística > Comunicação Social: 4
-Estatística > Agronomia: 4
-básica: Comunicação Social > Disciplina em conferência: 4
-Estatística > Engenharia de Segurança do Trabalho: 4
-Direito Tributário > Conhecimentos específicos: 4
-Contabilidade > Medicina: 4
-Tecnologia da Informação > Geografia: 4
-Direito Administrativo > Contabilidade: 4
-Biologia > Psicologia: 4
-Direito do Trabalho > Medicina: 4
-Direito Previdenciário > Economia: 4
-Direito Tributário > Economia: 4
-básica: Engenharia Civil > Disciplina em conferência: 4
-básica: Arquivologia > Disciplina em conferência: 4
-Química > Conhecimentos específicos: 4
-Direito do Consumidor > Comunicação Social: 3
-Biologia > Engenharia Civil: 3
-Tecnologia da Informação > Comunicação Social: 3
-Direito Tributário > Engenharia Civil: 3
-Biologia > Pedagogia: 3
+Biologia > Disciplina em conferência: 6
+básica: Contabilidade > Disciplina em conferência: 5
+Auditoria e Controle > Conhecimentos específicos: 5
+Tecnologia da Informação > Arquitetura e Urbanismo: 4
+básica: Serviço Social > Disciplina em conferência: 4
+Contabilidade > Conhecimentos específicos: 4
+Engenharia Mecânica > Conhecimentos específicos: 3
+básica: Comunicação Social > Disciplina em conferência: 3
+Biblioteconomia > Conhecimentos específicos: 3
+básica: Economia > Disciplina em conferência: 3
+Arquivologia > Conhecimentos específicos: 3
+Direito Previdenciário > Conhecimentos específicos: 3
+básica: Letras > Disciplina em conferência: 3
+Química > Conhecimentos específicos: 3
+básica: Letras > Língua Portuguesa: 2
+Estatística > Engenharia Ambiental: 2
+Engenharia Cartográfica e Geoprocessamento > Geologia: 2
+básica: Pedagogia > Disciplina em conferência: 2
+Biologia > Medicina: 2
+Direito do Trabalho > Conhecimentos específicos: 2
+Contabilidade > Medicina: 2
+Engenharia Elétrica > Engenharia Civil: 2
+Administração Financeira e Orçamentária > Conhecimentos específicos: 2
+básica: Engenharia Civil > Disciplina em conferência: 2
+Direito Administrativo > Conhecimentos específicos: 2
+Direito da Criança e do Adolescente > Conhecimentos específicos: 2
+Estatística > Conhecimentos específicos: 2
+Tecnologia da Informação > Enfermagem: 2
+Tecnologia da Informação > Psicologia: 2
+Farmácia > Conhecimentos específicos: 1
+Legislação de Trânsito > Engenharia Civil: 1
+Tecnologia da Informação > Arquivologia: 1
+básica: Engenharia Elétrica > Língua Portuguesa: 1
+Biologia > Odontologia: 1
+Direito Administrativo > Medicina: 1
+Auditoria e Controle > Psicologia: 1
+Direito Administrativo > Arquitetura e Urbanismo: 1
+Tecnologia da Informação > Secretariado: 1
+Direito Constitucional > Contabilidade: 1
+Geologia > Conhecimentos específicos: 1
+Física > Conhecimentos específicos: 1
+Engenharia Elétrica > Engenharia Mecânica: 1
+Direito Constitucional > Conhecimentos específicos: 1
+Engenharia Civil > Conhecimentos específicos: 1
+Nutrição > Conhecimentos específicos: 1
+Medicina > Conhecimentos específicos: 1
+Enfermagem > Conhecimentos específicos: 1
+básica: Nutrição > Disciplina em conferência: 1
+básica: História > Disciplina em conferência: 1
+Biologia > Engenharia de Segurança do Trabalho: 1
+Tecnologia da Informação > Serviço Social: 1
+Estatística > Serviço Social: 1
+Direitos Humanos > Serviço Social: 1
+Tecnologia da Informação > Farmácia: 1
+Contabilidade > Farmácia: 1
+Direito Penal > Conhecimentos específicos: 1
+básica: Psicologia > Disciplina em conferência: 1
+Segurança Institucional > Conhecimentos específicos: 1
+Engenharia de Segurança do Trabalho > Conhecimentos específicos: 1
 
-FICARAM [('Direito Administrativo', 6489), ('Direito Constitucional', 2637), ('Tecnologia da Informação', 886), ('Biologia', 877), ('Direito Tributário', 793), ('Auditoria e Controle', 702), ('Direito Ambiental', 694), ('Engenharia Elétrica', 641), ('Estatística', 541), ('Direito Previdenciário', 541), ('Legislação Penal Especial', 503), ('Direito Civil', 401), ('Engenharia de Segurança do Trabalho', 375), ('Engenharia Cartográfica e Geoprocessamento', 346), ('Direito da Criança e do Adolescente', 342), ('Direitos Humanos', 322), ('Direito Penal', 296), ('Direito Financeiro', 214), ('Direito Processual Penal', 202), ('Administração Financeira e Orçamentária', 196), ('Física', 189), ('Direito Empresarial', 168), ('Legislação de Trânsito', 136), ('Direito do Trabalho', 134), ('Contabilidade', 126), ('Medicina Legal', 123), ('Segurança Institucional', 113), ('Direito Processual Civil', 92), ('Engenharia Civil', 82), ('Administração de Materiais', 62)]
+FICARAM [('Direito Administrativo', 6513), ('Direito Constitucional', 2624), ('Tecnologia da Informação', 883), ('Biologia', 866), ('Direito Tributário', 793), ('Auditoria e Controle', 701), ('Direito Ambiental', 695), ('Engenharia Elétrica', 641), ('Direito Previdenciário', 542), ('Estatística', 539), ('Legislação Penal Especial', 493), ('Direito Civil', 397), ('Engenharia de Segurança do Trabalho', 375), ('Direito da Criança e do Adolescente', 345), ('Engenharia Cartográfica e Geoprocessamento', 344), ('Direitos Humanos', 322), ('Direito Penal', 304), ('Direito Financeiro', 214), ('Direito Processual Penal', 202), ('Administração Financeira e Orçamentária', 196), ('Física', 193), ('Direito Empresarial', 166), ('Legislação de Trânsito', 136), ('Direito do Trabalho', 135), ('Contabilidade', 124), ('Medicina Legal', 123), ('Segurança Institucional', 113), ('Direito Processual Civil', 92), ('Engenharia Civil', 82), ('Administração de Materiais', 62)]
 
-a-sedu-es-12-professor-1abe8 #120 Matemática | Estatística > Matemática | 'aprobabilidadedeseencontrarnessaamostraexatamentetrês crianças com algum tipo de dificuldade de aprendizagem é superiora0,15.'
-a-sesa-es-13-c37 #46 Médico/Ortopedista e Traumatologista | Biologia > Medicina | 'Assinale a opção referente aos princípios da cirurgia de artrite reumatoide.'
-a-sesa-es-13-c27 #79 Médico/Nefrologista | Tecnologia da Informação > Medicina | 'O potássio é um íon predominante no meio intracelular, cuja regulação, depende de vários mecanismos renais e extrarenais. Acerca desse assunto, assinale a opção correta.'
-a-tc-df-13-analista-c1 #83 Analista de Administração Pública  Arqu | Arquivologia > Disciplina em conferência (básica) | 'Entre outras proibições, veda-se, no pregão, a exigência de garantia de proposta bem como a exigência da aquisição do edital pelos licitantes como condição para participa'
-f-inpe23-1-5532c #23 Integração entre sensores, coletores e t | Engenharia Elétrica > Conhecimentos específicos | 'Considere um sensor de corrente elétrica que opera a partir da medição da tensão de um resistor conhecido, onde a tensão máxima de medição do sensor é 1V. Para compor o c'
-a-correios2011-a5ee2 #106 Tipo I - Analista de Correios / Técnico  | Direito Previdenciário > Comunicação Social | 'No Brasil, a distribuição dos benefícios da previdência social reflete proporcionalmente o perfil de distribuição populacional nas áreas urbana e rural.'
-a-sesa-es-13-c41 #66 Médico/Pneumologista | Biologia > Medicina | 'A ausculta de grasnidos no exame físico aparelho respiratório é mais frequentemente observado em pacientes com'
-a-tce-ro-19-c5 #61 Auditor de Controle Externo, Economia | Biologia > Economia | 'No que se refere aos diversos tipos de algoritmos utilizados para minerar dados, a técnica utilizada em tarefas de classificação, regressão e segmentação de dados em tipo'
-a-unipampa-13-3752d #86 Tipo I - Curso 18: Médico - Curso: Medic | Estatística > Medicina | 'No estudo descrito, a variância pode ser utilizada como medida de associação para a avaliação do risco de um trabalhador desenvolver sintomas osteomusculares.'
-a-sesa-es-13-c14 #49 Médico/Endocrinologista | Biologia > Medicina | 'Com base no caso clínico apresentado, é correto afirmar que se trata de'
-a-correios2011-e2060 #106 Tipo I - Analista de Correios / Pedagogo | Tecnologia da Informação > Pedagogia | 'De acordo com a concepção contemporânea de pedagogia empresarial, a atuação do pedagogo deve estar articulada à dos demais profissionais da área de gestão, a fim de favor'
-f-navbrasil26-20b39 #47 Engenheiro - Mecânico | Engenharia Elétrica > Conhecimentos específicos | 'Em um aeroporto administrado pela NAV Brasil, os grupos geradores de emergência são equipados com diversos dispositivos destinados à proteção dos circuitos e à operação s'
-a-seger-es-12-852bf #56 Área de Formação 3: Ciências Econômicas | Direito Previdenciário > Economia | 'Considerando aspectos relativos à previdência social e os principais conceitos relativos ao mercado de trabalho no Brasil, assinale a opção correta.'
-a-mpu-13-2-c18 #92 Analista do MPU, Perícia, Engenharia de  | Direito do Trabalho > Engenharia de Segurança do Trabalho | 'A vigilância da saúde dos trabalhadores em relação com o trabalho não deve implicar perda de vencimentos, devendo ser gratuita e realizada, na medida do possível, durante'
-a-pefo-al-13-c9 #105 Perito Criminal, Biomedicina/Ciências Bi | Biologia > Conhecimentos específicos | 'Biopirataria é a atividade exploratória que visa a identificação dos componentes do patrimônio genético e das informações relativas ao conhecimento tradicional associado '
-a-sesa-es-13-c40 #80 Médico/Pediatra | Biologia > Medicina | 'Assinale a opção correta a respeito de linfomas, seu prognóstico, sua distribuição e suas peculiaridades histológicas.'
-a-sesa-es-13-c37 #62 Médico/Ortopedista e Traumatologista | Biologia > Medicina | 'Assinale a opção correta acerca do torcicolo congênito.'
-u-25-prefeitura-itumbiara-59963 #38 Professor de Educação Básica, PEB II, Ci | Engenharia Elétrica > Conhecimentos específicos | 'Em casas com chuveiros elétricos, é comum notar que o brilho das lâmpadas incandescentes diminui quando o chuveiro é ligado. A diminuição do brilho acontece devido à'
-a-sesa-es-13-c66 #38 Técnico em Imobilização Ortopédica | Biologia > Medicina | 'A consolidação das fraturas no recém-nascido é notavelmente rápida e se torna, progressivamente, menos rápida a cada ano da infância. Esse fenômeno está relacionado à dim'
-a-tcu2011-c3-2 #28 Auditor Federal de Controle Externo, Apo | Auditoria e Controle > Psicologia | 'Ao julgar irregulares as contas do chefe do Poder Executivo, o TCU, no exercício de suas competências, deverá ajuizar as ações civis e penais cabíveis.'
+f-alero25-8d804 #36 Analista Legislativo (Comunicação Social | Comunicação Social > Disciplina em conferência (básica) | 'Leia o texto a seguir sobre o processo de gatekeeping.\n“Em sua forma rotineira, o gatekeeping está envolvido com normas de seleção que se desenvolveram ao longo da histór'
 u-25-concurso-camara-porangatu-fad0a #36 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'A duração da punição de suspensão da habilitação, para dirigir veículo automotor, de acordo com o artigo 293 do Código de Trânsito Brasileiro, é de'
-a-sesa-es-13-c2 #35 Médico/Anestesiologista | Biologia > Medicina | 'O término do efeito clínico do tiopental após injeção in bolus é determinado, primariamente, por'
-a-pefo-al-13-c5 #110 Perito Criminal, Geologia/Mineralogia | Engenharia Cartográfica e Geoprocessamento > Geologia | 'Para a implantação de funcionalidades de geoprocessamento, contrariamente ao que ocorre no desenvolvimento e na implantação de sistemas, é desnecessário efetuar a fase de'
-a-sesa-es-13-c56 #37 Enfermeiro | Enfermagem > Disciplina em conferência (básica) | 'A epidemiologia moderna tem mostrado que os problemas de saúde prevalecentes hoje, definidos em termos de impactos sanitários e econômicos, giram em torno das condições c'
-a-unipampa-13-77416 #85 Tipo I - Curso 21: Pedagogo | Tecnologia da Informação > Pedagogia | 'Competência é a conquista de iniciativa e de responsabilidade diante de situações profissionais com as quais o indivíduo se confronta, constituindo-se como inteligência t'
-a-pefo-al-13-c2 #93 Perito Criminal, Engenharia Elétrica/Eng | Engenharia Elétrica > Conhecimentos específicos | 'Considere que a impedância intrínseca η vista por uma onda que se propaga num condutor seja uma grandeza complexa'
-a-stj-24-c8 #52 Analista Judiciário, Apoio Especializado | Enfermagem > Disciplina em conferência (básica) | 'O quantitativo de enfermeiros para o exercício de atividades gerenciais deverá ser dimensionado à parte do quantitativo de profissionais necessários para a execução das a'
-a-see-al-13-c10 #109 Professor Geografia | Biologia > Geografia | 'Para seu funcionamento, os sistemas vegetais requerem matéria e energia provenientes do solo, da atmosfera e do sol.'
-a-sesa-es-13-c61 #71 Nutricionista | Biologia > Nutrição | 'Vários são os efeitos indesejáveis durante a corticoterapia, em geral relacionados ao tempo de tratamento e uso de glicocorticoides de ação mais prolongada. Assinale a op'
-a-pefo-al-13-c2 #97 Perito Criminal, Engenharia Elétrica/Eng | Engenharia Elétrica > Conhecimentos específicos | 'Considere que o circuito apresentado abaixo represente um espelho de corrente construído em tecnologia MOS. Nessa situação, se V SS = 15V, I REF = 150 μA e os parâmetros '
-a-sesa-es-13-c16 #31 Médico/Fisiatra | Medicina > Disciplina em conferência (básica) | 'Um paciente, após ser submetido a uma artroplastia total do quadril, compareceu ao consultório apresentando limitação dos movimentos de flexão e de abdução da coxa. Com b'
-a-pefo-al-13-c5 #73 Perito Criminal, Geologia/Mineralogia | Engenharia Cartográfica e Geoprocessamento > Geologia | 'Esquematicamente a vertente se estende do interflúvio ao canal fluvial, apresentando uma superfície topográfica e uma superfície inferior, caracterizada pela superfície r'
-a-petrobras-23-nm-c10 #91 Projetos, Construção e Montagem, Mecânic | Engenharia Elétrica > Conhecimentos específicos | 'A lei de Kirchhoff das correntes elétricas estabelece que a soma das correntes que entram em um nó de um circuito elétrico é igual à soma das correntes que saem do nó.'
-a-sesa-es-13-c9 #71 Médico/Cirurgião Plástico | Biologia > Medicina | 'Uma possível complicação na inclusão de prótese de mama é a doença de Mondor, que se caracteriza por'
-a-banco-da-amazonia-12-c11 #67 Técnico Científico, Engenharia Florestal | Biologia > Engenharia Ambiental | 'Os incêndios florestais podem ser divididos quanto às partes em cabeça, franco e base; e quanto à forma em superficial, subterrâneo e de copa.'
-f-seemg23-e1c16 #35 Professor de Educação Básica (PEB) - His | História > Disciplina em conferência (básica) | 'Com base no texto, assinale a afirmativa que identifica corretamente a contribuição da antropologia para a pesquisa e a escrita da história dos índios do Brasil.'
-a-sesa-es-13-c29 #54 Médico/Neurocirurgião | Tecnologia da Informação > Medicina | 'Um paciente epiléptico, com trinta anos de idade e com cerca de 80 kg, deu entrada no hospital em estado de mal epiléptico, por provável descontinuação dos medicamentos a'
-a-tce-ro-19-c5 #31 Auditor de Controle Externo, Economia | Direito Tributário > Economia | 'De acordo com a tabela 5A3-I, o produto interno bruto a preços de mercado da economia é, em u.m., igual a'
-a-sesa-es-13-c2 #49 Médico/Anestesiologista | Biologia > Medicina | 'Para minimizar a transferência placentária de fármaco ou substância para o feto deve-se'
-a-cprm-13-c18 #94 Técnico(a) em Geociências, Área de Conhe | Tecnologia da Informação > Conhecimentos específicos | 'As informações obtidas nas estações hidrometeorológicas são fundamentais para o desenvolvimento de projetos em vários segmentos da economia, como agricultura, transporte '
-a-see-al-13-c5 #73 Professor Educacao Fisica | Tecnologia da Informação > Conhecimentos específicos | 'A prática variada possibilita o desenvolvimento de um esquema motor forte, ou seja, uma regra ou um conjunto de regras para auxiliar o aluno em tomadas de decisão diante '
-a-tce-ro-19-c6 #61 Auditor de Controle Externo, Engenharia  | Biologia > Engenharia Civil | 'No que se refere aos diversos tipos de algoritmos utilizados para minerar dados, a técnica utilizada em tarefas de classificação, regressão e segmentação de dados em tipo'
-a-see-al-13-c6 #90 Professor Ensino Religioso | Direitos Humanos > Conhecimentos específicos | 'O ensino, a prática e o culto são formas de manifestação religiosa garantidas pela Declaração Universal dos Direitos Humanos.'
-a-correios2011-74b3f #114 Tipo I - Médico do Trabalho, Medicina | Biologia > Medicina | 'Apenas em altas concentrações no ambiente de trabalho o benzeno é um mielotóxico regular, leucemogênico e cancerígeno.'
-a-banco-da-amazonia-12-c11 #92 Técnico Científico, Engenharia Florestal | Biologia > Engenharia Ambiental | 'A definição da espécie a ser plantada é a primeira etapa de um projeto de reflorestamento; cada espécie se desenvolve em ambiente adequado, razão pela qual é importante q'
-a-sesa-es-13-c36 #51 Médico/Cancerologista, Cancerologia Pedi | Biologia > Medicina | 'Acerca do mecanismo de ação das drogas antineoplásicas convencionais, assinale a opção correta.'
-a-unipampa-13-f0836 #99 Tipo I - Curso 8: Engenheiro Agrônomo | Estatística > Agronomia | 'A determinação da vazão e o hidrograma de projeto resultante de precipitações ocorridas ou com probabilidade de ocorrer dividem-se em duas classes principais: representaç'
-a-sesa-es-13-c41 #67 Médico/Pneumologista | Biologia > Medicina | 'Acerca da pneumonia eosinofílica, assinale a opção correta.'
-a-seduc-ce-13-c11 #55 Matemática | Biologia > Matemática | 'Se2anosapósasemeadurahaviam20,15e29pésdaplantanos jardins X, Y e Z, respectivamente, então, no jardim Y foram semeadas'
-a-sesa-es-13-c61 #48 Nutricionista | Biologia > Nutrição | 'A figura abaixo mostra o risco de inadequação e de efeitos adversos advindos da ingestão de determinado nutriente, de acordo com a necessidade média estimada (EAR), a quo'
-a-tj-al-12-servidor-c16 #38 Analista Judiciário Especializado, Psico | Legislação Penal Especial > Psicologia | 'De acordo com a teoria psicanalítica formulada por Sigmund Freud e revisitada por Jacques Lacan, a castração poderia ser considerada o ponto nodal de toda estruturação ps'
-f-tjdft22-4cebb #22 Analista Judiciário - Serviço Social | Serviço Social > Disciplina em conferência (básica) | 'O Art. 2º, inciso h, do Código de Ética Profissional do Assistente Social "assegura ampla autonomia no exercício da profissão, não sendo o profissional obrigado a prestar'
-a-cprm-13-c8 #96 Analista em Geociências, Área de Conheci | Estatística > Geografia | 'Quando as observações não apresentam o mesmo grau de confiança, elas podem ser homogeneizadas, multiplicando-as por pesos, que podem ser estimados dividindo-se a matriz v'
-a-depen-13-c3 #51 Especialista em Assistência Penitenciári | Farmácia > Disciplina em conferência (básica) | 'Caso o medicamento em questão seja destinado a infusão intravenosa lenta em grande volume, será dispensável a adição de adjuvantes à formulação para torná-lo isotônico, d'
-a-sesa-es-13-c1 #36 Médico/Alergista | Biologia > Medicina | 'O recrutamento de leucócitos e proteínas plasmáticas do sangue para o sítio da infecção ou do dano tecidual é denominado inflamação. Com relação às etapas da resposta inf'
-u-20-concurso-rialma-f414b #31 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'Segundo as normas gerais de circulação e conduta estabelecidas no Código de trânsito brasileiro,'
-a-depen-13-c11 #102 Técnico de Apoio à Assistência Penitenci | Direito do Trabalho > Enfermagem | 'O Programa Nacional de Imunizações preconiza que, para a estocagem e manutenção da qualidade dos imunobiológicos, a temperatura interna das geladeiras da sala de vacinaçã'
-a-sesa-es-13-c19 #51 Médico/Ginecologista e Obstetra | Biologia > Medicina | 'Com relação à infecção pelo vírus da imunodeficiência humana na gestação e suas implicações, assinale a opção correta.'
-a-tj-am-19-servidor-c4 #104 Analista Judiciário, Contabilidade | Direito Constitucional > Contabilidade | 'Os órgãos setoriais de planejamento e de orçamento dos Poderes Legislativo e Judiciário se submetem a orientação normativa do órgão central de planejamento do Poder Execu'
-a-stj2012-c4 #60 Analista Judiciário, Apoio Especializado | Biologia > Psicologia | 'As características comportamentais e cognitivas da depressão são substancialmente diferentes das características de tristeza de um indivíduo normal, seja sob o ponto de v'
-f-procempa-af658 #39 Técnico em TI e Comunicação - Assistente | Tecnologia da Informação > Conhecimentos específicos | 'A respeito de um sistema de gerenciamento de rede, analise as afirmativas a seguir.\nI. A MIB possui informações de gerenciamento que podem ser usados para controlar a ope'
-a-tce-mg-18-c2 #81 Analista de Controle Externo, Área de Gr | Direito do Trabalho > Conhecimentos específicos | 'Um agente público sem aprovação em concurso público foi nomeado, mediante celebração de contrato de trabalho, para assumir um cargo em emprego público efetivo, em razão d'
-f-tcesc26-dcfb6 #40 Auditor Fiscal de Controle - Economia | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC utiliza um token com certificado digital para assinar eletronicamente um despacho. Esse processo garante a integridade e o não repúdio.\nA tecnologia '
-a-unipampa-13-e4da8 #51 Tipo I - Curso 17: Médico - Curso: Clíni | Medicina > Disciplina em conferência (básica) | 'Na recomendação nutricional para pacientes dislipidêmicos, a gordura total da dieta deve ser em torno de 20 a 35% das calorias totais. Na composição dessa gordura, os áci'
-a-sesa-es-13-c27 #57 Médico/Nefrologista | Tecnologia da Informação > Medicina | 'Com relação à nefropatia induzida por contraste, assinale a opção correta.'
-a-sesa-es-13-c30 #80 Médico/Neurocirurgião, Neurocirurgia Ped | Tecnologia da Informação > Medicina | 'O uso de novas tecnologias vem aumentando em todos os segmentos da sociedade e na medicina há algum tempo tem sido notório. Nos últimos anos o uso de vídeo-cirurgia vem s'
-a-sesa-es-13-c56 #32 Enfermeiro | Enfermagem > Disciplina em conferência (básica) | 'Para ser instituída, a região de saúde deve conter, ações e serviços que incluem'
-a-tj-rr-12-c4 #51 Contador | Contabilidade > Disciplina em conferência (básica) | 'Se a companhia X deixa de existir ao transferir seu patrimônio para a companhia Y, já existente, e para as companhias Z e W, que foram constituídas especialmente para ess'
-a-cprm-13-c17 #111 Técnico(a) em Geociências, Área de Conhe | Biologia > Geologia | 'Os depósitos de ferro estão associados às formações ferríferas bandadas com ocorrência principal do ferro na forma de óxidos de ferro (Fe₂ O₃ e FeO.Fe₃ O₄ ), enquanto os '
-a-trt17-13-c8 #58 Analista Judiciário, Apoio Especializado | Direito Administrativo > Medicina | 'Em decorrência das manifestações clínicas apresentadas pelo paciente, recomenda-se a solicitação de exames para a investigação da existência, em seu organismo, dos antico'
-a-banco-da-amazonia-12-c9 #81 Técnico Científico, Engenharia Civil | Legislação de Trânsito > Engenharia Civil | 'No sistema de tráfego, composto por usuário (condutor, passageiro e pedestre), veículo e via, é razoável atribuir maior fragilidade ao pedestre. Nesse sentido, o CTB esta'
+a-banco-da-amazonia-12-c11 #74 Técnico Científico, Engenharia Florestal | Estatística > Engenharia Ambiental | 'No inventário piloto ou no definitivo, feito por amostragem, o tamanho da amostra deve corresponder a, no mínimo, 40% da população.'
+u-20-concurso-rialma-a2a11 #39 Vigia Noturno | Direito Penal > Conhecimentos específicos | 'O vigilante patrimonial que se apropria indevidamente de celular da administração pública, deixado sob seus cuidados, comete crime de'
+f-alba-b8e40 #58 Técnico de Nível Médio - Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'A respeito dos tipos de cargas elétricas, assinale V para as afirmativas verdadeiras e F para as falsas.\n( ) A carga indutiva atrasa a corrente em relação à tensão.\n( ) U'
+a-ansa-26-c24 #83 Projetos, Construção e Montagem, Elétric | Engenharia Elétrica > Conhecimentos específicos | 'Os retificadores controlados de silício (SCR), quando instalados em polarização direta, conduzem corrente elétrica apenas se receberem um comando por corrente no terminal'
+f-cmsp23-1-e2dfe #51 Consultor Técnico Legislativo - Medicina | Medicina > Disciplina em conferência (básica) | 'Um psiquiatra faz uma hipótese diagnóstica de transtorno mental secundário a um quadro de epilepsia de início focal sem alterações motoras.\nNesse caso, você indicaria, pa'
 a-stj2012-c6-2 #99 Técnico Judiciário, Apoio Especializado, | Engenharia Elétrica > Conhecimentos específicos | 'Se dois wattímetros, W 1 e W 2 , forem inseridos em uma rede trifásica equilibrada, conforme o esquema seguinte, em que a tensão de fase na carga seja de 117 V e a impedâ'
-a-sesa-es-13-c64 #71 Terapeuta Ocupacional | Direito do Trabalho > Terapia Ocupacional | 'Um eletricista, durante jornada de trabalho, sofreu trauma elétrico que provocou a queimadura de ambos os membros superiores. Foi atendido pelo serviço de emergência e le'
-a-seduc-am2011-1d484 #90 Nutricionista | Biologia > Nutrição | 'Entre as carnes in natura, as carnes de pescados mantidas em temperaturas de refrigeração de 0 ºC a 5 ºC têm vida útil diferente das carnes de mamíferos e de aves porque '
-u-25-concurso-camara-goiania-9362a #50 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'O Código de Trânsito Brasileiro caracteriza como infração o condutor estar segurando ou manuseando o telefone celular durante a condução do veículo. De acordo com a legis'
-a-seduc-ce-13-c7 #77 História | Arquivologia > História | 'Uma categoria central do conhecimento histórico é a dimensão da temporalidade. Levar o aluno a compreender que o tempo histórico não é homogêneo, que comporta durações va'
-u-23-concurso-tae-ufcat-03995 #54 Engenheiro/Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'As componentes harmônicas mais importantes presentes na tensão de linha na saída do inversor trifásico (conversor DC/AC) operado no modo onda quadrada são as de ordem'
-f-cgmrj23-5f2c2 #9 Contador | Direito Constitucional > Contabilidade | '“No método tradicional, isso não acontece: o plástico perde qualidade após cada reciclagem” (16º parágrafo)\nAs duas orações acima não estão ligadas por um conector (e sim'
-a-sesa-es-13-c21 #45 Médico/Homeopata | Biologia > Medicina | 'A experimentação patogenética dos medicamentos é a arte de determinar, por meio dos ensaios realizados sobre o organismo vivo, a enfermidade medicinal que um determinado '
-a-cprm-13-c2 #108 Pesquisador(a) em Geociências, Área de C | Engenharia Cartográfica e Geoprocessamento > Geologia | 'Um ponto de descarga natural de água subterrânea sempre coincide, topograficamente, com a parte mais baixa da bacia hidrográfica.'
-a-unipampa-13-e2d3e #85 Tipo I - Curso 15: Engenheiro - Curso: E | Estatística > Engenharia Mecânica | 'Se o sistema de um equipamento X possuir dados de vida que se ajustem a uma função de distribuição de probabilidade normal, então a confiabilidade da manutenção considera'
-a-tj-al-12-servidor-c17 #42 Analista Judiciário Especializado, Servi | Direito Constitucional > Serviço Social | 'Com relação à questão social, assinale a opção correta.'
-a-seduc-am2011-1d484 #114 Nutricionista | Direito do Consumidor > Nutrição | 'Sabendo-se que, em uma UAN, os produtos e procedimentos devem estar em conformidade com a legislação sanitária vigente e com o código de defesa do consumidor, o não cumpr'
-a-tj-al-12-servidor-c13 #47 Analista Judiciário Especializado, Médic | Tecnologia da Informação > Medicina | 'Assinale a opção correta acerca de cânceres de origem ocupacional.'
-a-cprm-13-c14 #94 Analista em Geociências, Área de Conheci | Biologia > Conhecimentos específicos | 'A identificação das flutuações de ocorrências de carbonatos biogênicos nas camadas estratigráficas tem sido realizada para estimar a temperatura pretérita dos oceanos.'
-a-cnj-12-c6 #63 Analista Judiciário, Apoio Especializado | Tecnologia da Informação > Arquitetura e Urbanismo | 'A representação de vistas ortográficas na etapa de estudos pode ser complementada por meio de texturas aplicadas à mão livre, em que os condicionantes são explicitados em'
-a-antt-13-c12 #76 Especialista em regulação de serviços de | Biologia > Engenharia Ambiental | 'As lagoas de maturação, a disposição no solo, a desinfecção com produtos químicos e as membranas estão entre as operações, processos e sistemas de tratamento frequentemen'
-a-cprm-13-c5 #61 Pesquisador(a) em Geociências, Área de C | Estatística > Conhecimentos específicos | 'Considere que a série de vazões máximas anuais em determinada seção de um rio seja bem ajustada pela distribuição generalizada de valores extremos, cuja distribuição acum'
-a-cprm-13-c8 #93 Analista em Geociências, Área de Conheci | Estatística > Geografia | 'Para a realização do ajustamento de observações pelo MMQ, método paramétrico, em um sistema de equações lineares, deve-se estabelecer os modelos matemáticos para as obser'
-a-sesa-es-13-c52 #80 Médico/Regulador | Biologia > Medicina | 'Considere que um paciente tenha apresentado infecção aguda pelo HIV seis meses após a aquisição do vírus. Assinale a opção correta acerca das orientações que devem ser da'
-a-cagepa-24-c15 #31 Jornalista | Comunicação Social > Disciplina em conferência (básica) | 'Acerca do funcionamento e do contexto histórico de veículos de comunicação de massa no Brasil, julgue os itens a seguir.\nI. A imprensa de massa foi adotada no Brasil a pa'
-a-sesa-es-13-c25 #35 Médico/Intensivista Pediátrico | Biologia > Medicina | 'O coma mixedematoso é uma emergência metabólica que, quando não diagnosticada precocemente e tratada adequadamente, está associada a mortalidade superior a 50%. Com relaç'
-a-mcti-12-7f354 #86 Tecnologista Pleno 1 - Tema V: Projetos  | Auditoria e Controle > Conhecimentos específicos | 'Constatada a adoção pela instituição de procedimento incompatível com as disposições legais relativas à execução de atividade de ensino e pesquisa com animais, a respecti'
-u-25-prefeitura-flores-goias-1a063 #38 Motorista Câmara Municipal | Legislação de Trânsito > Conhecimentos específicos | 'Um exemplo de infração de trânsito é estacionar em vagas reservadas a idosos ou deficientes físicos. Segundo o Código de Trânsito Brasileiro, a referida ação é classifica'
-a-suframa-13-c12 #65 Engenheiro  Grupo 4: Engenharia Florest | Estatística > Engenharia Ambiental | 'Erro de medição é um tipo de erro de não amostragem no inventário florestal e, se ocorrer casualmente, espera-se que a média se aproxime de zero; no entanto, se for difer'
-a-pref-estancia-21-se-c27 #26 Técnico Municipal de Nível Superior, Enf | Enfermagem > Disciplina em conferência (básica) | 'Cabe ao enfermeiro, privativamente,'
-a-mpu-13-2-c20 #78 Analista do MPU, Perícia, Engenharia Flo | Biologia > Engenharia Ambiental | 'A implantação de sistemas agroflorestais pode levar à alteração de comportamento das espécies, como é o caso de uma espécie secundária que, em função do seu estoque no ba'
-a-sesa-es-13-c53 #80 Médico/Supervisor | Tecnologia da Informação > Medicina | 'Assinale a opção correta no que se refere a medidas de prevenção de infecção do trato urinário em instituições de saúde.'
-a-tj-am-19-servidor-c2 #90 Analista Judiciário, Arquivologia | Tecnologia da Informação > Arquivologia | 'A utilização da informática na criação dos documentos de arquivo levou à geração de metadados.'
-a-antt-13-c14 #116 Especialista em regulação de serviços de | Estatística > Engenharia Civil | 'Com relação à transparência da atividade de fiscalização do Transporte Rodoviário de Carga (TRC) compete à ANTT disponibilizar em seu sítio na Internet informações como n'
-f-tcees22-1-f02be #78 Auditor de Controle Externo (ACE) - Ciên | Administração Financeira e Orçamentária > Conhecimentos específicos | 'O orçamento da despesa de um ente público em um dado exercício correspondeu ao montante de R$ 10 milhões. Até o encerramento do exercício financeiro, 80% da despesa autor'
-a-dpf-13-administrativo-c8 #68 Psicologo | Estatística > Psicologia | 'A probabilidade de adoecimento de Jonas está relacionada à maneira como ele avalia e enfrenta sua situação pessoal e profissional.'
-a-sesa-es-13-c47 #52 Médico/Reumatologista, Reumatologia Pedi | Direito Administrativo > Medicina | 'Os biológicos com ação anti TNF são indicados em algumas doenças reumáticas refratárias ao tratamento. A esse respeito, assinale a opção correta.'
-a-tj-am-19-servidor-c8 #79 Analista Judiciário, Médico do Trabalho | Tecnologia da Informação > Medicina | 'Profissões que envolvem contato com lixo, cadáveres e dejetos em geral estão associadas ao desenvolvimento de alcoolismo.'
-u-23-concurso-tae-ufr-524b8 #54 Engenheiro/Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'As componentes harmônicas mais importantes presentes na tensão de linha na saída do inversor trifásico (conversor DC/AC) operado no modo onda quadrada são as de ordem'
-a-sesa-es-13-c10 #71 Médico/Cirurgião Torácico | Biologia > Medicina | 'Em relação aos tumores do mediastino posterior, assinale a opção correta.'
-f-cprm-2707f #70 Pesquisador em Geociências - Paleontolog | Geologia > Conhecimentos específicos | 'As diatomáceas fósseis desempenham papel fundamental em diversos campos da Paleontologia e Geologia, dada sua sensibilidade a variações ambientais e sua extensa ocorrênci'
-a-correios2011-e2060 #76 Tipo I - Analista de Correios / Pedagogo | Biologia > Pedagogia | 'De acordo com a epistemologia genética, o pensamento formal consiste na capacidade de transposição das operações lógicas do plano das ideias para o da manipulação concret'
-a-mpu-13-2-c16 #85 Analista do MPU, Perícia, Engenharia Amb | Estatística > Engenharia Ambiental | 'O risco de desastre, que consiste na probabilidade de ocorrência de evento adverso que cause danos e prejuízos, é eliminado mediante o controle das componentes de vulnera'
+a-sds-pe-16-cientifica-c7 #67 Perito Criminal, Área 3: Engenharia Elét | Engenharia Elétrica > Conhecimentos específicos | 'S. O. Frontin. Equipamentos de alta tensão: prospecção e hierarquização de inovações tecnológicas. Brasília: Goya Editora, 2013, p. 97 (com adaptações).\nA respeito da con'
+f-tcesc26-dcfb6 #40 Auditor Fiscal de Controle - Economia | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC utiliza um token com certificado digital para assinar eletronicamente um despacho. Esse processo garante a integridade e o não repúdio.\nA tecnologia '
+f-semevitoria24-9ec7a #52 Professor de Educação Básica III, PEB II | Química > Conhecimentos específicos | 'Das reações a seguir, assinale a que representa uma reação de neutralização.'
+a-ansa-26-c18 #60 Manutenção, Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'As três tensões eficazes medidas entre pares de fases diferentes devem apresentar grande variação de valores entre elas.'
+a-al-ce-20-c14 #42 Analista Legislativo, Língua Portuguesa, | Letras > Língua Portuguesa (básica) | 'No sexto parágrafo do texto 14A1-I, o emprego da preposição “de”, em “de que não falamos ou escrevemos sinais”, deve-se à regência do'
+u-24-tj-ac-fe910 #32 Analista Judiciário, Médico | Medicina > Disciplina em conferência (básica) | 'Leia o caso a seguir.\nPaciente, feminina, chega ao departamento de emergência com quadro de “batedeira”, referindo hipertensão arterial controlada, idade de 66 anos, diab'
+f-cprm-3a952 #60 Técnico em Geociências - Técnico de Hidr | Geologia > Conhecimentos específicos | 'Sobre a aplicação de princípios hidrogeológicos em campo, assinale V para verdadeiro e F para falso.\n( ) A Lei de Darcy é aplicável ao fluxo d’água em meios saturados e h'
+a-depen-13-c5 #69 Especialista em Assistência Penitenciári | Pedagogia > Disciplina em conferência (básica) | 'Conceitua-se participação, sob a perspectiva da pesquisa participante, como a ação refletida sobre os fenômenos educativos em um processo orgânico de mudança em que pesqu'
+u-22-concurso-goiania-b33ba #31 Auxiliar em Saúde, Auxiliar de Enfermage | Enfermagem > Disciplina em conferência (básica) | 'O Código de Ética dos Profissionais de Enfermagem (CEPE), embasado na resolução do Conselho Federal de Enfermagem (COFEN), n. 564, de 2017, aborda as infrações éticas e d'
+a-pref-maringa-22-ns-c30 #16 Médico Psiquiatra | Medicina > Disciplina em conferência (básica) | 'Meta-análise de estudos americanos, europeus e asiáticos demonstrou que a demência dobra sua prevalência a cada cinco anos de aumento da idade, indo de 3% aos 70 anos de '
+i-0024-1016 #28 Assistente Social | Direitos Humanos > Serviço Social | 'O Código de Ética do Assistente Social estabelece princípios fundamentais que orientam a prática profissional. Entre eles estão a defesa intransigente dos direitos humano'
+a-unipampa-13-edcc3 #77 Tipo I - Curso 31: Técnico de Laboratóri | Engenharia Elétrica > Engenharia Civil | 'O relé térmico no circuito é eficaz, pois bloqueia elevadas correntes de curto-circuito que fluiriam para os enrolamentos do motor.'
+f-alba-b8e40 #44 Técnico de Nível Médio - Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'O fator de potência de uma impedância de 50 […]'
+f-tjrjservidores25-01-642b3 #33 Analista Judiciário - Assistencial - Psi | Biologia > Disciplina em conferência | 'A Psicodinâmica do Trabalho, desenvolvida pelo psiquiatra e psicanalista francês Christophe Dejours, analisa os impactos psíquicos do trabalho na subjetividade do trabalh'
+f-pcpi25-2-84a29 #50 Perito Criminal - Engenharia Elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'No circuito abaixo, as características do XTAL são: f₀ = 1,2 MHz e r s = 50 […]'
+f-navbrasil26-653ca #65 Técnico em Infraestrutura e Manutenção - | Engenharia Civil > Conhecimentos específicos | 'A figura a seguir apresenta, de forma esquemática, uma viga sob a ação de uma carga uniformemente distribuída.\nDesprezando-se os efeitos de segunda ordem, a seção transve'
+a-stj-18-c13 #49 Técnico Judiciário, Apoio especializado, | Engenharia Elétrica > Conhecimentos específicos | 'A tensão no ponto B do circuito é igual a V/3.'
+a-sebrae-24-c2 #35 Analista Técnico II, Design de Experiênc | Tecnologia da Informação > Conhecimentos específicos | 'Assinale a opção correta no que se refere ao Scrum.'
+a-caesb-24-c25 #66 Técnico de Sistemas de Saneamento, Técni | Engenharia Mecânica > Conhecimentos específicos | 'Na situação do texto 25A3-II, uma transmissão por engrenagens cilíndricas de dentes retos entre os dois eixos paralelos será utilizada. A engrenagem motora possui diâmetr'
+a-petrobras-23-nm-c10 #90 Projetos, Construção e Montagem, Mecânic | Engenharia Elétrica > Conhecimentos específicos | 'O fator de potência é a relação entre a potência ativa e a potência aparente em um circuito elétrico.'
+a-mp-to-24-servidor-c18 #119 Técnico Ministerial Especializado, Técni | Tecnologia da Informação > Conhecimentos específicos | 'Ainda que muito eficiente, o uso de criptografia é insuficiente para garantir a segurança das informações em determinado computador.'
+a-itaipu-23-c29 #33 Profissional de Nível Técnico I, Função: | Engenharia Elétrica > Conhecimentos específicos | 'Assinale a opção correta a respeito do quadro de comando de uma subestação que opera com tensão igual a 230 kV.'
+u-23-concurso-tae-ufr-524b8 #51 Engenheiro/Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'Considere um motor de indução trifásico de 50 cv, 60Hz, 380 V e suponha que o rendimento do motor seja de 90% e o fator de potência, 0,8. Qual é o valor aproximado da cor'
+f-inpe23-1-5532c #34 Integração entre sensores, coletores e t | Engenharia Elétrica > Conhecimentos específicos | 'O valor em Amperes da corrente elétrica em um circuito de corrente alternada medido em 3 ocasiões foi igual a 3 fatorial, 2 fatorial e 1 fatorial. Para esse caso, é corre'
 f-procempa-af658 #46 Técnico em TI e Comunicação - Assistente | Tecnologia da Informação > Conhecimentos específicos | 'O IPv6, criado para substituir o IPv4, oferece funcionalidade para as novas tecnologias como'
-a-sesa-es-13-c41 #51 Médico/Pneumologista | Biologia > Medicina | 'Segundo recomendação do CDC (Centers for Disease Control), o que define o caso confirmado de influenza A H1N1 é'
-a-cprm-13-c13 #106 Analista em Geociências, Área de Conheci | Tecnologia da Informação > Conhecimentos específicos | 'Os riscos, presentes em diferentes formas nas grandes cidades, ainda que fomentem o ramo dos seguros, desfavorecem o desenvolvimento de novos serviços e padrões de consum'
-a-correios2011-39d40 #52 Tipo I - Analista de Correios / Outros P | Tecnologia da Informação > Disciplina em conferência | 'Considere que, para a troca de documentação entre o comando das Forças Armadas e das unidades militares, seja projetado um tipo de malote de lona específico e que, na lat'
-a-banco-da-amazonia-12-c2 #79 Técnico Científico, Arquitetura | Tecnologia da Informação > Arquitetura e Urbanismo | 'Devido aos desequilíbrios provenientes da acumulação de problemas urbanos em décadas recentes, a Agenda Habitat, por meio do desenvolvimento econômico e social associado '
-a-unipampa-13-5f96f #119 Tipo I - Curso 14: Engenheiro - Curso: E | Biologia > Engenharia Ambiental | 'As denominadas atividades de pequena escala de florestamento e reflorestamento de um projeto de MDL são aquelas que resultam em remoções antropogênicas líquidas de gases '
-a-tce-es-13-analista-c3 #76 Arquivologia | Direito Constitucional > Arquivologia | 'Considerando a legislação que autoriza e regulamenta a microfilmagem de documentos no Brasil, assinale a opção correta.'
-a-sesa-es-13-c33 #38 Médico/Nutrólogo | Biologia > Medicina | 'Acerca da administração da nutrição enteral, assinale a opção correta.'
-a-tce-ro-19-c6 #27 Auditor de Controle Externo, Engenharia  | Direito Administrativo > Engenharia Civil | 'No contrato administrativo de execução de uma reforma, em geral, é prevista a recomposição do equilíbrio na equação econômico-financeira contratual por intermédio de algu'
-a-correios2011-79f5d #72 Tipo I - Analista de Saúde / Medicina -  | Biologia > Medicina | 'Atualmente, a asma brônquica é considerada uma doença inflamatória crônica, associada à obstrução crônica, progressiva e parcialmente reversível ao fluxo aéreo, acompanha'
-f-navbrasil26-653ca #68 Técnico em Infraestrutura e Manutenção - | Engenharia Elétrica > Conhecimentos específicos | 'Durante a manutenção de um painel de automação, um técnico utiliza o equipamento mostrado na figura para avaliar a integridade de um circuito elétrico desenergizado.\nA fi'
-a-cprm-13-c4 #94 Pesquisador(a) em Geociências, Área de C | Estatística > Geologia | 'Os procedimentos adequados à pesquisa mineral de Cu, Pb, Zn, Ni, Mn, Nb, ETR, Ti e V incluem o detalhamento dos alvos exploratórios com adensamento da malha de sedimento '
-a-cprm-13-c12 #120 Analista em Geociências, Área de Conheci | Engenharia Cartográfica e Geoprocessamento > Conhecimentos específicos | 'Uma das formas de estudos de susceptibilidade à erosão pode ser desenvolvida com a aplicação da equação universal de perdas de solo (USLE) em um ambiente de SIG.'
-a-semed-aracaju-24-c2 #63 Professor, Disciplina: Ciências | Biologia > Conhecimentos específicos | 'O sequenciamento de genomas de bactérias antigas exige o emprego de DNA em estado perfeito, sem nenhum dano.'
-a-cprm-13-c8 #94 Analista em Geociências, Área de Conheci | Estatística > Geografia | 'Caso, no ajustamento de observações pelo MMQ, haja discrepância entre a variância a priori e a variância a posteriori, deve-se aplicar o teste de hipótese fundamentado na'
-a-sds-pe-16-cientifica-c7 #80 Perito Criminal, Área 3: Engenharia Elét | Engenharia Elétrica > Conhecimentos específicos | 'No que se refere a componentes simétricos em redes trifásicas de sistemas elétricos de potência, assinale a opção correta.'
-a-mte-14-nm-ns-c1 #67 Contador | Direito Tributário > Contabilidade | 'Erros no valor provisionado do imposto de renda a recolher sobre o lucro do período anterior devem ser corrigidos em contrapartida à conta de lucros acumulados, independe'
-a-pefo-al-13-c2 #104 Perito Criminal, Engenharia Elétrica/Eng | Tecnologia da Informação > Conhecimentos específicos | 'Em um microcomputador, a referência para a troca de informações é a CPU, desse modo, a operação de escrita ocorre quando a CPU recebe dados de um dispositivo de entrada.'
-a-unipampa-13-5f96f #86 Tipo I - Curso 14: Engenheiro - Curso: E | Biologia > Engenharia Ambiental | 'A abertura do dossel provocada pelo anelamento cria grandes áreas de iluminação e favorece a germinação e o crescimento de espécies pioneiras heliófilas; o abate abre o d'
-a-sesa-es-13-c39 #31 Médico/Patologista | Biologia > Disciplina em conferência | 'Assinale a opção que apresenta o gene cuja amplificação e hiperexpressão é importante na terapêutica com trastuzumabe.'
-a-fub-2013-c12 #91 Médico/Trabalho | Direito do Trabalho > Medicina | 'Cabe ao empregador, após o término do contrato de trabalho do empregado que, ao longo da sua atividade laboral, tenha sido exposto ao asbesto manter disponível a realizaç'
+f-prefeituradepaulinia2016-023f3 #46 Professor III - Ciências | Biologia > Conhecimentos específicos | 'As interações entre os seres vivos nas comunidades ecológicas são fundamentais para o funcionamento dos ecossistemas. Podemos representar as interações por meio do símbol'
+a-sefaz-rj-25-analista-c2 #1 Analista em Finanças Públicas, Contábil- | Contabilidade > Disciplina em conferência (básica) | 'O tratamento contábil de impostos em determinado ente federado tem como reflexo o seguinte fluxo de registros contábeis: previsão da receita orçamentária; lançamento (fat'
+f-pcpi25-2-84a29 #75 Perito Criminal - Engenharia Elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'Em uma instalação residencial, um circuito monofásico de tomadas de uso geral (TUGs), com potência total de 2,2 kW, alimenta equipamentos em uma tensão de 220 V. Os condu'
+f-pcpi25-2-84a29 #69 Perito Criminal - Engenharia Elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'Um gerador síncrono de polos lisos de 20 MVA, 5kV, opera com um fator de potência de 0,707 e uma frequência de 60 Hz. A corrente de campo nominal é de 50 A e a reatância '
+a-sesi-sp-23-633a8 #16 Grupo II - Ciências da Natureza | Biologia > Disciplina em conferência | 'Microrganismos podem pertencer a grupos distintos de seres vivos, com algumas características marcantes. Assinale a opção correta, acerca das características do tipo de m'
+a-ansa-26-c18 #61 Manutenção, Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'O voltímetro deve ser configurado para CC (DC).'
+u-25-concurso-camara-goiania-9362a #50 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'O Código de Trânsito Brasileiro caracteriza como infração o condutor estar segurando ou manuseando o telefone celular durante a condução do veículo. De acordo com a legis'
+u-24-camara-santo-antonio-descoberto-541b2 #46 Motorista | Segurança Institucional > Conhecimentos específicos | 'Esta figura representa um procedimento de primeiros socorros realizado em caso de'
+a-tce-mg-18-c5 #53 Analista de Controle Externo, Área de Gr | Economia > Disciplina em conferência (básica) | 'A relação entre a quantidade demandada do bem i (q i ) e a renda dos consumidores (R) pode ser expressa pela demanda do tipo q i = f(R), em que as preferências dos consum'
+f-procempa-af658 #42 Técnico em TI e Comunicação - Assistente | Tecnologia da Informação > Conhecimentos específicos | 'Para aplicações Web com arquitetura em três camadas, a parte do sistema associada aos Servidores HTTP com integração por meio de outras aplicações através de CGI ou servl'
+f-inpe23-1-5532c #15 Integração entre sensores, coletores e t | Tecnologia da Informação > Conhecimentos específicos | 'A tecnologia LoRa (do inglês, Long Range) é uma tecnologia de radiofrequência recente, que oferece recursos atraentes para aplicações IoT, como redes de sensores.\nAo se c'
+f-cprm-f8137 #58 Analista em Geociências - Comunicação -  | Comunicação Social > Conhecimentos específicos | 'Após o envio de algum material, o assessor de imprensa pode entrar em contato com o jornalista ou editor para confirmar o recebimento, esclarecer possíveis dúvidas e refo'
+u-22-concurso-ifg-tae-810bb #46 Técnico de Laboratório/Mecânica | Engenharia Mecânica > Conhecimentos específicos | 'No projeto de sistemas mecânicos, é possível escolher diversas combinações de processos para fabricar um componente, considerando a forma e as medidas. São processos de f'
+u-22-concurso-goiania-63fa1 #31 Auxiliar em Saúde, Auxiliar de Enfermage | Enfermagem > Disciplina em conferência (básica) | 'O Código de Ética dos Profissionais de Enfermagem (CEPE), embasado na resolução do Conselho Federal de Enfermagem (COFEN), n. 564, de 2017, aborda as infrações éticas e d'
+a-cprm-13-c7 #117 Analista em Geociências, Área de Conheci | Biblioteconomia > Conhecimentos específicos | 'As bibliotecas que utilizam o formato MARC devem reformatar seus registros em conformidade com o UNIMARC, para intercâmbio internacional.'
+f-inpe23-1-b9a61 #36 Metrologia elétrica e de rádio frequênci | Engenharia Elétrica > Conhecimentos específicos | 'Os medidores que são baseados em multiplicadores de tensão e de corrente, não possuindo partes móveis, também são conhecidos como medidores de energia'
+a-stj-18-c13 #50 Técnico Judiciário, Apoio especializado, | Engenharia Elétrica > Conhecimentos específicos | 'A potência fornecida pela fonte ao circuito é igual a VI₂ /3.'
+f-seducsp26edbasica-ea94a #40 Professor de Ensino Fundamental e Ensino | Biologia > Conhecimentos específicos | 'Em uma lagoa, uma espécie nativa de peixe alimenta-se principalmente de pequenos crustáceos presentes na água. Após a introdução de uma espécie invasora de peixe, observo'
+f-cgesc22-768be #1 Auditor do Estado - Engenharia Civil (Ta | Engenharia Civil > Disciplina em conferência (básica) | 'No recebimento do concreto em uma obra, retiraram-se algumas amostras para realização de testes em prensas hidráulicas em laboratório.\nAs figuras a seguir representam ess'
+a-sesa-es-13-c49 #53 Médico/Ultrassonografista | Biologia > Disciplina em conferência | 'Um paciente internado na UTI com cirrose hepática realizou estudo ultrassonográfico do abdome superior, em que se observou vesícula biliar com espessamento parietal difus'
+a-ansa-26-c24 #82 Projetos, Construção e Montagem, Elétric | Engenharia Elétrica > Conhecimentos específicos | 'O circuito a seguir é um retificador monofásico controlado de meia onda.'
+a-fub-25-c8 #78 Engenheiro, Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'A tensão média sobre o resistor de carga R L é inferior a 16 V.'
+u-20-concurso-rialma-f414b #37 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'Com relação à produção de ruídos, o Código de trânsito brasileiro e o Conselho Nacional de Trânsito (Contran), estabelecem que:'
+u-23-concurso-morrinhos-c853a #13 Agente de Vigilância | Química > Matemática | 'Uma cidade estabeleceu a meta, em um mês, de os usuários de carros percorrerem a soma de 4 milhões de km usando bicicletas, em vez de carros. Com isso em prática, foi evi'
+f-mpes26-2b1f3 #52 Agente Técnico - Operador de Infraestrut | Auditoria e Controle > Conhecimentos específicos | 'No contexto da elaboração de documentos técnicos na área de Tecnologia da Informação, analise os itens a seguir.\nI. O Parecer Técnico é o instrumento adequado quando se e'
+f-pcpi25-2-84a29 #76 Perito Criminal - Engenharia Elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'Uma linha de transmissão trifásica de 200 km com tensão de 230k ∟0 o V na barra transmissora (inicio da linha), transporta uma potência de 100 MW com fator de potência de'
+f-secad-to-01-b46a6 #30 Professor da Educação Básica - Professor | Letras > Disciplina em conferência (básica) | 'This Instagram post by World English Academy treats the expression 24/7 as'
+a-petrobras-23-nm-c10 #92 Projetos, Construção e Montagem, Mecânic | Engenharia Elétrica > Conhecimentos específicos | 'A lei de Ohm estabelece que a corrente elétrica que passa por um condutor é diretamente proporcional à resistência elétrica do condutor e inversamente proporcional à tens'
+i-0024-1047 #25 Farmacêutico | Contabilidade > Farmácia | 'A Portaria nº 344/98 estabelece o regulamento técnico sobre substâncias e medicamentos sujeitos a controle especial. Essa norma define critérios de prescrição, armazename'
+f-dpero25-5dec2 #47 Técnico em Artes Gráficas, Classe A | Comunicação Social > Conhecimentos específicos | 'No jornalismo televisivo, o videografismo é amplamente utilizado para aprimorar a apresentação das informações, tornando-as mais acessíveis e dinâmicas para o público.\nCo'
+f-tcees22-1-f02be #78 Auditor de Controle Externo (ACE) - Ciên | Administração Financeira e Orçamentária > Conhecimentos específicos | 'O orçamento da despesa de um ente público em um dado exercício correspondeu ao montante de R$ 10 milhões. Até o encerramento do exercício financeiro, 80% da despesa autor'
+f-tcesc26-657d6 #34 Auditor Fiscal de Controle - Ciências At | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC precisa acessar dados sigilosos de uma prefeitura. Para garantir que esses dados não sejam acessados por pessoas não autorizadas, ele deve observar u'
+u-23-concurso-morrinhos-11522 #13 Motorista de Veículos Leves | Química > Matemática | 'Uma cidade estabeleceu a meta, em um mês, de os usuários de carros percorrerem a soma de 4 milhões de km usando bicicletas, em vez de carros. Com isso em prática, foi evi'
+f-seducsp23-c76fe #23 Professor de Ensino Fundamental e Médio  | Contabilidade > Conhecimentos específicos | 'O modelo DuPont é uma técnica financeira desenvolvida para a análise de performance sob a ótica de diversos componentes. O modelo se baseia, essencialmente, no desmembram'
+f-seducsp23-6404c #25 Professor de Ensino Fundamental e Médio  | Tecnologia da Informação > Conhecimentos específicos | 'O algoritmo conhecido como insertion (inserção) é um dos mais conhecidos algoritmos de sort. Para um conjunto de chaves num array, o primeiro elemento é uma espécie de se'
+f-secad-to-01-b46a6 #35 Professor da Educação Básica - Professor | Letras > Disciplina em conferência (básica) | 'The segment “it falls or rises” contains a(n)'
+a-itaipu-23-c29 #45 Profissional de Nível Técnico I, Função: | Engenharia Elétrica > Conhecimentos específicos | 'Assinale a opção que apresenta corretamente o meio mais utilizado e eficiente para se manter a segurança em instalações elétricas.'
+a-cprm-13-c7 #116 Analista em Geociências, Área de Conheci | Biblioteconomia > Conhecimentos específicos | 'Como procura facilitar a oferta proativa de produtos e serviços adaptados às necessidades de informação dos usuários, a automação das bibliotecas impõe aos bibliotecários'
+f-inpe23-1-c77ee #41 Manutenção da infraestrutura elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'A fase de um circuito que alimenta um equipamento elétrico entrou em contato com o chassi desse equipamento. O esquema de aterramento utilizado na instalação é o TN-S. A '
+f-tcerr24-f538b #81 Auditor de Controle Externo - Ciências A | Estatística > Conhecimentos específicos | 'Suponha que, em um teste de aderência, a hipótese nula seja definida como “A Tábua Biométrica testada é aderente, gerando um quantitativo de eventos similar”. Sabe-se que'
+f-tcesc26-df652 #40 Auditor Fiscal de Controle - Engenharia  | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC utiliza um token com certificado digital para assinar eletronicamente um despacho. Esse processo garante a integridade e o não repúdio.\nA tecnologia '
+a-cprm-13-c16 #108 Analista em Geociências, Área de Conheci | Tecnologia da Informação > Conhecimentos específicos | 'A proteção de dados e a privacidade de informações pessoais, a proteção de registros organizacionais e a definição e a implementação de uma política de segurança da infor'
+i-0024-1016 #18 Assistente Social | Tecnologia da Informação > Serviço Social | 'A entrada em vigor do AI Act da União Europeia e o destaque dado pela UNESCO, em 2025, à ética da inteligência artificial e ao seu uso educacional reforçam uma tendência '
+f-tcesc26-657d6 #90 Auditor Fiscal de Controle - Ciências At | Direito Previdenciário > Conhecimentos específicos | 'De acordo com a Portaria MTP nº 1.467/2022, a seguinte hipótese atuarial pode ser utilizada em uma avaliação atuarial para um Regime Próprio de Previdência Social:'
+f-compesa-de923 #14 Técnico Operacional - Mecânica | Direito do Trabalho > Conhecimentos específicos | '“Emabrilde1886,eclodiramnosEstadosUnidosdiversasgreves, nasquaisosoperáriosreivindicavamjornadadetrabalhodeoito horas diárias. Essa reivindicação baseava-se em um raciocí'
+a-banco-da-amazonia-12-c11 #76 Técnico Científico, Engenharia Florestal | Estatística > Engenharia Ambiental | 'O inventário 100% ou senso não possui erro de amostragem, uma vez que é feita a medição de toda a população, mas podem ocorrer erros de não amostragem, os quais são de di'
+f-seemg23-cd4d7 #31 Analista Educacional (ANE) - Nutricionis | Nutrição > Disciplina em conferência (básica) | 'O Guia Alimentar para população brasileira de 2014 tem como pressupostos os direitos à saúde e à alimentação adequada e saudável, sendo considerado um documento oficial d'
+a-itaipu-23-c28 #33 Profissional de Nível Técnico I, Função: | Engenharia Elétrica > Conhecimentos específicos | 'O método mais comumente utilizado para controlar a velocidade de um motor de indução atualmente se dá por meio de inversores de frequência. Esse sistema possui como carac'
+f-dpe-ro-169bd #61 Motorista | Direito Administrativo > Conhecimentos específicos | 'Letícia, servidora pública estadual estável de Rondônia ocupante do cargo efetivo de professor, foi demitida após responder a processo disciplinar. Inconformada, Letícia '
+i-0024-2049 #29 Motorista de Carro | Legislação de Trânsito > Conhecimentos específicos | 'São Regras Fundamentais de Ultrapassagem de acordo com o Código de Trânsito Brasileiro:\nI. O condutor deve ultrapassar sempre pela esquerda, exceto quando o veículo à fre'
+a-petrobras-23-nm-c10 #91 Projetos, Construção e Montagem, Mecânic | Engenharia Elétrica > Conhecimentos específicos | 'A lei de Kirchhoff das correntes elétricas estabelece que a soma das correntes que entram em um nó de um circuito elétrico é igual à soma das correntes que saem do nó.'
+f-tcesc26-297b1 #40 Auditor Fiscal de Controle - Ciências Co | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC utiliza um token com certificado digital para assinar eletronicamente um despacho. Esse processo garante a integridade e o não repúdio.\nA tecnologia '
+i-0024-1050 #18 Psicólogo | Tecnologia da Informação > Psicologia | 'A entrada em vigor do AI Act da União Europeia e o destaque dado pela UNESCO, em 2025, à ética da inteligência artificial e ao seu uso educacional reforçam uma tendência '
+u-26-concurso-ufscar-tae-183f7 #33 Assistente Social | Serviço Social > Disciplina em conferência (básica) | 'A partir da perspectiva marxiana, o Serviço Social deve ser compreendido no movimento histórico da sociedade frente ao complexo processo de reprodução das relações sociai'
+a-tj-al-12-servidor-c12 #31 Analista Judiciário Especializado, Médic | Medicina > Disciplina em conferência (básica) | 'Com relação ao rastreamento para a prevenção do câncer colorretal (CCR), assinale a opção correta.'
+a-sesa-es-13-c10 #31 Médico/Cirurgião Torácico | Medicina > Disciplina em conferência (básica) | 'Com relação à anatomia da traqueia, assinale a opção correta.'
+a-tj-al-12-servidor-c7 #31 Analista Judiciário Especializado, Conta | Contabilidade > Disciplina em conferência (básica) | 'Considerando os pronunciamentos do Comitê de Pronunciamentos Contábeis (CPC), a Lei n.º 6.404/1976, alterações posteriores dessa lei, a legislação complementar e os princ'
+u-20-concurso-rialma-f414b #34 Motorista | Legislação de Trânsito > Conhecimentos específicos | 'Segundo o Código de trânsito brasileiro, para condução de veículos escolares, o motorista deve ser habilitado na categoria'
+a-unipampa-13-3752d #82 Tipo I - Curso 18: Médico - Curso: Medic | Contabilidade > Medicina | 'Se a secretária da empresa for submetida a exame de radiografia simples de ombro realizado com incidências especiais (técnicas 1, 2, 3 de Nicoletti e col.) e o resultado '
+a-sds-pe-16-cientifica-c7 #86 Perito Criminal, Área 3: Engenharia Elét | Engenharia Elétrica > Conhecimentos específicos | 'A respeito do uso de dispositivos de proteção à corrente diferencial-residual (DR), assinale a opção correta.'
+f-prefeiturademacae24-2-c002c #66 Analista Previdenciário, Especialidade C | Auditoria e Controle > Conhecimentos específicos | 'Auditorias atuariais periódicas poderão ser realizadas por atuário legalmente habilitado para verificar e avaliar a coerência e a consistência das avaliações atuariais, a'
+u-20-concurso-rialma-9958d #34 Motorista de Ambulância | Legislação de Trânsito > Conhecimentos específicos | 'Segundo o Código de trânsito brasileiro, para condução de veículos escolares, o motorista deve ser habilitado na categoria'
+a-depen-13-c5 #59 Especialista em Assistência Penitenciári | Pedagogia > Disciplina em conferência (básica) | 'De acordo com a orientação proposta nos PCNs quanto ao papel do professor no processo de aprendizagem, a intervenção do professor subordina-se à participação do aluno.'
+a-tcu2011-c3-2 #29 Auditor Federal de Controle Externo, Apo | Auditoria e Controle > Psicologia | 'As atividades de controle externo estão vinculadas e restritas aos casos de denúncias identificadas no âmbito do sistema de controle interno do Poder Executivo.'
+a-unipampa-13-3752d #84 Tipo I - Curso 18: Médico - Curso: Medic | Contabilidade > Medicina | 'O estudo descrito caracteriza estudo de coorte concorrente.'
+a-pefo-al-13-c9 #63 Perito Criminal, Biomedicina/Ciências Bi | Biologia > Conhecimentos específicos | 'Os quatro didesoxinucleotídeos (ddNTPs) podem ser marcados por fluorescência, permitindo a automatização do processo de sequenciamento de DNA.'
+f-secad-to-01-b46a6 #26 Professor da Educação Básica - Professor | Letras > Disciplina em conferência (básica) | 'The phrase “The latter term” in “The latter term derives from British law” (4 th paragraph) is replacing'
+f-prefsjc-educacao23-eedf5 #26 Professor II - Inglês | Direito da Criança e do Adolescente > Conhecimentos específicos | 'Avalie, com base no Estatuto da Criança e do Adolescente, se as afirmativas a seguir são falsas (F) ou verdadeiras (V)\n( ) O não oferecimento do ensino obrigatório pelo p'
+a-sesa-es-13-c47 #31 Médico/Reumatologista, Reumatologia Pedi | Medicina > Disciplina em conferência (básica) | 'No que se refere à artrite idiopática juvenil (AIJ) e artrite reumatoide juvenil (ARJ), assinale a opção correta.'
+a-tce-mg-18-c2 #81 Analista de Controle Externo, Área de Gr | Direito do Trabalho > Conhecimentos específicos | 'Um agente público sem aprovação em concurso público foi nomeado, mediante celebração de contrato de trabalho, para assumir um cargo em emprego público efetivo, em razão d'
+a-pefo-al-13-c2 #60 Perito Criminal, Engenharia Elétrica/Eng | Engenharia Elétrica > Conhecimentos específicos | 'O valor eficaz da corrente que flui por cada fase da carga é igual a 2 A.'
+f-cprm-6adae #31 Analista em Geociências - Comunicação -  | Comunicação Social > Conhecimentos específicos | 'Segundo MARTINO (2023), Paul F. Lazarsfeld e colaboradores desenvolveram, nos anos 1940, o conceito de “líder de opinião”, que vem ganhando uma renovada atenção nos estud'
+f-smesaolourencodamata24-825d3 #35 Professor de Ciências | Biologia > Conhecimentos específicos | 'Qual dos seguintes itens é parte da evidência que apoia a teoria endossimbiótica para a origem das mitocôndrias e plastídios na célula eucariótica?'
+u-23-concurso-tae-ufcat-03995 #54 Engenheiro/Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'As componentes harmônicas mais importantes presentes na tensão de linha na saída do inversor trifásico (conversor DC/AC) operado no modo onda quadrada são as de ordem'
+f-cmsp23-1-83fdb #90 Consultor Técnico Legislativo - Engenhar | Engenharia Elétrica > Conhecimentos específicos | 'A respeito da chave estrela-triânculo na partida de motores trifásicos, é correto afirmar que'
+f-navbrasil26-20b39 #47 Engenheiro - Mecânico | Engenharia Elétrica > Conhecimentos específicos | 'Em um aeroporto administrado pela NAV Brasil, os grupos geradores de emergência são equipados com diversos dispositivos destinados à proteção dos circuitos e à operação s'
+f-sesto26-66e33 #34 Médico RQE Cirurgião Oncológico | Medicina > Disciplina em conferência (básica) | 'Um paciente de 44 anos apresenta adenocarcinoma de cólon direito. O estudo tumoral demonstra instabilidade de microssatélites de alto grau e perda de expressão de MSH2/MS'
+f-pcpi25-2-84a29 #46 Perito Criminal - Engenharia Elétrica e  | Engenharia Elétrica > Conhecimentos específicos | 'Considere o circuito a seguir:\nA fonte de corrente do circuito equivalente de Norton para a carga de 70 kΩ é de aproximadamente'
+a-cnpq-23-c2 #83 Analista em Ciência e Tecnologia Pleno I | Tecnologia da Informação > Arquitetura e Urbanismo | 'No desenvolvimento de um sistema, arquitetura e design são considerados como sinônimos, possuindo os mesmos objetivos de qualidade e comportamento.'
+f-seducsp23-6404c #15 Professor de Ensino Fundamental e Médio  | Tecnologia da Informação > Disciplina em conferência | 'Analise o código Python a seguir.\nL=[0,4,2,8,3,6] for k in(-1, -2, -1): print (L[k])\nOs valores exibidos na execução do script acima são'
+a-tce-es-13-analista-c1 #38 Administração / Economia | Economia > Disciplina em conferência (básica) | 'A fase de elaboração do projeto em que os riscos do projeto devem ser identificados quantitativamente é a de'
+f-cprm-d7680 #31 Analista em Geociências - Comunicação -  | Comunicação Social > Conhecimentos específicos | 'Segundo MARTINO (2023), Paul F. Lazarsfeld e colaboradores desenvolveram, nos anos 1940, o conceito de “líder de opinião”, que vem ganhando uma renovada atenção nos estud'
+f-alero25-801d1 #43 Analista Legislativo (Psicologia) | Biologia > Disciplina em conferência | 'A Psicodinâmica do Trabalho, proposta pelo psiquiatra e pelo psicanalista francês Christophe Dejours, investiga, entre outros aspectos, a relação entre a organização do t'
+u-23-concurso-morrinhos-641c2 #13 Motorista de Veículos Pesados | Química > Matemática | 'Uma cidade estabeleceu a meta, em um mês, de os usuários de carros percorrerem a soma de 4 milhões de km usando bicicletas, em vez de carros. Com isso em prática, foi evi'
+u-20-concurso-rialma-9958d #37 Motorista de Ambulância | Legislação de Trânsito > Conhecimentos específicos | 'Com relação à produção de ruídos, o Código de trânsito brasileiro e o Conselho Nacional de Trânsito (Contran), estabelecem que:'
+f-tcesc26-657d6 #40 Auditor Fiscal de Controle - Ciências At | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC utiliza um token com certificado digital para assinar eletronicamente um despacho. Esse processo garante a integridade e o não repúdio.\nA tecnologia '
+f-tcesc26-df652 #34 Auditor Fiscal de Controle - Engenharia  | Tecnologia da Informação > Disciplina em conferência | 'Um Auditor do TCE-SC precisa acessar dados sigilosos de uma prefeitura. Para garantir que esses dados não sejam acessados por pessoas não autorizadas, ele deve observar u'
+u-23-concurso-camara-caldas-novas-c0dba #21 Contador | Contabilidade > Disciplina em conferência (básica) | 'O Manual de Contabilidade Aplicada ao Setor Público traz definições referentes à avaliação e mensuração de ativos e passivos do setor público. Nesse sentido, a atribuição'
+u-24-concurso-tae-ufg-986ef #50 Técnico de Laboratório/Eletromecânica | Engenharia Elétrica > Conhecimentos específicos | 'Os disjuntores elétricos são dispositivos de proteção da rede elétrica, dos equipamentos e das pessoas. O disjuntor que protege as pessoas do risco de choque elétrico é o'
+u-20-concurso-rialma-9958d #31 Motorista de Ambulância | Legislação de Trânsito > Conhecimentos específicos | 'Segundo as normas gerais de circulação e conduta estabelecidas no Código de trânsito brasileiro,'
+a-tce-mg-25-c2 #73 Analista de Controle Externo, Ciências A | Auditoria e Controle > Conhecimentos específicos | 'Assinale a opção que apresenta a(s) atividade(s) de auditoria pública que contribui(em) para a transparência e a accountability no uso de recursos públicos.'
+a-mcti-lna-23-tecnologista-c4 #19 Tecnologista, Desenvolvimento de Projeto | Engenharia Mecânica > Conhecimentos específicos | 'Na manutenção mecânica, a análise de vibrações é tipicamente utilizada para'
+a-pefo-al-13-c2 #96 Perito Criminal, Engenharia Elétrica/Eng | Engenharia Elétrica > Conhecimentos específicos | 'Entre os parâmetros típicos que caracterizam um tiristor e que caracterizam condições limites de operação constam a tensão direta de ruptura e a máxima tensão reversa.'
+a-dpf-13-administrativo-c2 #113 Arquivista | Tecnologia da Informação > Arquivologia | 'Compressão, validação e decifração são exemplos de evento de preservação.'
+f-mpu2025-e54d9 #67 Analista do MPU/Perito em Engenharia Mec | Engenharia Elétrica > Engenharia Mecânica | 'Um circuito RLC em série apresenta os seguintes componentes:\n• resistor, R = 30 Ω;\n• indutor, L = 0,3 H;\n• capacitor, C = 11,1 μF.\nAdotando π = 3, se a fonte de tensão al'
+a-stj-18-c13 #51 Técnico Judiciário, Apoio especializado, | Engenharia Elétrica > Conhecimentos específicos | 'Se for retirado o resistor entre o ponto A e o terra, como mostrado no circuito da figura a seguir, a corrente I₂ permanecerá igual à do circuito original, já que a queda'
+f-cgesc22-002cf #38 Auditor do Estado - Ciências Contáveis ( | Contabilidade > Conhecimentos específicos | 'Uma entidade do setor público apresentou recebimentos de caixa decorrentes dos seguintes eventos:\n […]'
 
-a-ager-mt-23-c7 #44 Analista Regulador, Economia | FICOU Direito Tributário | 'Entre os impostos arrecadados por municípios inclui-se'
-a-ansa-26-c18 #40 Manutenção, Elétrica | FICOU Engenharia Elétrica | 'Considerando-se que o circuito a seguir representa a ponte de Wheatstone, utilizada em instrumentação eletrônica, é correto afirmar que, se ela estiver em equilíbrio, V A'
-a-bdmg-24-c4 #52 Sistemas, Arquitetura de Soluções e Dado | FICOU Tecnologia da Informação | 'Em um diagrama UML, o símbolo indica interrupção dentro da atividade.'
-a-caesb-24-c2 #57 Analista de Sistemas de Saneamento, Biól | FICOU Física | 'No que se refere à microscopia de epifluorescência e à microscopia de contraste de fase, assinale a opção correta.'
-a-cagepa-24-c10 #43 Engenheiro Ambiental e Sanitário | FICOU Direito Ambiental | 'De acordo com a Lei n.º 6.938/1981, o órgão do Sistema Nacional do Meio Ambiente com a finalidade de planejar, coordenar, supervisionar e controlar a política nacional e '
-a-cagepa-24-c6 #39 Assistente Social | FICOU Legislação Penal Especial | 'Considerando os conceitos estabelecidos na Lei n.º 11.340/2006 (Lei Maria da Penha), que cria mecanismos para coibir a violência doméstica e familiar contra a mulher e es'
-a-cnmp-23-c4 #111 Analista do CNMP, Apoio Técnico Especial | FICOU Direito Administrativo | 'Diante de uma hipótese prevista na lei em questão para dispensa de licitação, mas havendo possibilidade de competição entre potenciais fornecedores, a administração públi'
-a-cprm-13-c5 #99 Pesquisador(a) em Geociências, Área de C | FICOU Direito Ambiental | 'Em situações de agências de água não constituídas, o exercício de funções de competência poderá ser delegado a organizações sem fins lucrativos.'
-a-dataprev-23-c10 #75 Analista de Tecnologia da Informação, En | FICOU Direito Administrativo | 'Haja vista o interesse público, os atos administrativos têm presunção absoluta de legitimidade, de maneira que somente o Poder Judiciário pode afastar sua aplicação.'
-a-ebserh-18-medica-c30 #100 Médico, Endoscopia Respiratória | FICOU Física | 'A causa mais comum de estenose traqueal é a tuberculose.'
-a-ipaam-25-c4 #38 Analista Ambiental, Biologia | FICOU Estatística | 'Durante os estudos de qualidade das águas de determinado rio poluído por mercúrio metálico na Amazônia, surgiu a necessidade de se analisar a possibilidade de associação '
-a-ipaam-25-c4 #80 Analista Ambiental, Biologia | FICOU Direito Ambiental | 'De acordo com a Nova Lei dos Agrotóxicos (Lei n.º 14.785/2023), julgue os próximos itens a respeito da competência dos entes federativos.\nI. No exercício de sua competênc'
-a-petrobras-21-ns-c11 #93 Engenharia de Equipamentos, Elétrica | FICOU Engenharia Elétrica | 'Se os dispositivos A, B e C forem respectivamente uma chave aberta, uma resistência de 1 Ω e uma resistência de 10 Ω, então o ganho em malha fechada do circuito será igua'
-a-petrobras-23-ntj-c13 #86 Projetos, Construção e Montagem - Mecâni | FICOU Engenharia de Segurança do Trabalho | 'O ambiente do trabalho é parte integrante do meio ambiente, especialmente quanto à interação entre os seres vivos e o ambiente sociotécnico no qual o trabalho é realizado'
-a-pref-camacari-ba-23-c39 #38 Professor, Disciplina: Geografia | FICOU Biologia | 'A vida na fazenda se tornara difícil (...) havia montes baixos, cascalho, rios secos, espinho, urubus, bichos morrendo, gente morrendo. (...) as folhas secas se pulveriza'
-a-pref-maringa-22-ns-c1 #19 Analista Municipal, Contabilidade | FICOU Direito Financeiro | 'A respeito do exercício financeiro, considerada a elaboração do orçamento, assinale a opção correta.'
-a-pref-saoluis-16-c3 #64 Professor Nível Superior/PNS-A, Ciências | FICOU Biologia | 'No que se refere ao mapeamento do genoma humano e à utilização desse conhecimento nos estudos sobre doenças, assinale a opção correta.'
-a-sesa-es-13-c52 #63 Médico/Regulador | FICOU Auditoria e Controle | 'Com relação aos procedimentos de auditoria, assinale a opção correta.'
-a-stj-24-c16 #120 Analista Judiciário, Apoio Especializado | FICOU Arquivologia | 'A referida Resolução foi instituída considerando a necessidade de aperfeiçoamento de uma recomendação anterior do CNJ, que dispunha sobre o funcionamento do PRONAME e de '
-a-tce-rj-20-c1 #145 Analista de Controle Externo, Controle E | FICOU Direito Processual Civil | 'O reconhecimento de um ativo ou passivo financeiro no balanço patrimonial de uma entidade somente deve se dar quando essa entidade vier a se tornar parte das disposições '
-a-tce-rn-25-c3 #110 Analista Administrativo, Engenharia Civi | FICOU Direito Administrativo | 'Em processos licitatórios, o credenciamento caracteriza-se como o procedimento seletivo prévio à licitação, convocado por edital, destinado à análise das condições de hab'
-a-tj-es-23-c11 #117 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'Salvo disposição constitucional em contrário, as deliberações de cada casa do Congresso Nacional bem como de suas comissões serão realizadas por maioria absoluta dos voto'
-a-tj-es-23-c7 #103 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'A Lei n.º 14.133/2021 veda expressamente a forma eletrônica na celebração de contratos e de termos aditivos.'
-a-tj-es-23-c7 #112 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'Os estados podem explorar diretamente os serviços locais de gás canalizado, sendo vedada a sua regulamentação por meio de medida provisória.'
-a-tj-rj-20-analista-c3 #53 Analista Judiciário, Grupo: Assistencial | FICOU Direito Administrativo | 'O entendimento de que o ato administrativo é considerado válido até que se prove em contrário corresponde ao atributo da'
-a-trt8-15-c7 #28 Analista Judiciário, Apoio Especializado | FICOU Direito Previdenciário | 'No que diz respeito a definições, atribuições e deveres da relação entre médicos e trabalhadores, assinale a opção correta.'
-a-trt8-15-c7 #40 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'Acerca do processo legislativo, assinale a opção correta de acordo com as disposições da CF.'
-f-alerj2025-1-cf229 #24 Especialista Legislativo - Nível IV - Me | FICOU Direito Administrativo | 'Considerando as disposições do Código Civil, é correto afirmar que a sede da Alerj é um bem público de'
-f-alero25-b260c #31 Analista Legislativo (Comunicação Social | FICOU Direito Administrativo | 'Pedro, servidor público ocupante de cargo efetivo na Administração Pública do Estado de Rondônia, foi condenado, no início do corrente mês, em sentença proferida por juíz'
-f-camaradorecife-f226a #56 Engenheiro Civil | FICOU Direito Administrativo | 'Segundo a Lei Federal n o 8.666/1993, o conjunto de elementos necessários e suficientes, com nível de precisão adequado, para caracterizar a obra ou serviço objeto de uma'
-f-cdeputados23-2-d1148 #65 Analista Legislativo - Médico, Área Audi | FICOU Direito Administrativo | 'O paciente, vítima de erro médico, pode acionar o profissional em quatro esferas distintas e com regras procedimentais bem específicas: a civil, a penal, a administrativa'
-f-cgesc22-002cf #2 Auditor do Estado - Ciências Contáveis ( | FICOU Contabilidade | 'Em 31/12/X0, uma sociedade empresária tinha a receber de seus clientes R$100.000 em até cinco meses. A inadimplência era estimada em 4%.\nAssinale a opção que indica a apr'
-f-cgesc22-53e41 #40 Auditor do Estado - Engenharia Civil (Ma | FICOU Direito Administrativo | 'Em junho de 2020, João, ex-Secretário Estadual de Fazenda, foi condenado, com trânsito em julgado, pela prática de ato de improbidade administrativa que causou prejuízo a'
-f-cgesc22-9db07 #22 Auditor do Estado - Ciências da Computaç | FICOU Auditoria e Controle | 'O propósito da gestão de riscos, de acordo com a ISO 31000, é a criação e proteção de valor.\nNesse sentido, uma abordagem estruturada e abrangente para a gestão de riscos'
-f-cmfor-8f379 #30 Contador | FICOU Direito Empresarial | 'Em determinada legislatura, a vereadora Maria, da Câmara Municipal de Fortaleza, constatou que o Município deixou de pagar, por dois anos consecutivos, a dívida pública r'
-f-conder-56379 #33 Bibliotecário | FICOU Biologia | 'A biotecnologia diz respeito a um amplo conjunto de tecnologias que possuem em comum o fato de utilizar organismos vivos ou parte deles, como moléculas ou células.\nAssina'
-f-dpero25-d5b59 #28 Analista em Engenharia Elétrica, Classe  | FICOU Direito Administrativo | 'Caio, servidor público no Estado Alfa, estava, embriagado, na condução de um veículo automotor oficial, pertencente ao referido ente federativo, encaminhando-se à reparti'
-f-ebserh24-2-fac96 #50 Medicina do Trabalho | FICOU Direito Previdenciário | 'A Portaria Conjunta nº 3, de 21 de setembro de 2018, dispõe sobre as regras e os procedimentos para requerimento, concessão, manutenção e revisão do Benefício de Prestaçã'
-f-mpes26-0018a #29 Agente Técnico - Engenheiro Agrônomo | FICOU Engenharia Cartográfica e Geoprocessamento | 'Um técnico do MPES precisou produzir um mapa de uso e cobertura do solo para uma vasta área de floresta em recomposição, com o objetivo de identificar e quantificar difer'
-f-mpes26-06463 #50 Agente Técnico - Economista | FICOU Auditoria e Controle | 'As práticas ESG (Environmental, Social and Governance) e o fenômeno do greenwashing ganharam relevância no mercado financeiro, influenciando a alocação de recursos em fin'
-f-mpsc22-565ee #69 Analista em Contabilidade | FICOU Direito Financeiro | 'Durante o exercício financeiro é comum o surgimento da necessidade de autorizar novas despesas ou suplementar despesas insuficientemente dotadas na Lei Orçamentária. Como'
-f-mpsc22-a7d5e #79 Analista em Engenharia Civil | FICOU Direito Ambiental | 'O ente federativo Alfa, observadas as disposições legais aplicáveis, criou uma unidade de conservação integrante do Sistema Nacional de Unidades de Conservação da Naturez'
-f-mpu2025-01223 #16 Analista do MPU/Junta Médica em Psiquiat | FICOU Direito Ambiental | 'A Constituição Federal trouxe um rico capítulo dispondo sobre a proteção ao meio ambiente para as presentes e futuras gerações, estabelecendo que todos têm direito a um m'
-f-mpu2025-0e3ad #44 Analista do MPU/Perito em Engenharia Flo | FICOU Direito Processual Civil | 'Maria não concordou com as conclusões da perícia realizada em um processo, que afirmara que não havia compatibilidade genética entre ela e o réu. Concluiu-se que estava a'
-f-mpu2025-8005e #39 Analista do MPU/Perito em Engenharia Civ | FICOU Direito Administrativo | 'Adalgisa ajuizou ação de indenização por danos morais em face da concessionária de serviço público que realiza a coleta e o tratamento de esgoto em sua cidade. Na inicial'
-f-mpu2025-8005e #44 Analista do MPU/Perito em Engenharia Civ | FICOU Direito Processual Civil | 'Maria não concordou com as conclusões da perícia realizada em um processo, que afirmara que não havia compatibilidade genética entre ela e o réu. Concluiu-se que estava a'
-f-mpu2025-f1b51 #16 Analista do MPU/Perito em Engenharia San | FICOU Direito Ambiental | 'A Constituição Federal trouxe um rico capítulo dispondo sobre a proteção ao meio ambiente para as presentes e futuras gerações, estabelecendo que todos têm direito a um m'
-f-pcmg24-02-70f74 #48 Médico Legista | FICOU Medicina Legal | 'A Himenologia Forense é o estudo das lesões da membrana himenal, utilizada para entendimento de crimes sexuais.\nSobre o estudo do hímen, assinale a afirmativa correta.'
-f-pmn20-dc40e #29 Arquiteto | FICOU Direito Civil | 'Além das prescrições a serem previstas na regulamentação da Área de Especial Interesse Social, os novos projetos habitacionais para população de baixa renda localizados n'
-f-prefcaraguatatuba-3-167be #51 CE Médico Auditor | FICOU Auditoria e Controle | 'Considerando o disposto na Resolução do CFM 1614/2001, que trata da inscrição do médico auditor e das empresas de auditoria médica nos Conselhos de Medicina; e consideran'
-f-prefeituradepaulinia2016-95125 #56 Engenheiro - Agrônomo | FICOU Engenharia Cartográfica e Geoprocessamento | 'Com relação às aplicações do geoprocessamento na agricultura, é correto afirmar que sua utilização'
-f-prefeituradepaulinia2016-a40de #55 Professor III - Artes | FICOU Arquivologia | 'A respeito da aprendizagem artística, relacione os aspectos cognitivos listados a seguir às respectivas habilidades envolvidas.\n1. Expressão e comunicação na prática dos '
-f-prefvitoria-3-2b5e3 #32 Auditor de Controle Interno - Engenharia | FICOU Direito Constitucional | 'Após longo período de tramitação, foram aprovadas modificações à Lei Orgânica do Tribunal de Contas da União (TCU), modificações estas que reorganizaram alguns conteúdos,'
-f-prefvitoria-3-d4750 #21 Analista em Gestão Pública - Contador | FICOU Direito Constitucional | 'João, vereador junto à Câmara Municipal de Alfa, almeja apresentar proposição com o objetivo de aumentar o subsídio dos vereadores para a legislatura seguinte. Ao solicit'
-f-seadap-peritos22-f1041 #28 Perito Criminal - Ciências Contábeis | FICOU Direito Processual Penal | 'No que tange ao exame de corpo de delito e perícias em geral, assinale a afirmativa incorreta.'
-f-seadap22-6a1a7 #20 Professor da Educação Básica e Profissio | FICOU Direito Constitucional | 'De acordo com o Art. 53 da Lei estadual nº 0949/2005, que trata dos deveres especiais dos profissionais da educação, no desempenho das atividades que lhe são próprias, o '
-f-seducsp26edbasica-c903b #11 Professor de Ensino Fundamental e Ensino | FICOU Direito Ambiental | 'Os mananciais que abastecem a Região Metropolitana de São Paulo (RMSP) operam hoje com 38,4% da capacidade, o menor índice em dez anos. O volume armazenado está acima ape'
-f-seec-rn24-2754c #38 Professor de Química | FICOU Direitos Humanos | 'Em sua evolução histórica, os direitos humanos passaram por distintas fases de sedimentação do seu conteúdo e do correlato reconhecimento da necessidade de serem observad'
-f-seec-rn24-45cbc #48 Professor de Pedagogia - Anos Iniciais | FICOU Direito Constitucional | 'A Lei de Diretrizes e Bases da Educação Nacional (Lei n. 9.394 / 1996) estabelece os princípios que devem orientar o ensino nas instituições educacionais. As opções abaix'
+a-anatel-24-c2 #63 Especialista em Regulação de Serviços Pú | FICOU Estatística | 'Questão com fórmula: veja a imagem do caderno.'
+a-antt-13-c14 #70 Especialista em regulação de serviços de | FICOU Contabilidade | 'Na produção do transporte, o custo variável é calculado a partir do produto do custo variável unitário pela quantidade produzida. Para efetuar o cálculo, as empresas de t'
+a-bdmg-24-c4 #79 Sistemas, Arquitetura de Soluções e Dado | FICOU Tecnologia da Informação | 'Em bancos de dados multidimensionais, a relação entre dados é sempre representada em estrutura tabular bidimensional, sem suporte a modelos de dados hierárquicos ou de re'
+a-cnmp-23-c5 #102 Analista do CNMP, Apoio Técnico Especial | FICOU Direito Constitucional | 'A Constituição Federal de 1988 (CF) assegura expressamente a autonomia dos entes federativos da República Federativa do Brasil, cuja organização político-administrativa s'
+a-correios2011-97925 #120 Tipo I - Analista de Correios / Contador | FICOU Direito Administrativo | 'Celebrado o contrato com a administração pública, a execução desse contrato deve ser acompanhada e fiscalizada por um representante da administração especialmente designa'
+a-ebserh-18-assistencial-c14 #97 Enfermeiro, Gerenciamento/ Gestão, Gestã | FICOU Auditoria e Controle | 'Caso algum conhecimento ou habilidade importante para o procedimento de auditoria não seja do domínio dos auditores membros da equipe, poderá ser convocado um especialist'
+a-ebserh-18-assistencial-c36 #71 Fisioterapia, Neurofuncional | FICOU Direito Civil | 'A trombose da veia subclávia é a causa da dor do paciente.'
+a-ebserh-18-medica-c48 #87 Médico, Medicina do Trabalho | FICOU Engenharia de Segurança do Trabalho | 'O indicador biológico para a monitorização de intoxicação por inseticidas organofosforados e carbanatos que melhor mensura a exposição crônica é a acetilcolinesterase eri'
+a-fub-19-c5 #87 Psicólogo, Clínica | FICOU Estatística | 'Quadros como o de Josué podem apresentar catatonia comórbida.'
+a-fub-2013-c12 #105 Médico/Trabalho | FICOU Engenharia de Segurança do Trabalho | 'Entre as responsabilidades estabelecidas ao empregador, pelo PCMSO, estão a de garantir a elaboração e efetiva implementação desse programa, bem como zelar por sua eficác'
+a-infrasa-26-analista-c9 #96 Analista, Engenheiro Florestal | FICOU Direito Ambiental | 'A construção do viaduto na reserva biológica é legalmente permitida, desde que comprovado o menor custo e o menor impacto social, uma vez que esse tipo de unidade de cons'
+a-inoversasul-24-c16 #66 Professor de Geografia, Anos Finais | FICOU Engenharia Cartográfica e Geoprocessamento | 'Um antimeridiano corresponde ao meridiano de mesmo grau no hemisfério oposto, o que significa que o antimeridiano de 150° a Oeste é a linha meridional de 150° a Leste.'
+a-inpi-23-c7 #108 Analista de Planejamento, Gestão e Infra | FICOU Direito Administrativo | 'A partir de janeiro de 2024, as obras contratadas com base nos dispositivos da Lei n.º 8.666/1993 continuarão tendo seus contratos fiscalizados à luz dessa legislação, at'
+a-inpi-23-c8 #101 Analista de Planejamento, Gestão e Infra | FICOU Estatística | 'De acordo com a tipologia humana proposta por Donald Winnicott, Diógenes apresentou uma tipologia de intuição extrovertida.'
+a-mpe-ro-23-c6 #65 Analista em Estatística | FICOU Direito Administrativo | 'As modalidades de licitação previstas na Lei n.º 14.133/2021 são'
+a-pefo-al-13-c13 #61 Perito Médico-Legista | FICOU Biologia | 'Atualmente, a exclusão médico-legal da paternidade é feita com base em provas diretas e indiretas, e não apenas por meio do estudo de vínculo genético, que se utiliza da '
+a-petrobras-21-ns-c9 #84 Engenharia Ambiental | FICOU Direito Ambiental | 'Para a concessão de licença de operação para atividades de perfuração de poços no ambiente marinho, é necessária a avaliação da viabilidade ambiental, da tecnologia a ser'
+a-pf-25-c2 #118 Perito Criminal Federal, Área 1: Contábi | FICOU Tecnologia da Informação | 'Considere que um algoritmo de árvore de decisão utilize entropia como medida de impureza para realizar as divisões dos dados em diferentes nós da árvore. Considere ainda '
+a-polc-al-22-c3 #106 Perito Criminal, Biomedicina / Ciências  | FICOU Direito Ambiental | 'A estação ecológica tem por objetivo compatibilizar a conservação da natureza com o uso sustentável de parcela dos seus recursos naturais.'
+a-pref-maringa-22-ns-c13 #40 Enfermeiro | FICOU Estatística | 'A pesquisa em enfermagem é uma investigação sistemática projetada para desenvolver dados fidedignos sobre problemas importantes para os enfermeiros e seus pacientes. A es'
+a-pref-mossoro-rn-24-c4 #85 Auditor Fiscal de Tributos Municipais, C | FICOU Direito Tributário | 'No processo administrativo fiscal, o julgador, ao proferir decisão, poderá declarar a inconstitucionalidade da legislação tributária em vigor.'
+a-seduc-am2011-2005a #86 Professor - Ensino Religioso | FICOU Direito Constitucional | 'Em 1967, na nova Constituição elaborada pelo governo do regime militar, foi definido que o ensino religioso faria parte dos horários normais das escolas oficiais de grau '
+a-seduc-am2011-298e2 #96 Professor - História | FICOU Direito Constitucional | 'O suicídio do presidente Vargas constituiu uma das principais crises do regime liberal-democrático surgido com a Constituição de 1946.'
+a-sema-am-25-c5 #100 Analista Ambiental, Contabilidade | FICOU Direito Ambiental | 'Assinale a opção correta acerca das competências da SEMA/AM e dos órgãos do SISNAMA, de acordo com a Lei estadual n.º 4.457/2017, que institui a Política Estadual de Resí'
+a-sesau-al-26-c10 #78 Especialista em Saúde, Psicologia | FICOU Estatística | 'De acordo com a CID-10, em estados de intoxicação, a esquizofrenia não pode ser diagnosticada.'
+a-sesau-al-26-c2 #79 Especialista em Saúde, Biomedicina | FICOU Biologia | 'Cândidas são leveduras que não se desenvolvem bem no meio de Sabouraud.'
+a-tc-df-13-analista-c1 #89 Analista de Administração Pública  Arqu | FICOU Direito Administrativo | 'Compete ao Ministério da Justiça expedir certificado às entidades interessadas em obter qualificação como organização da sociedade civil de interesse público.'
+a-tce-ac-24-c4 #61 Analista Administrativo, Engenharia Civi | FICOU Direito Administrativo | 'De acordo com a Lei n.º 14.133/2021, o responsável pela fiscalização de uma obra pode autorizar a medição de determinados serviços que não tenham sido executados ou tenha'
+a-tce-rn-25-c7 #58 Auditor de Controle Externo, Ciências At | FICOU Direito Previdenciário | 'Repartição simples é o regime financeiro mínimo aplicável para cálculo dos benefícios não programáveis de aposentadorias por incapacidade permanente para o trabalho.'
+a-tj-es-23-c18 #94 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'De acordo com a jurisprudência do STF, é vedada autorização legislativa genérica para a criação de subsidiárias de entidades da administração indireta.'
+a-tj-rr-12-c4 #116 Contador | FICOU Direito Tributário | 'Sob o ponto de vista financeiro, será mais vantajoso para Marcos, a partir do momento em que ele tiver acumulado os R$ 25.000,00, continuar no emprego e receber os rendim'
+a-trf6-24-c9 #117 Analista Judiciário, Apoio Especializado | FICOU Segurança Institucional | 'Os detectores de fumaça devem ser instalados, no máximo, à distância de um metro do solo, pois visam a detectar a fumaça que desce com o calor.'
+a-trt8-13-c4 #55 Analista Judiciário, Apoio Especializado | FICOU Direito Tributário | 'Entre os atributos de valor judiciário para a sociedade definidos na Resolução n.º 70/2009 do Conselho Nacional de Justiça (CNJ), incluem-se'
+a-uncisal-26-c7 #109 Professor do Magistério Superior, Nível  | FICOU Física | 'No caso de uma criança com desidratação grave, adjacente à queixa de diarreia, que não tolere ingesta hídrica, é preconizada a expansão volêmica por via endovenosa com 10'
+f-aleam25-bdf96 #34 Analista Legislativo - Pedagogo | FICOU Direito Constitucional | 'De acordo com o Art. 28 da Constituição do Estado do Amazonas, avalie se são da competência exclusiva da Assembleia Legislativa os seguintes atos:\nI. Elaborar sua propost'
+f-alerj2025-1-47f10 #42 Especialista Legislativo - Nível IV - Co | FICOU Direito Constitucional | 'Em determinada legislatura, diversos servidores públicos da Assembleia Legislativa do Estado do Rio de Janeiro (Alerj) procuraram determinado Deputado Estadual, e informa'
+f-alerj2025-1-aff7a #27 Especialista Legislativo - Nível IV - Re | FICOU Direito Administrativo | 'Lucas, servidor público federal, tomou conhecimento de que a tomada de determinada decisão administrativa exige a participação de cinco diferentes setores da Administraçã'
+f-cmsp23-1-01ca8 #93 Consultor Técnico Legislativo - Medicina | FICOU Direito Constitucional | 'Após ser eleito para o cargo de Prefeito do Município de São Paulo, Tício é informado de que a Lei Orgânica da municipalidade faz referência ao Programa de Metas da gestã'
+f-dpero25-ecdd0 #70 Analista em Engenharia Civil, Classe B | FICOU Direito Administrativo | 'Segundo a Lei 14.133/2021, a medição das obras e serviços de engenharia deve ser feita, contanto que esteja compatível com o regime de execução, com periodicidade'
+f-ebserh24-2-67b94 #13 Neurologia | FICOU Direito Administrativo | 'A Lei nº 12.550/2011 e o Regulamento de Pessoal da Empresa Brasileira de Serviços Hospitalares (Ebserh) disponibilizam normativas a respeito dos integrantes do quadro de '
+f-epe22-e7301 #27 Analista de Pesquisa Energética - Econom | FICOU Direito Administrativo | 'Com o advento da nova lei de licitações (Lei nº 14.133/21) uma série de inovações foi instituída no procedimento licitatório da Administração Pública, a exemplo da permis'
+f-inea13-cc642 #39 Engenheiro Mecânico | FICOU Direito Administrativo | 'Segundo o regime jurídico dos servidores públicos do Instituto Estadual do Ambiente ‐ INEA, com base no Decreto n. 41.628/09, os servidores do Instituto estão sujeitos a '
+f-mpu2025-2671b #21 Analista do MPU/Odontologia | FICOU Direito Constitucional | 'Por ser tema de legítimo interesse internacional, a proteção dos direitos humanos não é reduzida ao domínio reservado do Estado, ou seja, não se restringe à competência n'
+f-mpu2025-8005e #18 Analista do MPU/Perito em Engenharia Civ | FICOU Direito Ambiental | 'As mudanças climáticas estão cada vez mais presentes em eventos recentes como as enchentes do Rio Grande do Sul ou os incêndios em Los Angeles. Nesse contexto, a partir d'
+f-mpu2025-e54d9 #21 Analista do MPU/Perito em Engenharia Mec | FICOU Direito Constitucional | 'Por ser tema de legítimo interesse internacional, a proteção dos direitos humanos não é reduzida ao domínio reservado do Estado, ou seja, não se restringe à competência n'
+f-prefeiturademacae24-2-401a3 #22 Analista Previdenciário, Especialidade E | FICOU Direito Administrativo | 'Acerca dos bens do Município, nos termos da Lei Orgânica de Macaé/RJ, assinale a afirmativa correta.'
+f-seadap-peritos22-4e186 #22 Auxiliar Técnico Pericial - Técnico em E | FICOU Direito Administrativo | 'A zelosa advogada Dra. Suellen diligenciou junto a determinada repartição pública para acompanhar determinado processo administrativo. O servidor Hélio exigiu certo numer'
+f-seec-rn24-42b64 #27 Professor de Sociologia | FICOU Direito Constitucional | 'De acordo com a Lei nº 9.394/96, Lei de Diretrizes e Bases da Educação Nacional, em seu Art. 5º, o acesso à educação básica obrigatória é direito público subjetivo, poden'
+f-seec-rn24-c176b #27 Professor de Matemática | FICOU Direito Constitucional | 'De acordo com a Lei nº 9.394/96, Lei de Diretrizes e Bases da Educação Nacional, em seu Art. 5º, o acesso à educação básica obrigatória é direito público subjetivo, poden'
 f-seemg23-6e768 #17 Analista de Educação Básica (AEB) - Assi | FICOU Direitos Humanos | 'O Secretário de Estado de Assistência Social do Estado Alfa editou a Instrução nº X, que estabeleceu as diretrizes a serem observadas pelos servidores dessa pasta para id'
+f-sesto26-f68f3 #44 Pesquisador Docente em Saúde Pública | FICOU Direito da Criança e do Adolescente | 'Durante um atendimento, um profissional de saúde identificou sinais sugestivos de maus-tratos contra uma criança. À luz do Estatuto da Criança e do Adolescente, analise a'
+f-sme-sp-01-0d1c5 #55 Professor de Ensino Fundamental II e Méd | FICOU Direito Civil | '“Aceitando a ideia de Boyle de que gases consistem de partículas minúsculas, [Dalton] logo descobriu uma propriedade fundamental dos gases, até hoje conhecida como Lei de'
+f-smesaolourencodamata24-1b706 #34 Professor Intérprete de Libras | FICOU Direito Civil | 'A Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), de 2015, é destinada a assegurar e a promover, em condições de igualdade, o e'
+f-tce-se-8d5aa #33 Cirurgião Dentista | FICOU Auditoria e Controle | 'O Presidente do Tribunal de Contas do Estado de Sergipe, desejando organizar o julgamento dos processos sob jurisdição de sua Corte, faz publicar instruções normativas co'
+f-tcees22-1-f02be #52 Auditor de Controle Externo (ACE) - Ciên | FICOU Direito Administrativo | 'De acordo com a doutrina de Direito Administrativo, em tema de controle da Administração Pública, especificamente no que tange aos meios de controle, é correto afirmar qu'
+f-tcepa24-0aa1a #55 Auditor de Controle Externo - Administra | FICOU Auditoria e Controle | 'João, José e Maria são Conselheiros do Tribunal de Contas do Pará.\nJoão, graduado em matemática e direito, é professor da rede de ensino fundamental de um município parae'
+f-tcepa24-67ae9 #18 Auditor de Controle Externo - Fiscalizaç | FICOU Direito Administrativo | 'Após o devido processo administrativo disciplinar, nos termos da Lei nº 5.810/1994, foi aplicada a Marcelo a penalidade de demissão. Contudo, seis anos após a imposição d'
+f-tcepa24-abdb2 #73 Auditor de Controle Externo - Administra | FICOU Direito da Criança e do Adolescente | 'Gabriel, 33 anos, não estuda nem trabalha e mora com sua avó Elza, viúva de 85 anos e pensionista. Uma amiga de Elza descobriu que Gabriel se apropriou do cartão de banco'
+f-tcesc26-657d6 #99 Auditor Fiscal de Controle - Ciências At | FICOU Direito Previdenciário | 'De acordo com a Lei nº 9.717/1998, cujos dispositivos foram recepcionados com força de lei complementar pela Emenda Constitucional nº 103/2019, o ente federativo detém re'
+f-tcesc26-dcfb6 #44 Auditor Fiscal de Controle - Economia | FICOU Auditoria e Controle | 'O TCE-SC recebeu denúncias de uma entidade da sociedade civil e representações de autoridades administrativas que apontavam eventuais irregularidades na execução de um co'

@@ -1,4 +1,4 @@
-266 provas novas esperando correção
+276 provas novas esperando correção
 a-bacen-13-analista-tecnico-c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 1 defeitos: #6 palavras fora do lugar
 a-tj-ro-2012-c2 | Cebraspe, 2012, TJ RO, Analista Judiciário, Analista de Sistemas - Desenvolvimento | 1 defeitos: imagens ainda não conferidas
 a-sesa-es-13-c31 | Cebraspe, 2013, Secretaria de Estado de Gestão e Recursos Humanos / (Espírito Santo), Médico/Neurologista | 2 defeitos: imagens ainda não conferidas; #53 alternativa cortada
@@ -265,3 +265,13 @@ a-correios2011-3d2e0 | Cebraspe, 2011, Ministério das Comunicações - Empresa 
 f-enac-3exame-f4a03 | FGV, 2026, Conselho Nacional de Justiça, 3º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
 f-enac-4exame-3b975 | FGV, 2026, Conselho Nacional de Justiça, 4º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
 f-enac-2exame-65987 | FGV, 2025, Conselho Nacional de Justiça, 2º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
+i-0014-6104 | IESES, 2026, Tribunal de Justiça do Pará, Notário e registrador (remoção) | 1 defeitos: imagens ainda não conferidas
+i-0022-1078 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Comercial | 1 defeitos: imagens ainda não conferidas
+i-0022-1107 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Operação e Manutenção | 1 defeitos: imagens ainda não conferidas
+i-0022-2021 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPO, Organizacional | 1 defeitos: imagens ainda não conferidas
+i-0022-2049 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Comercial | 1 defeitos: imagens ainda não conferidas
+i-0022-2052 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Engenharia e Tecnologia | 1 defeitos: imagens ainda não conferidas
+i-0022-2070 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Segurança do trabalho | 1 defeitos: imagens ainda não conferidas
+i-0024-1020 | IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Enfermeiro | 1 defeitos: imagens ainda não conferidas
+i-0024-2049 | IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Motorista de Carro | 1 defeitos: imagens ainda não conferidas
+i-0024-2052 | IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Técnico de Enfermagem | 1 defeitos: imagens ainda não conferidas

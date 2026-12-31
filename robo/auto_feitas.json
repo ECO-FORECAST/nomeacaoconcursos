@@ -63852,5 +63852,359 @@
 "im": 3,
 "pg": 19,
 "q": 60
+},
+"i-0001-1016": {
+"v": "i1",
+"e": "2 questões de 30"
+},
+"i-0002-1016": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1020": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1047": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1050": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1064": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1078": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1081": {
+"v": "i1",
+"e": "4 questões de 30"
+},
+"i-0002-1095": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1107": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1119": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1122": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1136": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1140": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1153": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1167": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1173": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1184": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1198": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1208": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1211": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1225": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1239": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1242": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1253": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-1260": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-2018": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-2027": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-2035": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-3010": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-4011": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0002-4025": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0003-2018": {
+"v": "i1",
+"e": "3 questões de 50"
+},
+"i-0004-1016": {
+"v": "i1",
+"e": "3 questões de 50"
+},
+"i-0010-1016": {
+"v": "i1",
+"e": "1 questões de 50"
+},
+"i-0014-6015": {
+"v": "i1",
+"n": 100,
+"im": 0,
+"pg": 1,
+"q": 100
+},
+"i-0014-6104": {
+"v": "i1",
+"n": 100,
+"im": 2,
+"pg": 0,
+"q": 100
+},
+"i-0020-2018": {
+"v": "i1",
+"e": "3 questões de 50"
+},
+"i-0022-1016": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1020": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1033": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1047": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1050": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1064": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1078": {
+"v": "i1",
+"n": 40,
+"im": 3,
+"pg": 6,
+"q": 40
+},
+"i-0022-1081": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1095": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-1107": {
+"v": "i1",
+"n": 40,
+"im": 2,
+"pg": 6,
+"q": 40
+},
+"i-0022-1114": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-2018": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-2021": {
+"v": "i1",
+"n": 40,
+"im": 3,
+"pg": 2,
+"q": 40
+},
+"i-0022-2035": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-2049": {
+"v": "i1",
+"n": 40,
+"im": 3,
+"pg": 2,
+"q": 40
+},
+"i-0022-2052": {
+"v": "i1",
+"n": 40,
+"im": 3,
+"pg": 2,
+"q": 40
+},
+"i-0022-2066": {
+"v": "i1",
+"e": "o gabarito não diz se é o definitivo"
+},
+"i-0022-2070": {
+"v": "i1",
+"n": 40,
+"im": 3,
+"pg": 2,
+"q": 40
+},
+"i-0023-1016": {
+"v": "i1",
+"e": "2 questões de 50"
+},
+"i-0023-1020": {
+"v": "i1",
+"e": "2 questões de 50"
+},
+"i-0024-1016": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 11,
+"q": 30
+},
+"i-0024-1020": {
+"v": "i1",
+"n": 30,
+"im": 1,
+"pg": 11,
+"q": 30
+},
+"i-0024-1033": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 11,
+"q": 30
+},
+"i-0024-1047": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 11,
+"q": 30
+},
+"i-0024-1050": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 11,
+"q": 30
+},
+"i-0024-2018": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 10,
+"q": 30
+},
+"i-0024-2021": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 10,
+"q": 30
+},
+"i-0024-2035": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 10,
+"q": 30
+},
+"i-0024-2049": {
+"v": "i1",
+"n": 30,
+"im": 2,
+"pg": 10,
+"q": 30
+},
+"i-0024-2052": {
+"v": "i1",
+"n": 30,
+"im": 1,
+"pg": 10,
+"q": 30
+},
+"i-0024-2066": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 10,
+"q": 30
+},
+"i-0024-2070": {
+"v": "i1",
+"n": 30,
+"im": 0,
+"pg": 10,
+"q": 30
+},
+"i-0024-3010": {
+"v": "i1",
+"n": 20,
+"im": 0,
+"pg": 1,
+"q": 20
+},
+"i-0024-3023": {
+"v": "i1",
+"n": 20,
+"im": 0,
+"pg": 0,
+"q": 20
 }
 }
