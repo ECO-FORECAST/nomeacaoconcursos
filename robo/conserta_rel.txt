@@ -1,38 +1,47 @@
-291 questões em 105 provas
+20140 questões em 3892 provas
+19739 alternativas do recorte
+185 comando partido
 122 saiu: texto só no caderno que traz a resposta
-83 sem o recorte
 39 saiu: depende da figura
 20 saiu: fórmula perdida
+14 palavras fora do lugar
 9 saiu: alternativa
-6 caderno sem espaço entre as palavras
 5 buraco na numeração
 4 saiu: fórmula partida
 1 saiu: enunciado cortado
 1 alternativa cortada
 1 palavras partidas
 
-== sem o recorte
-f-prefsjc-sa-c3-bade23-2beaa #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-f-prefsjc-sa-c3-bade23-8c497 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-f-inea13-dadd2 #48 ' A análise preliminar de um sistema a ser desenvolvido possui as seguintes características:     '
-f-prefsjc-sa-c3-bade23-c7ea6 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-f-seadap-peritos22-d9814 #32 ' O circuito abaixo está em uma região de campo magnético     '
-f-prefeituradepaulinia2016-72fe6 #38 ' A figura a seguir mostra uma parte do gráfico da função     '
-f-epe22-f410c #69 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
-f-cprm-6adae #64 ' Veja a questão na imagem do caderno.     '
-f-alba-b59f8 #67 ' Um circuito digital tem A, B e C como entradas. A sua saída é dada pela função:     '
-f-prefsjc-sa-c3-bade23-c85f7 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-f-sudene-bef48 #22 ' Sendo a e b númerosnaturaisnãonulos,considereasoperações     '
-f-prefsjc-sa-c3-bade23-8b926 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-f-cbmam21-cfb77 #44 ' Um projétil é disparado obliquamente do solo horizontal com     '
-f-prefsjc-sa-c3-bade23-22654 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
-== caderno sem espaço entre as palavras
-a-seduc-pi-25-professor-c4 #36 'fecto. IVElverbo«incentivó»seencuentraencondicional. V Elverbo«animó»seencuentraenpresentedesubjuntivo. VIElverbo«ensenó»seencuentraenfuturodelsubjuntivo. Solamenteestáncorrectoslosítems IyII. IIyIII. IIIyIV. IVyV. VyVI.'
-a-seduc-pi-25-professor-c4 #37 'bramucho,enambasocasiones,puedesersustituida pormuysinperjuiciodelacorreccióngramatical. losverbosestánenformareflexivayaqueelsujetopracticay recibelaacción. los pasatiempos producen un aburrimiento por parte del sujeto.'
-a-seduc-pi-25-professor-c4 #33 'gnificativo para entender las cosas que cambian y el desarrollosocial. laclaveparaevitarrepetirloserrores. fundamentalporqueesunateoría. necesarioparapodercambiarelfuturo. importanteparaglorificarlasconquistasanteriores.'
-a-seduc-pi-25-professor-c4 #32 'ntir son diferentes entreambosladosdelAtlántico. es una construcción continua de 5 siglos donde existe una identidadcompartida. es un proceso de conquista desarrollado a partir del siglo quinceysusmúltiplesconsecuencias.'
-a-seduc-pi-25-professor-c4 #31 'plas››yenlaversiónmexicanalaspalabras‹‹Nacieron››y ‹‹amaneció››seencuentran,respectivamente,en pretéritoperfectoyfuturoperfecto. futuroycondicional. subjuntivoypretérito. imperativoypluscuamperfecto. presenteeimperfecto.'
-a-seduc-pi-25-professor-c4 #34 'es posible cambiar el trecho «lo que cambia»(tercer período del primerpárrafo)por esoquesetransforma. loqueesestableensuparecereintención. esoqueesinestableensuformayuso. loqueesestable. esoquesufrepoquísimasvariaciones.'
+== comando partido
+a-mj-13-c1 #4 'de Marilena Chauí acerca do conceito de democracia diverge O texto defende a ideia de que a sociedade brasileira conforma-se com o sistema político vigente e, por essa razão, não reivindica mudanças.'
+a-mpu2010-c25 #18 ' do 10 imaginário social. Estudos a respeito de riqueza e pobreza ora Da leitura do texto conclui-se que o imaginário, ao “pôr ordem no caos” ( R .17) simplifica a complexa organização de classes na sociedade brasileira.'
+a-cpnuje-24-c19 #3 'a Filho apresentada no texto, as cartas e os documentos reunidos pelo Sr. Homero Pires deixam clara a inexistência de consenso sobre a candidatura de Rui Barbosa ao cargo de deputado na Província da Bahia no ano de 1878.'
+a-uncisal-26-c20 #91 'os itens A infecção respiratória, transmissível e causada pela bactéria Bordetella pertussis, está presente em todo o mundo e a sua principal característica são crises de tosse seca, podendo atingir traqueia e brônquios.'
+a-pc-al-12-8115d #19 'CESPE/UnB – PCAL Com referência ao texto antecedente, julgue os itens a seguir. 16 Em “e não viu” (R.11), seriam mantidos a correção gramatical O pronome “que” (R.4) refere-se a “Charlize Theron” (R.3).'
+a-pref-sao-cristovao-se-19-prof-c9 #56 'gipana e do município de São Cristóvão, julgue os itens que se seguem. 47 As manifestações culturais sergipanas refletem, em larga No verso 11, o vocábulo “entre”, em suas duas ocorrências, classifica-se como preposição.'
+a-ebserh-18-assistencial-c43 #47 'a cidadania e à qualificação para o trabalho. Acerca do direito à educação, o ECA assegura às crianças e aos adolescentes o direito de ser respeitado por seus educadores, desde que também mostrem respeito e consideração.'
+a-correios2011-91ae9 #14 'ue se seguem. 10 O texto pode ser considerado, simultaneamente, poético e Infere-se da sexta estrofe do texto que as pessoas, a maior parte do tempo, passam despercebidas, isto é, sem chamar a atenção das outras pessoas.'
+a-brb2011-c8 #94 'apenas um desses bancos e o restante não era correntista de nenhum desses 2 bancos. A respeito dessa pesquisa, é correto afirmar que a probabilidade de um dos entrevistados ser correntista dos 2 bancos é superior a 0,20.'
+a-agu-adm2010-c1 #2 'conscientização desse consumidor acerca de seu poder de No Brasil, as pessoas tendem a consumir menos do que em outros países, fato que se verificou especialmente a partir do ano de 2008.'
+a-pc-al-12-8115d #20 ' itens a seguir. 16 Em “e não viu” (R.11), seriam mantidos a correção gramatical A preposição “Para” (R.6), que expressa uma ideia de finalidade, poderia ser corretamente substituída por Com o intuito de ou por A fim de.'
+a-seduc-am2011-4ee9e #5 'do novo e do desconhecido e é referida por expressões como “dependência” ( R .6), “conformismo” ( R .7), “terra firme” ( R .12), “reproduzir” ( R .26), “repetir” ( R .27) e “fidelidade à tradição” ( R .28), entre outras.'
+a-mpu2010-c25 #15 'reza ora Na linha 4, para se evitar a repetição de “que”, seria adequado substituir o trecho “que classificar” ( R .4-5) por ao classificar, preservando-se tanto a coerência textual quanto a correção gramatical do texto.'
+a-anvisa-16-7de9e #6 'higidez Na linha 18, a forma “no” desempenha a função de complemento direto da forma verbal “Sabem” e funciona como elemento de coesão, uma vez que retoma a informação segundo a qual o diálogo com o corpo é gratificante.'
+== palavras fora do lugar
+a-petrobras-23-nm-d0c12 #15 '1A1-II, julgue os itens que se seguem. A expressão “sob uma nova ótica” (último parágrafo) poderia ser substituída por em outra perspectiva, respeitando-se a ortografia oficial em vigor e a coerência das ideias do texto.'
+a-sesau-al-21-c7 #55 'acidade de manter a projeção vertical do centro de massa dentro de uma base de suporte menor. Dessa forma, convém que o idoso, ao passar da posição sentada para em pé, afaste mais os pés, para garantir melhor equilíbrio.'
+a-tj-se-14-servidor-c14 #120 'm que N é o tamanho da população, S² é a variância amostral e sendo B o erro máximo de estimação e z o quantil da distribuição normal. Dessa forma, é correto afirmar que o maior tamanho amostral na AASs será menor que N.'
+a-pref-sao-cristovao-se-19-prof-c9 #79 'A respeito das propriedades linguísticas do texto 9A2-I, julgue os itens subsecutivos. O vocábulo “num” (R.9) é formado pela contração da preposição em com o numeral um.'
+a-pf-25-48c5d #43 ' casamento com um estrangeiro nem a mudança de nacionalidade do marido durante o casamento modifiquem automaticamente a nacionalidade da esposa, convertam-na em apátrida ou a obriguem a adotar a nacionalidade do cônjuge.'
+a-petrobras-21-ns-c21 #113 'és, amarração e fundeio, movimentação de carga, sistema de carga e sistema de lastro, head e NPSH bombas. De acordo com a utilização a bordo, as âncoras são classificadas em de leva, de roça, da roda, de popa e ancorote.'
+a-mpc-sc-22-servidor-688a2 #18 'spectos linguísticos do texto CB2A1-I, julgue os itens que se seguem. No terceiro período do segundo parágrafo, a substituição da expressão “para apoiar” por em apoio não causaria prejuízo à correção gramatical do texto.'
+a-tce-sc-21-auditor-c2 #71 'uração de ativos do setor público, julgue os itens subsequentes. Caso o bem entre em condições de uso somente no decorrer do mês, a taxa de depreciação pode ser ajustada pro-rata em relação à quantidade de dias corridos.'
+a-see-pe-22-c2 #57 'ções de informática aplicada à biblioteconomia, julgue os próximos itens. Os dispositivos de entrada de dados aceitam dados, convertem-nos em uma forma legível por computador e transmitem-nos para a unidade processadora.'
+a-fub-18-c21 #115 'à cultura e à comunidade surda, julgue os itens a seguir. O artefato cultural familiar identifica um problema social quando do nascimento de uma criança surda, tanto em famílias de pais surdos quanto em de pais ouvintes.'
+a-seduc-al-17-c1 #94 ' o avanço tecnológico ter surgido uma grande variedade de frequência de quadros (fotogramas) por segundo na produção audiovisual, o cinema clássico, tradicional, faz uso de uma frequência de 30 qps (quadros por segundo).'
+a-tce-rs-25-8c6a0 #15 'mo as emissões de GEE ganharam destaque” (último período do texto), fosse substituída por por que, o sentido do texto seria alterado, mas não seriam prejudicadas a correção gramatical nem a coerência das ideias do texto.'
+a-slu-df-19-c1 #120 'e ser instruído com a estimativa do impacto orçamentário-financeiro no exercício em que tal ato entre em vigor e nos dois exercícios subsequentes, com a demonstração da origem dos recursos para o custeio dessas despesas.'
+a-uncisal-26-c32 #87 'ra as intervenções de reabilitação, cabe ao serviço de referência assumir a responsabilidade pela condução do cuidado, sendo a participação da atenção primária à saúde restrita ao acompanhamento clínico geral da criança.'
 == alternativa cortada
 pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
 == palavras partidas

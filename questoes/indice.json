@@ -82486,6 +82486,22 @@
 "b": 883000
 },
 {
+"arq": "f-enac-3exame-f4a03",
+"nome": "FGV, 2026, Conselho Nacional de Justiça, 3º Exame Nacional dos Cartórios (Enac)",
+"banca": "FGV",
+"org": "Conselho Nacional de Justiça",
+"ano": 2026,
+"dt": "2026-06-16",
+"cargo": "3º Exame Nacional dos Cartórios (Enac)",
+"at": "Notarial e registral",
+"pag": "https://conhecimento.fgv.br/exames/enac/3exame",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/enac-2026-1-enac-2026-1-tipo-1-2.pdf",
+"car": "Enac",
+"uf": "Nacional",
+"total": 100,
+"b": 1642800
+},
+{
 "arq": "f-tcesc26-b3fd5",
 "nome": "FGV, 2026, Tribunal de Contas de Santa Catarina, Auditor Fiscal de Controle - Administração",
 "banca": "FGV",
@@ -92905,6 +92921,22 @@
 "b": 645400
 },
 {
+"arq": "f-enac-4exame-3b975",
+"nome": "FGV, 2026, Conselho Nacional de Justiça, 4º Exame Nacional dos Cartórios (Enac)",
+"banca": "FGV",
+"org": "Conselho Nacional de Justiça",
+"ano": 2026,
+"dt": "2026-11-24",
+"cargo": "4º Exame Nacional dos Cartórios (Enac)",
+"at": "Notarial e registral",
+"pag": "https://conhecimento.fgv.br/exames/enac/4exame",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/enac-2026-2-tipo-1.pdf",
+"car": "Enac",
+"uf": "Nacional",
+"total": 100,
+"b": 1643000
+},
+{
 "arq": "f-ebserh24-3-a33c3",
 "nome": "FGV, 2025, Empresa Brasileira de Serviços Hospitalares, Nutricionista",
 "banca": "FGV",
@@ -95840,6 +95872,22 @@
 "uf": "Pernambuco",
 "total": 60,
 "b": 576400
+},
+{
+"arq": "f-enac-2exame-65987",
+"nome": "FGV, 2025, Conselho Nacional de Justiça, 2º Exame Nacional dos Cartórios (Enac)",
+"banca": "FGV",
+"org": "Conselho Nacional de Justiça",
+"ano": 2025,
+"dt": "2025-09-30",
+"cargo": "2º Exame Nacional dos Cartórios (Enac)",
+"at": "Notarial e registral",
+"pag": "https://conhecimento.fgv.br/exames/enac/2exame",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o-exame-nacional-dos-cartorios-enac-enac-25-tipo-1.pdf",
+"car": "Enac",
+"uf": "Nacional",
+"total": 100,
+"b": 1642600
 },
 {
 "arq": "f-tjgo14-d8fd1",

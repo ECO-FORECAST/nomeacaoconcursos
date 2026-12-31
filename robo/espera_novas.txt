@@ -1,4 +1,4 @@
-266 provas novas esperando correção
+263 provas novas esperando correção
 a-bacen-13-analista-tecnico-c6 | Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos | 2 defeitos: #6 palavras fora do lugar; #37 texto sem começo
 a-tj-ro-2012-c2 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Analista de Sistemas - Desenvolvimento | 2 defeitos: imagens ainda não conferidas; #34 texto sem começo
 a-sesa-es-13-c31 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurologista | 2 defeitos: imagens ainda não conferidas; #53 alternativa cortada
@@ -252,9 +252,6 @@ a-tce-es-13-analista-c4 | Cebraspe, 2013, Tribunal de Contas do Espírito Santo,
 a-sesa-es-13-c60 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Fonoaudiólogo | 2 defeitos: imagens ainda não conferidas; #60 palavras coladas
 a-see-al-13-c13 | Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Matematica | 35 defeitos: #71 palavras coladas; #72 palavras coladas; #73 palavras coladas; #74 palavras coladas; #75 palavras coladas; #76 palavras coladas; #77 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas
 a-correios2011-3d2e0 | Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Engenharia, Engenharia Eletrônica | 39 defeitos: #51 palavras coladas; #52 palavras coladas; #53 palavras coladas; #54 palavras coladas; #72 palavras coladas; #78 palavras coladas; #79 palavras coladas; #80 palavras coladas; #81 palavras coladas; #82 palavras coladas; #83 palavras coladas; #84 palavras coladas
-f-enac-3exame-f4a03 | FGV, 2026, Conselho Nacional de Justiça, 3º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
-f-enac-4exame-3b975 | FGV, 2026, Conselho Nacional de Justiça, 4º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
-f-enac-2exame-65987 | FGV, 2025, Conselho Nacional de Justiça, 2º Exame Nacional dos Cartórios (Enac) | 1 defeitos: imagens ainda não conferidas
 i-0014-6104 | IESES, 2026, Tribunal de Justiça do Pará, Notário e registrador (remoção) | 1 defeitos: imagens ainda não conferidas
 i-0022-1078 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Comercial | 1 defeitos: imagens ainda não conferidas
 i-0022-1107 | IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Operação e Manutenção | 1 defeitos: imagens ainda não conferidas
