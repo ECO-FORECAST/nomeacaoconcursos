@@ -1,5 +1,7 @@
-3831 provas do site com algo a olhar
+3884 provas do site com algo a olhar
 3828 imagens ainda não conferidas
+185 comando partido
+14 palavras fora do lugar
 5 igual à questão N
 3 sem o recorte
 1 alternativa cortada
@@ -35,11 +37,13 @@ a-caesb-24-c3 | 1 | imagens ainda não conferidas
 a-emprel-23-c4 | 1 | imagens ainda não conferidas
 a-trt8-22-c12 | 1 | imagens ainda não conferidas
 a-ipaam-25-c5 | 1 | imagens ainda não conferidas
+a-previc2010-c6 | 4 | #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido
 a-trt8-22-c16 | 1 | imagens ainda não conferidas
 a-ipaam-25-c2 | 1 | imagens ainda não conferidas
 a-apex-brasil-22-1-c5 | 1 | imagens ainda não conferidas
 a-mcti-lna-23-tecnologista-c1 | 1 | imagens ainda não conferidas
 a-univesp-25-pss-c0fe7 | 1 | imagens ainda não conferidas
+a-petrobras-21-ns-c21 | 1 | #113 palavras fora do lugar
 a-seduc-pi-25-professor-c12 | 1 | imagens ainda não conferidas
 a-caesb-24-c4 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-e914a | 1 | imagens ainda não conferidas
@@ -50,15 +54,18 @@ a-tj-rj-20-analista-c9 | 1 | imagens ainda não conferidas
 a-cagepa-24-c19 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c39 | 1 | imagens ainda não conferidas
 a-tce-mg-25-c2 | 1 | imagens ainda não conferidas
+a-tce-rs-25-8c6a0 | 1 | #15 palavras fora do lugar
 a-pref-maringa-22-ns-c27 | 1 | imagens ainda não conferidas
 a-sds-pe-16-cientifica-c10 | 1 | imagens ainda não conferidas
 a-tj-rj-20-analista-c14 | 1 | imagens ainda não conferidas
 a-trt8-22-c11 | 1 | imagens ainda não conferidas
+a-pf-25-48c5d | 1 | #43 palavras fora do lugar
 a-pref-maringa-22-ns-c24 | 1 | imagens ainda não conferidas
 a-seed-se-25-professor-c5 | 1 | imagens ainda não conferidas
 a-cagepa-24-c18 | 1 | imagens ainda não conferidas
 a-seed-se-25-professor-c4 | 1 | imagens ainda não conferidas
 a-pref-sao-cristovao-se-23-c5 | 1 | imagens ainda não conferidas
+a-mpc-sc-22-servidor-688a2 | 1 | #18 palavras fora do lugar
 a-pref-camacari-ba-23-c15 | 1 | imagens ainda não conferidas
 a-trt8-15-c6 | 1 | imagens ainda não conferidas
 a-tce-ms-25-9d975 | 1 | imagens ainda não conferidas
@@ -66,6 +73,7 @@ a-sesi-sp-23-e216f | 1 | imagens ainda não conferidas
 a-ipaam-25-5f32d | 1 | imagens ainda não conferidas
 a-banrisul-25-c1 | 1 | imagens ainda não conferidas
 a-pref-sao-cristovao-se-23-c8 | 1 | imagens ainda não conferidas
+a-seduc-al-17-c1 | 1 | #94 palavras fora do lugar
 a-al-ce-20-c1 | 1 | imagens ainda não conferidas
 a-pref-sao-cristovao-se-23-e5ce9 | 1 | imagens ainda não conferidas
 a-caesb-24-c7 | 1 | imagens ainda não conferidas
@@ -74,6 +82,7 @@ a-pref-joinville-22-e5ce9 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c13 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c13 | 1 | imagens ainda não conferidas
 a-agepar-pr-26-c4 | 1 | imagens ainda não conferidas
+a-mj-13-c1 | 3 | #2 comando partido; #3 comando partido; #4 comando partido
 a-banrisul-25-c3 | 1 | imagens ainda não conferidas
 a-al-ce-20-c11 | 1 | imagens ainda não conferidas
 a-pref-boa-vista-25-saude-c53 | 1 | imagens ainda não conferidas
@@ -82,9 +91,13 @@ a-caesb-24-ed145 | 1 | imagens ainda não conferidas
 a-ipaam-25-c12 | 1 | imagens ainda não conferidas
 a-trt8-22-c20 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c33 | 1 | imagens ainda não conferidas
+a-agu-adm2010-c1 | 6 | #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido
 a-pref-boa-vista-25-saude-c49 | 1 | imagens ainda não conferidas
 a-cgm-porto-velho-ro-26-c3 | 1 | imagens ainda não conferidas
 a-pref-boa-vista-25-saude-c16 | 1 | imagens ainda não conferidas
+a-previc2010-a824f | 1 | #2 comando partido
+a-see-pe-22-c2 | 1 | #57 palavras fora do lugar
+a-abin-17-c3-2 | 5 | #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido
 a-pref-estancia-21-se-c36 | 1 | imagens ainda não conferidas
 a-tst-23-c4ca0 | 1 | imagens ainda não conferidas
 a-sds-pe-16-cientifica-c8 | 1 | imagens ainda não conferidas
@@ -94,20 +107,27 @@ a-itaipu-23-c15 | 1 | imagens ainda não conferidas
 a-al-ce-20-c12 | 1 | imagens ainda não conferidas
 a-apex-brasil-24-1-c3 | 1 | imagens ainda não conferidas
 a-tce-pr-24-auditor-a5c08 | 1 | imagens ainda não conferidas
+a-depen-20-c6 | 4 | #41 comando partido; #42 comando partido; #43 comando partido; #44 comando partido
+a-mpu2010-c45 | 7 | #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido; #18 comando partido
+a-ebserh-18-assistencial-c43 | 5 | #46 comando partido; #47 comando partido; #48 comando partido; #49 comando partido; #50 comando partido
 a-cbm-ro-22-c2 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-c2 | 1 | imagens ainda não conferidas
 a-cagepa-24-c13 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c28 | 1 | imagens ainda não conferidas
+a-tce-rn-25-c9 | 3 | #45 comando partido; #46 comando partido; #47 comando partido
 a-ipaam-25-c9 | 1 | imagens ainda não conferidas
 a-dpe-ro-21-servidor-c1 | 1 | imagens ainda não conferidas
 a-al-ce-20-c13 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-970d8 | 1 | imagens ainda não conferidas
 a-sesi-sp-23-ada74 | 1 | imagens ainda não conferidas
+a-tce-rn-25-ae90c | 3 | #46 comando partido; #47 comando partido; #48 comando partido
+a-trf1-17-servidor-c4 | 5 | #62 comando partido; #63 comando partido; #64 comando partido; #65 comando partido; #66 comando partido
 a-caesb-24-c19 | 1 | imagens ainda não conferidas
 a-univesp-25-pss-d0c4f | 1 | imagens ainda não conferidas
 a-al-ce-20-c15 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c16 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c20 | 1 | imagens ainda não conferidas
+a-fub-18-c21 | 1 | #115 palavras fora do lugar
 a-seed-se-25-professor-c14 | 1 | imagens ainda não conferidas
 a-itaipu-23-c20 | 1 | imagens ainda não conferidas
 a-pc-ro-22-c4-2 | 1 | imagens ainda não conferidas
@@ -131,6 +151,7 @@ a-caesb-24-c22 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-c6 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c5 | 1 | imagens ainda não conferidas
 a-seed-pr-20-professor-14f6d | 1 | imagens ainda não conferidas
+a-tce-sc-21-auditor-c2 | 1 | #71 palavras fora do lugar
 a-seed-se-25-professor-c6 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c5 | 1 | imagens ainda não conferidas
 a-itaipu-23-c11 | 1 | imagens ainda não conferidas
@@ -138,6 +159,7 @@ a-pc-pb-21-c17 | 1 | imagens ainda não conferidas
 a-cagepa-24-c14 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c23 | 1 | imagens ainda não conferidas
 a-sesi-sp-23-0e933 | 1 | imagens ainda não conferidas
+a-mpu2010-c26 | 7 | #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido; #18 comando partido
 a-pref-boa-vista-25-saude-c39 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-c1 | 1 | imagens ainda não conferidas
 a-sebrae-24-c1 | 1 | imagens ainda não conferidas
@@ -148,6 +170,7 @@ a-tce-ms-25-c2 | 1 | imagens ainda não conferidas
 a-al-ce-20-c7eff-2 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c29 | 1 | imagens ainda não conferidas
 a-mpe-ro-23-c4 | 1 | imagens ainda não conferidas
+a-dataprev-23-c23 | 6 | #97 comando partido; #98 comando partido; #99 comando partido; #100 comando partido; #101 comando partido; #102 comando partido
 a-sebrae-26-pse-1-cb2de | 1 | imagens ainda não conferidas
 a-sesi-sp-23-9df17 | 1 | imagens ainda não conferidas
 a-dpe-ro-21-servidor-c9 | 1 | imagens ainda não conferidas
@@ -159,8 +182,11 @@ a-politec-ro-22-c8 | 1 | imagens ainda não conferidas
 a-seed-se-25-professor-c7 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c12 | 1 | imagens ainda não conferidas
 a-pc-ro-22-c4 | 1 | imagens ainda não conferidas
+a-slu-df-19-f5749 | 7 | #1 comando partido; #2 comando partido; #3 comando partido; #18 comando partido; #19 comando partido; #20 comando partido; #21 comando partido
 a-seed-pr-20-professor-9eb44 | 1 | imagens ainda não conferidas
 a-cgm-porto-velho-ro-26-c1 | 1 | imagens ainda não conferidas
+a-pref-cachoeiro-24-adm-c20 | 1 | #97 comando partido
+a-tj-se-14-servidor-c14 | 1 | #120 palavras fora do lugar
 a-pref-maringa-22-medico-psf-68925 | 1 | imagens ainda não conferidas
 a-tce-ms-25-c4 | 1 | imagens ainda não conferidas
 a-al-ce-20-c7 | 1 | imagens ainda não conferidas
@@ -177,6 +203,7 @@ a-pref-boa-vista-25-saude-c32 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-c4 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c27 | 1 | imagens ainda não conferidas
 a-ager-mt-23-c1 | 1 | imagens ainda não conferidas
+a-seduc-al-17-c8 | 5 | #74 comando partido; #75 comando partido; #76 comando partido; #77 comando partido; #78 comando partido
 a-banrisul-25-a8ec7 | 1 | imagens ainda não conferidas
 a-tce-ms-25-c5 | 1 | imagens ainda não conferidas
 a-sefaz-se-21-auditor-f6449 | 1 | imagens ainda não conferidas
@@ -195,6 +222,7 @@ a-coren-se-21-c1-2 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c11 | 1 | imagens ainda não conferidas
 a-politec-ro-22-c7 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c18 | 1 | imagens ainda não conferidas
+a-uncisal-26-c32 | 1 | #87 palavras fora do lugar
 a-pref-joinville-22-c6 | 1 | imagens ainda não conferidas
 a-tst-23-c3-2 | 1 | imagens ainda não conferidas
 a-politec-ro-22-c3 | 1 | imagens ainda não conferidas
@@ -207,10 +235,12 @@ a-pref-estancia-21-se-c19 | 1 | imagens ainda não conferidas
 a-univesp-25-pss-c7012 | 1 | imagens ainda não conferidas
 a-apex-brasil-22-1-0f5b8 | 1 | imagens ainda não conferidas
 a-dpe-ro-21-servidor-b0167 | 1 | imagens ainda não conferidas
+a-pc-al-12-8115d | 9 | #17 comando partido; #18 comando partido; #19 comando partido; #20 comando partido; #21 comando partido; #22 comando partido; #23 comando partido; #24 comando partido; #25 comando partido
 a-trt8-13-c2 | 1 | imagens ainda não conferidas
 a-pref-saoluis-16-c12 | 1 | imagens ainda não conferidas
 a-pref-boa-vista-25-saude-c23 | 1 | imagens ainda não conferidas
 a-tst-23-c3 | 1 | imagens ainda não conferidas
+a-see-pe-22-c9 | 2 | #119 comando partido; #120 comando partido
 a-sefaz-rj-25-analista-a5c08 | 1 | imagens ainda não conferidas
 a-trt8-22-ade06 | 1 | imagens ainda não conferidas
 a-tce-pr-24-auditor-c1 | 1 | imagens ainda não conferidas
@@ -239,6 +269,7 @@ a-apex-brasil-24-1-336ea | 1 | imagens ainda não conferidas
 a-caesb-24-c9 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-c3 | 1 | imagens ainda não conferidas
 a-sema-am-25-c3 | 1 | imagens ainda não conferidas
+a-mpu2010-c24 | 7 | #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido; #18 comando partido
 a-seed-pr-20-professor-63d39 | 1 | imagens ainda não conferidas
 a-univesp-25-pss-3b302 | 1 | imagens ainda não conferidas
 a-agepar-pr-26-c6 | 1 | imagens ainda não conferidas
@@ -262,6 +293,7 @@ a-pref-maringa-22-ns-bf803 | 1 | imagens ainda não conferidas
 a-trt8-22-686c3 | 1 | imagens ainda não conferidas
 a-cagepa-24-1865e | 1 | imagens ainda não conferidas
 a-pref-joinville-22-c11 | 1 | imagens ainda não conferidas
+a-seduc-al-17-c4 | 2 | #76 comando partido; #77 comando partido
 a-tcm-ba-17-c1 | 1 | imagens ainda não conferidas
 a-pref-boa-vista-25-saude-c27 | 1 | imagens ainda não conferidas
 a-apex-brasil-24-1-1aa69 | 1 | imagens ainda não conferidas
@@ -277,12 +309,14 @@ a-apex-brasil-21-analista-c3 | 1 | imagens ainda não conferidas
 a-sebrae-26-pse-1-99828 | 1 | imagens ainda não conferidas
 a-sema-am-25-c5 | 1 | imagens ainda não conferidas
 a-iff-18-tecnico-f49d8 | 1 | imagens ainda não conferidas
+a-cpnuje-24-c19 | 3 | #2 comando partido; #3 comando partido; #4 comando partido
 a-caesb-24-c21 | 1 | imagens ainda não conferidas
 a-dpe-ro-21-servidor-c5 | 1 | imagens ainda não conferidas
 a-pc-ro-22-c2 | 1 | imagens ainda não conferidas
 a-tce-pr-24-auditor-c5 | 1 | imagens ainda não conferidas
 a-sebrae-24-c13 | 1 | imagens ainda não conferidas
 a-al-ce-20-c5 | 1 | imagens ainda não conferidas
+a-mj-13-32c8c | 3 | #2 comando partido; #3 comando partido; #4 comando partido
 a-semec-porto-velho-ro-26-c2 | 1 | imagens ainda não conferidas
 a-trt7-17-analista-tecnico-c9-2 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c52 | 1 | imagens ainda não conferidas
@@ -294,6 +328,7 @@ a-trt8-13-c6 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c16 | 1 | imagens ainda não conferidas
 a-seed-pr-20-professor-b7c03 | 1 | imagens ainda não conferidas
 a-itaipu-23-c9 | 1 | imagens ainda não conferidas
+a-fub-18-c15-3 | 3 | #2 comando partido; #3 comando partido; #4 comando partido
 a-itaipu-23-c14 | 1 | imagens ainda não conferidas
 a-sds-pe-16-cientifica-c6 | 1 | imagens ainda não conferidas
 a-seed-pr-20-professor-85101 | 1 | imagens ainda não conferidas
@@ -303,12 +338,15 @@ a-trt7-17-analista-tecnico-c5 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c28 | 1 | imagens ainda não conferidas
 a-trt8-15-c14 | 1 | imagens ainda não conferidas
 a-mcti-lna-23-tecnologista-c4 | 1 | imagens ainda não conferidas
+a-fub-18-c15-2 | 4 | #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido
 a-politec-ro-22-c6-3 | 1 | imagens ainda não conferidas
 a-pref-joinville-sc-23-c7 | 1 | imagens ainda não conferidas
+a-mpu-18-c1 | 3 | #2 comando partido; #3 comando partido; #4 comando partido
 a-seduc-pi-25-professor-c4 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c8 | 1 | imagens ainda não conferidas
 a-dpe-ro-21-servidor-c4 | 1 | imagens ainda não conferidas
 a-seed-se-25-professor-c9 | 1 | imagens ainda não conferidas
+a-seduc-am2011-4ee9e | 8 | #1 comando partido; #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido; #7 comando partido; #8 comando partido
 a-pref-joinville-sc-23-c3 | 1 | imagens ainda não conferidas
 a-sema-am-25-c2 | 1 | imagens ainda não conferidas
 a-tj-rj-20-analista-c10 | 1 | imagens ainda não conferidas
@@ -338,14 +376,20 @@ a-pref-joinville-sc-23-23b4a | 1 | imagens ainda não conferidas
 a-tce-mg-25-c3 | 1 | imagens ainda não conferidas
 a-al-ce-20-c4 | 1 | imagens ainda não conferidas
 a-sefaz-se-21-auditor-866f1 | 1 | imagens ainda não conferidas
+a-inpi-23-c8 | 5 | #78 comando partido; #79 comando partido; #80 comando partido; #81 comando partido; #82 comando partido
 a-ipaam-25-c14 | 1 | imagens ainda não conferidas
+a-stj-18-c2 | 4 | #89 comando partido; #90 comando partido; #91 comando partido; #92 comando partido
 a-pref-camacari-ba-23-c53 | 1 | imagens ainda não conferidas
 a-semec-porto-velho-ro-26-c2-2 | 1 | imagens ainda não conferidas
 a-ipaam-25-c17 | 1 | imagens ainda não conferidas
+a-petrobras-23-nm-d0c12 | 1 | #15 palavras fora do lugar
+a-mpu2010-c27 | 7 | #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido; #18 comando partido
 a-trt7-17-analista-tecnico-c8-2 | 1 | imagens ainda não conferidas
 a-ipaam-25-c15 | 1 | imagens ainda não conferidas
 a-pref-boa-vista-25-saude-c41 | 1 | imagens ainda não conferidas
 a-pref-maringa-22-ns-c25 | 1 | imagens ainda não conferidas
+a-pref-sao-cristovao-se-19-prof-c9 | 8 | #51 comando partido; #52 comando partido; #53 comando partido; #54 comando partido; #55 comando partido; #56 comando partido; #57 comando partido; #79 palavras fora do lugar
+a-tce-rn-25-c12 | 3 | #45 comando partido; #46 comando partido; #47 comando partido
 a-pc-pb-21-c10 | 1 | imagens ainda não conferidas
 a-sema-am-25-19c76 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c32 | 1 | imagens ainda não conferidas
@@ -379,6 +423,7 @@ a-pref-boa-vista-25-saude-c17 | 1 | imagens ainda não conferidas
 a-sefaz-se-21-auditor-1487e | 1 | imagens ainda não conferidas
 a-tjba-juiz2012-537d3 | 1 | imagens ainda não conferidas
 a-finep-23-c5 | 1 | imagens ainda não conferidas
+a-sesau-al-21-c7 | 1 | #55 palavras fora do lugar
 a-sebrae-24-c3 | 1 | imagens ainda não conferidas
 a-seduc-pi-25-professor-c11 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c2 | 1 | imagens ainda não conferidas
@@ -398,6 +443,7 @@ a-pref-camacari-ba-23-c47 | 1 | imagens ainda não conferidas
 a-sebrae-24-c14 | 1 | imagens ainda não conferidas
 a-seduc-pi-25-professor-c3 | 1 | imagens ainda não conferidas
 a-pc-pb-21-30ade | 1 | imagens ainda não conferidas
+a-slu-df-19-c1 | 1 | #120 palavras fora do lugar
 a-cagepa-24-c12 | 1 | imagens ainda não conferidas
 a-ager-mt-23-c4 | 1 | imagens ainda não conferidas
 a-sebrae-26-pse-2-7027e | 1 | imagens ainda não conferidas
@@ -406,6 +452,7 @@ a-cbm-to-22-c1 | 1 | imagens ainda não conferidas
 a-sefaz-rj-25-analista-c2 | 1 | imagens ainda não conferidas
 a-apex-brasil-22-1-c3 | 1 | imagens ainda não conferidas
 a-pc-pe-23-c3-2 | 1 | imagens ainda não conferidas
+a-semed-aracaju-24-c3 | 4 | #82 comando partido; #83 comando partido; #84 comando partido; #85 comando partido
 a-trt8-13-c8 | 1 | imagens ainda não conferidas
 a-caesb-24-c6 | 4 | imagens ainda não conferidas; #36 sem o recorte; #37 sem o recorte; #39 sem o recorte
 a-pref-joinville-22-c2 | 1 | imagens ainda não conferidas
@@ -428,6 +475,7 @@ a-seduc-pi-25-professor-c9 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c7 | 1 | imagens ainda não conferidas
 a-caesb-24-c17 | 1 | imagens ainda não conferidas
 a-seduc-pi-25-professor-c10 | 1 | imagens ainda não conferidas
+a-pref-sao-cristovao-se-19-prof-c7 | 8 | #51 comando partido; #52 comando partido; #53 comando partido; #54 comando partido; #55 comando partido; #56 comando partido; #57 comando partido; #58 comando partido
 a-pref-sao-cristovao-se-23-c6 | 1 | imagens ainda não conferidas
 a-trt8-22-c3 | 1 | imagens ainda não conferidas
 a-cagepa-24-c21 | 1 | imagens ainda não conferidas
@@ -454,6 +502,7 @@ a-tce-ms-25-c5-2 | 1 | imagens ainda não conferidas
 a-pge-pe-18-procurador-38d5f | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c6 | 1 | imagens ainda não conferidas
 a-cagepa-24-1ce44 | 1 | imagens ainda não conferidas
+a-brb2011-c8 | 3 | #94 comando partido; #95 comando partido; #96 comando partido
 a-pc-pb-21-99be0 | 1 | imagens ainda não conferidas
 a-trt8-22-c17 | 1 | imagens ainda não conferidas
 a-iff-18-tecnico-3dfe4 | 1 | imagens ainda não conferidas
@@ -492,6 +541,7 @@ a-pc-pb-21-c12 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c4 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c7 | 1 | imagens ainda não conferidas
 a-trt8-15-c3 | 1 | imagens ainda não conferidas
+a-brb2011-c2 | 1 | #74 comando partido
 a-cgm-porto-velho-ro-26-c2 | 1 | imagens ainda não conferidas
 a-pc-pb-21-c6 | 1 | imagens ainda não conferidas
 a-politec-ro-22-c2 | 1 | imagens ainda não conferidas
@@ -504,6 +554,7 @@ a-sefa-pr-25-c5 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c10 | 1 | imagens ainda não conferidas
 a-cagepa-24-c23 | 1 | imagens ainda não conferidas
 a-pref-joinville-sc-23-c10 | 1 | imagens ainda não conferidas
+a-uncisal-26-c20 | 7 | #85 comando partido; #86 comando partido; #87 comando partido; #88 comando partido; #89 comando partido; #90 comando partido; #91 comando partido
 a-pref-estancia-21-se-c3 | 1 | imagens ainda não conferidas
 a-emprel-23-c4-2 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-c18 | 1 | imagens ainda não conferidas
@@ -518,6 +569,7 @@ a-ipaam-25-c11 | 1 | imagens ainda não conferidas
 a-sds-pe-16-cientifica-c15 | 1 | imagens ainda não conferidas
 a-politec-ro-22-c11 | 1 | imagens ainda não conferidas
 a-trt7-17-analista-tecnico-c2-2 | 1 | imagens ainda não conferidas
+a-correios2011-91ae9 | 5 | #11 comando partido; #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido
 a-cagepa-24-c5 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-6b0a9 | 1 | imagens ainda não conferidas
 a-tj-rj-20-tecnico-68925 | 1 | imagens ainda não conferidas
@@ -527,6 +579,8 @@ a-pref-camacari-ba-23-c43 | 1 | imagens ainda não conferidas
 a-pref-camacari-ba-23-c11 | 1 | imagens ainda não conferidas
 a-itaipu-23-c21 | 1 | imagens ainda não conferidas
 a-itaipu-23-c18 | 1 | imagens ainda não conferidas
+a-anvisa-16-7de9e | 5 | #2 comando partido; #3 comando partido; #4 comando partido; #5 comando partido; #6 comando partido
+a-tce-es-12-auditorcontroleexterno-55c26 | 3 | #14 comando partido; #15 comando partido; #16 comando partido
 a-sebrae-24-c12 | 1 | imagens ainda não conferidas
 a-cgm-porto-velho-ro-26-c1-2 | 1 | imagens ainda não conferidas
 a-sefa-pr-25-b2e17 | 1 | imagens ainda não conferidas
@@ -568,6 +622,7 @@ a-al-ce-20-a7744 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-cb1ff | 1 | imagens ainda não conferidas
 a-sesi-sp-23-633a8 | 1 | imagens ainda não conferidas
 a-mpe-ro-23-c8 | 1 | imagens ainda não conferidas
+a-mpu2010-c25 | 7 | #12 comando partido; #13 comando partido; #14 comando partido; #15 comando partido; #16 comando partido; #17 comando partido; #18 comando partido
 a-dpe-ro-21-servidor-c11 | 1 | imagens ainda não conferidas
 a-pref-estancia-21-se-2c588 | 1 | imagens ainda não conferidas
 a-itaipu-23-c16 | 1 | imagens ainda não conferidas
