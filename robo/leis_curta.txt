@@ -1,6 +1,6 @@
-2026-12-31: 0 aprovadas, 0 reprovadas, 0 não abriram
+2026-12-31: 0 aprovadas, 1 reprovadas, 0 não abriram
 
-FORA rcnj696:     ^^^^^^^^   File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/fora.py", line 47, in cnj     if k=='rcnj696' and not re.search(r'RESOLU[CÇ][AÃ]O\s*N\W*\s*696',' '.join(L),re.I):raise ValueError('não é a Resolução 696')                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ ValueError: não é a Resolução 696 
+REPROVADA  Resolução CNJ 696/2026 Concursos de Cartório (Outorga de Delegações) [117 partes, até ['118']] ['faltam artigos [106]', '9 linhas de fora: § 1º A outorga será expedida no prazo máximo de trinta dias  / § 2º Do ato de outorga constarão, obrigatoriamente: / I - identificação do candidato, contendo nome completo, insc / II - identificação da serventia, contendo denominação, códig'] ver: [] letras 124088 de 134469 fora da conta []
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
