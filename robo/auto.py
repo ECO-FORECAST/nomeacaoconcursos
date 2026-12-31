@@ -362,6 +362,29 @@ SAUDE={'Medicina','Enfermagem','Odontologia','Farmácia','Fisioterapia','Fonoaud
 JUR={'Direito Administrativo','Direito Constitucional','Direito Civil','Direito Empresarial','Direito Processual Civil','Direito Penal','Direito Processual Penal','Legislação Penal Especial','Direito Tributário','Direito Financeiro','Direito do Trabalho','Direito Previdenciário','Direito Ambiental','Direito Urbanístico','Direito do Consumidor','Direito Eleitoral','Direito da Criança e do Adolescente','Direitos Humanos','Direito Internacional e Cooperação Penal','Legislação de Trânsito'}
 GERAIS={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática','Atualidades e Conhecimentos Gerais','Saúde Pública','Conhecimentos Pedagógicos','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos','Disciplina em conferência','Ética no Serviço Público','História','Geografia','Pedagogia','Políticas Públicas','Administração Geral e Pública'}
 PERTO={'Engenharia Civil':{'Engenharia Cartográfica e Geoprocessamento','Arquitetura e Urbanismo','Engenharia de Segurança do Trabalho','Engenharia Ambiental'},'Arquitetura e Urbanismo':{'Engenharia Civil','Direito Urbanístico','Engenharia Cartográfica e Geoprocessamento'},'Contabilidade':{'Auditoria e Controle','Administração Financeira e Orçamentária'},'Economia':{'Estatística','Contabilidade','Administração Financeira e Orçamentária'},'Engenharia Elétrica':{'Física','Tecnologia da Informação'},'Engenharia Mecânica':{'Física'},'Engenharia Química':{'Química','Física'},'Agronomia':{'Biologia'},'Medicina Veterinária':{'Biologia'},'Farmácia':{'Química'},'Arquivologia':{'Biblioteconomia'},'Biblioteconomia':{'Arquivologia'}}
+NUMO=re.compile(r'^\W*(?:R\$ ?|US\$ ?)?-?\d[\d.,/\s]*(?:%|mil|milh[õo]es|reais|centavos|anos?|meses|dias?|horas?|minutos?|min|h|segundos|pessoas|alunos|metros|cm|m|km|kg|g|litros|L|m²|cm²|m³|km/h|vezes|unidades|e \d+)?(?: e \d+ ?(?:min|minutos|centavos)?)?\W*$',re.I)
+CONTA=re.compile(r'desconto|%|por cento|\bsoma\b|\braz[ãa]o entre|proporc|\bm[ée]dia\b|\bquant[oa]s\b|probabilidade|\b[áa]rea\b|per[íi]metro|tri[âa]ngulo|ret[âa]ngulo|quadrado|velocidade|\bjuros\b|total de|sorte|n[úu]meros?\b|dobro|triplo|metade|um ter[çc]o|diferen[çc]a|\bidades?\b|maneiras|\bfila\b|sequ[êe]ncia|\bgastou|\bcomprou|custa|caixas?\b|\bpre[çc]o',re.I)
+NCONTA=re.compile(r'pacient|\bmg\b|mmHg|\bdose|\bmL\b|gota|sorol|vacin|\bleis?\b|\bart(?:igo|\.)|decreto|constitui|resolu[çc]|\bSUS\b|prazo|servidor|norma|\bNBR\b|\bNR\b|estatuto|c[óo]digo|crian[çc]as? (?:de|com) \d|gesta|semanas|cl[íi]nic|pena\b|mandato|di[áa]metro (?:da|do) (?:agulha|canal)|exame|sanguin|corp[óo]re|dent[eá]|v[ée]rtebra|escala|teste|medicament|insulin|glic|frequ[êe]ncia (?:card|resp)',re.I)
+def conta(q):
+    """conta de matemática básica: todas as alternativas são números e o enunciado não fala de lei nem de saúde"""
+    o=q.get('o') or [];t=q['q']
+    return len(o)>=4 and all(NUMO.match(x or '') for x in o) and len(t)>50 and bool(CONTA.search(t)) and not NCONTA.search((q.get('tx') or '')[-600:]+' '+t)
+def matematica(diz=print):
+    """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
+    import random
+    N=SAUDE|JUR|{'Serviço Social','Comunicação Social','Biblioteconomia','Arquivologia','Conhecimentos específicos','Disciplina em conferência','Conhecimentos Pedagógicos','Pedagogia','Administração Geral e Pública','Políticas Públicas','Segurança Institucional','História','Letras','Artes','Música','Informática','Língua Portuguesa','Atualidades e Conhecimentos Gerais','Saúde Pública','Biologia'};n=0;EX=[]
+    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+        J=json.load(open(f));I=J['itens'];ct=[conta(q) for q in I]
+        if not any(ct):continue
+        mt=[c or q.get('m') in('Matemática','Raciocínio Lógico') for c,q in zip(ct,I)];mu=0
+        for i,q in enumerate(I):
+            if q.get('m') not in N or q.get('com'):continue
+            viz=sum(mt[j] for j in range(max(0,i-2),min(len(I),i+3)) if j!=i)
+            if ct[i] and viz or q.get('im') and viz>=3 and any(ct[max(0,i-2):i+3]):
+                EX.append(f"{f[9:-5]} #{q['n']} | {q['m']} | {q['q'][:150]!r} {(q.get('o') or [''])[0]!r}");q['m']='Matemática';mu=1;n+=1
+                for k in('s','sr','w'):q.pop(k,0)
+        if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    random.shuffle(EX);open('robo/mat_rel.txt','w').write(f'{n} viraram Matemática\n'+'\n'.join(EX[:200]));diz('matemática:',n)
 def coerencia(diz=print):
     """matéria que destoa do cargo só fica com prova: o comando diz, dois termos próprios dela aparecem ou as questões vizinhas são da mesma matéria. Sem prova, volta para a área do cargo."""
     import cmd_mat,random
@@ -536,6 +559,8 @@ def junta():
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()
     except Exception as e:print('matérias: não rodou',repr(e)[:300])
+    try:matematica()
+    except Exception as e:print('matemática: não rodou',repr(e)[:300])
     try:coerencia()
     except Exception as e:print('coerência: não rodou',repr(e)[:300])
     try:assuntos_todos()
