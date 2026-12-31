@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "18:51",
+ "hora": "22:05",
  "itens": [
   {
    "esf": "mun",
@@ -2020,8 +2020,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR",
    "ed": "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-dpu",
    "prova": "2027-03-14",
    "np": 240
@@ -2164,8 +2164,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/AGU_26_ENAP",
    "ed": "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-agu-2",
    "np": 7
   },
@@ -2704,8 +2704,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/AGU_26_ADVOGADO",
    "ed": "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-agu",
    "prova": "2027-10-03",
    "np": 4
@@ -2723,8 +2723,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB",
    "ed": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-agu-3",
    "prova": "2027-10-03",
    "np": 54
@@ -2742,8 +2742,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL",
    "ed": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-agu-4",
    "prova": "2027-10-03",
    "np": 14
@@ -2761,8 +2761,8 @@
    "pag": "https://www.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA",
    "ed": "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf",
    "tipo": "c",
-   "desde": "2026-12-30",
    "jur": 1,
+   "desde": "2026-12-30",
    "id": "br-agu-procurador-fazenda",
    "prova": "2027-10-03",
    "np": 89
