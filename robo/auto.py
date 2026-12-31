@@ -167,7 +167,7 @@ def lista():
             a=re.sub(r'[^a-z0-9]+','-',sem(c+'-'+('c'+n[1] if n else 'o'+o[1] if o else hashlib.sha1(d.encode()).hexdigest()[:5]))).strip('-');b=a;i=2
             while b in ids:b=f'{a}-{i}';i+=1
             ids.add(b);car,at=carreira(org,cg,c);u=CDN+c+'/arquivos/'
-            f=dict(arq='a-'+b,gd=d[:220],nome=f'Cebraspe, {ano}, {org}, {cg}',banca='Cebraspe',org=org,ano=ano,dt=dg,cargo=cg,nivel=nivel(cg),form='',at=at,pag='https://www.cebraspe.org.br/concursos/'+c,pdf=u+urllib.parse.quote(p[0]),gab=u+urllib.parse.quote(g),car=car,uf=uf)
+            f=dict(arq='a-'+b,gd=d[:700],nome=f'Cebraspe, {ano}, {org}, {cg}',banca='Cebraspe',org=org,ano=ano,dt=dg,cargo=cg,nivel=nivel(cg),form='',at=at,pag='https://www.cebraspe.org.br/concursos/'+c,pdf=u+urllib.parse.quote(p[0]),gab=u+urllib.parse.quote(g),car=car,uf=uf)
             if not f['nivel']:f.pop('nivel')
             if ler:f['ler']=1
             f.pop('form');L.append(f)
