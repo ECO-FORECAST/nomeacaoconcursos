@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "22:17",
+ "hora": "22:39",
  "itens": [
   {
    "esf": "mun",
@@ -493,19 +493,21 @@
    "esf": "mun",
    "uf": "MT",
    "org": "Prefeitura de Terra Nova do Norte",
+   "cargos": "Professor, enfermeiro, farmacêutico, médico, psicólogo, nutricionista, assistente social e outros",
+   "vagas": "38",
+   "sal": "16.104,50",
    "de": "2026-12-28",
    "ate": "2027-01-05",
    "banca": "Império",
    "pag": "https://portal.imperioconcursos.com.br/edital/ver/187",
+   "ed": "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf",
    "tipo": "s",
-   "desde": "2026-12-28",
-   "cargos": "Professor, enfermeiro, farmacêutico, médico, psicólogo, nutricionista, assistente social e outros",
-   "vagas": "38",
    "cr": 1,
-   "sal": "16.104,50",
+   "desde": "2026-12-28",
    "pg": "2027-01-06",
    "hora": "23h59",
-   "ed": "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf",
+   "prova": "2027-01-17",
+   "prova_m": 1,
    "id": "mt-prefeitura-de-terra-nova-do-norte",
    "np": 16
   },
@@ -1669,8 +1671,7 @@
    "prova": "2027-02-21",
    "prova_m": 1,
    "ed": "https://www.fateccacu.edu.br/static/docs/concursos/inaciolandia/edital-001-2026.pdf",
-   "id": "go-prefeitura-e-camara-de-inaciolandia",
-   "np": 18
+   "id": "go-prefeitura-e-camara-de-inaciolandia"
   },
   {
    "esf": "mun",
@@ -1730,8 +1731,7 @@
    "pag": "https://www.institutoaocp.org.br/concursos/731",
    "ed": "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf",
    "tipo": "c",
-   "id": "rj-iff-instituto-federal-fluminense-2",
-   "np": 6
+   "id": "rj-iff-instituto-federal-fluminense-2"
   },
   {
    "esf": "mun",

@@ -1,4 +1,4 @@
-Rodou em 30/12/2026 22:17
+Rodou em 30/12/2026 22:39
 180 editais, 0 novos, 103 com link direto
 
 == Bancas
@@ -10,10 +10,10 @@ Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
+Diários municipais: 11 edições com concurso, 0 para ler
 Diários municipais: 3
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 7 edições com concurso, 0 para ler
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -41,7 +41,7 @@ MB Gestão Pública: 0
 MS Concursos: 36 endereços, 35 lidos, 15 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 1
 página FAPERP: 10
@@ -81,7 +81,6 @@ Instituto Mais | Prefeitura de Itapetininga | sem prazo | https://www.institutom
 Instituto Mais | Prefeitura de Itapeva | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10637
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10633
 Instituto Mais | Prefeitura de Jarinu - C | sem prazo | https://www.institutomais.org.br/Concursos/Detalhe/10640
-Prefeitura de Paraguaçu | no site: 2027-01-27, lido agora: 2027-01-19 | https://concursos.ibdoprojetos.org.br/informacoes/109/
 
 == Ficaram de fora
 Cebraspe | ADEAL | encerrado | https://www.cebraspe.org.br/concursos/ADEAL_26
