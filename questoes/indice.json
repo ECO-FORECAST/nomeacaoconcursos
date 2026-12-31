@@ -5829,6 +5829,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1674000
 },
 {
@@ -5994,6 +5997,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1672000
 },
 {
@@ -7228,6 +7234,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1679400
 },
 {
@@ -12177,6 +12186,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1675200
 },
 {
@@ -13845,6 +13857,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1673600
 },
 {
@@ -18046,6 +18061,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1673800
 },
 {
@@ -19519,6 +19537,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1676400
 },
 {
@@ -21897,6 +21918,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1678200
 },
 {
@@ -22335,6 +22359,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1673000
 },
 {
@@ -22409,6 +22436,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1677400
 },
 {
@@ -22580,6 +22610,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Bahia",
 "total": 40,
+"bas": [
+"a-saeb-12-semainema-c1"
+],
 "b": 1649600
 },
 {
@@ -22807,6 +22840,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1680200
 },
 {
@@ -23931,6 +23967,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1679000
 },
 {
@@ -24023,6 +24062,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1679600
 },
 {
@@ -26528,6 +26570,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1679200
 },
 {
@@ -27629,6 +27674,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1679800
 },
 {
@@ -27820,6 +27868,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1672800
 },
 {
@@ -28424,6 +28475,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1680600
 },
 {
@@ -29021,6 +29075,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1674600
 },
 {
@@ -31051,6 +31108,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1671000
 },
 {
@@ -31437,6 +31497,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1674400
 },
 {
@@ -32586,6 +32649,22 @@
 "b": 504600
 },
 {
+"arq": "a-saeb-12-semainema-c1",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_CBNS_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 60,
+"b": 1694200
+},
+{
 "arq": "a-stm-17-analista-tecnico-c10",
 "nome": "Cebraspe, 2018, Superior Tribunal Militar, Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
 "banca": "Cebraspe",
@@ -32640,6 +32719,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1682600
 },
 {
@@ -33867,6 +33949,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Bahia",
 "total": 40,
+"bas": [
+"a-saeb-12-semainema-c1"
+],
 "b": 1649800
 },
 {
@@ -34928,6 +35013,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1676000
 },
 {
@@ -37949,6 +38037,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1674200
 },
 {
@@ -38480,6 +38571,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1669600
 },
 {
@@ -39170,6 +39264,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1678800
 },
 {
@@ -40039,6 +40136,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1674800
 },
 {
@@ -40180,6 +40280,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1670200
 },
 {
@@ -43263,6 +43366,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1669800
 },
 {
@@ -43990,6 +44096,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1677200
 },
 {
@@ -44691,6 +44800,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1670600
 },
 {
@@ -44728,6 +44840,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1677000
 },
 {
@@ -45169,6 +45284,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1675400
 },
 {
@@ -46383,6 +46501,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Bahia",
 "total": 40,
+"bas": [
+"a-saeb-12-semainema-c1"
+],
 "b": 1650000
 },
 {
@@ -46440,6 +46561,26 @@
 "a-mp2012-6b3b8"
 ],
 "b": 1545000
+},
+{
+"arq": "a-sesa-es-13-c29",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurocirurgião",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Neurocirurgião",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_029_29.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
+"b": 1695000
 },
 {
 "arq": "a-capes-12-de6f9",
@@ -47392,6 +47533,25 @@
 "b": 1109400
 },
 {
+"arq": "a-seduc-ce-13-c6",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Geografia",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Geografia",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_006_14.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1694600
+},
+{
 "arq": "a-ipaam-25-c15",
 "nome": "Cebraspe, 2026, Instituto de Proteção Ambiental do Amazonas (Ipaam), Analista Ambiental, Geologia",
 "banca": "Cebraspe",
@@ -47690,6 +47850,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1680400
 },
 {
@@ -47707,6 +47870,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1675800
 },
 {
@@ -47980,6 +48146,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1682000
 },
 {
@@ -48289,6 +48458,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1676600
 },
 {
@@ -51706,6 +51878,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1670800
 },
 {
@@ -52468,6 +52643,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1671400
 },
 {
@@ -53303,6 +53481,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1676800
 },
 {
@@ -54600,6 +54781,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1671800
 },
 {
@@ -57100,6 +57284,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1670400
 },
 {
@@ -59838,6 +60025,26 @@
 "b": 1180200
 },
 {
+"arq": "a-saeb-12-semainema-c1-5",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 4: Ciências da Terra e Meio Ambiente",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Meio Ambiente e Recursos Hídricos - Tema 4: Ciências da Terra e Meio Ambiente",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_004_07.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 40,
+"bas": [
+"a-saeb-12-semainema-c1"
+],
+"b": 1694400
+},
+{
 "arq": "a-finep-23-c4",
 "nome": "Cebraspe, 2024, Finep, Analista, Gestão Corporativa",
 "banca": "Cebraspe",
@@ -60578,6 +60785,22 @@
 "a-embrapa-24-b1d4e"
 ],
 "b": 451600
+},
+{
+"arq": "a-sesa-es-13-064bf",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_CBNS_01.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 30,
+"b": 1694800
 },
 {
 "arq": "a-tc-df-23-c3",
@@ -61947,6 +62170,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1672200
 },
 {
@@ -64190,6 +64416,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1673200
 },
 {
@@ -66549,6 +66778,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1672600
 },
 {
@@ -66638,6 +66870,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1670000
 },
 {
@@ -67128,6 +67363,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1671200
 },
 {
@@ -67264,6 +67502,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1678000
 },
 {
@@ -68834,6 +69075,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1677600
 },
 {
@@ -69075,6 +69319,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1673400
 },
 {
@@ -69344,6 +69591,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1682400
 },
 {
@@ -70981,6 +71231,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1680800
 },
 {
@@ -72325,6 +72578,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1678600
 },
 {
@@ -72469,6 +72725,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1671600
 },
 {
@@ -72680,6 +72939,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1672400
 },
 {
@@ -72812,6 +73074,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1677800
 },
 {
@@ -74206,6 +74471,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1675600
 },
 {
@@ -75541,6 +75809,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1675000
 },
 {
@@ -76564,6 +76835,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1678400
 },
 {
@@ -77127,6 +77401,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1676200
 },
 {
@@ -77512,6 +77789,9 @@
 "car": "Saúde",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-sesa-es-13-064bf"
+],
 "b": 1680000
 },
 {

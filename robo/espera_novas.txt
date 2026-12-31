@@ -1,9 +1,4 @@
-8 provas novas esperando correção
-a-sesa-es-13-c70 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em órtese e Prótese | 3 defeitos: #71 imagem sem todas as alternativas; #72 imagem sem todas as alternativas; #73 imagem sem todas as alternativas
-a-saeb-12-semainema-c1 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Conhecimentos básicos | 3 defeitos: #40 imagem sem todas as alternativas; #41 imagem sem todas as alternativas; #42 imagem sem todas as alternativas
-a-sesa-es-13-c29 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurocirurgião | 2 defeitos: #41 imagem sem todas as alternativas; #42 imagem sem todas as alternativas
-a-seduc-ce-13-c6 | Cebraspe, 2013, Secretaria de Educação do Ceará, Geografia | 1 defeitos: #71 imagem sem todas as alternativas
-a-saeb-12-semainema-c1-5 | Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 4: Ciências da Terra e Meio Ambiente | 1 defeitos: #74 imagem sem todas as alternativas
-a-sesa-es-13-064bf | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Conhecimentos básicos | 1 defeitos: #29 imagem sem todas as alternativas
-a-tj-ro-2012-c15 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Fisioterapeuta | 5 defeitos: #56 imagem sem todas as alternativas; #57 imagem sem todas as alternativas; #58 imagem sem todas as alternativas; #59 imagem sem todas as alternativas; #60 imagem sem todas as alternativas
+3 provas novas esperando correção
+a-sesa-es-13-c70 | Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em órtese e Prótese | 1 defeitos: #71 imagem sem todas as alternativas
+a-tj-ro-2012-c15 | Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Fisioterapeuta | 3 defeitos: #56 imagem sem todas as alternativas; #57 imagem sem todas as alternativas; #58 imagem sem todas as alternativas
 a-tre-ms-12-c2-2 | Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Analista Judiciário, Apoio Especializado, Análise de Sistemas | 1 defeitos: #70 imagem sem todas as alternativas

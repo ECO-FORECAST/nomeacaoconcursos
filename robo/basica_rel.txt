@@ -1,4 +1,4 @@
-2555 provas completadas com o caderno básico; 527 sem par
+2621 provas completadas com o caderno básico; 464 sem par
 pc-pb-2021-delegado | Delegado de Polícia Civil | começa na 21 | a-pc-pb-21-500cd: GABARITO DEFINITIVO - CONHECIMENTO GERAIS PARA O CARGO DE DELEGADO; a-pc-pb-21-5cbed: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 14 A 17; a-pc-pb-21-30ade: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE AGENTE DE INVESTIGAÇÃO; a-pc-pb-21-c0b79: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 4 A 13; a-pc-pb-21-99be0: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE ESCRIVÃO DE POLÍCIA
 pgm-ms-19-procurador | Procurador do Município | começa na 8 | nenhum caderno básico no site
 tc-df-20-procurador-p2 | Procurador do Ministério Público de Contas | começa na 71 | nenhum caderno básico no site
@@ -183,72 +183,12 @@ a-stf-13-c4 | Analista Judiciário, Apoio Especializado, Engenhar | começa na 5
 a-fub-22-c14 | Técnico em Assuntos Educacionais | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-fub-22-c16 | Técnico de Tecnologia da Informação | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-antt-13-c17 | Técnico em regulação de serviços de Transportes Te | começa na 51 | a-antt-13-073de: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Especialista (cargos ; a-antt-13-3d125: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista Administrati; a-antt-13-c6: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 6: Analista Administrati; a-antt-13-a5fc0: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Nível Intermediário
-a-sesa-es-13-c31 | Médico/Neurologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c20 | Médico/Hematologista e Hemoterapeuta | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c56 | Enfermeiro | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c66 | Técnico em Imobilização Ortopédica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c37 | Médico/Ortopedista e Traumatologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c3 | Médico/Cardiologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c30 | Médico/Neurocirurgião, Neurocirurgia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c42 | Médico/Proctologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c50 | Médico/Urologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c26 | Médico/Médico do Trabalho | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c47 | Médico/Reumatologista, Reumatologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c61 | Nutricionista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c54 | Assistente Social | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c59 | Fisioterapeuta | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c55 | Biólogo | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c6 | Médico/Cirurgião Crânio-Maxilo-Facial | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c25 | Médico/Intensivista Pediátrico | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c67 | Técnico em Laboratório | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c63 | Psicólogo | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c34 | Médico/Oftalmologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c16 | Médico/Fisiatra | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c33 | Médico/Nutrólogo | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c9 | Médico/Cirurgião Plástico | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c40 | Médico/Pediatra | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c68 | Técnico em Necrópsia | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c32 | Médico/Neurologista, Neurologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c1 | Médico/Alergista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c53 | Médico/Supervisor | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c35 | Médico/Hematologista, Hematologia e Hemoterapia Pe | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c12 | Médico/Clínico Geral | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c10 | Médico/Cirurgião Torácico | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c71 | Técnico em Radiologia | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c46 | Médico/Reumatologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c14 | Médico/Endocrinologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c45 | Médico/Radiologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c38 | Médico/Otorrinolaringologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c62 | Odontólogo Cirurgião Bucomaxilofacial | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c4 | Médico/Cardiologista, Cardiologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c7 | Médico/Cirurgião Geral | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c43 | Médico/Psiquiatra | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c15 | Médico/Endocrinologista, Endocrinologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c18 | Médico/Geriatra | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c44 | Médico/Psiquiatra Infantil | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c2 | Médico/Anestesiologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c13 | Médico/Dermatologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c21 | Médico/Homeopata | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c27 | Médico/Nefrologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c24 | Médico/Intensivista Neonatal | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c11 | Médico/Cirurgião Vascular | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c17 | Médico/Gastroenterologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c5 | Médico/Cirurgião Cabeça e Pescoço | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c48 | Médico/Socorrista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c28 | Médico/Nefrologista, Nefrologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c8 | Médico/Cirurgião Pediátrico | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c64 | Terapeuta Ocupacional | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c52 | Médico/Regulador | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c19 | Médico/Ginecologista e Obstetra | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c22 | Médico/Infectologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c49 | Médico/Ultrassonografista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c65 | Técnico em Enfermagem | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c69 | Técnico em Nutrição | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c39 | Médico/Patologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c36 | Médico/Cancerologista, Cancerologia Pediátrica | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c51 | Médico/Auditor | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c41 | Médico/Pneumologista | começa na 31 | nenhum caderno básico no site
-a-sesa-es-13-c60 | Fonoaudiólogo | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c66 | Técnico em Imobilização Ortopédica | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+a-sesa-es-13-c67 | Técnico em Laboratório | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+a-sesa-es-13-c68 | Técnico em Necrópsia | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+a-sesa-es-13-c71 | Técnico em Radiologia | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+a-sesa-es-13-c65 | Técnico em Enfermagem | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
+a-sesa-es-13-c69 | Técnico em Nutrição | começa na 31 | a-sesa-es-13-064bf: Gabarito Definitivo - Tipo I - Conhecimentos Básicos para os Cargos de Nível Superior
 a-tj-am-19-servidor-c7 | Analista Judiciário, Estatística | começa na 41 | nenhum caderno básico no site
 a-tj-am-19-servidor-c13 | Assistente Judiciário, Programador | começa na 41 | nenhum caderno básico no site
 a-tj-am-19-servidor-c2 | Analista Judiciário, Arquivologia | começa na 41 | nenhum caderno básico no site
@@ -495,10 +435,7 @@ a-tce-rj-20-c3 | Analista de Controle Externo, Controle Externo, Di | começa na
 a-tce-rj-20-c2 | Analista de Controle Externo, Controle Externo | começa na 101 | nenhum caderno básico no site
 a-tce-rj-20-c1 | Analista de Controle Externo, Controle Externo, Ci | começa na 101 | nenhum caderno básico no site
 a-tce-rj-20-c4 | Analista de Controle Externo, Controle Externo, Te | começa na 101 | nenhum caderno básico no site
-a-saeb-12-semainema-c1-2 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
-a-saeb-12-semainema-c1-7 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
-a-saeb-12-semainema-c2-2 | Técnico em Meio Ambiente e Recursos Hídricos | começa na 61 | nenhum caderno básico no site
-a-saeb-12-semainema-c1-8 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
+a-saeb-12-semainema-c2-2 | Técnico em Meio Ambiente e Recursos Hídricos | começa na 61 | a-saeb-12-semainema-c1: Gabarito Definitivo - Tipo I - Conhecimentos Básicos e Específicos para o Cargo 1 - Todos 
 a-mme-12-temporario-c3 | Gerente de Projeto | começa na 41 | nenhum caderno básico no site
 a-mme-12-temporario-c4 | Gerente Técnico de Projeto | começa na 41 | nenhum caderno básico no site
 a-mme-12-temporario-c2 | Analista Financeiro | começa na 41 | nenhum caderno básico no site

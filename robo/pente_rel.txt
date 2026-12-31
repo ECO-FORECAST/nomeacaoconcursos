@@ -1,5 +1,5 @@
-139 provas do site com algo a olhar
-229 imagem sem todas as alternativas
+41 provas do site com algo a olhar
+41 imagem sem todas as alternativas
 5 igual à questão N
 3 sem o recorte
 1 alternativa cortada
@@ -8,8 +8,7 @@
 
 pc-pb-2021-delegado | 1 | #46 alternativa cortada
 tc-df-26-analista | 1 | #79 palavras partidas
-a-banrisul-25-c1 | 3 | #57 imagem sem todas as alternativas; #58 imagem sem todas as alternativas; #59 imagem sem todas as alternativas
-a-al-ce-20-c12 | 1 | #46 imagem sem todas as alternativas
+a-banrisul-25-c1 | 2 | #58 imagem sem todas as alternativas; #59 imagem sem todas as alternativas
 a-pc-ro-22-c4-2 | 1 | #33 imagem sem todas as alternativas
 a-caesb-24-c23 | 1 | #68 imagem sem todas as alternativas
 a-caesb-24-c22 | 1 | #68 imagem sem todas as alternativas
@@ -23,124 +22,27 @@ a-pc-ro-22-c2 | 1 | #19 imagem sem todas as alternativas
 a-cagepa-24-c12 | 1 | #46 imagem sem todas as alternativas
 a-pc-pe-23-c3-2 | 1 | #39 imagem sem todas as alternativas
 a-caesb-24-c6 | 3 | #36 sem o recorte; #37 sem o recorte; #39 sem o recorte
-a-tce-mg-25-c1 | 1 | #48 imagem sem todas as alternativas
 a-semec-porto-velho-ro-26-c1 | 1 | #23 imagem sem todas as alternativas
 a-caesb-24-c17 | 3 | #34 imagem sem todas as alternativas; #37 imagem sem todas as alternativas; #38 imagem sem todas as alternativas
 a-pc-pb-21-c6 | 1 | #57 imagem sem todas as alternativas
 a-ipaam-25-c11 | 1 | #32 imagem sem todas as alternativas
 a-pc-df-24-adm-c17 | 1 | faltam as questões [61, 62, 63, 64, 65]
-a-aeb-24-c4 | 1 | #30 imagem sem todas as alternativas
 a-mpe-ro-23-c8 | 1 | #42 imagem sem todas as alternativas
-f-inea13-cc642 | 5 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #43 imagem sem todas as alternativas; #52 imagem sem todas as alternativas; #61 imagem sem todas as alternativas
 f-cmfor-66361 | 1 | #66 imagem sem todas as alternativas
-f-compesa-884c8 | 3 | #2 imagem sem todas as alternativas; #29 imagem sem todas as alternativas; #38 imagem sem todas as alternativas
-f-inea13-b8b54 | 1 | #64 imagem sem todas as alternativas
-f-camaracaruaru-d1b51 | 1 | #33 imagem sem todas as alternativas
-f-alba-c276c | 1 | #69 imagem sem todas as alternativas
-f-inea13-b3c5c | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-inea13-a5029 | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #43 imagem sem todas as alternativas
-f-prefeituradepaulinia2016-0180b | 1 | #48 imagem sem todas as alternativas
-f-inea13-1aa8e | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
 f-alema23-12338 | 2 | #34 imagem sem todas as alternativas; #53 imagem sem todas as alternativas
 f-mpu2025-eaf90 | 3 | #73 imagem sem todas as alternativas; #74 imagem sem todas as alternativas; #75 imagem sem todas as alternativas
-f-inea13-ed37a | 2 | #48 imagem sem todas as alternativas; #52 imagem sem todas as alternativas
-f-inea13-d5776 | 2 | #51 imagem sem todas as alternativas; #62 imagem sem todas as alternativas
-f-compesa-acee3 | 1 | #45 imagem sem todas as alternativas
 f-prefeiturademacae26-ddaa7 | 3 | #77 imagem sem todas as alternativas; #78 imagem sem todas as alternativas; #79 imagem sem todas as alternativas
-f-compesa2016-8edec | 1 | #54 imagem sem todas as alternativas
-f-inea13-39c4b | 2 | #62 imagem sem todas as alternativas; #68 imagem sem todas as alternativas
-f-inea13-c54f7 | 4 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #53 imagem sem todas as alternativas; #60 imagem sem todas as alternativas
-f-dpmt-58f63 | 1 | #67 imagem sem todas as alternativas
-f-alba-b3683 | 1 | #80 imagem sem todas as alternativas
-f-prefeituradepaulinia2016-8cf94 | 1 | #41 imagem sem todas as alternativas
-f-compesa-de923 | 3 | #2 imagem sem todas as alternativas; #18 imagem sem todas as alternativas; #29 imagem sem todas as alternativas
 f-dataprev24-c356d | 1 | #69 igual à questão 68
-f-compesa-635f4 | 3 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #53 imagem sem todas as alternativas
-f-inea13-a53f3 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
 f-tjrr24-299be | 1 | #62 igual à questão 61
-f-dpmt-a4bd4 | 1 | #54 imagem sem todas as alternativas
-f-compesa2016-2eae2 | 2 | #18 imagem sem todas as alternativas; #34 imagem sem todas as alternativas
-f-alba-78ccf | 1 | #68 imagem sem todas as alternativas
-f-sme-sp16-45939 | 1 | #33 imagem sem todas as alternativas
 f-ebserh24-3-ccce6 | 1 | #53 igual à questão 52
-f-compesa-76a83 | 3 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #53 imagem sem todas as alternativas
-f-inea13-da8fd | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-inea13-d8fe2 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-compesa-9b223 | 4 | #2 imagem sem todas as alternativas; #19 imagem sem todas as alternativas; #28 imagem sem todas as alternativas; #39 imagem sem todas as alternativas
-f-inea13-e6efa | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-inea13-ce2a6 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-compesa-695fa | 3 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #39 imagem sem todas as alternativas
 f-semevitoria24-8717d | 1 | #57 imagem sem todas as alternativas
-f-inea13-00c44 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-prefeituradepaulinia2016-df80f | 1 | #35 imagem sem todas as alternativas
-f-inea13-5cc2d | 5 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #45 imagem sem todas as alternativas; #49 imagem sem todas as alternativas; #66 imagem sem todas as alternativas
 f-sme-sp-01-df940 | 1 | #60 igual à questão 59
-f-sudene-35189 | 1 | #46 imagem sem todas as alternativas
-f-dpmt-fd9a7 | 1 | #46 imagem sem todas as alternativas
-f-inea13-72352 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-inea13-98076 | 2 | #52 imagem sem todas as alternativas; #69 imagem sem todas as alternativas
-f-sudene-1a7d1 | 2 | #23 imagem sem todas as alternativas; #27 imagem sem todas as alternativas
-f-sudene-bd34b | 1 | #43 imagem sem todas as alternativas
-f-prefeituradepaulinia2016-95125 | 2 | #36 imagem sem todas as alternativas; #55 imagem sem todas as alternativas
 f-prefcaraguatatuba-3-446ea | 1 | #53 igual à questão 34
-f-alba-94218 | 1 | #57 imagem sem todas as alternativas
-f-camaracaruaru-aaa57 | 1 | #42 imagem sem todas as alternativas
-f-inea13-fb079 | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #45 imagem sem todas as alternativas
-f-inea13-dadd2 | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #67 imagem sem todas as alternativas
-f-inea13-6adfd | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #66 imagem sem todas as alternativas
-f-pcr-aadee-85ae7 | 1 | #8 imagem sem todas as alternativas
-f-procempa-79076 | 2 | #37 imagem sem todas as alternativas; #52 imagem sem todas as alternativas
-f-compesa2016-23f3f | 1 | #60 imagem sem todas as alternativas
-f-inea13-090f1 | 5 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #48 imagem sem todas as alternativas; #52 imagem sem todas as alternativas; #62 imagem sem todas as alternativas
-f-inea13-b4d0b | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #43 imagem sem todas as alternativas
-f-dpmt-abc98 | 1 | #35 imagem sem todas as alternativas
-f-sudene-d7be6 | 2 | #54 imagem sem todas as alternativas; #67 imagem sem todas as alternativas
-f-alba-7d648 | 1 | #77 imagem sem todas as alternativas
-f-inea13-388fb | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #61 imagem sem todas as alternativas
-f-compesa2016-7626d | 1 | #47 imagem sem todas as alternativas
-f-compesa2016-4cbd4 | 1 | #45 imagem sem todas as alternativas
-f-inea13-289c0 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-sudene-9c1ff | 2 | #50 imagem sem todas as alternativas; #66 imagem sem todas as alternativas
-f-inea13-aee80 | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-inea13-c201d | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-compesa-0214a | 2 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas
-f-prefeituradepaulinia2016-a40de | 1 | #55 imagem sem todas as alternativas
 f-rfb22-a498a | 1 | #26 imagem sem todas as alternativas
-f-compesa-1c974 | 2 | #2 imagem sem todas as alternativas; #29 imagem sem todas as alternativas
-f-inea13-c079d | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #50 imagem sem todas as alternativas
-f-alba-24034 | 1 | #59 imagem sem todas as alternativas
-f-compesa-4708f | 4 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #48 imagem sem todas as alternativas; #62 imagem sem todas as alternativas
 f-tcu21-3800e | 1 | #59 imagem sem todas as alternativas
-f-sudene-28d82 | 1 | #47 imagem sem todas as alternativas
-f-compesa-d6a42 | 2 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas
-f-inea13-31070 | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #42 imagem sem todas as alternativas
-f-alba-b59f8 | 2 | #53 imagem sem todas as alternativas; #61 imagem sem todas as alternativas
-f-compesa-7159c | 4 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #52 imagem sem todas as alternativas; #63 imagem sem todas as alternativas
 f-sme-sp16-92596 | 1 | #53 imagem sem todas as alternativas
 f-tcepe-aa59f | 1 | #80 imagem sem todas as alternativas
-f-inea13-6084c | 2 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas
-f-alba-8ac17 | 1 | #66 imagem sem todas as alternativas
-f-compesa-db48f | 3 | #17 imagem sem todas as alternativas; #23 imagem sem todas as alternativas; #63 imagem sem todas as alternativas
-f-dpmt-34b61 | 1 | #49 imagem sem todas as alternativas
-f-inea13-d43e4 | 1 | #65 imagem sem todas as alternativas
-f-alba-784d8 | 2 | #57 imagem sem todas as alternativas; #64 imagem sem todas as alternativas
-f-inea13-5fbdd | 3 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #60 imagem sem todas as alternativas
 f-compesa2016-cb114 | 1 | #55 imagem sem todas as alternativas
-f-conder-023ec | 1 | #72 imagem sem todas as alternativas
-f-conder-3c9d7 | 1 | #32 imagem sem todas as alternativas
-f-conder-72573 | 1 | #32 imagem sem todas as alternativas
-f-conder-d666c | 2 | #26 imagem sem todas as alternativas; #56 imagem sem todas as alternativas
-f-conder-a3532 | 2 | #32 imagem sem todas as alternativas; #56 imagem sem todas as alternativas
-f-conder-a2166 | 2 | #26 imagem sem todas as alternativas; #73 imagem sem todas as alternativas
-f-conder-efb5f | 1 | #26 imagem sem todas as alternativas
-f-conder-d18c8 | 1 | #32 imagem sem todas as alternativas
-f-conder-e6ec4 | 1 | #62 imagem sem todas as alternativas
-f-conder-56379 | 1 | #57 imagem sem todas as alternativas
-f-conder-f45f6 | 1 | #26 imagem sem todas as alternativas
-f-conder-31409 | 2 | #69 imagem sem todas as alternativas; #73 imagem sem todas as alternativas
-f-conder-8e8ee | 1 | #26 imagem sem todas as alternativas
-f-conder-d947a | 2 | #26 imagem sem todas as alternativas; #64 imagem sem todas as alternativas
-f-conder-759a5 | 3 | #26 imagem sem todas as alternativas; #59 imagem sem todas as alternativas; #69 imagem sem todas as alternativas
 u-24-tj-ac-4ede8 | 1 | #35 imagem sem todas as alternativas
 u-24-concurso-ifs-tae-ea6cd | 1 | #48 imagem sem todas as alternativas
 u-22-concurso-itiquira-e395a | 1 | #50 imagem sem todas as alternativas

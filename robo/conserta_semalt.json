@@ -1,191 +1,6 @@
 {
-"f-alba-24034": [
-59
-],
-"f-alba-784d8": [
-57,
-64
-],
-"f-alba-78ccf": [
-68
-],
-"f-alba-7d648": [
-77
-],
-"f-alba-8ac17": [
-66
-],
-"f-alba-94218": [
-57
-],
-"f-alba-b3683": [
-80
-],
-"f-alba-b59f8": [
-53,
-61
-],
-"f-alba-c276c": [
-69
-],
-"f-inea13-00c44": [
-22,
-30
-],
-"f-inea13-090f1": [
-22,
-30,
-48,
-52,
-62
-],
-"f-inea13-1aa8e": [
-22,
-30
-],
-"f-inea13-289c0": [
-22,
-30
-],
-"f-inea13-31070": [
-22,
-30,
-42
-],
-"f-inea13-388fb": [
-22,
-30,
-61
-],
-"f-inea13-39c4b": [
-62,
-68
-],
-"f-inea13-5cc2d": [
-22,
-30,
-45,
-49,
-66
-],
-"f-inea13-5fbdd": [
-22,
-30,
-60
-],
-"f-inea13-6084c": [
-22,
-30
-],
-"f-inea13-6adfd": [
-22,
-30,
-66
-],
-"f-inea13-72352": [
-22,
-30
-],
-"f-inea13-98076": [
-52,
-69
-],
-"f-inea13-a5029": [
-22,
-30,
-43
-],
-"f-inea13-a53f3": [
-22,
-30
-],
-"f-inea13-aee80": [
-22,
-30
-],
-"f-inea13-b3c5c": [
-22,
-30
-],
-"f-inea13-b4d0b": [
-22,
-30,
-43
-],
-"f-inea13-b8b54": [
-64
-],
-"f-inea13-c079d": [
-22,
-30,
-50
-],
-"f-inea13-c201d": [
-22,
-30
-],
-"f-inea13-c54f7": [
-22,
-30,
-53,
-60
-],
-"f-inea13-cc642": [
-22,
-30,
-43,
-52,
-61
-],
-"f-inea13-ce2a6": [
-22,
-30
-],
-"f-inea13-d43e4": [
-65
-],
-"f-inea13-d5776": [
-51,
-62
-],
-"f-inea13-d8fe2": [
-22,
-30
-],
-"f-inea13-da8fd": [
-22,
-30
-],
-"f-inea13-dadd2": [
-22,
-30,
-67
-],
-"f-inea13-e6efa": [
-22,
-30
-],
-"f-inea13-ed37a": [
-48,
-52
-],
-"f-inea13-fb079": [
-22,
-30,
-45
-],
-"f-procempa-79076": [
-37,
-52
-],
 "u-25-prefeitura-flores-goias-1a063": [
 40
-],
-"a-aeb-24-c4": [
-30
-],
-"a-al-ce-20-c12": [
-46
 ],
 "a-pc-pb-21-c6": [
 57
@@ -194,61 +9,8 @@
 34,
 53
 ],
-"f-camaracaruaru-aaa57": [
-42
-],
-"f-camaracaruaru-d1b51": [
-33
-],
-"f-compesa2016-23f3f": [
-60
-],
-"f-compesa2016-2eae2": [
-18,
-34
-],
-"f-compesa2016-4cbd4": [
-45
-],
-"f-compesa2016-7626d": [
-47
-],
-"f-compesa2016-8edec": [
-54
-],
 "f-compesa2016-cb114": [
 55
-],
-"f-dpmt-34b61": [
-49
-],
-"f-dpmt-58f63": [
-67
-],
-"f-dpmt-a4bd4": [
-54
-],
-"f-dpmt-abc98": [
-35
-],
-"f-dpmt-fd9a7": [
-46
-],
-"f-prefeituradepaulinia2016-0180b": [
-48
-],
-"f-prefeituradepaulinia2016-8cf94": [
-41
-],
-"f-prefeituradepaulinia2016-95125": [
-36,
-55
-],
-"f-prefeituradepaulinia2016-a40de": [
-55
-],
-"f-prefeituradepaulinia2016-df80f": [
-35
 ],
 "u-22-concurso-itiquira-e395a": [
 50
@@ -257,7 +19,6 @@
 48
 ],
 "a-banrisul-25-c1": [
-57,
 58,
 59
 ],
@@ -271,16 +32,10 @@
 "a-politec-ro-22-c8": [
 78
 ],
-"a-tce-mg-25-c1": [
-48
-],
 "f-mpu2025-eaf90": [
 73,
 74,
 75
-],
-"f-pcr-aadee-85ae7": [
-8
 ],
 "f-prefeiturademacae26-ddaa7": [
 77,
@@ -289,9 +44,6 @@
 ],
 "f-semevitoria24-8717d": [
 57
-],
-"f-sme-sp16-45939": [
-33
 ],
 "f-sme-sp16-92596": [
 53
@@ -340,144 +92,8 @@
 "f-cmfor-66361": [
 66
 ],
-"f-compesa-0214a": [
-17,
-23
-],
-"f-compesa-1c974": [
-2,
-29
-],
-"f-compesa-4708f": [
-17,
-23,
-48,
-62
-],
-"f-compesa-635f4": [
-17,
-23,
-53
-],
-"f-compesa-695fa": [
-17,
-23,
-39
-],
-"f-compesa-7159c": [
-17,
-23,
-52,
-63
-],
-"f-compesa-76a83": [
-17,
-23,
-53
-],
-"f-compesa-884c8": [
-2,
-29,
-38
-],
-"f-compesa-9b223": [
-2,
-19,
-28,
-39
-],
-"f-compesa-acee3": [
-45
-],
-"f-compesa-d6a42": [
-17,
-23
-],
-"f-compesa-db48f": [
-17,
-23,
-63
-],
-"f-compesa-de923": [
-2,
-18,
-29
-],
-"f-conder-023ec": [
-72
-],
-"f-conder-31409": [
-69,
-73
-],
-"f-conder-3c9d7": [
-32
-],
-"f-conder-56379": [
-57
-],
-"f-conder-72573": [
-32
-],
-"f-conder-759a5": [
-26,
-59,
-69
-],
-"f-conder-8e8ee": [
-26
-],
-"f-conder-a2166": [
-26,
-73
-],
-"f-conder-a3532": [
-32,
-56
-],
-"f-conder-d18c8": [
-32
-],
-"f-conder-d666c": [
-26,
-56
-],
-"f-conder-d947a": [
-26,
-64
-],
-"f-conder-e6ec4": [
-62
-],
-"f-conder-efb5f": [
-26
-],
-"f-conder-f45f6": [
-26
-],
 "f-rfb22-a498a": [
 26
-],
-"f-sudene-1a7d1": [
-23,
-27
-],
-"f-sudene-28d82": [
-47
-],
-"f-sudene-35189": [
-46
-],
-"f-sudene-9c1ff": [
-50,
-66
-],
-"f-sudene-bd34b": [
-43
-],
-"f-sudene-d7be6": [
-54,
-67
 ],
 "f-tcu21-3800e": [
 59
@@ -488,35 +104,13 @@
 "a-semec-porto-velho-ro-26-c1": [
 23
 ],
-"a-sesa-es-13-064bf": [
-29
-],
-"a-sesa-es-13-c29": [
-41,
-42
-],
 "a-sesa-es-13-c70": [
-71,
-72,
-73
-],
-"a-seduc-ce-13-c6": [
 71
 ],
 "a-tj-ro-2012-c15": [
 56,
 57,
-58,
-59,
-60
-],
-"a-saeb-12-semainema-c1-5": [
-74
-],
-"a-saeb-12-semainema-c1": [
-40,
-41,
-42
+58
 ],
 "a-tre-ms-12-c2-2": [
 70
