@@ -1,265 +1,258 @@
-7697 trocadas
-Biologia > Medicina: 862
-Tecnologia da Informação > Medicina: 457
-Tecnologia da Informação > Conhecimentos específicos: 452
-Tecnologia da Informação > Disciplina em conferência: 248
-Estatística > Medicina: 226
-Biologia > Conhecimentos específicos: 147
-Direito Administrativo > Medicina: 141
-Estatística > Conhecimentos específicos: 131
-Biologia > Nutrição: 120
-Biologia > Odontologia: 119
-Tecnologia da Informação > Geografia: 105
-Auditoria e Controle > Medicina: 104
-Biologia > Enfermagem: 88
-Direito Tributário > Contabilidade: 84
-Tecnologia da Informação > Pedagogia: 81
-Tecnologia da Informação > Psicologia: 77
-Engenharia Elétrica > Conhecimentos específicos: 72
-Engenharia Cartográfica e Geoprocessamento > Geografia: 71
-Estatística > Matemática: 66
-Direito Administrativo > Engenharia Civil: 64
-Tecnologia da Informação > Arquitetura e Urbanismo: 63
-Biologia > Psicologia: 62
-Direito Administrativo > Contabilidade: 52
-Tecnologia da Informação > Comunicação Social: 50
-Tecnologia da Informação > História: 49
-Direito Administrativo > Conhecimentos específicos: 47
-Tecnologia da Informação > Engenharia Civil: 47
-Tecnologia da Informação > Enfermagem: 47
-Tecnologia da Informação > Odontologia: 47
-Biologia > Farmácia: 47
-Estatística > Psicologia: 46
-Tecnologia da Informação > Letras: 46
-Tecnologia da Informação > Biologia: 45
-Direito Administrativo > Psicologia: 44
-Biologia > Engenharia Ambiental: 43
-Direito Tributário > Conhecimentos específicos: 43
-Auditoria e Controle > Conhecimentos específicos: 41
-Estatística > Engenharia Elétrica: 41
-Direito Tributário > Economia: 39
-Direito Empresarial > Medicina: 38
-Tecnologia da Informação > Contabilidade: 38
-Direito Empresarial > Contabilidade: 37
-Direito Constitucional > Serviço Social: 36
-Auditoria e Controle > Enfermagem: 35
-Estatística > Contabilidade: 34
-Estatística > Engenharia Civil: 34
-Tecnologia da Informação > Serviço Social: 32
-Biologia > Geografia: 31
-Legislação de Trânsito > Conhecimentos específicos: 31
-Direito Administrativo > Arquitetura e Urbanismo: 30
-Estatística > Enfermagem: 30
-Engenharia Cartográfica e Geoprocessamento > Geologia: 30
-Tecnologia da Informação > Química: 30
-Direito Constitucional > Conhecimentos específicos: 29
-Tecnologia da Informação > Biblioteconomia: 29
-Direito Administrativo > Engenharia Elétrica: 27
-Direito Administrativo > Economia: 27
-Estatística > Geografia: 27
-Direito Administrativo > Serviço Social: 27
-Direito Previdenciário > Medicina: 27
-Direitos Humanos > Conhecimentos específicos: 27
-Administração Financeira e Orçamentária > Conhecimentos específicos: 27
-Tecnologia da Informação > Matemática: 27
-Tecnologia da Informação > Economia: 26
-Estatística > Comunicação Social: 26
-Direito Administrativo > Enfermagem: 26
-Contabilidade > Conhecimentos específicos: 26
-Biologia > Geologia: 24
-Biologia > Química: 24
-Estatística > Engenharia de Segurança do Trabalho: 24
+1481 trocadas
+básica: Contabilidade > Disciplina em conferência: 93
+básica: Pedagogia > Disciplina em conferência: 82
+básica: Medicina > Disciplina em conferência: 80
+básica: Enfermagem > Disciplina em conferência: 60
+Engenharia Elétrica > Conhecimentos específicos: 59
+básica: Engenharia Civil > Disciplina em conferência: 52
+básica: Psicologia > Disciplina em conferência: 50
+básica: Arquitetura e Urbanismo > Disciplina em conferência: 40
+básica: Engenharia Elétrica > Disciplina em conferência: 39
+básica: Odontologia > Disciplina em conferência: 38
+básica: Geografia > Disciplina em conferência: 37
+básica: Comunicação Social > Disciplina em conferência: 33
+básica: História > Disciplina em conferência: 32
+Tecnologia da Informação > Disciplina em conferência: 32
+básica: Serviço Social > Disciplina em conferência: 31
+básica: Letras > Disciplina em conferência: 30
+básica: Economia > Disciplina em conferência: 29
+básica: Matemática > Disciplina em conferência: 23
+básica: Engenharia de Segurança do Trabalho > Disciplina em conferência: 23
+básica: Biologia > Disciplina em conferência: 23
+básica: Física > Disciplina em conferência: 22
+básica: Engenharia Ambiental > Disciplina em conferência: 20
+básica: Arquivologia > Disciplina em conferência: 19
+Tecnologia da Informação > Conhecimentos específicos: 18
+básica: Química > Disciplina em conferência: 18
+Biologia > Conhecimentos específicos: 17
+básica: Medicina > Direito Administrativo: 17
+básica: Medicina > Contabilidade: 17
+Biologia > Medicina: 16
+básica: Agronomia > Disciplina em conferência: 16
+básica: Engenharia Mecânica > Disciplina em conferência: 12
+básica: Nutrição > Disciplina em conferência: 12
+básica: Farmácia > Disciplina em conferência: 11
+básica: Fisioterapia > Disciplina em conferência: 10
+Legislação de Trânsito > Conhecimentos específicos: 10
+básica: Estatística > Disciplina em conferência: 9
+Tecnologia da Informação > Geografia: 9
+básica: Medicina Veterinária > Disciplina em conferência: 7
+Direito Administrativo > Contabilidade: 6
+básica: Tecnologia da Informação > Disciplina em conferência: 6
+básica: Engenharia Civil > Auditoria e Controle: 6
+Biologia > Odontologia: 5
+básica: Enfermagem > Auditoria e Controle: 5
+Engenharia Cartográfica e Geoprocessamento > Geografia: 5
+Auditoria e Controle > Conhecimentos específicos: 5
+básica: Fonoaudiologia > Disciplina em conferência: 5
+básica: Engenharia Elétrica > Direito Administrativo: 5
+básica: Medicina > Auditoria e Controle: 5
+básica: Geologia > Disciplina em conferência: 5
+básica: Medicina > Tecnologia da Informação: 5
+básica: Psicologia > Auditoria e Controle: 5
+básica: Tecnologia da Informação > Auditoria e Controle: 5
+básica: Economia > Auditoria e Controle: 5
+básica: Biblioteconomia > Disciplina em conferência: 5
+Química > Conhecimentos específicos: 4
+Biologia > Disciplina em conferência: 4
+Tecnologia da Informação > Arquitetura e Urbanismo: 4
+Direito Tributário > Contabilidade: 4
+básica: Terapia Ocupacional > Disciplina em conferência: 4
+Comunicação Social > Conhecimentos específicos: 4
+básica: Engenharia Civil > Direito Administrativo: 4
+Tecnologia da Informação > Letras: 4
+básica: Serviço Social > Auditoria e Controle: 4
+Direito Tributário > Economia: 3
+básica: Medicina > Biologia: 3
+Direito Constitucional > Conhecimentos específicos: 3
+básica: Turismo > Disciplina em conferência: 3
+básica: História > Direitos Humanos: 3
+Direito Administrativo > Engenharia Elétrica: 3
+básica: Odontologia > Auditoria e Controle: 3
 
-FICARAM [('Direito Administrativo', 5992), ('Direito Constitucional', 2490), ('Tecnologia da Informação', 774), ('Biologia', 732), ('Auditoria e Controle', 663), ('Direito Ambiental', 592), ('Direito Tributário', 589), ('Engenharia Elétrica', 545), ('Direito Previdenciário', 485), ('Estatística', 462), ('Legislação Penal Especial', 452), ('Direito Civil', 363), ('Engenharia de Segurança do Trabalho', 320), ('Direitos Humanos', 309), ('Direito da Criança e do Adolescente', 297), ('Direito Penal', 255), ('Engenharia Cartográfica e Geoprocessamento', 240), ('Direito Processual Penal', 193), ('Direito Financeiro', 177), ('Administração Financeira e Orçamentária', 167), ('Física', 151), ('Legislação de Trânsito', 127), ('Direito Empresarial', 125), ('Direito do Trabalho', 121), ('Contabilidade', 92), ('Medicina Legal', 81), ('Segurança Institucional', 70), ('Direito Processual Civil', 67), ('Engenharia Civil', 62), ('Administração de Materiais', 56)]
+FICARAM [('Direito Administrativo', 5969), ('Direito Constitucional', 2488), ('Tecnologia da Informação', 707), ('Biologia', 702), ('Auditoria e Controle', 662), ('Direito Ambiental', 592), ('Direito Tributário', 579), ('Engenharia Elétrica', 547), ('Direito Previdenciário', 484), ('Estatística', 455), ('Legislação Penal Especial', 452), ('Direito Civil', 363), ('Engenharia de Segurança do Trabalho', 320), ('Direitos Humanos', 306), ('Direito da Criança e do Adolescente', 294), ('Direito Penal', 255), ('Engenharia Cartográfica e Geoprocessamento', 235), ('Direito Processual Penal', 193), ('Direito Financeiro', 177), ('Administração Financeira e Orçamentária', 164), ('Física', 151), ('Legislação de Trânsito', 125), ('Direito Empresarial', 123), ('Direito do Trabalho', 121), ('Contabilidade', 91), ('Medicina Legal', 81), ('Segurança Institucional', 70), ('Direito Processual Civil', 67), ('Engenharia Civil', 62), ('Administração de Materiais', 56)]
 
-f-tjscservidor26-58655 #74 Médico | Biologia > Medicina | 'O surgimento da bioética marca a passagem de um código centrado apenas no dever do médico (Deontologia) para um código que equilibra esses deveres com os direitos do paci'
-f-pmam21-5b4b5 #62 Aluno Oficial De Saúde PM - Oficiais Méd | Biologia > Medicina | 'Paciente masculino de 62 anos dá entrada na sala de emergência com quadro de confusão mental. A família relata ser ele portador de cirrose hepática. No exame físico ele s'
-f-smacanaacarajas24-ec111 #51 Psicólogo | Direito Administrativo > Psicologia | 'Para a elaboração de laudos, a(o) psicóloga(o) deve ter como referência a Resolução nº 6/2019, que instituiu regras para a elaboração de documentos escritos produzidos no'
-f-alema23-d5e49 #36 Técnico de Gestão Administrativa - Médic | Biologia > Medicina | 'Mulher 60 anos relata perda de urina que toda vez que espirra ou tosse, porém sem urgência urinária. Nega nictúria. É diabética com dificuldade de controle dos níveis gli'
-f-cmsp23-1-47569 #48 Consultor Técnico Legislativo - Arquitet | Estatística > Arquitetura e Urbanismo | 'Em um grupo de 40 jovens, 20 vestem camisetas brancas, 22 vestem bermudas pretas e 12 não vestem nenhuma dessas peças descritas.\nSorteando ao acaso um desses jovens, a pr'
-f-cprm-dd22d #58 Pesquisador em Geociências - Geologia -  | Biologia > Geologia | 'A qualidade de um reservatório de hidrocarbonetos está diretamente relacionada à capacidade da rocha armazenar e transmitir fluidos, o que depende de sua porosidade efeti'
-a-trt8-15-c7 #51 Analista Judiciário, Apoio Especializado | Direito Administrativo > Medicina | 'O macrodesafio do Poder Judiciário, estabelecido como estratégia para 2020, é'
-a-pref-boa-vista-25-saude-c15 #41 Cirurgião-dentista, Bucomaxilofacial | Biologia > Odontologia | 'Suponha que um paciente com queixa de assimetria facial na região do corpo mandibular direito, apresenta, na imagem tomográfica, dente 48 não irrompido; em sua proximidad'
-f-sesto26-01b0b #50 Terapeuta Ocupacional | Biologia > Terapia Ocupacional | 'João, 35 anos, com diagnóstico de doença neuromuscular, apresenta redução progressiva da função dos membros superiores e necessita de ajuda para realizar algumas atividad'
-f-smejaboatao23-fc8ed #59 PROFESSOR 2 - Ciências | Tecnologia da Informação > Conhecimentos específicos | 'Em 2022, foi noticiado que em Pernambuco se poderia observar no céu, entre uma noite de domingo de junho e a madrugada do dia seguinte, um eclipse lunar total.\n(https://g'
-f-tjsc-b6b65 #52 Assistente Social | Direito Constitucional > Serviço Social | 'Desde fins da década de 90, políticas de transferência de renda, como o Bolsa Família no Brasil, o Progressa no México, o Programa Familiar na Argentina, o Família em Açã'
-f-aleto-1-a14fd #24 Analista Legislativo - Psicologia | Tecnologia da Informação > Psicologia | 'A França se tornou o primeiro país do mundo a incluir na Constituição a liberdade de a mulher abortar. A mudança na Carta Magna foi aprovada em uma sessão conjunta das du'
-u-24-concurso-ifs-docente-52eb9 #55 Nutrição | Estatística > Nutrição | 'Segundo o Plano de ações estratégicas para o enfrentamento das doenças crônicas e agravos não transmissíveis (DCNT) no Brasil 2021-2030 (Ministério da Saúde, 2021), as me'
-f-pmac23-56636 #38 2º Tenente Estagiário de Saúde, Médico P | Auditoria e Controle > Medicina | 'Maria, militar do Estado do Acre, foi questionada por Joana, servidora pública civil lotada na mesma corporação, em relação aos órgãos que integram a estrutura do Estado '
-a-stj-24-c12 #99 Analista Judiciário, Apoio Especializado | Tecnologia da Informação > Medicina | 'O comprometimento cardiovascular pela doença de Fabry torna-se aparente já na primeira década de vida, com desenvolvimento de hipertrofia ventricular acentuada e quadro c'
-f-seemg23-6e768 #37 Analista de Educação Básica (AEB) - Assi | Direitos Humanos > Serviço Social | 'A Secretaria de Estado de Educação de Minas Gerais elaborou um documento, integrante do “Programa de Convivência Democrática”, que apresenta conceituações e encaminha ori'
-a-cnj-24-c4 #107 Analista Judiciário, Apoio Especializado | Estatística > Conhecimentos específicos | 'Metanálise é um método de pesquisa quantitativo que permite consolidar os resultados de diferentes estudos, aumentando o poder estatístico e a confiabilidade das conclusõ'
-f-cprm-47947 #67 Analista em Geociências - Geoprocessamen | Tecnologia da Informação > Conhecimentos específicos | 'Durante a criação de um banco de dados espacial para cadastro urbano, um analista identificou que alguns polígonos de lotes estavam sobrepostos, gerando erros nas consult'
-u-22-concurso-goiania-b0962 #49 Médico, Infectologista | Biologia > Medicina | 'Leia o caso clínico a seguir.\nPaciente do sexo feminino, de 65 anos, diabética, refere cefaleia de início frontal há dois dias, evoluindo para holocraniana, associada a f'
-a-pref-sao-cristovao-se-23-c3 #54 Assistente Social | Direitos Humanos > Serviço Social | 'A respeito da Resolução CFESS n.º 845/2018, que dispõe sobre a atuação profissional do(a) assistente social em relação ao processo transexualizador, assinale a opção corr'
-u-25-prefeitura-flores-goias-79204 #33 Agente de Vigilância Sanitária | Farmácia > Conhecimentos específicos | 'Em relação à dispensação de drogas, medicamentos e insumos farmacêuticos, é vedada a'
-f-inpe23-1-b9a61 #2 Metrologia elétrica e de rádio frequênci | Estatística > Conhecimentos específicos | 'Sabe-se que o tempo de execução de um projeto para elaboração de cálculos de incertezas segue uma distribuição aproximadamente normal com média populacional desconhecida,'
-f-sesto26-bad08 #45 Médico RQE Hemodinâmica e Cardiologia In | Estatística > Medicina | 'Em relação aos resultados clínicos da Intervenção Coronariana Percutânea (ICP) no tratamento da oclusão coronariana total crônica, assinale a afirmativa correta.'
-f-cdeputados23-2-c502b #42 Analista Legislativo - Médico, Área Medi | Biologia > Medicina | 'Paciente vítima de acidente de moto, admitido na Emergência, foi carregado na maca com colar cervical, acesso periférico calibroso e muita dor pelo corpo, principalmente '
-f-tcepa24-0aa1a #34 Auditor de Controle Externo - Administra | Administração Financeira e Orçamentária > Odontologia | 'O Chefe do Poder Executivo do Estado Alfa foi informado por sua assessoria a respeito da necessidade de aperfeiçoamento da estrutura administrativa, de modo a aumentar o '
-f-mpu2025-86784 #65 Analista do MPU/Perito em Oceanografia | Tecnologia da Informação > Disciplina em conferência | '“A Atlantic Meridional Overturning Circulation (AMOC) é a principal corrente oceânica que regula o clima do planeta. Um estudo da Universidade de Copenhagen apontou que o'
-a-tjdft-15-servidor-c3 #91 Analista Judiciário, Apoio Especializado | Direito da Criança e do Adolescente > Psicologia | 'A oitiva de crianças e adolescentes em situação de vulnerabilidade é um momento essencial de coleta de dados, está prevista no Estatuto da Criança e do Adolescente, e exi'
-a-pref-maringa-22-ns-c18 #34 Médico Cardiologista | Biologia > Medicina | 'Assinale a opção que corresponde à mutação genética mais provável de ser encontrada no caso clínico apresentado no texto 18A03-I.'
-u-22-concurso-itiquira-5e6cd #41 Contador | Direito Tributário > Contabilidade | 'A Empresa Tal Ltda apresentou os seguintes saldos nas contas da Demonstração de Resultado do Exercício:\n- Salários – R$ 3.000,00\n- Receita operacional bruta – R$ 18.000,0'
-f-cdeputados23-2-0862d #44 Analista Legislativo - Médico, Área Card | Tecnologia da Informação > Medicina | 'Em relação às miocardiopatias associadas a substâncias tóxicas, assinale a opção correta.'
-f-inea13-289c0 #25 Pedagogo | Tecnologia da Informação > Pedagogia | 'Ste larc, conhecid o artista perf ormático, exp lora as conex ões ent re arte, biotecn ologia e corpo (body‐art cibe rnética).\nEm Terceiro braço (1981), ele c onectou ao '
-f-cprm-db860 #63 Pesquisador em Geociências - Geologia -  | Engenharia Cartográfica e Geoprocessamento > Geologia | 'No mapeamento de riscos, a aplicação de técnicas de fotointerpretação pode contribuir para identificação'
-f-trt16-cc0ae #68 Analista Judiciário (Área Administrativa | Direito Tributário > Contabilidade | 'As receitas recebidas pelas entidades do setor público se originam das transações com contraprestação e das transações sem contraprestação.\nAssinale a opção que indica ap'
-f-tjscservidor26-b07f3 #14 Arquiteto | Direito Administrativo > Arquitetura e Urbanismo | 'Nos termos da legislação de regência, o servidor nomeado para cargo efetivo fica sujeito a um período de estágio probatório de três anos de efetivo exercício no cargo par'
-f-cmsp23-1-75d43 #83 Consultor Técnico Legislativo - Engenhar | Auditoria e Controle > Engenharia de Segurança do Trabalho | 'O procedimento para verificação se uma obra atende às exigências das normas e do projeto executivo, de forma a realizar sua aceitação definitiva, é conhecido pela denomin'
-f-sesmt23-365f0 #32 Assistente Social | Auditoria e Controle > Serviço Social | 'Em uma situação hipotética, determinado servidor do Estado do Mato Grosso, pertencente à Secretaria de Saúde, cometeu falta punível com cassação de aposentadoria.\nNesse c'
-f-prefeiturademacae24-1-b2cb5 #23 Professor A, Trad. e Interprete Libras | Direitos Humanos > Conhecimentos específicos | 'Observe o gráfico a seguir.\nRelação dos agressores com a instituição atacada\nFonte: Instituto Sou da Paz. Adaptado De acordo com a pesquisa realizada em 2019 pelo Institu'
-a-caesb-24-c11 #69 Analista de Sistemas de Saneamento, Geóg | Direito Administrativo > Geografia | 'Em determinado município da Região Integrada de Desenvolvimento Econômico do Distrito Federal (RIDE-DF), está havendo pressão migratória de populações de baixa e média re'
-a-mpe-ro-23-c9 #57 Médico | Biologia > Medicina | 'No que se refere a doenças endócrinas, assinale a opção correta.'
-f-seadap22-928a9 #36 Professor da Educação Básica e Profissio | Tecnologia da Informação > Física | 'O diagrama a seguir ilustra a relação entre experiência, inteligência e conhecimento.\nAdaptado de https://www.pedagogy4change.org/ A respeito dessa relação, assinale a af'
-a-pref-camacari-ba-23-c8 #49 Médico, Dermatologista | Tecnologia da Informação > Medicina | 'Com referência à terapêutica sistêmica das dermatoses, assinale a opção correta.'
-a-seduc-al-21-c10 #107 Professor, Geografia | Tecnologia da Informação > Geografia | 'O cultivo mecanizado e de espécie vegetal única favorece o desenvolvimento de pequenas espécies de animais, além de ter como vantagem o aumento da produção e da taxa de p'
-a-trt21rn2010-c9 #43 Analista Judiciário, Apoio Especializado | Estatística > Medicina | 'A probabilidade de uma chapa ser sorteada é maior que'
-f-fhemig23-77427 #28 Médico (MED) - Clínica Médica (Nível III | Tecnologia da Informação > Medicina | 'A Política Nacional de Humanização (PNH) está pautada em uma série de diretrizes que expressam métodos adotados para promover a inclusão em saúde. Sobre uma dessas diretr'
-u-25-prefeitura-senador-canedo-8ccb6 #47 Analista Educacional, Nutricionista | Biologia > Nutrição | 'Considerando as alterações fisiológicas que ocorrem com o envelhecimento e suas implicações nas necessidades nutricionais, qual recomendação é adequada para a população i'
-a-ebserh-18-medica-c15 #100 Médico, Cirurgia Plástica | Biologia > Medicina | 'A doença de Dupuytren está relacionada exclusivamente à lesão ou ao trabalho, não consistindo em uma doença genética.'
-f-prefeiturademacae24-1-49928 #62 Professor C, Inglês | Tecnologia da Informação > Língua Inglesa | 'This comic strip makes fun of'
-f-prefeituradepaulinia2016-1cf70 #27 Arquiteto | Tecnologia da Informação > Arquitetura e Urbanismo | '“A princípio a ideia era fazer um festival de cinema brasileiro. Mas achamos que podíamos ir mais longe, ter um diferencial, não apenas exibir filmes, mas também produzi-'
-f-cmsp23-1-d5fb9 #94 Técnico Legislativo - Design Gráfico | Tecnologia da Informação > Conhecimentos específicos | 'A integração entre os programas é uma característica do pacote Creative Cloud da Adobe. É corriqueiro que uma composição criada em um aplicativo seja trabalhada em outro '
-f-smsnovaiguacu-985aa #30 Analista Técnico em Qualificação, Seleçã | Contabilidade > Medicina | 'O monitoramento, a avaliação e a fiscalização dos contratos na área da saúde são instrumentos essenciais de defesa do interesse público, assegurando que os serviços sejam'
-f-mpes26-2b1f3 #44 Agente Técnico - Operador de Infraestrut | Direito Tributário > Conhecimentos específicos | 'Uma equipe de Site Reliability Engineering (SER) observou que uma métrica foi modelada da seguinte forma em uma ferramenta de monitoramento baseada em séries temporais:\nl'
-f-prefsjc-sa-c3-bade23-c6efd #29 Médico - Gastroenterologista | Tecnologia da Informação > Medicina | 'A prática secular de presentear chefes de Estado é sinal de boa vontade e diplomacia, recorrente no mundo todo. Em visita a outras nações, chefes de Estado costumam prese'
-a-pref-estancia-21-se-c2 #40 Médico, Medicina do Trabalho | Estatística > Medicina | 'A tabela a seguir mostra o resultado de um estudo clínico hipotético com a participação de 1.500 pacientes, dos quais 560 eram pessoas expostas à determinada doença, mas '
-u-24-tj-ac-5e267 #31 Analista Judiciário, Web Designer | Tecnologia da Informação > Conhecimentos específicos | 'No desenvolvimento de um site com acessibilidade, as cores do plano de fundo e do primeiro plano deverão ser suficientemente contrastantes para que possam ser visualizada'
-u-23-ps-saude-anapolis-030cd #44 Enfermagem dermatológica | Biologia > Enfermagem | 'Os microrganismos podem ser encontrados na forma livre, denominada de planctônica ou agrupados, denominados de biofilme. Estima-se que 60 a 80% das feridas crônicas estão'
-a-petrobras-21-ns-c24 #97 Geologia | Biologia > Geologia | 'A compactação química é característica do estágio mesodiagenético.'
-f-fhemig23-1187d #28 Analista de Gestão e Assistência à Saúde | Tecnologia da Informação > Terapia Ocupacional | 'A Política Nacional de Humanização (PNH) está pautada em uma série de diretrizes que expressam métodos adotados para promover a inclusão em saúde. Sobre uma dessas diretr'
-u-23-concurso-tae-ufcat-03995 #54 Engenheiro/Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'As componentes harmônicas mais importantes presentes na tensão de linha na saída do inversor trifásico (conversor DC/AC) operado no modo onda quadrada são as de ordem'
-a-trt21rn2010-c10 #44 Analista Judiciário, Apoio Especializado | Estatística > Odontologia | 'Considerando que Mariana seja pré-candidata ao cargo de governador e Carlos seja pré-candidato ao cargo de senador, então a probabilidade de que a chapa sorteada ou não t'
-f-prefeituradepaulinia2016-72fe6 #19 Professor III - Matemática | Direito Administrativo > Matemática | 'De acordo com o Estatuto dos Funcionários Públicos do Município de Paulínia, assinale a afirmativa incorreta.'
-f-alema23-a30c5 #59 Assistente Legislativo Administrativo -  | Tecnologia da Informação > Disciplina em conferência | 'Assinale a sintaxe correta para a definição de um hyperlink do HTML que, quando clicado, faz o browser saltar para outro documento.'
-f-fhemig23-58400 #28 Analista de Gestão e Assistência à Saúde | Tecnologia da Informação > Contabilidade | 'A Política Nacional de Humanização (PNH) está pautada em uma série de diretrizes que expressam métodos adotados para promover a inclusão em saúde. Sobre uma dessas diretr'
-f-tcm-sp-778ce #42 Agente de Fiscalização - Engenharia Civi | Auditoria e Controle > Engenharia Civil | 'Considerando as diretrizes das Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, em especial a NBC T 16.1, o conceito de unidade contábil deve ser aplicado '
-f-fhemig23-0d70f #28 Analista de Gestão e Assistência à Saúde | Tecnologia da Informação > Fisioterapia | 'A Política Nacional de Humanização (PNH) está pautada em uma série de diretrizes que expressam métodos adotados para promover a inclusão em saúde. Sobre uma dessas diretr'
-u-24-concurso-ifnmg-docente-461bf #19 Língua Portuguesa | Direitos Humanos > Letras | 'Segundo o Estatuto da Igualdade Racial, como forma de organização e de articulação voltadas à implementação do conjunto de políticas e serviços destinados a superar as de'
-a-see-pe-22-c6 #52 Analista em Gestão Educacional, Nutrição | Biologia > Nutrição | 'As proteínas de origem animal, como as presentes na carne, no leite e em ovos, têm alto valor biológico.'
-f-prefcaraguatatuba-3-452e2 #47 PEB II - Ciências | Biologia > Conhecimentos específicos | 'A Araucaria angustifolia é a principal espécie de gimnosperma do Brasil – quer pelo seu destaque na paisagem, quer pela sua ampla distribuição geográfica e importância ec'
-a-al-ce-20-c16 #30 Analista Legislativo, Publicidade e Prop | Tecnologia da Informação > Comunicação Social | 'No tocante a seus aspectos intrínsecos, o texto 13A2-I'
-f-aleto-1-3da5d #24 Analista Legislativo - Técnico Jurídico | Tecnologia da Informação > Disciplina em conferência | 'A França se tornou o primeiro país do mundo a incluir na Constituição a liberdade de a mulher abortar. A mudança na Carta Magna foi aprovada em uma sessão conjunta das du'
-a-dataprev-23-c22 #106 Engenheiro de Segurança do Trabalho | Auditoria e Controle > Engenharia de Segurança do Trabalho | 'Se, durante o levantamento preliminar de perigos, for constatado um risco evitável, será dispensável sua inclusão no processo de identificação de perigos, diferentemente '
-f-prefcaraguatatuba-3-ef6e7 #32 Vigia | Tecnologia da Informação > Conhecimentos específicos | 'Assinale a opção que indica a atitude no trato social cotidiano que o vigia deve praticar para o bom exercício das suas atividades.'
-f-aleam25-84a3f #42 Analista Legislativo - Psicólogo | Biologia > Psicologia | 'Uma determinada empresa promoveu uma inesperada demissão coletiva de funcionários. Colaboradores que não perderam seus cargos reagiram declarando que só foram demitidos o'
-f-semevitoria24-8717d #31 Professor de Educação Básica III, PEB II | Tecnologia da Informação > Geografia | 'Um dos principais problemas da zona costeira em todo o mundo é a erosão costeira. No Brasil há centenas de praias onde o processo é bastante severo, requerendo medidas de'
+f-smacanaacarajas24-15b98 #48 Professor de Geografia | Tecnologia da Informação > Geografia | 'Disponível em: https://www.gov.br/suframa/pt-br/zfm/industria Acesso: 29 out. 2024. Sobre os objetivos da entidade autônoma representada na imagem, analise as afirmativas'
+u-26-concurso-ufscar-tae-67f91 #27 Estatístico | Estatística > Administração Financeira e Orçamentária (básica) | 'Leia o caso a seguir.\nO Município X apresenta uma Receita Corrente Líquida (RCL) anual de R$ 1 bilhão; o ente planeja adquirir uma nova frota de ambulâncias. Durante a ex'
+f-sesto26-81976 #46 Inspetor em Vigilância Sanitária Engenhe | Nutrição > Conhecimentos específicos | 'Durante a fritura de alimentos, os óleos e as gorduras utilizados podem sofrer alterações físico-químicas decorrentes do aquecimento e do uso contínuo, comprometendo sua '
+f-alero25-b260c #29 Analista Legislativo (Comunicação Social | Comunicação Social > Disciplina em conferência (básica) | 'Foi instaurado, no âmbito da Assembleia Legislativa do Estado de Rondônia, expediente cujo objetivo é o de instar a iniciativa privada a propor uma solução inovadora que '
+f-alero25-6cc95 #41 Analista Legislativo (Engenharia Eletrôn | Engenharia Elétrica > Disciplina em conferência (básica) | 'A adoção de modelos de governança de TI em órgãos públicos tem como finalidade assegurar que as decisões estratégicas relacionadas à tecnologia estejam alinhadas às polít'
+f-tcerr24-6905b #25 Auditor de Controle Externo - Engenharia | Engenharia Civil > Disciplina em conferência (básica) | 'O Município Sigma, por seu Prefeito Municipal, Antônio, celebrou três ajustes sob a forma de convênio, com a organização não governamental Delta, constituída como associa'
+f-seadap22-2ea49 #16 Professor da Educação Básica e Profissio | Química > Disciplina em conferência (básica) | 'De acordo com o Plano Nacional da Educação em Direitos Humanos, a educação em direitos humanos é compreendida como um processo sistemático e multidimensional que orienta '
+f-tjseservidor23-c4201 #37 Analista Judiciário - Medicina - Medicin | Medicina > Disciplina em conferência (básica) | 'Em determinado feito em tramitação no Tribunal de Justiça do Estado de Sergipe, no qual era prevista a atuação de revisor, foi apresentada uma petição no momento em que o'
+a-pref-estancia-21-se-c28 #33 Técnico Municipal de Nível Superior, Enf | Enfermagem > Disciplina em conferência (básica) | 'Assinale a opção correta acerca das diferentes abordagens metodológicas utilizadas na educação para o autocuidado de indivíduos com doenças crônicas.'
+u-22-concurso-tae-ufg-7c68d #26 Arquiteto e Urbanista | Arquitetura e Urbanismo > Disciplina em conferência (básica) | 'A política cultural da UFG busca parcerias/intercâmbios com as secretarias de cultura e instituições ligadas à cultura local, regional, nacional e internacional. Dentre o'
+f-alba-97a50 #16 Técnico de Nível Médio - Auxiliar de Odo | Odontologia > Disciplina em conferência (básica) | 'De acordo com a Lei nº 6.677/1994, assinale a opção que indica o momento em que o servidor poderá se aposentar voluntariamente.'
+f-mpu2025-e54d9 #20 Analista do MPU/Perito em Engenharia Mec | Engenharia Mecânica > Disciplina em conferência (básica) | 'Os espaços especialmente protegidos, além do Código Florestal, possuem o Sistema Nacional de Unidades de Conservação (SNUC) como uma política pública das mais relevantes '
+f-tjdft22-4cebb #18 Analista Judiciário - Serviço Social | Serviço Social > Disciplina em conferência (básica) | 'De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, dar posse aos servidores do quadro do Tribunal de Justiça e àqueles invest'
+f-tjdft22-1d473 #18 Analista Judiciário - Arquivologia | Arquivologia > Disciplina em conferência (básica) | 'De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, dar posse aos servidores do quadro do Tribunal de Justiça e àqueles invest'
+f-nittrans25-5f1d5 #16 Arquiteto | Tecnologia da Informação > Arquitetura e Urbanismo | 'Observe o quadro a seguir sobre a evolução sociodemográfica de Niterói entre os anos 1970 e 2010.\nFonte: https://www.niteroi.rj.gov.br/pmus Com base nos dados relativos à'
+a-pref-estancia-21-se-c30 #26 Técnico Municipal de Nível Superior, Eng | Engenharia Civil > Disciplina em conferência (básica) | 'Ao analisar o projeto do viaduto de acesso a certo bairro da cidade de Estância, um engenheiro da prefeitura solicitou ao projetista de obras de arte especiais a memória '
+u-25-prefeitura-senador-canedo-43e8c #40 Cirurgião Dentista, Bucomaxilofacial | Biologia > Odontologia | 'Lesão cística benigna, com maior prevalência em pacientes jovens, e maior proporção em região posterior de mandíbula (corpo e ramo), de crescimento que não provoca expans'
+f-pms2026-c7df9 #51 Professor Municipal I, Língua Portuguesa | Tecnologia da Informação > Letras | "'Carinho, consentimento e camisinha': Prefeitura de Salvador lança campanha bem-humorada e incentiva 'conchinha' durante frente fria No Instagram, a gestão municipal orie"
+f-prefeiturademacae24-1-b39c7 #29 Assistente Social | Serviço Social > Direitos Humanos (básica) | 'O Plano Nacional de Educação em Direitos Humanos prevê a formação mediante ações práticas que envolvam a comunidade, para além dos conhecimentos e dos valores.\nAssinale a'
+f-mpes26-9743a #16 Agente Técnico - Historiador | História > Disciplina em conferência (básica) | 'João, servidor do Ministério Público do Estado do Espírito Santo, foi promovido e passou a ocupar uma classe distinta daquela que ocupava, o que levou ao seu enquadrament'
+f-seducsp26edbasica-ea94a #25 Professor de Ensino Fundamental e Ensino | Física > Conhecimentos específicos | 'Uma fruta, inicialmente em repouso, desprende-se de uma árvore e cai em direção ao solo devido à atração gravitacional exercida pela Terra. Considere desprezível a resist'
+a-depen-20-c4 #68 Especialista Federal em Assistência à Ex | Biologia > Odontologia | 'Apesar de a molécula anestésica conter um grupamento amínico, que confere hidrossolubilidade às moléculas, e um grupamento aromático, responsável pelas propriedades lipof'
+f-alerj2025-1-aff7a #49 Especialista Legislativo - Nível IV - Re | Comunicação Social > Disciplina em conferência (básica) | 'Alguns anos após iniciar o exercício funcional como servidora pública ocupante de cargo de provimento efetivo na Assembleia Legislativa do Estado do Rio de Janeiro (Alerj'
+u-25-prefeitura-senador-canedo-a5b4f #14 Cirurgião Dentista, Periodontista | Odontologia > Disciplina em conferência (básica) | 'Um administrado punido busca revisão da sanção aplicada, alegando ilegalidade. Nesse caso, ele tem a faculdade de questionar tal fato em sede de controle administrativo, '
+f-smsnovaiguacu-fd159 #19 Fiscal Sanitário - Farmácia | Farmácia > Disciplina em conferência (básica) | 'No que se refere ao poder de polícia administrativa sanitária, classifique as afirmativas como verdadeira (V) ou falsa (F).\n( ) A fiscalização sanitária pode aplicar medi'
+a-pref-camacari-ba-23-c2 #27 Coordenador Pedagógico | Pedagogia > Disciplina em conferência (básica) | 'Tendo em vista que ao coordenador pedagógico incumbe o desenvolvimento de atividades de elaboração de planos de ensino, planos de aula, programas e projetos de formação e'
+f-prefsjc-educacao23-24b89 #24 Professor II - Matemática | Matemática > Disciplina em conferência (básica) | '“O Eixo Leitura compreende as práticas de linguagem que decorrem da interação ativa do leitor/ouvinte/espectador com os textos escritos, orais e multissemióticos e de sua'
+a-mp-to-24-servidor-c11 #52 Analista Ministerial Especializado, Letr | Letras > Direito Tributário (básica) | 'As perguntas apresentadas no parágrafo introdutório sugerem ao leitor uma possível linha de raciocínio que será percorrida no desenvolvimento do texto, ainda que, no cont'
+f-tcesc26-dcfb6 #34 Auditor Fiscal de Controle - Economia | Economia > Tecnologia da Informação (básica) | 'Um Auditor do TCE-SC precisa acessar dados sigilosos de uma prefeitura. Para garantir que esses dados não sejam acessados por pessoas não autorizadas, ele deve observar u'
+a-al-ce-20-c5 #21 Analista Legislativo, Ciências Econômica | Economia > Disciplina em conferência (básica) | 'No caso de haver concessão, pelo Governo Federal, de reajuste do benefício de um programa social, a exemplo do Bolsa Família, conforme o modelo do fluxo circular da renda'
+f-alep24-02-8020b #31 Analista Legislativo - Jornalista | Comunicação Social > Disciplina em conferência (básica) | 'Leia o fragmento de texto a seguir.\nUm dos modelos mais influentes sobre critérios de seleção e valoração das notícias — newsworthness — foi estabelecido em 1965 pelos no'
+f-prefeiturademacae24-1-92619 #24 Professor C, Ed. Física | Física > Auditoria e Controle (básica) | 'Carlos, 35 anos, administrador, foi nomeado Secretário Municipal de Controle Interno.\nConsiderando o que a Lei Orgânica Municipal de Macaé/RJ prevê sobre os requisitos pa'
+u-22-concurso-itiquira-e395a #37 Psicólogo | Psicologia > Disciplina em conferência (básica) | 'A saúde coletiva brasileira e o modo como atuamos na saúde mental foram construídos por meio de dois eventos que representaram mudanças de paradigmas na assistência e na '
+f-sme-sp16-de271 #31 Química | Química > Disciplina em conferência (básica) | 'Está correto o que se afirma em'
+a-petrobras-23-nm-c10 #90 Projetos, Construção e Montagem, Mecânic | Engenharia Elétrica > Conhecimentos específicos | 'O fator de potência é a relação entre a potência ativa e a potência aparente em um circuito elétrico.'
+u-23-concurso-tae-ufr-bee1f #31 Engenheiro/Segurança do Trabalho | Engenharia de Segurança do Trabalho > Disciplina em conferência (básica) | 'O filósofo alemão do século XX, Martins Heidegger, aduz ao termo latino ethos, raiz etimológica do termo ética, a significação de “morada do ser”. Esse significado é exem'
+f-concursoprefsjc2025ed1-11efa #34 Analista em Saúde - Farmácia | Farmácia > Disciplina em conferência (básica) | 'A Política Nacional de Humanização (PNH), também conhecida como HumanizaSUS, é uma política pública do Sistema Único de Saúde (SUS) que visa transformar as práticas de at'
+f-prefcaraguatatuba-3-ddd5d #29 Psicopedagogo Institucional | Pedagogia > Disciplina em conferência (básica) | 'O crescimento e a expansão urbana trazem, em seu próprio processo constitutivo, riscos e perigos que se expressam pela falta de ajuste e aderência da produção do espaço u'
+u-24-tj-ac-bd315 #31 Analista Judiciário, Arquiteto | Arquitetura e Urbanismo > Disciplina em conferência (básica) | 'Translação é o movimento realizado pela Terra em torno do Sol. Já a rotação consiste no movimento empreendido pelo planeta em torno do seu próprio eixo. A duração de cada'
+u-25-concurso-tae-ufg-9032c #47 Técnico de Laboratório/Ciências | Química > Conhecimentos específicos | 'A reação orgânica de Friedel-Crafts, que envolve a acilação de um anel aromático, é realizada eficientemente com o auxílio de um catalisador inorgânico específico, como o'
+a-trt21rn2010-c10 #54 Analista Judiciário, Apoio Especializado | Biologia > Odontologia | 'A cariogenicidade provinda dos Streptococcus do grupo Mutans ocorre por sua acidogenicidade e aciduricidade.'
+u-25-prefeitura-senador-canedo-f21e1 #16 Analista de Saúde, Terapeuta Ocupacional | Terapia Ocupacional > Disciplina em conferência (básica) | 'Em Senador Canedo, ocorrendo vacância dos cargos de Prefeito e Vice-Prefeito no terceiro ano do mandato, o preenchimento ocorrerá por'
+u-23-concurso-tae-uft-689d4 #26 Técnico de Laboratório/Biologia Geral | Biologia > Disciplina em conferência (básica) | 'A ética no serviço público é um desdobramento da ética geral adaptada às particularidades da atuação dos servidores públicos. Considerando os princípios da administração '
+f-tcepa24-a5bce #24 Auditor de Controle Externo - Administra | Engenharia Civil > Disciplina em conferência (básica) | 'Ana, estagiária no âmbito do Tribunal de Contas do Estado do Pará, teve acesso a um expediente recém-protocolizado, cujo objeto era uma consulta formulada pelo diretor-pr'
+f-tjdft22-c855a #20 Analista Judiciário - Psicologia | Psicologia > Disciplina em conferência (básica) | 'No âmbito do Tribunal de Justiça do Distrito Federal e dos Territórios, tramita ação que tem por objeto a declaração de ilegalidade de greve de servidores distritais não '
+f-alema23-fb98d #29 Técnico de Gestão Administrativa - Quími | Química > Disciplina em conferência (básica) | 'Em determinada sessão plenária da Assembleia Legislativa do Estado do Maranhão (ALEMA), estavam presentes, ocupando as bancadas, deputados estaduais, convidados do Presid'
+a-sds-pe-16-cientifica-c7 #80 Perito Criminal, Área 3: Engenharia Elét | Engenharia Elétrica > Conhecimentos específicos | 'No que se refere a componentes simétricos em redes trifásicas de sistemas elétricos de potência, assinale a opção correta.'
+f-ebserh24-2-489c3 #15 Clínica Médica | Medicina > Contabilidade (básica) | 'A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição no tratamento com as pessoas e com'
+u-25-prefeitura-senador-canedo-d4200 #14 Cirurgião Dentista, Clínico Geral | Odontologia > Disciplina em conferência (básica) | 'Um administrado punido busca revisão da sanção aplicada, alegando ilegalidade. Nesse caso, ele tem a faculdade de questionar tal fato em sede de controle administrativo, '
+a-pref-maringa-22-ns-c12 #48 Contador | Contabilidade > Disciplina em conferência (básica) | 'Caso um órgão municipal realize atividade de fomento rural e venda produtos provenientes de sua atividade de exploração agropecuária com baixa margem de lucro, a receita '
+f-cmsp23-1-d5fb9 #96 Técnico Legislativo - Design Gráfico | Auditoria e Controle > Conhecimentos específicos | 'João, após ser eleito Prefeito do Município de São Paulo, é informado, por um de seus assessores diretos, que existem cargos vagos de Conselheiro, no âmbito do Tribunal d'
+f-pms2026-46f95 #16 Professor Municipal I, História | História > Disciplina em conferência (básica) | 'O 20º Anuário Brasileiro de Segurança Pública, publicado em 2026 com dados referentes a 2025, indicou um crescimento nas ocorrências de mortes decorrentes de intervenção '
+f-tjba-7205b #21 Área de Apoio Especializado - Medicina | Medicina > Disciplina em conferência (básica) | 'Carmem, servidora pública estadual ocupante de cargo efetivo, foi aposentada por invalidez por doença psiquiátrica. Meses depois, Carmem se recuperou da enfermidade e, de'
+f-ebserh24-2-67b94 #15 Neurologia | Medicina > Contabilidade (básica) | 'A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição no tratamento com as pessoas e com'
+f-tjseservidor23-c4201 #42 Analista Judiciário - Medicina - Medicin | Medicina > Disciplina em conferência (básica) | 'Os estudos epidemiológicos transversais são:'
+u-25-prefeitura-senador-canedo-12871 #16 Analista de Saúde, Fonoaudiólogo | Fonoaudiologia > Disciplina em conferência (básica) | 'Em Senador Canedo, ocorrendo vacância dos cargos de Prefeito e Vice-Prefeito no terceiro ano do mandato, o preenchimento ocorrerá por'
+a-pref-camacari-ba-23-c39 #22 Professor, Disciplina: Geografia | Geografia > Disciplina em conferência (básica) | 'Alguns grupos unidos por diferentes ideais e preferências culturais convivem cotidianamente em um mesmo espaço/lugar de encontro (alguns por opção, outros por necessidade'
+f-prefeituradepaulinia2016-72fe6 #19 Professor III - Matemática | Matemática > Direito Administrativo (básica) | 'De acordo com o Estatuto dos Funcionários Públicos do Município de Paulínia, assinale a afirmativa incorreta.'
 f-alba-b8e40 #44 Técnico de Nível Médio - Elétrica | Engenharia Elétrica > Conhecimentos específicos | 'O fator de potência de uma impedância de 50 \uf057, cuja reatância indutiva é 30 \uf057 é de'
-f-seemg23-cd4d7 #48 Analista Educacional (ANE) - Nutricionis | Biologia > Nutrição | 'O planejamento de cardápios faz parte de um conjunto de ações técnicas delineadas para fornecer refeições com a finalidade de promover hábitos saudáveis, atendendo às nec'
-f-seemg23-099b7 #43 Professor de Educação Básica (PEB) - Soc | Tecnologia da Informação > Conhecimentos específicos | 'Para iniciar as discussões sobre “questões étnicas e culturais” no Brasil, o docente de Sociologia utilizou o fragmento a seguir.\nNós não somos o que, infelizmente, muito'
-f-ebserh24-3-a33c3 #35 Nutricionista | Biologia > Nutrição | 'Os cardápios oferecidos em uma Unidade de Alimentação e Nutrição (UAN) foram reformulados, visando atender as necessidades nutricionais dos comensais. Mediante tal atribu'
-u-24-concurso-ifs-tae-db54b #40 Técnico em Enfermagem | Auditoria e Controle > Enfermagem | 'O exercício da enfermagem foi regulamentado pela Lei n° 7.498/1986 e determina que o profissional Técnico de Enfermagem exerce atividade de nível médio, envolvendo orient'
-a-pref-estancia-21-se-c34 #40 Técnico Municipal de Nível Superior, Nut | Estatística > Nutrição | 'A tabela a seguir mostra o resultado de um estudo clínico hipotético com a participação de 1.500 pacientes, dos quais 560 eram pessoas expostas à determinada doença, mas '
-f-seemg23-cd4d7 #34 Analista Educacional (ANE) - Nutricionis | Direito Tributário > Nutrição | 'A técnica dietética baseia-se em ciências que estudam os processos tecnológicos impostos aos alimentos, preservando o seu valor nutricional e suas características sensori'
-f-seadap-peritos22-9ce13 #44 Perito Criminal - Fonoaudiólogo | Biologia > Fonoaudiologia | 'O avaliador deve distinguir as disfluências em todas as condições nas quais a fluência encontra-se comprometida.\nAs disfluências descritas como raras, que aparecem repent'
-a-petrobras-23-ntj-c10 #49 Projetos, Construção e Montagem - Edific | Tecnologia da Informação > Engenharia Civil | 'As sapatas poderão contribuir para a preservação da integridade de edificações históricas próximas, por limitarem a extensão das escavações e o impacto das obras.'
-a-cpnuje-24-c2 #118 Analista Judiciário, Administrativa, Con | Direito Eleitoral > Contabilidade | 'Na sistemática da prestação de contas dos partidos políticos, a justiça eleitoral deve intimá-los, caso detecte inconsistências na prestação, a apresentar esclarecimentos'
-f-sesmt23-99016 #21 Médico Otorrinolaringologista | Tecnologia da Informação > Medicina | 'Analise o gráfico a seguir.\nRisco de desmatamento por estado em 2023 (km² )\nFonte: https://g1.globo.com/mt/mato-grosso/noticia/2023/01/18/mt-e-o-3 o - estado-com-maior-ri'
-f-inea13-289c0 #59 Pedagogo | Tecnologia da Informação > Pedagogia | 'O n úmero de caso s de violência s exual de crian ças e adolescen tes vêm crescendo em Manaus. Dur ante todo o a no de 2011 fo ram reg istradas 851 ocorrências d e abuso '
-u-23-ps-saude-anapolis-030cd #47 Enfermagem dermatológica | Biologia > Enfermagem | 'As feridas crônicas ou feridas complexas têm o processo de cicatrização fisiológico interrompido devido a fatores intrínsecos ou extrínsecos. Nesse sentido, o microambien'
-f-prefeiturademacae24-2-2b803 #63 Analista Previdenciário, Especialidade S | Estatística > Serviço Social | 'Definido como um grupo populacional heterogêneo, que possui em comum a pobreza extrema, os vínculos familiares interrompidos ou fragilizados e a inexistência de moradia c'
-f-tjro-3d8d9 #39 Analista Judiciário, Pedagogo | Tecnologia da Informação > Pedagogia | 'A pedagogia não é uma ciência exata, mas ações investigativas e avaliativas nesse âmbito podem contribuir para o desenvolvimento de pessoas. O processo sistêmico de trein'
-f-prefcaraguatatuba-3-3005e #54 Psicólogo 30h | Estatística > Psicologia | 'A Resolução CFP nº 9, de 25 de abril de 2018 estabelece diretrizes para a realização de Avaliação Psicológica no exercício profissional da psicóloga e do psicólogo.\nDe ac'
-a-pref-maringa-22-ns-c20 #35 Médico Dermatologista | Biologia > Medicina | 'Com relação a urticárias, síndromes urticariformes e síndromes autoinflamatórias, assinale a opção correta.'
-a-trt8-15-c6 #25 Analista Judiciário, Apoio Especializado | Estatística > Engenharia Elétrica | 'A escolha do disjuntor para proteger um circuito ou um equipamento leva em consideração diversos parâmetros, como nível de corrente e probabilidade de acionamentos. Acerc'
-f-navbrasil26-20b39 #36 Engenheiro - Mecânico | Tecnologia da Informação > Conhecimentos específicos | 'Lucas, empregado público na NAV Brasil, participou, na qualidade de ouvinte, de um curso de capacitação que envolvia, entre outras temáticas, os recursos a que a referida'
-f-navbrasil26-653ca #61 Técnico em Infraestrutura e Manutenção - | Tecnologia da Informação > Conhecimentos específicos | 'No desenvolvimento de um mecanismo de acionamento, verificou-se que pequenas variações na velocidade do eixo de saída comprometiam o funcionamento do equipamento. Entre a'
-f-conder-8e8ee #48 Engenheiro Eletricista | Administração Financeira e Orçamentária > Engenharia Elétrica | 'Os recursos financeiros da CONDER são classificados como próprios ou de terceiros. As alternativas a seguir apresentam recursos financeiros próprios da CONDER, à exceção '
-f-seadap22-6a1a7 #36 Professor da Educação Básica e Profissio | Tecnologia da Informação > Conhecimentos específicos | 'O diagrama a seguir ilustra a relação entre experiência, inteligência e conhecimento.\nAdaptado de https://www.pedagogy4change.org/ A respeito dessa relação, assinale a af'
-u-23-concurso-cidade-ocidental-d99b1 #35 Professor Nível III, Geografia | Engenharia Cartográfica e Geoprocessamento > Geografia | 'O uso dos recursos cartográficos no ensino de Geografia tem como função'
-f-cprm-aa9a9 #66 Analista em Geociências - Conservação e  | Direito Administrativo > Conhecimentos específicos | 'Com base nas orientações do Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN) para a elaboração de projetos de conservação e restauração de Bens culturais mó'
-f-sesmt23-a6952 #70 Psicólogo | Biologia > Psicologia | 'A Teoria Psicogenética de Wallon está fundamentada na(s)'
-a-depen-20-c6 #89 Especialista Federal em Assistência à Ex | Tecnologia da Informação > Serviço Social | 'Uma das metas da educação no Brasil é a universalização do ensino fundamental, inclusive no que diz respeito ao desenvolvimento de formas alternativas de ensino para abra'
-f-ebserh24-3-300f6 #15 Fisioterapia | Contabilidade > Fisioterapia | 'A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e co'
-f-mpu2025-6d668 #76 Analista do MPU/Perito em Antropologia | Tecnologia da Informação > Disciplina em conferência | 'Leia as considerações sobre xamanismo de Els Lagrou, antropóloga especializada em estudos ameríndios: “A consciência de que tudo está conectado e que todas as ações produ'
-f-trt16-32642 #27 Técnico Judiciário (Área Administrativa  | Tecnologia da Informação > Disciplina em conferência | 'É um programa de áudio que fica disponível em dispositivos com acesso à Internet.\nO termo surgiu no começo dos anos 2000, mas o primeiro episódio no Brasil ficou disponív'
-f-cprm-dd22d #17 Pesquisador em Geociências - Geologia -  | Estatística > Geologia | 'Um grupo de pesquisadores planeja conduzir um estudo quantitativo de longo prazo, com o objetivo de identificar possíveis relações entre variáveis observadas em um sistem'
-u-22-concurso-goiania-4ba68 #43 Analista em Assuntos Sociais, Psicólogo | Tecnologia da Informação > Psicologia | 'Segundo o DSM-5, a característica essencial do Transtorno de Estresse Pós-traumático é o desenvolvimento de sintomas característicos após a exposição a um ou mais eventos'
-f-smesaolourencodamata24-1b706 #25 Professor Intérprete de Libras | Tecnologia da Informação > Conhecimentos específicos | 'Observe a tirinha em quadrinhos intitulada “That Deaf Guy”\n(“Aquele cara surdo”) de Matt e Kay Daigle.\nDisponível em: https://librando.paginas.ufsc.br/quadrinhos/. Acesso'
-f-prefeiturademacae24-1-b39c7 #21 Assistente Social | Direitos Humanos > Serviço Social | 'Os alunos de uma escola municipal participam da eleição dos representantes de classe. Cada turma deve eleger o seu representante.\nA professora aproveitou o tema em uma au'
-f-cprm-fb644 #23 Analista em Geociências - Letras | Tecnologia da Informação > Letras | 'A Conferência das Nações Unidas sobre Desenvolvimento Sustentável, RIO+20, foi realizada no Rio de Janeiro, em junho de 2012. A RIO+20 deu início ao processo que resultar'
-a-ager-mt-23-c10 #51 Analista Regulador, Engenharia Sanitária | Direito Tributário > Engenharia Ambiental | 'Os custos que compõem o BDI na execução de uma obra de terraplenagem incluem'
-a-inoversasul-24-c13 #51 Professor de Educação Física, Educação I | Tecnologia da Informação > Conhecimentos específicos | 'Na definição de seu objeto de ensino, a educação física deve considerar a corporeidade humana em suas dimensões singular e social: a dimensão singular envolve o desenvolv'
-f-seec-rn24-9cfb0 #18 Professor de Pedagogia - Educação Especi | Tecnologia da Informação > Pedagogia | 'O uso de ferramentas de inteligência artificial (IA) na educação é um terreno repleto de desafios, tanto de ordem técnica quanto de ordem ética.\nAssinale a opção que iden'
-a-tj-pa-25-servidor-c6 #61 Analista Judiciário, Biblioteconomia | Tecnologia da Informação > Disciplina em conferência | 'A referência a seguir está de acordo com a citada norma para documentos disponíveis online: POLÍTICA. In: Dicionário político brasileiro. São Paulo, Casa Dourada, 2020; d'
-f-aleto-1-115b0 #60 Analista Legislativo - Relações Públicas | Estatística > Comunicação Social | 'Sobre algumas técnicas de pesquisa, analise as afirmativas a seguir.\nI. Devido ao tratamento estatístico para amostra de respondentes característica dos grupos focais, os'
-a-ebserh-18-medica-c81 #61 Médico, Transplante de Medula Óssea | Biologia > Medicina | 'A irradiação corporal total é frequentemente utilizada para condicionamento nos transplantes alogênicos, e seus efeitos biológicos na mieloablação dependem da combinação '
-f-ebserh24-2-18433 #15 Medicina Intensiva | Contabilidade > Medicina | 'A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição no tratamento com as pessoas e com'
-a-trt8-15-c3 #28 Analista Judiciário, Apoio Especializado | Direito Administrativo > Arquitetura e Urbanismo | 'Acerca dos requisitos para o sistema de gestão de manutenção de edificações, assinale a opção correta, com base na NBR 5674.'
-f-smejaboatao23-05a1d #47 PROFESSOR 2 - Matemática | Tecnologia da Informação > Matemática | 'De acordo com o Boletim Focus, do Banco Central do Brasil, publicado em 10/04/2023, as projeções para a Taxa Selic no fim dos anos de 2023, 2024, 2025 e 2026 foram respec'
-f-pms2026-6ff49 #56 Professor Municipal I, Educação Artístic | Tecnologia da Informação > Conhecimentos específicos | 'O Teatro da Crueldade, criado no século XX por Antonin Artaud, foi um marco histórico porque, dentre outras razões, propôs a descentralização do texto dramático e defende'
-a-tce-ac-24-c4 #107 Analista Administrativo, Engenharia Civi | Direito Administrativo > Engenharia Civil | 'Na execução contratual de obras, a administração tem prazo de até 15 dias úteis para as decisões sobre as solicitações e as reclamações.'
-f-smacanaacarajas24-ca2d9 #28 Pedagogo | Biologia > Pedagogia | 'A crise climática e ambiental no Brasil é um desafio para o desenvolvimento sustentável e a preservação dos recursos naturais.\nEm relação a esse cenário, assinale a afirm'
-a-sesau-al-26-c4 #100 Especialista em Saúde, Farmácia | Biologia > Farmácia | 'As lipoproteínas de alta densidade, como o HDL e o IDL, removem o excesso de colesterol dos tecidos para que ele seja eliminado pelo fígado.'
-f-trt24-8fcb5 #35 Analista Judiciário, Área Apoio Especial | Estatística > Psicologia | 'O DSM-5 (Manual Diagnóstico e Estatístico de Transtornos Mentais) identifica determinados transtornos alimentares que estão diretamente relacionados ao desenvolvimento da'
-a-cagepa-24-c9 #47 Economista | Direito Tributário > Economia | 'Tendo em vista que a externalidade é uma ação de um produtor ou consumidor que afeta outros produtores ou consumidores, mas que não é considerada no preço de mercado, e c'
-f-secad-to-01-55069 #24 Professor da Educação Básica - Professor | Tecnologia da Informação > Letras | 'Ahora disponemos de un amplio arsenal terapéutico que, a buen seguro, habría podido aumentar la supervivencia y, quizás lo más importante, la calidad de vida del emperado'
-f-conder-81890 #48 Pedagogo | Administração Financeira e Orçamentária > Pedagogia | 'Os recursos financeiros da CONDER são classificados como próprios ou de terceiros. As alternativas a seguir apresentam recursos financeiros próprios da CONDER, à exceção '
-a-tst-23-c1 #43 Analista Judiciário, Área de Apoio Espec | Biologia > Medicina | 'No que se refere a hepatites virais, insuficiência hepática e síndromes disabsortivas, assinale a opção correta.'
-f-seemg23-dcd3b #38 Analista de Educação Básica (AEB) - Psic | Tecnologia da Informação > Psicologia | 'Educação como prática da liberdade é um dos fundamentos do pensamento de Paulo Freire, educador brasileiro e referência internacional no campo da alfabetização, que deu i'
-f-aleto-1-8ed76 #25 Analista Legislativo - Publicidade | Tecnologia da Informação > Comunicação Social | 'Desde os anos 2000, o interior do Brasil ultrapassou o litoral na incidência de dengue. A região costeira que vai de Santos, em São Paulo, até Belém, no Pará, apresentava'
-f-trt24-45861 #24 Analista Judiciário, Área Apoio Especial | Tecnologia da Informação > Estatística | 'A Gestão por Projetos organiza esforços temporários para atingir objetivos definidos, com uso de metodologias e ferramentas que garantem planejamento, execução, controle '
-f-aleam25-52eb9 #18 Analista Legislativo - Fisioterapeuta | Estatística > Fisioterapia | 'Um grupo é formado por seis pessoas, todas com idades diferentes. Dessas pessoas, três serão sorteadas aleatoriamente.\nA probabilidade, de que as duas pessoas mais jovens'
-a-sesau-al-21-c42 #74 Médico, Pediatria | Biologia > Medicina | 'Nos quadros de anemias hemolíticas pode ocorrer policromasia, a qual pode ser definida pela presença de eritrócitos jovens com DNA citoplasmático que se coram azulados.'
+u-24-tj-ac-5e267 #36 Analista Judiciário, Web Designer | Tecnologia da Informação > Conhecimentos específicos | 'Do ponto de vista de um sistema de gerenciamento de conteúdo, os CMS podem ser classificados em quatro grandes tipos principais:'
+f-tjrn2023-01-f09ff #40 Analista Judiciário, Apoio especializado | Psicologia > Auditoria e Controle (básica) | 'Maria encaminhou representação ao corregedor-geral de Justiça do Rio Grande do Norte, descrevendo a existência de irregularidades no âmbito de determinada unidade judiciá'
+f-dataprev24-f99bc #34 Médico do Trabalho | Medicina > Disciplina em conferência (básica) | 'A Secretaria Nacional do Consumidor notificou uma grande rede de Farmácias para prestar esclarecimentos a respeito de práticas de tratamento indevido de dados pessoais de'
+f-prefeiturademacae24-1-9a434 #24 Professor C, História | História > Auditoria e Controle (básica) | 'Carlos, 35 anos, administrador, foi nomeado Secretário Municipal de Controle Interno.\nConsiderando o que a Lei Orgânica Municipal de Macaé/RJ prevê sobre os requisitos pa'
+f-dpe-rs2023-01-898da #37 Analista, Área de Apoio Especializado -  | Engenharia Elétrica > Direito Administrativo (básica) | 'Após regular processo administrativo disciplinar, Ivo, servidor ocupante de cargo de provimento efetivo no âmbito de uma estrutura de poder do Estado do Rio Grande do Sul'
+f-ebserh24-2-12903 #15 Anestesiologia | Medicina > Contabilidade (básica) | 'A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição no tratamento com as pessoas e com'
+u-24-concurso-ifs-tae-db54b #26 Técnico em Enfermagem | Enfermagem > Disciplina em conferência (básica) | 'O trecho acima conceitua os direitos constitucionais'
+f-ebserh24-2-fac96 #14 Medicina do Trabalho | Medicina > Direito Administrativo (básica) | 'A partir da sua criação, a Ebserh passou a ser a responsável pela gestão de hospitais universitários federais, finalidade planejada e implementada mediante o Conselho de '
+f-concursoprefsjc2025ed1-68350 #34 Analista em Saúde - Fonoaudiologia | Fonoaudiologia > Disciplina em conferência (básica) | 'A Política Nacional de Humanização (PNH), também conhecida como HumanizaSUS, é uma política pública do Sistema Único de Saúde (SUS) que visa transformar as práticas de at'
+f-tjseservidor23-eaecc #33 Analista Judiciário - Engenharia Elétric | Engenharia Elétrica > Disciplina em conferência (básica) | 'João, servidor ocupante de cargo de provimento efetivo no Estado de Sergipe, foi aposentado em razão de incapacidade permanente para o exercício funcional. Pouco tempo de'
+f-secad-to-01-b46a6 #23 Professor da Educação Básica - Professor | Letras > Disciplina em conferência (básica) | 'The example provided in the 4 th paragraph illustrates a process of'
+a-mp-pi-18-c1 #53 Analista Ministerial, Engenharia, Engenh | Engenharia Civil > Disciplina em conferência (básica) | 'Para a elaboração da planilha orçamentária desse projeto, deverão ser utilizadas, como primeira escolha, as composições de custos unitários do Sistema Nacional de Pesquis'
+u-22-concurso-goiania-b37fa #31 Técnico em Saúde, Técnico de Enfermagem  | Enfermagem > Disciplina em conferência (básica) | 'São objetivos e atribuições do Sistema Único de Saúde (SUS) a assistências às pessoas por intermédio de ações'
+f-smsnovaiguacu-6f9d8 #19 Fiscal Sanitário - Nutrição | Nutrição > Disciplina em conferência (básica) | 'No que se refere ao poder de polícia administrativa sanitária, classifique as afirmativas como verdadeira (V) ou falsa (F).\n( ) A fiscalização sanitária pode aplicar medi'
+f-aleam25-e6b95 #26 Agente Legislativo - TV ALE - Fotógrafo | Direito Administrativo > Conhecimentos específicos | 'Em relação ao ato da transferência, de acordo com a Lei nº\n1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, avalie se as afirmativas a seguir estão corr'
+u-24-tj-ac-ecd6b #46 Analista Judiciário, Pedagogo | Pedagogia > Disciplina em conferência (básica) | 'Na educação de jovens e adultos, os exames de certificação são instrumentos importantes mobilizados pelo poder público, destinados para aqueles que não puderam concluir o'
+f-smsnovaiguacu-d2860 #19 Fiscal Sanitário - Medicina Veterinária | Medicina Veterinária > Disciplina em conferência (básica) | 'No que se refere ao poder de polícia administrativa sanitária, classifique as afirmativas como verdadeira (V) ou falsa (F).\n( ) A fiscalização sanitária pode aplicar medi'
+f-mpu2025-d7664 #27 Analista do MPU/Perito em Geologia | Geologia > Disciplina em conferência (básica) | 'André é o gestor responsável por conduzir melhorias no processo de contas a pagar da organização em que trabalha. Já foram levantados os diversos problemas e identificada'
+f-ebserh24-4-1e6ff #16 Arquiteto | Arquitetura e Urbanismo > Disciplina em conferência (básica) | 'A Portaria GM/MS nº 1.526/2023 alterou a normativa anterior e dispôs sobre a Política Nacional de Atenção Integral à Saúde da Pessoa com Deficiência (PNAISPD) e sobre a R'
+u-25-prefeitura-senador-canedo-23738 #14 Analista de Saúde, Enfermeiro Obstétrico | Enfermagem > Disciplina em conferência (básica) | 'Um administrado punido busca revisão da sanção aplicada, alegando ilegalidade. Nesse caso, ele tem a faculdade de questionar tal fato em sede de controle administrativo, '
+f-mpu2025-7c0ef #35 Analista do MPU/Perito em Biologia | Biologia > Disciplina em conferência (básica) | 'Joana, servidora da área de integridade do Ministério Público do Trabalho (MPT), questionou o seu superior hierárquico em relação aos alicerces estruturais do plano de in'
+f-tcepa24-497cf #17 Auditor de Controle Externo - Comunicaçã | Comunicação Social > Auditoria e Controle (básica) | 'No exercício de suas atribuições como auditor de controle externo do Tribunal de Contas do Estado do Pará, regularmente investido no cargo, Rozendo entendeu ser necessári'
+u-22-concurso-tae-ufg-db5b5 #21 Nutricionista/Habilitação: Alimentação c | Nutrição > Disciplina em conferência (básica) | 'A política cultural da UFG busca parcerias/intercâmbios com as secretarias de cultura e instituições ligadas à cultura local, regional, nacional e internacional. Dentre o'
+f-tjba-c7554 #21 Área de Apoio Especializado - Engenharia | Engenharia Mecânica > Disciplina em conferência (básica) | 'Carmem, servidora pública estadual ocupante de cargo efetivo, foi aposentada por invalidez por doença psiquiátrica. Meses depois, Carmem se recuperou da enfermidade e, de'
+f-pmac23-2c3c9 #17 2º Tenente Estagiário de Saúde, Cirurgiã | Odontologia > Tecnologia da Informação (básica) | 'Em 2023, a Volkswagen criou a campanha publicitária “Volkswagen 70 anos” para lançar a versão moderna da Kombi. As imagens mostram Maria Rita, filha de Elis Regina, dirig'
+f-alerj2025-1-cf229 #49 Especialista Legislativo - Nível IV - Me | Medicina > Disciplina em conferência (básica) | 'Alguns anos após iniciar o exercício funcional como servidora pública ocupante de cargo de provimento efetivo na Assembleia Legislativa do Estado do Rio de Janeiro (Alerj'
+u-22-concurso-goiania-eaf8b #46 Profissional de Educação II, Ciências | Biologia > Conhecimentos específicos | 'A teoria sintética da evolução ou neodarwinismo explica que a evolução ocorre por três processos: geração de diversidade, ação da seleção natural e mudança nas frequência'
+a-trt8-13-c3 #8 Analista Judiciário, Apoio Especializado | Enfermagem > Disciplina em conferência (básica) | 'No que se refere à malária, assinale a opção correta.'
+f-dpero25-2bd96 #18 Analista em Pedagogia, Classe A | Pedagogia > Disciplina em conferência (básica) | 'Maria, após regular aprovação em concurso público, foi nomeada para ocupar cargo de provimento efetivo no quadro de servidores da Defensoria Pública do Estado de Rondônia'
+a-pref-camacari-ba-23-c39 #24 Professor, Disciplina: Geografia | Geografia > Disciplina em conferência (básica) | 'Em relação às novas tecnologias digitais de informação e comunicação (TDIC) na perspectiva do ensino de geografia, assinale a opção correta.'
+a-pref-saoluis-16-c16 #34 Professor Nível Superior/PNS-A, Suporte  | Pedagogia > Disciplina em conferência (básica) | 'Na metodologia de projetos,'
+f-smejaboatao23-05a1d #19 PROFESSOR 2 - Matemática | Matemática > Disciplina em conferência (básica) | 'O Programa de Escolas de Tempo Integral do Jaboatão dos Guararapes tem como influência uma corrente de pensamento e experimentos educacionais associada ao trabalho de Aní'
+f-seadap-peritos22-e1a5b #33 Auxiliar Técnico Pericial - Técnico em Q | Química > Disciplina em conferência (básica) | 'As seguintes afirmativas, relativas à cronotanatognose, estão corretas, à exceção de uma. Assinale-a.'
+f-ebserh24-3-dd6c8 #13 Técnico em Enfermagem - Especialização T | Enfermagem > Auditoria e Controle (básica) | 'Conforme o Decreto nº 7.661, de 28 de dezembro de 2011, que aprova o Estatuto Social da Empresa Brasileira de Serviços Hospitalares – Ebserh e dá outras providências, é c'
+f-tjdft22-4e247 #18 Analista Judiciário - Contabilidade | Contabilidade > Disciplina em conferência (básica) | 'De acordo com o Regimento Interno do Tribunal de Justiça do Distrito Federal e dos Territórios, dar posse aos servidores do quadro do Tribunal de Justiça e àqueles invest'
+u-25-prefeitura-flores-goias-fb059 #37 Professor(a) P-2 Pedagogia, Zona Urbana | Pedagogia > Disciplina em conferência (básica) | 'Nesse contexto, durante a Primeira República, surgiram dois grandes movimentos de ideias a respeito da necessidade de abertura e aperfeiçoamento de escolas. São eles:'
+f-aleto-1-f8eeb #27 Analista Legislativo - Análise de sistem | Tecnologia da Informação > Disciplina em conferência | 'Em 2024, o Tribunal Superior Eleitoral (TSE) aprovou uma resolução para regulamentar o uso da inteligência artificial (IA) durante as eleições municipais a serem realizad'
+u-23-concurso-turvania-1a406 #26 Técnico em Radiologia | Medicina > Disciplina em conferência (básica) | 'De acordo com a ética no serviço público, as regras que simplesmente proíbem ou ordenam, pressupondo que o sujeito saiba fazer o que se ordena e conheça as condutas proib'
+f-tcepa24-b9c5a #22 Auditor de Controle Externo - Administra | Enfermagem > Auditoria e Controle (básica) | 'O Tribunal de Contas do Estado do Pará, em processo de tomada de contas, realizou imputação de débito a Antônio, que atuara como ordenador de despesas no âmbito de uma fu'
+f-tcesc26-657d6 #90 Auditor Fiscal de Controle - Ciências At | Direito Previdenciário > Conhecimentos específicos | 'De acordo com a Portaria MTP nº 1.467/2022, a seguinte hipótese atuarial pode ser utilizada em uma avaliação atuarial para um Regime Próprio de Previdência Social:'
+f-prefeiturademacae24-2-51c16 #29 Analista Previdenciário, Especialidade P | Psicologia > Disciplina em conferência (básica) | 'De acordo com as disposições acerca da segurança do paciente em serviços de saúde, a notificação dos eventos adversos deve ser realizada mensalmente pelo Núcleo de Segura'
+f-tcesc26-dcfb6 #25 Auditor Fiscal de Controle - Economia | Economia > Disciplina em conferência (básica) | 'Nos termos da Resolução nº 302/2026 do TCE-SC, o procedimento administrativo, sigiloso e não punitivo, destinado a investigar indícios de enriquecimento ilícito por parte'
+f-alema23-865ce #26 Técnico de Gestão Administrativa - Fisio | Fisioterapia > Disciplina em conferência (básica) | 'Determinada Comissão da Assembleia Legislativa do Estado do Maranhão (ALEMA) terá de examinar uma proposição que veicula uma matéria em regime de prioridade.\nAssim, em re'
+u-22-concurso-goiania-d0667 #23 Profissional de Educação II, Pedagogia | Pedagogia > Disciplina em conferência (básica) | 'Em relação às práticas avaliativas, a avaliação referenciada a critério tem como característica fundamental'
+u-22-concurso-ifg-tae-0bd10 #31 Médico | Medicina > Biologia (básica) | 'Diante do exposto, qual seria a principal hipótese diagnóstica?'
+u-23-concurso-tae-ufdpar-68479 #31 Arquivista | Arquivologia > Disciplina em conferência (básica) | 'O filósofo alemão do século XX, Martins Heidegger, aduz ao termo latino ethos, raiz etimológica do termo ética, a significação de “morada do ser”. Esse significado é exem'
+u-26-concurso-ufscar-tae-68318 #29 Arquiteto/Urbanista | Arquitetura e Urbanismo > Disciplina em conferência (básica) | 'Entre os vários princípios atinentes à atuação da Administração Pública frente aos particulares, o princípio que preconiza a limitação do tratamento ao mínimo necessário '
+u-23-concurso-tae-ufcat-92e04 #21 Técnico em Contabilidade | Contabilidade > Disciplina em conferência (básica) | 'A ética no serviço público é um desdobramento da ética geral adaptada às particularidades da atuação dos servidores públicos. Considerando os princípios da administração '
+u-24-camara-palmeiras-de-goias-03d54 #36 Motorista | Engenharia Elétrica > Conhecimentos específicos | 'Baterias automotivas são especificadas pela sua tensão nominal e pela sua capacidade de corrente elétrica. Nesse sentido, é correto dizer que a bateria apresenta as segui'
+a-sds-pe-16-cientifica-c7 #86 Perito Criminal, Área 3: Engenharia Elét | Engenharia Elétrica > Conhecimentos específicos | 'A respeito do uso de dispositivos de proteção à corrente diferencial-residual (DR), assinale a opção correta.'
+a-ansa-26-c14 #35 Enfermagem | Biologia > Enfermagem | 'É preconizada a adoção do teste de DNA-HPV como método primário de rastreamento do câncer do colo de útero, em substituição gradual ao exame citopatológico (Papanicolaou)'
+f-tjba-7e09f #21 Área de Apoio Especializado - Engenharia | Engenharia Civil > Disciplina em conferência (básica) | 'Carmem, servidora pública estadual ocupante de cargo efetivo, foi aposentada por invalidez por doença psiquiátrica. Meses depois, Carmem se recuperou da enfermidade e, de'
+f-smesaolourencodamata24-84087 #13 Professor de Matemática | Matemática > Direitos Humanos (básica) | 'De acordo com as legislações que tratam sobre a Educação em Direitos Humanos, o tema deve ser tratado na escola de forma'
+u-24-concurso-ifs-docente-41eb3 #25 Engenharia Cartográfica ou Agrimensor | Geografia > Disciplina em conferência (básica) | 'Segundo as Diretrizes Curriculares Nacionais para a Educação Profissional Técnica de Nível Médio, é possível haver a certificação profissional para fins de exercício prof'
+f-alema23-d23ca #26 Técnico de Gestão Administrativa - Conta | Contabilidade > Disciplina em conferência (básica) | 'Determinada Comissão da Assembleia Legislativa do Estado do Maranhão (ALEMA) terá de examinar uma proposição que veicula uma matéria em regime de prioridade.\nAssim, em re'
+u-25-concurso-camara-goiania-40054 #23 Revisor de Texto | Letras > Auditoria e Controle (básica) | 'Servidores da Controladoria Geral do Município de Goiânia identificaram a revogação de portarias que regulamentavam atos de fiscalização pertinentes às competências do mu'
+f-seadap22-530cb #19 Pedagogo | Pedagogia > Disciplina em conferência (básica) | 'Para traduzir o Plano Nacional de Educação em Direitos Humanos em práticas educativas voltadas para a construção de uma cultura de respeito e para a promoção dos direitos'
+f-prefeiturademacae24-2-51c16 #31 Analista Previdenciário, Especialidade P | Psicologia > Disciplina em conferência (básica) | 'O Programa Nacional de Controle do Tabagismo é responsável por articular a Rede de tratamento do tabagismo no SUS. Uma das ações iniciais como parte do protocolo clínico '
+f-nittrans25-b309b #16 Advogado | Tecnologia da Informação > Disciplina em conferência | 'Observe o quadro a seguir sobre a evolução sociodemográfica de Niterói entre os anos 1970 e 2010.\nFonte: https://www.niteroi.rj.gov.br/pmus Com base nos dados relativos à'
+u-24-concurso-ifs-docente-22899 #25 Letras Português | Letras > Disciplina em conferência (básica) | 'Segundo as Diretrizes Curriculares Nacionais para a Educação Profissional Técnica de Nível Médio, é possível haver a certificação profissional para fins de exercício prof'
+a-sesau-al-21-c46 #70 Médico, Reumatologia | Biologia > Medicina | 'O tratamento de indução dessa paciente poderia ser feito com altas doses de corticoides e azatioprina 2 mg/kg/dia a 3 mg/kg/dia, pois trata-se de classe III.'
+f-mpu2025-05a0c #20 Analista do MPU/Arquivologia | Arquivologia > Disciplina em conferência (básica) | 'Os espaços especialmente protegidos, além do Código Florestal, possuem o Sistema Nacional de Unidades de Conservação (SNUC) como uma política pública das mais relevantes '
+f-prefeiturademacae24-1-54bc3 #36 Engenheiro de Segurança do Trabalho | Engenharia de Segurança do Trabalho > Disciplina em conferência (básica) | 'Assinale a opção que apresenta um propósito da Política Nacional de Humanização do SUS.'
+u-22-concurso-ifg-tae-7798c #20 Psicólogo | Psicologia > Disciplina em conferência (básica) | 'O princípio da publicidade na administração pública determina que'
+f-smsnovaiguacu-67087 #25 Fiscal Sanitário - Fisioterapia | Fisioterapia > Disciplina em conferência (básica) | 'A atuação da Vigilância Sanitária Municipal pode ser planejada de forma tradicional (resposta a denúncias) ou por meio da fiscalização orientada por risco e da vigilância'
+f-seadap-peritos22-9ce13 #16 Perito Criminal - Fonoaudiólogo | Fonoaudiologia > Disciplina em conferência (básica) | 'Após sacar dinheiro no Banco, retornando a pé para casa, Maria foi surpreendida por Túlio que, ostentado arma de fogo, exigiu que ela entregasse sua bolsa com seu aparelh'
+a-itaipu-23-c29 #45 Profissional de Nível Técnico I, Função: | Engenharia Elétrica > Conhecimentos específicos | 'Assinale a opção que apresenta corretamente o meio mais utilizado e eficiente para se manter a segurança em instalações elétricas.'
+u-26-concurso-ufscar-tae-59b2a #27 Pedagogo | Pedagogia > Administração Financeira e Orçamentária (básica) | 'Leia o caso a seguir.\nO Município X apresenta uma Receita Corrente Líquida (RCL) anual de R$ 1 bilhão; o ente planeja adquirir uma nova frota de ambulâncias. Durante a ex'
+u-24-concurso-ifs-docente-9941a #26 Ciências Contábeis | Contabilidade > Disciplina em conferência (básica) | 'O Plano de Desenvolvimento Institucional (PDI), interstício 2020-2024, classifica o Instituto Federal de Educação, Ciência e Tecnologia de Sergipe (IFS) como uma institui'
+f-cgesc22-768be #1 Auditor do Estado - Engenharia Civil (Ta | Engenharia Civil > Disciplina em conferência (básica) | 'No recebimento do concreto em uma obra, retiraram-se algumas amostras para realização de testes em prensas hidráulicas em laboratório.\nAs figuras a seguir representam ess'
+f-tjms25-d6499 #20 Técnico de Nível Superior - Enfermagem | Enfermagem > Disciplina em conferência (básica) | 'Carla, servidora pública do Tribunal de Justiça do Estado do Mato Grosso do Sul (TJMS), desejando aumentar sua renda mensal, realizou concurso público para o cargo de ana'
 
-a-ager-mt-23-c2 #41 Analista Administrativo, Ciências Contáb | FICOU Direito Tributário | 'A Lei n.º 7.689/1988 institui a contribuição social sobre o lucro líquido (CSLL) das pessoas jurídicas e dá outras providências.\nA CSLL é de competência da União e visa f'
-a-ansa-26-c18 #81 Manutenção, Elétrica | FICOU Engenharia Elétrica | 'No esquema TN-S, o condutor neutro e o condutor de proteção são separados em toda a instalação.'
-a-cpnuje-24-c4 #107 Analista Judiciário, Apoio Especializado | FICOU Tecnologia da Informação | 'Os metadados podem se referir, entre outros aspectos, ao contexto documental, ao contexto tecnológico e à localização física do documento.'
-a-detran-al-26-c7 #55 Analista de Trânsito, Pedagogia | FICOU Legislação de Trânsito | 'Quanto à categoria, os veículos podem ser classificados em oficiais, de representação diplomática, públicos, particulares e de aprendizagem.'
-a-dpdf-20-analista-c13 #115 Analista de Apoio à Assistência Judiciár | FICOU Direito Previdenciário | 'A redutibilidade do percentual do valor dos benefícios e a símile da base de financiamento integram o conjunto de princípios e diretrizes aos quais a seguridade social de'
-a-ebserh-18-assistencial-c1 #85 Assistente Social | FICOU Direito Previdenciário | 'Constituem tipos de receitas da seguridade social as doações, os legados e as subvenções.'
-a-fub-22-c17 #106 Técnico em Contabilidade | FICOU Direito Tributário | 'Cabe ao Senado Federal, mediante resolução, fixar as alíquotas máximas e mínimas do ISSQN.'
-a-funpresp-24-exe-c11 #97 Analista de Previdência Complementar, Ár | FICOU Direito Tributário | 'As fundações públicas devem apresentar a escrituração contábil fiscal.'
-a-infrasa-26-analista-c4 #90 Analista, Contador | FICOU Administração de Materiais | 'A manutenção de elevado nível de emprego e a estabilidade nos níveis de preços configuram o campo de ação da função distributiva.'
-a-mp-go-24-servidor-c4 #117 Analista em Edificações, Engenharia Mecâ | FICOU Direito Administrativo | 'Requisitos da contratação e da estética do projeto arquitetônico são elementos previstos no termo de referência.'
-a-mp-go-24-servidor-c4 #119 Analista em Edificações, Engenharia Mecâ | FICOU Direito Administrativo | 'O posicionamento conclusivo a respeito da adequação da contratação para o atendimento da necessidade a que se destina deverá estar descrito no estudo técnico preliminar.'
-a-pc-df-24-adm-c6 #118 Gestor de Apoio Às Atividades Policiais  | FICOU Tecnologia da Informação | 'Conforme o princípio da disponibilidade, as informações devem estar disponíveis 24 horas por dia, todos os dias da semana.'
-a-pf-25-c8 #56 Perito Criminal Federal, Área 12: Medici | FICOU Medicina Legal | 'A definição penal de lesão corporal inclui qualquer ofensa à saúde física da vítima, de modo que, para haver tipificação, é necessário comprovar que a integridade corpora'
-a-polc-al-22-c14 #76 Perito Médico-Legista | FICOU Medicina Legal | 'A rubefação caracteriza-se pela congestão repentina e momentânea de uma região do corpo atingida pelo traumatismo, evidenciada por mancha avermelhada, efêmera e fugaz que'
-a-pref-cachoeiro-24-adm-c21 #94 Engenheiro Florestal | FICOU Direito Ambiental | 'As licenças ambientais poderão ser expedidas isolada, sucessiva ou cumulativamente, de acordo com a natureza, característica e fase da atividade ou serviço requerido do l'
-a-pref-cachoeiro-24-c25 #96 Técnico em Enfermagem do Trabalho | FICOU Engenharia de Segurança do Trabalho | 'O descarte apropriado de agulhas em sacos de lixo hospitalar, desde que reencapadas, é considerado um método de eliminação do risco de acidente de trabalho.'
-a-sesau-al-21-c37 #69 Médico, Neuropediatria | FICOU Biologia | 'Entre os portadores da síndrome de Sturge-Weber, cerca de 50% dos pacientes com angioma cutâneo facial tem lesão intracraniana e(ou) oftalmológica e esses são os que têm '
-a-sesau-al-26-c9 #85 Especialista em Saúde, Odontologia (Hosp | FICOU Física | 'Como a luz laser apresenta características como coerência, direcionalidade e estreita largura espectral, a profundidade de penetração e o efeito biológico da radiação nos'
-a-tj-es-23-c11 #94 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'De acordo com a jurisprudência do STF, é vedada autorização legislativa genérica para a criação de subsidiárias de entidades da administração indireta.'
-a-tj-es-23-c18 #93 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'Conforme a jurisprudência do STF, a OAB é uma entidade da administração indireta da União.'
-a-tj-es-23-c18 #102 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'O poder de polícia tem origem em um vínculo geral entre os indivíduos e a administração pública.'
-a-tj-es-23-c19 #111 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'A organização político-administrativa da República Federativa do Brasil compreende a União, os estados, os territórios, o Distrito Federal e os municípios, todos autônomo'
-a-tj-es-23-c6 #99 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'Os cargos, empregos e funções públicas são acessíveis apenas aos brasileiros natos ou naturalizados.'
-a-tj-es-23-c6 #114 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenh'
-a-tj-es-23-c7 #94 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'De acordo com a jurisprudência do STF, é vedada autorização legislativa genérica para a criação de subsidiárias de entidades da administração indireta.'
-a-tj-pa-19-servidor-c9 #62 Analista Judiciário, Psicologia | FICOU Direito Processual Penal | 'A respeito da atuação do psicólogo e de suas obrigações éticas no uso de instrumental teórico e técnico de trabalho na área da psicologia jurídica, assinale a opção corre'
-a-tj-pa-25-servidor-c18 #64 Analista Judiciário, Pedagogia | FICOU Tecnologia da Informação | 'A avaliação é uma busca incessante de compreensão das dificuldades do educando e da dinamização de novas oportunidades de conhecimento.'
-a-trt21rn2010-c5 #26 Analista Judiciário, Apoio Especializado | FICOU Tecnologia da Informação | 'Arquivos no formato txt têm seu conteúdo representado em ASCII ou UNICODE, podendo conter letras, números e imagens formatadas. São arquivos que podem ser abertos por edi'
-a-trt21rn2010-c7 #34 Analista Judiciário, Apoio Especializado | FICOU Tecnologia da Informação | 'No Windows XP, o gerenciamento de conexões de rede, presente no menu Iniciar ou também por meio da opção de Conexões de rede via Acessórios – Comunicações , permite ao us'
-a-trt8-15-c8 #47 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'Conforme a Lei n.º 8.112/1990, o servidor que sofrer acidente que limite sua capacidade física de forma a inviabilizar o exercício pleno das atribuições do cargo por ele '
-a-trt8-22-c9 #58 Analista Judiciário, Apoio Especializado | FICOU Administração Financeira e Orçamentária | 'A LOA expressa a sua integração com o plano plurianual (PPA) por meio dos programas de duração continuada. Entre as ações orçamentárias que compõem um programa, conforme '
-f-agesan25-e9250 #21 Agente de controle financeiro/contábil | FICOU Direito Ambiental | 'A Lei nº 11.445, de 2007, atualiza o marco legal do saneamento básico e altera a Lei nº 9.984, de 17 de julho de 2000, para atribuir à Agência Nacional de Águas e Saneame'
-f-alba-7d648 #42 Técnico de Nível Superior - Engenharia C | FICOU Direito Tributário | 'Segundo a Constituição do Estado da Bahia, compete ao Executivo estadual instituir impostos sobre:\nI. propriedade de veículos automotores;\nII. propriedade predial e terri'
-f-alba-b8e40 #54 Técnico de Nível Médio - Elétrica | FICOU Engenharia Elétrica | 'Um transformador trifásico na configuração delta‐estrela (delta no primário e estrela no secundário) possui 200 espiras no primário e 50 espiras no secundário para cada p'
-f-aleam25-e6b95 #27 Agente Legislativo - TV ALE - Fotógrafo | FICOU Direito Administrativo | 'De acordo com o Art. 250 da Lei nº 1.762/86 – Estatuto dos Servidores Públicos do Estado do Amazonas, ao funcionário são proibidas, entre outras, as seguintes ações, à ex'
-f-alerj2025-1-47f10 #36 Especialista Legislativo - Nível IV - Co | FICOU Direito Constitucional | 'Foi identificado, no âmbito do Estado Alfa, o surgimento de diversas sociedades empresárias com objeto social na área de tecnologia, o que suscitou debates, no âmbito da '
-f-amazul-db0ca #46 Meteorologista | FICOU Direito Civil | 'Durante o treinamento de técnicos em Meteorologia, o sábio instrutor, atento à crescente preocupação com a qualidade do ar nas grandes metrópoles, abordou a estrutura ver'
-f-cgepb23-4846b #98 Auditor de Contas Públicas - Auditoria C | FICOU Direito Tributário | 'Em relação aos tributos sobre patrimônio, bens e serviços e suas relações com as propriedades desejáveis de um sistema tributário, é correto afirmar que:'
-f-cgesc22-32398 #21 Auditor do Estado - Ciências Contáveis ( | FICOU Auditoria e Controle | 'O risco de auditoria caracterizado pela possibilidade de o erro acontecer em face da não existência de controle é denominado'
-f-concursoprefsjc2025ed1-4a3a1 #57 Assistente Técnico em Saúde - Técnico de | FICOU Direito Administrativo | 'Em abril de 2025, a Lei nº 8.080/1990 foi alterada para inclusão de um novo princípio no âmbito do Sistema Único de Saúde.\nAssinale a opção que apresenta esse princípio.'
-f-dpero25-ecdd0 #28 Analista em Engenharia Civil, Classe B | FICOU Direito Administrativo | 'Caio, servidor público no Estado Alfa, estava, embriagado, na condução de um veículo automotor oficial, pertencente ao referido ente federativo, encaminhando-se à reparti'
-f-dpmt-7d13d #62 Psicólogo | FICOU Direito da Criança e do Adolescente | 'César e Cláudia habilitaram-se para adotar uma criança e após três anos aguardando no cadastro de pretendentes foram chamados para conhecer uma criança com o perfil que h'
-f-ebserh24-3-dd6c8 #27 Técnico em Enfermagem - Especialização T | FICOU Direito Constitucional | 'O Decreto nº 7.508, de 28 de junho de 2011, regulamenta a Lei nº\n8.080, de 19 de setembro de 1990, que trata do Sistema Único de Saúde (SUS). O referido decreto dispõe so'
-f-fhemig23-8d1c8 #41 Médico (MED) - Hematologia e Hemoterapia | FICOU Biologia | 'Acerca das diretrizes terapêuticas do Ministério da Saúde para o tratamento do mieloma múltiplo, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) pa'
-f-inea13-a53f3 #40 Engenheiro Químico | FICOU Direito Administrativo | 'Com base na Lei Estadual n. 6.101/11, que dispõe sobre o quadro de pessoal do INEA, e aprova seu plano de cargos, carreiras e vencimentos (PCCV), assinale a afirmativa in'
-f-inpe23-1-c77ee #28 Manutenção da infraestrutura elétrica e  | FICOU Engenharia Elétrica | 'Para a instalação de um sistema de automação em uma empresa, faz-se necessário obter o sinal de tensão de um determinado equipamento para que o dispositivo de controle po'
-f-mpes26-a8ecc #42 Agente Técnico - Psicólogo | FICOU Direito Administrativo | 'João, viúvo, 75 anos de idade, tem dois filhos de dois casamentos diferentes. Da primeira união com Estela teve Alberto e, da segunda relação com Beatriz, Helena. Alberto'
-f-mpu2025-01223 #24 Analista do MPU/Junta Médica em Psiquiat | FICOU Direito Constitucional | 'No dia 8 de março de 2023, foi publicado o Decreto nº 11.430, que dispõe sobre ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempat'
-f-mpu2025-05a0c #21 Analista do MPU/Arquivologia | FICOU Direito Constitucional | 'Por ser tema de legítimo interesse internacional, a proteção dos direitos humanos não é reduzida ao domínio reservado do Estado, ou seja, não se restringe à competência n'
-f-mpu2025-4ad4e #36 Analista do MPU/Enfermagem | FICOU Direito Administrativo | 'O Poder Executivo Federal promoveu, de ofício, o deslocamento de cargo de provimento efetivo ocupado, no âmbito do quadro geral de pessoal, para outro órgão do mesmo Pode'
-f-mpu2025-8005e #19 Analista do MPU/Perito em Engenharia Civ | FICOU Direito Administrativo | 'A divisão de atribuições e as modalidades de cooperação entre os entes federativos foram regulamentadas por meio da Lei Complementar (LC) nº 140/2011, que estabeleceu imp'
-f-mpu2025-eaf90 #56 Analista do MPU/Perito em Contabilidade | FICOU Direito Financeiro | 'Analise os trechos destacados a seguir.\nI. “O Poder Executivo do Estado fica autorizado a abrir créditos adicionais com a finalidade de atender a insuficiências nas dotaç'
-f-nittrans25-106a8 #29 Contador | FICOU Legislação de Trânsito | 'Com base no Código de Trânsito Brasileiro, avalie se competem aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição :\nI. Cumprir e '
-f-pcpi25-2-5dc9e #74 Perito Médico Legista e Psiquiatria | FICOU Biologia | 'A respeito das técnicas utilizadas na engenharia genética e na manipulação do DNA, é correto afirmar que'
-f-prefvitoria-3-5a90e #29 Auditor de Controle Interno - Ciências C | FICOU Direito Constitucional | 'XX, integrante de determinado Tribunal brasileiro, ao votar em uma ação de controle concentrado de constitucionalidade, observou que a polissemia da linguagem não autoriz'
-f-seemg23-dcd3b #22 Analista de Educação Básica (AEB) - Psic | FICOU Direito Constitucional | 'As competências do Conselho Estadual de Educação estão definidas no Art. 206 da Constituição Estadual de Minas Gerais. Avalie se compete ao Conselho Estadual de Educação,'
-f-semefnovaiguacu-0926c #79 Contador | FICOU Direito Financeiro | 'De acordo com a Lei de Responsabilidade Fiscal, o equilíbrio entre receitas e despesas e as demais condições e exigências para transferências de recursos a entidades públ'
-f-senado22-4-0e8df #54 Consultor Legislativo - Assessoramento L | FICOU Direito Constitucional | 'Com o objetivo de tornar mais equânimes os critérios de promoção dos magistrados, o Estatuto da Magistratura do Estado Alfa dispôs que as promoções dos Juízes de Direito,'
-f-tcees22-1-d6a60 #49 Auditor de Controle Externo (ACE) - Ciên | FICOU Direito Administrativo | 'Tramitam no Estado Beta cinco processos administrativos em que são estudadas as contratações de parcerias público-privadas, para diferentes finalidades. Atento às disposi'
-f-tcees22-1-f02be #46 Auditor de Controle Externo (ACE) - Ciên | FICOU Auditoria e Controle | 'O presidente do Tribunal de Contas do Estado Beta almejava instituir uma sistemática de avaliação do cumprimento, ou não, no âmbito do Tribunal, das normas brasileiras de'
+a-agu-adm2010-c2 #36 Contador | FICOU Tecnologia da Informação | 'O tamanho da fonte em uma página visualizada com o Internet Explorer, em um computador cujo sistema operacional é o Windows XP, pode ser aumentada por meio da opção Fonte'
+a-anm-24-c7 #114 Analista Administrativo, Engenharia Elét | FICOU Engenharia Civil | 'No momento de medição da obra, um serviço quase pronto poderá ser pago se a empresa apresentar a comprovação de conclusão dos serviços em no máximo sete dias após o pagam'
+a-bdmg-24-c4 #80 Sistemas, Arquitetura de Soluções e Dado | FICOU Tecnologia da Informação | 'O Power BI permite a criação de dashboards interativos que podem ser compartilhados com outros usuários.'
+a-cpnuje-24-c9 #94 Analista Judiciário, Apoio Especializado | FICOU Engenharia Civil | 'A falta de assinatura do responsável técnico no diário de obra não compromete a validade das informações registradas.'
+a-dataprev-23-c10 #109 Analista de Tecnologia da Informação, En | FICOU Tecnologia da Informação | 'Python só permite a leitura e a escrita de arquivos .csv e .xsls por meio da biblioteca Pandas.'
+a-fub-25-c4 #94 Biólogo | FICOU Estatística | 'Em estatística, deve-se estabelecer a distinção entre os dados observados (amostra) e a vasta quantidade de dados que poderiam ter sido observados (população).'
+a-pf-25-c5 #99 Perito Criminal Federal, Área 5: Geologi | FICOU Engenharia Civil | 'O Quadrilátero Ferrífero dispõe principalmente de depósitos minerais de ferro, manganês e nióbio.'
+a-pref-cachoeiro-24-adm-c21 #96 Engenheiro Florestal | FICOU Direito Ambiental | 'O licenciamento ambiental poderá ser realizado em vários níveis de competência, observado o disposto nas legislações estadual e federal pertinentes.'
+a-sds-pe-16-cientifica-c10 #39 Perito Criminal, Área 6: Ciências Biológ | FICOU Biologia | 'A herança genética associada ao fator Rh estabelece que o gene R, dominante, determina a presença do fator Rh, ao passo que o gene r, recessivo, condiciona a ausência do '
+a-sema-am-25-c4 #93 Analista Ambiental, Comunicação Social | FICOU Direito Ambiental | 'No que concerne às atribuições administrativas, à competência normativa e à atuação integrada dos órgãos ambientais e setoriais na gestão de recursos hídricos e no contro'
+a-sema-am-25-c5 #84 Analista Ambiental, Contabilidade | FICOU Direito Ambiental | 'De acordo com as disposições da Lei n.º 11.284/2006, considera-se concessão florestal a'
+a-sesau-al-21-c49 #77 Psicólogo | FICOU Estatística | 'Luiz apresenta alucinações místicas.'
+a-sesau-al-26-c13 #67 Assistente em Saúde, Enfermagem | FICOU Biologia | 'Considerada a farmacoterapia para hipertensão, antagonistas adrenérgicos constituem a classe de medicamentos cuja ação é a de bloquear a atividade hormonal associada, sem'
+a-stj-24-c16 #108 Analista Judiciário, Apoio Especializado | FICOU Tecnologia da Informação | 'A utilização de algoritmos de IA na criação de conteúdo educativo pode permitir a geração automática de materiais diversificados e adaptados às necessidades dos indivíduo'
+a-tbg-23-c2 #57 Analista Júnior, Ênfase: Contábil | FICOU Direito Empresarial | 'A companhia poderá deixar de destinar parcela do lucro líquido para constituir a reserva legal quando o saldo desta corresponder a mais de 30% do capital social.'
+a-tbg-23-c23 #89 Técnico Júnior, Ênfase: Gasoduto, Mecâni | FICOU Engenharia de Segurança do Trabalho | 'De acordo com a NR 11, todos os transportadores industriais serão permanentemente inspecionados e as peças defeituosas, ou que apresentem deficiências, deverão ser imedia'
+a-tj-es-23-c14 #108 Analista Judiciário, Apoio Especializado | FICOU Direito Constitucional | 'Membro do STF deverá ser escolhido entre cidadãos com menos de setenta anos de idade e sua nomeação deverá ser realizada pelo presidente da República, depois de a escolha'
+a-trt10-24-c4 #101 Analista Judiciário, Apoio Especializado | FICOU Tecnologia da Informação | 'Para receber a certificação do Selo Linguagem Simples 2024, os tribunais, conselhos e escolas judiciais devem promover a articulação interinstitucional, que inclui parcer'
+a-trt8-22-c11 #49 Analista Judiciário, Apoio Especializado | FICOU Direito Administrativo | 'No direito administrativo, o silêncio administrativo não regulado por lei, em regra,'
+f-alba-b8e40 #51 Técnico de Nível Médio - Elétrica | FICOU Engenharia Elétrica | 'Um circuito série é composto de uma resistência e uma reatância indutiva, ambas com 10 \uf057. Sabe‐se que a fonte de alimentação é senoidal com tensão eficaz de 100 V.\nPara q'
+f-aleam25-29edb #75 Analista Legislativo - Historiador | FICOU Direito Constitucional | 'Assinale a opção que apresenta corretamente uma medida garantida pela Constituição de 1946.'
+f-cdeputados23-1-99be3 #67 Analista Legislativo - Contador (Tarde) | FICOU Direito Tributário | 'Está correto o que se afirma em'
+f-cgepb23-4846b #53 Auditor de Contas Públicas - Auditoria C | FICOU Direito Administrativo | 'Na aplicação de uma sanção por dano patrimonial relacionado à improbidade administrativa, sob o amparo da Lei nº 14.230, de 25 de outubro de 2021, caso o juiz considere q'
+f-cgesc22-53e41 #41 Auditor do Estado - Engenharia Civil (Ma | FICOU Direito Administrativo | 'Em relação à delegação e à avocação da competência administrativa, de acordo com a Doutrina de Direito Administrativo e a Lei nº 9.784/99, é correto afirmar que'
+f-cmfor-2a1ff #29 Pedagogo | FICOU Direito Constitucional | 'Joana, sacerdotisa da religião X, almejava montar um templo religioso no Município de Fortaleza.\nAo se inteirar dos requisitos previstos exclusivamente na Lei Orgânica de'
+f-cmfor-a399f #30 Analista de Comunicação Social | FICOU Direito Empresarial | 'Em determinada legislatura, a vereadora Maria, da Câmara Municipal de Fortaleza, constatou que o Município deixou de pagar, por dois anos consecutivos, a dívida pública r'
+f-concursoprefsjc2025ed1-68350 #64 Analista em Saúde - Fonoaudiologia | FICOU Direito Administrativo | 'Durante uma ação de capacitação promovida por uma prefeitura para profissionais da saúde e da educação, foram discutidos os direitos das pessoas surdas, incluindo o uso d'
+f-dataprev24-f99bc #59 Médico do Trabalho | FICOU Direito Previdenciário | 'Hipólito, um administrador competente, trabalha em uma empresa de telemarketing que reconheceu suas habilidades e o inscreveu em um curso intensivo de altos estudos geren'
+f-dnit23-18efa #25 Analista em Infraestrutura de Transporte | FICOU Direito Constitucional | 'Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vid'
+f-inea13-d5776 #48 Técnico em Engenharia Civil | FICOU Direito Administrativo | 'As funções do INEA são regulamentadas pelo Decreto n. 41.628/09, diploma que estabelece sua estrutura organizacional.\nA esse respeito, assinale a afirmativa correta.'
+f-mpes26-9743a #33 Agente Técnico - Historiador | FICOU Direito Constitucional | 'Leia os trechos a seguir.\nI. O costume de alforriar escravos que apresentassem seu valor era largamente praticado, mas à revelia do Estado; não que o Estado se opusesse, '
+f-mpsc22-a7d5e #31 Analista em Engenharia Civil | FICOU Direito Administrativo | 'A Nova Lei de Licitações estabelece que o ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público'
+f-mpu2025-5397e #38 Analista do MPU/Psicologia | FICOU Direito Administrativo | 'Determinado órgão da Administração Pública promoveu licitação para a contratação de serviços de engenharia com vistas à reforma de sua sede. Na etapa de julgamento, duas '
+f-mpu2025-def4b #23 Analista do MPU/Comunicação Social | FICOU Direito Constitucional | 'Na exposição de motivos que acompanhou a proposta legislativa da Lei nº 12.990/2014, que regulamenta a reserva de 20% das vagas oferecidas em concursos públicos federais '
+f-prefcaraguatatuba-3-ef6e7 #35 Vigia | FICOU Engenharia de Segurança do Trabalho | 'Os acidentes de trabalho podem ser causados por atos inseguros ou por condições inseguras ou, ainda, pela combinação de ambos.\nAssinale a opção que apresenta um exemplo d'
+f-prefsjc-educacao23-d65da #17 Professor II - Ciências | FICOU Direito Constitucional | 'De acordo com o Art. 5º da Lei nº 9.394 (LDB), de 1996, o acesso à educação básica obrigatória é'
+f-seadap22-6a1a7 #59 Professor da Educação Básica e Profissio | FICOU Direito Constitucional | 'Sobre o ensino religioso nas escolas públicas de ensino fundamental, com base na Lei nº 9.475/1997, que alterou a Lei nº 9.394/1996 (Lei de Diretrizes e Bases da Educação'
+f-semevitoria24-c03d4 #18 Professor de Educação Básica III, PEB II | FICOU Direito da Criança e do Adolescente | 'A Lei nº 8.069, de 13 de julho de 1990, aprova o Estatuto da Criança e do Adolescente.\nCom base nessa Lei, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas'
+f-smacanaacarajas24-ca2d9 #26 Pedagogo | FICOU Tecnologia da Informação | 'A ascensão da DeepSeek provocou um terremoto geopolítico e tecnológico, abalando o domínio das gigantes de tecnologia dos Estados Unidos e introduzindo um novo paradigma '
+f-sme-sp-01-352a8 #20 Professor de Ensino Fundamental II e Méd | FICOU Direito Constitucional | 'A alteração da Lei de Diretrizes e Bases da Educação pela Lei nº 13.415/2017 substitui o modelo único de currículo do Ensino Médio.\nSobre esta mudança, é correto afirmar '
+f-tceto22-aa81e #23 Auditor de Controle Externo - Engenharia | FICOU Direito Administrativo | 'Maria, servidora pública, ocupante de cargo de provimento efetivo no Estado do Tocantins, foi acusada da prática de infração disciplinar que teve efetiva lesividade ao er'
+f-tcm-sp-8e579 #44 Agente de Fiscalização - Ciências Contáb | FICOU Direito Constitucional | 'Considerando as elevadas disponibilidades de caixa de determinado ente federativo, foi formulada consulta, pelo Chefe do Poder Executivo, à sua assessoria, a respeito do '
+f-tjmtservidor-51960 #31 Analista Judiciário - Engenharia Elétric | FICOU Direito Administrativo | 'O Tribunal de Justiça do Estado Alfa pretende adquirir, mediante licitação, milhares de rolos de papel higiênico, com o objetivo de os distribuir para todos os cartórios '
+f-tjrn2023-01-cf9ff #29 Analista Judiciário, Apoio especializado | FICOU Direito Administrativo | 'João é diplomata brasileiro, estando a serviço da República Federativa do Brasil no continente europeu, mais especificamente na Itália. João, após anos residindo em Roma/'
+f-trf1servidor24-76772 #27 Analista Judiciário, Área Apoio Especial | FICOU Direito Administrativo | 'Fernando, técnico judiciário do Tribunal Regional Federal da 1ª Região, estava conversando com sua amiga Felícia, que é policial federal, acerca das peculiaridades da pol'
+f-trf1servidor24-e500a #31 Técnico Judiciário, Área Apoio Especiali | FICOU Direito Administrativo | 'Dentre as definições constantes da Lei nº 14.133/2021, existe aquela que se refere às atividades “que impõem ao contratado o dever de realizar a prestação de um serviço e'
+u-22-concurso-goiania-43550 #28 Profissional de Educação II, Arte/Música | FICOU Direito Constitucional | 'Segundo a Lei n. 14.113/2020, alterada pela Lei n. 14.276/2021, os estados, o Distrito Federal e os municípios deverão destinar parte dos recursos a que se refere o caput'
+u-23-concurso-tae-ufnt-d1162 #38 Engenheiro/Elétrica | FICOU Direito Administrativo | 'Determinado município aprova uma lei na qual atribui a concessão de vantagem pecuniária genérica a servidor público, pelo mero desempenho das atribuições legais. Essa con'
+u-23-concurso-turvania-f615c #27 Operador de Máquinas | FICOU Direito Administrativo | 'De acordo com a Lei nº 9.784/1999 (Lei de Processo Administrativo), é vedada a delegação de atos de'
+u-24-concurso-ifs-docente-9b010 #6 Química, Química Analítica | FICOU Direitos Humanos | 'De acordo com o Decreto nº 7.724/12, constituem condutas ilícitas que ensejam responsabilidade do agente público ou militar'
+u-25-prefeitura-senador-canedo-3c7c4 #2 Analista de Controle Interno, Ciências C | FICOU Direito Administrativo | 'A ética no serviço público envolve valores e padrões que orientam a atuação do agente estatal. De acordo com fundamentos da ética administrativa, a conduta ética'
+u-26-concurso-ufscar-tae-ee2f0 #35 Técnico de Laboratório/Ciências Agrárias | FICOU Biologia | 'Sobre o método de propagação de plantas, a estaquia é'
+u-26-concurso-ufscar-tae-ee2f0 #43 Técnico de Laboratório/Ciências Agrárias | FICOU Biologia | 'Para verificar rapidamente se um lote de sementes ainda possui boa capacidade de germinação antes do plantio, é necessário realizar um teste simples utilizando papel umed'
