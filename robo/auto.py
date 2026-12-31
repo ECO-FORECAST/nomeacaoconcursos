@@ -89,6 +89,11 @@ def antigos(ja):
             while v and re.fullmatch(r'[-–A-Z]{1,2}',v[-1]) and v[-1] not in('II',):v=v[:-1]
             J[h]=dict(eventoNomeCompleto=' '.join(v).strip(' –-'),eventoNomeAbreviado=h,eventoAno=a,arquivosGabarito=A,eventoCargos=[],antigo=1)
     return J
+def refaz(FE):
+    """leitura que falhou com a regra antiga: tenta outra vez com a segunda leitura"""
+    for a,r in FE.items():
+        if a[:2]=='a-' and r.get('s')!=2 and (r.get('aviso') or not r.get('q')) and a not in EXC and not re.search(r'sem o nome do cargo|PRO[ÍI]BE',str(r.get('e',''))+str(r.get('aviso',''))):r['v']='0'
+    return FE
 def guarda(arqv,L):
     """prova que já entrou no site nunca sai da lista, mesmo que a página da banca falhe num dia"""
     if not os.path.exists(arqv):return L
@@ -171,6 +176,7 @@ def lista():
             if not f['nivel']:f.pop('nivel')
             if ler:f['ler']=1
             f.pop('form');L.append(f)
+    if os.path.exists('robo/auto_feitas.json'):FE=refaz(json.load(open('robo/auto_feitas.json')));json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     # grava a ordem do sorteio fixo, para cada máquina pegar um pouco de tudo
     L=guarda('robo/auto_lista.json',L);L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open('robo/auto_lista.json','w'),ensure_ascii=False,indent=0);open('robo/auto_fora.txt','w').write('\n'.join(S));print(len(EV),'concursos;',len(L),'provas;',len(S),'de fora')
 # item que depende de figura, fórmula ou texto que não veio inteiro fica de fora
@@ -273,7 +279,7 @@ def completa(f,I,cortes=None):
                 if ME:q['o']=(list(q.get('o') or [])+['']*5)[:provas.NA[0]]
     assert len(o)==N0;return o,{'n':N0,'im':nim,'pg':npg}
 def le(i,n):
-    L=json.load(open('robo/auto_lista.json'));FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};os.makedirs('saida',exist_ok=True);lim=int(os.environ.get('LOTE') or 9999);tmax=int(os.environ.get('TMAX') or 3000);R={};D=[f for f in L if FE.get(f['arq'],{}).get('v')!=VA][i::n][:lim]
+    L=json.load(open('robo/auto_lista.json'));FE=refaz(json.load(open('robo/auto_feitas.json'))) if os.path.exists('robo/auto_feitas.json') else {};os.makedirs('saida',exist_ok=True);lim=int(os.environ.get('LOTE') or 9999);tmax=int(os.environ.get('TMAX') or 3000);R={};D=[f for f in L if FE.get(f['arq'],{}).get('v')!=VA][i::n][:lim]
     print(len(D),'para esta máquina')
     for f in D:
         if time.time()-T0>tmax:break
@@ -517,8 +523,7 @@ def junta():
     print('faxina:',mot)
     for a,r in FE.items():
         if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')
-    for a,r in FE.items():          # leitura que falhou com a regra antiga: tenta outra vez com a segunda leitura
-        if a[:2]=='a-' and r.get('s')!=2 and (r.get('aviso') or not r.get('q')) and a not in EXC and not re.search(r'sem o nome do cargo|PRO[ÍI]BE',str(r.get('e',''))+str(r.get('aviso',''))):r['v']='0'
+    refaz(FE)
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()
     except Exception as e:print('matérias: não rodou',repr(e)[:300])

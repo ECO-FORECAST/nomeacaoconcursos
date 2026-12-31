@@ -12,7 +12,7 @@ def le_desc(t):
     """(cargos que o caderno atende, cargos que ele exclui, tipo, grupo)"""
     t=re.sub(r'(?i)(\bcargo\s+\d+)\s*[-–]\s*\S{0,8}[áa]?reas?\b.*$',r'\1',t or '');t=re.sub(r'(?i)^.*?conhecimentos\s+\w+','',t);p=re.split(r'(?i)\bexceto\b',t,maxsplit=1);tp=re.search(r'(?i)\btipo\s*(\d)',t);g=re.search(r'\b(?:GRUPO|Grupo|PERFIL|Perfil)\s+([IVX]+|\d)\b',t)
     return nums(p[0])-(nums(p[1]) if len(p)>1 else set()),nums(p[1]) if len(p)>1 else set(),tp and tp[1],g and g[1]
-NIV=lambda s:'Superior' if re.search(r'superior|analista|auditor|especialista|m[ée]dico|procurador|professor|engenheiro|juiz|delegado|perito|pesquisador',s,re.I) else 'Médio' if re.search(r'm[ée]dio|t[ée]cnico|assistente|agente|oficial|soldado|escriv',s,re.I) else 'Fundamental' if re.search('fundamental|auxiliar',s,re.I) else ''
+NIV=lambda s:'Superior' if re.search(r'superior|analista|auditor|especialista|m[ée]dico|procurador|professor|engenheiro|juiz|delegado|perito|pesquisador|pedagog|psic[óo]log|terapeuta|fonoaudi|nutricion|farmac[êe]ut|enfermeir|odont[óo]log|fisioterap|tecn[óo]logo|bi[óo]log|economista|contador|advogado|administrador|arquivista|bibliotec|assuntos educacionais|jornalista|profissional de educa',s,re.I) else 'Médio' if re.search(r'm[ée]dio|t[ée]cnico|assistente|agente|oficial|soldado|escriv',s,re.I) else 'Fundamental' if re.search('fundamental|auxiliar',s,re.I) else ''
 def casa(ix,itens,desc):
     """itens: prova -> números que ela tem; desc: prova -> como a banca descreve o caderno"""
     G=defaultdict(list);C={};F=[]
