@@ -406,21 +406,21 @@ def assuntos_todos():
     open('robo/ass_rel.txt','w').write(f'conferência com as classificadas à mão: {cert} de {tot}\n'+'\n'.join(f'{m}: {S[m]} de {n}' for m,n in T.most_common())+'\n\n'+'\n'.join(AM));print('assuntos:',sum(S.values()),'de',sum(T.values()),'; conferência',cert,tot)
 # caderno "com justificativa": a explicação da banca vem impressa junto da questão e entregava a resposta (NQ342017, 31/12)
 JM=re.compile(r'_\s*(?:IN)?CORRET[AO]|\b(?:IN)?CORRETA\s*[.:]|[-–]\s?(?:Inc|C)orreta\s*\.|\*/|\bO item I+V? est[áa] (?:errado|certo|ERRADO|CERTO)|JUSTIFICATIVA')
-JC=re.compile(r'\s*(?:[-–]\s*)?(?:_\s*)?(?:(?:IN)?CORRET[AO]\b\s*[.:_]?|[-–]\s?(?:Inc|C)orreta\s*\.)[\s\S]*$')
+JC=re.compile(r'\s*(?:[-–]\s*)?(?:_\s*)?(?:(?:IN)?CORRET[AO]\b\s*[.:_]?|[-–]\s?(?:Inc|C)orreta\s*\.|[-–]\s*(?:ERRAD|CERT)[OA]\b)[\s\S]*$')
 JT=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)*\.?\s+(?=[A-ZÀ-ÖØ-Ý])[\s\S]*$');JE=re.compile(r'\s+[-–]\s*(?:Errad|Cert)[oa]\.?\s*$')
 RUIMT=re.compile(r'[\x01-\x08\x0e-\x1f\ue000-\uf8ff⎧⎨⎩⎛⎝⎞⎠⎡⎣⎤⎦]|√(?=\s|$|[.,;)])')
 SIMB=dict(zip(map(ord,'\uf02d\uf02b\uf03d\uf0b7\uf0a7\uf0b4\uf0a3\uf0b3\uf0b0\uf070\uf0d7\uf0b1\uf061\uf062\uf044\uf06d\uf073\uf071\uf06c\uf020\uf0ae\uf0e0\uf0ce\uf0a5\uf0b9\uf0bb'),'−+=••×≤≥°π·±αβΔμσθλ →→∈∞≠≈'))
 MATI=re.compile('[\U0001D400-\U0001D7FF]')
-PARTI=re.compile(r'\(\s*[∙·×+=]|[∙·×+−=]\s*[),.;](?!\d)|^\d+\s+[A-ZÀ-ÖØ-Ý]|\b(?:é|por|de|igual a)\s*[.,;](?!\d)|=\s*$|=\s+(?:é|são|um|uma|e|que)\s|⌊\s*⌋|\(\s*\)|\{[^{}]*$|(?:^|\n)\s*\d+ \d+ \d+\s*\n|\b\d+\s+\d+\s*$|^\s*[.,]\s*\d|^\s*$')
+PARTI=re.compile(r'\(\s*[∙·×+=]|[∙·×+−=]\s*[),.;](?!\d)|^\d+\s+[A-ZÀ-ÖØ-Ý]|\b(?:é|por|de|igual a)\s*[.,;](?!\d)|=\s*$|=\s+(?:é|são|um|uma|e|que)\s|⌊\s*⌋|(?<!\n)\(\s*\)(?!\s*[A-ZÀ-Ý“\"])|\{[^{}]*$|(?:^|\n)\s*\d+ \d+ \d+\s*\n|\b\d+\s+\d+\s*$|^\s*[.,]\s*\d|^\s*$')
 JN=re.compile(r'\s+[-–]\s*\d{1,2}(?:\.\d+)+\.?\s*$|(?<=\.)\s+[-–]\s*\d{1,2}\s*$')
-DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagrama|esquema|ilustra)',re.I);DETX=re.compile(r'\btexto\s+(?:C[BG]\s?)?\d+\s?[A-Z]\d|\b(?:do|no|ao|pelo) texto\b|\btexto (?:precedente|anterior|apresentado)|\b(?:first|second|third|fourth|last) (?:sentence|paragraph)|\bthe text\b|\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|último) parágrafo(?! d[oe]s? art)',re.I)
+DEPEN=re.compile(r'\b(?:figura|gr[áa]fico|imagem|circuito|tabela|quadro|diagrama|esquema|ilustra)',re.I);DETX=re.compile(r'\btexto\s+(?:C[BG]\s?)?\d+\s?[A-Z]\d|\b(?:do|no|ao|pelo) texto\b|\btexto (?:precedente|anterior|apresentado)|\b(?:first|second|third|fourth|last) (?:sentence|paragraph)|\bthe text\b|\b(?:CG)?\d{1,2}[A-Z]\d{1,2}(?:-[IVX]+)?\b|\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|último) parágrafo(?! d[oe]s? art)',re.I)
 def justif():
     """limpa a justificativa impressa e o recorte de imagem que a mostrava; o que não se salva sai do site"""
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};R=[];sai=0;lim=0
     # 31/12: a primeira passada foi larga demais; volta ao que era antes dela e aplica a regra certa
     try:v=open('robo/just_rel.txt').read()
     except Exception:v=''
-    if v.startswith('2044 mexidas'):
+    if v.startswith('2542 mexidas'):
         A=sorted({x.split(' | ')[1].split(' ')[0] for x in v.split('\n')[1:] if ' | ' in x})
         def volta(a):
             for k in range(4):
