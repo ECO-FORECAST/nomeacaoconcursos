@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-31",
- "hora": "12:55",
+ "hora": "15:55",
  "itens": [
   {
    "esf": "mun",
@@ -641,7 +641,7 @@
    "desde": "2026-12-27",
    "id": "sp-prefeitura-de-itapira",
    "prova": "2027-01-31",
-   "np": 17
+   "np": 21
   },
   {
    "esf": "mun",
@@ -1064,9 +1064,7 @@
    "pag": "https://concursos.ufopa.edu.br/",
    "ed": "https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/",
    "tipo": "c",
-   "id": "pa-ufopa-2",
-   "prova": "2027-02-21",
-   "np": 6
+   "id": "pa-ufopa-2"
   },
   {
    "esf": "est",
@@ -1552,7 +1550,7 @@
    "tipo": "c",
    "id": "go-ifg-instituto-federal-de-goias",
    "prova": "2027-03-07",
-   "np": 7
+   "np": 8
   },
   {
    "esf": "est",
@@ -1788,8 +1786,7 @@
    "ed": "https://www.fateccacu.edu.br/static/docs/concursos/inaciolandia/edital-001-2026.pdf",
    "id": "go-prefeitura-e-camara-de-inaciolandia",
    "pg": "2027-01-20",
-   "hora": "23h59",
-   "np": 18
+   "hora": "23h59"
   },
   {
    "esf": "mun",
@@ -1850,8 +1847,7 @@
    "pag": "https://www.institutoaocp.org.br/concursos/731",
    "ed": "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf",
    "tipo": "c",
-   "id": "rj-iff-instituto-federal-fluminense-2",
-   "np": 6
+   "id": "rj-iff-instituto-federal-fluminense-2"
   },
   {
    "esf": "mun",
@@ -2131,7 +2127,7 @@
    "vagas": "97",
    "id": "ma-prefeitura-de-sambaiba",
    "prova": "2027-03-06",
-   "np": 42
+   "np": 43
   },
   {
    "esf": "fed",
@@ -2606,7 +2602,7 @@
    "tipo": "c",
    "id": "df-secretaria-de-economia-do-df",
    "prova": "2027-04-25",
-   "np": 29
+   "np": 31
   },
   {
    "esf": "mun",
@@ -3111,7 +3107,7 @@
    "jur": 1,
    "id": "ma-pericia-oficial-de-natureza-criminal-do-maranhao",
    "prova": "2027-01-10",
-   "np": 43
+   "np": 45
   },
   {
    "esf": "mun",

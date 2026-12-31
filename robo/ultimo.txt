@@ -1,5 +1,5 @@
-Rodou em 31/12/2026 12:55
-191 editais, 1 novos, 109 com link direto
+Rodou em 31/12/2026 15:55
+191 editais, 0 novos, 109 com link direto
 
 == Bancas
 CEPASF: 2
@@ -10,10 +10,10 @@ Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 11 edições com concurso, 1 para ler
 Diários municipais: 3
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 8 edições com concurso, 2 para ler
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -38,10 +38,9 @@ Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 8
 MB Gestão Pública: 0
-MS Concursos: 36 endereços, 35 lidos, 14 aproveitados
 Prefeitura de São Félix do Araguaia: 0
 Progestap: 0
-RBO: 5 endereços, 3 lidos, 0 aproveitados
+RBO: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Um momento, por favor… Loader Aguarde enquanto sua solicitação está sendo verificada…
 Versátil: 1
 página Comperve: 1
 página FAPERP: 10
@@ -54,11 +53,10 @@ página IESES: 0
 página Instituto AOCP: 0
 página Instituto Mais: 27
 página Instituto Unicampo: 0
-página MS Concursos: 14
+página MS Concursos: FALHOU HTTPSConnectionPool(host='msconcursos.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(h
 página RBO: 0
 
 == Novos
-SP mun | Prefeitura de Panorama |  | Império | 2026-12-31 a 2027-01-12 | https://imperioconcursos.com.br/arquivo.php?file=edital/1/190/3658fb0159321b7b5878615e2510f8b7.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -168,34 +166,6 @@ Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | encerr
 Instituto Mais | Universidade Municipal de São Caetano do Sul – USCS | sem nível superior confirmado | https://www.institutomais.org.br/Concursos/Detalhe/10670
 Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs - C.p | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10659
 Instituto Mais | Universidade Municipal de São Caetano do Sul – Uscs | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/89
-MS Concursos | Consórcio Regional Intermunicipal de Saúde (cris) - Cuidador e Médico Psf | encerrado | https://msconcursos.com.br/concurso/48/concurso-publico-consorcio-regional-intermunicipal-de-saude-cris-cuidador-e-medico-psf
-MS Concursos | Prefeitura de Armazém, (sc) | encerrado | https://msconcursos.com.br/concurso/65/processo-seletivo-simplificado-municipio-de-armazem-sc
-MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/35/concurso-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-01-2026
-MS Concursos | Prefeitura de Itaperuçu, (pr), | encerrado | https://msconcursos.com.br/concurso/36/concurso-publico-modalidade-emprego-publico-prefeitura-municipal-de-itaperucu-pr-edital-no-002-2026
-MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/54/concurso-publico-para-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp-edital-no-05-2026
-MS Concursos | Prefeitura de Santana de Parnaíba, (sp), | encerrado | https://msconcursos.com.br/concurso/55/concurso-publico-para-agente-de-transito-prefeitura-de-santana-de-parnaiba-sp-edital-no-06-2026
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/44/concurso-publico-varios-cargos-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/47/concurso-publico-medico-e-medico-plantonista-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/49/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/50/processo-seletivo-para-professor-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/53/concurso-publico-para-professor-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/57/processo-seletivo-simplificado-para-medico-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | Prefeitura de Santana de Parnaíba, | encerrado | https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp
-MS Concursos | para o Curso de Formação de Oficiais Auxiliares Policiais Militares 2026 - Cfoa - Pmba | | encerrado | https://msconcursos.com.br/concurso/60/processo-seletivo-para-o-curso-de-formacao-de-oficiais-auxiliares-policiais-militares-2026-cfoa-pmba
 
 == PDFs com erro
 https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-3-1.pdfhttps://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO-BEZERRA-3-1.pdf 404 Client Error: Not Found for url: https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-DE-CONCURSO-PUBLICO-AFONSO
-https://msconcursos.com.br/concurso/65/arquivos/ps0226/documentos/7-edital-complementar-n-o-03-ao-edital-n-o-002-2026-inscricao-preliminar.pdf não é PDF
-https://msconcursos.com.br/concurso/35/arquivos/itap01/documentos/1-edital-n-o-001-2026-concurso-publico.pdf não é PDF
-https://msconcursos.com.br/concurso/36/arquivos/itap02/documentos/6-edital-complementar-n-o-03-2026-processo-seletivo.pdf não é PDF
-https://msconcursos.com.br/concurso/44/arquivos/cp0326/documentos/3-edital-de-abertura-n-03-2026-concurso-publico-retificado.pdf não é PDF
-https://msconcursos.com.br/concurso/47/arquivos/cp0226/documentos/2-edital-de-abertura-n-o-02-concurso-publico-para-medico-retificado.pdf não é PDF
-https://msconcursos.com.br/concurso/48/arquivos/cris03/documentos/1-edital-n-o-02-2026-concurso-publico-cuidador-e-medico-psf-tupa.pdf não é PDF
-https://msconcursos.com.br/concurso/49/arquivos/psm0426/documentos/1-edital-de-abertura-n-o-04-2026-processo-seletivo-simplificado-medico.pdf não é PDF
-https://msconcursos.com.br/concurso/50/arquivos/ps0526/documentos/1-edital-de-abertura-n-o-05-2026-processo-seletivo-professor.pdf não é PDF
-https://msconcursos.com.br/concurso/53/arquivos/cp0426/documentos/1-edital-de-abertura-n-o-04-2026-concurso-para-professor.pdf não é PDF
-https://msconcursos.com.br/concurso/54/arquivos/cp0526/documentos/2-edital-de-abertura-n-o-05-2026-concurso-publico-para-medico-e-medico-plantonista.pdf não é PDF
-https://msconcursos.com.br/concurso/55/arquivos/cp0626/documentos/1-edital-de-abertura-n-o-06-2026-concurso-para-agente-de-transito.pdf não é PDF
-https://msconcursos.com.br/concurso/57/arquivos/psm0626/documentos/1-edital-de-abertura-n-o-06-2026-processo-seletivo-simplificado-medico.pdf não é PDF
-https://msconcursos.com.br/concurso/58/arquivos/ps0726/documentos/1-edital-de-abertura-n-o-07-2026-processo-seletivo-diversas-funcoes.pdf não é PDF
-https://msconcursos.com.br/concurso/60/arquivos/cfoapm/documentos/1-edital-cfoapm-2026-bgo.pdf não é PDF
