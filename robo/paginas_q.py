@@ -198,3 +198,4 @@ def cada_questao(ix, rs, abre, U, dia):
 if __name__ == '__main__':
     gera()
 # inclui as provas do Verbena (30/12)
+# 31/12: refeito depois da limpeza das justificativas
