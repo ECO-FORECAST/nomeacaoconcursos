@@ -58647,5 +58647,784 @@
 ],
 "car": "Saúde",
 "uf": "Mato Grosso"
+},
+{
+"arq": "f-pcrj21-04-bf99a",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Engenharia Mecânica",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Engenharia Mecânica",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_engenharia_mecanica_percriem_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-tjap23-e9617",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Biblioteconomia/Documentação",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Biblioteconomia/Documentação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-biblioteconomia-documentacaobib-03-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-0a57b",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário, Área Administrativa - Sem Especialidade",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário, Área Administrativa - Sem Especialidade",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm201_-_tecnico_judiciario_area_administrativa_-_sem_especialidadecnm201_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-b20b4",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Psicólogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Psicólogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-psicologopsi-08-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-5fb51",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Odontologia",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Odontologia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112_-_analista_judiciario_odontologiacns112_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-83a88",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Seg. da Informação",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Seg. da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-seguranca-da-informacaoseg-09-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-pcrj21-05-69daf",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Medicina",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Medicina",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/05",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_legista_perleg_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e5_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e5_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-trt13-39177",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Medicina",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Medicina",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns110_-_analista_judiciario_medicinacns110_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-a0193",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Des. de Sistemas",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Des. de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-desenvolvimento-de-sistemasdes-12-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-3b183",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Pedagogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Pedagogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-pedagogoped-07-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-d69ee",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Engenharia Elétrica",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Engenharia Elétrica",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns109_-_analista_judiciario_engenharia_eletricacns109_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-pcrj21-02-9cfdc",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Investigador Policial de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-15",
+"cargo": "Investigador Policial de 3ª Classe",
+"nivel": "Médio",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/02",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/investigador_policial_de_3a_classeinvest_tipo_1_revisada.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e2_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e2_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-trt13-3d434",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Oficial de Justiça Avaliador Federal",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Oficial de Justiça Avaliador Federal",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103_-_analista_judiciario_oficial_de_justica_avaliadorcns103_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-pcrj21-04-dace1",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Engenharia Civil",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Engenharia Civil",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_engenharia_civil_percriec_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-pcrj21-01-6e54f",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Inspetor de Polícia de 6ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-01",
+"cargo": "Inspetor de Polícia de 6ª Classe",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/01",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/inspetor_de_policia_de_6a_classeinspetor_tipo_1_revisada.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e1_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e1_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-tjap23-6ff4f",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Telecomunicações",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Telecomunicações",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-telecomunicacoestcom-10-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-f06ef",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Técnico Judiciário - Judiciária/Administrativa",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Técnico Judiciário - Judiciária/Administrativa",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-judiciario-area-judiciaria-administrativatec-jud-adm-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-pcrj21-03-b78f3",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Auxiliar Policial de Necropsia de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-01-25",
+"cargo": "Auxiliar Policial de Necropsia de 3ª Classe",
+"nivel": "Fundamental",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/03",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_policial_de_necropsia_de_3a_classeauxnec_tipo_1_-_revisada.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e3_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e3_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-trt13-0eb39",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Biblioteconomia",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Biblioteconomia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns107_-_analista_judiciario_biblioteconomiacns107_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-pcrj21-06-1b9b9",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Técnico Policial de Necropsia de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-08",
+"cargo": "Técnico Policial de Necropsia de 3ª Classe",
+"nivel": "Médio",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/06",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico_policial_de_necropsia_de_3a_classetecnec_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e6_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e6_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-trt13-c05a1",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Tecnologia da Informação",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns106_-_analista_judiciario_tecnologia_da_informacaocns106_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-d4a93",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário, Área Administrativa - Sem Especialidade",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário, Área Administrativa - Sem Especialidade",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns102_-_analista_judiciario_area_administrativa_-_sem_especialidadecns102_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-cee0b",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Estatística",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-c4d57",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário - Judiciária - Execução de Mandados",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário - Judiciária - Execução de Mandados",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-area-judiciaria-especialidade-execucao-de-mandadosexc-14-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-4a93b",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Estatístico",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Estatístico",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-pcrj21-04-db4b8",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Química",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Química",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_quimica_percriq_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/pcrj2021e4_gabarito_definitivo.pdf"
+],
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro"
+},
+{
+"arq": "f-tjap23-82d7b",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Assistente Social",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Assistente Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-assistente-socialass-02-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-7047e",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Contador",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-contadorcont-04-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-d69ae",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Serviço Social",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Serviço Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns113_-_analista_judiciario_servico_socialcns113_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-44eca",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Arquiteto",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Arquiteto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns104_-_analista_judiciario_arquitetocns104_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-b34a4",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário - Judiciária",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário - Judiciária",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-area-judiciariajud-13-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-c9c85",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Técnico Judiciário, Apoio Especializado - Técnico de Informática",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Técnico Judiciário, Apoio Especializado - Técnico de Informática",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-judiciario-area-apoio-especializado-tecnico-de-informaticatec-jud-ti-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-3dee0",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário, Área Judiciária",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário, Área Judiciária",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_analista_judiciario_area_judiciaria_-_graduacao_em_direitocns101_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-6c266",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Contador",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-4a545",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Polícia Judicial",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Polícia Judicial",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm202_-_tecnico_judiciario_policial_judiciariocnm202_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-9b9df",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Controle Interno",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Controle Interno",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-controle-internocoi-05-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-tjap23-12c24",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Banco de Dados",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Banco de Dados",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-banco-de-dadosbds-11-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
+},
+{
+"arq": "f-trt13-a5ea4",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Enfermagem do Trabalho",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Enfermagem do Trabalho",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm203_-_tecnico_judiciario_enfermagemcnm203_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-67d60",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Medicina Psiquiátrica",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Medicina Psiquiátrica",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111_-_analista_judiciario_medicina_psiquiatricacns111_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-trt13-dc7f8",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Tecnologia da Informação",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Tecnologia da Informação",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm204_-_tecnico_judiciario_tecnologia_da_informacaocnm204_tipo_1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional"
+},
+{
+"arq": "f-tjap23-1e22f",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Administração",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Administração",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-administracaoadm-01-tipo-1.pdf",
+"gab": "https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf",
+"gabs": [
+"https://conhecimento.fgv.br/sites/default/files/concursos/tjap2024_gabarito_definitivo.pdf"
+],
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá"
 }
 ]

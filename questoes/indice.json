@@ -141,9 +141,6 @@
 "car": "Delegado de Polícia",
 "uf": "Paraíba",
 "total": 60,
-"bas": [
-"a-pc-pb-21-500cd"
-],
 "b": 187400
 },
 {
@@ -1530,6 +1527,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-c19"
+],
 "b": 312600
 },
 {
@@ -1628,6 +1628,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-f18ff"
+],
 "b": 383800
 },
 {
@@ -2140,7 +2143,7 @@
 "uf": "Piauí",
 "total": 70,
 "bas": [
-"a-mp-pi-18-a7934"
+"a-mp-pi-18-c2"
 ],
 "b": 121600
 },
@@ -2490,6 +2493,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5-2"
+],
 "b": 199400
 },
 {
@@ -2779,6 +2785,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-c1"
+],
 "b": 310000
 },
 {
@@ -2816,6 +2825,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 309600
 },
 {
@@ -2890,6 +2902,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8-2"
+],
 "b": 252000
 },
 {
@@ -3097,6 +3112,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-c4"
+],
 "b": 539800
 },
 {
@@ -3466,6 +3484,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 539400
 },
 {
@@ -3498,9 +3519,6 @@
 "car": "Educação",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-fub-18-b0167"
-],
 "b": 176200
 },
 {
@@ -3578,6 +3596,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4-2"
+],
 "b": 236800
 },
 {
@@ -3647,6 +3668,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 445200
 },
 {
@@ -3681,6 +3706,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 456600
 },
 {
@@ -3933,6 +3962,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 424400
 },
 {
@@ -4213,6 +4246,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 535800
 },
 {
@@ -4251,6 +4287,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 240600
 },
 {
@@ -4268,6 +4307,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 448600
 },
 {
@@ -4395,6 +4438,7 @@
 "uf": "Nacional",
 "total": 30,
 "bas": [
+"a-embrapa-24-c00f2",
 "a-embrapa-24-o40000237"
 ],
 "b": 555000
@@ -4454,6 +4498,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-23663"
+],
 "b": 329200
 },
 {
@@ -4691,6 +4738,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-b1d4e"
+],
 "b": 425800
 },
 {
@@ -5126,6 +5177,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 244400
 },
 {
@@ -5228,6 +5282,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-99828"
+],
 "b": 507000
 },
 {
@@ -5305,6 +5362,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 388800
 },
 {
@@ -5423,6 +5483,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 240000
 },
 {
@@ -5478,6 +5541,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 988000
 },
 {
@@ -5531,6 +5597,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 137800
 },
 {
@@ -5790,6 +5859,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-7eea6"
+],
 "b": 438200
 },
 {
@@ -5864,6 +5937,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 455400
 },
 {
@@ -6018,6 +6095,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 432400
 },
 {
@@ -6035,6 +6116,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 242800
 },
 {
@@ -6051,9 +6135,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 130800
 },
 {
@@ -6110,9 +6191,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 129800
 },
 {
@@ -6167,6 +6245,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 453200
 },
 {
@@ -6481,6 +6563,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 242200
 },
 {
@@ -6639,6 +6724,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 425200
 },
 {
@@ -6696,6 +6785,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 375200
 },
 {
@@ -6975,6 +7067,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 439800
 },
 {
@@ -7008,6 +7104,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5"
+],
 "b": 1116600
 },
 {
@@ -7025,6 +7124,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 245200
 },
 {
@@ -7125,6 +7227,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 303800
 },
 {
@@ -7142,6 +7247,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-fe5a1"
+],
 "b": 399200
 },
 {
@@ -7179,6 +7287,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-f18ff"
+],
 "b": 401800
 },
 {
@@ -7286,6 +7397,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 360000
 },
 {
@@ -7360,6 +7474,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 268000
 },
 {
@@ -7613,6 +7730,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5"
+],
 "b": 1116800
 },
 {
@@ -7819,6 +7939,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 220600
 },
 {
@@ -8008,6 +8132,7 @@
 "uf": "Nacional",
 "total": 30,
 "bas": [
+"a-embrapa-24-4aab8",
 "a-embrapa-24-o40000353"
 ],
 "b": 1199400
@@ -8046,6 +8171,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 387800
 },
 {
@@ -8186,6 +8314,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 447000
 },
 {
@@ -8435,6 +8567,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-eada8"
+],
 "b": 509000
 },
 {
@@ -8585,6 +8720,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 138400
 },
 {
@@ -8729,6 +8867,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 305400
 },
 {
@@ -8745,6 +8886,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 307600
 },
 {
@@ -8831,6 +8975,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 538200
 },
 {
@@ -9058,6 +9205,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 359200
 },
 {
@@ -9091,6 +9241,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 236200
 },
 {
@@ -9108,6 +9261,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 437600
 },
 {
@@ -9163,6 +9320,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 529000
 },
 {
@@ -9252,9 +9412,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 531400
 },
 {
@@ -9534,6 +9691,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 541600
 },
 {
@@ -9571,6 +9731,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 443600
 },
 {
@@ -9620,6 +9784,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 529600
 },
 {
@@ -9657,6 +9824,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-f7065"
+],
 "b": 431400
 },
 {
@@ -9842,6 +10013,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 385000
 },
 {
@@ -10133,6 +10307,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-eb8e1"
+],
 "b": 446200
 },
 {
@@ -10226,9 +10404,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
-"bas": [
-"a-al-ce-20-a7744"
-],
 "b": 204000
 },
 {
@@ -10339,6 +10514,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 1146200
 },
 {
@@ -10394,6 +10572,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-e2ab2"
+],
 "b": 138800
 },
 {
@@ -10509,6 +10690,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 375800
 },
 {
@@ -10526,6 +10710,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 303200
 },
 {
@@ -10543,6 +10730,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 243000
 },
 {
@@ -10671,6 +10861,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 1134400
 },
 {
@@ -10719,6 +10912,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 528600
 },
 {
@@ -10912,6 +11108,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-ef7ab"
+],
 "b": 367600
 },
 {
@@ -10929,6 +11128,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 237200
 },
 {
@@ -11020,6 +11222,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 222000
 },
 {
@@ -11145,6 +11351,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 445000
 },
 {
@@ -11161,6 +11371,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 307800
 },
 {
@@ -11289,6 +11502,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 527000
 },
 {
@@ -11491,6 +11707,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 435000
 },
 {
@@ -11616,6 +11836,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 304800
 },
 {
@@ -11720,6 +11943,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 529200
 },
 {
@@ -11736,6 +11962,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 240400
 },
 {
@@ -11772,6 +12001,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 241400
 },
 {
@@ -11804,9 +12036,6 @@
 "car": "Educação",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-fub-18-b0167"
-],
 "b": 177600
 },
 {
@@ -11861,6 +12090,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 384800
 },
 {
@@ -11933,6 +12165,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 139000
 },
 {
@@ -12045,6 +12280,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 434200
 },
 {
@@ -12062,6 +12301,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-7eea6"
+],
 "b": 448000
 },
 {
@@ -12135,6 +12378,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-b75bd"
+],
 "b": 440400
 },
 {
@@ -12233,6 +12480,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 430800
 },
 {
@@ -12434,6 +12685,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-0af8d"
+],
 "b": 433600
 },
 {
@@ -12602,6 +12857,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-0e933"
+],
 "b": 307000
 },
 {
@@ -12738,6 +12996,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 542200
 },
 {
@@ -12967,9 +13228,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 531000
 },
 {
@@ -12987,6 +13245,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 436400
 },
 {
@@ -13302,6 +13564,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 445800
 },
 {
@@ -13515,6 +13781,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5"
+],
 "b": 213600
 },
 {
@@ -13532,6 +13801,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 278000
 },
 {
@@ -13569,6 +13841,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 446800
 },
 {
@@ -13987,6 +14263,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 538400
 },
 {
@@ -14318,6 +14597,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 222200
 },
 {
@@ -14335,6 +14618,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 376600
 },
 {
@@ -14444,6 +14730,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 441200
 },
 {
@@ -14578,6 +14868,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5"
+],
 "b": 213800
 },
 {
@@ -14668,6 +14961,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-f0dfd"
+],
 "b": 386200
 },
 {
@@ -14685,6 +14981,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 301000
 },
 {
@@ -14722,6 +15021,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 455000
 },
 {
@@ -14798,6 +15101,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-5cbed",
+"a-pc-pb-21-3df3e"
+],
 "b": 221400
 },
 {
@@ -14908,6 +15215,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 376000
 },
 {
@@ -14925,6 +15235,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-d3424"
+],
 "b": 439200
 },
 {
@@ -14941,6 +15255,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-eada8"
+],
 "b": 507800
 },
 {
@@ -15142,6 +15459,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 306400
 },
 {
@@ -15191,6 +15511,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 418600
 },
 {
@@ -15207,6 +15530,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 526800
 },
 {
@@ -15293,6 +15619,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 385400
 },
 {
@@ -15563,6 +15892,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 455200
 },
 {
@@ -15747,6 +16080,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 389800
 },
 {
@@ -15799,6 +16135,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-e2ab2"
+],
 "b": 138600
 },
 {
@@ -15908,6 +16247,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 429400
 },
 {
@@ -15925,6 +16268,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-saoluis-16-c5-2"
+],
 "b": 114200
 },
 {
@@ -15995,6 +16341,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 243200
 },
 {
@@ -16048,6 +16397,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-23663"
+],
 "b": 329400
 },
 {
@@ -16097,6 +16449,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-a2a6c"
+],
 "b": 430000
 },
 {
@@ -16150,6 +16506,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 288000
 },
 {
@@ -16187,6 +16546,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 235800
 },
 {
@@ -16235,9 +16597,6 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-camara-municipal-maceio-24-2c6dc"
-],
 "b": 367000
 },
 {
@@ -16292,6 +16651,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 244800
 },
 {
@@ -16309,6 +16671,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 431200
 },
 {
@@ -16393,6 +16759,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 1148200
 },
 {
@@ -16542,6 +16911,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 303000
 },
 {
@@ -16635,6 +17007,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-6f7de"
+],
 "b": 449800
 },
 {
@@ -16779,6 +17155,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 390400
 },
 {
@@ -16855,6 +17234,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 287400
 },
 {
@@ -16872,6 +17254,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 294400
 },
 {
@@ -17115,6 +17500,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 541400
 },
 {
@@ -17132,6 +17520,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-bc408"
+],
 "b": 449600
 },
 {
@@ -17318,6 +17710,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-f7065"
+],
 "b": 447800
 },
 {
@@ -17458,6 +17854,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 305000
 },
 {
@@ -17752,6 +18151,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-048a5"
+],
 "b": 423200
 },
 {
@@ -17884,6 +18287,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 308400
 },
 {
@@ -18120,6 +18526,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 434400
 },
 {
@@ -18192,6 +18602,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 434600
 },
 {
@@ -18246,6 +18660,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 441800
 },
 {
@@ -18263,6 +18681,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 419200
 },
 {
@@ -18501,6 +18922,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-cb6ff"
+],
 "b": 526400
 },
 {
@@ -18661,6 +19085,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-d3424"
+],
 "b": 450600
 },
 {
@@ -18753,6 +19181,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 441000
 },
 {
@@ -18790,6 +19222,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 446600
 },
 {
@@ -19011,6 +19447,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 536600
 },
 {
@@ -19064,6 +19503,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-bc408"
+],
 "b": 450400
 },
 {
@@ -19215,6 +19658,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 542000
 },
 {
@@ -19367,6 +19813,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 360200
 },
 {
@@ -19433,6 +19882,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 390200
 },
 {
@@ -19636,9 +20088,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 532000
 },
 {
@@ -19672,6 +20121,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-eb8e1"
+],
 "b": 435200
 },
 {
@@ -19689,6 +20142,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 1145200
 },
 {
@@ -19726,6 +20182,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 241000
 },
 {
@@ -19854,6 +20313,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-b54e0"
+],
 "b": 400200
 },
 {
@@ -19891,6 +20353,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 293600
 },
 {
@@ -20257,6 +20722,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 243800
 },
 {
@@ -20306,6 +20774,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 20,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 222600
 },
 {
@@ -20324,6 +20796,7 @@
 "uf": "Nacional",
 "total": 30,
 "bas": [
+"a-embrapa-24-c00f2",
 "a-embrapa-24-o40000176"
 ],
 "b": 1198800
@@ -20457,6 +20930,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 454200
 },
 {
@@ -20755,6 +21232,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 220200
 },
 {
@@ -20832,6 +21313,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 240800
 },
 {
@@ -20869,9 +21353,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 532400
 },
 {
@@ -20889,6 +21370,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-e2ab2"
+],
 "b": 1093600
 },
 {
@@ -21065,6 +21549,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 269800
 },
 {
@@ -21579,6 +22066,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 294200
 },
 {
@@ -21873,6 +22363,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 270200
 },
 {
@@ -22136,6 +22629,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 359400
 },
 {
@@ -22202,6 +22698,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 390000
 },
 {
@@ -22239,6 +22738,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 437400
 },
 {
@@ -22294,6 +22797,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 386800
 },
 {
@@ -22477,6 +22983,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 270000
 },
 {
@@ -22669,6 +23178,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 138200
 },
 {
@@ -22718,6 +23230,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 441400
 },
 {
@@ -22752,6 +23268,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-b1d4e"
+],
 "b": 452000
 },
 {
@@ -22915,6 +23435,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-ef7ab"
+],
 "b": 367400
 },
 {
@@ -23028,6 +23551,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 421800
 },
 {
@@ -23045,6 +23572,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-7feed"
+],
 "b": 329800
 },
 {
@@ -23082,6 +23612,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 388000
 },
 {
@@ -23140,6 +23673,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 237800
 },
 {
@@ -23173,6 +23709,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 443200
 },
 {
@@ -23226,6 +23766,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 419400
 },
 {
@@ -23278,6 +23821,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 1193000
 },
 {
@@ -23402,6 +23948,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-5cbed",
+"a-pc-pb-21-3df3e"
+],
 "b": 221000
 },
 {
@@ -23580,6 +24130,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 237000
 },
 {
@@ -23638,6 +24191,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-0af8d"
+],
 "b": 437000
 },
 {
@@ -23766,6 +24323,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 419000
 },
 {
@@ -23799,6 +24359,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 536000
 },
 {
@@ -23966,6 +24529,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-bc408"
+],
 "b": 436000
 },
 {
@@ -24019,6 +24586,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 1181400
 },
 {
@@ -24055,6 +24625,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-8f78c"
+],
 "b": 508400
 },
 {
@@ -24072,6 +24645,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 440800
 },
 {
@@ -24125,6 +24702,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 358800
 },
 {
@@ -24195,6 +24775,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 386000
 },
 {
@@ -24344,7 +24927,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-3"
 ],
 "b": 176400
 },
@@ -24363,6 +24946,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 375400
 },
 {
@@ -24573,6 +25159,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 536200
 },
 {
@@ -24645,6 +25234,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 243600
 },
 {
@@ -24661,9 +25253,6 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-camara-municipal-maceio-24-2c6dc"
-],
 "b": 366800
 },
 {
@@ -24681,6 +25270,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 306600
 },
 {
@@ -24698,6 +25290,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 440600
 },
 {
@@ -24825,9 +25421,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 130000
 },
 {
@@ -24845,6 +25438,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-c8"
+],
 "b": 1226800
 },
 {
@@ -25045,6 +25641,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 419800
 },
 {
@@ -25062,6 +25661,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 388400
 },
 {
@@ -25114,6 +25716,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 427600
 },
 {
@@ -25184,6 +25790,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 277400
 },
 {
@@ -25217,6 +25826,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-d3424"
+],
 "b": 450800
 },
 {
@@ -25294,6 +25907,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-c1"
+],
 "b": 1179000
 },
 {
@@ -25569,6 +26185,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-eb8e1"
+],
 "b": 442400
 },
 {
@@ -25667,6 +26287,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-f7065"
+],
 "b": 448800
 },
 {
@@ -25866,6 +26490,7 @@
 "uf": "Paraíba",
 "total": 20,
 "bas": [
+"a-cagepa-24-1ce44",
 "a-cagepa-24-1865e"
 ],
 "b": 378600
@@ -25939,6 +26564,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 536400
 },
 {
@@ -26008,9 +26636,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 1091400
 },
 {
@@ -26271,6 +26896,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 244000
 },
 {
@@ -26327,6 +26955,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 421200
 },
 {
@@ -26384,6 +27016,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 287600
 },
 {
@@ -26421,6 +27056,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 388600
 },
 {
@@ -26458,6 +27096,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 1165200
 },
 {
@@ -26475,6 +27116,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 139200
 },
 {
@@ -26512,6 +27156,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 379600
 },
 {
@@ -26906,6 +27553,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 437200
 },
 {
@@ -26955,6 +27606,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 426200
 },
 {
@@ -27084,6 +27739,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 386400
 },
 {
@@ -27137,6 +27795,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 306200
 },
 {
@@ -27154,6 +27815,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-b1d4e"
+],
 "b": 453400
 },
 {
@@ -27227,6 +27892,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 429000
 },
 {
@@ -27304,6 +27973,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 452400
 },
 {
@@ -27321,6 +27994,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 360600
 },
 {
@@ -27453,6 +28129,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-bc408"
+],
 "b": 438400
 },
 {
@@ -27470,6 +28150,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-c11"
+],
 "b": 1192800
 },
 {
@@ -27503,9 +28186,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 531600
 },
 {
@@ -27579,7 +28259,7 @@
 "uf": "Piauí",
 "total": 70,
 "bas": [
-"a-mp-pi-18-a7934"
+"a-mp-pi-18-c2-2"
 ],
 "b": 1098400
 },
@@ -27741,6 +28421,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 386600
 },
 {
@@ -27758,6 +28441,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-eb8e1"
+],
 "b": 424600
 },
 {
@@ -28220,6 +28907,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 55,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 241200
 },
 {
@@ -28237,6 +28927,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 377000
 },
 {
@@ -28353,6 +29046,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-23663"
+],
 "b": 328600
 },
 {
@@ -28370,6 +29066,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 139400
 },
 {
@@ -28487,6 +29186,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 1142400
 },
 {
@@ -28544,6 +29246,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-f18ff"
+],
 "b": 1185600
 },
 {
@@ -28581,6 +29286,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 451800
 },
 {
@@ -28872,6 +29581,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 432600
 },
 {
@@ -29247,6 +29960,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 436200
 },
 {
@@ -29384,6 +30101,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 1200200
 },
 {
@@ -29535,6 +30256,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 538600
 },
 {
@@ -29569,6 +30293,7 @@
 "uf": "Nacional",
 "total": 30,
 "bas": [
+"a-embrapa-24-4aab8",
 "a-embrapa-24-o40002180"
 ],
 "b": 1200400
@@ -29607,6 +30332,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 528400
 },
 {
@@ -29807,6 +30535,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 1145400
 },
 {
@@ -29844,9 +30575,6 @@
 "car": "Educação",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-fub-22-b0167"
-],
 "b": 217600
 },
 {
@@ -29881,6 +30609,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 445400
 },
 {
@@ -29974,6 +30706,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 376200
 },
 {
@@ -29990,6 +30725,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-apex-brasil-24-1-336ea"
+],
 "b": 341200
 },
 {
@@ -30043,9 +30781,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 532200
 },
 {
@@ -30115,6 +30850,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-bc408"
+],
 "b": 450000
 },
 {
@@ -30220,6 +30959,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-f19fb"
+],
 "b": 361400
 },
 {
@@ -30237,6 +30979,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 537000
 },
 {
@@ -30254,6 +30999,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-048a5"
+],
 "b": 452200
 },
 {
@@ -30377,6 +31126,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 428200
 },
 {
@@ -30415,6 +31168,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 445600
 },
 {
@@ -30451,6 +31208,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 527200
 },
 {
@@ -30507,6 +31267,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 443000
 },
 {
@@ -30524,6 +31288,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 137400
 },
 {
@@ -30643,6 +31410,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 529400
 },
 {
@@ -30897,6 +31667,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 435800
 },
 {
@@ -30951,7 +31725,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-3"
 ],
 "b": 176600
 },
@@ -30986,6 +31760,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-23663"
+],
 "b": 329000
 },
 {
@@ -31003,6 +31780,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 447200
 },
 {
@@ -31185,6 +31966,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 527800
 },
 {
@@ -31255,6 +32039,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 419600
 },
 {
@@ -31304,6 +32091,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-cb2de"
+],
 "b": 508600
 },
 {
@@ -31595,6 +32385,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 456000
 },
 {
@@ -31628,6 +32422,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 437800
 },
 {
@@ -31792,6 +32590,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-f19fb"
+],
 "b": 361600
 },
 {
@@ -32073,6 +32874,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 428400
 },
 {
@@ -32146,6 +32951,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 278800
 },
 {
@@ -32223,9 +33031,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 532600
 },
 {
@@ -32282,9 +33087,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 531200
 },
 {
@@ -32441,6 +33243,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 539000
 },
 {
@@ -32505,9 +33310,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 130400
 },
 {
@@ -32544,6 +33346,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-0e933"
+],
 "b": 309000
 },
 {
@@ -32599,6 +33404,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-cb2de"
+],
 "b": 509200
 },
 {
@@ -32804,9 +33612,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 130200
 },
 {
@@ -33054,6 +33859,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 302000
 },
 {
@@ -33150,6 +33958,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 387400
 },
 {
@@ -33344,7 +34155,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-3"
 ],
 "b": 177200
 },
@@ -33534,6 +34345,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 307400
 },
 {
@@ -33608,7 +34422,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-camara-municipal-maceio-24-2c6dc"
+"a-camara-municipal-maceio-24-c3"
 ],
 "b": 366400
 },
@@ -33683,6 +34497,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 137600
 },
 {
@@ -33700,6 +34517,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3-2"
+],
 "b": 1225200
 },
 {
@@ -33717,6 +34537,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 302200
 },
 {
@@ -33884,6 +34707,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-8f78c"
+],
 "b": 508800
 },
 {
@@ -34141,6 +34967,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 293400
 },
 {
@@ -34233,6 +35062,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-b54e0"
+],
 "b": 400000
 },
 {
@@ -34318,9 +35150,6 @@
 "car": "Educação",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-fub-22-b0167"
-],
 "b": 218000
 },
 {
@@ -34395,6 +35224,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 278600
 },
 {
@@ -35168,6 +36000,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6-2"
+],
 "b": 1224800
 },
 {
@@ -35363,6 +36198,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-2-d585e"
+],
 "b": 509600
 },
 {
@@ -35432,6 +36270,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 439000
 },
 {
@@ -35518,6 +36360,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-fe5a1"
+],
 "b": 398400
 },
 {
@@ -35534,6 +36379,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-cb6ff"
+],
 "b": 528000
 },
 {
@@ -35551,6 +36399,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 432200
 },
 {
@@ -35568,6 +36420,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 305600
 },
 {
@@ -35673,6 +36528,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 527400
 },
 {
@@ -35746,6 +36604,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-fe5a1"
+],
 "b": 398800
 },
 {
@@ -35931,6 +36792,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 385800
 },
 {
@@ -36004,9 +36868,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 530800
 },
 {
@@ -36056,6 +36917,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-048a5"
+],
 "b": 423400
 },
 {
@@ -36129,6 +36994,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 443800
 },
 {
@@ -36201,6 +37070,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 308600
 },
 {
@@ -36500,6 +37372,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 424800
 },
 {
@@ -37000,6 +37876,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 441600
 },
 {
@@ -37033,6 +37913,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 242400
 },
 {
@@ -37197,6 +38080,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 220000
 },
 {
@@ -37215,7 +38102,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-2"
 ],
 "b": 176800
 },
@@ -37378,6 +38265,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 389600
 },
 {
@@ -37471,6 +38361,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 440200
 },
 {
@@ -37602,6 +38496,7 @@
 "uf": "Paraíba",
 "total": 20,
 "bas": [
+"a-cagepa-24-1ce44",
 "a-cagepa-24-1865e"
 ],
 "b": 378400
@@ -37697,6 +38592,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-5cbed",
+"a-pc-pb-21-3df3e"
+],
 "b": 220800
 },
 {
@@ -37884,6 +38783,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 417800
 },
 {
@@ -37977,6 +38879,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-a2a6c"
+],
 "b": 448200
 },
 {
@@ -38014,6 +38920,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 422200
 },
 {
@@ -38143,6 +39053,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 1147800
 },
 {
@@ -38197,6 +39110,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 287800
 },
 {
@@ -38436,6 +39352,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-d3424"
+],
 "b": 451000
 },
 {
@@ -38472,6 +39392,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 387000
 },
 {
@@ -38522,6 +39445,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 139600
 },
 {
@@ -38647,6 +39573,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 453800
 },
 {
@@ -38684,6 +39614,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 539200
 },
 {
@@ -38701,9 +39634,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-pc-df-24-adm-0ee99"
-],
 "b": 1187400
 },
 {
@@ -38981,6 +39911,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 241600
 },
 {
@@ -39056,6 +39989,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-99828"
+],
 "b": 507400
 },
 {
@@ -39129,6 +40065,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 359000
 },
 {
@@ -39178,9 +40117,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 1091000
 },
 {
@@ -39234,6 +40170,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 541800
 },
 {
@@ -39285,9 +40224,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 131000
 },
 {
@@ -39555,6 +40491,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 304400
 },
 {
@@ -39749,6 +40688,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 454800
 },
 {
@@ -39895,6 +40838,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-ae36c"
+],
 "b": 442600
 },
 {
@@ -40251,6 +41198,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 423800
 },
 {
@@ -40472,6 +41423,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 293000
 },
 {
@@ -40560,6 +41514,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-fb19e"
+],
 "b": 305200
 },
 {
@@ -40578,7 +41535,7 @@
 "uf": "Pará",
 "total": 40,
 "bas": [
-"a-mpc-pa-19-servidor-7256d"
+"a-mpc-pa-19-servidor-c4-2"
 ],
 "b": 1103200
 },
@@ -40840,6 +41797,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 421400
 },
 {
@@ -41173,6 +42134,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 444000
 },
 {
@@ -41329,6 +42294,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-apex-brasil-24-1-1aa69"
+],
 "b": 341400
 },
 {
@@ -41346,6 +42314,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 379400
 },
 {
@@ -41536,6 +42507,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-fe5a1"
+],
 "b": 399000
 },
 {
@@ -41589,6 +42563,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 433400
 },
 {
@@ -41646,6 +42624,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 375600
 },
 {
@@ -41663,6 +42644,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 453000
 },
 {
@@ -41680,6 +42665,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 278400
 },
 {
@@ -41697,6 +42685,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-23663"
+],
 "b": 329600
 },
 {
@@ -41729,6 +42720,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-2-5f997"
+],
 "b": 510000
 },
 {
@@ -41818,6 +42812,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-7eea6"
+],
 "b": 425000
 },
 {
@@ -41884,6 +42882,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 432000
 },
 {
@@ -41917,6 +42919,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-a2a6c"
+],
 "b": 436800
 },
 {
@@ -42268,6 +43274,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-d3424"
+],
 "b": 421000
 },
 {
@@ -42458,6 +43468,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 537200
 },
 {
@@ -42475,6 +43488,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 431000
 },
 {
@@ -42491,6 +43508,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 528800
 },
 {
@@ -42678,6 +43698,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 359600
 },
 {
@@ -42862,6 +43885,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 428600
 },
 {
@@ -43007,6 +44034,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 294600
 },
 {
@@ -43043,6 +44073,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-apex-brasil-24-1-1aa69"
+],
 "b": 340600
 },
 {
@@ -43080,6 +44113,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 426800
 },
 {
@@ -43133,6 +44170,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 384600
 },
 {
@@ -43168,6 +44208,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-cb2de"
+],
 "b": 508200
 },
 {
@@ -43205,6 +44248,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 446000
 },
 {
@@ -43472,6 +44519,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-09b50"
+],
 "b": 1154800
 },
 {
@@ -43526,6 +44576,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 139800
 },
 {
@@ -43652,6 +44705,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 1146000
 },
 {
@@ -43669,6 +44725,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-7feed"
+],
 "b": 1154600
 },
 {
@@ -43706,7 +44765,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-camara-municipal-maceio-24-2c6dc"
+"a-camara-municipal-maceio-24-c3"
 ],
 "b": 366600
 },
@@ -43801,6 +44860,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 431800
 },
 {
@@ -43895,6 +44958,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 453600
 },
 {
@@ -44063,6 +45130,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 245000
 },
 {
@@ -44136,6 +45206,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-e2ab2"
+],
 "b": 1093800
 },
 {
@@ -44258,9 +45331,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 1091200
 },
 {
@@ -44278,6 +45348,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 388200
 },
 {
@@ -44749,6 +45822,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 55,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 239400
 },
 {
@@ -45028,6 +46104,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 377200
 },
 {
@@ -45292,6 +46371,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 379000
 },
 {
@@ -45369,6 +46451,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 1130400
 },
 {
@@ -45473,6 +46558,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 358600
 },
 {
@@ -45684,6 +46772,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 279200
 },
 {
@@ -45949,6 +47040,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 245600
 },
 {
@@ -46283,6 +47377,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-2-79727"
+],
 "b": 507600
 },
 {
@@ -46409,6 +47506,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 376400
 },
 {
@@ -46445,6 +47545,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 1180200
 },
 {
@@ -46574,6 +47677,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 428000
 },
 {
@@ -46795,6 +47902,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 385600
 },
 {
@@ -46828,6 +47938,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-048a5"
+],
 "b": 432800
 },
 {
@@ -46861,6 +47975,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 537800
 },
 {
@@ -46982,6 +48099,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-b1d4e"
+],
 "b": 451600
 },
 {
@@ -47015,6 +48136,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 434800
 },
 {
@@ -47072,6 +48197,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 288600
 },
 {
@@ -47256,6 +48384,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Santa Catarina",
 "total": 60,
+"bas": [
+"a-tce-sc-21-auditor-c5"
+],
 "b": 214000
 },
 {
@@ -47320,6 +48451,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 308800
 },
 {
@@ -47354,6 +48488,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 303400
 },
 {
@@ -47427,6 +48564,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-2-d6444"
+],
 "b": 509800
 },
 {
@@ -47609,6 +48749,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 242600
 },
 {
@@ -47720,6 +48863,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-fe5a1"
+],
 "b": 398600
 },
 {
@@ -47758,7 +48904,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-ansa-26-cb6ff"
+"a-ansa-26-05966"
 ],
 "b": 1223000
 },
@@ -47777,6 +48923,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 439400
 },
 {
@@ -47814,6 +48964,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 245400
 },
 {
@@ -47918,6 +49071,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 308000
 },
 {
@@ -47989,6 +49145,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-8f78c"
+],
 "b": 508000
 },
 {
@@ -48162,6 +49321,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 279400
 },
 {
@@ -48529,6 +49691,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-apex-brasil-24-1-336ea"
+],
 "b": 341000
 },
 {
@@ -48562,6 +49727,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-ef7ab"
+],
 "b": 1168200
 },
 {
@@ -48579,6 +49747,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 267800
 },
 {
@@ -48798,6 +49969,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 138000
 },
 {
@@ -48869,6 +50043,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 454000
 },
 {
@@ -48945,6 +50123,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-7eea6"
+],
 "b": 427200
 },
 {
@@ -49039,6 +50221,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 426000
 },
 {
@@ -49143,6 +50329,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-5cbed",
+"a-pc-pb-21-3df3e"
+],
 "b": 221200
 },
 {
@@ -49213,6 +50403,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 378000
 },
 {
@@ -49270,6 +50463,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 137200
 },
 {
@@ -49322,6 +50518,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-b1d4e"
+],
 "b": 429600
 },
 {
@@ -49378,6 +50578,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-3"
+],
 "b": 288400
 },
 {
@@ -49452,6 +50655,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 433800
 },
 {
@@ -49542,6 +50749,9 @@
 "car": "Polícia Militar e Bombeiros",
 "uf": "Maranhão",
 "total": 60,
+"bas": [
+"a-pm-ma-17-c1-2"
+],
 "b": 125800
 },
 {
@@ -49618,6 +50828,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 269400
 },
 {
@@ -49788,7 +51001,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-3"
 ],
 "b": 177000
 },
@@ -50015,6 +51228,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 220400
 },
 {
@@ -50032,6 +51249,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 298800
 },
 {
@@ -50049,6 +51269,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 222400
 },
 {
@@ -50136,6 +51360,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 418000
 },
 {
@@ -50233,6 +51460,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 452600
 },
 {
@@ -50331,6 +51562,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 422000
 },
 {
@@ -50537,6 +51772,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 1122800
 },
 {
@@ -50554,6 +51793,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-0af8d"
+],
 "b": 439600
 },
 {
@@ -50571,6 +51814,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 444200
 },
 {
@@ -50680,6 +51927,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-51d65"
+],
 "b": 440000
 },
 {
@@ -50813,6 +52064,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 308200
 },
 {
@@ -51100,6 +52354,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 538000
 },
 {
@@ -51332,9 +52589,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 531800
 },
 {
@@ -51352,6 +52606,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 293800
 },
 {
@@ -51497,6 +52754,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 306000
 },
 {
@@ -51514,6 +52774,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 429800
 },
 {
@@ -51624,6 +52888,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 431600
 },
 {
@@ -51680,6 +52948,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 377600
 },
 {
@@ -51889,6 +53160,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 278200
 },
 {
@@ -51926,6 +53200,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 296600
 },
 {
@@ -51963,6 +53240,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 30,
+"bas": [
+"a-pc-pb-21-c0b79",
+"a-pc-pb-21-8c7db"
+],
 "b": 222800
 },
 {
@@ -51980,6 +53261,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-911a9"
+],
 "b": 451200
 },
 {
@@ -52139,6 +53424,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 294000
 },
 {
@@ -52305,6 +53593,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 242000
 },
 {
@@ -52379,7 +53670,7 @@
 "uf": "Piauí",
 "total": 70,
 "bas": [
-"a-mp-pi-18-a7934"
+"a-mp-pi-18-c2-2"
 ],
 "b": 171800
 },
@@ -52418,6 +53709,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-b54e0"
+],
 "b": 400400
 },
 {
@@ -52510,6 +53804,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 455800
 },
 {
@@ -52638,6 +53936,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-99828"
+],
 "b": 507200
 },
 {
@@ -52654,6 +53955,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-sebrae-26-pse-1-eada8"
+],
 "b": 509400
 },
 {
@@ -52671,6 +53975,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 442800
 },
 {
@@ -52707,9 +54015,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c2-11"
-],
 "b": 130600
 },
 {
@@ -52888,6 +54193,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 305800
 },
 {
@@ -52905,6 +54213,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 378200
 },
 {
@@ -52922,6 +54233,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trt10-24-a22a7"
+],
 "b": 418800
 },
 {
@@ -53101,6 +54415,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-f0dfd"
+],
 "b": 1179400
 },
 {
@@ -53138,6 +54455,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 385200
 },
 {
@@ -53606,6 +54926,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 288200
 },
 {
@@ -53715,6 +55038,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 527600
 },
 {
@@ -53792,6 +55118,9 @@
 "car": "Conselhos profissionais",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cau-br-23-09b50"
+],
 "b": 328800
 },
 {
@@ -53920,6 +55249,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 378800
 },
 {
@@ -54073,6 +55405,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 270400
 },
 {
@@ -54185,6 +55520,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 270600
 },
 {
@@ -54290,6 +55628,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 447400
 },
 {
@@ -54307,6 +55649,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 241800
 },
 {
@@ -54324,6 +55669,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-911a9"
+],
 "b": 444600
 },
 {
@@ -54449,6 +55798,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 377400
 },
 {
@@ -54582,6 +55934,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-f7065"
+],
 "b": 452800
 },
 {
@@ -54599,6 +55955,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-f18ff"
+],
 "b": 401600
 },
 {
@@ -54691,6 +56050,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 387200
 },
 {
@@ -54745,9 +56107,6 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-funpresp-26-jud-c1"
-],
 "b": 532800
 },
 {
@@ -55013,6 +56372,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-28eb5"
+],
 "b": 438000
 },
 {
@@ -55106,6 +56469,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 237400
 },
 {
@@ -55200,6 +56566,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 438800
 },
 {
@@ -55516,6 +56886,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-1ce44"
+],
 "b": 379200
 },
 {
@@ -55779,6 +57152,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-05966"
+],
 "b": 528200
 },
 {
@@ -56161,6 +57537,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 448400
 },
 {
@@ -56178,6 +57558,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 449000
 },
 {
@@ -56253,7 +57637,7 @@
 "uf": "Piauí",
 "total": 70,
 "bas": [
-"a-mp-pi-18-a7934"
+"a-mp-pi-18-c2-2"
 ],
 "b": 172000
 },
@@ -56364,6 +57748,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 293200
 },
 {
@@ -56493,6 +57880,9 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
+"bas": [
+"a-ager-mt-23-0d3a5"
+],
 "b": 279000
 },
 {
@@ -56510,6 +57900,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-63f74"
+],
 "b": 359800
 },
 {
@@ -56585,6 +57978,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 423000
 },
 {
@@ -56619,7 +58016,7 @@
 "uf": "Nacional",
 "total": 70,
 "bas": [
-"a-fub-18-b0167"
+"a-fub-18-c15-3"
 ],
 "b": 177400
 },
@@ -56882,6 +58279,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 303600
 },
 {
@@ -56991,6 +58391,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 421600
 },
 {
@@ -57008,6 +58412,9 @@
 "car": "Agências reguladoras",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-arsal-26-c3"
+],
 "b": 539600
 },
 {
@@ -57044,6 +58451,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-cb6ff"
+],
 "b": 529800
 },
 {
@@ -57061,6 +58471,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-76ca3"
+],
 "b": 430600
 },
 {
@@ -57079,7 +58493,7 @@
 "uf": "Piauí",
 "total": 70,
 "bas": [
-"a-mp-pi-18-a7934"
+"a-mp-pi-18-c2-2"
 ],
 "b": 172200
 },
@@ -57190,6 +58604,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 55,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 239200
 },
 {
@@ -57301,6 +58718,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-911a9"
+],
 "b": 444400
 },
 {
@@ -57318,6 +58739,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-eb8e1"
+],
 "b": 436600
 },
 {
@@ -57375,6 +58800,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 236400
 },
 {
@@ -57484,6 +58912,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-f7065"
+],
 "b": 444800
 },
 {
@@ -57769,6 +59201,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-911a9"
+],
 "b": 449400
 },
 {
@@ -58060,6 +59496,7 @@
 "uf": "Nacional",
 "total": 30,
 "bas": [
+"a-embrapa-24-c00f2",
 "a-embrapa-24-o40009493"
 ],
 "b": 1201400
@@ -58131,6 +59568,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 429200
 },
 {
@@ -58237,6 +59678,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-da845"
+],
 "b": 426400
 },
 {
@@ -58436,6 +59881,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-6f7de"
+],
 "b": 430400
 },
 {
@@ -58473,6 +59922,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 140200
 },
 {
@@ -58522,6 +59974,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
+"bas": [
+"a-polc-al-22-82f64"
+],
 "b": 269600
 },
 {
@@ -58636,6 +60091,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-detran-al-26-91d05"
+],
 "b": 1226600
 },
 {
@@ -58688,6 +60146,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 423600
 },
 {
@@ -58705,6 +60167,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 390600
 },
 {
@@ -58860,6 +60325,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-administrativo-26369"
+],
 "b": 140000
 },
 {
@@ -58936,6 +60404,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 244600
 },
 {
@@ -59009,6 +60480,9 @@
 "car": "Educação",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-see-pe-22-c4"
+],
 "b": 237600
 },
 {
@@ -59046,6 +60520,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
+"bas": [
+"a-cagepa-24-33218"
+],
 "b": 377800
 },
 {
@@ -59096,6 +60573,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf6-24-f18ff"
+],
 "b": 398200
 },
 {
@@ -59113,6 +60593,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 433000
 },
 {
@@ -59201,6 +60685,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-c00f2",
+"a-embrapa-24-1b60c"
+],
 "b": 456400
 },
 {
@@ -59233,6 +60721,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 240200
 },
 {
@@ -59286,6 +60777,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-b75bd"
+],
 "b": 433200
 },
 {
@@ -59318,6 +60813,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
 "total": 20,
+"bas": [
+"a-sesi-sp-23-de255"
+],
 "b": 307200
 },
 {
@@ -59408,6 +60906,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 438600
 },
 {
@@ -59461,6 +60963,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-une-al-26-c6"
+],
 "b": 536800
 },
 {
@@ -59518,6 +61023,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
 "total": 40,
+"bas": [
+"a-mpe-ro-23-c7-2"
+],
 "b": 1143000
 },
 {
@@ -59697,6 +61205,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stj-24-960c9"
+],
 "b": 1179200
 },
 {
@@ -59803,6 +61314,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-63ca5"
+],
 "b": 427800
 },
 {
@@ -60156,6 +61671,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 25,
+"bas": [
+"a-pref-maringa-22-ns-bf803"
+],
 "b": 239600
 },
 {
@@ -60189,6 +61707,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 30,
+"bas": [
+"a-embrapa-24-4aab8",
+"a-embrapa-24-777d5"
+],
 "b": 450200
 },
 {
@@ -60246,6 +61768,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-f19fb"
+],
 "b": 361800
 },
 {
@@ -60263,6 +61788,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 422800
 },
 {
@@ -60280,6 +61809,10 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 35,
+"bas": [
+"a-embrapa-24-c30bf",
+"a-embrapa-24-45f83"
+],
 "b": 435400
 },
 {
@@ -60329,6 +61862,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 304600
 },
 {
@@ -99997,6 +101533,703 @@
 "uf": "Mato Grosso",
 "total": 80,
 "b": 777600
+},
+{
+"arq": "f-pcrj21-04-bf99a",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Engenharia Mecânica",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Engenharia Mecânica",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_engenharia_mecanica_percriem_tipo_1.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 99,
+"b": 617000
+},
+{
+"arq": "f-tjap23-e9617",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Biblioteconomia/Documentação",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Biblioteconomia/Documentação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-biblioteconomia-documentacaobib-03-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 765600
+},
+{
+"arq": "f-trt13-0a57b",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário, Área Administrativa - Sem Especialidade",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário, Área Administrativa - Sem Especialidade",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm201_-_tecnico_judiciario_area_administrativa_-_sem_especialidadecnm201_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 651400
+},
+{
+"arq": "f-tjap23-b20b4",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Psicólogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Psicólogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-psicologopsi-08-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 764800
+},
+{
+"arq": "f-trt13-5fb51",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Odontologia",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Odontologia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112_-_analista_judiciario_odontologiacns112_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 652800
+},
+{
+"arq": "f-tjap23-83a88",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Seg. da Informação",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Seg. da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-seguranca-da-informacaoseg-09-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 764200
+},
+{
+"arq": "f-pcrj21-05-69daf",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Medicina",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Medicina",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/05",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_legista_perleg_tipo_1.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 100,
+"b": 617400
+},
+{
+"arq": "f-trt13-39177",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Medicina",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Medicina",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns110_-_analista_judiciario_medicinacns110_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 651800
+},
+{
+"arq": "f-tjap23-a0193",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Des. de Sistemas",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Des. de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-desenvolvimento-de-sistemasdes-12-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 764600
+},
+{
+"arq": "f-tjap23-3b183",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Pedagogo",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Pedagogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-pedagogoped-07-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 763200
+},
+{
+"arq": "f-trt13-d69ee",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Engenharia Elétrica",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Engenharia Elétrica",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns109_-_analista_judiciario_engenharia_eletricacns109_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 654200
+},
+{
+"arq": "f-pcrj21-02-9cfdc",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Investigador Policial de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-15",
+"cargo": "Investigador Policial de 3ª Classe",
+"nivel": "Médio",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/02",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/investigador_policial_de_3a_classeinvest_tipo_1_revisada.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 100,
+"b": 623400
+},
+{
+"arq": "f-trt13-3d434",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Oficial de Justiça Avaliador Federal",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Oficial de Justiça Avaliador Federal",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns103_-_analista_judiciario_oficial_de_justica_avaliadorcns103_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 652000
+},
+{
+"arq": "f-pcrj21-04-dace1",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Engenharia Civil",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Engenharia Civil",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_engenharia_civil_percriec_tipo_1.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 100,
+"b": 617200
+},
+{
+"arq": "f-pcrj21-01-6e54f",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Inspetor de Polícia de 6ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-01",
+"cargo": "Inspetor de Polícia de 6ª Classe",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/01",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/inspetor_de_policia_de_6a_classeinspetor_tipo_1_revisada.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 100,
+"b": 618800
+},
+{
+"arq": "f-tjap23-6ff4f",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Telecomunicações",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Telecomunicações",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-telecomunicacoestcom-10-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 763600
+},
+{
+"arq": "f-tjap23-f06ef",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Técnico Judiciário - Judiciária/Administrativa",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Técnico Judiciário - Judiciária/Administrativa",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-judiciario-area-judiciaria-administrativatec-jud-adm-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 765800
+},
+{
+"arq": "f-pcrj21-03-b78f3",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Auxiliar Policial de Necropsia de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-01-25",
+"cargo": "Auxiliar Policial de Necropsia de 3ª Classe",
+"nivel": "Fundamental",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/03",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_policial_de_necropsia_de_3a_classeauxnec_tipo_1_-_revisada.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 60,
+"b": 618400
+},
+{
+"arq": "f-trt13-0eb39",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Biblioteconomia",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Biblioteconomia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns107_-_analista_judiciario_biblioteconomiacns107_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 651600
+},
+{
+"arq": "f-pcrj21-06-1b9b9",
+"nome": "FGV, 2022, Polícia Civil do Rio de Janeiro, Técnico Policial de Necropsia de 3ª Classe",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2022,
+"dt": "2022-02-08",
+"cargo": "Técnico Policial de Necropsia de 3ª Classe",
+"nivel": "Médio",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/06",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico_policial_de_necropsia_de_3a_classetecnec_tipo_1.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 60,
+"b": 619000
+},
+{
+"arq": "f-trt13-c05a1",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Tecnologia da Informação",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns106_-_analista_judiciario_tecnologia_da_informacaocns106_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 653400
+},
+{
+"arq": "f-trt13-d4a93",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário, Área Administrativa - Sem Especialidade",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário, Área Administrativa - Sem Especialidade",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns102_-_analista_judiciario_area_administrativa_-_sem_especialidadecns102_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 653800
+},
+{
+"arq": "f-trt13-cee0b",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Estatística",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105_-_analista_judiciario_estatisticacns105_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 653600
+},
+{
+"arq": "f-tjap23-c4d57",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário - Judiciária - Execução de Mandados",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário - Judiciária - Execução de Mandados",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-area-judiciaria-especialidade-execucao-de-mandadosexc-14-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 765200
+},
+{
+"arq": "f-tjap23-4a93b",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Estatístico",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Estatístico",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-estatisticoest-06-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 79,
+"b": 763400
+},
+{
+"arq": "f-pcrj21-04-db4b8",
+"nome": "FGV, 2021, Polícia Civil do Rio de Janeiro, Química",
+"banca": "FGV",
+"org": "Polícia Civil do Rio de Janeiro",
+"ano": 2021,
+"dt": "2021-12-07",
+"cargo": "Química",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://conhecimento.fgv.br/concursos/pcrj21/04",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/policia_civil_rj_2021_-_perito_criminal_-_quimica_percriq_tipo_1.pdf",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Rio de Janeiro",
+"total": 100,
+"b": 1005600
+},
+{
+"arq": "f-tjap23-82d7b",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Assistente Social",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Assistente Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-assistente-socialass-02-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 764000
+},
+{
+"arq": "f-tjap23-7047e",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Contador",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-contadorcont-04-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 763800
+},
+{
+"arq": "f-trt13-d69ae",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Serviço Social",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Serviço Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns113_-_analista_judiciario_servico_socialcns113_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 654000
+},
+{
+"arq": "f-trt13-44eca",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Arquiteto",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Arquiteto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns104_-_analista_judiciario_arquitetocns104_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 652400
+},
+{
+"arq": "f-tjap23-b34a4",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário - Judiciária",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário - Judiciária",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-especialidade-area-judiciariajud-13-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 765000
+},
+{
+"arq": "f-tjap23-c9c85",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Técnico Judiciário, Apoio Especializado - Técnico de Informática",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Técnico Judiciário, Apoio Especializado - Técnico de Informática",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-judiciario-area-apoio-especializado-tecnico-de-informaticatec-jud-ti-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 765400
+},
+{
+"arq": "f-trt13-3dee0",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário, Área Judiciária",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário, Área Judiciária",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns101_-_analista_judiciario_area_judiciaria_-_graduacao_em_direitocns101_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 652200
+},
+{
+"arq": "f-trt13-6c266",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Contador",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns108_-_analista_judiciario_contadorcns108_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 653000
+},
+{
+"arq": "f-trt13-4a545",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Polícia Judicial",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Polícia Judicial",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm202_-_tecnico_judiciario_policial_judiciariocnm202_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 652600
+},
+{
+"arq": "f-tjap23-9b9df",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Controle Interno",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Controle Interno",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-controle-internocoi-05-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 764400
+},
+{
+"arq": "f-tjap23-12c24",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Banco de Dados",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Tecnologia da Informação, Banco de Dados",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-tecnologia-da-informacao-banco-de-dadosbds-11-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 762800
+},
+{
+"arq": "f-trt13-a5ea4",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Enfermagem do Trabalho",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Enfermagem do Trabalho",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm203_-_tecnico_judiciario_enfermagemcnm203_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 653200
+},
+{
+"arq": "f-trt13-67d60",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Analista Judiciário - Medicina Psiquiátrica",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Analista Judiciário - Medicina Psiquiátrica",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111_-_analista_judiciario_medicina_psiquiatricacns111_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 239000
+},
+{
+"arq": "f-trt13-dc7f8",
+"nome": "FGV, 2022, Tribunal Regional do Trabalho da 13ª Região, Técnico Judiciário - Tecnologia da Informação",
+"banca": "FGV",
+"org": "Tribunal Regional do Trabalho da 13ª Região",
+"ano": 2022,
+"dt": "2022-11-29",
+"cargo": "Técnico Judiciário - Tecnologia da Informação",
+"nivel": "Médio",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/trt13",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm204_-_tecnico_judiciario_tecnologia_da_informacaocnm204_tipo_1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 60,
+"b": 654400
+},
+{
+"arq": "f-tjap23-1e22f",
+"nome": "FGV, 2024, Tribunal de Justiça do Amapá, Analista Judiciário, Apoio Especializado - Administração",
+"banca": "FGV",
+"org": "Tribunal de Justiça do Amapá",
+"ano": 2024,
+"dt": "2024-03-26",
+"cargo": "Analista Judiciário, Apoio Especializado - Administração",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://conhecimento.fgv.br/concursos/tjap23",
+"pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-judiciario-apoio-especializado-administracaoadm-01-tipo-1.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Amapá",
+"total": 80,
+"b": 763000
 },
 {
 "arq": "u-24-concurso-ifs-tae-3455c",
