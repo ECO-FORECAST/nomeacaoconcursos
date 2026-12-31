@@ -98,20 +98,30 @@ def seq(col,ci,fim):
         yield y,l
         fim[:]=[ci,max(w[3] for w in l)]
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
-def itens_ce(pdf,N,n=0):
+def margens(CO):
+    """onde ficam os números dos itens em cada lado da página: a posição mais à esquerda que se repete em linhas que começam com número"""
+    from collections import Counter
+    M=[0,0]
+    for k in(0,1):
+        C=Counter(round(l[0][0]) for col in CO for _,l in col if (l[0][0]>200)==bool(k) and len(l)>1 and re.fullmatch(r'\d{1,3}',l[0][4]) and l[1][0]-l[0][2]>1.5)
+        B=[x for x in sorted(C) if C[x]+C.get(x+1,0)>=3];M[k]=B[0] if B else 0
+    return M
+def itens_ce(pdf,N,n=0,estrito=False):
     I=[];cmd=[];cur=None;rec=0;N0=n;EV.clear();topo=lambda l:min(w[1] for w in l);fim=[-1,0];ini=lambda ci,l:fim[1]+4 if fim[0]==ci and fim[1]+4<topo(l)+3 else topo(l) if fim[0]==ci else COLM[ci][3]+3
     CO=list(colunas(pdf));mg=lambda col:(lambda xs:min(x for x in xs if x>xs[max(0,len(xs)//25)]-3))(sorted(l[0][0] for _,l in col))
+    MG=margens(CO) if estrito else None
     J=any('JUSTIFICATIVA' in w[4] for col in CO for _,l in col for w in l)   # caderno com a justificativa da banca: a margem vale para o caderno todo
     ML=[min([mg(col) for col in CO if (mg(col)>200)==bool(k)] or [0]) for k in(0,1)]
     for ci,col in enumerate(CO):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         if J:L=ML[mg(col)>200]
+        if estrito:L=MG[sorted(l[0][0] for _,l in col)[len(col)//2]>200] or L
         for y,l in seq(col,ci,fim):
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
             if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
-            if x<7 and n==N0+1 and len(I)==1 and l[0][4]==str(n) and cur is None and len(l)>1 and l[1][0]-l[0][2]>1.5 and not re.search(r'[.?!”"]$',I[0]['q']):
+            if not estrito and x<7 and n==N0+1 and len(I)==1 and l[0][4]==str(n) and cur is None and len(l)>1 and l[1][0]-l[0][2]>1.5 and not re.search(r'[.?!”"]$',I[0]['q']):
                 I.clear();n-=1;EV[:]=[e for e in EV if e[0]!='i']          # o "1" de antes era o número da linha do texto, não a questão
-            if x<7 and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
+            if x<(2.6 if estrito else 7) and (not estrito or x>-3) and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':' '.join(w[4] for w in l[1:])};I.append(cur);EV.append(('i',n,ci,topo(l)))
                 if len(l)>1:rec=l[1][0]-L
                 continue
@@ -169,7 +179,7 @@ def itens_me(pdf,N,n=0):
     for ci,col in enumerate(list(colunas(pdf))):
         xs=sorted(l[0][0] for _,l in col);L=xs[max(0,len(xs)//25)];L=min(x for x in xs if x>L-3)
         for y,l in seq(col,ci,fim):
-            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s+(?:E\s+|\W\s+)?(\d+)\W*$',t,re.I)
+            x=l[0][0]-L;t=' '.join(w[4] for w in l);m=re.match(r'^\W*QUEST[ÃA]O\s*(?:E\s+|\W\s+)?(\d+)\W*$',t,re.I)
             if m and int(m[1])==n+1 and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':'','o':[]};I.append(cur);EV.append(('i',n,ci,topo(l)));cmd=[];alt=None;just=False;continue
             if re.match(r'[-–] (?:Inc|C)orreta\b',t) and cur is not None and len(cur['o'])==NA[0]:just=True   # justificativas da banca, depois das alternativas
@@ -222,6 +232,10 @@ def le(p):
         NA[0]=4 if ME and 'E' not in G.values() else 5
         f=itens_me if ME else itens_ce;N=n0+P['n'];d=0;K=[q for q in f('/tmp/pdf.pdf',N,0) if q['n']>n0] if P.get('ini') else f('/tmp/pdf.pdf',N,n0)   # com ini: conta desde o item 1, para não confundir com número de linha
         if not K and n0:K=f('/tmp/pdf.pdf',P['n']);d=n0
+        if not ME and len(K)!=P['n']:          # texto com linhas numeradas confunde a contagem: lê de novo só com a margem exata
+            for a0,d0 in((n0,0),(0,n0)):
+                K2=itens_ce('/tmp/pdf.pdf',N if not d0 else P['n'],a0,True)
+                if len(K2)==P['n']:K,d=K2,d0;break
         for q in K:q['n']+=d
         if G and min(G)<=n0:G={k:v for k,v in G.items() if n0<k<=N} if max(G)>=N else {k+n0:v for k,v in G.items()}
         if n0==0 and K and not p.get('geral') and not p.get('tudo') and (sum(1 for q in K if PORT.search(q['tx']+' '+q['q']))>2 or re.search(r'CONHECIMENTOS (B[ÁA]SICOS|GERAIS)\W',t)):

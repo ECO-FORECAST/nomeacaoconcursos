@@ -277,7 +277,7 @@ def le(i,n):
     print(len(D),'para esta máquina')
     for f in D:
         if time.time()-T0>tmax:break
-        k0=len(provas.R);r=dict(v=VA)
+        k0=len(provas.R);r=dict(v=VA,s=2)
         try:
             p={**f,'pag':f['pag'],'tudo':1}
             if 'JUSTIF' in f['pdf'].upper():p['just']=1
@@ -482,7 +482,7 @@ def junta():
     L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
-            if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':r.get('v',VA),'aviso':r.get('e','')[-300:]}   # a leitura nova falhou: fica a que já estava no ar
+            if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':r.get('v',VA),'aviso':r.get('e','')[-300:],'s':r.get('s',0)}   # a leitura nova falhou: fica a que já estava no ar
             FE[a]=r
     for f in glob.glob('saida/**/[afu]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
@@ -517,6 +517,8 @@ def junta():
     print('faxina:',mot)
     for a,r in FE.items():
         if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')
+    for a,r in FE.items():          # leitura que falhou com a regra antiga: tenta outra vez com a segunda leitura
+        if a[:2]=='a-' and r.get('s')!=2 and (r.get('aviso') or not r.get('q')) and a not in EXC and not re.search(r'sem o nome do cargo|PRO[ÍI]BE',str(r.get('e',''))+str(r.get('aviso',''))):r['v']='0'
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()
     except Exception as e:print('matérias: não rodou',repr(e)[:300])

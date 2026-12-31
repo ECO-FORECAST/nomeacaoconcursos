@@ -33,7 +33,7 @@ def casa(ix,itens,desc):
                         inc,exc,t,gr=D[b['arq']];d=desc.get(b['arq']) or '';l=NIV(re.sub(r'(?i)exceto.*$','',d)) if re.search(r'(?i)n[íi]vel',d) else ''
                         if not inc and not exc and esp and re.search(r'(?i)\bcargos?\b',d):          # caderno descrito pelo nome do cargo
                             pt=re.split(r'(?i)\bexceto\b',d,maxsplit=1)
-                            if re.search(r'(?i)\btodos\b',pt[0]):
+                            if re.search(r'(?i)\btodos\b|n[íi]vel',pt[0]):
                                 if len(pt)>1 and esp<=pal(pt[1]):return False
                             elif not esp<=pal(pt[0]):return False
                         return not(n and (inc or n in exc)) and not(t and tp and t!=tp[1]) and not(gr and g and gr!=g[1]) and not(l and nv and l!=nv)
