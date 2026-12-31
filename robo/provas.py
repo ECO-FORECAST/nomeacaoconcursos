@@ -152,10 +152,34 @@ def recortes(ME,TX={}):
         pre=T[uc] if uc is not None and (not ME or uc==k-1) else []
         R[e[1]]=pre+T[k];S[e[1]]=T[k];P[e[1]]=(pre+T[k] or [(0,)])[0][0]
     return R,S,P
+SUJO=re.compile(r'^\W*(?:(?:UnB ?/ ?CESPE|CESPE ?/ ?UnB)\b.*|RASCUNHO|P[áa]gina \d{1,3}|(?:CARGO|Cargo)(?: \d+)?: .{3,90}|Outorga das Delegações das Notas.*|Juiz Federal Substituto(?: da.*)?)\W*$|^\|\|.*|.*\|\|$|^[-–—] ?\d{1,3} ?[-–—]$')
+def apara(tr,PG):
+    """tira do recorte o cabeçalho, o rodapé e o quadro de rascunho que ficaram no meio da página"""
+    o=[]
+    for pg,x0,y0,x1,y1 in tr:
+        if not 0<pg<=len(PG):o.append((pg,x0,y0,x1,y1));continue
+        L=[(min(w[1] for w in l),max(w[3] for w in l),bool(SUJO.search(' '.join(w[4] for w in l))),'RASCUNHO' in ' '.join(w[4] for w in l)) for _,l in linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1])]
+        if not any(l[2] for l in L):o.append((pg,x0,y0,x1,y1));continue
+        a=y0;i=0
+        while i<len(L):
+            if not L[i][2]:i+=1;continue
+            j=i;ras=L[i][3]
+            while j+1<len(L) and L[j+1][2]:j+=1;ras=ras or L[j][3]
+            b=L[i][0]-(9 if L[i][3] else 3)          # fim do trecho bom antes da sujeira
+            if i==0 and not L[i][3] and L[i][0]-a<26:b=a          # cabeçalho no alto: nada antes dele
+            if b-a>9:o.append((pg,x0,a,x1,b))
+            a=(L[j+1][0]-3 if ras else L[j][1]+5) if j+1<len(L) else (y1 if ras or y1-L[j][1]<40 else L[j][1]+5)
+            i=j+1
+        if y1-a>9:o.append((pg,x0,a,x1,y1))
+    return o or tr
+_PG={}
 def imagem(pdf,trechos,sai,cache={}):
     """recorta do caderno da banca e grava em webp; devolve [largura, altura] ou None"""
     from PIL import Image,ImageOps
     import io
+    k=pdf+str(os.path.getmtime(pdf))
+    if _PG.get('de')!=k:_PG.clear();_PG.update(de=k,pg=palavras(pdf))
+    trechos=apara(trechos,_PG['pg'])
     D=160;z=D/72;L=[]
     for pg,x0,y0,x1,y1 in trechos:
         if cache.get('de')!=pdf+str(os.path.getmtime(pdf)):cache.clear();cache['de']=pdf+str(os.path.getmtime(pdf))

@@ -4,7 +4,7 @@ import sys,re,os,html,json,time,hashlib,urllib.request,urllib.parse
 sys.path.insert(0,'robo');import provas,auto,fgv,verbena
 from auto import sem
 from fgv import tira
-B='https://ieses.org';V='i1';T0=time.time();LISTA='robo/ieses_lista.json';BANCA='IESES'
+B='https://ieses.org';V='i2';T0=time.time();LISTA='robo/ieses_lista.json';BANCA='IESES'
 def pega(u,t=60):
     time.sleep(1.2)
     for i in(1,2):
@@ -68,7 +68,7 @@ def sonda():
         if time.time()-T0>3000:O.append('parou no tempo');break
     open('robo/ieses_sonda.txt','w').write('\n'.join(O))
 QN=re.compile(r'^(\d{1,3})\s?[.)-]$|^(\d{1,3})[.)](?=[A-ZÀ-Ý“"(])')
-CABE=re.compile(r'Planejamento e Execu[çc][ãa]o IESES|^\W*P[áa]gina \d+ de \d+\W*$|^\W*PODER JUDICI[ÁA]RIO\b|TIPO \d\s*$|^\d{4} ?[-–] ?[A-ZÀ-Ý]')
+CABE=re.compile(r'Planejamento e Execu[çc][ãa]o IESES|^\W*P[áa]gina \d+ de \d+\W*$|^\W*PODER JUDICI[ÁA]RIO\b|TIPO (?:\d|I{1,3}|IV)\s*$|\bEdital(?: n\S*)? ?\d{1,3}/(?:\w+/)?\d{4}\W*(?:TIPO.*)?$|^\W*Cargo: ?\d{4}|^\d{4} ?[-–] ?[A-ZÀ-Ý]')
 liga=verbena.liga
 def itens(pdf,N,NA):
     I=[];cur=None;cmd=[];n=0;EV=[];COL=[];uc=None;PG=provas.palavras(pdf);H=sorted(round(w[3]-w[1],1) for W,P in PG for w in P if len(w[4])>3);cor=H[len(H)//2] if H else 10;FT={};alt=0
@@ -81,7 +81,7 @@ def itens(pdf,N,NA):
         for c in((0,) if uma else (0,1)):
             C=[w for w in P if uma or ((w[0]+w[2])/2>=W/2)==bool(c)]
             if not C:continue
-            col=provas.linhas(C);gs=sorted(b[0]-a[0] for a,b in zip(col,col[1:]) if 6<b[0]-a[0]<20);mg=gs[len(gs)//2] if gs else cor*1.15;L=min(l[0][0] for _,l in col);ci=len(COL);COL.append((C[0][5],L-5,max(20,topo),W-14 if c or uma else W/2-1,pe));yp=None
+            col=provas.linhas(C);gs=sorted(b[0]-a[0] for a,b in zip(col,col[1:]) if 6<b[0]-a[0]<20);mg=gs[len(gs)//2] if gs else cor*1.15;nq=sorted(l[0][0] for _,l in col if QN.match(l[0][4]));L=min(l[0][0] for _,l in col);L=nq[0] if nq and 0<nq[0]-L<30 and sum(l[0][0]<nq[0]-6 for _,l in col)<3 else L;ci=len(COL);COL.append((C[0][5],L-5,max(20,topo),W-14 if c or uma else W/2-1,pe));yp=None
             for y,l in col:
                 x=l[0][0]-L;t=' '.join(w[4] for w in l);y0=min(w[1] for w in l);fb=max(w[3] for w in l);gap=y-yp if yp is not None else 0;yp=y;w0=l[0][4]
                 m=QN.match(w0);k=int(m[1] or m[2]) if m else 0

@@ -79,6 +79,7 @@ def pede():
         if a not in L:C['fora da lista: '+a]+=1;return
         if str(n) not in P.setdefault(a,{}):P[a][str(n)]=m;C[m]+=1;ex and EX.setdefault(m,[]).append(f'{a} #{n} {ex[:220]!r}')
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set()
+    AP=set(json.load(open('robo/conserta_apara.json'))) if os.path.exists('robo/conserta_apara.json') else set()
     SA_=json.load(open('robo/conserta_semalt.json')) if os.path.exists('robo/conserta_semalt.json') else {}
     AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set()
     if os.path.exists('questoes/numeros.json'):
@@ -98,6 +99,9 @@ def pede():
         for n in range(min(N),max(N)):
             if n not in N:poe(a,n,'buraco na numeração')
         if fe>len(N)+sum(1 for n in P.get(a,{}) if int(n) not in N):poe(a,0,'faltam questões no começo ou no fim')
+        if a[:2]=='a-' and L[a].get('ano',2020)<=2014 and a not in AP:
+            for q in I:
+                if q.get('im'):poe(a,q['n'],'aparar o recorte')
         if a[:2]=='a-' and a not in CF:
             for q in I:
                 if q.get('im'):poe(a,q['n'],'recorte a conferir')
@@ -296,6 +300,7 @@ def aplica():
     for f in glob.glob('saida/**/cons-*.txt',recursive=True):R.update(json.load(open(f)))
     N={os.path.basename(f)[5:-5]:{q['n']:q for q in json.load(open(f))['itens']} for f in glob.glob('saida/**/cons_*.json',recursive=True)}
     if not R and not N:return
+    AP=set(json.load(open('robo/conserta_apara.json'))) if os.path.exists('robo/conserta_apara.json') else set();AP|={a for a in R if 'aparar o recorte' in P.get(a,{}).values() and not R[a].get('e')};json.dump(sorted(AP),open('robo/conserta_apara.json','w'),indent=0)
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {};LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {};O=[];nv=tr=vt=0
     for a in sorted(set(P)&set(R)|set(N)):
         if 'olhar' in P.get(a,{}).values():continue
@@ -323,7 +328,7 @@ def aplica():
                 if z['o'] is None:z.pop('o')
                 E[n]=z;vt+=1;O.append(f'{a} #{n} | voltou em texto, falta o recorte ({m}) {str(R.get(a,{}).get("e",""))[:160]}')
             elif n and n not in E:O.append(f'{a} #{n} | AINDA FALTA ({m}) {str(R.get(a,{}).get("e",""))[:200]}')
-            if a in R and m not in('recorte a conferir','alternativas do recorte'):FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
+            if a in R and m not in('recorte a conferir','alternativas do recorte','aparar o recorte'):FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
         if not E:continue
         json.dump({**J,'itens':[E[n] for n in sorted(E)]},open(s,'w'),ensure_ascii=False,separators=(',',':'))
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set();CF|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};OL={a:r.pop('olha') for a,r in R.items() if r.get('olha')};open('robo/conserta_olha.txt','w').write('\n\n'.join('### '+a+'\n'+'\n'.join(x) for a,x in OL.items())) if OL else 0;json.dump(sorted(CF),open('robo/conserta_ok.json','w'),indent=0)
