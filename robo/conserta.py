@@ -12,7 +12,8 @@ def fichas():
     return L
 LS=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
 CORTADA=re.compile(r'\b(?:de|da|do|que|e|a|o|os|as|em|para|com|por|um|uma|ao|à|no|na|pelo|pela|se)\s*$')
-SOLTAS=re.compile(r'(?<!\S)[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
+SOLTAS=re.compile(r'(?<!\S)(?<!\d )[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
+COLADAS=re.compile(r'(?<![\w-])[a-zà-ú]{25,}(?![\w-])|[a-zà-ú]{3},[a-zà-ú]{4,}[a-zà-ú,]{6,}')
 def suspeita(q,serie=False):
     """motivo quando a questão que está no ar em texto parece defeituosa"""
     if q.get('im') or q.get('k'):return ''
@@ -27,7 +28,8 @@ def suspeita(q,serie=False):
     if o is None and not re.search(r'[.!?…”"\'’)\]:;%]\s*$',q['q']):return 'enunciado cortado'
     if o is None and len(q['q'])<30:return 'enunciado curto'
     if o and CORTADA.search(o[-1]) and len(o[-1])>25:return 'alternativa cortada'
-    if auto.JM.search(t):return 'justificativa no texto'
+    if serie=='a' and auto.JM.search(t) and not re.search(r'[;{}]|\*\(|/\*',t):return 'justificativa no texto'
+    if len(COLADAS.findall(re.sub(r'\S*(?:www|http|@|/|\\|_)\S*','',t)))>(0 if serie=='a' else 1):return 'palavras coladas'
     if len(SOLTAS.findall(t))>3 and len(SOLTAS.findall(t))/max(1,len(t.split()))>.03:return 'palavras partidas'
     if not q.get('pg') and auto.FIG.search(q['q']) and not re.search(r'\b(?:tabela|quadro)\b',q['q'],re.I) and not q.get('tx'):return 'figura faltando'
     return ''
@@ -35,6 +37,7 @@ def pede():
     from collections import Counter
     L=fichas();FE=json.load(open('robo/auto_feitas.json'));P={};C=Counter();EX={}
     def poe(a,n,m,ex=''):
+        if a not in L:C['fora da lista: '+a]+=1;return
         if str(n) not in P.setdefault(a,{}):P[a][str(n)]=m;C[m]+=1;ex and EX.setdefault(m,[]).append(f'{a} #{n} {ex[:220]!r}')
     if os.path.exists('robo/just_rel.txt'):
         for l in open('robo/just_rel.txt'):
@@ -50,7 +53,7 @@ def pede():
             if n not in N:poe(a,n,'buraco na numeração')
         if fe>len(N)+sum(1 for n in P.get(a,{}) if int(n) not in N):poe(a,0,'faltam questões no começo ou no fim')
         for q in I:
-            r=suspeita(q,a[:2] in('a-','f-','u-'))
+            r=suspeita(q,a[0] if a[:2] in('a-','f-','u-') else '')
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
     P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<2} for a,d in P.items()};P={a:d for a,d in P.items() if d}
