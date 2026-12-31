@@ -1,5 +1,5 @@
-Rodou em 31/12/2026 06:57
-190 editais, 1 novos, 108 com link direto
+Rodou em 31/12/2026 10:02
+190 editais, 0 novos, 108 com link direto
 
 == Bancas
 CEPASF: 2
@@ -8,11 +8,15 @@ Cebraspe: 16 páginas
 Cebraspe: 36 páginas
 Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
-DOU: 4 dias, 3 editais abertos para leitura
-Diário Oficial da União: 1
-Diários municipais: 10 edições com concurso, 0 para ler
+DOU: 4 dias, 0 editais abertos para leitura
+Diário Oficial da União: 0
+Diários municipais: 0 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
+Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -57,7 +61,6 @@ página MS Concursos: 14
 página RBO: 0
 
 == Novos
-RN mun | Câmara de Maxaranguape |  | Facet | 2026-12-31 a 2027-01-15 | https://anexos-r2.selecao.net.br/uploads/781/concursos/55/anexos/d4b2e126-dcb6-40db-b02e-3ef7f712133d.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
@@ -65,7 +68,6 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 == Faltando (pista sem confirmação oficial)
 
 == Para conferir (não foram para o site por este dado)
-Cebraspe | Defensoria Pública da União | sem estado | https://www.in.gov.br/web/dou/-/edital-dpu/gabdpgf-dpgu-n-1-de-30-de-dezembro-de-2026-753620841
 FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
