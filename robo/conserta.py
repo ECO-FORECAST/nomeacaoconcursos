@@ -22,6 +22,7 @@ def denso(q):
 def suspeita(q,serie=False):
     """motivo quando a questão que está no ar em texto parece defeituosa"""
     if q.get('im'):return ''
+    if q.get('k') and (q.get('o') and not all(x.strip() for x in q['o']) or len(q['q'])<40 or '[…]' in q['q']):return 'sem o recorte'
     if serie:
         r=auto.faxina(copy.deepcopy(q),True)
         if r:return r
@@ -71,7 +72,7 @@ def pede():
             r=suspeita(q,a[0] if a[:2] in('a-','f-','u-') else '')
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
-    P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<2} for a,d in P.items()};P={a:d for a,d in P.items() if d}
+    P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<4} for a,d in P.items()};P={a:d for a,d in P.items() if d}
     json.dump(P,open('robo/conserta_pede.json','w'),ensure_ascii=False,indent=0);import random;random.seed(4)
     open('robo/conserta_rel.txt','w').write(f'{sum(map(len,P.values()))} questões em {len(P)} provas\n'+'\n'.join(f'{n} {m}' for m,n in C.most_common())+'\n\n'+'\n'.join(f'== {m}\n'+'\n'.join(random.sample(x,min(14,len(x)))) for m,x in EX.items()))
     print(open('robo/conserta_rel.txt').read()[:6000])
@@ -148,6 +149,17 @@ def abre(f,parte=None):
         return I,RC,''
     import verbena
     I,_=verbena.uma(f);NA=provas.NA[0];_,RC=verbena.prova('/tmp/pdf.pdf',len(I),NA);return I,RC,''
+def vao(RC,x,so=0):
+    """do começo da questão x até o começo da seguinte, para quando o trecho do leitor ficou curto"""
+    A,B=(RC[0].get(x) or RC[1].get(x)),(RC[so].get(x+1) or RC[1].get(x+1))
+    if not A:return None
+    pg,x0,y0,x1,_=A[0];T=[t for v in RC[0].values() for t in v];fim=lambda p:max(t[4] for t in T if t[0]==p);topo=lambda p:min(t[2] for t in T if t[0]==p)
+    if not B:return [(pg,x0,y0,x1,fim(pg))]
+    p2,u0,v0,u1,_=B[0]
+    if p2==pg and abs(u0-x0)<20:return [(pg,x0,y0,x1,v0-2)] if v0-y0>20 else None
+    o=[(pg,x0,y0,x1,fim(pg))]
+    if v0-topo(p2)>14:o.append((p2,u0,topo(p2),u1,v0-2))
+    return o if p2-pg in(0,1) else o[:1]
 def le(i,n):
     import shutil,hashlib
     P=json.load(open('robo/conserta_pede.json'));L=fichas();os.makedirs('saida',exist_ok=True);tmax=int(os.environ.get('TMAX') or 6000);R={}
@@ -197,6 +209,11 @@ def le(i,n):
                         except Exception as e:r['ie']=repr(e)[:120]
                     if d and d[1]<(110 if ME else 13):
                         os.remove(f'{pasta}/{x}.webp');d=None;r.setdefault('vazio',[]).append(x)
+                    for so in(0,1):
+                        if d or alheio or ju or not vao(RC,x,so):continue          # trecho curto demais: vai da questão até a seguinte
+                        try:d=provas.imagem('/tmp/pdf.pdf',vao(RC,x,so),f'{pasta}/{x}.webp');r.setdefault('vao',[]).append(x)
+                        except Exception as e:r['ie']=repr(e)[:120]
+                        if d and d[1]<(90 if ME else 13):os.remove(f'{pasta}/{x}.webp');d=None
                     if d:z['im']=d
                     if alheio:
                         z['pg']=RC[2].get(x) or 1;z['tx']=auto.ultimo(T)
