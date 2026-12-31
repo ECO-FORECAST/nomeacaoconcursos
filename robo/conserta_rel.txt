@@ -1,43 +1,38 @@
-293 questões em 16 provas
-166 recorte a conferir
-134 caderno sem espaço entre as palavras
+291 questões em 105 provas
 122 saiu: texto só no caderno que traz a resposta
+83 sem o recorte
 39 saiu: depende da figura
 20 saiu: fórmula perdida
 9 saiu: alternativa
-7 fórmula partida
+6 caderno sem espaço entre as palavras
 5 buraco na numeração
 4 saiu: fórmula partida
 1 saiu: enunciado cortado
-1 alternativa vazia ou repetida
 1 alternativa cortada
 1 palavras partidas
 
-== alternativa vazia ou repetida
-a-emprel-23-c4-2 #47 ' Se uma mensagem de texto encriptada for enviada de um usuário para um usuário pela Internet, utilizando um sistema   '
-== caderno sem espaço entre as palavras
-a-seed-pr-20-professor-f8a1f #4 'ual a los agricultores locales y extranjeros. entiende que la gastronomía no debe caminar junto a la miseria. buscaalcanzarunaestéticagastronómicaperuana. pretendealcanzarelplacergastronómicoindependientemente delaética.'
-a-seduc-pi-25-professor-c11 #50 's devolutivos aos estudantesarespeito desuasproduções,paraqueelespossam verificar seuserrose suaevolução nadisciplina,éa principal característicadaavaliaçãodotipo formativa. somativa. institucional. diagnóstica. escrita.'
-a-seed-pr-20-professor-f8a1f #29 'ada delosotros,unaidentidadexclusivaparasímismo,siesquese pudierarealizartalcosa”,deltexto4A3-II,laconjunción “si” introduceunaoración exclamativa. condicional. interrogativaindirecta. hipotética-comparativa. completiva.'
-a-seed-se-25-professor-c10 #58 'petirloqueescucha paraformarhábitoslingüísticos,comoatravésdeejerciciosdedrill,concorreccióninmediatadeerrores. métodoaudiolingual métodosilencioso métodosugestopedia métodogramáticaytraducción métodorespuestafísicatotal'
-a-seduc-pi-25-professor-c4 #28 'es,escorrectoinferir deltexto4A2-Ique esunaformadeinvadirlaprivacidaddelaspersonas. loevitan,especialmentefrentealosextranjeros. esmuyparecidoalaformadeserdelosbrasileños. entodaEuropaesigual. esmuynormalparalosturistas.'
-a-seduc-pi-25-professor-c11 #47 ' Aavaliaçãoescolarque,utilizadaparaaatribuiçãodenotaou menção,prescindedemensuraroaprendizadoecumpreapenaso papeldeselecionarédenominada qualitativa. formativa. classificatória. contínua. reguladora.'
-a-seduc-pi-25-professor-c11 #41 'o valor de 23,5°C. de temperatura mínima apresenta como moda o valor de 24,5°C. da variação entre a temperatura máxima e mínima em cadadiatemcomomediana15,5°C. de temperatura máxima apresenta como moda o valor de 39,0°C.'
-a-seduc-pi-25-professor-c11 #23 ' Assinale a opção em que consta corretamente o conjunto correspondenteàsoluçãodainequaçãox2–4|x|+3≤0. [− −1] [1,3] [1,3] [− ] −∞ ] −∞1] [1 ∞'
-a-seed-pr-20-professor-f8a1f #30 ' Eneltexto4A3-III,laexpresiónconjuntiva“yaque”en“yaque es la razón por la cual acudió a la Justicia”, representa un significado condicional. adversativo. consecutivo. causal. definalidad.'
-a-seed-pr-20-professor-f8a1f #1 ' De acuerdo con el texto 4A1-I, actualmente la gastronomía peruanasecaracterizaporsu falsificación. sencillez. adulteración. refinamiento. antigüedad.'
-a-seduc-pi-25-professor-c11 #39 ' Escolhendo-seumalunodogrupode200alunosmencionadosno texto11A3-IIdeformaaleatória,aprobabilidadedeessealuno nãogostardematemáticaenãoteratingidoonívelmínimode conhecimentoéiguala 60%. 15%. 24%. 25%. 40%.'
-a-seduc-pi-25-professor-c4 #46 'dosesemconexãocomarealidadedosalunos. desconsiderarosconhecimentospréviosdosalunos. priorizar as avaliações somativas realizadas no ambiente escolar. ignorar a participação ativa dos alunos na construção do conhecimento.'
-a-sesi-sp-23-d801a #45 ' Assinaleaopçãoqueapresentaduasdoençassexualmentetransmissíveis. clamídiaeancilostomose hepatiteBetricomoníase herpesgenitaleáscaris botulismoegonorreia cóleraesífilis'
-a-seed-pr-20-professor-f8a1f #20 'do por Que, sin perjuicios sintácticos y semánticos. En la oración “Sólo el tenor Rafael Ribero Silva y yo podíamos entender”, el verbo “podíamos” puede ser reemplazado por podía, sin perjuicios sintácticos y semánticos.'
-== fórmula partida
+== sem o recorte
+f-prefsjc-sa-c3-bade23-2beaa #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+f-prefsjc-sa-c3-bade23-8c497 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+f-inea13-dadd2 #48 ' A análise preliminar de um sistema a ser desenvolvido possui as seguintes características:     '
+f-prefsjc-sa-c3-bade23-c7ea6 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+f-seadap-peritos22-d9814 #32 ' O circuito abaixo está em uma região de campo magnético     '
+f-prefeituradepaulinia2016-72fe6 #38 ' A figura a seguir mostra uma parte do gráfico da função     '
 f-epe22-f410c #69 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
-f-epe22-e7301 #60 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
-f-epe22-a764b #37 ' O valor de ∞ −2𝑥     '
-f-seadap-peritos22-d9814 #47 ' A tensão de saída 𝑣 𝑜 de um amplificador é 𝑣 𝑜 = 6,3 + 4,5𝑣 𝑖 −     '
-f-prefsjceducacao25-aef20 #49 ' 𝑥 3 −𝑥 2 −4𝑥+4     '
-f-prefsjc-educacao23-24b89 #45 ' 𝑛     '
-f-prefsjceducacao25-aef20 #56 ' 30−2𝑥     '
+f-cprm-6adae #64 ' Veja a questão na imagem do caderno.     '
+f-alba-b59f8 #67 ' Um circuito digital tem A, B e C como entradas. A sua saída é dada pela função:     '
+f-prefsjc-sa-c3-bade23-c85f7 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+f-sudene-bef48 #22 ' Sendo a e b númerosnaturaisnãonulos,considereasoperações     '
+f-prefsjc-sa-c3-bade23-8b926 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+f-cbmam21-cfb77 #44 ' Um projétil é disparado obliquamente do solo horizontal com     '
+f-prefsjc-sa-c3-bade23-22654 #22 ' A figura abaixo mostra dois retângulos ABCD e EFGB, semelhantes AD AB     '
+== caderno sem espaço entre as palavras
+a-seduc-pi-25-professor-c4 #36 'fecto. IVElverbo«incentivó»seencuentraencondicional. V Elverbo«animó»seencuentraenpresentedesubjuntivo. VIElverbo«ensenó»seencuentraenfuturodelsubjuntivo. Solamenteestáncorrectoslosítems IyII. IIyIII. IIIyIV. IVyV. VyVI.'
+a-seduc-pi-25-professor-c4 #37 'bramucho,enambasocasiones,puedesersustituida pormuysinperjuiciodelacorreccióngramatical. losverbosestánenformareflexivayaqueelsujetopracticay recibelaacción. los pasatiempos producen un aburrimiento por parte del sujeto.'
+a-seduc-pi-25-professor-c4 #33 'gnificativo para entender las cosas que cambian y el desarrollosocial. laclaveparaevitarrepetirloserrores. fundamentalporqueesunateoría. necesarioparapodercambiarelfuturo. importanteparaglorificarlasconquistasanteriores.'
+a-seduc-pi-25-professor-c4 #32 'ntir son diferentes entreambosladosdelAtlántico. es una construcción continua de 5 siglos donde existe una identidadcompartida. es un proceso de conquista desarrollado a partir del siglo quinceysusmúltiplesconsecuencias.'
+a-seduc-pi-25-professor-c4 #31 'plas››yenlaversiónmexicanalaspalabras‹‹Nacieron››y ‹‹amaneció››seencuentran,respectivamente,en pretéritoperfectoyfuturoperfecto. futuroycondicional. subjuntivoypretérito. imperativoypluscuamperfecto. presenteeimperfecto.'
+a-seduc-pi-25-professor-c4 #34 'es posible cambiar el trecho «lo que cambia»(tercer período del primerpárrafo)por esoquesetransforma. loqueesestableensuparecereintención. esoqueesinestableensuformayuso. loqueesestable. esoquesufrepoquísimasvariaciones.'
 == alternativa cortada
 pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
 == palavras partidas

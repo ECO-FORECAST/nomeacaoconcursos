@@ -1,327 +1,503 @@
 {
-"a-brb2011-c2": {
-"1": "recorte a conferir",
-"2": "recorte a conferir",
-"3": "recorte a conferir",
-"4": "recorte a conferir",
-"5": "recorte a conferir",
-"8": "recorte a conferir",
-"9": "recorte a conferir",
-"17": "recorte a conferir",
-"19": "recorte a conferir",
-"38": "recorte a conferir",
-"39": "recorte a conferir",
-"40": "recorte a conferir",
-"60": "recorte a conferir",
-"64": "recorte a conferir",
-"75": "recorte a conferir",
-"76": "recorte a conferir",
-"77": "recorte a conferir",
-"78": "recorte a conferir",
-"79": "recorte a conferir",
-"80": "recorte a conferir",
-"81": "recorte a conferir",
-"82": "recorte a conferir",
-"83": "recorte a conferir",
-"86": "recorte a conferir",
-"87": "recorte a conferir",
-"88": "recorte a conferir",
-"90": "recorte a conferir"
+"a-caesb-24-6f551": {
+"1": "saiu: texto só no caderno que traz a resposta",
+"2": "saiu: texto só no caderno que traz a resposta",
+"3": "saiu: texto só no caderno que traz a resposta",
+"4": "saiu: texto só no caderno que traz a resposta",
+"5": "saiu: texto só no caderno que traz a resposta",
+"6": "saiu: texto só no caderno que traz a resposta",
+"7": "saiu: texto só no caderno que traz a resposta",
+"8": "saiu: texto só no caderno que traz a resposta",
+"9": "saiu: texto só no caderno que traz a resposta",
+"10": "saiu: texto só no caderno que traz a resposta",
+"13": "saiu: depende da figura"
 },
-"a-mpu2010-c26": {
-"73": "recorte a conferir",
-"79": "recorte a conferir",
-"80": "recorte a conferir",
-"81": "recorte a conferir",
-"82": "recorte a conferir",
-"83": "recorte a conferir",
-"84": "recorte a conferir",
-"85": "recorte a conferir",
-"92": "recorte a conferir",
-"93": "recorte a conferir",
-"94": "recorte a conferir",
-"95": "recorte a conferir",
-"96": "recorte a conferir",
-"97": "recorte a conferir"
+"a-caesb-24-c12": {
+"45": "saiu: texto só no caderno que traz a resposta",
+"47": "saiu: texto só no caderno que traz a resposta",
+"48": "saiu: texto só no caderno que traz a resposta",
+"50": "saiu: texto só no caderno que traz a resposta",
+"51": "saiu: depende da figura",
+"53": "saiu: depende da figura",
+"54": "saiu: texto só no caderno que traz a resposta",
+"55": "saiu: texto só no caderno que traz a resposta",
+"56": "saiu: texto só no caderno que traz a resposta",
+"57": "saiu: texto só no caderno que traz a resposta",
+"58": "saiu: texto só no caderno que traz a resposta"
 },
-"a-seduc-pi-25-professor-c11": {
-"19": "recorte a conferir",
-"20": "recorte a conferir",
-"25": "recorte a conferir",
-"26": "recorte a conferir",
-"27": "recorte a conferir",
-"29": "recorte a conferir",
-"30": "recorte a conferir",
-"32": "recorte a conferir",
-"16": "caderno sem espaço entre as palavras",
-"17": "caderno sem espaço entre as palavras",
-"18": "caderno sem espaço entre as palavras",
-"21": "caderno sem espaço entre as palavras",
-"22": "caderno sem espaço entre as palavras",
-"23": "caderno sem espaço entre as palavras",
-"24": "caderno sem espaço entre as palavras",
-"28": "caderno sem espaço entre as palavras",
-"31": "caderno sem espaço entre as palavras",
-"33": "caderno sem espaço entre as palavras",
-"34": "caderno sem espaço entre as palavras",
-"35": "caderno sem espaço entre as palavras",
-"36": "caderno sem espaço entre as palavras",
-"37": "caderno sem espaço entre as palavras",
-"38": "caderno sem espaço entre as palavras",
-"39": "caderno sem espaço entre as palavras",
-"40": "caderno sem espaço entre as palavras",
-"41": "caderno sem espaço entre as palavras",
-"42": "caderno sem espaço entre as palavras",
-"43": "caderno sem espaço entre as palavras",
-"44": "caderno sem espaço entre as palavras",
-"45": "caderno sem espaço entre as palavras",
-"46": "caderno sem espaço entre as palavras",
-"47": "caderno sem espaço entre as palavras",
-"48": "caderno sem espaço entre as palavras",
-"49": "caderno sem espaço entre as palavras",
-"50": "caderno sem espaço entre as palavras"
+"a-caesb-24-c16": {
+"33": "saiu: texto só no caderno que traz a resposta",
+"34": "saiu: texto só no caderno que traz a resposta",
+"35": "saiu: texto só no caderno que traz a resposta",
+"37": "saiu: depende da figura",
+"46": "saiu: fórmula perdida"
+},
+"a-caesb-24-c17": {
+"31": "saiu: fórmula perdida",
+"34": "saiu: fórmula perdida",
+"35": "saiu: fórmula perdida",
+"36": "saiu: fórmula perdida",
+"37": "saiu: fórmula perdida",
+"38": "saiu: fórmula perdida",
+"41": "saiu: fórmula perdida",
+"42": "saiu: fórmula perdida",
+"43": "saiu: fórmula perdida",
+"44": "saiu: fórmula perdida",
+"45": "saiu: fórmula perdida",
+"52": "saiu: texto só no caderno que traz a resposta",
+"53": "saiu: texto só no caderno que traz a resposta",
+"54": "saiu: texto só no caderno que traz a resposta",
+"55": "saiu: texto só no caderno que traz a resposta",
+"56": "saiu: texto só no caderno que traz a resposta",
+"57": "saiu: texto só no caderno que traz a resposta",
+"58": "saiu: texto só no caderno que traz a resposta",
+"59": "saiu: texto só no caderno que traz a resposta"
+},
+"a-caesb-24-c19": {
+"67": "saiu: depende da figura"
+},
+"a-caesb-24-c2": {
+"39": "saiu: alternativa",
+"43": "saiu: alternativa"
+},
+"a-caesb-24-c20": {
+"46": "saiu: texto só no caderno que traz a resposta",
+"50": "saiu: depende da figura"
+},
+"a-caesb-24-c21": {
+"34": "saiu: alternativa",
+"35": "saiu: depende da figura",
+"36": "saiu: depende da figura"
+},
+"a-caesb-24-c22": {
+"31": "saiu: depende da figura",
+"68": "saiu: fórmula partida",
+"54": "sem o recorte"
+},
+"a-caesb-24-c23": {
+"31": "saiu: depende da figura",
+"32": "saiu: depende da figura",
+"38": "saiu: depende da figura",
+"40": "saiu: fórmula partida",
+"68": "saiu: fórmula partida"
+},
+"a-caesb-24-c25": {
+"37": "saiu: fórmula perdida",
+"38": "saiu: depende da figura",
+"62": "saiu: texto só no caderno que traz a resposta",
+"63": "saiu: texto só no caderno que traz a resposta",
+"64": "saiu: texto só no caderno que traz a resposta",
+"65": "saiu: texto só no caderno que traz a resposta",
+"66": "saiu: texto só no caderno que traz a resposta",
+"67": "saiu: texto só no caderno que traz a resposta",
+"68": "saiu: texto só no caderno que traz a resposta",
+"69": "saiu: texto só no caderno que traz a resposta",
+"70": "saiu: texto só no caderno que traz a resposta"
+},
+"a-caesb-24-c26": {
+"40": "saiu: depende da figura",
+"41": "saiu: alternativa",
+"43": "saiu: alternativa",
+"45": "saiu: alternativa"
+},
+"a-caesb-24-c27": {
+"1": "saiu: texto só no caderno que traz a resposta",
+"2": "saiu: texto só no caderno que traz a resposta",
+"3": "saiu: texto só no caderno que traz a resposta",
+"4": "saiu: texto só no caderno que traz a resposta",
+"5": "saiu: texto só no caderno que traz a resposta",
+"6": "saiu: texto só no caderno que traz a resposta",
+"7": "saiu: texto só no caderno que traz a resposta",
+"8": "saiu: texto só no caderno que traz a resposta",
+"9": "saiu: texto só no caderno que traz a resposta",
+"10": "saiu: texto só no caderno que traz a resposta"
+},
+"a-caesb-24-c3": {
+"67": "saiu: depende da figura"
+},
+"a-caesb-24-c4": {
+"52": "saiu: alternativa"
+},
+"a-caesb-24-c6": {
+"31": "saiu: depende da figura",
+"32": "saiu: depende da figura",
+"33": "saiu: texto só no caderno que traz a resposta",
+"34": "saiu: depende da figura",
+"35": "saiu: depende da figura",
+"36": "saiu: texto só no caderno que traz a resposta",
+"37": "saiu: texto só no caderno que traz a resposta",
+"39": "saiu: texto só no caderno que traz a resposta",
+"40": "saiu: texto só no caderno que traz a resposta",
+"42": "saiu: depende da figura",
+"43": "saiu: alternativa",
+"69": "saiu: depende da figura"
+},
+"a-caesb-24-c7": {
+"46": "saiu: fórmula perdida",
+"48": "saiu: depende da figura",
+"50": "saiu: depende da figura",
+"54": "saiu: depende da figura",
+"60": "saiu: depende da figura",
+"68": "saiu: fórmula perdida"
+},
+"a-caesb-24-c9": {
+"32": "saiu: alternativa",
+"33": "saiu: depende da figura",
+"35": "saiu: fórmula partida",
+"43": "saiu: texto só no caderno que traz a resposta",
+"44": "saiu: texto só no caderno que traz a resposta",
+"45": "saiu: texto só no caderno que traz a resposta",
+"48": "saiu: texto só no caderno que traz a resposta",
+"49": "saiu: texto só no caderno que traz a resposta",
+"50": "saiu: texto só no caderno que traz a resposta",
+"51": "saiu: texto só no caderno que traz a resposta",
+"52": "saiu: texto só no caderno que traz a resposta",
+"53": "saiu: texto só no caderno que traz a resposta",
+"54": "saiu: texto só no caderno que traz a resposta",
+"55": "saiu: texto só no caderno que traz a resposta",
+"64": "saiu: depende da figura"
+},
+"a-caesb-24-ed145": {
+"1": "saiu: texto só no caderno que traz a resposta",
+"2": "saiu: texto só no caderno que traz a resposta",
+"3": "saiu: texto só no caderno que traz a resposta",
+"4": "saiu: texto só no caderno que traz a resposta",
+"5": "saiu: texto só no caderno que traz a resposta",
+"6": "saiu: texto só no caderno que traz a resposta",
+"7": "saiu: texto só no caderno que traz a resposta",
+"8": "saiu: texto só no caderno que traz a resposta",
+"9": "saiu: texto só no caderno que traz a resposta",
+"10": "saiu: texto só no caderno que traz a resposta"
+},
+"a-pc-pe-23-c1-2": {
+"21": "saiu: texto só no caderno que traz a resposta",
+"22": "saiu: texto só no caderno que traz a resposta",
+"23": "saiu: texto só no caderno que traz a resposta",
+"24": "saiu: texto só no caderno que traz a resposta",
+"25": "saiu: texto só no caderno que traz a resposta",
+"26": "saiu: texto só no caderno que traz a resposta",
+"27": "saiu: texto só no caderno que traz a resposta",
+"28": "saiu: texto só no caderno que traz a resposta",
+"40": "saiu: texto só no caderno que traz a resposta",
+"41": "saiu: texto só no caderno que traz a resposta",
+"43": "saiu: texto só no caderno que traz a resposta",
+"44": "saiu: texto só no caderno que traz a resposta",
+"45": "saiu: texto só no caderno que traz a resposta",
+"54": "saiu: depende da figura",
+"56": "saiu: fórmula perdida",
+"57": "saiu: fórmula perdida",
+"59": "saiu: depende da figura"
+},
+"a-pc-pe-23-c1": {
+"6": "saiu: texto só no caderno que traz a resposta"
+},
+"a-pc-pe-23-c3-2": {
+"21": "saiu: texto só no caderno que traz a resposta",
+"22": "saiu: texto só no caderno que traz a resposta",
+"23": "saiu: texto só no caderno que traz a resposta",
+"24": "saiu: texto só no caderno que traz a resposta",
+"25": "saiu: texto só no caderno que traz a resposta",
+"26": "saiu: texto só no caderno que traz a resposta",
+"27": "saiu: texto só no caderno que traz a resposta",
+"28": "saiu: texto só no caderno que traz a resposta",
+"29": "saiu: texto só no caderno que traz a resposta",
+"30": "saiu: texto só no caderno que traz a resposta",
+"31": "saiu: texto só no caderno que traz a resposta",
+"39": "saiu: fórmula perdida",
+"42": "saiu: fórmula perdida",
+"43": "saiu: fórmula perdida",
+"45": "saiu: texto só no caderno que traz a resposta",
+"46": "saiu: texto só no caderno que traz a resposta",
+"48": "saiu: depende da figura",
+"49": "saiu: texto só no caderno que traz a resposta"
+},
+"a-tc-df-23-c2-3": {
+"126": "saiu: depende da figura"
+},
+"a-tc-df-23-c2": {
+"1": "saiu: texto só no caderno que traz a resposta",
+"2": "saiu: texto só no caderno que traz a resposta",
+"3": "saiu: texto só no caderno que traz a resposta",
+"26": "saiu: depende da figura",
+"27": "saiu: depende da figura",
+"28": "saiu: depende da figura",
+"29": "saiu: depende da figura"
+},
+"a-tc-df-23-c3-2": {
+"37": "saiu: texto só no caderno que traz a resposta",
+"38": "saiu: texto só no caderno que traz a resposta",
+"40": "saiu: texto só no caderno que traz a resposta",
+"44": "saiu: texto só no caderno que traz a resposta",
+"45": "saiu: texto só no caderno que traz a resposta",
+"46": "saiu: texto só no caderno que traz a resposta",
+"47": "saiu: texto só no caderno que traz a resposta"
+},
+"a-tc-df-23-c3-3": {
+"120": "saiu: depende da figura",
+"144": "saiu: depende da figura"
+},
+"a-tc-df-23-c3": {
+"1": "saiu: texto só no caderno que traz a resposta",
+"2": "saiu: texto só no caderno que traz a resposta",
+"3": "saiu: texto só no caderno que traz a resposta",
+"4": "saiu: texto só no caderno que traz a resposta",
+"5": "saiu: texto só no caderno que traz a resposta",
+"6": "saiu: texto só no caderno que traz a resposta",
+"7": "saiu: texto só no caderno que traz a resposta",
+"8": "saiu: texto só no caderno que traz a resposta",
+"28": "saiu: enunciado cortado",
+"30": "saiu: depende da figura",
+"31": "saiu: depende da figura"
+},
+"a-emprel-23-c4-2": {
+"47": "sem o recorte"
+},
+"a-pc-df-24-adm-c17": {
+"61": "buraco na numeração",
+"62": "buraco na numeração",
+"63": "buraco na numeração",
+"64": "buraco na numeração",
+"65": "buraco na numeração"
 },
 "a-seduc-pi-25-professor-c4": {
-"16": "caderno sem espaço entre as palavras",
-"17": "caderno sem espaço entre as palavras",
-"18": "caderno sem espaço entre as palavras",
-"19": "caderno sem espaço entre as palavras",
-"20": "caderno sem espaço entre as palavras",
-"21": "caderno sem espaço entre as palavras",
-"22": "caderno sem espaço entre as palavras",
-"23": "caderno sem espaço entre as palavras",
-"24": "caderno sem espaço entre as palavras",
-"25": "caderno sem espaço entre as palavras",
-"26": "caderno sem espaço entre as palavras",
-"27": "caderno sem espaço entre as palavras",
-"28": "caderno sem espaço entre as palavras",
-"29": "caderno sem espaço entre as palavras",
-"30": "caderno sem espaço entre as palavras",
-"38": "caderno sem espaço entre as palavras",
-"39": "caderno sem espaço entre as palavras",
-"40": "caderno sem espaço entre as palavras",
-"41": "caderno sem espaço entre as palavras",
-"42": "caderno sem espaço entre as palavras",
-"43": "caderno sem espaço entre as palavras",
-"44": "caderno sem espaço entre as palavras",
-"45": "caderno sem espaço entre as palavras",
-"46": "caderno sem espaço entre as palavras",
-"47": "caderno sem espaço entre as palavras",
-"48": "caderno sem espaço entre as palavras",
-"49": "caderno sem espaço entre as palavras",
-"50": "caderno sem espaço entre as palavras"
-},
-"a-seed-pr-20-professor-b7c03": {
-"1": "recorte a conferir",
-"2": "recorte a conferir",
-"4": "recorte a conferir",
-"5": "recorte a conferir",
-"6": "recorte a conferir",
-"8": "recorte a conferir",
-"12": "recorte a conferir",
-"13": "recorte a conferir",
-"16": "recorte a conferir",
-"18": "recorte a conferir",
-"19": "recorte a conferir",
-"22": "recorte a conferir",
-"23": "recorte a conferir",
-"24": "recorte a conferir",
-"26": "recorte a conferir",
-"27": "recorte a conferir",
-"30": "recorte a conferir",
-"31": "recorte a conferir",
-"32": "recorte a conferir",
-"3": "caderno sem espaço entre as palavras",
-"7": "caderno sem espaço entre as palavras",
-"9": "caderno sem espaço entre as palavras",
-"10": "caderno sem espaço entre as palavras",
-"11": "caderno sem espaço entre as palavras",
-"14": "caderno sem espaço entre as palavras",
-"15": "caderno sem espaço entre as palavras",
-"17": "caderno sem espaço entre as palavras",
-"20": "caderno sem espaço entre as palavras",
-"21": "caderno sem espaço entre as palavras",
-"25": "caderno sem espaço entre as palavras",
-"28": "caderno sem espaço entre as palavras",
-"29": "caderno sem espaço entre as palavras"
-},
-"a-seed-pr-20-professor-f8a1f": {
-"18": "recorte a conferir",
-"1": "caderno sem espaço entre as palavras",
-"2": "caderno sem espaço entre as palavras",
-"3": "caderno sem espaço entre as palavras",
-"4": "caderno sem espaço entre as palavras",
-"5": "caderno sem espaço entre as palavras",
-"6": "caderno sem espaço entre as palavras",
-"7": "caderno sem espaço entre as palavras",
-"8": "caderno sem espaço entre as palavras",
-"9": "caderno sem espaço entre as palavras",
-"10": "caderno sem espaço entre as palavras",
-"11": "caderno sem espaço entre as palavras",
-"12": "caderno sem espaço entre as palavras",
-"13": "caderno sem espaço entre as palavras",
-"14": "caderno sem espaço entre as palavras",
-"15": "caderno sem espaço entre as palavras",
-"16": "caderno sem espaço entre as palavras",
-"17": "caderno sem espaço entre as palavras",
-"19": "caderno sem espaço entre as palavras",
-"20": "caderno sem espaço entre as palavras",
-"21": "caderno sem espaço entre as palavras",
-"22": "caderno sem espaço entre as palavras",
-"23": "caderno sem espaço entre as palavras",
-"24": "caderno sem espaço entre as palavras",
-"25": "caderno sem espaço entre as palavras",
-"26": "caderno sem espaço entre as palavras",
-"27": "caderno sem espaço entre as palavras",
-"28": "caderno sem espaço entre as palavras",
-"29": "caderno sem espaço entre as palavras",
-"30": "caderno sem espaço entre as palavras",
 "31": "caderno sem espaço entre as palavras",
-"32": "caderno sem espaço entre as palavras"
-},
-"a-seed-se-25-professor-c10": {
-"41": "caderno sem espaço entre as palavras",
-"42": "caderno sem espaço entre as palavras",
-"43": "caderno sem espaço entre as palavras",
-"44": "caderno sem espaço entre as palavras",
-"45": "caderno sem espaço entre as palavras",
-"46": "caderno sem espaço entre as palavras",
-"47": "caderno sem espaço entre as palavras",
-"48": "caderno sem espaço entre as palavras",
-"49": "caderno sem espaço entre as palavras",
-"50": "caderno sem espaço entre as palavras",
-"51": "caderno sem espaço entre as palavras",
-"52": "caderno sem espaço entre as palavras",
-"53": "caderno sem espaço entre as palavras",
-"54": "caderno sem espaço entre as palavras",
-"55": "caderno sem espaço entre as palavras",
-"56": "caderno sem espaço entre as palavras",
-"57": "caderno sem espaço entre as palavras",
-"58": "caderno sem espaço entre as palavras",
-"59": "caderno sem espaço entre as palavras",
-"60": "caderno sem espaço entre as palavras"
-},
-"a-sesi-sp-23-d801a": {
-"39": "recorte a conferir",
+"32": "caderno sem espaço entre as palavras",
+"33": "caderno sem espaço entre as palavras",
+"34": "caderno sem espaço entre as palavras",
 "36": "caderno sem espaço entre as palavras",
-"37": "caderno sem espaço entre as palavras",
-"38": "caderno sem espaço entre as palavras",
-"40": "caderno sem espaço entre as palavras",
-"41": "caderno sem espaço entre as palavras",
-"42": "caderno sem espaço entre as palavras",
-"43": "caderno sem espaço entre as palavras",
-"44": "caderno sem espaço entre as palavras",
-"45": "caderno sem espaço entre as palavras"
+"37": "caderno sem espaço entre as palavras"
 },
-"a-tce-es-12-auditorcontroleexterno-55c26": {
-"3": "recorte a conferir",
-"5": "recorte a conferir",
-"6": "recorte a conferir",
-"8": "recorte a conferir",
-"20": "recorte a conferir",
-"27": "recorte a conferir",
-"40": "recorte a conferir",
-"41": "recorte a conferir",
-"42": "recorte a conferir",
-"49": "recorte a conferir",
-"50": "recorte a conferir",
-"51": "recorte a conferir",
-"52": "recorte a conferir",
-"57": "recorte a conferir",
-"58": "recorte a conferir"
+"f-alba-b59f8": {
+"67": "sem o recorte"
 },
-"a-tce-es-12-auditorcontroleexterno-c5": {
-"129": "recorte a conferir",
-"171": "recorte a conferir",
-"172": "recorte a conferir"
+"f-alema23-12338": {
+"52": "sem o recorte"
 },
-"a-tcu2011-c1-2": {
-"2": "recorte a conferir",
-"3": "recorte a conferir",
-"4": "recorte a conferir",
-"5": "recorte a conferir",
-"6": "recorte a conferir",
-"7": "recorte a conferir",
-"15": "recorte a conferir",
-"16": "recorte a conferir",
-"17": "recorte a conferir",
-"18": "recorte a conferir",
-"19": "recorte a conferir",
-"37": "recorte a conferir",
-"60": "recorte a conferir",
-"80": "recorte a conferir",
-"100": "recorte a conferir"
+"f-alero25-fbf2c": {
+"65": "sem o recorte"
 },
-"a-tcu2011-c1": {
-"108": "recorte a conferir",
-"109": "recorte a conferir",
-"110": "recorte a conferir",
-"111": "recorte a conferir",
-"114": "recorte a conferir",
-"133": "recorte a conferir",
-"134": "recorte a conferir",
-"135": "recorte a conferir",
-"136": "recorte a conferir",
-"148": "recorte a conferir",
-"149": "recorte a conferir",
-"150": "recorte a conferir",
-"151": "recorte a conferir",
-"152": "recorte a conferir",
-"153": "recorte a conferir",
-"154": "recorte a conferir",
-"161": "recorte a conferir",
-"200": "recorte a conferir"
+"f-amazul-07d26": {
+"56": "sem o recorte"
 },
-"a-tcu2011-c2-2": {
-"2": "recorte a conferir",
-"3": "recorte a conferir",
-"4": "recorte a conferir",
-"5": "recorte a conferir",
-"11": "recorte a conferir",
-"12": "recorte a conferir",
-"13": "recorte a conferir",
-"14": "recorte a conferir",
-"15": "recorte a conferir",
-"36": "recorte a conferir",
-"37": "recorte a conferir",
-"38": "recorte a conferir",
-"82": "recorte a conferir",
-"100": "recorte a conferir"
+"f-banestes22-1-29f5a": {
+"76": "sem o recorte"
 },
-"a-tcu2011-c3-2": {
-"2": "recorte a conferir",
-"3": "recorte a conferir",
-"4": "recorte a conferir",
-"5": "recorte a conferir",
-"6": "recorte a conferir",
-"7": "recorte a conferir",
-"16": "recorte a conferir",
-"17": "recorte a conferir",
-"18": "recorte a conferir",
-"19": "recorte a conferir",
-"20": "recorte a conferir",
-"37": "recorte a conferir",
-"69": "recorte a conferir",
-"70": "recorte a conferir"
+"f-cbmam21-cfb77": {
+"44": "sem o recorte"
 },
-"a-tjdft-15-servidor-c1": {
-"66": "recorte a conferir",
-"67": "recorte a conferir",
-"68": "recorte a conferir",
-"69": "recorte a conferir"
+"f-cprm-6adae": {
+"64": "sem o recorte"
 },
-"a-tjdft-15-servidor-c15": {
-"52": "recorte a conferir",
-"53": "recorte a conferir",
-"54": "recorte a conferir",
-"55": "recorte a conferir",
-"56": "recorte a conferir",
-"59": "recorte a conferir",
-"65": "recorte a conferir",
-"66": "recorte a conferir",
-"67": "recorte a conferir",
-"68": "recorte a conferir",
-"69": "recorte a conferir",
-"70": "recorte a conferir"
+"f-epe22-a764b": {
+"37": "sem o recorte"
+},
+"f-epe22-e7301": {
+"60": "sem o recorte"
+},
+"f-epe22-f410c": {
+"69": "sem o recorte"
+},
+"f-inea13-a5029": {
+"62": "sem o recorte"
+},
+"f-inea13-dadd2": {
+"48": "sem o recorte"
+},
+"f-inpe23-1-c597d": {
+"41": "sem o recorte"
+},
+"f-prefcaraguatatuba-1-34563": {
+"7": "sem o recorte"
+},
+"f-prefcaraguatatuba-1-79545": {
+"7": "sem o recorte"
+},
+"f-prefcaraguatatuba-1-85588": {
+"7": "sem o recorte"
+},
+"f-prefcaraguatatuba-3-5e447": {
+"7": "sem o recorte"
+},
+"f-prefeituradepaulinia2016-72fe6": {
+"38": "sem o recorte",
+"41": "sem o recorte",
+"44": "sem o recorte"
+},
+"f-prefsjc-educacao23-24b89": {
+"45": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-0e84a": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-146c8": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-14ac6": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-1b7cb": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-21fe1": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-22654": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-29486": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-2beaa": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-314f3": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-37364": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-39ba4": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-53998": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-5fd7d": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-7c25c": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-8b926": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-8c497": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-8c4ab": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-988ac": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-a1da5": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-a7d18": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-b3499": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-b36ae": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-b7a3e": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-be3dd": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-c03e2": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-c17f5": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-c6efd": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-c7ea6": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-c85f7": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-d23e3": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-ddc00": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-dfcfa": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-eec98": {
+"22": "sem o recorte"
+},
+"f-prefsjc-sa-c3-bade23-fa638": {
+"22": "sem o recorte"
+},
+"f-prefsjceducacao25-aef20": {
+"49": "sem o recorte",
+"56": "sem o recorte"
+},
+"f-prefvitoria-3-6f92b": {
+"44": "sem o recorte",
+"47": "sem o recorte"
+},
+"f-seadap-peritos22-d9814": {
+"32": "sem o recorte",
+"41": "sem o recorte",
+"47": "sem o recorte",
+"59": "sem o recorte"
+},
+"f-seadap22-928a9": {
+"49": "sem o recorte"
+},
+"f-secad-to-01-dcd7a": {
+"46": "sem o recorte"
+},
+"f-sudene-35189": {
+"51": "sem o recorte"
+},
+"f-sudene-b884d": {
+"63": "sem o recorte",
+"65": "sem o recorte"
+},
+"f-sudene-bef48": {
+"22": "sem o recorte"
+},
+"f-tcerr24-f538b": {
+"69": "sem o recorte"
+},
+"f-tjap23-4a93b": {
+"49": "sem o recorte"
+},
+"f-tjpi-042aa": {
+"37": "sem o recorte"
+},
+"f-tjpi-1e1e1": {
+"37": "sem o recorte"
+},
+"f-tjpi-32611": {
+"37": "sem o recorte"
+},
+"f-tjpi-7ff67": {
+"37": "sem o recorte"
+},
+"f-tjpi-807b8": {
+"37": "sem o recorte"
+},
+"f-tjpi-81a4e": {
+"37": "sem o recorte"
+},
+"f-tjpi-968a8": {
+"37": "sem o recorte"
+},
+"f-tjpi-a876e": {
+"37": "sem o recorte"
+},
+"f-tjpi-cf952": {
+"37": "sem o recorte"
+},
+"f-tjpi-d4300": {
+"37": "sem o recorte"
+},
+"pc-pb-2021-delegado": {
+"46": "alternativa cortada"
+},
+"tc-df-26-analista": {
+"79": "palavras partidas"
 }
 }

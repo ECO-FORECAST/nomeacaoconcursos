@@ -1,23 +1,117 @@
-0 questões voltaram, 250 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
-
+0 questões voltaram, 285 trocadas por recorte, 0 voltaram em texto, 2 provas com erro de leitura, 1 cadernos limpos
+a-pc-df-24-adm-c17 #61 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; coluna
+a-pc-df-24-adm-c17 #62 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; coluna
+a-pc-df-24-adm-c17 #63 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; coluna
+a-pc-df-24-adm-c17 #64 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; coluna
+a-pc-df-24-adm-c17 #65 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; coluna
 
 ERROS
-
+a-pc-df-24-adm-c17 | ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; colunas 9; início: -- CONHECIMENTOS[181] / Texto CB1A1[28] / Embora as instituições nacionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 1")
+pc-pb-2021-delegado | ValueError("leitura: pc-pb-2021-delegado | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 60; último: ; colunas 17; início: Questão 21[51] / Suponha que Alan e Valério tenham sido condenados[28] / criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] 1")
 
 RELATO
-a-seed-pr-20-professor-b7c03 {"ok": 19, "im": 13, "q": 13}
-a-seed-pr-20-professor-f8a1f {"ok": 1, "im": 31, "q": 31}
-a-tce-es-12-auditorcontroleexterno-55c26 {"im": 15, "q": 15}
-a-tce-es-12-auditorcontroleexterno-c5 {"im": 3, "q": 3}
-a-seduc-pi-25-professor-c11 {"ok": 8, "im": 27, "q": 27}
-a-seduc-pi-25-professor-c4 {"im": 28, "q": 28}
-a-seed-se-25-professor-c10 {"im": 20, "q": 20}
-a-sesi-sp-23-d801a {"ok": 1, "im": 9, "q": 9}
-a-tcu2011-c1-2 {"im": 15, "q": 15}
-a-tcu2011-c1 {"im": 18, "q": 18}
-a-tcu2011-c2-2 {"im": 14, "q": 14}
-a-tcu2011-c3-2 {"im": 14, "q": 14}
-a-tjdft-15-servidor-c1 {"im": 4, "q": 4}
-a-tjdft-15-servidor-c15 {"im": 12, "q": 12}
-a-brb2011-c2 {"im": 27, "q": 27}
-a-mpu2010-c26 {"ok": 14}
+a-caesb-24-6f551 {"im": 11, "q": 11}
+a-caesb-24-c12 {"im": 11, "q": 11}
+a-caesb-24-c16 {"im": 5, "q": 5}
+a-caesb-24-c17 {"im": 19, "q": 19}
+a-caesb-24-c19 {"im": 1, "q": 1}
+a-caesb-24-c2 {"im": 2, "q": 2}
+a-caesb-24-c20 {"im": 2, "q": 2}
+a-caesb-24-c21 {"im": 3, "q": 3}
+a-caesb-24-c22 {"im": 3, "q": 3}
+a-caesb-24-c23 {"im": 5, "q": 5}
+a-caesb-24-c25 {"im": 11, "q": 11}
+a-caesb-24-c26 {"im": 4, "q": 4}
+a-caesb-24-c27 {"im": 10, "q": 10}
+a-caesb-24-c3 {"im": 1, "q": 1}
+a-caesb-24-c4 {"im": 1, "q": 1}
+a-caesb-24-c6 {"im": 9, "q": 12, "vazio": [36, 37, 39]}
+a-caesb-24-c7 {"im": 6, "q": 6}
+a-caesb-24-c9 {"im": 15, "q": 15}
+a-caesb-24-ed145 {"im": 10, "q": 10}
+a-pc-df-24-adm-c17 {"e": "ValueError(\"leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    2 itens; 0 anulados; 0 comentados; problemas: ['2 itens de 50; último: to para a garantia da segurança nacional e humana.; colunas 9; início: -- CONHECIMENTOS[181] / Texto CB1A1[28] / Embora as instituições nacionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 1\")"}
+a-pc-pe-23-c1-2 {"im": 17, "q": 17}
+a-pc-pe-23-c1 {"im": 1, "q": 1}
+a-pc-pe-23-c3-2 {"im": 18, "q": 18}
+f-epe22-a764b {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-epe22-e7301 {"vazio": [60], "vao": [60], "im": 1, "q": 1}
+f-epe22-f410c {"vazio": [69], "vao": [69], "im": 1, "q": 1}
+f-inpe23-1-c597d {"vazio": [41], "vao": [41, 41], "im": 1, "q": 1}
+f-prefcaraguatatuba-3-5e447 {"vazio": [7], "vao": [7, 7], "im": 1, "q": 1}
+f-secad-to-01-dcd7a {"vazio": [46], "vao": [46, 46], "im": 1, "q": 1}
+f-sudene-35189 {"vazio": [51], "vao": [51], "im": 1, "q": 1}
+f-sudene-b884d {"vazio": [63, 65], "vao": [63, 65, 65], "im": 2, "q": 2}
+f-sudene-bef48 {"vazio": [22], "vao": [22], "im": 1, "q": 1}
+f-tjpi-042aa {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-1e1e1 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-32611 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-7ff67 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-807b8 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-81a4e {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-968a8 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-a876e {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-cf952 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+f-tjpi-d4300 {"vazio": [37], "vao": [37, 37], "im": 1, "q": 1}
+tc-df-26-analista {"just": [79], "im": 0, "q": 1}
+f-cbmam21-cfb77 {"vazio": [44], "vao": [44, 44], "im": 1, "q": 1}
+f-prefcaraguatatuba-1-34563 {"vazio": [7], "vao": [7, 7], "im": 1, "q": 1}
+f-prefcaraguatatuba-1-79545 {"vazio": [7], "vao": [7, 7], "im": 1, "q": 1}
+f-prefcaraguatatuba-1-85588 {"vazio": [7], "vao": [7, 7], "im": 1, "q": 1}
+f-prefsjceducacao25-aef20 {"vazio": [49, 56], "vao": [49, 49, 56, 56], "im": 2, "q": 2}
+f-alba-b59f8 {"vazio": [67], "vao": [67], "im": 1, "q": 1}
+f-banestes22-1-29f5a {"vazio": [76], "vao": [76, 76], "im": 1, "q": 1}
+f-cprm-6adae {"vazio": [64], "vao": [64, 64], "im": 1, "q": 1}
+f-inea13-a5029 {"vazio": [62], "vao": [62], "im": 1, "q": 1}
+f-inea13-dadd2 {"vazio": [48], "vao": [48], "im": 1, "q": 1}
+f-seadap22-928a9 {"vazio": [49], "vao": [49, 49], "im": 1, "q": 1}
+f-tjap23-4a93b {"vazio": [49], "vao": [49, 49], "im": 1, "q": 1}
+a-emprel-23-c4-2 {"vazio": [47], "vao": [47, 47], "im": 1, "q": 1}
+pc-pb-2021-delegado {"e": "ValueError(\"leitura: pc-pb-2021-delegado | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 60; último: ; colunas 17; início: Questão 21[51] / Suponha que Alan e Valério tenham sido condenados[28] / criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] 1\")"}
+a-tc-df-23-c2-3 {"im": 1, "q": 1}
+a-tc-df-23-c2 {"im": 7, "q": 7}
+a-tc-df-23-c3-2 {"im": 7, "q": 7}
+a-tc-df-23-c3-3 {"im": 2, "q": 2}
+a-tc-df-23-c3 {"limpo": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF", "im": 11, "q": 11}
+f-alema23-12338 {"vazio": [52], "vao": [52], "im": 1, "q": 1}
+f-alero25-fbf2c {"vazio": [65], "vao": [65, 65], "im": 1, "q": 1}
+f-amazul-07d26 {"vazio": [56], "vao": [56], "im": 1, "q": 1}
+f-prefeituradepaulinia2016-72fe6 {"vazio": [38, 41, 44], "vao": [38, 41, 41, 44, 44], "im": 3, "q": 3}
+f-prefsjc-educacao23-24b89 {"vazio": [45], "vao": [45], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-0e84a {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-146c8 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-14ac6 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-1b7cb {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-21fe1 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-22654 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-29486 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-2beaa {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-314f3 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-37364 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-39ba4 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-53998 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-5fd7d {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-7c25c {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-8b926 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-8c497 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-8c4ab {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-988ac {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-a1da5 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-a7d18 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-b3499 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-b36ae {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-b7a3e {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-be3dd {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c03e2 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c17f5 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c6efd {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c7ea6 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-c85f7 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-d23e3 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-ddc00 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-dfcfa {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-eec98 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-fa638 {"vazio": [22], "vao": [22, 22], "im": 1, "q": 1}
+f-prefvitoria-3-6f92b {"vazio": [44, 47], "vao": [44, 44, 47, 47], "im": 2, "q": 2}
+f-seadap-peritos22-d9814 {"vazio": [32, 41, 47, 59], "vao": [32, 32, 41, 47, 47, 59], "im": 4, "q": 4}
+f-tcerr24-f538b {"vazio": [69], "vao": [69], "im": 1, "q": 1}
+a-seduc-pi-25-professor-c4 {"im": 6, "q": 6}
