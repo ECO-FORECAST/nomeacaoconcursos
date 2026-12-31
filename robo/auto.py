@@ -337,7 +337,7 @@ def materias(diz=print):
     diz('matérias completadas:',n,'de',len(R))
 SAUDE={'Medicina','Enfermagem','Odontologia','Farmácia','Fisioterapia','Fonoaudiologia','Nutrição','Medicina Veterinária','Terapia Ocupacional','Educação Física','Psicologia'}
 JUR={'Direito Administrativo','Direito Constitucional','Direito Civil','Direito Empresarial','Direito Processual Civil','Direito Penal','Direito Processual Penal','Legislação Penal Especial','Direito Tributário','Direito Financeiro','Direito do Trabalho','Direito Previdenciário','Direito Ambiental','Direito Urbanístico','Direito do Consumidor','Direito Eleitoral','Direito da Criança e do Adolescente','Direitos Humanos','Direito Internacional e Cooperação Penal','Legislação de Trânsito'}
-GERAL={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática','Atualidades e Conhecimentos Gerais','Saúde Pública','Conhecimentos Pedagógicos','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos','Disciplina em conferência','Ética no Serviço Público','História','Geografia','Pedagogia','Políticas Públicas','Administração Geral e Pública'}
+GERAIS={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática','Atualidades e Conhecimentos Gerais','Saúde Pública','Conhecimentos Pedagógicos','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos','Disciplina em conferência','Ética no Serviço Público','História','Geografia','Pedagogia','Políticas Públicas','Administração Geral e Pública'}
 PERTO={'Engenharia Civil':{'Engenharia Cartográfica e Geoprocessamento','Arquitetura e Urbanismo','Engenharia de Segurança do Trabalho','Engenharia Ambiental'},'Arquitetura e Urbanismo':{'Engenharia Civil','Direito Urbanístico','Engenharia Cartográfica e Geoprocessamento'},'Contabilidade':{'Auditoria e Controle','Administração Financeira e Orçamentária'},'Economia':{'Estatística','Contabilidade','Administração Financeira e Orçamentária'},'Engenharia Elétrica':{'Física','Tecnologia da Informação'},'Engenharia Mecânica':{'Física'},'Engenharia Química':{'Química','Física'},'Agronomia':{'Biologia'},'Medicina Veterinária':{'Biologia'},'Farmácia':{'Química'},'Arquivologia':{'Biblioteconomia'},'Biblioteconomia':{'Arquivologia'}}
 def coerencia(diz=print):
     """matéria que destoa do cargo só fica com prova: o comando diz, dois termos próprios dela aparecem ou as questões vizinhas são da mesma matéria. Sem prova, volta para a área do cargo."""
@@ -355,7 +355,7 @@ def coerencia(diz=print):
         AR=ar or 'Conhecimentos específicos';s0=next((i for i in range(len(M)) if M[i]==AR and AR in M[i+1:i+2] and M[i:i+6].count(AR)>=min(4,len(M)-i)),0) if esp else 0          # onde começa a parte específica do caderno
         for i,q in enumerate(I):
             m=M[i]
-            if m in GERAL or m==ar or m in PERTO.get(ar,()) or not m or q.get('com'):continue
+            if m in GERAIS or m==ar or m in PERTO.get(ar,()) or not m or q.get('com'):continue
             if not esp and m!='Tecnologia da Informação':continue
             t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);viz=[M[j] for j in range(max(0,i-3),min(len(M),i+4)) if j!=i]
             irm=JUR if m in JUR else {m,'Informática'} if m=='Tecnologia da Informação' else {m};nv=sum(v in irm for v in viz)
@@ -365,7 +365,7 @@ def coerencia(diz=print):
                 fica[m]+=1
                 if random.random()<.004:EF.append(f"{a} #{q['n']} {cg[:40]} | FICOU {m} | {q['q'][:170]!r}")
                 continue
-            c=Counter(v for v in viz if v in GERAL and v not in('Conhecimentos específicos','Disciplina em conferência')).most_common(1)
+            c=Counter(v for v in viz if v in GERAIS and v not in('Conhecimentos específicos','Disciplina em conferência')).most_common(1)
             d=ar or ('Conhecimentos específicos' if esp else 'Disciplina em conferência')
             if i<s0:          # parte básica: nunca vira a área do cargo
                 if m not in('Tecnologia da Informação','Biologia'):continue
