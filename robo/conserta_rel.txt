@@ -1,34 +1,10 @@
-9439 questões em 1273 provas
-9257 fim da linha
-149 faltam as afirmativas
+31 questões em 22 provas
 122 saiu: texto só no caderno que traz a resposta
 39 saiu: depende da figura
-32 alternativas do recorte
+31 alternativas do recorte
 20 saiu: fórmula perdida
 9 saiu: alternativa
 5 buraco na numeração
 4 saiu: fórmula partida
-1 olhar
 1 saiu: enunciado cortado
-1 alternativa cortada
-1 palavras partidas
 
-== faltam as afirmativas
-f-prefeiturademacae24-1-1cabc #33 ' As afirmativas são, respectivamente, F – V – F. V – V – F. V – F – F. F – F – V. V – V – V.'
-f-prefsjc-sa-c3-bade23-b7a3e #56 ' Está correto o que se afirma em I, II e III. I e III, apenas. II e III, apenas. I, apenas. III, apenas.'
-f-fhemig23-fa024 #42 ' Está correto o que se afirma em I, apenas. II, apenas. I e II, apenas. II e III, apenas. I, II e III.'
-f-sesmt23-35b3a #76 ' Está correto o que se afirma em I, apenas. II e III, apenas. I e III, apenas. III, apenas.'
-f-smesaolourencodamata24-1286c #41 ' É correto o que se afirma em: II e IV, apenas. I e II, apenas. I e III, apenas. I, II e III, apenas. I, II, III, IV.'
-f-prefcaraguatatuba-3-15a2a #27 ' Está correto o que se afirma em I, apenas. III, apenas. I e II, apenas. II e III, apenas. I, II e III.'
-f-ebserh24-4-57023 #43 ' Está correto o que se afirma em I, apenas. II, apenas. III, apenas. I e III. I e II.'
-f-cprm-6adae #42 ' Está correto o que se afirma em: I e II, apenas. I e IV, apenas. I, II e IV, apenas. II, III e IV, apenas. I, II, III e IV.'
-f-alero25-22aa6 #71 ' Está correto o que se afirma em I, apenas. II, apenas. I e II, apenas. II e III, apenas. I, II e III.'
-f-sesmt23-531d8 #71 ' Está correto o que se afirma em I e II, apenas. II e III, apenas. I e III, apenas. I, II e III.'
-f-tcepa24-7c0f6 #41 ' Está correto o que se afirma em I, apenas. I e II, apenas. I e III, apenas. II e III, apenas. I, II e III.'
-f-prefsjc-educacao23-f6c77 #38 ' Está correto o que se afirma em: I, apenas. I e II, apenas. I e III, apenas. II e III, apenas. I, II e III.'
-f-cmsp23-1-d5fb9 #71 ' Assinale a opção que indica a relação correta, na ordem apresentada. 3 – 2 – 5 – 4 – 1. 4 – 1 – 2 – 5 – 3. 1 – 3 – 4 – 2 – 5. 2 – 5 – 3 – 1 – 4. 5 – 3 – 1 – 2 – 4.'
-f-prefcaraguatatuba-3-b4201 #58 ' Está correto o que se afirma em II, apenas. I e II, apenas. I e III, apenas. II e III, apenas. I, II e III.'
-== alternativa cortada
-pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
-== palavras partidas
-tc-df-26-analista #79 'n×0,9 n\nx i x i\nx ̅ = ∑ + ∑\nn n\ni=1 i=n×0,9 + 1\n100 70\nx ̅ > 0,9 × n × +0,1 × n × = 97.\nn n\nLogo, x ̅ > 97. O desvio padrão dos preços observados no levantamento é igual a R$ 130.'

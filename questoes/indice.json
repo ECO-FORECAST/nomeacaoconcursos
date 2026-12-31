@@ -18122,6 +18122,23 @@
 "b": 119200
 },
 {
+"arq": "a-sesa-es-13-c70",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em órtese e Prótese",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em órtese e Prótese",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_070_77.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1695600
+},
+{
 "arq": "a-mpu-13-2-c9",
 "nome": "Cebraspe, 2013, Ministério Público da União, Analista do MPU, Medicina, Clínica Médica",
 "banca": "Cebraspe",
@@ -69359,6 +69376,23 @@
 "a-pref-sao-cristovao-se-22-68925"
 ],
 "b": 232200
+},
+{
+"arq": "a-tj-ro-2012-c15",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Fisioterapeuta",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Fisioterapeuta",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_015_22.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1695400
 },
 {
 "arq": "a-petrobras-23-ntj-d0c12",
