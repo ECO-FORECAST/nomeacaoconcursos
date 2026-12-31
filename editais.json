@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-30",
- "hora": "23:37",
+ "hora": "23:56",
  "itens": [
   {
    "esf": "mun",
@@ -357,6 +357,10 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2631/anexos/a152a2c9-442d-4fe2-840a-4ae164a039ef.pdf",
    "tipo": "c",
    "id": "ce-prefeitura-de-santana-do-acarau",
+   "pg": "2027-01-04",
+   "hora": "13h",
+   "prova": "2027-01-31",
+   "prova_m": 1,
    "np": 42
   },
   {
@@ -434,7 +438,8 @@
    "sal": "8.340,33",
    "prova": "2027-02-27",
    "prova_m": 1,
-   "id": "ap-unifap"
+   "id": "ap-unifap",
+   "pg": "2027-01-05"
   },
   {
    "esf": "mun",
@@ -554,6 +559,20 @@
   },
   {
    "esf": "fed",
+   "uf": "GO",
+   "org": "UFG (Faculdade de História)",
+   "cargos": "Professor substituto (História Moderna e das Américas)",
+   "de": "2026-12-21",
+   "ate": "2027-01-06",
+   "banca": "UFG",
+   "pag": "https://historia.ufg.br/n/207160-faculdade-de-historia-ufg-abre-processo-seletivo-para-professor-substituto-na-area-de-historia-moderna-e-das-americas",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "hora": "14h",
+   "id": "go-ufg-faculdade-de-historia"
+  },
+  {
+   "esf": "fed",
    "uf": "PI",
    "org": "Universidade Federal do Delta do Parnaíba",
    "cargos": "Professor",
@@ -581,8 +600,24 @@
    "cr": 700,
    "id": "df-defensoria-publica-do-df",
    "sal": "11.514,95",
+   "pg": "2027-01-08",
+   "hora": "23h59",
    "prova": "2027-02-21",
    "np": 46
+  },
+  {
+   "esf": "mun",
+   "uf": "MS",
+   "org": "Prefeitura de Bandeirantes (Educação)",
+   "cargos": "Professor",
+   "de": "2027-01-05",
+   "ate": "2027-01-07",
+   "banca": "Prefeitura",
+   "pag": "https://bandeirantes.ms.gov.br/v2/2026/12/22/prefeitura-de-bandeirantes-altera-edital-do-processo-seletivo-para-contratacao-de-professores-temporarios/",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "cr": 1,
+   "id": "ms-prefeitura-de-bandeirantes-educacao"
   },
   {
    "esf": "mun",
@@ -600,7 +635,8 @@
    "sal": "13.881,85",
    "prova": "2027-02-14",
    "prova_m": 1,
-   "id": "sp-prefeitura-de-birigui"
+   "id": "sp-prefeitura-de-birigui",
+   "hora": "23h59"
   },
   {
    "esf": "mun",
@@ -613,6 +649,10 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf",
    "tipo": "c",
    "id": "sc-prefeitura-de-chapeco",
+   "pg": "2027-01-07",
+   "hora": "13h",
+   "prova": "2027-02-14",
+   "prova_m": 1,
    "np": 59
   },
   {
@@ -637,6 +677,9 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/361/concursos/2595/anexos/e2789e51-4d01-4902-a314-34b5286eb5f5.pdf",
    "tipo": "c",
    "id": "pb-prefeitura-de-gurjao",
+   "hora": "13h",
+   "prova": "2027-02-21",
+   "prova_m": 1,
    "np": 38
   },
   {
@@ -668,7 +711,30 @@
    "id": "rn-prefeitura-de-jucurutu",
    "cargos": "Odontólogo",
    "sal": "2.200,00",
-   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada.",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
+  },
+  {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de Lavrinhas",
+   "cargos": "Professor e monitor de transporte",
+   "de": "2026-12-09",
+   "ate": "2027-01-07",
+   "banca": "Instituto INDEC",
+   "pag": "https://lavrinhas.sp.gov.br/noticias/geral/prefeitura-de-lavrinhas-abre-processo-seletivo-com-inscricoes-vao-de-9-de-dezembro-a-7-de-janeiro",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "vagas": "1",
+   "cr": 1,
+   "sal": "4.501,05",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "hora": "23h59",
+   "prova_m": 1,
+   "id": "sp-prefeitura-de-lavrinhas"
   },
   {
    "esf": "mun",
@@ -681,6 +747,7 @@
    "pag": "https://concursos.furb.br/concurso/589-prefeitura-municipal-de-major-gercino-concurso-publico",
    "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/698a11f4-864c-4b58-b36f-d526ed4d3891.pdf",
    "tipo": "c",
+   "pg": "2027-01-08",
    "id": "sc-prefeitura-de-major-gercino",
    "prova": "2027-01-31",
    "np": 7
@@ -701,7 +768,8 @@
    "sal": "6.285,82",
    "prova": "2027-01-24",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-pinhais"
+   "id": "pr-prefeitura-de-pinhais",
+   "pg": "2027-01-08"
   },
   {
    "esf": "mun",
@@ -719,7 +787,8 @@
    "sal": "9.862,30",
    "prova": "2027-01-24",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-pinhais-2"
+   "id": "pr-prefeitura-de-pinhais-2",
+   "pg": "2027-01-08"
   },
   {
    "esf": "mun",
@@ -737,7 +806,8 @@
    "sal": "21.415,26",
    "prova": "2027-01-24",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-pinhais-3"
+   "id": "pr-prefeitura-de-pinhais-3",
+   "pg": "2027-01-08"
   },
   {
    "esf": "mun",
@@ -768,7 +838,10 @@
    "id": "rn-prefeitura-de-santana-do-serido",
    "cargos": "Odontólogo",
    "sal": "2.183,09",
-   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada.",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -780,7 +853,10 @@
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/153/",
    "tipo": "c",
-   "id": "pe-prefeitura-de-sao-caetano"
+   "id": "pe-prefeitura-de-sao-caetano",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -876,7 +952,12 @@
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/192/",
    "tipo": "c",
-   "id": "pe-prefeitura-de-custodia"
+   "id": "pe-prefeitura-de-custodia",
+   "pg": "2027-01-08",
+   "hora": "14h",
+   "prova": "2027-01-24",
+   "cr": 819,
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -910,7 +991,9 @@
    "sal": "5.130,00",
    "prova": "2027-01-31",
    "prova_m": 1,
-   "id": "to-prefeitura-de-guarai"
+   "id": "to-prefeitura-de-guarai",
+   "pg": "2027-01-08",
+   "hora": "17h"
   },
   {
    "esf": "mun",
@@ -941,7 +1024,9 @@
    "tipo": "c",
    "id": "rs-prefeitura-de-vitoria-das-missoes",
    "hora": "13h",
-   "pg": "2027-01-08"
+   "pg": "2027-01-08",
+   "prova": "2027-02-28",
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -959,7 +1044,8 @@
    "sal": "1.700,00",
    "prova": "2027-01-31",
    "prova_m": 1,
-   "id": "ms-prefeitura-de-costa-rica"
+   "id": "ms-prefeitura-de-costa-rica",
+   "pg": "2027-01-11"
   },
   {
    "esf": "mun",
@@ -985,7 +1071,11 @@
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/202/",
    "tipo": "s",
-   "id": "pe-prefeitura-de-petrolandia-educacao"
+   "id": "pe-prefeitura-de-petrolandia-educacao",
+   "pg": "2027-01-11",
+   "prova": "2027-01-15",
+   "vagas": "150",
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -1067,6 +1157,7 @@
    "sal": "18.950,52",
    "pg": "2027-01-12",
    "jur": 1,
+   "hora": "23h",
    "prova": "2027-02-28",
    "np": 29
   },
@@ -1085,6 +1176,10 @@
    "cr": 968,
    "id": "df-confef-conselho-de-educacao-fisica",
    "sal": "9.350,00",
+   "pg": "2027-01-12",
+   "hora": "23h",
+   "prova": "2027-03-07",
+   "prova_m": 1,
    "np": 20
   },
   {
@@ -1102,6 +1197,10 @@
    "cr": 204,
    "id": "sp-coren-sp-conselho-de-enfermagem",
    "sal": "10.692,00",
+   "pg": "2027-01-12",
+   "hora": "23h",
+   "prova": "2027-03-07",
+   "prova_m": 1,
    "np": 14
   },
   {
@@ -1148,6 +1247,7 @@
    "tipo": "s",
    "cr": 1,
    "desde": "2026-12-27",
+   "pg": "2027-01-12",
    "id": "sc-furb-universidade-regional-de-blumenau-edital-007",
    "prova": "2027-01-31"
   },
@@ -1165,8 +1265,27 @@
    "tipo": "s",
    "cr": 1,
    "desde": "2026-12-29",
+   "pg": "2027-01-12",
    "id": "sc-furb-universidade-regional-de-blumenau-edital-008",
    "prova": "2027-01-31"
+  },
+  {
+   "esf": "est",
+   "uf": "SC",
+   "org": "Instituto do Meio Ambiente de Santa Catarina (IMA)",
+   "cargos": "Analista e assistente de controle e fiscalização ambiental, analista de controle administrativo",
+   "de": "2027-01-05",
+   "ate": "2027-01-11",
+   "banca": "FURB",
+   "pag": "https://www.ima.sc.gov.br/ima-suspende-temporariamente-inscricoes-do-concurso-publico-e-divulga-novo-cronograma/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "18",
+   "cr": 1,
+   "sal": "12.300,00",
+   "pg": "2027-01-12",
+   "obs": "As inscrições foram suspensas e reabrem em 05/01/2027. Confira a data da prova no cronograma da banca.",
+   "id": "sc-instituto-do-meio-ambiente-de-santa-catarina-ima"
   },
   {
    "esf": "fed",
@@ -1178,6 +1297,21 @@
    "pag": "https://concursos.marinha.mil.br/",
    "tipo": "s",
    "id": "br-marinha-do-brasil"
+  },
+  {
+   "esf": "mun",
+   "uf": "AC",
+   "org": "Prefeitura de Cruzeiro do Sul (Educação)",
+   "cargos": "Professor, nutricionista, intérprete de Libras, mediador de aluno, agente administrativo e outros",
+   "de": "2027-01-04",
+   "ate": "2027-01-11",
+   "banca": "Decorp",
+   "pag": "https://www.cruzeirodosul.ac.gov.br/publicacoes-transparencia/pss-n%C2%B00022026-semedel",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "cr": 1,
+   "hora": "23h59",
+   "id": "ac-prefeitura-de-cruzeiro-do-sul-educacao"
   },
   {
    "esf": "mun",
@@ -1195,7 +1329,8 @@
    "sal": "2.220,94",
    "prova": "2027-01-24",
    "prova_m": 1,
-   "id": "sp-prefeitura-de-sao-roque"
+   "id": "sp-prefeitura-de-sao-roque",
+   "pg": "2027-01-12"
   },
   {
    "esf": "mun",
@@ -1262,7 +1397,8 @@
    "sal": "5.250,80",
    "prova": "2027-01-31",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-mandaguacu"
+   "id": "pr-prefeitura-de-mandaguacu",
+   "pg": "2027-01-13"
   },
   {
    "esf": "mun",
@@ -1474,6 +1610,8 @@
    "jur": 1,
    "pg": "2027-01-15",
    "ed": "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf",
+   "prova": "2027-02-28",
+   "prova_m": 1,
    "np": 69
   },
   {
@@ -1501,7 +1639,8 @@
    "banca": "IGEDUC",
    "pag": "https://igeduc.selecao.net.br/informacoes/197/",
    "tipo": "s",
-   "id": "pe-prefeitura-de-bonito-saude"
+   "id": "pe-prefeitura-de-bonito-saude",
+   "vagas": "198"
   },
   {
    "esf": "mun",
@@ -1535,7 +1674,8 @@
    "sal": "3.731,00",
    "prova": "2027-02-14",
    "prova_m": 1,
-   "id": "sc-prefeitura-de-riqueza"
+   "id": "sc-prefeitura-de-riqueza",
+   "pg": "2027-01-15"
   },
   {
    "esf": "mun",
@@ -1549,6 +1689,7 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/f404bc90-4b34-4868-9cae-b781d597523a.pdf",
    "tipo": "c",
    "id": "es-prefeitura-de-santa-teresa",
+   "hora": "23h59",
    "prova": "2027-02-14",
    "np": 49
   },
@@ -1672,6 +1813,8 @@
    "prova_m": 1,
    "ed": "https://www.fateccacu.edu.br/static/docs/concursos/inaciolandia/edital-001-2026.pdf",
    "id": "go-prefeitura-e-camara-de-inaciolandia",
+   "pg": "2027-01-20",
+   "hora": "23h59",
    "np": 18
   },
   {
@@ -1690,7 +1833,8 @@
    "sal": "8.770,89",
    "prova": "2027-02-14",
    "prova_m": 1,
-   "id": "sc-prefeitura-de-lajeado-grande"
+   "id": "sc-prefeitura-de-lajeado-grande",
+   "pg": "2027-01-18"
   },
   {
    "esf": "mun",
@@ -1762,7 +1906,8 @@
    "sal": "16.976,47",
    "prova": "2027-01-31",
    "prova_m": 1,
-   "id": "sp-prefeitura-de-borborema"
+   "id": "sp-prefeitura-de-borborema",
+   "hora": "23h59"
   },
   {
    "esf": "mun",
@@ -1804,6 +1949,8 @@
    "cr": 356,
    "id": "pe-crc-pe-conselho-de-contabilidade",
    "sal": "4.908,39",
+   "pg": "2027-01-20",
+   "hora": "23h",
    "prova": "2027-04-04",
    "np": 22
   },
@@ -1912,6 +2059,7 @@
    "pag": "https://concursos.furb.br/concurso/592-prefeitura-municipal-de-itapema-concurso-publico-edital-no",
    "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/592/anexos/d5dac62b-72a8-45fe-9878-df7a85eb5756.pdf",
    "tipo": "c",
+   "pg": "2027-01-22",
    "id": "sc-prefeitura-de-itapema",
    "prova": "2027-02-21",
    "np": 19
@@ -2003,6 +2151,10 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf",
    "tipo": "c",
    "desde": "2026-12-27",
+   "pg": "2027-01-25",
+   "hora": "23h59",
+   "vagas": "97",
+   "cr": 55,
    "id": "ma-prefeitura-de-sambaiba",
    "prova": "2027-03-06",
    "np": 42
@@ -2021,6 +2173,7 @@
    "ed": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
    "tipo": "c",
    "jur": 1,
+   "hora": "18h",
    "id": "br-anpd",
    "np": 23
   },
@@ -2134,7 +2287,8 @@
    "sal": "2.500,00",
    "prova": "2027-02-21",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-mandaguacu-2"
+   "id": "pr-prefeitura-de-mandaguacu-2",
+   "pg": "2027-01-27"
   },
   {
    "esf": "mun",
@@ -2152,7 +2306,8 @@
    "sal": "9.354,62",
    "prova": "2027-02-21",
    "prova_m": 1,
-   "id": "pr-prefeitura-de-mandaguacu-3"
+   "id": "pr-prefeitura-de-mandaguacu-3",
+   "pg": "2027-01-28"
   },
   {
    "esf": "mun",
@@ -2339,6 +2494,27 @@
    "id": "sp-consorcio-de-saude-conisca"
   },
   {
+   "esf": "mun",
+   "uf": "SC",
+   "org": "Prefeitura de Balneário Camboriú",
+   "cargos": "Guarda municipal",
+   "de": "2027-01-05",
+   "ate": "2027-02-03",
+   "banca": "FURB",
+   "pag": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "90",
+   "cr": 1,
+   "sal": "3.768,23",
+   "pg": "2027-02-04",
+   "prova": "2027-02-28",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/595/anexos/fe04cced-9b57-4f58-8af2-4e523f36d6f5.pdf",
+   "prova_m": 1,
+   "id": "sc-prefeitura-de-balneario-camboriu",
+   "np": 8
+  },
+  {
    "esf": "fed",
    "uf": "BR",
    "org": "Banco Central do Brasil",
@@ -2375,6 +2551,20 @@
    "np": 8
   },
   {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Laranjal",
+   "cargos": "",
+   "de": "2027-01-06",
+   "ate": "2027-02-04",
+   "banca": "IBGP",
+   "pag": "https://camaralaranjal.mg.gov.br/concurso-publico-edital-no-01-2026/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "hora": "16h",
+   "id": "mg-camara-de-laranjal"
+  },
+  {
    "esf": "fed",
    "uf": "MG",
    "org": "IF Sudeste MG",
@@ -2387,6 +2577,7 @@
    "ed": "https://anexos-r2.selecao.net.br/uploads/422/concursos/193/anexos/2888a0ca-2960-4132-a5af-70964f815033.pdf",
    "tipo": "c",
    "id": "mg-if-sudeste-mg",
+   "hora": "23h59",
    "prova": "2027-03-21",
    "np": 28
   },
@@ -2404,6 +2595,7 @@
    "ed": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
    "tipo": "c",
    "jur": 1,
+   "pg": "2027-02-05",
    "id": "br-receita-federal",
    "prova": "2027-03-21",
    "np": 17
@@ -2452,7 +2644,10 @@
    "pag": "https://www.institutoaocp.org.br/concursos/725",
    "ed": "https://arquivos-site.institutoaocp.org.br/publicacoes/ee814583-51b8-425b-babc-8faed03ca293.pdf",
    "tipo": "c",
-   "id": "pr-prefeitura-de-sao-jose-dos-pinhais"
+   "id": "pr-prefeitura-de-sao-jose-dos-pinhais",
+   "pg": "2027-02-12",
+   "prova": "2027-04-04",
+   "prova_m": 1
   },
   {
    "esf": "mun",
@@ -2504,7 +2699,8 @@
    "sal": "2.376,00",
    "prova": "2027-03-14",
    "prova_m": 1,
-   "id": "pe-prefeitura-de-gloria-do-goita"
+   "id": "pe-prefeitura-de-gloria-do-goita",
+   "hora": "12h"
   },
   {
    "esf": "mun",
@@ -2618,6 +2814,45 @@
   },
   {
    "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Piedade do Rio Grande",
+   "cargos": "Agente comunitário de saúde e agente de combate às endemias",
+   "de": "2027-01-27",
+   "ate": "2027-02-25",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/549-pm-de-piedade-do-rio-grande-processo-seletivo-publico-para",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "vagas": "5",
+   "sal": "3.242,00",
+   "pg": "2027-02-26",
+   "prova": "2027-03-21",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/549/anexos/5dde6370-1dc5-432f-bbdf-deca74886d5e.pdf",
+   "prova_m": 1,
+   "id": "mg-prefeitura-de-piedade-do-rio-grande",
+   "np": 8
+  },
+  {
+   "esf": "mun",
+   "uf": "BA",
+   "org": "Prefeitura de Serrinha",
+   "cargos": "Médico, assistente social, fiscal de rendas, professor, guarda municipal, agente de trânsito e outros",
+   "de": "2027-01-11",
+   "ate": "2027-02-28",
+   "banca": "IPGE",
+   "pag": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "180",
+   "cr": 106,
+   "pg": "2027-03-01",
+   "prova": "2027-03-21",
+   "prova_m": 1,
+   "id": "ba-prefeitura-de-serrinha"
+  },
+  {
+   "esf": "mun",
    "uf": "PI",
    "org": "Prefeitura de Parnaíba",
    "cargos": "Guarda Civil Municipal",
@@ -2634,6 +2869,27 @@
    "prova": "2027-04-11",
    "prova_m": 1,
    "id": "pi-prefeitura-de-parnaiba"
+  },
+  {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Itamonte",
+   "cargos": "Contador, controlador interno, agente de contratação, auxiliar de serviços gerais e zelador",
+   "de": "2027-02-03",
+   "ate": "2027-03-04",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/550-cm-de-itamonte-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "5",
+   "sal": "4.000,00",
+   "pg": "2027-03-05",
+   "prova": "2027-03-28",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/550/anexos/2de7c694-6233-48d9-ae04-a8e3be3e2eb4.pdf",
+   "prova_m": 1,
+   "id": "mg-camara-de-itamonte",
+   "np": 6
   },
   {
    "esf": "mun",
@@ -2656,6 +2912,48 @@
    "id": "go-prefeitura-de-silvania"
   },
   {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Cambuí",
+   "cargos": "Advogado",
+   "de": "2027-02-04",
+   "ate": "2027-03-08",
+   "banca": "ABCP",
+   "pag": "https://abcp.selecao.net.br/informacoes/2880/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "1",
+   "cr": 1,
+   "sal": "7.884,82",
+   "prova": "2027-04-18",
+   "hora": "23h59",
+   "jur": 1,
+   "ed": "https://anexos-r2.selecao.net.br/uploads/567/concursos/2880/anexos/8a92e8eb-9051-4e98-b850-39427803b07b.pdf",
+   "prova_m": 1,
+   "id": "mg-prefeitura-de-cambui",
+   "np": 12
+  },
+  {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Passa Quatro",
+   "cargos": "Almoxarife, bombeiro, motorista, auxiliar de serviços gerais e outros",
+   "de": "2027-02-04",
+   "ate": "2027-03-08",
+   "banca": "ABCP",
+   "pag": "https://abcp.selecao.net.br/informacoes/2879/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "sal": "16.524,85",
+   "pg": "2027-03-09",
+   "prova": "2027-04-11",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/567/concursos/2879/anexos/c67f872f-89dd-4959-8f5a-1b7c27a87674.pdf",
+   "prova_m": 1,
+   "id": "mg-prefeitura-de-passa-quatro",
+   "np": 27
+  },
+  {
    "esf": "est",
    "uf": "DF",
    "org": "Secretaria de Educação do DF",
@@ -2671,6 +2969,7 @@
    "vagas": "2.650",
    "cr": 7954,
    "pg": "2027-03-09",
+   "hora": "23h",
    "prova": "2027-05-16",
    "np": 53
   },
@@ -2707,6 +3006,26 @@
    "id": "mg-prefeitura-de-extrema",
    "prova": "2027-04-18",
    "np": 64
+  },
+  {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Pedra do Indaiá",
+   "cargos": "Contador legislativo, agente administrativo e auxiliar de serviços gerais",
+   "de": "2027-02-22",
+   "ate": "2027-03-23",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/547-cm-de-pedra-do-indaia-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "3",
+   "pg": "2027-03-24",
+   "prova": "2027-04-18",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/547/anexos/829f4fe2-d18c-4455-a091-c238fee29968.pdf",
+   "prova_m": 1,
+   "id": "mg-camara-de-pedra-do-indaia",
+   "np": 7
   },
   {
    "esf": "fed",

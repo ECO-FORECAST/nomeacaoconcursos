@@ -28999,5 +28999,816 @@
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/342/concursos/595/anexos/fe04cced-9b57-4f58-8af2-4e523f36d6f5.pdf": {
+"v": 5,
+"tam": 120572,
+"leis": [
+"cpp",
+"cf",
+"ctb",
+"l8069",
+"l10741",
+"l13146",
+"l13022",
+"l8112"
+],
+"falta": [
+"Lei 11.689/2008",
+"Lei municipal 3.029/2009",
+"Lei Complementar municipal 104/2024"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Direito Penal",
+"Direito Processual Penal",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Odontologia",
+"Políticas Públicas",
+"Psicologia",
+"Fonoaudiologia"
+],
+"prova": "2027-02-28",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/140/concursos/550/anexos/2de7c694-6233-48d9-ae04-a8e3be3e2eb4.pdf": {
+"v": 5,
+"tam": 24515,
+"leis": [
+"cf",
+"l12305",
+"ctb",
+"l14133",
+"l4320",
+"lc101"
+],
+"falta": [
+"Lei municipal 2.781/2026",
+"Decreto 10.540/2020",
+"Lei Complementar estadual 102/2008"
+],
+"mat": [
+"Contabilidade",
+"Informática",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+"cg": {
+"c": {
+"": {
+"leis": [
+"cf",
+"l12305"
+],
+"falta": [],
+"mat": [
+"Informática",
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+]
+}
+},
+"g": [
+[
+"Auxiliar de Serviços Gerais",
+"",
+[
+"l12305"
+],
+[
+"Conhecimentos específicos"
+],
+[
+"Lei municipal 2.781/2026"
+]
+],
+[
+"Zelador",
+"",
+[
+"ctb"
+],
+[
+"Conhecimentos específicos"
+],
+[
+"Lei municipal 2.781/2026"
+]
+],
+[
+"Agente de Contratação",
+"",
+[
+"l14133"
+],
+[
+"Conhecimentos específicos"
+],
+[
+"Lei municipal 2.781/2026"
+]
+],
+[
+"Contador",
+"",
+[
+"cf",
+"l4320",
+"lc101",
+"l14133"
+],
+[
+"Contabilidade",
+"Conhecimentos específicos"
+],
+[
+"Decreto 10.540/2020",
+"Lei Complementar estadual 102/2008",
+"Lei municipal 2.781/2026"
+]
+],
+[
+"Controlador Interno",
+"",
+[
+"cf",
+"lc101",
+"l14133"
+],
+[
+"Conhecimentos específicos"
+],
+[
+"Lei Complementar estadual 102/2008",
+"Lei municipal 2.781/2026"
+]
+]
+]
+},
+"prova": "2027-03-28",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/567/concursos/2879/anexos/c67f872f-89dd-4959-8f5a-1b7c27a87674.pdf": {
+"v": 5,
+"tam": 122712,
+"leis": [
+"l13709",
+"l9394",
+"l12527",
+"l8069",
+"l13146",
+"l13005",
+"l8080",
+"l8142",
+"cf",
+"l11105",
+"l11343",
+"ctn",
+"lc116",
+"lc123",
+"lc214",
+"l8137",
+"lc101",
+"l10741",
+"l9504",
+"l9610",
+"l4320",
+"l14133",
+"l8429",
+"l12846",
+"l13019",
+"l7498",
+"d94406"
+],
+"falta": [
+"Portaria 2.488/2011",
+"Decreto-lei 938/1969",
+"Lei 11.889/2008",
+"Lei 14.572/2023",
+"Lei 5.081/1966",
+"Lei 8.234/1991",
+"Lei 12.842/2013"
+],
+"mat": [
+"Direito Tributário",
+"Contabilidade",
+"Informática",
+"Estatística",
+"Conhecimentos específicos",
+"Raciocínio Lógico",
+"Língua Portuguesa",
+"Matemática",
+"Serviço Social",
+"Saúde Pública",
+"Odontologia",
+"Comunicação Social",
+"Políticas Públicas",
+"Fisioterapia",
+"Enfermagem",
+"Geografia",
+"Inteligência"
+],
+"cg": {
+"c": {
+"": {
+"leis": [
+"l13709"
+],
+"falta": [],
+"mat": [
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática"
+]
+},
+"f": {
+"leis": [],
+"falta": [],
+"mat": [
+"Língua Portuguesa",
+"Matemática"
+]
+},
+"m": {
+"leis": [],
+"falta": [],
+"mat": [
+"Conhecimentos específicos",
+"Raciocínio Lógico",
+"Língua Portuguesa",
+"Matemática"
+]
+},
+"s": {
+"leis": [],
+"falta": [],
+"mat": [
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+]
+}
+},
+"g": [
+[
+"Auxiliar Administrativo",
+"s",
+[],
+[
+"Estatística"
+],
+[]
+],
+[
+"Auxiliar de Desenvolvimento da Educação",
+"s",
+[
+"l9394"
+],
+[],
+[]
+],
+[
+"Escriturário",
+"s",
+[
+"l12527",
+"l13709"
+],
+[
+"Informática"
+],
+[]
+],
+[
+"Professor",
+"s",
+[
+"l9394",
+"l8069",
+"l13146",
+"l13005"
+],
+[
+"Matemática"
+],
+[]
+],
+[
+"Técnico de Enfermagem",
+"s",
+[
+"l8080",
+"l8142",
+"cf",
+"l11105",
+"l11343"
+],
+[
+"Enfermagem"
+],
+[]
+],
+[
+"Fiscal Tributário",
+"s",
+[
+"ctn",
+"lc116",
+"lc123",
+"lc214",
+"l8137",
+"lc101",
+"l13709"
+],
+[
+"Direito Tributário",
+"Contabilidade",
+"Inteligência"
+],
+[]
+],
+[
+"Assistente Social",
+"s",
+[
+"l8069",
+"l10741",
+"l8080",
+"l8142"
+],
+[
+"Serviço Social",
+"Políticas Públicas"
+],
+[
+"Portaria 2.488/2011"
+]
+],
+[
+"Enfermeiro",
+"s",
+[
+"l8080",
+"l8142",
+"cf",
+"l11105",
+"l11343"
+],
+[
+"Saúde Pública",
+"Enfermagem"
+],
+[]
+],
+[
+"Engenheiro",
+"s",
+[],
+[],
+[]
+],
+[
+"Professor de Educação Física",
+"s",
+[
+"l9394",
+"l13005",
+"l8069",
+"cf"
+],
+[],
+[]
+],
+[
+"Fisioterapeuta",
+"s",
+[],
+[
+"Fisioterapia"
+],
+[
+"Decreto-lei 938/1969"
+]
+],
+[
+"Assessor de Comunicação",
+"s",
+[
+"cf",
+"l9504",
+"l12527",
+"l13709",
+"l9610"
+],
+[
+"Comunicação Social"
+],
+[]
+],
+[
+"Controlador Interno",
+"s",
+[
+"l4320",
+"lc101",
+"l14133",
+"l8429",
+"l12846",
+"l13019",
+"l12527",
+"l13709"
+],
+[
+"Contabilidade"
+],
+[]
+],
+[
+"Auxiliar de Saúde Bucal do PSF",
+"s",
+[],
+[],
+[
+"Lei 11.889/2008"
+]
+],
+[
+"Técnico em Enfermagem do PSF",
+"s",
+[
+"l8080",
+"l8142",
+"l7498",
+"d94406"
+],
+[
+"Enfermagem"
+],
+[]
+],
+[
+"Dentista do PSF",
+"s",
+[
+"l8080",
+"l8142"
+],
+[
+"Odontologia"
+],
+[
+"Lei 14.572/2023",
+"Lei 5.081/1966"
+]
+],
+[
+"Enfermeiro do PSF",
+"s",
+[
+"l8080",
+"l8142",
+"l7498",
+"d94406"
+],
+[
+"Enfermagem"
+],
+[]
+],
+[
+"Nutricionista do PSF",
+"s",
+[
+"l8080",
+"l8142"
+],
+[],
+[
+"Lei 8.234/1991"
+]
+],
+[
+"Médico do PSF",
+"s",
+[
+"l8080",
+"l8142"
+],
+[],
+[
+"Lei 12.842/2013"
+]
+],
+[
+"Médica",
+"s",
+[],
+[],
+[]
+],
+[
+"Almoxarife",
+"s",
+[],
+[],
+[]
+],
+[
+"Auxiliar de Serviços Básicos - Asb",
+"s",
+[],
+[],
+[]
+],
+[
+"Auxiliar de Serviços Gerais",
+"s",
+[],
+[],
+[]
+],
+[
+"Bombeiro",
+"s",
+[],
+[],
+[]
+],
+[
+"Coveiro",
+"s",
+[],
+[],
+[]
+],
+[
+"Motorista",
+"s",
+[],
+[],
+[]
+],
+[
+"Operador de Eta",
+"s",
+[],
+[],
+[]
+],
+[
+"Pedreiro",
+"s",
+[],
+[],
+[]
+]
+]
+},
+"prova": "2027-04-11",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/140/concursos/547/anexos/829f4fe2-d18c-4455-a091-c238fee29968.pdf": {
+"v": 5,
+"tam": 27907,
+"leis": [
+"cf",
+"cmg",
+"l13709",
+"l12527",
+"l4320",
+"lc101",
+"l14133"
+],
+"falta": [
+"Lei Complementar municipal 34/2025",
+"Lei municipal 276/1992",
+"Decreto 10.540/2020",
+"Lei Complementar estadual 102/2008"
+],
+"mat": [
+"Direitos Humanos",
+"Contabilidade",
+"Informática",
+"Estatística",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia",
+"Ética no Serviço Público"
+],
+"cg": {
+"c": {
+"": {
+"leis": [
+"cf",
+"cmg",
+"l13709"
+],
+"falta": [
+"Lei Complementar municipal 34/2025"
+],
+"mat": [
+"Direitos Humanos",
+"Informática",
+"Estatística",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia",
+"Ética no Serviço Público"
+]
+}
+},
+"g": [
+[
+"Agente Administrativo",
+"",
+[
+"l12527",
+"l13709",
+"cf"
+],
+[
+"Conhecimentos específicos",
+"Ética no Serviço Público"
+],
+[
+"Lei Complementar municipal 34/2025",
+"Lei municipal 276/1992"
+]
+],
+[
+"Contador Legislativo",
+"",
+[
+"cf",
+"l4320",
+"lc101",
+"l14133"
+],
+[
+"Contabilidade",
+"Conhecimentos específicos"
+],
+[
+"Lei Complementar municipal 34/2025",
+"Decreto 10.540/2020",
+"Lei Complementar estadual 102/2008"
+]
+]
+]
+},
+"prova": "2027-04-18",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/140/concursos/549/anexos/5dde6370-1dc5-432f-bbdf-deca74886d5e.pdf": {
+"v": 5,
+"tam": 74894,
+"leis": [
+"l8159",
+"l13709",
+"cf",
+"l11350",
+"l9795",
+"l8080",
+"l8142",
+"d7508"
+],
+"falta": [
+"Decreto 3.927/2001",
+"Lei 11.350/2006",
+"Portaria 2.436/2017"
+],
+"mat": [
+"Direitos Humanos",
+"Estatística",
+"Conhecimentos específicos",
+"Raciocínio Lógico",
+"Língua Portuguesa",
+"Matemática",
+"Políticas Públicas"
+],
+"cg": {
+"c": {
+"": {
+"leis": [
+"l8159",
+"l13709",
+"cf",
+"l11350"
+],
+"falta": [
+"Decreto 3.927/2001"
+],
+"mat": [
+"Políticas Públicas"
+]
+}
+},
+"g": [
+[
+"Agente de Combate às",
+"",
+[],
+[
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática"
+],
+[]
+],
+[
+"Agente Comunitário de Saúde (ACS)",
+"",
+[
+"l11350"
+],
+[
+"Conhecimentos específicos"
+],
+[]
+],
+[
+"Agente de Combate às Endemias (ACE)",
+"",
+[
+"cf",
+"l9795",
+"l11350",
+"l8080",
+"l8142",
+"d7508",
+"l13709"
+],
+[
+"Direitos Humanos",
+"Estatística",
+"Conhecimentos específicos",
+"Raciocínio Lógico",
+"Língua Portuguesa",
+"Matemática"
+],
+[
+"Lei 11.350/2006",
+"Portaria 2.436/2017"
+]
+]
+]
+},
+"prova": "2027-03-21",
+"nl": 984,
+"em": "2026-12-30"
+},
+"https://anexos-r2.selecao.net.br/uploads/567/concursos/2880/anexos/8a92e8eb-9051-4e98-b850-39427803b07b.pdf": {
+"v": 5,
+"tam": 50008,
+"leis": [
+"l13709",
+"dl4657",
+"cdc",
+"cpc",
+"l8069",
+"l8212",
+"l8742",
+"l4320",
+"cf",
+"l14133",
+"cfl",
+"l9605"
+],
+"falta": [
+"Lei municipal 1.438/1998",
+"Lei municipal 2.109/2009"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direito Civil",
+"Direito Processual Civil",
+"Direito Penal",
+"Direito Processual Penal",
+"Direito Previdenciário",
+"Direito Financeiro",
+"Direito Tributário",
+"Direito Ambiental",
+"Direito do Trabalho",
+"Conhecimentos específicos",
+"Direito da Criança e do Adolescente",
+"Direito Urbanístico"
+],
+"prova": "2027-04-18",
+"nl": 984,
+"em": "2026-12-30"
 }
 }
