@@ -1,37 +1,35 @@
-17 questões em 14 provas
+293 questões em 16 provas
+166 recorte a conferir
+134 caderno sem espaço entre as palavras
 122 saiu: texto só no caderno que traz a resposta
 39 saiu: depende da figura
 20 saiu: fórmula perdida
-13 buraco na numeração
-12 fórmula perdida
-11 olhar
 9 saiu: alternativa
 7 fórmula partida
+5 buraco na numeração
 4 saiu: fórmula partida
-4 recorte a conferir
-2 palavras partidas
 1 saiu: enunciado cortado
 1 alternativa vazia ou repetida
 1 alternativa cortada
+1 palavras partidas
 
 == alternativa vazia ou repetida
 a-emprel-23-c4-2 #47 ' Se uma mensagem de texto encriptada for enviada de um usuário para um usuário pela Internet, utilizando um sistema   '
-== palavras partidas
-tc-df-26-analista #79 'n×0,9 n\nx i x i\nx ̅ = ∑ + ∑\nn n\ni=1 i=n×0,9 + 1\n100 70\nx ̅ > 0,9 × n × +0,1 × n × = 97.\nn n\nLogo, x ̅ > 97. O desvio padrão dos preços observados no levantamento é igual a R$ 130.'
-a-seduc-pi-25-professor-c4 #31 'xicana las palabras ‹‹Nacieron›› y ‹‹amaneció›› se encuentran, respectivamente, en pretérito perfecto y futuro perfecto. futuro y condicional. subjuntivo y pretérito. imperativo y pluscuamperfecto. presente e imperfecto.'
-== fórmula perdida
-f-tjpi-d4300 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-807b8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-81a4e #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-042aa #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-inea13-a5029 #62 ' Para estimar o parâmetro \uf06c\uf020de uma distribuição Poisson, uma amostra aleatória X₁ , X₂ , ..., X₁₀₀ , de tamanho 100, foi obser‐     '
-f-alero25-fbf2c #65 ' Se X₁ , X₂ ,..., X n é uma amostra aleatória simples de uma distribuição Normal com média \uf06d e variância \uf073 2 , então a variável 𝑋 𝑖 − \uf06d     '
-f-tjpi-cf952 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-1e1e1 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-968a8 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-7ff67 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-32611 #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
-f-tjpi-a876e #37 ' Para estimar o valor da diferença A\uf02d B , Tales diminuiu o valor     '
+== caderno sem espaço entre as palavras
+a-seed-pr-20-professor-f8a1f #4 'ual a los agricultores locales y extranjeros. entiende que la gastronomía no debe caminar junto a la miseria. buscaalcanzarunaestéticagastronómicaperuana. pretendealcanzarelplacergastronómicoindependientemente delaética.'
+a-seduc-pi-25-professor-c11 #50 's devolutivos aos estudantesarespeito desuasproduções,paraqueelespossam verificar seuserrose suaevolução nadisciplina,éa principal característicadaavaliaçãodotipo formativa. somativa. institucional. diagnóstica. escrita.'
+a-seed-pr-20-professor-f8a1f #29 'ada delosotros,unaidentidadexclusivaparasímismo,siesquese pudierarealizartalcosa”,deltexto4A3-II,laconjunción “si” introduceunaoración exclamativa. condicional. interrogativaindirecta. hipotética-comparativa. completiva.'
+a-seed-se-25-professor-c10 #58 'petirloqueescucha paraformarhábitoslingüísticos,comoatravésdeejerciciosdedrill,concorreccióninmediatadeerrores. métodoaudiolingual métodosilencioso métodosugestopedia métodogramáticaytraducción métodorespuestafísicatotal'
+a-seduc-pi-25-professor-c4 #28 'es,escorrectoinferir deltexto4A2-Ique esunaformadeinvadirlaprivacidaddelaspersonas. loevitan,especialmentefrentealosextranjeros. esmuyparecidoalaformadeserdelosbrasileños. entodaEuropaesigual. esmuynormalparalosturistas.'
+a-seduc-pi-25-professor-c11 #47 ' Aavaliaçãoescolarque,utilizadaparaaatribuiçãodenotaou menção,prescindedemensuraroaprendizadoecumpreapenaso papeldeselecionarédenominada qualitativa. formativa. classificatória. contínua. reguladora.'
+a-seduc-pi-25-professor-c11 #41 'o valor de 23,5°C. de temperatura mínima apresenta como moda o valor de 24,5°C. da variação entre a temperatura máxima e mínima em cadadiatemcomomediana15,5°C. de temperatura máxima apresenta como moda o valor de 39,0°C.'
+a-seduc-pi-25-professor-c11 #23 ' Assinale a opção em que consta corretamente o conjunto correspondenteàsoluçãodainequaçãox2–4|x|+3≤0. [− −1] [1,3] [1,3] [− ] −∞ ] −∞1] [1 ∞'
+a-seed-pr-20-professor-f8a1f #30 ' Eneltexto4A3-III,laexpresiónconjuntiva“yaque”en“yaque es la razón por la cual acudió a la Justicia”, representa un significado condicional. adversativo. consecutivo. causal. definalidad.'
+a-seed-pr-20-professor-f8a1f #1 ' De acuerdo con el texto 4A1-I, actualmente la gastronomía peruanasecaracterizaporsu falsificación. sencillez. adulteración. refinamiento. antigüedad.'
+a-seduc-pi-25-professor-c11 #39 ' Escolhendo-seumalunodogrupode200alunosmencionadosno texto11A3-IIdeformaaleatória,aprobabilidadedeessealuno nãogostardematemáticaenãoteratingidoonívelmínimode conhecimentoéiguala 60%. 15%. 24%. 25%. 40%.'
+a-seduc-pi-25-professor-c4 #46 'dosesemconexãocomarealidadedosalunos. desconsiderarosconhecimentospréviosdosalunos. priorizar as avaliações somativas realizadas no ambiente escolar. ignorar a participação ativa dos alunos na construção do conhecimento.'
+a-sesi-sp-23-d801a #45 ' Assinaleaopçãoqueapresentaduasdoençassexualmentetransmissíveis. clamídiaeancilostomose hepatiteBetricomoníase herpesgenitaleáscaris botulismoegonorreia cóleraesífilis'
+a-seed-pr-20-professor-f8a1f #20 'do por Que, sin perjuicios sintácticos y semánticos. En la oración “Sólo el tenor Rafael Ribero Silva y yo podíamos entender”, el verbo “podíamos” puede ser reemplazado por podía, sin perjuicios sintácticos y semánticos.'
 == fórmula partida
 f-epe22-f410c #69 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
 f-epe22-e7301 #60 ' Considere uma amostra aleatória de n variáveis X₁ , X₂ , ..., X n , normalmente distribuídas com média μ e variância σ² . Considere 𝑇̅ 1 ∑     '
@@ -42,3 +40,5 @@ f-prefsjc-educacao23-24b89 #45 ' 𝑛     '
 f-prefsjceducacao25-aef20 #56 ' 30−2𝑥     '
 == alternativa cortada
 pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
+== palavras partidas
+tc-df-26-analista #79 'n×0,9 n\nx i x i\nx ̅ = ∑ + ∑\nn n\ni=1 i=n×0,9 + 1\n100 70\nx ̅ > 0,9 × n × +0,1 × n × = 97.\nn n\nLogo, x ̅ > 97. O desvio padrão dos preços observados no levantamento é igual a R$ 130.'

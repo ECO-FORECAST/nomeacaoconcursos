@@ -1,21 +1,23 @@
-2 questões voltaram, 0 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+0 questões voltaram, 250 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
 
 
 ERROS
 
 
 RELATO
-f-tjap23-4a93b {"vazio": [49], "im": 0, "q": 1}
-a-tce-es-12-auditorcontroleexterno-55c26 {}
-a-agsus-26-rd-c25 {}
-a-seduc-pi-25-professor-c4 {}
-a-sesau-al-26-c14 {"ok": 4}
-a-tj-se-14-servidor-c19 {}
-a-tj-se-14-servidor-c20 {}
-a-mp2010-c5 {}
-f-pcrj21-04-bf99a {"im": 1, "q": 1}
-a-cgm-porto-velho-ro-26-3a7f2 {}
-a-ihb-df-18-c7-2 {}
-a-ihb-df-18-bd1f3 {}
-a-pc-df-24-adm-c17 {}
-a-seduc-al-17-a6923 {}
+a-seed-pr-20-professor-b7c03 {"ok": 19, "im": 13, "q": 13}
+a-seed-pr-20-professor-f8a1f {"ok": 1, "im": 31, "q": 31}
+a-tce-es-12-auditorcontroleexterno-55c26 {"im": 15, "q": 15}
+a-tce-es-12-auditorcontroleexterno-c5 {"im": 3, "q": 3}
+a-seduc-pi-25-professor-c11 {"ok": 8, "im": 27, "q": 27}
+a-seduc-pi-25-professor-c4 {"im": 28, "q": 28}
+a-seed-se-25-professor-c10 {"im": 20, "q": 20}
+a-sesi-sp-23-d801a {"ok": 1, "im": 9, "q": 9}
+a-tcu2011-c1-2 {"im": 15, "q": 15}
+a-tcu2011-c1 {"im": 18, "q": 18}
+a-tcu2011-c2-2 {"im": 14, "q": 14}
+a-tcu2011-c3-2 {"im": 14, "q": 14}
+a-tjdft-15-servidor-c1 {"im": 4, "q": 4}
+a-tjdft-15-servidor-c15 {"im": 12, "q": 12}
+a-brb2011-c2 {"im": 27, "q": 27}
+a-mpu2010-c26 {"ok": 14}
