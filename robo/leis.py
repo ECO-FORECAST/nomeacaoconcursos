@@ -144,6 +144,7 @@ def diag(nome,L,it,pr,txt):
 # falhas da própria página do Planalto, conferidas uma a uma
 FIX={'Decreto-lei 1.027/1939':[(r'(?s)Este texto não substitui.*','Este texto não substitui o publicado no DOU')],'Lei 5.010/1966':[(r'(?m)^\W*Art\. 75\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 75\.)','')],
      'Decreto 9.579/2018':[(r'(?m)^\W*Art\. 89\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 89\.)','')],
+     'Lei 6.739/1979':[(r'Art\. 8oA\s+A União','Art. 8º-A. A União'),(r'Art\. 8o([A-Z])\b\.?',r'Art. 8º-\1.')],
      'Lei 9.615/1998':[(r'Arts\. 60 a arts\. 81','Arts. 60 a 81')],
      'Decreto 1.901/1996':[(r'(?m)^\W*(A Comissão Parlamentar Conjunta é o órgão)',r'Artigo 22\n\1')],
      'Lei 6.683/1979':[(r'(?m)^(\W*)Arts\. 4º e 5º (\(Revogad)os( pela[^\n]*)',r'\1Art. 4º \2o\3\n\1Art. 5º \2o\3')],

@@ -70,7 +70,14 @@ def cnn(W,L0):
         if n and W[k].startswith('⟦'):
             j=next((j for j in range(k+1,min(k+60,len(W))) if nu(W[j])),None)
             if j and nu(W[j])==n:k=j;continue          # a redação nova vem logo abaixo
-        O.append(re.sub(r'^(\W*Art\. ?\d+)\s?[–‑](?=[A-Z])',r'\1-',W[k]));k+=1
+        l=re.sub(r'^(\W*Art\. ?\d+)\s?[–‑](?=[A-Z])',r'\1-',W[k]);k+=1
+        # aspas que sobraram do provimento que alterou o código
+        if l.count('"')%2 and '”' in l and '“' not in l:l=l.replace('"','“')
+        l=re.sub(r'\s*\(NR\)','',l)
+        if l.count('“')>l.count('”') or l.count('"')%2 and l[:1]=='"':l=re.sub(r'^["“]\s*','',l)
+        if l.count('”')>l.count('“'):l=re.sub(r'\s*”(?=[^”]*$)','',l)
+        if l.count('"')%2:l=re.sub(r'\s*"(?=[^"]*$)','',l)
+        O.append(l)
     viv={nu(l) for l in O if nu(l)};R={}
     for l in L0:
         n=nu(l)
