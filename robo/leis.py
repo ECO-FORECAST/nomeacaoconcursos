@@ -410,7 +410,7 @@ def main():
             for rb in(False,True):
                 try:
                     if lid=='com':
-                        T1=T[:T.upper().rfind('TÍTULO ÚNICO')];G1=aspas(prep(T1));it=ler(G1,ini=r'^\W*Art\.? ?457\b',log=lambda *a:0,rubricas=rb);pr=[]
+                        T1=T[:T.upper().rfind('TÍTULO ÚNICO')];z3=[m.start() for m in re.finditer(r'PARTE\s+TERCEIRA',T1.upper())];T1=T1[:z3[-1]] if z3 else T1;G1=aspas(prep(T1));it=ler(G1,ini=r'^\W*Art\.? ?457\b',log=lambda *a:0,rubricas=rb);pr=[]
                     else:it,pr,q,av=processa(T,rub=rb)
                 except Exception as e:it,pr=None,[repr(e)[:90]]
                 D={x['n']:x for x in it or [] if 'n' in x};c={n:nm(''.join(x['t'])) for n,x in D.items()};df=[n for n in a if a[n]!=c.get(n) and n[0].isdigit()];nv=[n for n in c if n not in a and n[0].isdigit()]
@@ -438,6 +438,16 @@ def main():
         b.close()
     auditoria(S)
     open('robo/leis_diag.txt','w').write('\n'.join(DIAG))
+    # Código Comercial (31/12): só a Parte Segunda (arts. 457 a 796) vale; saem as quebras (797 a 913) e o Título Único
+    S['leis']=[l for l in S['leis'] if l['id']!='comtu']
+    for G in S['grupos']:G['itens']=[i for i in G['itens'] if i[3]!='comtu']
+    if os.path.exists('lei-comtu.json'):os.remove('lei-comtu.json')
+    fc=next((l for l in S['leis'] if l['id']=='com'),None)
+    if fc:
+        J=json.load(open('lei-com.json'));k=next((i for i,x in enumerate(J['itens']) if re.match(r'PARTE TERCEIRA',x.get('t','') if isinstance(x.get('t'),str) else '')),None)
+        if k:
+            J['itens']=J['itens'][:k];json.dump(J,open('lei-com.json','w'),ensure_ascii=False,separators=(',',':'));w=ficha('com',fc['sigla'],fc['nome'],fc['url'],J['itens'],'',dia);fc.update(n=w['n'],fx=w['fx'],sx=w['sx']);rel.append(f"COMERCIAL: {fc['n']} artigos {fc['fx']}")
+        fc['aviso']='Só a Parte Segunda (arts. 457 a 796), sobre o comércio marítimo, continua em vigor. A Parte Primeira foi revogada pelo Código Civil de 2002, e a Parte Terceira, sobre quebras, deu lugar à legislação de falências.'
     # sai do site a lei que saiu da lista
     ids={{'L':'l','C':'lc','I':'dl','D':'d','M':'mp','E':'ec'}[c[0]]+str(int(c[1:].split('/')[0])) for L in Q.values() for c,_ in L};ids={ALIAS.get(x,x) for x in ids}
     for x in [x['id'] for x in S['leis'] if x.get('conf') and not x.get('tipo') and x['id'] not in ids]:
