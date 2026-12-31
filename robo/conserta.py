@@ -15,6 +15,14 @@ LS=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
 CORTADA=re.compile(r'\b(?:de|da|do|que|e|a|o|os|as|em|para|com|por|um|uma|ao|à|no|na|pelo|pela|se)\s*$')
 SOLTAS=re.compile(r'(?<!\S)(?<!\d )[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
 COLADAS=re.compile(r'(?<![\w-])[a-zà-ú]{25,}(?![\w-])|[a-zà-ú]{3},[a-zà-ú]{4,}[a-zà-ú,]{6,}')
+IMPOS=re.compile(r'\b(?:em (?:entre|de|com|em|sob)|de (?:de|com|para que)|com (?:com|de)|para (?:para|em)|(?:no|na|nos|nas) (?:em|com|entre|para)|por (?:por|em)|entre (?:de|em)|([a-zà-ú]{4,}) \1)\s+[a-zà-ú]')
+def partido(q):
+    """linha do caderno que foi parar no lugar errado: comando que acaba no meio, preposições que não combinam"""
+    tx=(q.get('tx') or '').strip()
+    if not q.get('o') and len(tx)>20 and re.search(r'[a-zà-ú]$',tx) and re.search(r'julgue|acerca|respeito|rela[çc]',tx,re.I):return 'comando partido'
+    t=re.sub(r'[“"‘\'«][^”"’\'»]{0,80}[”"’\'»]','X',q['q'])
+    if q.get('o') is None and IMPOS.search(t):return 'palavras fora do lugar'
+    return ''
 def denso(q):
     """caderno que perdeu os espaços: palavras compridas demais em média"""
     w=re.sub(r'\S*(?:www|http|@|/|\\|_)\S*','',LS(q)).split()
@@ -35,6 +43,7 @@ def suspeita(q,serie=False):
     if o is None and len(q['q'])<30:return 'enunciado curto'
     if o and CORTADA.search(o[-1]) and len(o[-1])>25:return 'alternativa cortada'
     if serie=='a' and auto.JM.search(t) and not re.search(r'[;{}]|\*\(|/\*',t):return 'justificativa no texto'
+    if serie=='a' and partido(q):return partido(q)
     if len(COLADAS.findall(re.sub(r'\S*(?:www|http|@|/|\\|_)\S*','',t)))>(0 if serie=='a' else 1):return 'palavras coladas'
     if len(SOLTAS.findall(t))>3 and len(SOLTAS.findall(t))/max(1,len(t.split()))>.03:return 'palavras partidas'
     if not q.get('pg') and auto.FIG.search(q['q']) and not re.search(r'\b(?:tabela|quadro)\b',q['q'],re.I) and not q.get('tx'):return 'figura faltando'

@@ -369,6 +369,36 @@ def conta(q):
     """conta de matemática básica: todas as alternativas são números e o enunciado não fala de lei nem de saúde"""
     o=q.get('o') or [];t=q['q']
     return len(o)>=4 and all(NUMO.match(x or '') for x in o) and len(t)>50 and bool(CONTA.search(t)) and not NCONTA.search((q.get('tx') or '')[-600:]+' '+t)
+def revisa(diz=print):
+    """segunda opinião da matéria: modelo treinado nas outras provas; troca só quando ele tem certeza e a matéria marcada é improvável. robo/revisa.txt: teste (só relatório) ou vale"""
+    modo=open('robo/revisa.txt').read().strip() if os.path.exists('robo/revisa.txt') else ''
+    if not modo:return
+    import numpy as np,materia,random
+    from collections import Counter
+    from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
+    from sklearn.linear_model import SGDClassifier
+    X=[];Y=[];K=[];GR=[]
+    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+        g=int(hashlib.sha1(re.sub(r'-[0-9a-z]+$','',f[9:-5]).encode()).hexdigest(),16)%3
+        for i,q in enumerate(json.load(open(f))['itens']):X.append(materia.txt(q));Y.append(q.get('m') or materia.DUV);K.append((f,i,q['n'],bool(q.get('com')),bool(q.get('im'))));GR.append(g)
+    V=HashingVectorizer(ngram_range=(1,2),n_features=2**20,alternate_sign=False,strip_accents='unicode',norm=None,binary=True);M=TfidfTransformer(sublinear_tf=True).fit_transform(V.transform(X));Y=np.array(Y);GR=np.array(GR)
+    C=Counter(Y);bom=np.array([C[y]>=150 and y not in('Conhecimentos específicos',materia.DUV) for y in Y]);T=Counter();EX=[];MU={}
+    for g in range(3):
+        tr=np.where((GR!=g)&bom)[0];c=SGDClassifier(loss='modified_huber',alpha=3e-5,max_iter=10,class_weight='balanced',random_state=1,n_jobs=-1).fit(M[tr],Y[tr]);te=np.where(GR==g)[0];P=c.predict_proba(M[te]);cl=list(c.classes_)
+        P=P/np.maximum(P.sum(1,keepdims=True),1e-9)
+        for z,k in enumerate(te):
+            j=int(P[z].argmax());p=float(P[z,j]);m=Y[k];pm=float(P[z,cl.index(m)]) if m in cl else 0
+            if p>=.9 and pm<.02 and cl[j]!=m and not K[k][3] and len(X[k])>110:
+                T[(m,cl[j])]+=1;MU.setdefault(K[k][0],{})[K[k][1]]=cl[j];EX.append(f"{K[k][0][9:-5]} #{K[k][2]} | {m} > {cl[j]} {p:.2f} | {X[k][:230]!r}")
+        diz('revisão da matéria: parte',g,'pronta')
+    if modo=='vale':
+        for f,d in MU.items():
+            J=json.load(open(f))
+            for i,m in d.items():
+                q=J['itens'][i];q['m']=m
+                for k in('s','sr','w'):q.pop(k,0)
+            json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    random.shuffle(EX);open('robo/revisa_rel.txt','w').write(f'{modo}: {len(EX)} de {len(X)}\n'+'\n'.join(f'{n} {a} > {b}' for (a,b),n in T.most_common(120))+'\n\n'+'\n'.join(EX[:260]));diz('revisão da matéria:',modo,len(EX))
 def matematica(diz=print):
     """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
     import random
@@ -538,6 +568,7 @@ def junta():
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
         for q in J['itens']:
+            if q.get('tx') and re.match(r'(?:CONHECIMENTOS|ESPECÍFICOS|BÁSICOS|COMPLEMENTARES|GERAIS|ESPECIALIZADOS)\s',q['tx']):q['tx']=re.sub(r'^(?:(?:CONHECIMENTOS|ESPECÍFICOS|BÁSICOS|COMPLEMENTARES|GERAIS|ESPECIALIZADOS|E|--?)\s+)+(?=[A-ZÀ-Ú][a-zà-ú ])','',q['tx']);mu=1
             if q.get('im') or q.get('pg'):          # o texto da questão com imagem aparece nas listas e na busca: sem símbolo perdido
                 t0=(q.get('tx'),q['q']);b=q['q'].replace('<R>','').replace('<L>','')
                 if RUIMT.search(b):b=re.split(RUIMT,b)[0].strip(' ,.;:(=');b=b+' […]' if len(b)>24 else 'Questão com fórmula: veja a imagem do caderno.'
@@ -563,6 +594,8 @@ def junta():
     except Exception as e:print('matemática: não rodou',repr(e)[:300])
     try:coerencia()
     except Exception as e:print('coerência: não rodou',repr(e)[:300])
+    try:revisa()
+    except Exception as e:print('revisão: não rodou',repr(e)[:300]);open('robo/revisa_rel.txt','w').write('ERRO '+repr(e))
     try:assuntos_todos()
     except Exception as e:print('assuntos: não rodou',repr(e)[:300])
     provas.indice()
