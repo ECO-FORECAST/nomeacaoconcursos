@@ -79,6 +79,7 @@ def pede():
         if a not in L:C['fora da lista: '+a]+=1;return
         if str(n) not in P.setdefault(a,{}):P[a][str(n)]=m;C[m]+=1;ex and EX.setdefault(m,[]).append(f'{a} #{n} {ex[:220]!r}')
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set()
+    SA_=json.load(open('robo/conserta_semalt.json')) if os.path.exists('robo/conserta_semalt.json') else {}
     AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set()
     if os.path.exists('questoes/numeros.json'):
         for a in json.load(open('questoes/numeros.json')):
@@ -103,6 +104,7 @@ def pede():
         if a not in AL:
             for q in I:
                 if q.get('im') and q.get('o'):poe(a,q['n'],'alternativas do recorte')
+        for n in SA_.get(a,[]):poe(a,n,'alternativas do recorte')
         cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
         for q in I:
             if cola and not q.get('im') and a[:2]=='a-':poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
@@ -217,6 +219,7 @@ def le(i,n):
     P=json.load(open('robo/conserta_pede.json'));L=fichas();os.makedirs('saida',exist_ok=True);tmax=int(os.environ.get('TMAX') or 6000);R={}
     D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
     lote=int(os.environ.get('LOTE') or 9999);D=D[::max(1,len(D)//lote)][:lote] if lote<9999 else D
+    SA=json.load(open('robo/conserta_semalt.json')) if os.path.exists('robo/conserta_semalt.json') else {}
     for a in D:
         if time.time()-T0>tmax:break
         f=L[a];r={};S=[];J=[]
@@ -258,10 +261,13 @@ def le(i,n):
                     d=None
                     if ME and not inteiro(tr,PG,NA):          # o recorte tem de mostrar até a última alternativa
                         v=next((v for v in(vao(RC,x,0),vao(RC,x,1)) if v and inteiro(v,PG,NA)),None) if not alheio and not ju else None
+                        if not v and f['_k'] in 'am' and not alheio and not ju:          # letras desenhadas: vale o vão até a questão seguinte
+                            h=lambda t:sum(b[4]-b[2] for b in t or []);k=max((vao(RC,x,0),vao(RC,x,1)),key=h);v=k if h(k)>=h(tr)-2 and h(k)>40 else None
+                            if v:r.setdefault('olho',[]).append(x)
                         if v:tr=v;r.setdefault('alt',[]).append(x)
                         else:r.setdefault('semalt',[]).append(x)
                         if m=='alternativas do recorte' and not v:continue
-                    elif m=='alternativas do recorte':r['ok']=r.get('ok',0)+1;continue
+                    elif m=='alternativas do recorte' and x not in SA.get(a,[]):r['ok']=r.get('ok',0)+1;continue
                     if tr:
                         try:d=provas.imagem('/tmp/pdf.pdf',tr,f'{pasta}/{x}.webp')
                         except Exception as e:r['ie']=repr(e)[:120]

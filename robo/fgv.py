@@ -163,14 +163,23 @@ for n in('direito notarial e registral','direito registral e notarial','direito 
 for n in('nocoes gerais de direito e formacao humanistica','formacao humanistica','nocoes gerais de direito e de formacao humanistica','teoria geral do direito e formacao humanistica'):MAT[n]='Teoria do Direito e Formação Humanística'
 titulo=lambda t:MAT.get(re.sub(r'^(?:nocoes|legislacao|elementos) (?:de|do) (?=direito)|^(?:bloco|modulo|parte|prova) [ivx\d]+\W*','',re.sub(r'\s+',' ',sem(t))).strip(' :-–.'),'') or ('História' if re.match(r'historia\b',sem(t)) else 'Geografia' if re.match(r'geografia\b',sem(t)) else '')
 REC={}
+RODA=re.compile(r'P[áa]gina|\bTipo\b|\bFGV\b|Funda[çc][ãa]o Getulio|\bCor [A-Z]|N[íi]vel (?:M[ée]dio|Superior|Fundamental)|^\W*\d{1,3}\W*$|Prova |Concurso|Realiza[çc][ãa]o',re.I)
 def itens(pdf,N,NA):
     """questões do caderno, com a posição de cada uma (para o recorte)"""
     I=[];cur=None;cmd=[];n=0;m='';EV=[];COL=[];uc=None;alt=0;yp=None;fb=0;paginas=provas.palavras(pdf);H=[]
     for W,P in paginas[1:9]:H+=[round(w[3]-w[1],1) for w in P if len(w[4])>3 and 60<w[1]<780]
     H.sort();cor=H[len(H)//2] if H else 9
     for W,P in paginas[1:]:
-        P=[w for w in P if 54<(w[1]+w[3])/2<788]
+        TD=P;P=[w for w in P if 54<(w[1]+w[3])/2<788]
         if not P:continue
+        # nos cadernos antigos a última alternativa fica abaixo do limite, colada no rodapé
+        FM=[790,790]
+        for c in(0,1):
+            ls=provas.linhas([w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]);u=ls[-1][0] if ls else 0
+            for y,l in provas.linhas([w for w in TD if 788<=(w[1]+w[3])/2<826 and ((w[0]+w[2])/2>=W/2)==bool(c)]):
+                t=' '.join(w[4] for w in l)
+                if y-u>cor*1.9 or RODA.search(t):break
+                P=P+l;u=y;FM[c]=max(FM[c],max(w[3] for w in l)+2)
         V=[]
         for _,l in provas.linhas(P):
             a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2]
@@ -180,7 +189,7 @@ def itens(pdf,N,NA):
         for c in((0,) if uma else (0,1)):
             C=[w for w in P if uma or ((w[0]+w[2])/2>=W/2)==bool(c)]
             if not C:continue
-            col=provas.linhas(C);xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-6,54,(W if c or uma else W/2-2) if c or uma else W/2-2,790));yp=None;fb=51
+            col=provas.linhas(C);xs=sorted(l[0][0] for _,l in col);L=xs[len(xs)//12];ci=len(COL);COL.append((C[0][5],L-6,54,(W if c or uma else W/2-2) if c or uma else W/2-2,max(FM) if uma else FM[c]));yp=None;fb=51
             for y,l in col:
                 x=l[0][0]-L;t=' '.join(w[4] for w in l);h=max(w[3]-w[1] for w in l);y0=min(w[1] for w in l);gap=(y-yp) if yp is not None else 0;yp=y;f0=fb;fb=max(w[3] for w in l)
                 if h>cor*1.32 and len(t)<110 and x<120 and not re.match(r'\(?[A-E]\)',t):
