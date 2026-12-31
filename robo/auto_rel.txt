@@ -1,5 +1,5 @@
 faxina: {}
-7974 na lista, 7984 lidas, 6834 aprovadas, 387917 questões, 26696 com recorte do caderno, 43908 com a página do caderno, 7982 na leitura nova
+7974 na lista, 7984 lidas, 6835 aprovadas, 387957 questões, 26696 com recorte do caderno, 43908 com a página do caderno, 7982 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
@@ -95,7 +95,6 @@ a-agsus-26-rd-c28 |                                                GABARITO DEFI
 a-agsus-26-rd-c47 |                                                GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C47 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão '
 a-slu-df-19-c19 |  51 Na intervenção do assistente social, predominam as[28] / atribuições de natureza técnico-operativas, em detrimento[46] / das competências ético-políticas.[46] / JUSTIFICATIVA - ERRADO. Na intervenção do assistente social,[46] / as dimensões em que se articulam o trabalho do assistente so[46]'] 1
 a-agsus-26-rd-c39 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C39 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestã'
-a-caesb-24-c23 | sobrou pouco: 5
 a-agsus-26-rd-c56 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C56 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestã'
 a-agsus-26-rd-c58 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C58 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão d'
 a-agsus-26-rd-c13 |                                                 GABARITO DEFINITIVO\n\n                                                    -- BLOCO II | C13 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gest'
@@ -1117,4 +1116,4 @@ a-mpu2010-c18 | iços das organizações. Ou se[46] / 4 é o fermento do crescim
 a-prosaude2010-c43 | a-prosaude2010-c43 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-agsus-25-ec-6017e | GABARITO DEFINITIVO\n\nBLOCO 1 | CB2\nPROVA DE CONHECIMENTOS BÁSICOS\n\nCurso: Agência Brasileira de Apoio à Gestão do SUS EC\n\n\n\n                              COM BASE NO DECRETO N.º 11.790/2023, QUE DISPÕE SOBRE A AGSUS,\n ITEM 1                       JULGUE O PRÓXIMO ITEM.\n GABARITO: CERTO  '
 a-pc-df-13-escrivao-9b640 | / CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADA[75] / NO CARGO DE ESCRIVÃO DE POLÍCIA[211] / RELAÇÃO DAS IMPUGNAÇÕES DO EDITAL Nº 1 – PCDF/2013[153] / 1 DEFERIDAS[42] / SUBITEM 6.4.8.2, ALÍNEA “A” – DEFERIMENTO[42] / Em face da impugnação apresentada, a alínea terá nova redaçã[42]'] 1
-a-tj-se-14-servidor-c19 | ucedida m
+a-tj-se-14-servidor-c19 | ucedida missão Shenzhou VII,[46] / 4 o paí

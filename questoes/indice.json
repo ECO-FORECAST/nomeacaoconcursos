@@ -3093,7 +3093,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_26_ANALISTA/arquivos/BB944FA3732B1F6F5889F7859FCC55102A3578FEEE6071D64911BB7B45393E18.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 109,
+"total": 115,
 "b": 545000
 },
 {
@@ -12806,6 +12806,26 @@
 "uf": "Goiás",
 "total": 20,
 "b": 1056000
+},
+{
+"arq": "a-caesb-24-c23",
+"nome": "Cebraspe, 2025, Caesb (Saneamento do Distrito Federal), Técnico de Sistemas de Saneamento, Técnico Eletrônico",
+"banca": "Cebraspe",
+"org": "Caesb (Saneamento do Distrito Federal)",
+"ano": 2025,
+"dt": "2025-07-23",
+"cargo": "Técnico de Sistemas de Saneamento, Técnico Eletrônico",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CAESB_24",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_023_00_Com%20Justificativas_OK.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Distrito Federal",
+"total": 40,
+"bas": [
+"a-caesb-24-ed145"
+],
+"b": 469000
 },
 {
 "arq": "a-coren-se-21-c1",
