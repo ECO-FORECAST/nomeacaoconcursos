@@ -96,7 +96,7 @@ def seq(col,ci,fim):
         fim[:]=[ci,max(w[3] for w in l)]
 def junta(a,b):return a+b if re.search(r'\w-$',a) and re.match(r'[a-zà-ú]',b) else (a+' '+b).strip()
 def itens_ce(pdf,N,n=0):
-    I=[];cmd=[];cur=None;rec=0;EV.clear();topo=lambda l:min(w[1] for w in l);fim=[-1,0];ini=lambda ci,l:fim[1]+4 if fim[0]==ci and fim[1]+4<topo(l)+3 else topo(l) if fim[0]==ci else COLM[ci][3]+3
+    I=[];cmd=[];cur=None;rec=0;N0=n;EV.clear();topo=lambda l:min(w[1] for w in l);fim=[-1,0];ini=lambda ci,l:fim[1]+4 if fim[0]==ci and fim[1]+4<topo(l)+3 else topo(l) if fim[0]==ci else COLM[ci][3]+3
     CO=list(colunas(pdf));mg=lambda col:(lambda xs:min(x for x in xs if x>xs[max(0,len(xs)//25)]-3))(sorted(l[0][0] for _,l in col))
     J=any('JUSTIFICATIVA' in w[4] for col in CO for _,l in col for w in l)   # caderno com a justificativa da banca: a margem vale para o caderno todo
     ML=[min([mg(col) for col in CO if (mg(col)>200)==bool(k)] or [0]) for k in(0,1)]
@@ -106,6 +106,8 @@ def itens_ce(pdf,N,n=0):
         for y,l in seq(col,ci,fim):
             x=l[0][0]-L;t=' '.join(w[4] for w in l)
             if l is col[0][1] and cur is not None and not re.search(r'[.?!”"]$',cur['q']) and not re.match(r'\d+$',l[0][4]):cur['q']=junta(cur['q'],t);continue
+            if x<7 and n==N0+1 and len(I)==1 and l[0][4]==str(n) and cur is None and len(l)>1 and l[1][0]-l[0][2]>1.5 and not re.search(r'[.?!”"]$',I[0]['q']):
+                I.clear();n-=1;EV[:]=[e for e in EV if e[0]!='i']          # o "1" de antes era o número da linha do texto, não a questão
             if x<7 and l[0][4]==str(n+1) and (len(l)==1 or l[1][0]-l[0][2]>1.5) and n<N:
                 n+=1;cur={'n':n,'tx':'\n'.join(cmd),'q':' '.join(w[4] for w in l[1:])};I.append(cur);EV.append(('i',n,ci,topo(l)))
                 if len(l)>1:rec=l[1][0]-L
@@ -295,7 +297,15 @@ def indice():
         import nomes;o=nomes.IGUAL.get(p['org'])
         if o:p['nome']=p['nome'].replace(p['org'],o);p['org']=o
         s=f"questoes/{p['arq']}.json"
-        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs','ler')}|{'total':len(json.load(open(s))['itens'])})
+        if os.path.exists(s):ix.append({k:v for k,v in p.items() if k not in('n','tipo','gab','partes','ini','olha','v','geral','pula','just','ok','gabs','ler','gd')}|{'total':len(json.load(open(s))['itens'])})
+    # prova em dois cadernos: a ficha da específica diz qual caderno básico a completa
+    try:
+        import basica
+        C,F=basica.casa(ix,{p['arq']:[q['n'] for q in json.load(open(f"questoes/{p['arq']}.json"))['itens']] for p in ix if p['banca']=='Cebraspe'},{p['arq']:p.get('gd') or '' for p in L})
+        for p in ix:
+            if p['arq'] in C:p['bas']=C[p['arq']]
+        open('robo/basica_rel.txt','w').write(f'{len(C)} provas completadas com o caderno básico; {len(F)} sem par\n'+'\n'.join(F));diz('básicas:',len(C),'casadas;',len(F),'sem par')
+    except Exception as e:diz('básicas: não rodou',repr(e)[:200])
     # número fixo de cada questão (Q100201): a prova ganha uma faixa de 200 e nunca mais muda; questão = faixa + número no caderno
     NU=json.load(open('questoes/numeros.json')) if os.path.exists('questoes/numeros.json') else {};pr=NU.pop('_',100000)
     for p in sorted(ix,key=lambda p:(p['ano'],p.get('dt') or '',p['arq'])):

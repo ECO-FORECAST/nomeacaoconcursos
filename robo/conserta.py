@@ -10,6 +10,7 @@ def fichas():
         if os.path.exists(a):
             for f in json.load(open(a)):L.setdefault(f['arq'],{**f,'_k':k})
     return L
+LING=('Língua Portuguesa','Língua Inglesa','Língua Espanhola')
 LS=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
 CORTADA=re.compile(r'\b(?:de|da|do|que|e|a|o|os|as|em|para|com|por|um|uma|ao|à|no|na|pelo|pela|se)\s*$')
 SOLTAS=re.compile(r'(?<!\S)(?<!\d )[b-df-hj-np-tv-zç](?=\s+[a-zà-ú]{1,}\b)')
@@ -93,7 +94,10 @@ def sem_just(TR,PG,ME):
         for y,l in provas.linhas(W):
             t=' '.join(w[4] for w in l)
             if re.match(r'\(?E\)?(?:\s|$)',t):alt=True
-            if CJ.search(t) and alt:corta=min(w[1] for w in l)-1;break
+            if CJ.search(t) and alt:
+                k=next((w for w in l if re.fullmatch(r'\(?E\)?',w[4])),None) if ME and re.match(r'\(?E\)?\s',t) else None;ab=[w[1] for w in l if k and w[1]>k[1]+3]
+                if k and not ab:return None          # a justificativa começa na mesma linha da alternativa E
+                corta=(min(ab) if k else min(w[1] for w in l))-1;break
             if CJ.search(t):return None
         if corta is None:o.append((pg,x0,y0,x1,y1));continue
         if corta-y0>8:o.append((pg,x0,y0,x1,corta))
@@ -149,7 +153,7 @@ def le(i,n):
                     t=z['tx'];k=t.rfind('*/');t=t[k+2:].strip(' -–\n') if k>=0 else t;z['tx']='' if auto.JM.search(t) or len(t)<70 and not re.search(r'[.:;,?]',t) else t
                     if z.get('o'):z['o'][-1]=auto.JN.sub('',auto.JE.sub('',auto.JT.sub('',auto.JC.sub('',z['o'][-1])))).strip()
                     z['q']=re.split(r'\s*\bJUSTIFICATIVA',z['q'])[0].strip()
-                T=z['tx'];dep=bool(auto.DETX.search(z['q']) or auto.SEMTX.search(z['q']+' '+T[-300:]));alheio=bool(auto.CITA.search(T)) or dep and (len(T)<200 or bool(provas.PORT.search(T+' '+z['q']))) or bool(re.search(r'\btexto\s+(?:C[BG]\w*|\d+[A-Z]\d*)',z['q']+T[-300:]))
+                T=z['tx'];dep=bool(auto.DETX.search(z['q']) or auto.SEMTX.search(z['q']+' '+T[-300:]));alheio=bool(auto.CITA.search(T)) or bool(re.search(r'Adaptad[oa]\b|\bO Globo\b|Folha de S|\bVeja\b|\bRevista\b',T)) or q.get('m') in LING and len(T)>250 or len(T)>700 and not re.search(r'\bjulgue|situação hipotética',T) or dep and (len(T)<200 or bool(provas.PORT.search(T+' '+z['q']))) or bool(re.search(r'\btexto\s+(?:C[BG]\w*|\d+[A-Z]\d*)',z['q']+T[-300:]))
                 tr=(RC[1] if alheio or ju and ME and not T else RC[0]).get(x) or []
                 if ju and tr:
                     it=RC[1].get(x) or [];pre=tr[:len(tr)-len(it)];tem=any(CJ.search(' '.join(w[4] for w in l)) for pg,x0,y0,x1,y1 in pre for _,l in provas.linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1]))
@@ -161,6 +165,8 @@ def le(i,n):
                 if tr:
                     try:d=provas.imagem('/tmp/pdf.pdf',tr,f'{pasta}/{x}.webp')
                     except Exception as e:r['ie']=repr(e)[:120]
+                if d and d[1]<(110 if ME else 24):
+                    os.remove(f'{pasta}/{x}.webp');d=None;r.setdefault('vazio',[]).append(x)
                 if d:z['im']=d
                 if alheio:
                     z['pg']=RC[2].get(x) or 1;z['tx']=auto.ultimo(T)
