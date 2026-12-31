@@ -7,7 +7,7 @@ R1=re.compile(r'\s*'+CES+r'[ \t]*')
 TITC=r'(?:Com |Acerca|A respeito|No que|Julgue|Em rela|Consider|Quanto|Relativ|Tendo|À luz|De acordo|Judge|Suponha|Conforme|Sobre|Na |No |Um|Uma|O |Os |As |Texto|Ainda|Cada|Para|Pedro|Jo|Ma|Art\.)'
 CARG=re.compile(r'(?:^|(?<=\n))\s*CARGO(?: \d+)?: (?:[^\n]*?– CLASSE A, PADRÃO I\b|[A-ZÀ-Ú]{2,}(?:[ ,/–-]+(?:[A-ZÀ-Ú]{2,}(?![a-zà-ú])|E\b))*)[ \t]*\n?')
 EST='Roraima|Bahia|Piauí|Espírito Santo|Sergipe|Rondônia|Pernambuco|Santa Catarina|Mato Grosso'
-LIN=re.compile(r'(?:^|(?<=\n))\s*(?:C ?a ?r ?g ?o ?(?:\d ?)*: [^\n.]{4,150}(?=\n|$)|Outorga das Delegações das Notas e de Registro do Estado d[eoa] (?:'+EST+r'))[ \t]*\n?')
+LIN=re.compile(r'(?:^|(?<=\n))\s*(?:C ?a ?r ?g ?o ?(?:\d ?)*: (?:[^\n.]|\d\.(?=ª)){4,150}(?=\n|$)|Outorga das Delegações das Notas e de Registro do Estado d[eoa] (?:'+EST+r'))[ \t]*\n?')
 PAG=re.compile(r'(?:^|(?<=\n))\s*(?:P[áa]gina \d{1,2}|Pag)(?=\s|$)\s*')
 SEC=re.compile(r'^\s*(?:(?:PROVA OBJETIVA|OBJETIVA) P ?[₁₂₃123]\s*[–—-]\s*|\w[\w :.–]{0,75} – \d{1,2} –\s*(?='+TITC+r')|\d{3}_\d{2} |(?:CONHECIMENTOS\s+)?(?:ESPECÍFICOS|BÁSICOS|COMPLEMENTARES|GERAIS|CONHECIMENTOS)\s+(?=[A-ZÀ-Ú][a-zà-ú ]))')
 MAIUS=re.compile(r'^\s*(?!CF\b|STF\b|STJ\b|LINUX|WINDOWS)[A-ZÀ-Ú]{6,}(?: (?:E|DE|DA|DO|[A-ZÀ-Ú]{4,}))*\s+(?=(?:Com |Acerca|A respeito|No que|Julgue|Em rela|Considerando|Quanto a|Relativ|Tendo))')
