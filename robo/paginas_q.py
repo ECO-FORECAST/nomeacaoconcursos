@@ -157,6 +157,7 @@ def cada_questao(ix, rs, abre, U, dia):
         for z in rs['p'].get(p['arq'], []):
             if len(z) > 4 and p.get('b'): grupo[z[4]] = min(grupo.get(z[4], 10**9), p['b'] + z[0])
     B, M, tot, K, por = {}, {}, 0, {}, {}
+    PA = {p['arq']: p for p in ix}
     for p in ix:
         if p.get('b') and rs['p'].get(p['arq']): por.setdefault(p['org'], []).append(p)
     for p in ix:
@@ -177,6 +178,8 @@ def cada_questao(ix, rs, abre, U, dia):
             if RUIM.search(i['q']) or len(i['q']) + len(i.get('tx') or '') < 30: x.append(n)
         r = {c: p.get(c) for c in ('arq', 'banca', 'ano', 'org', 'cargo', 'car', 'uf', 'pdf', 'nome') if p.get(c)}
         r.update(n=ns, m=ms, s=ss, q=q, lb=U.get(('banca', p['banca']), ''), lc=U.get(('car', p.get('car')), ''), lu=U.get(('uf', p.get('uf')), ''))
+        bx = [[y['arq'], y['b'], sorted(z[0] for z in rs['p'].get(y['arq'], []))] for y in (PA.get(b) for b in p.get('bas') or []) if y and y.get('b')]          # prova em dois cadernos
+        if bx: r['bas'] = bx
         K[p['arq']] = k; r['o'] = [[y['arq'], y['cargo'], y['ano'], y['banca']] for y in sorted((y for y in por.get(p['org'], []) if y is not p), key=lambda y: abs(y['ano'] - p['ano']))[:10]]
         if dd: r['d'] = dd
         if x: r['x'] = x

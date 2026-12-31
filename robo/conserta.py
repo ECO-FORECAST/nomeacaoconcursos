@@ -44,6 +44,7 @@ def pede():
     if os.path.exists('questoes/numeros.json'):
         for a in json.load(open('questoes/numeros.json')):
             if a in L and not os.path.exists(f'questoes/{a}.json') and str(FE.get(a,{}).get('e','')).startswith('sobrou'):poe(a,0,'faltam questões: a prova toda')
+    for a in (open('robo/conserta_lote.txt').read().split('\n')+['']*5)[3].split():poe(a,0,'olhar')
     if os.path.exists('robo/just_rel.txt'):
         for l in open('robo/just_rel.txt'):
             m=re.match(r'SAI (.*?) \| (\S+) #(\d+)',l)
@@ -149,6 +150,14 @@ def le(i,n):
     for a in D:
         if time.time()-T0>tmax:break
         f=L[a];r={};S=[];J=[]
+        if 'olhar' in P[a].values():          # raio-x do caderno que não se deixa ler
+            try:
+                kk=len(provas.R)
+                try:provas.le({**f,'tudo':1,'ok':1,**({'just':1} if 'JUSTIF' in f['pdf'].upper() else {})})
+                except Exception as e:r['e']=repr(e)[:300]
+                C=list(provas.colunas('/tmp/pdf.pdf'));r['olha']=[' // '.join(provas.R[kk:])[:900]]+[f'{i}|{l[0][0]:.0f}|{y:.0f}|'+' '.join(w[4] for w in l)[:46] for i in range(min(5,len(C))) for y,l in C[i]][:230]
+            except Exception as e:r['e']=repr(e)[:300]
+            R[a]=r;json.dump(R,open(f'saida/cons-{i}.txt','w'),ensure_ascii=False);continue
         try:
             for pt in f.get('partes') or [None]:
                 I,RC,lj=abre(f,pt);ME=any(q.get('o') for q in I);J={q['n']:q for q in I};no={q['n'] for q in json.load(open(f'questoes/{a}.json'))['itens']} if os.path.exists(f'questoes/{a}.json') else set()
@@ -202,6 +211,7 @@ def aplica():
     if not R and not N:return
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {};LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {};O=[];nv=tr=vt=0
     for a in sorted(set(P)&set(R)|set(N)):
+        if 'olhar' in P.get(a,{}).values():continue
         s=f'questoes/{a}.json';J=json.load(open(s)) if os.path.exists(s) else {'itens':[]};E={q['n']:q for q in J['itens']};V={}
         if not os.path.exists(s) or any(m.startswith('saiu') for m in P.get(a,{}).values()):
             try:V={q['n']:q for q in json.loads(urllib.request.urlopen(VELHO%a,timeout=60).read())['itens']}
@@ -227,8 +237,9 @@ def aplica():
                 E[n]=z;vt+=1;O.append(f'{a} #{n} | voltou em texto, falta o recorte ({m}) {str(R.get(a,{}).get("e",""))[:160]}')
             elif n and n not in E:O.append(f'{a} #{n} | AINDA FALTA ({m}) {str(R.get(a,{}).get("e",""))[:200]}')
             if a in R and m!='recorte a conferir':FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
+        if not E:continue
         json.dump({**J,'itens':[E[n] for n in sorted(E)]},open(s,'w'),ensure_ascii=False,separators=(',',':'))
-    CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set();CF|={a for a,r in R.items() if not r.get('e')};json.dump(sorted(CF),open('robo/conserta_ok.json','w'),indent=0)
+    CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set();CF|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};OL={a:r.pop('olha') for a,r in R.items() if r.get('olha')};open('robo/conserta_olha.txt','w').write('\n\n'.join('### '+a+'\n'+'\n'.join(x) for a,x in OL.items())) if OL else 0;json.dump(sorted(CF),open('robo/conserta_ok.json','w'),indent=0)
     json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
     er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
     open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))

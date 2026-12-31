@@ -10,7 +10,7 @@ def nums(t):
     return o
 def le_desc(t):
     """(cargos que o caderno atende, cargos que ele exclui, tipo, grupo)"""
-    t=re.sub(r'(?i)^.*?conhecimentos\s+\w+','',t or '');p=re.split(r'(?i)\bexceto\b',t,maxsplit=1);tp=re.search(r'(?i)\btipo\s*(\d)',t);g=re.search(r'\b(?:GRUPO|Grupo|PERFIL|Perfil)\s+([IVX]+|\d)\b',t)
+    t=re.sub(r'(?i)(\bcargo\s+\d+)\s*[-–]\s*\S{0,8}[áa]?reas?\b.*$',r'\1',t or '');t=re.sub(r'(?i)^.*?conhecimentos\s+\w+','',t);p=re.split(r'(?i)\bexceto\b',t,maxsplit=1);tp=re.search(r'(?i)\btipo\s*(\d)',t);g=re.search(r'\b(?:GRUPO|Grupo|PERFIL|Perfil)\s+([IVX]+|\d)\b',t)
     return nums(p[0])-(nums(p[1]) if len(p)>1 else set()),nums(p[1]) if len(p)>1 else set(),tp and tp[1],g and g[1]
 NIV=lambda s:'Superior' if re.search(r'superior|analista|auditor|especialista|m[ée]dico|procurador|professor|engenheiro|juiz|delegado|perito|pesquisador',s,re.I) else 'Médio' if re.search(r'm[ée]dio|t[ée]cnico|assistente|agente|oficial|soldado|escriv',s,re.I) else 'Fundamental' if re.search('fundamental|auxiliar',s,re.I) else ''
 def casa(ix,itens,desc):
@@ -28,8 +28,14 @@ def casa(ix,itens,desc):
                 D={b['arq']:le_desc(desc.get(b['arq']) or b['cargo']) for b in K};x=[b for b in K if n and n in D[b['arq']][0]]
                 if len(x)!=1:
                     tp=re.search(r'(?i)\btipo\s*(\d)',p['cargo']);g=re.search(r'\b(?:Grupo|Perfil)\s+([IVX]+|\d)\b',p['cargo']);nv=p.get('nivel') or NIV(p['cargo'])
+                    pal=lambda t:set(re.findall(r'[a-zà-ú]{4,}',t.lower()));esp=pal(p['cargo'].split(',',1)[-1])
                     def serve(b):
                         inc,exc,t,gr=D[b['arq']];d=desc.get(b['arq']) or '';l=NIV(re.sub(r'(?i)exceto.*$','',d)) if re.search(r'(?i)n[íi]vel',d) else ''
+                        if not inc and not exc and esp and re.search(r'(?i)\bcargos?\b',d):          # caderno descrito pelo nome do cargo
+                            pt=re.split(r'(?i)\bexceto\b',d,maxsplit=1)
+                            if re.search(r'(?i)\btodos\b',pt[0]):
+                                if len(pt)>1 and esp<=pal(pt[1]):return False
+                            elif not esp<=pal(pt[0]):return False
                         return not(n and (inc or n in exc)) and not(t and tp and t!=tp[1]) and not(gr and g and gr!=g[1]) and not(l and nv and l!=nv)
                     z=x or [b for b in K if serve(b)];x=z
                     if len(z)>1:
