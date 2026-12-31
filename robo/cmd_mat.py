@@ -54,8 +54,9 @@ JUL=re.compile(r'[^.?!]*\bjulgu?e[^.]*\.?|[^.?!]*\bassinale a op[çc][ãa]o[^.]*
 FORTE={'Tecnologia da Informação','Engenharia Cartográfica e Geoprocessamento','Contabilidade','Administração Financeira e Orçamentária','Direito Administrativo','Direito Constitucional','Direito Tributário','Direito Penal','Direito Processual Penal','Direito Civil','Direito Processual Civil','Direito do Trabalho','Direito Previdenciário','Direitos Humanos','Direito da Criança e do Adolescente','Legislação Penal Especial','Arquivologia','Estatística','Biologia','Conhecimentos Pedagógicos','Administração Geral e Pública','Auditoria e Controle','Direito do Consumidor','Direito Eleitoral','Direito Empresarial','Legislação de Trânsito'}
 VENCE=[('Direito Administrativo','Engenharia Civil'),('Administração Financeira e Orçamentária','Direito Constitucional'),('Direitos Humanos','Direito Constitucional'),('Direito Tributário','Direito Constitucional'),('Direito Penal','Direito Administrativo'),('Direito Urbanístico','Direito Administrativo'),('Tecnologia da Informação','Informática'),('Auditoria e Controle','Administração Geral e Pública'),('Direito Constitucional','Direito Administrativo')]
 INI=re.compile(r'(?:Acerca|A respeito|Com rela|Em rela|No que|Quanto|Com base|[ÀA] luz|Consider|De acordo|Tendo em vista|Com refer|Segundo|Conforme|Relativamente|Sobre|Julgue|Consoante|Com fundamento|No tocante|No [âa]mbito)[^?!]*')
+URL=re.compile(r'https?\s*:\s*/\s*/\s*\S+(?:\s+\S*[/_=?%-]\S*)*|\bwww\.\S+|<[^<>]{0,300}>',re.I)      # endereço de página não diz a matéria ("http" não é informática)
 def acha(t):
-    r=[n for n,x in CMD if x.search(t)]
+    t=URL.sub(' ',t);r=[n for n,x in CMD if x.search(t)]
     for a,b in VENCE:
         if a in r and b in r:r.remove(b)
     return r
@@ -67,3 +68,8 @@ def comando(q,todo=False):
     fr=[x for x in re.split(r'(?<=[a-zà-ú)][.!?])\s+(?=[A-ZÀ-Ú])',base) if re.search(r'\bjulgue|\bassinale|\bé correto afirmar',x,re.I) and INI.match(x.strip())]
     r=acha(' '.join(fr)) if fr else []
     return r[0] if len(r)==1 else ''
+
+DC=dict(CMD)
+def provas_de(m,t):
+    """quantos termos diferentes da matéria m aparecem no texto"""
+    return len({z.lower() for z in(x.group(0) for x in DC[m].finditer(URL.sub(' ',t))) if len(z)>2}) if m in DC else 0

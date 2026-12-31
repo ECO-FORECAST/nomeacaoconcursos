@@ -335,6 +335,44 @@ def materias(diz=print):
         for i,m in d.items():J['itens'][i].update(m=m,w=1)
         json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     diz('matérias completadas:',n,'de',len(R))
+SAUDE={'Medicina','Enfermagem','Odontologia','Farmácia','Fisioterapia','Fonoaudiologia','Nutrição','Medicina Veterinária','Terapia Ocupacional','Educação Física','Psicologia'}
+JUR={'Direito Administrativo','Direito Constitucional','Direito Civil','Direito Empresarial','Direito Processual Civil','Direito Penal','Direito Processual Penal','Legislação Penal Especial','Direito Tributário','Direito Financeiro','Direito do Trabalho','Direito Previdenciário','Direito Ambiental','Direito Urbanístico','Direito do Consumidor','Direito Eleitoral','Direito da Criança e do Adolescente','Direitos Humanos','Direito Internacional e Cooperação Penal','Legislação de Trânsito'}
+GERAL={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática','Atualidades e Conhecimentos Gerais','Saúde Pública','Conhecimentos Pedagógicos','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos','Disciplina em conferência','Ética no Serviço Público','História','Geografia','Pedagogia','Políticas Públicas','Administração Geral e Pública'}
+PERTO={'Engenharia Civil':{'Engenharia Cartográfica e Geoprocessamento','Arquitetura e Urbanismo','Engenharia de Segurança do Trabalho','Engenharia Ambiental'},'Arquitetura e Urbanismo':{'Engenharia Civil','Direito Urbanístico','Engenharia Cartográfica e Geoprocessamento'},'Contabilidade':{'Auditoria e Controle','Administração Financeira e Orçamentária'},'Economia':{'Estatística','Contabilidade','Administração Financeira e Orçamentária'},'Engenharia Elétrica':{'Física','Tecnologia da Informação'},'Engenharia Mecânica':{'Física'},'Engenharia Química':{'Química','Física'},'Agronomia':{'Biologia'},'Medicina Veterinária':{'Biologia'},'Farmácia':{'Química'},'Arquivologia':{'Biblioteconomia'},'Biblioteconomia':{'Arquivologia'}}
+def coerencia(diz=print):
+    """matéria que destoa do cargo só fica com prova: o comando diz, dois termos próprios dela aparecem ou as questões vizinhas são da mesma matéria. Sem prova, volta para a área do cargo."""
+    import cmd_mat,random
+    from collections import Counter
+    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json'));T=Counter();EX=[];nt=0;fica=Counter();EF=[]
+    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+        a=os.path.basename(f)[:-5];cg=FE.get(a,{}).get('cg') or L.get(a,{}).get('cargo','')
+        if not cg:continue
+        k=sem(cg);ar=area(cg)
+        esp=ar and ar!='Tecnologia da Informação' or re.search(r'professor|docente|music|\barte|danca|design|fotogr|motorista|operador|instrutor|interprete|\blibras|ciencias|musico|merend|cozinh|vigi[al]|zelador|eletric|mecanic|pedreir|gari|coveiro',k)
+        if re.search(r'advogad|procurador|juridic|direito|delegad|juiz|promotor|defensor',k):esp=False
+        if not esp and ar=='Tecnologia da Informação':continue
+        J=json.load(open(f));I=J['itens'];M=[q.get('m') or '' for q in I];mu=0
+        for i,q in enumerate(I):
+            m=M[i]
+            if m in GERAL or m==ar or m in PERTO.get(ar,()) or not m or q.get('com'):continue
+            if not esp and m!='Tecnologia da Informação':continue
+            t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);viz=[M[j] for j in range(max(0,i-3),min(len(M),i+4)) if j!=i]
+            irm=JUR if m in JUR else {m,'Informática'} if m=='Tecnologia da Informação' else {m};nv=sum(v in irm for v in viz)
+            n=cmd_mat.provas_de(m,t);lei=len(LEI.findall(t))
+            if not esp and not cmd_mat.URL.search(t):continue        # nos outros cargos, só o erro do endereço de internet
+            if cmd_mat.comando(q)==m or nv>=3 or n>=2 or m in JUR and (n and lei or lei>=2):
+                fica[m]+=1
+                if random.random()<.004:EF.append(f"{a} #{q['n']} {cg[:40]} | FICOU {m} | {q['q'][:170]!r}")
+                continue
+            c=Counter(v for v in viz if v in GERAL and v not in('Conhecimentos específicos','Disciplina em conferência')).most_common(1)
+            d=ar or ('Conhecimentos específicos' if esp else 'Disciplina em conferência')
+            if c and c[0][1]>=4 and d not in viz:d=c[0][0]          # dentro do bloco de conhecimentos básicos
+            q['m']=d;q.pop('w',0);mu=1;nt+=1;T[(m,d)]+=1
+            if q.pop('sr',0):q.pop('s',0)
+            elif q.get('s'):q.pop('s')
+            EX.append(f"{a} #{q['n']} {cg[:40]} | {m} > {d} | {q['q'][:170]!r}")
+        if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    random.shuffle(EX);open('robo/coer_rel.txt','w').write(f'{nt} trocadas\n'+'\n'.join(f'{x} > {y}: {n}' for (x,y),n in T.most_common(70))+'\n\nFICARAM '+str(fica.most_common(30))+'\n\n'+'\n'.join(EX[:130])+'\n\n'+'\n'.join(EF[:60]));diz('coerência com o cargo:',nt,'trocadas')
 def assuntos_todos():
     import assuntos as A,random
     from collections import Counter
@@ -395,6 +433,8 @@ def junta():
     json.dump(FE,open('robo/auto_feitas.json','w'),ensure_ascii=False,indent=0)
     try:materias()
     except Exception as e:print('matérias: não rodou',repr(e)[:300])
+    try:coerencia()
+    except Exception as e:print('coerência: não rodou',repr(e)[:300])
     try:assuntos_todos()
     except Exception as e:print('assuntos: não rodou',repr(e)[:300])
     provas.indice()

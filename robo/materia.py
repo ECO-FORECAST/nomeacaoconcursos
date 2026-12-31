@@ -8,7 +8,7 @@ LEIS={A:'l14133 l8429 l8112 l9784 l12846 l8987 l11079 l11107 l9637 l9790 l13019 
 RAMO={'administrativo':A,'constitucional':C,'civil':V,'empresarial':E,'processual civil':PC,'internacional':I,'penal':P,'processual penal':PP,'previdenciario':S,'financeiro':F,'tributario':T,'ambiental':B,'do consumidor':CO,'eleitoral':EL,'do trabalho':TR,'falimentar':E,'marcario':E}
 ESP=re.compile(r'11\.343|tr[áa]fico|entorpecente|Lei de Drogas|Maria da Penha|11\.340|execu[çc][ãa]o penal|7\.210|Lavagem|9\.613|organiza[çc][ãa]o criminosa|12\.850|8\.072|hediond|arma de fogo|10\.826|Estatuto da Crian[çc]a|8\.069|8\.137|7\.492|7\.716|9\.455|abuso de autoridade|13\.869|remi[çc][ãa]o|progress[ãa]o de regime|falta grave|9\.099|9\.296',re.I)
 sem=lambda s:__import__('unicodedata').normalize('NFD',s.lower()).encode('ascii','ignore').decode()
-txt=lambda q:' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])])
+txt=lambda q:re.sub(r'https?\s*:\s*/\s*/\s*\S+|\bwww\.\S+',' ',' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]),flags=re.I)
 OUTRAS=[(n,re.compile(x,re.I)) for n,x in (
 ('Informática',r'\b(?:Windows|Microsoft|MS Office|Excel|PowerPoint|LibreOffice|Linux|Google Chrome|Mozilla|Outlook|malware|ransomware|phishing|firewall|antiv[íi]rus|SQL|TCP|intranet|planilha eletrônica|correio eletrônico|computação em nuvem|sistema operacional|big data|machine learning|aprendizado de máquina)\b'),
 ('Raciocínio Lógico',r'tabela[- ]verdade|proposi[çc][ãa]o (?:P|Q|R)\b|proposi[çc][õo]es (?:P|Q|l[óo]gicas)|senten[çc]as? l[óo]gicas?|racioc[íi]nio l[óo]gico|logicamente equivalente'),
