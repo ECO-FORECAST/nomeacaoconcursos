@@ -607,7 +607,7 @@ def junta():
         a=os.path.basename(d);shutil.rmtree('questoes/img/'+a,ignore_errors=True);os.makedirs('questoes/img',exist_ok=True);shutil.move(d,'questoes/img/'+a)
     for a,m in EXC.items():FE[a]={'v':VA,'e':m}
     try:
-        import conserta;conserta.aplica()
+        import conserta;conserta.aplica();conserta.acertos()
     except Exception as e:print('conserto: não rodou',repr(e)[:300]);open('robo/conserta_feito.txt','w').write('ERRO '+repr(e))
     try:justif()
     except Exception as e:print('justificativa: não rodou',repr(e)[:300]);open('robo/just_rel2.txt','w').write('ERRO '+repr(e))

@@ -209,7 +209,7 @@ def itens_me(pdf,N,n=0):
             if re.match(r'[-–] (?:Inc|C)orreta\b',t) and cur is not None and len(cur['o'])==NA[0]:just=True   # justificativas da banca, depois das alternativas
             if just:cur=None;cmd=[];continue
             f=l[0][4].strip('()')
-            if t.isupper() and len(t)<90 and x>14 and not re.search(r'\d',t):continue   # nome da matéria
+            if t.isupper() and len(t)<90 and x>14 and not re.search(r'\d',t) and not re.fullmatch(r'[A-ZÀ-Ú/() -]{1,14}[.;,?)]+',t):continue   # nome da matéria ("MP." é fim de frase)
             if cur is not None and len(cur['o'])==1 and x<8 and f!='B':cur['q']+='\nA '+cur['o'].pop();alt=None   # não era a alternativa A, era parágrafo do enunciado
             if cur is not None and len(cur['o'])<NA[0] and f=='ABCDE'[len(cur['o'])] and x<9 and (len(l)==1 or l[1][0]-l[0][2]>1.5) and cur['q']:
                 cur['o'].append('');ant=l[0]

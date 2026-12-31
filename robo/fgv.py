@@ -238,7 +238,9 @@ def prova(pdf,N,NA):
         pre=T[c] if c is not None and q['tx'] else [];S[n]=T[pos[n]];R[n]=pre+S[n];G[n]=(pre+S[n] or [(1,)])[0][0]
         # texto longo de outro autor dentro do enunciado: separa do comando
         P=[x for x in q['q'].split('\n') if x.strip()]
-        if len(q['q'])>650 and auto.CITA.search(q['q']) and len(P)>1:q['tx']=(q['tx']+'\n'+'\n'.join(P[:-1])).strip();q['q']=P[-1]
+        if len(q['q'])>650 and auto.CITA.search(q['q']) and len(P)>1:
+            # só o trecho do outro autor sai; as afirmativas que vêm depois dele são da prova
+            k=max((i for i,x in enumerate(P[:-1]) if auto.CITA.search(x)),default=len(P)-2);q['tx']=(q['tx']+'\n'+'\n'.join(P[:k+1])).strip();q['q']='\n'.join(P[k+1:])
         q.pop('_l',0)
         if not q['tx']:q.pop('tx')
         if not q['m']:q.pop('m')
