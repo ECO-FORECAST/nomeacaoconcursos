@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-12-31",
- "hora": "10:02",
+ "hora": "12:55",
  "itens": [
   {
    "esf": "mun",
@@ -1344,6 +1344,20 @@
    "prova_m": 1,
    "id": "pr-prefeitura-de-mandaguacu",
    "pg": "2027-01-13"
+  },
+  {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de Panorama",
+   "de": "2026-12-31",
+   "ate": "2027-01-12",
+   "banca": "Império",
+   "pag": "https://portal.imperioconcursos.com.br/edital/ver/190",
+   "ed": "https://imperioconcursos.com.br/arquivo.php?file=edital/1/190/3658fb0159321b7b5878615e2510f8b7.pdf",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "id": "sp-prefeitura-de-panorama",
+   "np": 4
   },
   {
    "esf": "mun",

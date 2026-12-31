@@ -1,4 +1,4 @@
-190 no prazo (86 com programa, 114 com data da prova); 39 encerrados com prova por vir (31 com programa)
+191 no prazo (87 com programa, 114 com data da prova); 39 encerrados com prova por vir (31 com programa)
 MANUAL Prefeitura de Santana do Acaraú prova 2027-01-31 edital ? CONFERIR
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Terra Nova do Norte prova 2027-01-17 edital ? CONFERIR
@@ -224,6 +224,7 @@ ABE SP | Prefeitura de Álvares Florence | ABCP | até 2027-01-11 | prova ? | 0 
 ABE GO | IF Goiano, câmpus Catalão | Própria | até 2027-01-12 | prova 2027-01-21 | 0 normas  | falta 0 | - | CARGOS não separou
 ABE RJ | Polícia Militar do RJ | Cesgranrio | até 2027-01-12 | prova ? | 0 normas  | falta 0 | - | CARGOS não separou
 ABE PR | Prefeitura de Mandaguaçu | Fafipa | até 2027-01-12 | prova 2027-01-31 | 0 normas  | falta 0 | - | CARGOS não separou
+ABE SP | Prefeitura de Panorama | Império | até 2027-01-12 | prova ? | 4 normas l8069 cf l9394 l13146 | falta 1 | 17734 | CARGOS não separou
 ABE SP | Prefeitura de São Francisco | GL Consultoria | até 2027-01-12 | prova 2027-01-24 | 12 normas l9394 desarm l11343 d3298 l13146 ctb l8080 l8142 l11350 l11445 d7508 l13709 | falta 9 | 133868 | CARGOS Médico 40h [] 5n 7d; Auxiliar de Serviços Gerais [] 0n 5d; Motorista [] 3n 3d; Operador de Máquinas [] 1n 7d; Agente Comunitário de Saúde [m] 3n 1d; Escriturário [m] 0n 7d; Engenheiro Civil [s] 1n 1d; Fonoaudiólogo [s] 4n 7d
 ABE RN | Defensoria Pública do RN | Cebraspe | até 2027-01-13 | prova 2027-05-16 | 63 normas l9394 cf adct crn l13709 l12527 l13460 l14133 lc80 l1060 l10216 l13146 l12850 ctb | falta 17 | 142007 | CARGOS não separou
 ABE RS | Prefeitura de Brochier | Legalle | até 2027-01-13 | prova ? | 5 normas cf l8429 l9394 l8069 l13146 | falta 3 | 31264 | CARGOS não separou

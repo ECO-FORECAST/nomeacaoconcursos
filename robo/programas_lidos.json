@@ -29691,5 +29691,27 @@
 "prova": "2027-02-21",
 "nl": 983,
 "em": "2026-12-31"
+},
+"https://imperioconcursos.com.br/arquivo.php?file=edital/1/190/3658fb0159321b7b5878615e2510f8b7.pdf": {
+"v": 5,
+"tam": 17734,
+"leis": [
+"l8069",
+"cf",
+"l9394",
+"l13146"
+],
+"falta": [
+"Resolução 4/2009"
+],
+"mat": [
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+"prova": "",
+"nl": 983,
+"em": "2026-12-31"
 }
 }

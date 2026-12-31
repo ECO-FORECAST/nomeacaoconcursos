@@ -3769,6 +3769,10 @@
 "https://data.queridodiario.ok.org.br/3548500/2026-12-29/60a4f986622afdb3771b12c32a558ff918ef2fed.pdf": {
 "em": "2026-12-30",
 "a": []
+},
+"https://data.queridodiario.ok.org.br/3555703/2026-12-30/055b2f7a0e662c74ac0fa3dea53848e71df3dfee.pdf": {
+"em": "2026-12-31",
+"a": []
 }
 },
 "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf": {
@@ -4570,5 +4574,14 @@
 "cargos": {},
 "de": "2026-11-26",
 "ate": "2026-12-26"
+},
+"https://imperioconcursos.com.br/arquivo.php?file=edital/1/190/3658fb0159321b7b5878615e2510f8b7.pdf": {
+"v": 5,
+"em": "2026-12-31",
+"pag": 20,
+"sup": 1,
+"cargos": {},
+"de": "2026-12-31",
+"ate": "2027-01-12"
 }
 }

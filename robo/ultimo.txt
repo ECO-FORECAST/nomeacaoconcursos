@@ -1,5 +1,5 @@
-Rodou em 31/12/2026 10:02
-190 editais, 0 novos, 108 com link direto
+Rodou em 31/12/2026 12:55
+191 editais, 1 novos, 109 com link direto
 
 == Bancas
 CEPASF: 2
@@ -10,13 +10,10 @@ Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 0 edições com concurso, 0 para ler
+Diários municipais: 11 edições com concurso, 1 para ler
 Diários municipais: 3
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22abertura+de+conc
-Diários municipais: 503 Server Error: Service Unavailable for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+abertu
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
 Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22edital+de+concurso+p%C3%BAbli
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -32,7 +29,7 @@ GL Consultoria: 5
 IBDO: 1
 ICAP: 1
 IESES: 1 endereços, 1 lidos, 0 aproveitados
-Império: 3
+Império: 4
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
 Instituto Avalia: 1 páginas
 Instituto Avalia: 2 páginas
@@ -61,6 +58,7 @@ página MS Concursos: 14
 página RBO: 0
 
 == Novos
+SP mun | Prefeitura de Panorama |  | Império | 2026-12-31 a 2027-01-12 | https://imperioconcursos.com.br/arquivo.php?file=edital/1/190/3658fb0159321b7b5878615e2510f8b7.pdf
 
 == Em prova
 PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-13 | https://funvapi.com.br/index.php/2026/12/29/prefeitura-municipal-de-novo-santo-antonio-pi/ | https://funvapi.com.br/wp-content/uploads/2026/12/EDITAL-PSPS-NOVO-SANTO-ANTONIO-PIAUI-1.pdf
