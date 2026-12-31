@@ -1,9 +1,9 @@
 leis: 983 | estaduais: 61 | artigos e súmulas: 55268 | números: 928
-questões diferentes: 280405
-TOTAL {'com artigo': 15668, 'pelo comentário': 484, 'pelo número': 2177, 'pelo texto': 13446} | ligações: 21839 | artigos com questão: 7020
+questões diferentes: 284108
+TOTAL {'com artigo': 15718, 'pelo comentário': 484, 'pelo número': 2180, 'pelo texto': 13493} | ligações: 21905 | artigos com questão: 7024
 conferência com os comentários: 56 iguais de 69
-leis com mais questões: [('cf', 3595), ('l14133', 1246), ('cpc', 793), ('cp', 776), ('cc', 668), ('l8069', 652), ('cpp', 566), ('l8429', 451), ('lc101', 422), ('l13709', 366), ('l9394', 341), ('ctn', 322), ('tstf', 287), ('l8112', 285), ('clt', 276), ('l8080', 265), ('l4320', 258), ('l13146', 238), ('cdc', 234), ('l12527', 231), ('sstj', 229), ('cfl', 211), ('l9784', 210), ('l9985', 199), ('l13303', 198)]
-artigos com mais questões: [('cf-5', 385), ('cf-37', 278), ('l14133-6', 218), ('cf-165', 156), ('l8429-11', 102), ('l14133-75', 97), ('cf-71', 81), ('l8429-10', 79), ('cf-40', 72), ('cf-7', 70), ('l13709-5', 69), ('cf-225', 63), ('l8080-7', 57), ('cf-167', 54), ('lc101-4', 54), ('l8080-6', 54), ('cf-150', 52), ('l14133-74', 51), ('l8429-12', 50), ('cf-166', 49), ('cf-41', 47), ('cf-194', 47), ('l8429-9', 47), ('cf-70', 45), ('cf-49', 44)]
+leis com mais questões: [('cf', 3603), ('l14133', 1246), ('cpc', 793), ('cp', 776), ('cc', 668), ('l8069', 653), ('cpp', 566), ('l8429', 451), ('lc101', 422), ('l13709', 368), ('l9394', 346), ('ctn', 322), ('l8112', 306), ('tstf', 288), ('clt', 276), ('l8080', 270), ('l4320', 258), ('l13146', 240), ('cdc', 234), ('l12527', 231), ('sstj', 229), ('cfl', 211), ('l9784', 210), ('l9985', 199), ('l13303', 198)]
+artigos com mais questões: [('cf-5', 386), ('cf-37', 278), ('l14133-6', 218), ('cf-165', 156), ('l8429-11', 102), ('l14133-75', 97), ('cf-71', 81), ('l8429-10', 79), ('cf-40', 72), ('cf-7', 70), ('l13709-5', 69), ('cf-225', 63), ('l8080-7', 57), ('cf-167', 54), ('lc101-4', 54), ('l8080-6', 54), ('cf-150', 52), ('l14133-74', 51), ('l8429-12', 50), ('cf-166', 49), ('cf-41', 47), ('cf-194', 47), ('l8429-9', 47), ('cf-70', 45), ('cf-49', 44)]
 
 ## diferentes do comentário
 pf-2025-delegado-17: achou tstf-1040 (texto); comentário tem ['cf-49', 'cf-61']
@@ -14,117 +14,117 @@ pc-ce-2025-delegado-24: achou cp-64 (número); comentário tem ['cp-75', 'sstj-6
 pc-ce-2025-delegado-49: achou l14344-27 (texto); comentário tem ['l14344-14']
 pc-ce-2025-delegado-69: achou cc-1240 (texto); comentário tem ['cc-1240-a', 'cc-1242', 'cc-1260']
 pc-ce-2025-delegado-79: achou cpc-56 (texto); comentário tem ['cpc-55', 'cpc-63']
-pc-ce-2025-delegado-82: achou tstj-1130 (texto); comentário tem ['cdc-93', 'l7347-16']
 pc-ce-2025-delegado-82: achou tstf-1075 (texto); comentário tem ['cdc-93', 'l7347-16']
+pc-ce-2025-delegado-82: achou tstj-1130 (texto); comentário tem ['cdc-93', 'l7347-16']
 pc-ce-2025-delegado-83: achou cpc-392 (texto); comentário tem ['cpc-393', 'cpc-395', 'cpc-429']
 pc-ce-2025-delegado-86: achou ctn-115 (texto); comentário tem ['ctn-116']
 pc-ce-2025-delegado-86: achou ctn-114 (texto); comentário tem ['ctn-116']
 
 ## amostra pelo número
-f-cgmrj23-5f2c2-73 ['lc101-4'] << te trecho: “Em atendimento às disposições do Art. 4º, I, e), da Lei Complementar nº 101, de 4 de maio de 2000, esta lei esta
-f-prefcaraguatatuba-3-67e87-34 ['l9394-1'] << e bases da educação nacional, dispõe, em seu Art. 1º, que a educação abrange os processos formativos que se desenvolvem I. n
-f-rfb22-3ada4-51 ['ctn-96'] << legislação tributária”, conforme preceitua o Art. 96 do Código Tributário Nacional. Decreto do Executivo, nos casos de reces
+f-inea13-090f1-50 ['crj-257'] <<  O Art. 257 da Constituição do Estado do Rio de Janeiro estabelece uma política es
+f-cdeputados23-4-51357-61 ['cf-24'] << ião legislar concorrentemente, nos termos do art. 24, I, da Constituição Federal A norma fere o princípio da utilidade já qu
+f-rfb22-3ada4-20 ['ctn-147'] <<  de ofício do lançamento é disciplinada pelo Art. 147, § 2º, do CTN, que estabelece as hipóteses legais de sua realização. A
 tj-ba-18-juiz-45 ['cpp-44'] << lecimento atender às exigências expressas no art. 44 do CPP. Na queixa-crime, a omissão involuntária, pelo querelante, de al
 a-sefaz-al-19-auditor-c1-2-156 ['cf-216'] << O artigo 216 da Constituição Federal de 1988 conceitua patrimônio cultural como os 
-a-pref-estancia-21-se-c18-29 ['l6766-2'] << ção e licenciamento de novos parcelamentos: (art. 2º) "oferta de equipamentos públicos urbanos e comunitários, transporte e 
-f-dperj2026-9c926-42 ['cpp-400'] << ordem do interrogatório, que teria violado o Art. 400 do CPP e o princípio da ampla defesa, pois o acusado não pôde se manif / ia processual, não sendo a ordem prevista no Art. 400 do CPP um regramento absoluto. A nulidade, embora existente, é de natu
+a-fub-18-c16-91 ['cc-14'] << ação hipotética e considerando o disposto no artigo 14 do Código Civil — Lei n.º 10.406/2002 —, julgue os itens a seguir. Caso
+f-dperj2026-9c926-36 ['cp-171', 'cp-71'] << o como estelionato em continuidade delitiva (Art. 171, na forma do Art. 71, ambos do CP). Ocorre que, durante o período da p / unho de 2023, vigia a Lei A, cuja redação do Art. 171, § 4º, do CP, previa uma causa de aumento de pena, aplicando-se o dobr / ue revogou o referido parágrafo e inseriu no Art. 171 uma nova forma qualifi
 pc-ma-26-delegado-63 ['cp-217-a'] << ulneráveis mencionados no parágrafo único do art. 217-A do Código Penal, tais como pessoas com enfermidade ou deficiência me
-u-24-concurso-jussara-3194a-34 ['l9394-60-a'] << modalidade de educação bilíngue de surdos.” (Art. 60-A). A oferta de educação bilíngue de surdos terá início ao zero ano, na
-f-trf6-f0250-23 ['cp-333', 'cp-337-l'] << ncia por três crimes de fraude em licitação (Art. 337-L, inciso V, do Código Penal c/c a Lei nº 14.133/2021) e três crimes d / e corrupção ativa (Art. 333 do Código Penal). Diante de tal situação hipotética, assinale a afirma
+u-22-concurso-goiania-62842-43 ['d3048-20'] << xo de causalidade profissional e, conforme o art. 20, não é considerada doença ocupacional: lesão por esforço repetitivo. do
+f-tjmsnotarial25-52994-98 ['l8112-142'] << l para sanção desde a data do ato ilícito; o Art. 142 da Lei Federal nº 8.112/1990 se aplica por analogia, adotando-se a teo
 pge-rr-23-procurador-68 ['sv-24'] << a do crédito, de acordo com a Súmula Vinculante n.º 24 do STF, configurarão 
-a-pc-pb-21-c2-29 ['cp-155'] << o da causa de diminuição da pena prevista no art. 155, § 2.º, do CP, quando se tratar de furto qualificado, em razão do cará
-f-banestes22-1-5cdfb-57 ['l8662-5'] <<  O Art. 5º da Lei nº 8.662/93, que dispõe sobre a profissão de Assistente Social, 
-f-tcepe-b8459-37 ['cf-37'] <<  A Constituição Federal de 1988, no caput do art. 37, enuncia os princípios expressos que regem a administração pública dire / ncia são os princípios expressos no caput do art. 37 da CF/88. II. A razoabilidade e a proporcionalidade constam expressamen / te do caput do art. 37 da CF/88. III. O princípio da eficiência foi incluído
+a-trf5-12-juiz-8bfc7-94 ['cf-225'] <<  Tendo em vista que, de acordo com o art. 225, § 4.º, da CF, na utilização da zona costeira, patrimônio nacional, de
+f-tjpi-6089a-67 ['cf-37', 'sv-13'] << binete, violando o verbete de Súmula Vinculante nº 13, do Supremo Tribunal.  / mente o princípio constitucional expresso do art. 37, caput, da Constituição da República da: publicidade; presunção de vera
+f-navbrasil26-2bd88-41 ['l12527-5'] << bilidade institucional ao conteúdo. À luz do Art. 5º da Lei nº 12.527/2011 e dos princípios de transparência ativa que orien
 a-tre-to-17-c1-59 ['cp-171'] << se amoldam aos ilícitos penais previstos nos arts. 171 do Código Penal e 302 do Código Eleitoral, assinale a opção correta ac
-f-adab24-340a6-87 ['cp-259'] << s competentes, as providências nos termos do artigo 259, do Código Penal Brasileiro e da Lei n° 8.078, de 11/09/90, que dispõe
-a-inpi-23-62003-89 ['cf-84'] << idas ao Congresso Nacional pelo inciso IV do art. 84 da Constituição Federal de 1988, ouvidos o Comitê Gestor da Internet e 
-f-semefnovaiguacu-bf4a7-48 ['ctn-147'] << rsas modalidades de lançamento previstas nos artigos 147 a 150 do Código Tributário Nacional, que são o lançamento por declaraç
+f-adab24-340a6-36 ['cf-4'] <<  De acordo com o artigo 4º da Constituição Federal, a República Federativa do Brasil deve observar
+a-pref-camacari-ba-23-c51-34 ['l10098-18'] << uestão regulamenta a Lei n.º 10.436/2002 e o art. 18 da Lei n.º 10.098/2000. Assinale a opção correta. Apenas o item I está 
+f-semevitoria24-bdc18-50 ['l13146-27', 'l13146-28'] << Lei nº 13.146, de 6 de julho de 2015, em seu Art. 27, assegura sistema educacional inclusivo em todos os níveis de aprendiza / izagem. Avalie se os serviços instituídos no Art. 28 pelo sistema de educação inclusiva incluem: I. Projeto pedagógico que i
 pgm-porto-velho-26-66 ['cf-194'] <<  organizam a seguridade social, previstos no art. 194 da Constituição Federal de 1988 (CF), assinale a opção correta. A sele / utônomo, desvinculado das normas do referido artigo da CF. A diversidade da base de financiamento é princípio constitucional o
-f-tjrs25-d9359-61 ['cc-99'] <<  classificação dos bens públicos prevista no art. 99 do Código Civil, assinale a afirmativa que apresenta a correspondência 
-f-senado22-5-d3af4-54 ['cf-5'] << mático é direito fundamental estabelecido no Art. 5º, inciso XII, da Constituição Federal de 1988. O avanço nos meios de com
+f-smfniteroi-c346f-71 ['cf-37'] << ntes princípios administrativos expressos no art. 37, caput, da Constituição Federal: probidade e pessoalidade; indisponibil
+f-cmt22-01-071d6-30 ['desarm-14'] << políticos dos cidadãos como, por exemplo, no Art. 14: A soberania popular será exercida pelo sufrágio universal e pelo voto 
 tj-ro-25-notarios-prov-15 ['l8560-2'] << ro da criança, pelo procedimento descrito no art. 2.⁰, caput, da Lei n.⁰ 8.560/1992. Considerando essa situação hipotética, 
-f-mpmt-0c962-39 ['cf-100'] << ar obrigatoriamente o regime de precatórios (art. 100, CF/88), sendo vedado qualquer bloqueio ou sequestro de verbas pública / zação como prova. O regime de precatórios do art. 100 da CF/88 aplica-se às condenações da Fazenda Pública ao pagamento de q / de verbas públicas, restrito às hipóteses do art. 100, §6º, da CF/88.
+f-mpmt-0c962-35 ['cc-1637'] << cidir reiteradamente nas faltas previstas no art. 1.637 do Código Civil, sendo desnecessária, para esse fim, a existência de
 cnmp-23-c1-82 ['cp-171'] << tá sendo processado pelo crime tipificado no art. 171 do Código Penal (CP), sob a acusação de ter obtido vantagem econômica 
-f-trf1servidor24-992a8-70 ['cf-200'] <<  A Constituição Federal de 1988, em seu Artigo 200, Inciso II, dispõe sobre: a garantia de condições de trabalho dignas e
+f-tjba-5570b-69 ['cf-5'] << e garantias fundamentais em favor de João, o Art. 5º, da Constituição da República prevê a impetração do remédio constitucio
 tj-ma-22-juiz-46 ['l11343-33'] <<  No crime tipificado no artigo 33 da Lei n.º 11.343/2006, o fato de o agente admitir que possuía a droga 
-f-nittrans25-b309b-52 ['cf-5'] << do determinado direito fundamental ao rol do Art. 5º da Constituição da República. Na ocasião, certa região do país tinha si
-f-dpgerj2023-f7ac8-83 ['l8069-249'] << cretário de Educação com a multa prevista no Art. 249 do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990); é obrigaç
-f-tcepe-b8459-74 ['cf-130', 'cf-73', 'cf-75'] <<  controle externo, sob o argumento de que os arts. 73, 75 e 130 da Constituição Federal imporiam, por simetria, a reprodução 
-f-trf1servidor24-d4dcf-33 ['cf-37', 'l14133-5', 'l9784-2'] << ém dos princípios previstos expressamente no Art. 37, caput, da CRFB/1988, as normas que versam sobre direito administrativo / matérias (setoriais), tal como se observa no Art. 2º da Lei nº 9.784/1999, que trata do processo administrativo, e no Art. 5
-f-seec-rn24-45cbc-34 ['l9394-22'] << B) estabelece, em seu Título V, Capítulo II, Art. 22, que a educação básica tem por finalidades desenvolver o educando, asse
-f-trf1juiz25-7ee72-54 ['sv-37'] << l reais. Sabendo-se que, pela Súmula Vinculante 37, o Judiciário não pode au / dido contrário a enunciado de súmula do Supremo Tribunal Federal; é cabível 
-f-enam-2exame-652bf-12 ['cf-35'] <<  Conforme prevê o Art. 200 da Constituição Estatual de Alfa, “o Estado não intervirá nos municípi / os, exceto nos casos previstos no Art. 35 da Constituição Federal de 1988”. Dessa forma, o constituinte de Alfa o / rincípios constitucionais sensíveis. Sobre o Art. 200 da Constituição de Alfa, tendo como parâmetros a Constituiçã
-f-dataprev24-33d7e-63 ['cf-195'] <<  O artigo 195, I, c da Constituição Federal constitui a base para a cobrança da Cont
-f-sefmg22-9e146-60 ['cf-150'] << io da anterioridade nonagesimal, previsto no Art. 150, inciso III, alínea c, da Constituição Federal de 1988, importante por
-f-ebserh24-3-85e49-41 ['l10741-27'] <<  Estatuto da Pessoa Idosa estabelece, em seu Art. 27, que: Na admissão da pessoa idosa em qualquer trabalho ou emprego, são 
-a-sefa-pr-25-b2e17-77 ['lc101-50'] <<  Em seu art. 50, a Lei Complementar n.º 101/2000, conhecida como Lei de Responsabilidad
+f-oab-38-7efbb-61 ['cp-16', 'cp-65'] << e referente à reparação do dano, prevista no Art. 65, inciso III, alínea b, do CP, na medida em que esta exige a reparação d / o pelo arrependimento posterior, previsto no Art. 16 do Código Penal em razão de ter reparado o dano antes da sentença.    
+f-dpgerj2023-f7ac8-68 ['cf-37'] << urídicas de direito privado, englobadas pelo Art. 37, §6º, da Constituição da República de 1988, são todas aquelas que prest
+f-tcepe-b8459-41 ['cf-41'] << dade do servidor público é disciplinada pelo art. 41 da Constituição Federal de 1988. A respeito da estabilidade, avalie as 
+f-cdeputados23-4-79cd0-42 ['cf-5'] << erância, conforme o procedimento previsto no Art. 5º, § 3º, da CRFB/88. Com isso, as normas contidas na referida Convenção p
+f-mpes26-e5e9a-41 ['cf-194'] <<  O Art. 194, parágrafo único, da Constituição Federal de 1988, dispõe sobre os obj
+f-dpe-pe-4410d-96 ['adct-98'] << tuição, desde que observados os critérios do Art. 98, caput, e § 2º dos Atos das Disposições Constitucionais Transitórias (A
+f-cdeputados23-4-91eb5-17 ['cf-206'] <<  base em um núcleo axiológico explicitado no Art. 206 da Constituição da República de 1988. Os princípios descritos neste ar
+f-dataprev24-33d7e-37 ['cp-154-a', 'l12737-2'] << os. para configuração do delito trazido pelo art. 2º, da Lei nº 12.737, de 30 de novembro de 2012 (art. 154-A, do Código Pen
+f-psstjgo2025-c9943-15 ['cf-37'] << dice observou que os princípios expressos no Art. 37, caput, da CRFB/88, assim como os implícitos no texto constitucional, s
+f-aleam25-582b9-69 ['cf-161', 'cf-3'] << ção das desigualdades regionais, prevista no art. 3º, III, e materializada, entre outros, pelo FPE, cujo rateio é definido c / l, portanto, não se sujeita às exigências do art. 25 da Lei de Responsabilidade Fiscal, que tratam das transferências volunt / o do Tribunal de Contas da União, conforme o art. 161, parágrafo único, da C
+a-apex-brasil-21-analista-c1-74 ['dl4657-7'] <<  indiretas no caso concreto. III. O caput do art. 7.º da Lei de Introdução às Normas do Direito Brasileiro adota a regra das
 pc-es-22-delegado-22 ['cp-83'] <<  De acordo com o artigo 83 do Código Penal, o juiz poderá conceder livramento condicional ao conde
 pgm-porto-velho-26-86 ['cf-183'] << a, pois preenchem os requisitos previstos no art. 183 da CF, sendo irrelevante o caráter público do imóvel para fins de regu
-f-prefcaraguatatuba-1-9fdd5-48 ['cp-136'] <<  varia de um a quatro anos.” De acordo com o Art. 136 do Código Penal, relativo ao crime de maus-tratos, a situação acima in
-u-23-concurso-camara-caldas-novas-e7b8b-48 ['l12527-40'] << ela Lei de Acesso à Informação (LAI), em seu art. 40. Ao designar uma autoridade para se responsabilizar por uma série de fu / orma exitosa. Saliente-se que, nos termos do art. 40 da LAI, a figura denominada “Autoridade de Monitoramento” é obrigatória
-f-alerj2025-1-3516d-55 ['cf-100'] << nual de pagamento de precatórios previsto no Art. 100, § 23, da Constituição Federal é vedada em qualquer hipótese, ainda qu
-f-tjscjuiz25-c7179-41 ['cp-129'] << , contudo, condena o acusado como incurso no Art. 129, §3º, do Código Penal, fundamentando a condenação no interrogatório do
-u-24-concurso-ifs-docente-7bf4a-57 ['l9394-13'] << As atribuições dos docentes são descritas no artigo 13 da Lei nº 9.394/1996, ou Lei de Diretrizes e Bases da Educação (LDB). C / onforme o referido artigo, os docentes devem participar da elaboração da proposta pedagógica do esta
-u-24-tj-ac-7e669-50 ['l8069-98'] <<  Em seu Art. 98º, o Estatuto da Criança e do Adolescente - Lei nº 8.069/1990 - prevê a 
+f-dpero25-6948b-64 ['cp-157'] << unciado pela prática do tipo penal de roubo, art. 157, caput do Código Penal. Regularmente citado, Antônio não constituiu ad
+u-22-concurso-itiquira-e5be0-21 ['ctb-61'] <<  O Artigo 61 do Código de Trânsito Brasileiro estabelece como velocidade máxima perm
+u-25-concurso-camara-goiania-bd9a7-45 ['cf-30'] << uram a autonomia do município. Nos termos do artigo 30 da Constituição Federal de 1988, compete aos municípios instituir regiõ
+f-tcees22-2-d289b-50 ['cf-37'] << abilização civil objetiva, com fundamento no Art. 37, §6º, da Constituição da República de 1988. Na situação hipotética narr / te deduzida em face do Estado, nos termos do Art. 37, §6º, da Constituição da República de 1988, pois o servidor integrante 
+f-tjscjuiz25-c7179-35 ['cp-114', 'l8069-258'] << ática de infração administrativa prevista no Art. 258 da Lei nº 8.069/1990. Isso porque, em diligências de rotina, conselhei / ta a ocorrência de prescrição, com fulcro no Art. 114, I, do Código Penal. Com base no caso narrado e nas disposições da Lei
+u-23-concurso-itumbiara-74cd6-35 ['cf-216'] << às informações, previsto no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição 
 
 ## amostra pelo texto
-a-funpresp-21-c9-75 [Disciplina em conferência] [('lc108-20', 'comprovada experiencia no exercicio de atividade na area financeira administrativa contabil juridica de fiscalizacao atuarial ou de auditoria')]
-a-trf6-24-1430e-16 [Direito Administrativo] [('l12846-15', 'a comissao designada para apuracao da responsabilidade de pessoa juridica')]
-a-pc-pe-23-c2-60 [Legislação Penal Especial] [('l7210-112', 'forma progressiva com a transferencia para regime menos rigoroso a ser determinada pelo juiz quando o preso tiver cumprido ao menos'), ('l7210-126', 'parte do tempo de execucao da pena ou do periodo de prova'), ('l7210-9-a', 'tecnica adequada e indolor por ocasiao do ingresso no estabelecimento prisional')]
-u-24-tj-ac-5e1d7-30 [Direito Administrativo] [('l14133-192', 'o contrato relativo a imovel do patrimonio da uniao ou de suas autarquias e fundacoes')]
-a-trt10-24-c15-106 [Legislação Penal Especial] [('desarm-26', 'a instrucao ao adestramento ou a colecao de usuario autorizado nas condicoes fixadas pelo')]
-f-sesto26-7b0c1-36 [Direito Ambiental] [('l9605-42', 'fabricar vender transportar ou soltar baloes que possam provocar incendios nas florestas e demais formas de vegetacao em areas urbanas ou qualquer tip'), ('l9605-49', 'destruir danificar lesar ou maltratar por qualquer modo ou meio plantas de ornamentacao de logradouros publicos ou em propriedade privada alheia'), ('l12305-51', 'dispoe sobre as sancoes penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente e da outras providencias'), ('l9605-39', 'cortar arvores em floresta considerada de preservacao permanente sem permissao da autoridade competente')]
-u-25-prefeitura-gameleira-c2fcc-33 [Legislação de Trânsito] [('ctb-145-a', 'para conduzir ambulancias o candidato devera comprovar treinamento especializado e reciclagem em cursos especificos')]
-a-cnj-24-c7-2-114 [Direito Administrativo] [('l14133-6', 'interessados em prestar servicos ou fornecer bens para que preenchidos os requisitos necessarios se credenciem no orgao ou na entidade para executar o')]
+f-seappr25-cff2b-43 [Direito Administrativo] [('l12846-3', 'nao exclui a responsabilidade individual de seus dirigentes ou administradores ou de qualquer pessoa natural autora coautora ou participe do ato ilici')]
+f-oab-38-7efbb-36 [Disciplina em conferência] [('tstf-145', 'no limite do seu interesse local e desde que tal regramento seja harmonico com a disciplina estabelecida pelos demais entes federados')]
+a-mp-ce-25-servidor-c4-108 [Direito Administrativo] [('l14133-49', 'manter o controle individualizado da execucao do objeto contratual relativamente a cada')]
+a-anm-24-c4-103 [Direito do Trabalho] [('l8036-23-a', 'os documentos relativos as obrigacoes perante o fgts referentes a todo o contrato de trabalho de cada trabalhador devem ser mantidos a disposicao da f')]
+a-pc-pe-23-c2-45 [Disciplina em conferência] [('cpp-315', 'indicar concretamente a existencia de fatos novos ou contemporaneos que justifiquem a aplicacao da medida adotada')]
+u-23-concurso-tae-ufcat-7b9ab-27 [Direito Administrativo] [('l8429-9', 'incorporar por qualquer forma ao seu patrimonio bens rendas verbas ou valores integrantes do acervo patrimonial das entidades')]
+a-mpo-24-c1-40 [Conhecimentos específicos] [('cf-72', 'diante de indicios de despesas nao autorizadas ainda que sob a forma de investimentos nao programados ou de subsidios nao aprovados podera solicitar a')]
+f-dpe-ro-e3b21-43 [Legislação Penal Especial] [('l8069-7', 'protecao a vida e a saude mediante a efetivacao de politicas sociais publicas que permitam o nascimento e o desenvolvimento sadio e harmonioso'), ('l8069-18-a', 'sem o uso de castigo fisico ou de tratamento cruel ou degradante como formas de correcao disciplina educacao ou qualquer outro pretexto'), ('l8069-19', 'sua familia e excepcionalmente em familia substituta assegurada a convivencia familiar e comunitaria')]
+f-mpes26-024be-51 [Disciplina em conferência] [('lc101-11', 'fiscal a instituicao previsao e efetiva arrecadacao de todos os tributos da competencia constitucional do ente da federacao')]
+a-ipaam-25-c4-78 [Direito Ambiental] [('l9433-1', 'a agua e um recurso natural limitado dotado de valor economico')]
 tcu-15-procurador-100 [Direito Penal] [('cp-359-g', 'aumento de despesa total com pessoal nos cento e oitenta dias anteriores ao final do mandato ou')]
-f-prefeiturademacae24-1-b2cb5-53 [Conhecimentos Pedagógicos] [('l9394-79-c', 'a uniao apoiara tecnica e financeiramente os sistemas de ensino no provimento da educacao bilingue e intercultural as comunidades surdas com desenvolv')]
-a-pref-mossoro-rn-24-c3-96 [Administração Financeira e Orçamentária] [('l4320-25', 'constantes do quadro de recursos e de aplicacao de capital')]
-f-enam-5exame-42c70-27 [Disciplina em conferência] [('l13140-3', 'pode ser objeto de mediacao o conflito que verse sobre direitos disponiveis ou sobre direitos indisponiveis'), ('l13140-5', 'aplicam se ao mediador as mesmas hipoteses legais de impedimento e suspeicao do juiz'), ('l13140-1', 'a identificar ou desenvolver solucoes consensuais para a controversia')]
-f-senado22-4-58656-99 [Direito do Consumidor] [('cdc-8', 'o fornecedor devera higienizar os equipamentos e utensilios utilizados no fornecimento de produtos ou servicos ou colocados a disposicao do consumidor'), ('cdc-10', 'o fornecedor de produtos e servicos que posteriormente a sua introducao no mercado de consumo tiver conhecimento da periculosidade que apresentem deve'), ('cdc-6', 'a protecao da vida saude e seguranca contra os riscos provocados por praticas no fornecimento de produtos e servicos considerados perigosos ou nocivos')]
-a-camara-municipal-maceio-24-c2-92 [Auditoria e Controle] [('cf-71', 'demais responsaveis por dinheiros bens e valores publicos da administracao direta e indireta')]
-f-tjap21-a41d7-32 [Direito do Consumidor] [('cdc-12', 'pelo fato de outro de melhor qualidade ter sido colocado no mercado')]
-f-dpgems21-ee499-79 [Direito Constitucional] [('l9263-2', 'como o conjunto de acoes de regulacao da fecundidade que garanta direitos iguais de constituicao limitacao ou aumento da prole pela mulher pelo homem '), ('d4377-16', 'responsavelmente sobre o numero de seus filhos e sobre o intervalo entre os nascimentos e')]
-a-trt8-15-c14-47 [Conhecimentos específicos] [('clt-882', 'o executado que nao pagar a importancia reclamada podera garantir a execucao mediante'), ('clt-880', 'devera conter a decisao exequenda ou o termo de acordo nao cumprido')]
-f-pcmg24-01-b5a51-62 [Direitos Humanos] [('d4377-11', 'estimular o fornecimento de servicos sociais de apoio necessarios para permitir que os pais combinem as obrigacoes para com a familia com as responsab')]
+f-tjsc2023-3a80f-69 [Direito Constitucional] [('stse-9', 'a suspensao de direitos politicos decorrente de condenacao criminal transitada em julgado cessa')]
+a-sefin-fortaleza-ce-23-c9-2-124 [Direito Administrativo] [('l8112-83', 'ou dependente que viva a suas expensas e conste do seu assentamento funcional')]
+f-mprj2025-44a64-65 [Direito Constitucional] [('cf-5', 'conceder se a mandado de seguranca para proteger direito liquido e certo nao amparado por habeas corpus ou habeas data quando o responsavel pela ilega')]
+f-prefsjc-sa-c3-bade23-1b7cb-67 [Legislação Penal Especial] [('l10216-2', 'iii ser protegida contra qualquer forma de abuso e exploracao')]
+a-trf6-24-c1-70 [Direito Constitucional] [('cf-39', 'vantagens de carater temporario ou vinculadas ao exercicio de funcao de confianca ou de cargo em comissao')]
+f-tjscservidor26-5aa0d-16 [Conhecimentos específicos] [('cpc-935', 'salvo aqueles cujo julgamento tiver sido expressamente adiado para a primeira sessao seguinte')]
+f-saebba22-461b4-18 [Direito Tributário] [('tstf-69', 'o icms nao compoe a base de calculo para a incidencia do pis e da cofins')]
+a-trt8-13-c6-52 [Direito Administrativo] [('l8112-92', 'para participar de gerencia ou administracao em sociedade cooperativa constituida por servidores publicos para prestar servicos a seus membros')]
+f-pgesc22-9857c-61 [Direito Financeiro] [('lc159-3', 'regime de recuperacao fiscal nos termos da lei complementar n')]
 pgm-cuiaba-24-procurador-59 [Disciplina em conferência] [('stst-436', 'da juntada de instrumento de mandato e de comprovacao do ato de nomeacao')]
 pm-pa-23-cfo-c1-43 [Legislação Penal Especial] [('l11340-19', 'independentemente da tipificacao penal da violencia do ajuizamento de acao penal ou civel da existencia de inquerito policial ou do registro de boleti')]
-f-cmfor-1440c-69 [Direito Administrativo] [('l14133-156', 'licitar ou contratar no ambito da administracao publica direta e indireta de todos os entes federativos pelo prazo')]
-f-sesmt23-2340d-38 [Medicina] [('l8080-7', 'atendimento publico especifico e especializado para mulheres e vitimas de violencia domestica em geral')]
-a-trt8-15-c4-37 [Direito Constitucional] [('cf-21', 'regionais de ordenacao do territorio e de desenvolvimento economico e social')]
-f-camaradorecife-43064-69 [Administração Financeira e Orçamentária] [('lc101-55', 'ate trinta dias apos o encerramento do periodo a que corresponder')]
-a-trf6-24-c21-112 [Serviço Social] [('l10741-15', 'a discriminacao da pessoa idosa nos planos de saude pela cobranca de valores diferenciados em razao da idade')]
-susep-25-c2-71 [Direito Empresarial] [('l6404-228', 'sociedades para formar sociedade nova que lhes sucedera em todos os direitos e obrigacoes')]
-f-cdeputados23-4-ad40e-8 [Direito Ambiental] [('l9985-9', 'objetivo a preservacao da natureza e a realizacao de pesquisas cientificas')]
-f-inea13-cc642-36 [Direito Administrativo] [('l9472-9', 'nos termos desta lei as prerrogativas necessarias ao exercicio adequado de sua competencia')]
+f-cdeputados23-4-91eb5-6 [Conhecimentos Pedagógicos] [('l9394-26', 'art 26 os curriculos da educacao infantil do ensino fundamental e do ensino medio devem ter base nacional comum a ser complementada em cada sistema de')]
+f-cgmcuiaba24-f6a72-26 [Direito Administrativo] [('l12527-21', 'as informacoes ou documentos que versem sobre condutas que impliquem violacao dos direitos humanos praticada por agentes publicos ou a mando de autori'), ('l12527-34', 'pelos danos causados em decorrencia da divulgacao nao autorizada ou utilizacao indevida de informacoes sigilosas ou informacoes pessoais')]
+a-pref-camacari-ba-23-c54-43 [Enfermagem] [('l8213-20', 'adquirida ou desencadeada em funcao de condicoes especiais em que o trabalho e realizado e com ele se relacione diretamente')]
+f-psstjsc25-60cf4-91 [Disciplina em conferência] [('l9099-81', 'a utilizacao de linguagem de informacoes ou de material que ofendam a dignidade da vitima ou de testemunhas')]
+a-trt8-15-c12-31 [Direito Constitucional] [('cf-7', 'protecao do mercado de trabalho da mulher mediante incentivos especificos')]
+susep-25-c2-68 [Direito Administrativo] [('l12529-86', 'com pessoas fisicas e juridicas que forem autoras de infracao a ordem economica')]
+f-aleam25-3b909-79 [Disciplina em conferência] [('cf-223', 'outorgar e renovar concessao permissao e autorizacao para o servico de radiodifusao sonora e de sons e imagens observado o principio da complementarid'), ('cf-222', 'a responsabilidade editorial e as atividades de selecao e direcao da programacao veiculada')]
+f-cvm24-2fb90-20 [Direito Empresarial] [('l6385-8', 'propor ao conselho monetario nacional a eventual fixacao de limites maximos de preco comissoes emolumentos e quaisquer outras vantagens cobradas pelos'), ('l6385-3', 'definir a politica a ser observada na organizacao e no funcionamento do mercado de valores mobiliarios')]
 pge-es-22-procurador-18 [Direito Administrativo] [('l14133-6', 'elaborado com base nas indicacoes dos estudos tecnicos preliminares que assegure a viabilidade tecnica e o adequado tratamento do impacto ambiental do')]
-f-alema23-e866e-58 [Direito Constitucional] [('cf-157', 'renda e proventos de qualquer natureza incidente na fonte')]
+f-enam-3exame-838b8-74 [Direito Penal] [('d5687-44', 'pelo fato de ser um de seus cidadaos estara obrigado quando solicitado pelo estado parte que pede a extradicao a'), ('d5687-43', 'cumprido se a conduta constitutiva do delito relativo ao qual se solicita assistencia')]
 tce-rj-22-procurador-76 [Direito Civil] [('cc-50', 'a requerimento da parte ou do ministerio publico quando lhe couber intervir no processo')]
-f-tjscservidor26-9d0e1-80 [Disciplina em conferência] [('l9807-1', 'as medidas de protecao requeridas por vitimas ou por testemunhas de crimes que estejam coagidas ou expostas a grave ameaca em razao de'), ('l9807-11', 'a protecao oferecida pelo programa tera a duracao maxima de dois anos'), ('l9807-12', 'o programa federal de assistencia a vitimas e a testemunhas ameacadas')]
-f-tcepe-b107c-52 [Direito Administrativo] [('l13303-24', 'o comite de auditoria estatutario devera possuir autonomia operacional e dotacao orcamentaria anual ou por projeto dentro de limites aprovados pelo co'), ('d8945-38', 'monitorar a qualidade e a integridade dos mecanismos de controle interno das demonstracoes financeiras e das informacoes e medicoes divulgadas pela em')]
-f-sefazam22-d3913-39 [Direito Administrativo] [('l14133-46', 'i empreitada por preco unitario ii empreitada por preco global iii empreitada integral')]
-u-24-concurso-ifs-docente-5e786-56 [Direito Constitucional] [('l8069-53', 'a crianca e o adolescente tem direito a educacao visando ao pleno desenvolvimento de sua pessoa preparo para o exercicio da cidadania e qualificacao p')]
-u-23-concurso-camara-caldas-novas-89de2-54 [Direito Constitucional] [('cf-5', 'o estado promovera na forma da lei a defesa do consumidor')]
-a-tj-pa-25-servidor-c8-58 [Direito Constitucional] [('l12527-3', 'fomento ao desenvolvimento da cultura de transparencia na administracao publica')]
-a-trt8-15-c12-6 [Direito do Trabalho] [('stst-366', 'descontadas nem computadas como jornada extraordinaria as variacoes de horario do registro de ponto nao excedentes de cinco minutos observado o limite')]
-f-tjpe24-00a8f-75 [Direito Empresarial] [('l11101-164', 'havendo prova de simulacao de creditos ou vicio de representacao dos credores que subscreverem o plano a')]
-a-tj-rj-20-analista-c1-55 [Direito Administrativo] [('cf-7', 'salario familia pago em razao do dependente do trabalhador')]
-f-senado22-4-0a7e7-66 [Direito Internacional e Cooperação Penal] [('l13445-90', 'nenhuma extradicao sera concedida sem previo pronunciamento do supremo tribunal federal sobre sua legalidade e procedencia nao cabendo recurso da deci'), ('l13445-85', 'quando mais de um estado requerer a extradicao da mesma pessoa pelo mesmo fato tera preferencia o'), ('l13445-82', 'a lei brasileira impuser ao crime pena de prisao inferior a')]
-f-smacanaacarajas24-d6a30-54 [Direito Administrativo] [('d6514-11', 'o cometimento de nova infracao ambiental pelo mesmo infrator no periodo de cinco anos contado da data em que a decisao administrativa que o tenha cond'), ('d6514-5', 'a sancao de advertencia podera ser aplicada mediante a lavratura de auto de infracao'), ('d6514-4', 'o agente autuante ao lavrar o auto de infracao indicara as sancoes estabelecidas'), ('d6514-137', 'o termo de doacao de bens apreendidos vedara a transferencia a terceiros')]
-f-prefeiturademacae24-2-f673a-64 [Direito do Consumidor] [('cdc-18', 'os fornecedores de produtos de consumo duraveis ou nao duraveis respondem solidariamente pelos vicios de qualidade ou quantidade que os tornem impropr'), ('cdc-20', 'restituicao imediata da quantia paga monetariamente atualizada sem prejuizo de eventuais perdas e danos iii')]
-u-23-concurso-itumbiara-74cd6-32 [Direito Administrativo] [('l9784-2', 'indicacao dos pressupostos de fato e de direito que determinarem a decisao')]
-f-pcpr26-0e355-96 [Direito Administrativo] [('cf-49', 'atos normativos do poder executivo que exorbitem do poder regulamentar')]
+f-tjesnotarial25-15a1c-27 [Disciplina em conferência] [('l9492-26', 'o cancelamento do registro do protesto sera solicitado diretamente no tabelionato de protesto de titulos por qualquer interessado mediante apresentaca')]
+f-nittrans25-7fa01-38 [Direito Administrativo] [('dl200-5', 'ou entidades de direito publico com autonomia administrativa patrimonio proprio gerido pelos respectivos orgaos de direcao e funcionamento custeado po'), ('l13303-4', 'sob a forma de sociedade anonima cujas acoes com direito a voto pertencam em sua maioria')]
+f-prefsjc23-aad49-56 [Disciplina em conferência] [('cf-5', 'a lei considerara crimes inafiancaveis e insuscetiveis de graca ou anistia a pratica da tortura o trafico ilicito de entorpecentes e drogas afins o te')]
+u-23-concurso-cidade-ocidental-fd699-38 [Administração Financeira e Orçamentária] [('l4320-36', 'as despesas empenhadas mas nao pagas ate o dia 31 de dezembro')]
+u-23-concurso-tae-uft-98ebe-55 [Direito Constitucional] [('cf-230', 'a familia a sociedade e o estado tem o dever de amparar as pessoas idosas assegurando sua participacao na comunidade defendendo sua dignidade e bem es')]
+a-bdmg-24-c3-94 [Disciplina em conferência] [('l11445-53-d', 'de esgotamento sanitario e abastecimento de agua potavel em nucleos urbanos formais informais e informais consolidados')]
+a-une-al-26-c5-100 [Direito Administrativo] [('d11129-56', 'prevenir detectar e sanar desvios fraudes irregularidades e atos ilicitos praticados contra a administracao publica')]
+f-alep24-01-900cb-11 [Direito Constitucional] [('cpr-33', 'aos servidores ocupantes de cargos publicos o disposto no art 7 iv vii viii ix xii xiii xv xvi xvii xviii xix xx xxii e xxx da constituicao federal po'), ('cf-39', 'de governo para a formacao e o aperfeicoamento dos servidores publicos constituindo se a participacao nos cursos um dos requisitos para a promocao na ')]
+a-alprev-26-c4-19 [Direito Constitucional] [('cf-129', 'que lhe forem conferidas desde que compativeis com sua finalidade sendo lhe')]
+f-tjmtservidor-6ffa9-61 [Direito Penal] [('cp-6', 'praticado o crime no lugar em que ocorreu a acao ou omissao')]
+f-senado22-4-58656-91 [Direito Administrativo] [('d2181-33', 'abrir investigacao preliminar cabendo para tanto requisitar dos fornecedores informacoes sobre as questoes')]
+f-cdeputados23-4-ea942-6 [Disciplina em conferência] [('lc187-3', 'pelas obrigacoes fiscais da entidade salvo se comprovada a ocorrencia de dolo fraude ou simulacao')]
+u-23-sescoop-go-81dce-25 [Direito Administrativo] [('l14133-1', 'para as administracoes publicas diretas autarquicas e fundacionais da uniao dos estados do distrito federal e dos municipios')]
+f-tjdft22-a5956-56 [Disciplina em conferência] [('l13709-58-b', 'disseminar o conhecimento sobre a protecao de dados pessoais e da privacidade a populacao'), ('l13709-55-c', 'conselho nacional de protecao de dados pessoais e da privacidade')]
 pgm-sp-23-procurador-72 [Disciplina em conferência] [('lc101-5', 'medidas de compensacao a renuncias de receita e ao aumento de despesas obrigatorias de carater continuado'), ('lc101-4', 'serao avaliados os passivos contingentes e outros riscos capazes de afetar as contas publicas')]
-u-23-concurso-goiatuba-48f8d-31 [Saúde Pública] [('l8080-7', 'integracao em nivel executivo das acoes de saude meio ambiente e saneamento basico')]
+u-22-concurso-goiania-4c895-33 [Disciplina em conferência] [('l12587-6', 'integracao com a politica de desenvolvimento urbano e respectivas politicas setoriais de habitacao saneamento basico planejamento e gestao do uso do s')]
 mp-ap-21-promotor-80 [Legislação Penal Especial] [('clt-403', 'a menores de dezesseis anos de idade salvo na condicao de aprendiz a partir')]
-a-pref-maringa-22-ns-c2-58 [Conhecimentos específicos] [('l6766-2', 'a edificacao com abertura de novas vias de circulacao de logradouros publicos')]
-f-cdeputados23-4-51357-43 [Administração Geral e Pública] [('l13848-9', 'opinar quando considerar pertinente sobre os impactos regulatorios de minutas e propostas de alteracao de atos normativos de interesse geral dos agent'), ('d10411-9', 'os estudos os dados e o material tecnico usados como fundamento para as propostas submetidas'), ('l13848-8', 'na sede da agencia e no respectivo sitio na internet em ate'), ('l13848-10', 'e no respectivo sitio na internet com antecedencia minima de')]
-f-tcerr24-00d9e-98 [Administração Financeira e Orçamentária] [('cf-164-a', 'suas politicas fiscais de forma a manter a divida publica em niveis sustentaveis')]
-f-alesc24-8e39c-65 [Disciplina em conferência] [('l13188-3', 'o direito de resposta ou retificacao deve ser exercido no prazo decadencial de 60 sessenta dias contado da data de cada divulgacao publicacao ou trans'), ('l13188-12', 'o ajuizamento de acao civel ou penal contra o veiculo de comunicacao ou seu responsavel com fundamento na divulgacao publicacao ou transmissao ofensiv'), ('l13188-9', 'dias contado do ajuizamento da acao salvo na hipotese de conversao do pedido em reparacao por perdas e danos'), ('l13188-6', 'recebido o pedido de resposta ou retificacao o juiz dentro de')]
+a-pref-camacari-ba-23-c3-21 [Saúde Pública] [('l8080-3', 'a alimentacao a moradia o saneamento basico o meio ambiente o trabalho a renda a educacao a atividade fisica o transporte o lazer e o acesso aos bens '), ('l8080-6', 'normatizacao fiscalizacao e controle dos servicos de saude do trabalhador nas instituicoes e empresas publicas e privadas')]
+f-cdeputados23-4-db3b1-39 [Biologia] [('l11105-5', 'de celulas tronco embrionarias obtidas de embrioes humanos produzidos por fertilizacao in vitro e nao utilizados no respectivo procedimento')]
+f-tjmtservidor-4fa61-57 [Direito Empresarial] [('l6404-182', 'as contrapartidas de aumentos ou diminuicoes de valor atribuidos a elementos do ativo e do passivo em decorrencia da sua avaliacao a valor justo')]
+f-tjsc20-38dd4-53 [Direito Empresarial] [('l9492-8', 'desde que atestado por seu emitente sob as penas da lei que as informacoes conferem com o que consta na origem'), ('l9492-27', 'cujos cancelamentos tiverem sido averbados salvo por requerimento escrito do proprio devedor ou por ordem judicial'), ('l9492-2', 'os servicos concernentes ao protesto garantidores da autenticidade publicidade seguranca e eficacia dos atos juridicos')]
 pgm-jp-18-procurador-54 [Direito Constitucional] [('cf-18', 'por lei estadual dentro do periodo determinado por lei complementar federal e dependerao de consulta previa mediante plebiscito as populacoes dos muni')]
 pgm-aracaju-24-procurador-1 [Direito Constitucional] [('cf-5', 'anular ato lesivo ao patrimonio publico ou de entidade de que o estado participe a moralidade administrativa ao meio ambiente e ao patrimonio historic')]
-f-sesto26-8451e-53 [Disciplina em conferência] [('l13709-42', 'em razao do exercicio de atividade de tratamento de dados pessoais'), ('l13709-43', 'atribuido nao houve violacao a legislacao de protecao de dados')]
-f-compesa2016-6b941-45 [Direito Processual Civil] [('l13140-30', 'sera confidencial em relacao a terceiros nao podendo ser revelada sequer em processo arbitral ou judicial salvo se as partes expressamente decidirem d'), ('l13140-16', 'ainda que haja processo arbitral ou judicial em curso as partes poderao submeter se a mediacao hipotese em que requererao ao juiz ou arbitro a suspens'), ('l13140-2', 'na hipotese de existir previsao contratual de clausula de mediacao as partes deverao comparecer a primeira reuniao de mediacao')]
-a-sebrae-24-psi-c1-2-37 [Disciplina em conferência] [('l13709-6', 'compatibilidade do tratamento com as finalidades informadas ao titular de acordo com o contexto do tratamento')]
-f-ebserh24-4-21c25-40 [Direito Administrativo] [('l13709-7', 'para a tutela da saude exclusivamente em procedimento realizado por profissionais de saude servicos de saude ou autoridade sanitaria')]
-f-cdeputados23-4-ea942-17 [Direito Previdenciário] [('l8213-89', 'o fornecimento de aparelho de protese ortese e instrumentos de auxilio para locomocao')]
-f-pcpi25-1-c7dc1-32 [Direito Administrativo] [('d59310-364', 'ordenar ou executar medida privativa da liberdade individual sem as formalidades legais ou com abuso de poder')]
+f-tjes23-d5de7-32 [Direito do Consumidor] [('cdc-28', 'grupos societarios e as sociedades controladas sao subsidiariamente responsaveis')]
+f-aleam25-b844d-62 [Disciplina em conferência] [('l8662-4', 'e avaliar politicas sociais junto a orgaos da administracao publica')]
+a-telebras-25-c10-83 [Direito Tributário] [('cf-155', 'nao implicara credito para compensacao com o montante devido nas operacoes ou prestacoes seguintes')]
+f-tjrs25-79827-60 [Direito Administrativo] [('l14133-17', 'nos procedimentos realizados por meio eletronico a administracao podera determinar como condicao de validade e eficacia que os licitantes pratiquem se')]

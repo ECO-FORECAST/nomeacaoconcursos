@@ -184,5 +184,5 @@ sefaz-rj-25-auditor-p1 sem mudança
 sefaz-rj-25-auditor-p2 sem mudança
 pc-es-22-delegado sem mudança
 pc-ro-22-delegado sem mudança
-básicas: 1350 casadas; 994 sem par
-TOTAL 398268 questões em 6945 provas; sem contar a mesma questão duas vezes: 280405
+básicas: 1724 casadas; 629 sem par
+TOTAL 401220 questões em 6979 provas; sem contar a mesma questão duas vezes: 284108
