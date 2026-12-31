@@ -5,7 +5,7 @@ import sys,re,os,html,json,time,glob,hashlib,difflib,subprocess,unicodedata,urll
 sys.path.insert(0,'robo');import provas,auto,fgv
 from auto import sem
 from fgv import tira
-B='https://sistemas.institutoverbena.ufg.br';V='u4';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
+B='https://sistemas.institutoverbena.ufg.br';V='u5';T0=time.time();LISTA='robo/verbena_lista.json';BANCA='Instituto Verbena'
 def pega(u,t=45):
     time.sleep(1)
     for i in(1,2):
@@ -292,7 +292,7 @@ def uma(f):
         if q.get('tx'):q['tx']=junta_hifen(q['tx'])
         if DUPLA.search(q['q']+' '.join(q['o'])):q['_f']='leitura'
         if q.pop('_t',0):TR.add(q['n'])
-        if len(q['o'])!=NA or not all(q['o']) or len(q['q'])<8:q['_f']='leitura'
+        if len(q['o'])!=NA or not all(q['o']) or len(q['q'])<8 or re.search(r'[A-Za-zÀ-ú]-\W*$',q['q']) or any(re.search(r'[a-zà-ú]{2}-$',o) for o in q['o']):q['_f']='leitura'
         x=separa(q)
         if x:
             TR.add(q['n'])
