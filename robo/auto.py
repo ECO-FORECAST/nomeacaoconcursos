@@ -370,7 +370,8 @@ GERAIS={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática',
 PERTO={'Engenharia Civil':{'Engenharia Cartográfica e Geoprocessamento','Arquitetura e Urbanismo','Engenharia de Segurança do Trabalho','Engenharia Ambiental'},'Arquitetura e Urbanismo':{'Engenharia Civil','Direito Urbanístico','Engenharia Cartográfica e Geoprocessamento'},'Contabilidade':{'Auditoria e Controle','Administração Financeira e Orçamentária'},'Economia':{'Estatística','Contabilidade','Administração Financeira e Orçamentária'},'Engenharia Elétrica':{'Física','Tecnologia da Informação'},'Engenharia Mecânica':{'Física'},'Engenharia Química':{'Química','Física'},'Agronomia':{'Biologia'},'Medicina Veterinária':{'Biologia'},'Farmácia':{'Química'},'Arquivologia':{'Biblioteconomia'},'Biblioteconomia':{'Arquivologia'}}
 NUMO=re.compile(r'^\W*(?:R\$ ?|US\$ ?)?-?\d[\d.,/\s]*(?:%|mil|milh[õo]es|reais|centavos|anos?|meses|dias?|horas?|minutos?|min|h|segundos|pessoas|alunos|metros|cm|m|km|kg|g|litros|L|m²|cm²|m³|km/h|vezes|unidades|e \d+)?(?: e \d+ ?(?:min|minutos|centavos)?)?\W*$',re.I)
 CONTA=re.compile(r'desconto|%|por cento|\bsoma\b|\braz[ãa]o entre|proporc|\bm[ée]dia\b|\bquant[oa]s\b|probabilidade|\b[áa]rea\b|per[íi]metro|tri[âa]ngulo|ret[âa]ngulo|quadrado|velocidade|\bjuros\b|total de|sorte|n[úu]meros?\b|dobro|triplo|metade|um ter[çc]o|diferen[çc]a|\bidades?\b|maneiras|\bfila\b|sequ[êe]ncia|\bgastou|\bcomprou|custa|caixas?\b|\bpre[çc]o',re.I)
-NCONTA=re.compile(r'pacient|\bmg\b|mmHg|\bdose|\bmL\b|gota|sorol|vacin|\bleis?\b|\bart(?:igo|\.)|decreto|constitui|resolu[çc]|\bSUS\b|prazo|servidor|norma|\bNBR\b|\bNR\b|estatuto|c[óo]digo|crian[çc]as? (?:de|com) \d|gesta|semanas|cl[íi]nic|pena\b|mandato|di[áa]metro (?:da|do) (?:agulha|canal)|exame|sanguin|corp[óo]re|dent[eá]|v[ée]rtebra|escala|teste|medicament|insulin|glic|frequ[êe]ncia (?:card|resp)',re.I)
+NCONTA=re.compile(r'pacient|\bmg\b|mmHg|\bdose|\bmL\b|gota|sorol|vacin|\bleis?\b|\bart(?:igo|\.)|decreto|constitui|resolu[çc]|\bSUS\b|prazo|servidor|norma|\bNBR\b|\bNR\b|estatuto|c[óo]digo|crian[çc]as? (?:de|com) \d|gesta|semanas|cl[íi]nic|pena\b|mandato|di[áa]metro (?:da|do) (?:agulha|canal)|exame|sanguin|corp[óo]re|dent[eá]|v[ée]rtebra|escala|teste|medicament|insulin|glic|frequ[êe]ncia (?:card|resp|m[íi]nima)|excel|\bcalc\b|planilha|microsoft|obrigat|mol[ée]cul|estrutura representada|subst[âa]ncia|pavimentos|fluxo de caixa|atuari|anuidade|contribuinte',re.I)
+NMAT=[(re.compile(r'\bexcel\b|libre ?office|\bcalc\b|microsoft',re.I),'Informática'),(re.compile(r'morfina|mol[ée]cul|subst[âa]ncias? (?:qu[íi]mica|an[áa]log)|carbonos?\b',re.I),'Química'),(re.compile(r'obrigat[óo]ria a instala|sistema municipal de ensino',re.I),'Conhecimentos específicos')]
 def conta(q):
     """conta de matemática básica: todas as alternativas são números e o enunciado não fala de lei nem de saúde"""
     o=q.get('o') or [];t=q['q']
@@ -394,7 +395,7 @@ def revisa(diz=print):
         P=P/np.maximum(P.sum(1,keepdims=True),1e-9)
         for z,k in enumerate(te):
             j=int(P[z].argmax());p=float(P[z,j]);m=Y[k];pm=float(P[z,cl.index(m)]) if m in cl else 0
-            if p>=.9 and pm<.02 and cl[j]!=m and not K[k][3] and len(X[k])>110:
+            if p>=.9 and pm<.02 and cl[j]!=m and not K[k][3] and len(X[k])>110 and not(cl[j]=='Contabilidade' and not re.search(r'cont[áa]b|contabil|patrim[ôo]n|balan[çc]o|\bativo|passivo|receita|despesa|capital|estoque|deprecia|\bCPC\b|custos?\b',X[k],re.I)):
                 T[(m,cl[j])]+=1;MU.setdefault(K[k][0],{})[K[k][1]]=cl[j];EX.append(f"{K[k][0][9:-5]} #{K[k][2]} | {m} > {cl[j]} {p:.2f} | {X[k][:230]!r}")
         diz('revisão da matéria: parte',g,'pronta')
     if modo=='vale':
@@ -435,9 +436,17 @@ def exames(diz=print):
 def matematica(diz=print):
     """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
     import random
-    N=SAUDE|JUR|{'Serviço Social','Comunicação Social','Biblioteconomia','Arquivologia','Conhecimentos específicos','Disciplina em conferência','Conhecimentos Pedagógicos','Pedagogia','Administração Geral e Pública','Políticas Públicas','Segurança Institucional','História','Letras','Artes','Música','Informática','Língua Portuguesa','Atualidades e Conhecimentos Gerais','Saúde Pública','Biologia'};n=0;EX=[]
+    N=SAUDE|JUR|{'Serviço Social','Comunicação Social','Biblioteconomia','Arquivologia','Conhecimentos específicos','Disciplina em conferência','Conhecimentos Pedagógicos','Pedagogia','Administração Geral e Pública','Políticas Públicas','Segurança Institucional','História','Letras','Artes','Música','Informática','Língua Portuguesa','Atualidades e Conhecimentos Gerais','Saúde Pública','Biologia'};n=VO=0;EX=[]
     for f in sorted(glob.glob('questoes/[afu]-*.json')):
-        J=json.load(open(f));I=J['itens'];ct=[conta(q) for q in I]
+        J=json.load(open(f));I=J['itens'];vo=0
+        for q in I:          # planilha é Informática e molécula é Química, ainda que as alternativas sejam números
+            if q.get('m')=='Matemática' and not q.get('com'):
+                m=next((m for r,m in NMAT if r.search(q['q'])),None)
+                if m:
+                    q['m']=m;vo+=1
+                    for k in('s','sr','w'):q.pop(k,0)
+        if vo:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'));VO+=vo
+        ct=[conta(q) for q in I]
         if not any(ct):continue
         mt=[c or q.get('m') in('Matemática','Raciocínio Lógico') for c,q in zip(ct,I)];mu=0
         for i,q in enumerate(I):
@@ -447,7 +456,7 @@ def matematica(diz=print):
                 EX.append(f"{f[9:-5]} #{q['n']} | {q['m']} | {q['q'][:150]!r} {(q.get('o') or [''])[0]!r}");q['m']='Matemática';mu=1;n+=1
                 for k in('s','sr','w'):q.pop(k,0)
         if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
-    random.shuffle(EX);open('robo/mat_rel.txt','w').write(f'{n} viraram Matemática\n'+'\n'.join(EX[:200]));diz('matemática:',n)
+    random.shuffle(EX);open('robo/mat_rel.txt','w').write(f'{n} viraram Matemática, {VO} deixaram de ser\n'+'\n'.join(EX[:200]));diz('matemática:',n)
 def coerencia(diz=print):
     """matéria que destoa do cargo só fica com prova: o comando diz, dois termos próprios dela aparecem ou as questões vizinhas são da mesma matéria. Sem prova, volta para a área do cargo."""
     import cmd_mat,random

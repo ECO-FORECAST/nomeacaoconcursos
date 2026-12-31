@@ -70,7 +70,8 @@ def cnn(W,L0):
         if n and W[k].startswith('⟦'):
             j=next((j for j in range(k+1,min(k+60,len(W))) if nu(W[j])),None)
             if j and nu(W[j])==n:k=j;continue          # a redação nova vem logo abaixo
-        l=re.sub(r'^(\W*Art\. ?\d+)\s?[–‑](?=[A-Z])',r'\1-',W[k]);k+=1
+        l=re.sub(r'^(\W*Art\. ?\d+)\s?[-–‑]\s?(?=[A-Z]{1,2}[. ])',r'\1-',W[k]);l=re.sub(r'^(\W*Art\. ?\d+-[A-Z]{1,2}) (?=[A-ZÀ-Ú])',r'\1. ',l);k+=1
+        if re.match(r'^\W*\((?:Sub)?(?:se[çc][ãa]o|t[íi]tulo|cap[íi]tulo) renumerad[oa] pelo',l,re.I) or re.match(r'^\W*\(titulo renumerado',l,re.I):continue
         # aspas que sobraram do provimento que alterou o código
         if l.count('"')%2 and '”' in l and '“' not in l:l=l.replace('"','“')
         l=re.sub(r'\s*\(NR\)','',l)
