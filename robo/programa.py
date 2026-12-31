@@ -4,7 +4,7 @@ Saída: programas.json (por id do edital) e a lista "encerrados" dentro de edita
 import re,io,json,os,subprocess,collections,datetime as dt,concurrent.futures as cf
 import artigos
 from pathlib import Path
-RAIZ=Path(__file__).resolve().parent.parent;V=4;sem=artigos.sem
+RAIZ=Path(__file__).resolve().parent.parent;V=5;sem=artigos.sem
 MES='janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 DATA=re.compile(r'(?<!\d)(\d{1,2})\s?(?:[/.](\d{1,2})[/.](20\d\d)|o?\s*(?:de\s+)?('+'|'.join(MES)+r')\s+de\s+(20\d\d))(?!\d)')
 def data(m):
@@ -63,7 +63,7 @@ PROF=r'advogad\w+|procurador\w*|analista|assistente|tecnic[oa]|agente|auxiliar|c
 RPROF=re.compile(r'^(?:'+PROF+r')\b')
 NIVEL=re.compile(r'(?:ensino|nivel|escolaridade|cargos? de|empregos? de)[^a-z]{0,4}(?:de )?(?:nivel )?(superior|medio|tecnico|fundamental|alfabetizad)')
 COMUM=re.compile(r'conhecimentos? (?:basicos?|gerais|comuns?)|comu(?:m|ns) (?:a|para) todos|todos os (?:cargos|empregos)|parte comum|modulo i\b(?!i)|lingua portuguesa|raciocinio logico|^matematica|nocoes de informatica|^informatica')
-RUIM=re.compile(r'(?:^|[ -])(?:de|da|do|das|dos|e|em|a|o|para|com|no|na|dos|formacao|especialidade|area|apoio|recursos|quadro)$|fiscal de sala|consultoria|\bgl\b|secretari[ao] (?:municipal|de estado)|oficial eletronico|medica oficial|professores|^tecnica d|^orientador de prova|^coordenador d[eo] (?:prova|local)|fase|etapa')
+RUIM=re.compile(r'(?:^|[ -])(?:de|da|do|das|dos|e|em|a|o|para|com|no|na|dos|formacao|especialidade|area|apoio|recursos|quadro)$|fiscal de sala|consultoria|\bgl\b|secretari[ao] (?:municipal|de estado)|oficial eletronico|medica oficial|professores|^tecnica d|^orientador de prova|^coordenador d[eo] (?:prova|local)|fase|etapa|^secretaria (?:de|da|do) |^secretario executivo|^controladoria|^ministerio|^tribunal|\bengenha$|^oficial do estado|diario oficial|^quadro ')
 GEN={'tecnico','tecnica','oficial','guarda','agente','analista','assistente','auxiliar','monitor','assessor','especialista','secretario','secretaria','gestor','operador','fisico','coordenador','supervisor','instrutor','analista judiciario','tecnico judiciario','auditoria'}
 def arruma_cargo(l):
     """linha de título -> nome do cargo; '' se não é título de cargo"""

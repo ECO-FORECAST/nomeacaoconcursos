@@ -1013,3 +1013,4 @@ if __name__ == '__main__':
 # leitura dos programas, versão 2 (29/12)
 # Goiás conferido à mão em 30/12
 
+# nomes de cargo, filtro 5 (30/12)
