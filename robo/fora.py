@@ -44,7 +44,7 @@ def cnj(L,k):
     """do quadro de identificação fica só o ato; o riscado sai na leitura das leis"""
     i=max((i for i,l in enumerate(L) if l in('Texto Original','Texto Compilado')),default=None)
     if i is None:raise ValueError('sem o quadro do CNJ')
-    if k=='rcnj696' and not re.search(r'RESOLU[CÇ][AÃ]O\s*N\W*\s*696',' '.join(L),re.I):raise ValueError('não é a Resolução 696')
+    if k=='rcnj696' and not re.search(r'RESOLU[CÇ][AÃ]O\s*N\S{0,2}\s*696',' '.join(L),re.I):raise ValueError('não é a Resolução 696')
     L=L[i+1:];O=[]
     if k=='cem':L=L[next(i for i,l in enumerate(L) if re.match(r'^CAP[IÍ]TULO I$',l)):]
     else:

@@ -6,7 +6,7 @@ sys.path.insert(0,'robo');import provas,auto
 T0=time.time();VELHO='https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/26abc55e7fe149a72eca7ac0937af9625e313c10/questoes/%s.json'
 def fichas():
     L={}
-    for a,k in(('robo/provas_lista.json','m'),('robo/auto_lista.json','a'),('robo/fgv_lista.json','f'),('robo/verbena_lista.json','u')):
+    for a,k in(('robo/provas_lista.json','m'),('robo/auto_lista.json','a'),('robo/fgv_lista.json','f'),('robo/verbena_lista.json','u'),('robo/ieses_lista.json','i')):
         if os.path.exists(a):
             for f in json.load(open(a)):L.setdefault(f['arq'],{**f,'_k':k})
     return L
@@ -51,7 +51,7 @@ def suspeita(q,serie=False):
 def pente(a,I,n=0):
     """pente fino da prova nova: devolve os defeitos; com um só, a prova não entra no site"""
     from collections import Counter
-    D=[];N=[q['n'] for q in I];se=a[0] if a[:2] in('a-','f-','u-') else ''
+    D=[];N=[q['n'] for q in I];se=a[0] if a[:2] in('a-','f-','u-','i-') else ''
     if len(set(N))<len(N):D.append('número repetido')
     f=sorted(set(range(min(N),max(N)+1))-set(N))
     if f:D.append(f'faltam as questões {f[:12]}')
@@ -103,7 +103,7 @@ def pede():
         cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
         for q in I:
             if cola and not q.get('im') and a[:2]=='a-':poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
-            r=suspeita(q,a[0] if a[:2] in('a-','f-','u-') else '')
+            r=suspeita(q,a[0] if a[:2] in('a-','f-','u-','i-') else '')
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
     P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<4} for a,d in P.items()};P={a:d for a,d in P.items() if d}
@@ -181,6 +181,9 @@ def abre(f,parte=None):
             x=g[q['n']];q.update(c='ABCDE'.index(x)) if x in 'ABCDE' else q.update(anu=1,c=None)
             if len(q['o'])!=NA or not all(q['o']) or len(q['q'])<8:q['_f']='leitura'
         return I,RC,''
+    if k=='i':
+        import ieses
+        I,_=ieses.uma(f);NA=provas.NA[0];_,RC=ieses.prova('/tmp/pdf.pdf',len(I),NA);return I,RC,''
     import verbena
     I,_=verbena.uma(f);NA=provas.NA[0];_,RC=verbena.prova('/tmp/pdf.pdf',len(I),NA);return I,RC,''
 LET=re.compile(r'^\W{0,2}([A-Ea-e])(?:\W{0,2}$|\)|\s|\W\s)')

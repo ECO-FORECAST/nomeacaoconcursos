@@ -106,9 +106,10 @@ def itens(pdf,N,NA):
     if n>=N and EV and EV[-1][0]=='c':pass
     verbena.itens.ft=FT;return I,EV,COL
 itens.ft={}
+DEF=[False]
 def gabarito(b,tipo=1,cod=''):
     """quadro "Qst T1 T2 T3 T4": a coluna do tipo do caderno; X é anulada"""
-    open('/tmp/g.pdf','wb').write(b);t=verbena.le_txt('/tmp/g.pdf','-layout');g={};top=[];pos=None
+    open('/tmp/g.pdf','wb').write(b);t=verbena.le_txt('/tmp/g.pdf','-layout');DEF[0]=bool(re.search('definitiv',t,re.I));g={};top=[];pos=None
     for l in t.split('\n'):
         w=l.split()
         if not w:continue
@@ -126,6 +127,7 @@ def uma(f):
     try:
         verbena.itens=itens;verbena.gabarito=lambda b,final=True:gabarito(b,f.get('tipo',1));verbena.pega=pega;verbena.capa=lambda:('','',[]);verbena.bate=lambda a,b:True
         I,k=verbena.uma(f)
+        if not f.get('df') and not any(q.get('anu') for q in I) and not DEF[0]:raise ValueError('o gabarito não diz se é o definitivo')
     finally:
         for a,b in S.items():setattr(verbena,a,b)
     return I,k
@@ -133,6 +135,55 @@ def prova(pdf,N,NA):
     s=verbena.itens;verbena.itens=itens
     try:return verbena.prova(pdf,N,NA)
     finally:verbena.itens=s
+ORG={1:'Prefeitura de Gaspar',5:'Prefeitura de Gaspar',11:'Prefeitura de Gaspar',12:'Prefeitura de Gaspar',13:'Prefeitura de Gaspar',2:'Prefeitura de Biguaçu',15:'Prefeitura de Biguaçu',16:'Prefeitura de Biguaçu',17:'Prefeitura de Biguaçu',18:'Prefeitura de Biguaçu',19:'Prefeitura de Biguaçu',
+     6:'Conselho Regional de Contabilidade de Santa Catarina (CRC-SC)',7:'Sergipe Gás (Sergas)',8:'Companhia de Gás de Mato Grosso do Sul (MSGÁS)',22:'Companhia de Gás de Mato Grosso do Sul (MSGÁS)',9:'Tribunal de Justiça do Amazonas',14:'Tribunal de Justiça do Pará',24:'Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases)',25:'Conselho Regional de Medicina Veterinária de Santa Catarina (CRMV-SC)'}
+UF={7:'Sergipe',8:'Mato Grosso do Sul',22:'Mato Grosso do Sul',9:'Amazonas',14:'Pará'}
+SIG={'APO':'Analista de Processos Organizacionais'}
+def lista():
+    """caderno do tipo 1 com o gabarito do mesmo código, na mesma página do concurso"""
+    L=[];S=[];mau=0
+    for k in range(1,400):
+        u=f'{B}/{k:04d}'
+        try:t=txt(pega(u))
+        except Exception as e:
+            mau+=1
+            if mau>4:break
+            continue
+        mau=0;h1=re.search(r'<h1[^>]*>(.*?)</h1>',t,re.S|re.I);h1=tira(h1[1]) if h1 else '';org=ORG.get(k) or ('Companhia de Gás de Santa Catarina (SCGÁS)' if re.search('SCG[AÁ]S',h1,re.I) else verbena.orgao(h1));CD={};GB={}
+        for a,b in elos(u,t):
+            if not re.search(r'\.pdf$',a.split('?')[0],re.I):continue
+            fn=urllib.parse.unquote(a.split('/')[-1]);m=re.match(r'(\d\d)/(\d\d)/(\d{4})\W+(.*)',b);d='-'.join(m.group(3,2,1)) if m else '';b1=m[4] if m else b;s=sem(b1+' '+fn)
+            if re.search(r'portaria|recurso|revisao|resultado|convoca|classifica|aprovado|edital|ata\b|discursiv|pratica|titulos|entrevista|homolog|criterio|aviso|suspens|adiament|retifica',s):continue
+            c=re.findall(r'(?<!\d)([1-9]\d{3})(?!\d)',b1) or re.findall(r'^([1-9]\d{3})(?!\d)',fn)
+            if not c:continue
+            if re.search('gabarito|/gabaritos/|todos os tipos|definitiv',sem(a+' '+b1)):
+                cs=c
+                r=re.match(r'\W*(\d{4})\s*a\s*(\d{4})',b1)
+                for x in cs:GB.setdefault(x,[]).append((a,b1,d))
+                if r:GB.setdefault('faixa',[]).append((int(r[1]),int(r[2]),(a,b1,d)))
+            else:
+                tp=re.search(r'\b(?:tipo|t)\W?0?([1-4])\b',sem(b1)) or re.search(r'\dt0?([1-4])(?!\d)|_t0?([1-4])(?!\d)|tipo_?0?([1-4])',sem(fn));q=int(next(x for x in tp.groups() if x)) if tp else 1
+                nm=re.sub(r'\s*[-–]?\s*(?:prova)?\s*(?:tipo|\bT)\s*0?\d\s*$','',re.sub(r'^\W*[\d/ ]+\s*[-–]\s*','',b1),flags=re.I).strip(' -–')
+                CD.setdefault(c[0],{}).setdefault(q,(a,nm,d))
+        S.append(f'{k:04d} {org}: {len(CD)} cadernos, {len(GB)} gabaritos')
+        for c,T in CD.items():
+            a,nm,d=T.get(1) or T[min(T)];tipo=1 if 1 in T else min(T);G=GB.get(c) or [g for x,y,g in GB.get('faixa',[]) if x<=int(c)<=y]
+            if not G:S.append(f'   sem gabarito: {c} {nm} {a}');continue
+            de=[g for g in G if re.search(r'definitiv|oficial|_def\b|_def\.',sem(g[1]+' '+g[0]))];g=(de or sorted(G,key=lambda g:g[2]))[-1]
+            cart=c in('6015','6104') and 'Tribunal' in org;nm=('Notário e registrador (provimento)' if c=='6015' else 'Notário e registrador (remoção)') if cart else auto.nomeia(re.sub(r'\s+[-–]\s+',', ',re.sub(r'\(a\)','',re.sub(r'^APO\b','Analista de Processos Organizacionais',nm)).strip()))
+            y=re.search(r'/(20\d\d)/',a);ano=int(d[:4]) if d else int(y[1]);car,at=fgv.carreira(org,nm);car,at=('Cartórios','Notarial e registral') if cart else (car,at)
+            f=dict(arq=f"i-{k:04d}-{c}",nome=f'{BANCA}, {ano}, {org}, {nm}',banca=BANCA,org=org,ano=ano,dt=d,cargo=nm,nivel='Superior' if c[0] in '16' else 'Médio' if c[0]=='2' else auto.nivel(nm) or '',at=at,pag=u,pdf=a,gab=g[0],tipo=tipo,df=int(bool(de)),car=car,uf=UF.get(k,'Santa Catarina'))
+            if not f['nivel']:f.pop('nivel')
+            if len(nm)<4:S.append(f'   sem nome: {c} {a}');continue
+            L.append(f)
+    L=auto.guarda(LISTA,L);json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/ieses_fora.txt','w').write('\n'.join(S)+'\n\n'+'\n'.join(f"{f['arq']} | {f['org']} | {f['cargo']} | {f['ano']} | def {f['df']} | {f['car']}" for f in L));print(len(L),'provas')
+def le(i,n):
+    s=(verbena.LISTA,verbena.V,verbena.uma);verbena.LISTA=LISTA;verbena.V=V;u0=verbena.uma
+    def u(f):
+        verbena.uma=u0
+        try:return uma(f)
+        finally:verbena.uma=u
+    verbena.uma=u;verbena.le(i,n)
 C='https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/tjpa_001_2025/documentos/'
 def teste():
     os.makedirs('robo/ieses_teste',exist_ok=True);R={}
@@ -143,4 +194,4 @@ def teste():
             import traceback;R[c]=traceback.format_exc()[-700:]
     json.dump(R,open('robo/ieses_teste/rel.json','w'),ensure_ascii=False,indent=0);print(R)
 if __name__=='__main__':
-    c=sys.argv[1];dict(sonda=sonda,teste=teste).get(c,lambda:0)()
+    c=sys.argv[1];le(int(sys.argv[2]),int(sys.argv[3])) if c=='le' else dict(sonda=sonda,teste=teste,lista=lista)[c]()

@@ -331,6 +331,7 @@ def indice():
     if os.path.exists('robo/fgv_lista.json'):L+=json.load(open('robo/fgv_lista.json'))
     if os.path.exists('robo/verbena_lista.json'):
         import verbena;FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};L+=[verbena.ficha(f,FE.get(f['arq'],{})) for f in json.load(open('robo/verbena_lista.json'))]
+    if os.path.exists('robo/ieses_lista.json'):L+=json.load(open('robo/ieses_lista.json'))
     LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {}
     # pente fino: prova que nunca esteve no site só entra sem nenhum defeito; enquanto isso espera em robo/espera_novas.txt
     PR=[];JN=json.load(open('questoes/numeros.json')) if os.path.exists('questoes/numeros.json') else {};FX=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};ES=[];nl=[]

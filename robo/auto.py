@@ -103,7 +103,7 @@ def guarda(arqv,L):
 def recupera():
     """provas com número fixo e arquivo no site, mas fora das listas: a ficha volta do histórico"""
     if not os.path.exists('questoes/numeros.json'):return
-    A={a:json.load(open(a)) for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a)};tem={f['arq'] for l in A.values() for f in l}|{f['arq'] for f in json.load(open('robo/provas_lista.json'))}
+    A={a:json.load(open(a)) for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json','robo/ieses_lista.json') if os.path.exists(a)};tem={f['arq'] for l in A.values() for f in l}|{f['arq'] for f in json.load(open('robo/provas_lista.json'))}
     F=[a for a in json.load(open('questoes/numeros.json')) if a!='_' and a not in tem and os.path.exists(f'questoes/{a}.json')]
     if not F:return
     for sha in('e9f9423bf8e0e897ef1dbb41855bbe80fd98feb7','34d4584b456a8836d1c0d075773e314cce5c2876'):
@@ -339,7 +339,7 @@ def materias(diz=print):
     from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
     from sklearn.linear_model import SGDClassifier
     X=[];Y=[];Z=[];A=[];R=[];visto=set()
-    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+    for f in sorted(glob.glob('questoes/[afui]-*.json')):
         for i,q in enumerate(json.load(open(f))['itens']):
             t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);m=q['m'];sem_m=m in('Conhecimentos específicos',materia.DUV);h=hashlib.sha1(t.encode()).hexdigest()
             if sem_m:R.append((f,i,t,hashlib.sha1((q.get('tx') or t).encode()).hexdigest()))
@@ -385,7 +385,7 @@ def revisa(diz=print):
     from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
     from sklearn.linear_model import SGDClassifier
     X=[];Y=[];K=[];GR=[]
-    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+    for f in sorted(glob.glob('questoes/[afui]-*.json')):
         g=int(hashlib.sha1(re.sub(r'-[0-9a-z]+$','',f[9:-5]).encode()).hexdigest(),16)%3
         for i,q in enumerate(json.load(open(f))['itens']):X.append(materia.txt(q));Y.append(q.get('m') or materia.DUV);K.append((f,i,q['n'],bool(q.get('com')),bool(q.get('im'))));GR.append(g)
     V=HashingVectorizer(ngram_range=(1,2),n_features=2**20,alternate_sign=False,strip_accents='unicode',norm=None,binary=True);M=TfidfTransformer(sublinear_tf=True).fit_transform(V.transform(X));Y=np.array(Y);GR=np.array(GR)
@@ -412,7 +412,7 @@ NOTV=re.compile(r'tabeli\w+|not[áa]ri\w+|registrador\w*|ofici(?:al|ais) (?:de|d
 def exames(diz=print):
     """Enam e Enac: a matéria é a da ordem do edital, que o caderno segue. Provas de cartório: o que é de notas e registro sai de Civil e das que estavam sem matéria."""
     from collections import Counter
-    L={f['arq']:f for a in('robo/provas_lista.json','robo/auto_lista.json','robo/fgv_lista.json') if os.path.exists(a) for f in json.load(open(a))};T=Counter();R=[]
+    L={f['arq']:f for a in('robo/provas_lista.json','robo/auto_lista.json','robo/fgv_lista.json','robo/ieses_lista.json') if os.path.exists(a) for f in json.load(open(a))};T=Counter();R=[]
     for a,f in L.items():
         s=f'questoes/{a}.json';enam=a.startswith('f-enam');enac=a.startswith('f-enac')
         if not(enam or enac or f.get('car')=='Cartórios' or re.search('not[áa]rios',f.get('cargo',''),re.I)) or not os.path.exists(s):continue
@@ -437,7 +437,7 @@ def matematica(diz=print):
     """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
     import random
     N=SAUDE|JUR|{'Serviço Social','Comunicação Social','Biblioteconomia','Arquivologia','Conhecimentos específicos','Disciplina em conferência','Conhecimentos Pedagógicos','Pedagogia','Administração Geral e Pública','Políticas Públicas','Segurança Institucional','História','Letras','Artes','Música','Informática','Língua Portuguesa','Atualidades e Conhecimentos Gerais','Saúde Pública','Biologia'};n=VO=0;EX=[]
-    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+    for f in sorted(glob.glob('questoes/[afui]-*.json')):
         J=json.load(open(f));I=J['itens'];vo=0
         for q in I:          # planilha é Informática e molécula é Química, ainda que as alternativas sejam números
             if q.get('m')=='Matemática' and not q.get('com'):
@@ -461,8 +461,8 @@ def coerencia(diz=print):
     """matéria que destoa do cargo só fica com prova: o comando diz, dois termos próprios dela aparecem ou as questões vizinhas são da mesma matéria. Sem prova, volta para a área do cargo."""
     import cmd_mat,random
     from collections import Counter
-    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json'));T=Counter();EX=[];nt=0;fica=Counter();EF=[]
-    for f in sorted(glob.glob('questoes/[afu]-*.json')):
+    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json','robo/ieses_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json'));T=Counter();EX=[];nt=0;fica=Counter();EF=[]
+    for f in sorted(glob.glob('questoes/[afui]-*.json')):
         a=os.path.basename(f)[:-5];cg=FE.get(a,{}).get('cg') or L.get(a,{}).get('cargo','')
         if not cg:continue
         k=sem(cg);ar=area(cg)
@@ -537,7 +537,7 @@ def justif():
     L={f['arq']:f for f in json.load(open('robo/auto_lista.json'))};R=[];sai=0;lim=0
     for f in sorted(glob.glob('questoes/*.json')):
         a=os.path.basename(f)[:-5]
-        if a[:2] not in('a-','f-','u-'):continue
+        if a[:2] not in('a-','f-','u-','i-'):continue
         J=json.load(open(f));ju='JUSTIF' in L.get(a,{}).get('pdf','').upper();N=[];mu=0
         for q in J['itens']:
             if q.get('k'):N.append(q);continue
@@ -580,12 +580,12 @@ LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|S
 def junta():
     import materia,cmd_mat
     recupera()
-    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
+    L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json','robo/ieses_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
             if not r.get('q') and FE.get(a,{}).get('q'):r={**FE[a],'v':r.get('v',VA),'aviso':r.get('e','')[-300:],'s':r.get('s',0)}   # a leitura nova falhou: fica a que já estava no ar
             FE[a]=r
-    for f in glob.glob('saida/**/[afu]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
+    for f in glob.glob('saida/**/[afui]-*.json',recursive=True):NV[os.path.basename(f)[:-5]]=json.load(open(f))['itens']
     print(len(NV),'provas novas')
     if NV:
         LIM,M=materia.treina(print)
@@ -620,7 +620,7 @@ def junta():
                     if RUIMT.search(q['tx']) and q.get('im') and not q.get('tv'):q.pop('tx')
                 if q.get('im') and q.get('o'):q['o']=['' if RUIMT.search(x or '') else x for x in q['o']]
                 mu|=(q.get('tx'),q['q'])!=t0
-            r='' if q.get('k') else faxina(q,a[:2] in('a-','f-','u-'));mu|=q.pop('_m',False);N.append(q)
+            r='' if q.get('k') else faxina(q,a[:2] in('a-','f-','u-','i-'));mu|=q.pop('_m',False);N.append(q)
             if r:mot[r]=mot.get(r,0)+1
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
         if a in FE and FE[a].get('q'):FE[a]['q']=len(N)
