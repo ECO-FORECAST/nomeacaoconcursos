@@ -13,7 +13,7 @@ def formas(d):
 
 def acha(t, rx, perto):
     """trechos onde a data aparece; primeiro os que têm a palavra esperada por perto"""
-    T = [(bool(re.search(perto, t[max(0, m.start() - 170):m.end() + 90])), t[max(0, m.start() - 110):m.end() + 50]) for m in re.finditer(rx, t)]
+    T = [(bool(re.search(perto, t[max(0, m.start() - 170):m.end() + 90])), t[max(0, m.start() - 420):m.end() + 90]) for m in re.finditer(rx, t)]
     T.sort(key=lambda x: not x[0])
     return T
 
@@ -46,4 +46,4 @@ def confere(pega):
         return '\n'.join(o)
     with cf.ThreadPoolExecutor(6) as ex:
         R = list(ex.map(um, P))
-    (A / 'delta_rel.txt').write_text('\n'.join(R))
+    (A / 'delta_rel2.txt').write_text('\n'.join(R))

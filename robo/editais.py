@@ -827,9 +827,9 @@ def corrige(L):  # correções do relatório de 30/12
                 continue
             m, se = dict(c['muda']), c.get('se') or {}
             if any(x.get(a) != v for a, v in se.items()) and any(x.get(a) != m[a] for a in se):
-                for a in list(se) + ['hora', 'pg']:          # saiu prazo novo depois da correção: fica o novo
+                for a in list(se) + ['hora', 'pg', 'prova', 'prova_m']:          # saiu prazo novo depois da correção: fica o novo
                     m.pop(a, 0)
-                    a in ('hora', 'pg') and x.pop(a, 0)
+                    a in ('hora', 'pg', 'prova', 'prova_m') and x.pop(a, 0)
             x.update(m)
             if x.get('pg', '9') < x['ate']:
                 x.pop('pg')
@@ -1001,12 +1001,12 @@ def main():
         import traceback
         (RAIZ / 'robo' / 'programa.txt').write_text('ERRO ' + traceback.format_exc())
         print(traceback.format_exc())
-    if (RAIZ / 'robo' / 'delta.json').exists() and not (RAIZ / 'robo' / 'delta_rel.txt').exists():   # conferência única do lote de 30/12
+    if (RAIZ / 'robo' / 'delta.json').exists() and not (RAIZ / 'robo' / 'delta_rel2.txt').exists():   # conferência única do lote de 30/12
         try:
             import delta
             delta.confere(pega)
         except Exception as e:
-            (RAIZ / 'robo' / 'delta_rel.txt').write_text('ERRO ' + repr(e))
+            (RAIZ / 'robo' / 'delta_rel2.txt').write_text('ERRO ' + repr(e))
     try:
         import paginas
         print('páginas de concursos:', paginas.gera(True))

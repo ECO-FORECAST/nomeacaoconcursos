@@ -1,1 +1,899 @@
-[{"pag": "https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital", "fora": "edital 003/2026: motorista de transporte escolar, nível fundamental"}, {"pag": "https://portalfaperp.com.br/site/2026/11/27/processo-seletivo-02-2026-prefeitura-municipal-de-cedral/", "fora": "edital 02/2026: agente comunitário e agente de endemias, nível médio"}, {"pag": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital", "muda": {"cargos": "Professor, orientador educacional, supervisor escolar, fonoaudiólogo, nutricionista e outros", "pg": "2027-01-05"}}, {"pag": "https://concursos.objetivas.com.br/informacoes/2636/", "se": {"ate": "2026-12-30"}, "muda": {"ate": "2027-01-08", "hora": "13h", "pg": "2027-01-08"}}, {"pag": "https://quadrix.org.br/concurso/3002-conselho-federal-de-enfermagem-cofen", "muda": {"cargos": "Advogado, contador, enfermeiro, arquivista, analista e outros", "vagas": "6", "cr": 444, "sal": "18.950,52", "pg": "2027-01-12", "prova": "2027-02-28", "jur": 1}}, {"pag": "https://quadrix.org.br/concurso/3077-conselho-federal-de-educacao-fisica-confef", "muda": {"vagas": "32", "cr": 968, "sal": "9.350,00"}}, {"pag": "https://quadrix.org.br/concurso/3075-conselho-regional-de-enfermagem-de-sao-paulo-coren-sp", "muda": {"vagas": "76", "cr": 204, "sal": "10.692,00"}}, {"pag": "https://quadrix.org.br/concurso/3074-conselho-regional-de-contabilidade-de-pernambuco-crc-pe", "muda": {"vagas": "4", "cr": 356, "sal": "4.908,39"}}, {"pag": "https://concursos.access.org.br/informacoes/172/", "muda": {"vagas": "7", "cr": 700, "sal": "11.514,95"}}, {"pag": "https://concursos.furb.br/concurso/593-furb-psps-edital-no-0072026", "muda": {"org": "FURB, Universidade Regional de Blumenau (edital 007)", "cargos": "Instrutor de idiomas (inglês e italiano)", "cr": 1, "sal": "2.433,49"}}, {"pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026", "entra": {"esf": "est", "uf": "SC", "org": "FURB, Universidade Regional de Blumenau (edital 008)", "cargos": "Contador", "cr": 1, "sal": "7.761,60", "de": "2026-12-26", "ate": "2027-01-11", "pg": "2027-01-12", "prova": "2027-01-31", "banca": "FURB", "pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026", "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf", "tipo": "s", "desde": "2026-12-29"}}, {"pag": "https://igeduc.selecao.net.br/informacoes/176/", "muda": {"cargos": "Odontólogo", "vagas": "4", "sal": "2.200,00", "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."}}, {"pag": "https://igeduc.selecao.net.br/informacoes/177/", "muda": {"cargos": "Odontólogo", "vagas": "1", "sal": "2.183,09", "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."}}, {"pag": "https://concurso.idecan.org.br/editais/304", "se": {"ate": "2027-01-15"}, "muda": {"ate": "2027-01-14", "pg": "2027-01-15", "prova": "2027-02-28", "cargos": "Delegado, perito, oficial investigador, papiloscopista e auxiliar de necropsia", "ed": "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf"}}, {"pag": "https://quadrix.org.br/concurso/3081-secretaria-de-estado-de-educacao-do-distrito-federal-seedf", "muda": {"vagas": "2.650", "cr": 7954, "pg": "2027-03-09"}}, {"pag": "https://portal.imperioconcursos.com.br/edital/ver/187", "muda": {"tipo": "s", "cargos": "Professor, enfermeiro, farmacêutico, médico, psicólogo, nutricionista, assistente social e outros", "vagas": "38", "cr": 1, "sal": "16.104,50", "pg": "2027-01-06", "hora": "23h59", "ed": "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf", "prova": "2027-01-17", "prova_m": 1}}, {"pag": "https://itame.selecao.net.br/informacoes/39/", "muda": {"org": "Prefeitura e Câmara de Campo Limpo de Goiás", "cargos": "Professor, controlador interno, fiscal, auxiliar administrativo, agente de saúde e outros", "vagas": "105", "cr": 338, "sal": "4.042,61", "pg": "2027-01-25", "hora": "23h59", "man": 1}}]
+[
+ {
+  "pag": "https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
+  "fora": "edital 003/2026: motorista de transporte escolar, nível fundamental"
+ },
+ {
+  "pag": "https://portalfaperp.com.br/site/2026/11/27/processo-seletivo-02-2026-prefeitura-municipal-de-cedral/",
+  "fora": "edital 02/2026: agente comunitário e agente de endemias, nível médio"
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/591-prefeitura-municipal-de-porto-belo-processo-seletivo-edital",
+  "muda": {
+   "cargos": "Professor, orientador educacional, supervisor escolar, fonoaudiólogo, nutricionista e outros",
+   "pg": "2027-01-05"
+  }
+ },
+ {
+  "pag": "https://concursos.objetivas.com.br/informacoes/2636/",
+  "se": {
+   "ate": "2026-12-30"
+  },
+  "muda": {
+   "ate": "2027-01-08",
+   "hora": "13h",
+   "pg": "2027-01-08"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3002-conselho-federal-de-enfermagem-cofen",
+  "muda": {
+   "cargos": "Advogado, contador, enfermeiro, arquivista, analista e outros",
+   "vagas": "6",
+   "cr": 444,
+   "sal": "18.950,52",
+   "pg": "2027-01-12",
+   "prova": "2027-02-28",
+   "jur": 1
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3077-conselho-federal-de-educacao-fisica-confef",
+  "muda": {
+   "vagas": "32",
+   "cr": 968,
+   "sal": "9.350,00"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3075-conselho-regional-de-enfermagem-de-sao-paulo-coren-sp",
+  "muda": {
+   "vagas": "76",
+   "cr": 204,
+   "sal": "10.692,00"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3074-conselho-regional-de-contabilidade-de-pernambuco-crc-pe",
+  "muda": {
+   "vagas": "4",
+   "cr": 356,
+   "sal": "4.908,39"
+  }
+ },
+ {
+  "pag": "https://concursos.access.org.br/informacoes/172/",
+  "muda": {
+   "vagas": "7",
+   "cr": 700,
+   "sal": "11.514,95"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/593-furb-psps-edital-no-0072026",
+  "muda": {
+   "org": "FURB, Universidade Regional de Blumenau (edital 007)",
+   "cargos": "Instrutor de idiomas (inglês e italiano)",
+   "cr": 1,
+   "sal": "2.433,49"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026",
+  "entra": {
+   "esf": "est",
+   "uf": "SC",
+   "org": "FURB, Universidade Regional de Blumenau (edital 008)",
+   "cargos": "Contador",
+   "cr": 1,
+   "sal": "7.761,60",
+   "de": "2026-12-26",
+   "ate": "2027-01-11",
+   "pg": "2027-01-12",
+   "prova": "2027-01-31",
+   "banca": "FURB",
+   "pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf",
+   "tipo": "s",
+   "desde": "2026-12-29"
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/176/",
+  "muda": {
+   "cargos": "Odontólogo",
+   "vagas": "4",
+   "sal": "2.200,00",
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/177/",
+  "muda": {
+   "cargos": "Odontólogo",
+   "vagas": "1",
+   "sal": "2.183,09",
+   "obs": "Inscrições reabertas só para odontólogo. A prova dos outros cargos já foi aplicada."
+  }
+ },
+ {
+  "pag": "https://concurso.idecan.org.br/editais/304",
+  "se": {
+   "ate": "2027-01-15"
+  },
+  "muda": {
+   "ate": "2027-01-14",
+   "pg": "2027-01-15",
+   "prova": "2027-02-28",
+   "cargos": "Delegado, perito, oficial investigador, papiloscopista e auxiliar de necropsia",
+   "ed": "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3081-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+  "muda": {
+   "vagas": "2.650",
+   "cr": 7954,
+   "pg": "2027-03-09"
+  }
+ },
+ {
+  "pag": "https://portal.imperioconcursos.com.br/edital/ver/187",
+  "muda": {
+   "tipo": "s",
+   "cargos": "Professor, enfermeiro, farmacêutico, médico, psicólogo, nutricionista, assistente social e outros",
+   "vagas": "38",
+   "cr": 1,
+   "sal": "16.104,50",
+   "pg": "2027-01-06",
+   "hora": "23h59",
+   "ed": "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf",
+   "prova": "2027-01-17",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://itame.selecao.net.br/informacoes/39/",
+  "muda": {
+   "org": "Prefeitura e Câmara de Campo Limpo de Goiás",
+   "cargos": "Professor, controlador interno, fiscal, auxiliar administrativo, agente de saúde e outros",
+   "vagas": "105",
+   "cr": 338,
+   "sal": "4.042,61",
+   "pg": "2027-01-25",
+   "hora": "23h59",
+   "man": 1
+  }
+ },
+ {
+  "pag": "https://concursos.access.org.br/informacoes/172/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://access.selecao.net.br/informacoes/191/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://concursos.access.org.br/informacoes/194/",
+  "se": {
+   "ate": "2027-01-14"
+  },
+  "muda": {
+   "ate": "2027-01-14",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://concursos.access.org.br/informacoes/184/",
+  "se": {
+   "ate": "2027-01-14"
+  },
+  "muda": {
+   "ate": "2027-01-14",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://concursos.access.org.br/informacoes/193/",
+  "se": {
+   "ate": "2027-02-04"
+  },
+  "muda": {
+   "ate": "2027-02-04",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4242-concurso-publico-do-municipio-de-pinhais-pr",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4241-concurso-publico-do-municipio-de-pinhais-pr",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4240-concurso-para-emprego-publico-do-municipio-de-pinhais-pr",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4251-concurso-publico-do-municipio-de-mandaguacu-pr-educacao",
+  "se": {
+   "ate": "2027-01-12"
+  },
+  "muda": {
+   "ate": "2027-01-12",
+   "pg": "2027-01-13"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4250-concurso-publico-do-municipio-de-mandaguacu-pr-gcm",
+  "se": {
+   "ate": "2027-01-26"
+  },
+  "muda": {
+   "ate": "2027-01-26",
+   "pg": "2027-01-27"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4249-concurso-publico-do-municipio-de-mandaguacu-pr-quadro-geral",
+  "se": {
+   "ate": "2027-01-27"
+  },
+  "muda": {
+   "ate": "2027-01-27",
+   "pg": "2027-01-28"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4246-concurso-publico-do-municipio-de-lajeado-grande-sc",
+  "se": {
+   "ate": "2027-01-17"
+  },
+  "muda": {
+   "ate": "2027-01-17",
+   "pg": "2027-01-18"
+  }
+ },
+ {
+  "pag": "https://fafipa.selecao.net.br/concurso/4245-processo-seletivo-simplificado-do-municipio-de-riqueza-sc",
+  "se": {
+   "ate": "2027-01-14"
+  },
+  "muda": {
+   "ate": "2027-01-14",
+   "pg": "2027-01-15"
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/153/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/176/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/177/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/192/",
+  "se": {
+   "ate": "2027-01-08"
+  },
+  "muda": {
+   "ate": "2027-01-08",
+   "pg": "2027-01-08",
+   "hora": "14h",
+   "prova": "2027-01-24",
+   "cr": 819,
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/202/",
+  "se": {
+   "ate": "2027-01-10"
+  },
+  "muda": {
+   "ate": "2027-01-10",
+   "pg": "2027-01-11",
+   "prova": "2027-01-15",
+   "vagas": "150",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/197/",
+  "se": {
+   "ate": "2027-01-14"
+  },
+  "muda": {
+   "ate": "2027-01-14",
+   "vagas": "198"
+  }
+ },
+ {
+  "pag": "https://igeduc.selecao.net.br/informacoes/187/",
+  "se": {
+   "ate": "2027-02-15"
+  },
+  "muda": {
+   "ate": "2027-02-15",
+   "hora": "12h"
+  }
+ },
+ {
+  "pag": "https://concursos.objetivas.com.br/informacoes/2650/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-07",
+   "hora": "13h",
+   "prova": "2027-02-14",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.objetivas.com.br/informacoes/2595/",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "hora": "13h",
+   "prova": "2027-02-21",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.objetivas.com.br/informacoes/2631/",
+  "se": {
+   "ate": "2027-01-04"
+  },
+  "muda": {
+   "ate": "2027-01-04",
+   "pg": "2027-01-04",
+   "hora": "13h",
+   "prova": "2027-01-31",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.objetivas.com.br/informacoes/2636/",
+  "se": {
+   "ate": "2027-01-08"
+  },
+  "muda": {
+   "ate": "2027-01-08",
+   "pg": "2027-01-08",
+   "hora": "13h",
+   "prova": "2027-02-28",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/589-prefeitura-municipal-de-major-gercino-concurso-publico",
+  "se": {
+   "ate": "2027-01-07"
+  },
+  "muda": {
+   "ate": "2027-01-07",
+   "pg": "2027-01-08"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/592-prefeitura-municipal-de-itapema-concurso-publico-edital-no",
+  "se": {
+   "ate": "2027-01-21"
+  },
+  "muda": {
+   "ate": "2027-01-21",
+   "pg": "2027-01-22"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/593-furb-psps-edital-no-0072026",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/594-furb-psps-edital-no-0082026",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3002-conselho-federal-de-enfermagem-cofen",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12",
+   "hora": "23h"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3077-conselho-federal-de-educacao-fisica-confef",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12",
+   "hora": "23h",
+   "prova": "2027-03-07",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3075-conselho-regional-de-enfermagem-de-sao-paulo-coren-sp",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12",
+   "hora": "23h",
+   "prova": "2027-03-07",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3074-conselho-regional-de-contabilidade-de-pernambuco-crc-pe",
+  "se": {
+   "ate": "2027-01-19"
+  },
+  "muda": {
+   "ate": "2027-01-19",
+   "pg": "2027-01-20",
+   "hora": "23h"
+  }
+ },
+ {
+  "pag": "https://quadrix.org.br/concurso/3081-secretaria-de-estado-de-educacao-do-distrito-federal-seedf",
+  "se": {
+   "ate": "2027-03-08"
+  },
+  "muda": {
+   "ate": "2027-03-08",
+   "pg": "2027-03-09",
+   "hora": "23h"
+  }
+ },
+ {
+  "pag": "https://guarai.to.gov.br/transparencia/prefeitura-de-guarai-lanca-edital-de-concurso-publico-com-104-vagas-na-educacao/",
+  "se": {
+   "ate": "2027-01-08"
+  },
+  "muda": {
+   "ate": "2027-01-08",
+   "pg": "2027-01-08",
+   "hora": "17h"
+  }
+ },
+ {
+  "pag": "https://www.costarica.ms.gov.br/portal/noticias/0/3/8212/prefeitura-de-costa-rica-abre-novo-concurso-publico-para-a-guarda-civil-municipal-com-15-vagas-imediatas/",
+  "se": {
+   "ate": "2027-01-10"
+  },
+  "muda": {
+   "ate": "2027-01-10",
+   "pg": "2027-01-11"
+  }
+ },
+ {
+  "pag": "https://abcp.selecao.net.br/informacoes/2877/",
+  "se": {
+   "ate": "2027-01-11"
+  },
+  "muda": {
+   "ate": "2027-01-11",
+   "pg": "2027-01-12"
+  }
+ },
+ {
+  "pag": "https://abcp.selecao.net.br/informacoes/2882/",
+  "se": {
+   "ate": "2027-01-18"
+  },
+  "muda": {
+   "ate": "2027-01-18",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://www.fateccacu.edu.br/concursos/concurso-publico-inaciolandia-001-2026/",
+  "se": {
+   "ate": "2027-01-15"
+  },
+  "muda": {
+   "ate": "2027-01-15",
+   "pg": "2027-01-20",
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://concursos.icap-to.com.br/informacoes/212/",
+  "se": {
+   "ate": "2027-01-23"
+  },
+  "muda": {
+   "ate": "2027-01-23",
+   "pg": "2027-01-25",
+   "hora": "23h59",
+   "vagas": "97",
+   "cr": 55
+  }
+ },
+ {
+  "pag": "https://conhecimento.fgv.br/concursos/rfb26",
+  "se": {
+   "ate": "2027-02-04"
+  },
+  "muda": {
+   "ate": "2027-02-04",
+   "pg": "2027-02-05"
+  }
+ },
+ {
+  "pag": "https://www.institutoaocp.org.br/concursos/725",
+  "se": {
+   "ate": "2027-02-11"
+  },
+  "muda": {
+   "ate": "2027-02-11",
+   "pg": "2027-02-12",
+   "prova": "2027-04-04",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://depsec.unifap.br/depsec-api/uploads/editais/1796987552247-SUBSTITUTO_OUTUBRO_DE_2026_v2.pdf#page=31",
+  "se": {
+   "ate": "2027-01-04"
+  },
+  "muda": {
+   "ate": "2027-01-04",
+   "pg": "2027-01-05"
+  }
+ },
+ {
+  "pag": "https://www.cebraspe.org.br/concursos/ANPD_26",
+  "se": {
+   "ate": "2027-01-25"
+  },
+  "muda": {
+   "ate": "2027-01-25",
+   "hora": "18h",
+   "ed": "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf"
+  }
+ },
+ {
+  "pag": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
+  "entra": {
+   "esf": "mun",
+   "uf": "SC",
+   "org": "Prefeitura de Balneário Camboriú",
+   "cargos": "Guarda municipal",
+   "de": "2027-01-05",
+   "ate": "2027-02-03",
+   "banca": "FURB",
+   "pag": "https://concursos.furb.br/concurso/595-prefeitura-municipal-de-balneario-camboriu-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "90",
+   "cr": 1,
+   "sal": "3.768,23",
+   "pg": "2027-02-04",
+   "prova": "2027-02-28",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/342/concursos/595/anexos/fe04cced-9b57-4f58-8af2-4e523f36d6f5.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.exameconsultores.com.br/concurso/549-pm-de-piedade-do-rio-grande-processo-seletivo-publico-para",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Piedade do Rio Grande",
+   "cargos": "Agente comunitário de saúde e agente de combate às endemias",
+   "de": "2027-01-27",
+   "ate": "2027-02-25",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/549-pm-de-piedade-do-rio-grande-processo-seletivo-publico-para",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "vagas": "5",
+   "sal": "3.242,00",
+   "pg": "2027-02-26",
+   "prova": "2027-03-21",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/549/anexos/5dde6370-1dc5-432f-bbdf-deca74886d5e.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.exameconsultores.com.br/concurso/550-cm-de-itamonte-concurso-publico",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Itamonte",
+   "cargos": "Contador, controlador interno, agente de contratação, auxiliar de serviços gerais e zelador",
+   "de": "2027-02-03",
+   "ate": "2027-03-04",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/550-cm-de-itamonte-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "5",
+   "sal": "4.000,00",
+   "pg": "2027-03-05",
+   "prova": "2027-03-28",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/550/anexos/2de7c694-6233-48d9-ae04-a8e3be3e2eb4.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://concursos.exameconsultores.com.br/concurso/547-cm-de-pedra-do-indaia-concurso-publico",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Pedra do Indaiá",
+   "cargos": "Contador legislativo, agente administrativo e auxiliar de serviços gerais",
+   "de": "2027-02-22",
+   "ate": "2027-03-23",
+   "banca": "Exame Consultores",
+   "pag": "https://concursos.exameconsultores.com.br/concurso/547-cm-de-pedra-do-indaia-concurso-publico",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "3",
+   "pg": "2027-03-24",
+   "prova": "2027-04-18",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/140/concursos/547/anexos/829f4fe2-d18c-4455-a091-c238fee29968.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://abcp.selecao.net.br/informacoes/2880/",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Cambuí",
+   "cargos": "Advogado",
+   "de": "2027-02-04",
+   "ate": "2027-03-08",
+   "banca": "ABCP",
+   "pag": "https://abcp.selecao.net.br/informacoes/2880/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "1",
+   "cr": 1,
+   "sal": "7.884,82",
+   "prova": "2027-04-18",
+   "hora": "23h59",
+   "jur": 1,
+   "ed": "https://anexos-r2.selecao.net.br/uploads/567/concursos/2880/anexos/8a92e8eb-9051-4e98-b850-39427803b07b.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://abcp.selecao.net.br/informacoes/2879/",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Prefeitura de Passa Quatro",
+   "cargos": "Almoxarife, bombeiro, motorista, auxiliar de serviços gerais e outros",
+   "de": "2027-02-04",
+   "ate": "2027-03-08",
+   "banca": "ABCP",
+   "pag": "https://abcp.selecao.net.br/informacoes/2879/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "sal": "16.524,85",
+   "pg": "2027-03-09",
+   "prova": "2027-04-11",
+   "hora": "23h59",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/567/concursos/2879/anexos/c67f872f-89dd-4959-8f5a-1b7c27a87674.pdf",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
+  "entra": {
+   "esf": "mun",
+   "uf": "BA",
+   "org": "Prefeitura de Serrinha",
+   "cargos": "Médico, assistente social, fiscal de rendas, professor, guarda municipal, agente de trânsito e outros",
+   "de": "2027-01-11",
+   "ate": "2027-02-28",
+   "banca": "IPGE",
+   "pag": "https://www.serrinha.ba.gov.br/concurso-publico-de-serrinha-tem-edital-publicado-com-286-vagas/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "180",
+   "cr": 106,
+   "pg": "2027-03-01",
+   "prova": "2027-03-21",
+   "prova_m": 1
+  }
+ },
+ {
+  "pag": "https://www.ima.sc.gov.br/ima-suspende-temporariamente-inscricoes-do-concurso-publico-e-divulga-novo-cronograma/",
+  "entra": {
+   "esf": "est",
+   "uf": "SC",
+   "org": "Instituto do Meio Ambiente de Santa Catarina (IMA)",
+   "cargos": "Analista e assistente de controle e fiscalização ambiental, analista de controle administrativo",
+   "de": "2027-01-05",
+   "ate": "2027-01-11",
+   "banca": "FURB",
+   "pag": "https://www.ima.sc.gov.br/ima-suspende-temporariamente-inscricoes-do-concurso-publico-e-divulga-novo-cronograma/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "vagas": "18",
+   "cr": 1,
+   "sal": "12.300,00",
+   "pg": "2027-01-12",
+   "obs": "As inscrições foram suspensas e reabrem em 05/01/2027. Confira a data da prova no cronograma da banca."
+  }
+ },
+ {
+  "pag": "https://historia.ufg.br/n/207160-faculdade-de-historia-ufg-abre-processo-seletivo-para-professor-substituto-na-area-de-historia-moderna-e-das-americas",
+  "entra": {
+   "esf": "fed",
+   "uf": "GO",
+   "org": "UFG (Faculdade de História)",
+   "cargos": "Professor substituto (História Moderna e das Américas)",
+   "de": "2026-12-21",
+   "ate": "2027-01-06",
+   "banca": "UFG",
+   "pag": "https://historia.ufg.br/n/207160-faculdade-de-historia-ufg-abre-processo-seletivo-para-professor-substituto-na-area-de-historia-moderna-e-das-americas",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "hora": "14h"
+  }
+ },
+ {
+  "pag": "https://www.cruzeirodosul.ac.gov.br/publicacoes-transparencia/pss-n%C2%B00022026-semedel",
+  "entra": {
+   "esf": "mun",
+   "uf": "AC",
+   "org": "Prefeitura de Cruzeiro do Sul (Educação)",
+   "cargos": "Professor, nutricionista, intérprete de Libras, mediador de aluno, agente administrativo e outros",
+   "de": "2027-01-04",
+   "ate": "2027-01-11",
+   "banca": "Decorp",
+   "pag": "https://www.cruzeirodosul.ac.gov.br/publicacoes-transparencia/pss-n%C2%B00022026-semedel",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "cr": 1,
+   "hora": "23h59"
+  }
+ },
+ {
+  "pag": "https://bandeirantes.ms.gov.br/v2/2026/12/22/prefeitura-de-bandeirantes-altera-edital-do-processo-seletivo-para-contratacao-de-professores-temporarios/",
+  "entra": {
+   "esf": "mun",
+   "uf": "MS",
+   "org": "Prefeitura de Bandeirantes (Educação)",
+   "cargos": "Professor",
+   "de": "2027-01-05",
+   "ate": "2027-01-07",
+   "banca": "Prefeitura",
+   "pag": "https://bandeirantes.ms.gov.br/v2/2026/12/22/prefeitura-de-bandeirantes-altera-edital-do-processo-seletivo-para-contratacao-de-professores-temporarios/",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "cr": 1
+  }
+ },
+ {
+  "pag": "https://camaralaranjal.mg.gov.br/concurso-publico-edital-no-01-2026/",
+  "entra": {
+   "esf": "mun",
+   "uf": "MG",
+   "org": "Câmara de Laranjal",
+   "cargos": "",
+   "de": "2027-01-06",
+   "ate": "2027-02-04",
+   "banca": "IBGP",
+   "pag": "https://camaralaranjal.mg.gov.br/concurso-publico-edital-no-01-2026/",
+   "tipo": "c",
+   "desde": "2026-12-31",
+   "hora": "16h"
+  }
+ },
+ {
+  "pag": "https://lavrinhas.sp.gov.br/noticias/geral/prefeitura-de-lavrinhas-abre-processo-seletivo-com-inscricoes-vao-de-9-de-dezembro-a-7-de-janeiro",
+  "entra": {
+   "esf": "mun",
+   "uf": "SP",
+   "org": "Prefeitura de Lavrinhas",
+   "cargos": "Professor e monitor de transporte",
+   "de": "2026-12-09",
+   "ate": "2027-01-07",
+   "banca": "Instituto INDEC",
+   "pag": "https://lavrinhas.sp.gov.br/noticias/geral/prefeitura-de-lavrinhas-abre-processo-seletivo-com-inscricoes-vao-de-9-de-dezembro-a-7-de-janeiro",
+   "tipo": "s",
+   "desde": "2026-12-31",
+   "vagas": "1",
+   "cr": 1,
+   "sal": "4.501,05",
+   "pg": "2027-01-08",
+   "prova": "2027-01-31",
+   "hora": "23h59",
+   "prova_m": 1
+  }
+ }
+]
