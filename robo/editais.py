@@ -812,7 +812,7 @@ def cebraspe_nome(o):
     return (m[1], '', m[2].capitalize()) if m else (o, '', '')
 
 
-def corrige(L):
+def corrige(L):  # correções do relatório de 30/12: CONFEF, CRC-PE, Terra Nova do Norte, Campo Limpo
     """Correções conferidas à mão no documento oficial (robo/correcoes.json): valem por cima da leitura do robô.
     fora: não entra; entra: acrescenta; muda: troca os campos (com "se", só enquanto o valor antigo ainda estiver lá)."""
     f = RAIZ / 'robo' / 'correcoes.json'
