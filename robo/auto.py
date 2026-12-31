@@ -34,6 +34,7 @@ def area(c):
     if 'Química' in r and 'Engenharia Química' in r:r.remove('Química')
     return r[0] if len(r)==1 else ''
 def carreira(o,c,cod):
+    if 'NOTARIO' in cod.upper():return 'Cartórios','Notarial e registral'
     o,k=sem(o+' '+cod.replace('_',' ')),sem(c);adv=re.search(r'advogad|procurador|jurid',k)
     for n,at,x in (('Polícia Penal','Policial',r'penitenc|policia penal|depen|seris|seap'),('Polícia Militar e Bombeiros','Segurança Pública',r'policia militar|bombeiro|\bpm |\bcbm'),('Polícia Rodoviária Federal','Policial',r'rodoviaria federal|\bprf\b'),
       ('Polícia Civil: agente, escrivão e investigador','Policial',r'policia civil|\bpc |pjc|policia cientifica|pericia|politec|\bitep'),('Polícia Federal','Policial',r'policia federal|\bpf\b|\bdpf'),('Defensoria Pública: servidores','Defensoria',r'defensoria|\bdpe\b|\bdpu\b'),('Ministério Público: servidores','Ministério Público',r'ministerio publico|\bmp[eu]?\b|cnmp'),
@@ -80,7 +81,7 @@ def antigos(ja):
     with ThreadPoolExecutor(3) as X:
         for h,a,r in X.map(um,L):
             if not r:J[h]='acervo: a página não abriu';continue
-            A=[dict(nomeArquivo=urllib.parse.unquote(U(u)),descricaoArquivo=certo8(re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',x))).strip())) for u,x in re.findall(r'href="(?:\./)?arquivos/([^"]+)"[^>]*>(.*?)</a>',r,re.S|re.I)]
+            A=[dict(nomeArquivo=urllib.parse.unquote(U(u)).strip(),descricaoArquivo=certo8(re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',x))).strip())) for u,x in re.findall(r'href="(?:\./)?arquivos/([^"]+)"[^>]*>(.*?)</a>',r,re.S|re.I)]
             A=[x for x in A if not re.search(r'tipo\s+(?:II|III|IV|V|[2-9])\b|curso de forma',x['descricaoArquivo'],re.I) and not re.match(r'(?:edital|comunicado|rela[çc]|resultado|demanda|justific|capa|formul)',x['descricaoArquivo'],re.I)]
             t=re.sub(r'\s+',' ',U(re.sub('<[^>]+>',' ',re.sub(r'(?s)<(script|style).*?</\1>',' ',r))));t=t.split('Ajuda',1)[-1];o=certo8(t[:400]);m=re.match(r'\W*((?:[A-ZÀ-Ý0-9ª.º/()–-]+\s+){2,16})',o)
             o=re.split(r'\s(?:CONCURSO|PROCESSO SELETIVO|SELE[ÇC][ÃA]O|EDITAL)\b',(m[1] if m else '').strip())[0];v=o.split()
@@ -132,7 +133,7 @@ def lista():
         if PULA.search(c):continue
         j=JS.get(c)
         if not isinstance(j,dict):S.append(c+' '+str(j)[:80]);continue
-        A=[(x.get('nomeArquivo') or '',re.sub(r'\s+',' ',x.get('descricaoArquivo') or '').strip(),(x.get('dataArquivoObj') or '')[:10]) for x in j.get('arquivosGabarito') or []];A=[a for a in A if a[0].lower().endswith('.pdf') and not RUIM.search(a[1]+' '+a[0])]
+        A=[((x.get('nomeArquivo') or '').strip(),re.sub(r'\s+',' ',x.get('descricaoArquivo') or '').strip(),(x.get('dataArquivoObj') or '')[:10]) for x in j.get('arquivosGabarito') or []];A=[a for a in A if a[0].lower().endswith('.pdf') and not RUIM.search(a[1]+' '+a[0])]
         CG={}
         for x in j.get('eventoCargos') or []:
             m=re.search(r'(?:CARGO|EMPREGO|PERFIL|ÊNFASE|ÁREA|ATIVIDADE|DISCIPLINA|OPÇÃO)\s*0*(\d+)',x.get('area') or '',re.I)
@@ -143,15 +144,17 @@ def lista():
         m=re.search(r'_([A-Z]{2})(?=_|$)','_'+re.sub(r'_\d\d(?=_|$)|20\d\d$','',c));uf=UF.get(m[1],'') if m else ''
         if not uf:uf=next((n for n in sorted(UF.values(),key=len,reverse=True) if re.search(r'\b'+sem(n)+r'\b',sem(org))),'Nacional')
         N={a[0].upper():a for a in A};G=[a for a in A if re.search('DEFINITIVO',a[1]+a[0],re.I)];C=[a for a in A if a not in G and not re.match(r'\W*(?:GABARITO|JUSTIF)',a[1],re.I) and not re.match('gab_|just',a[0],re.I)]
-        k0=lambda s:re.sub(r'^MATRIZ_?|^XX?|(?:_COM_?|_? ?COM ?)JUSTIF.*$|_?OK$|_?PAG_?\d+$|\.PDF$|[^A-Z0-9]','',re.sub(r'\.PDF$','',s.upper()));k1=lambda s:re.sub(r'[^a-z0-9]+',' ',re.sub(r'e? *gabaritos? (oficia(l|is) )?preliminar(es)?.*|prova e gabarito definitivo|gabaritos? (oficia(l|is) )?definitivos?|com justificativas?|cadernos? de prova|provas? objetivas?|\(p\d\)','',sem(s))).strip()
+        k0=lambda s:re.sub(r'^\d{1,3}\.(?=GAB)|MATRIZ|BONECA|^XX?|(?:_COM_?|_? ?COM ?)JUSTIF.*$|_?OK$|_?PAG_?\d+$|\.PDF$|[^A-Z0-9]','',re.sub(r'\.PDF$','',s.upper()));k1=lambda s:re.sub(r'[^a-z0-9]+',' ',re.sub(r'e? *gabaritos? (oficia(l|is) )?preliminar(es)?.*|prova e gabarito definitivo|gabaritos? (oficia(l|is) )?definitivos?|com justificativas?|cadernos? de prova|provas? objetivas?|\(p\d\)','',sem(s))).strip()
         for g,d,dg in G:
             if g.upper() in tem:continue
             ge=GERAL.search(d) or re.search(r'_C[BGE]\d?_|_CG\d|_CB\d',g,re.I)
-            m=re.match(r'gab_?_?definitivo_?(.+)$',g,re.I);P=[]
+            m=re.match(r'(?:\d{1,3}\.)?gab_?_?definitivo_?(.+)$',g,re.I);P=[]
             if m:P=[a for a in C if k0(a[0])==k0(m[1])]
             if not P:P=[a for a in C if k1(a[1]) and k1(a[1])==k1(d)]
             if not P and len(G)==1 and len(C)==1:P=C
             if not P and re.search('PROVA E GABARITO DEFINITIVO',d,re.I):P=[(g,d,dg)]
+            if not P and not ge and (y:=re.search(r'\bCARGO\s*0*(\d+)\b',d,re.I)):          # o caderno tem outro nome, mas é o único daquele cargo
+                P=[a for a in C if re.search(rf'\bCARGO\s*0*{y[1]}\b',a[1],re.I) and re.search('objetiva',a[1],re.I) and not re.search('forma[çc]',a[1],re.I)];P=P if len(P)==1 else []
             if not P:S.append('sem par: '+c+' | '+g+' | '+d[:90]);continue
             P.sort(key=lambda a:(bool(re.search('JUSTIF',a[0]+a[1],re.I)),a[2]));p=P[0];n=re.search(r'(?:CARGO|EMPREGO|PERFIL|ÊNFASE|ÁREA|ATIVIDADE|DISCIPLINA)\s*0*(\d+)\s*[:–—-]?\s*(.*)$',d,re.I);o=re.search(r'OPÇÃO\s*(\d+)\s*:\s*(.+)$',d,re.I);cg=''
             if ge:m=re.search(r'CARGOS?\s*:?\s*(\d[\d ,AEeaà]*\d)',d);cg='Conhecimentos básicos'+(', cargos '+re.sub(r'\s+',' ',m[1].lower()).strip() if m else '')
@@ -159,6 +162,8 @@ def lista():
             elif n:cg=CG.get(int(n[1]),'') or (nomeia(n[2]) if len(n[2])>4 else '')
             elif len(CG)==1:cg=next(iter(CG.values()))
             elif re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I):cg=nomeia(re.search(r'ESPEC[ÍI]FICOS\s*[–—-]\s*(.{5,})$',d,re.I)[1])
+            if 'NOTARIO' in c.upper():cg='Notários e registradores'+(' (remoção)' if re.search('REMO[ÇC]',d,re.I) or 'REM' in g.upper().split('DEFINITIVO')[-1] else ' (provimento)' if re.search('PROVIMENTO',d,re.I) or 'PROV' in g.upper() else '')
+            if not cg and n and (y:=re.search(rf'CARGO\s*0*{n[1]}\s*[:–—-]\s*(.{{5,}})$',p[1],re.I)):cg=nomeia(re.sub(r'\s*[-–]\s*tipo\s.*$','',y[1],flags=re.I))
             if not cg and j.get('antigo'):
                 x=re.sub(r'^\W*(?:gabaritos?|provas?|caderno)\W*(?:oficia\w+ )?definitivos?\W*|\btipo\s+I\b\W*|\s*[-–]\s*\d\d horas\b.*$|\s+e\s+Professor\b.*$|\bP\s?\d\b\W*','',d,flags=re.I).strip(' -–:');cg=nomeia(x) if len(x)>4 and not re.search('objetiva|quest',x,re.I) else next((n for k,n in CARGO_EV if k in c.upper()),'')
             ler=0
@@ -166,13 +171,14 @@ def lista():
                 cg=re.sub(r'\s*[-–,]?\s*\btipo\s+(?:\d+|I)\b\W*$','',cg,flags=re.I).strip(' -–,')
                 if not cg or re.match(r'gabarito|prova\b|P\s?\d',cg,re.I):cg=next((n for k,n in CARGO_EV if k in c.upper()),'')
                 if not cg:cg='Cargo a ler';ler=1
-            if not cg or not ge and not ler and re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I):S.append('sem cargo: '+c+' | '+d[:110]);continue
+            if not ge and not ler and (not cg or re.search(r'\bcargos?\b|\d{3}|\?|�',cg,re.I)):cg='Cargo a ler';ler=1          # o nome sai da capa do caderno
+            if not cg:S.append('sem cargo: '+c+' | '+d[:110]);continue
             ano=int(dg[:4] or 0) or j.get('eventoAno') or 0
             if ano<2010:continue
             a=re.sub(r'[^a-z0-9]+','-',sem(c+'-'+('c'+n[1] if n else 'o'+o[1] if o else hashlib.sha1(d.encode()).hexdigest()[:5]))).strip('-');b=a;i=2
             while b in ids:b=f'{a}-{i}';i+=1
             ids.add(b);car,at=carreira(org,cg,c);u=CDN+c+'/arquivos/'
-            f=dict(arq='a-'+b,gd=d[:700],nome=f'Cebraspe, {ano}, {org}, {cg}',banca='Cebraspe',org=org,ano=ano,dt=dg,cargo=cg,nivel=nivel(cg),form='',at=at,pag='https://www.cebraspe.org.br/concursos/'+c,pdf=u+urllib.parse.quote(p[0]),gab=u+urllib.parse.quote(g),car=car,uf=uf)
+            f=dict(arq='a-'+b,gd=d[:700],nome=f'Cebraspe, {ano}, {org}, {cg}',banca='Cebraspe',org=org,ano=ano,dt=dg,cargo=cg,nivel='Superior' if 'NOTARIO' in c.upper() else nivel(cg),form='',at=at,pag='https://www.cebraspe.org.br/concursos/'+c,pdf=u+urllib.parse.quote(p[0]),gab=u+urllib.parse.quote(g),car=car,uf=uf)
             if not f['nivel']:f.pop('nivel')
             if ler:f['ler']=1
             f.pop('form');L.append(f)

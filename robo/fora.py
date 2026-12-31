@@ -59,6 +59,30 @@ def cnj(L,k):
         if not fim and re.match(r'^\W*(Ministr[oa]|MINISTR[OA]) [A-ZÀ-Ú]',l):l='Brasília, 1º de janeiro de 2000';fim=True
         O.append(l)
     return O
+def cnn(W,L0):
+    """Código Nacional de Normas: fica o anexo do provimento (o código), sem o ato que o aprovou; o artigo riscado que ganhou redação nova sai, e o que só está riscado aparece como revogado"""
+    AT=re.compile(r'^\W*Art\. ?(\d+(?:\.\d+)?)[.ºo°]*((?:\s?[-–‑][A-Z]{1,2}\b)?)');nu=lambda l:(m:=AT.match(l)) and m[1].replace('.','')+re.sub(r'\s|[–‑]',lambda x:'-' if x[0] in '–‑' else '',m[2])
+    i=[k for k,l in enumerate(W) if nu(l)=='1'][1]
+    while not re.match(r'^\W*LIVRO I\b',W[i]):i-=1
+    W=W[i:];O=[];k=0
+    while k<len(W):
+        n=nu(W[k])
+        if n and W[k].startswith('⟦'):
+            j=next((j for j in range(k+1,min(k+60,len(W))) if nu(W[j])),None)
+            if j and nu(W[j])==n:k=j;continue          # a redação nova vem logo abaixo
+        O.append(re.sub(r'^(\W*Art\. ?\d+)\s?[–‑](?=[A-Z])',r'\1-',W[k]));k+=1
+    viv={nu(l) for l in O if nu(l)};R={}
+    for l in L0:
+        n=nu(l)
+        if n and n not in viv and l.lstrip().startswith('⟦'):R.setdefault(n,re.sub(r'[⟦⟧]','',l).strip())
+    for n,l in R.items():
+        c=lambda x:(int(x.split('-')[0]),len(x),x);p=next((q for q,l2 in enumerate(O) if nu(l2) and c(nu(l2))>c(n)),None)
+        if p is None:continue
+        while p>0 and re.match(r'^\W*(CAP[IÍ]TULO|T[IÍ]TULO|LIVRO|PARTE|Se[cç][aã]o|SE[CÇ][AÃ]O|Subse|SUBSE|D[AEO]S? |\((Inclu|Reda|Renum|Revog))',O[p-1]) and not O[p-1].startswith('Art'):p-=1
+        O.insert(p,f'Art. {n}. (Revogado)')
+    p=next((q for q,l in enumerate(O) if re.match(r'^\W*ANEXO I\b',l)),None)
+    if p:O.insert(p,'Brasília, 1º de janeiro de 2000')
+    return O
 def tst(L,num):
     """instrução normativa em PDF: junta as linhas pelo recuo, tira os rodapés e a exposição de motivos"""
     O=[];on=False
@@ -83,7 +107,7 @@ def tst(L,num):
 def monta(g,S,rel,dia,k):
     import leis,sumulas
     L,_=le(g,F[k])
-    W=tst(L,k[2:]) if k.startswith('in') else cnj(L,k);sg,nome,rot=N[k];gr=TR
+    W=tst(L,k[2:]) if k.startswith('in') else cnj(L,k);W=cnn(W,L) if k=='pcnj149' else W;sg,nome,rot=N[k];gr=TR
     open(f'robo/bruto/{k}_limpo.txt','w').write('\n'.join(W))
     it,pr,q,av=leis.processa('\n\n'.join(W),nome=rot,lid=k);na=[a['n'] for a in it or [] if 'n' in a]
     for y in it or []:
