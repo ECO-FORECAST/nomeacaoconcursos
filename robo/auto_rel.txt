@@ -1,5 +1,5 @@
 faxina: {}
-7899 na lista, 6741 lidas, 5625 aprovadas, 329474 questões, 23177 com recorte do caderno, 26657 com a página do caderno, 6739 na leitura nova
+7899 na lista, 7950 lidas, 6801 aprovadas, 385599 questões, 26613 com recorte do caderno, 43765 com a página do caderno, 7948 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
@@ -17,22 +17,26 @@ faxina: {}
 8 dois gabaritos para o cargo: Auditor Estadual de Controle CG
 8 # questões de #; última: o propósito do recurso SmartArt, di
 8 cargo não achado no gabarito: Analista Judiciário - Analista
+7 <HTTPError #: 'Not Found'>
 6 cargo não achado no gabarito: Auditor Municipal de Controle 
 6 # questões de #; última: ínuo tom irônico. O segmento abaixo
+6 linha do gabarito não lida: A        *B          C         C
+5 gabarito preliminar
 5 a-agsus-#-ec-c# | aviso da banca: nenhum //    gabarito ileg
 5 a-agsus-#-sesmt-c# | aviso da banca: nenhum //    gabarito i
 5 # questões de #; última:  || SECRETARIA DE ESTADO DE POLÍCIA
 5 # questões de #; última: o do texto, o elemento de coesão id
+5 depois da questão # vem a #
+4 # questões mal lidas
 4 dois gabaritos para o cargo: Auditor Federal de Finanças e C
 4 # questões de #; última:  || Ministério das Relações Exterio
 4 cargo não achado no gabarito: Analista de Políticas Públicas
 4 o[#] / A ausência de marcação ou a marcação de ambos os camp
-3 gabarito preliminar
 3 item #: sem gabarito'] #
 3 dois gabaritos para o cargo: Professor de Educação Básica - 
-3 # questões mal lidas
 3 # questões de #; última: c.) apresentavam o mesmo nível de d
 3 dois gabaritos para o cargo: Técnico em Desenvolvimento de T
+3 a banca proíbe a reprodução
 3 cargo não achado no gabarito: Técnico do Ministério Público 
 3 # questões de #; última: ete de maneira mais adequada a abor
 3 os países desenvolvidos[#] / começou perigosamente a perder 
@@ -55,12 +59,8 @@ Sobre essa distinção, assina
 2 cargo não achado no gabarito: Analista Judiciário - Tecnolog
 2 dois gabaritos para o cargo: Assistente de Saneamento e Gest
 2 cargo não achado no gabarito: Informação (CBO: #) - # - Turn
-2 a banca proíbe a reprodução
 2 dois gabaritos para o cargo: Professor Educação Básica II - 
 2 # questões de #; última: sposições do Código Penal, Matheus 
-2 dois gabaritos para o cargo: Médico - Cardiologista Infantil
-2 # questões de #; última:  || # o EXAME DO ORDEM UNIFICADO<#,
-2 dois gabaritos para o cargo: Auditor do Estado - TIPO # // A
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
