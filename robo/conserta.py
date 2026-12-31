@@ -25,7 +25,8 @@ def partido(q):
     return ''
 SOCMD=re.compile(r'^\W*(?:Est(?:á|ão) corret|É correto (?:apenas )?o que|As afirmativas s[ãa]o|A sequência correta|Assinale a (?:opção|alternativa) que (?:indica|apresenta) a (?:relação|sequência|associação) corret)',re.I)
 def semafi(q):return bool(q.get('o')) and not q.get('im') and not q.get('tx') and len(q['q'])<95 and bool(SOCMD.match(q['q']))
-def vao2(RC,x,PG):
+MEIA={"a-sesa-es-13-c70","a-tj-ro-2012-c15"}          # caderno em que a coluna do leitor corta a margem: usa a meia página inteira
+def vao2(RC,x,PG,meia=False):
     """da faixa "Questão x" até a faixa seguinte, coluna por coluna; leva junto o texto ou a figura que vem antes, sem a sobra da questão anterior"""
     A=RC[1].get(x);B=RC[1].get(x+1)
     if not A:return None
@@ -38,6 +39,7 @@ def vao2(RC,x,PG):
     o=[]
     for c in C[C.index(a):C.index(b)+1]:
         x0,x1,t,f=K[c];y0=A[0][2] if c==a else t;y1=(B[0][2]-2 if B else f) if c==b else f
+        if meia:W=PG[c[0]-1][0];x0,x1=(24,W/2-3) if x0<W/2-40 else (W/2+1,W-24)
         if y1-y0>12:o.append((c[0],x0,y0,x1,y1))
     pre=RC[0].get(x,[]);pre=pre[:len(pre)-len(A)];p=[]
     for pg,x0,y0,x1,y1 in pre:
@@ -295,6 +297,8 @@ def le(i,n):
                         z['q']=re.split(r'\s*\bJUSTIFICATIVA',z['q'])[0].strip()
                     T=z['tx'];dep=bool(auto.DETX.search(z['q']) or auto.SEMTX.search(z['q']+' '+T[-300:]));alheio=bool(auto.CITA.search(T)) or bool(re.search(r'Adaptad[oa]\b|\bO Globo\b|Folha de S|\bVeja\b|\bRevista\b',T)) or q.get('m') in LING and len(T)>250 or len(T)>700 and not re.search(r'julgue|situação hipotética',T) or dep and (len(T)<200 or bool(provas.PORT.search(T+' '+z['q']))) or bool(re.search(r'\btexto\s+(?:C[BG]\w*|\d+[A-Z]\d*)',z['q']+T[-300:]))
                     if alheio and (m=='faltam as afirmativas' and SOCMD.match(z['q']) and len(z['q'])<95 or m=='sem o recorte' and z.get('o') and not all(z['o']) and q.get('m') not in LING):alheio=False
+                    NV=m=='alternativas do recorte' and ME and not ju and x in SA.get(a,[]) and q.get('m') not in LING
+                    if NV:alheio=False
                     tr=(RC[1] if alheio or ju and ME and not T else RC[0]).get(x) or []
                     if ju and tr:
                         it=RC[1].get(x) or [];pre=tr[:len(tr)-len(it)];tem=any(CJ.search(' '.join(w[4] for w in l)) for pg,x0,y0,x1,y1 in pre for _,l in provas.linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1]))
@@ -303,7 +307,9 @@ def le(i,n):
                         elif tr and z['tx']:z['tv']=1          # o comando fica em texto, em cima do recorte
                         if not tr:r.setdefault('just',[]).append(x)
                     d=None
-                    if ME and not inteiro(tr,PG,NA):          # o recorte tem de mostrar até a última alternativa
+                    w2=vao2(RC,x,PG,a in MEIA) if NV else None          # recorte que saiu cortado: refeito da questão até a seguinte
+                    if w2 and (f['_k'] in 'am' or inteiro(w2,PG,NA)):tr=w2;r.setdefault('novo',[]).append(x)
+                    elif ME and not inteiro(tr,PG,NA):          # o recorte tem de mostrar até a última alternativa
                         v=next((v for v in(vao(RC,x,0),vao(RC,x,1)) if v and inteiro(v,PG,NA)),None) if not alheio and not ju else None
                         if f['_k'] in 'am' and not alheio and not ju:          # letras desenhadas: vale da faixa da questão até a faixa seguinte
                             v=vao2(RC,x,PG) or v
@@ -396,7 +402,9 @@ def acertos():
                 if k[:2]=='+o':
                     i=int(k[2:])
                     if not q['o'][i].endswith(v):q['o'][i]+=v
-                elif v is None:q.pop(k,None)
+                elif v is None:
+                    q.pop(k,None)
+                    if k=='im' and os.path.exists(f'questoes/img/{a}/{n}.webp'):os.remove(f'questoes/img/{a}/{n}.webp')
                 elif isinstance(v,str) and v[:3]=='=tx':q['tx']=Q[int(v[3:])]['tx']
                 else:q[k]=v
         json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
