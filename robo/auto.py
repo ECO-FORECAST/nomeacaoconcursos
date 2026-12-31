@@ -89,6 +89,23 @@ def antigos(ja):
             while v and re.fullmatch(r'[-–A-Z]{1,2}',v[-1]) and v[-1] not in('II',):v=v[:-1]
             J[h]=dict(eventoNomeCompleto=' '.join(v).strip(' –-'),eventoNomeAbreviado=h,eventoAno=a,arquivosGabarito=A,eventoCargos=[],antigo=1)
     return J
+def guarda(arqv,L):
+    """prova que já entrou no site nunca sai da lista, mesmo que a página da banca falhe num dia"""
+    if not os.path.exists(arqv):return L
+    ja={f['arq'] for f in L};pd={f.get('pdf') for f in L};V=[f for f in json.load(open(arqv)) if f['arq'] not in ja and f.get('pdf') not in pd and os.path.exists(f"questoes/{f['arq']}.json")]
+    print(len(V),'provas guardadas da lista anterior');return L+V
+def recupera():
+    """provas com número fixo e arquivo no site, mas fora das listas: a ficha volta do histórico"""
+    if not os.path.exists('questoes/numeros.json'):return
+    A={a:json.load(open(a)) for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a)};tem={f['arq'] for l in A.values() for f in l}|{f['arq'] for f in json.load(open('robo/provas_lista.json'))}
+    F=[a for a in json.load(open('questoes/numeros.json')) if a!='_' and a not in tem and os.path.exists(f'questoes/{a}.json')]
+    if not F:return
+    for sha in('e9f9423bf8e0e897ef1dbb41855bbe80fd98feb7','34d4584b456a8836d1c0d075773e314cce5c2876'):
+        try:
+            for f in json.loads(pega(f'https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/{sha}/robo/fgv_lista.json')):
+                if f['arq'] in F:A['robo/fgv_lista.json'].append(f);F.remove(f['arq'])
+        except Exception as e:print('recupera',repr(e)[:200])
+    json.dump(A['robo/fgv_lista.json'],open('robo/fgv_lista.json','w'),ensure_ascii=False,indent=0);print('sem ficha:',F)
 def lista():
     man=json.load(open('robo/provas_lista.json'));tem={(P.get('gab') or '').split('/')[-1].upper() for p in man for P in p.get('partes') or [p]};nomes={p['pag'].split('/')[-1]:p['org'] for p in man}
     EV=[]
@@ -155,7 +172,7 @@ def lista():
             if ler:f['ler']=1
             f.pop('form');L.append(f)
     # grava a ordem do sorteio fixo, para cada máquina pegar um pouco de tudo
-    L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open('robo/auto_lista.json','w'),ensure_ascii=False,indent=0);open('robo/auto_fora.txt','w').write('\n'.join(S));print(len(EV),'concursos;',len(L),'provas;',len(S),'de fora')
+    L=guarda('robo/auto_lista.json',L);L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open('robo/auto_lista.json','w'),ensure_ascii=False,indent=0);open('robo/auto_fora.txt','w').write('\n'.join(S));print(len(EV),'concursos;',len(L),'provas;',len(S),'de fora')
 # item que depende de figura, fórmula ou texto que não veio inteiro fica de fora
 FIG=re.compile(r'\b(?:figuras?|gr[áa]ficos?|imagem|imagens|diagramas?|fotografias?|charge|tirinha|esquema|croqui|mapa|ilustra\w+|desenho|planta baixa|circuito)\b[^.]{0,60}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?|apresentad\w+|mostrad\w+|ilustrad\w+|exibid\w+)|\b(?:tabela|quadro)\b[^.]{0,50}\b(?:a seguir|abaixo|acima|precedentes?|anterior|seguintes?)|(?:figura|gr[áa]fico|imagem|tabela|quadro|c[óo]digo|script|trecho de c[óo]digo) (?:a seguir|abaixo|acima|precedente|anterior|seguinte)|espa[çc]o livre|\b(?:in|of|this|the) (?:poster|picture|cartoon|comic|infographic|chart|graph|image)\b',re.I)
 EST=re.compile(r'[\uE000-\uF8FF\uFFFD\u0000-\u0008]|[∫∑∏√∂∇≡⊂⊃∪∩∀∃⇒⇔↔∧∨¬]|\(cid:|\|\s*\)|\(\s*\||[=≤≥×÷]\s*[,.;)]|\bSe denota\b|\bentre e\b|\b\w\s\d\s[+=]\s|[=+×÷<>≤≥]\s*[=+×÷<>≤≥]')
@@ -461,6 +478,7 @@ def justif():
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
     import materia,cmd_mat
+    recupera()
     L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
         for a,r in json.load(open(f)).items():
@@ -495,7 +513,7 @@ def junta():
             if r:mot[r]=mot.get(r,0)+1
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
         if a in FE and FE[a].get('q'):FE[a]['q']=len(N)
-        if a in FE and len(N)<8:FE[a]={'v':VA,'e':'sobrou pouco: '+str(len(N))}
+        if a in FE and not FE[a].get('q') and str(FE[a].get('e','')).startswith('sobrou pouco') and len(N)>=8:FE[a]={'v':VA,'n':len(N),'q':len(N)}
     print('faxina:',mot)
     for a,r in FE.items():
         if not r.get('q') and os.path.exists(f'questoes/{a}.json'):os.remove(f'questoes/{a}.json')

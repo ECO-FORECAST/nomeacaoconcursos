@@ -128,7 +128,7 @@ def lista():
             L.append(f)
     try:X,x=oab();L+=X;S+=x
     except Exception as e:S.append('OAB '+repr(e)[:200])
-    L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/fgv_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
+    L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());L=auto.guarda(LISTA,L);json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/fgv_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
 def oab():
     """Exame de Ordem: a página de cada exame abre pela seccional; os cadernos são os mesmos no país todo"""
     import http.cookiejar

@@ -53,7 +53,7 @@ async function questao(num){
   const pos=p.n.indexOf(n),ant=p.n[pos-1],pro=pos<0?0:p.n[pos+1];
   const corpo=`<article class="qx"><h1>Questão NQ${num}${nm?`: ${E(nm)}`:''}</h1><p class="dq">${E(onde)}. Questão ${n} da prova.${s[0]?`<br>Assunto: ${s[1]?`<a href="/questoes-de-concurso/${E(s[1])}">${E(s[0])}</a>`:E(s[0])}`:''}</p>
 ${q.anu?'<p class="aviso">Questão anulada pela banca</p>':''}${q.des?`<p class="aviso">Desatualizada. ${E(q.des)}</p>`:EPOCA({...q,m:m[0],s:s[0]})}
-${q.tx&&(!q.im||q.pg)?`<div class="apo">${txt(q.tx)}</div>`:''}${pdf?`<p class="aviso">Esta questão depende de um texto do caderno. <a href="${pdf}#page=${+q.pg}" rel="noopener nofollow" target="_blank">Ver o texto no caderno oficial</a></p>`:''}
+${q.tx&&(!q.im||q.pg||q.tv)?`<div class="apo">${txt(q.tx)}</div>`:''}${pdf?`<p class="aviso">Esta questão depende de um texto do caderno. <a href="${pdf}#page=${+q.pg}" rel="noopener nofollow" target="_blank">Ver o texto no caderno oficial</a>${q.gj?' Este caderno da banca traz também as respostas comentadas.':''}</p>`:''}
 <div class="enun">${enun}</div>${alt}
 <p class="bt"><a class="go" href="/#q-NQ${num}">Responder e ver o gabarito</a></p><p class="small">Com a conta grátis, você responde 10 questões por dia.</p></article>
 ${ant||pro?`<p class="bt">${ant?`<a class="alt" href="${url(b+ant)}">Questão anterior</a>`:''}${pro?`<a class="alt" href="${url(b+pro)}">Próxima questão</a>`:''}</p>`:''}
@@ -66,17 +66,18 @@ ${irm.length?`<h2>Mesmo ${s[0]?'assunto':'conteúdo'} nesta prova</h2><p class="
 async function prova(a){
   const K=await get('/questoes/nq/provas.json'),k=Object.hasOwn(K||{},a)?K[a]:-1;if(k<0)return naoTem('prova');
   const p=(await get(`/questoes/nq/${Math.floor(k/50)}.json`))?.[k],P=p&&p.arq===a&&await get(`/questoes/${a}.json`);if(!P)return naoTem('prova');
-  const b=100000+k*200,I=new Map(P.itens.map(q=>[q.n,q])),c={},nome=`${p.org}: ${p.cargo}`;
+  const b=100000+k*200,I=new Map(P.itens.map(q=>[q.n,q])),X=[],c={},nome=`${p.org}: ${p.cargo}`;
   for(const n of p.n){const i=p.q[n]?.[0];c[i]=(c[i]||0)+1}
+  for(const[x,bb]of p.bas||[]){const T=await get(`/questoes/${x}.json`);for(const q of T?.itens||[])X.push([bb,q])}X.sort((a,b)=>a[1].n-b[1].n);const tot=X.length+p.n.length;
   const mat=Object.entries(c).map(([i,n])=>[p.m[i],n]).filter(([m])=>m&&!['Outras','A conferir',''].includes(m[0])).sort((x,y)=>y[1]-x[1]);
   const fl='/#filtro-'+encodeURIComponent(JSON.stringify({prova:[p.nome]})),pdf=https(p.pdf);
-  const corpo=`<h1>Prova ${E(nome)}, ${p.ano}</h1><p class="lead">Prova da banca ${E(p.banca)} com ${p.n.length} questões e o gabarito da banca.</p>
+  const corpo=`<h1>Prova ${E(nome)}, ${p.ano}</h1><p class="lead">Prova da banca ${E(p.banca)} com ${tot} questões e o gabarito da banca.${X.length?` A banca aplicou em dois cadernos: conhecimentos básicos (questões ${X[0][1].n} a ${X.at(-1)[1].n}) e específicos (${p.n[0]} a ${p.n.at(-1)}).`:''}</p>
 <p class="bt"><a class="go" href="${E(fl)}">Resolver a prova</a>${pdf?`<a class="alt" href="${pdf}" target="_blank" rel="noopener nofollow">Abrir o caderno da banca</a>`:''}</p><p class="small">Com a conta grátis, você responde 10 questões por dia.</p>
-${mat.length?`<h2>O que caiu na prova</h2><div class="tb"><table>${mat.map(([m,n])=>`<tr><td>${m[1]?`<a href="/questoes-de-concurso/${E(m[1])}">${E(m[0])}</a>`:E(m[0])}</td><td>${n} ${n>1?'questões':'questão'}</td></tr>`).join('')}</table></div>`:''}
-<h2>Questões da prova</h2><ul class="li qp">${p.n.map(n=>{const q=I.get(n),m=p.m[p.q[n]?.[0]]?.[0],s=p.s[p.q[n]?.[1]]?.[0];return q?`<li><a href="/questao/NQ${b+n}"><b>Questão ${n}</b><span>${E([m==='A conferir'?'':m,s].filter(Boolean).join(', '))}${q.anu?' (anulada)':''}</span><span class="tr">${E(corta(q.q,170))}</span></a></li>`:''}).join('')}</ul>
+${mat.length?`<h2>O que caiu na ${X.length?'parte específica':'prova'}</h2><div class="tb"><table>${mat.map(([m,n])=>`<tr><td>${m[1]?`<a href="/questoes-de-concurso/${E(m[1])}">${E(m[0])}</a>`:E(m[0])}</td><td>${n} ${n>1?'questões':'questão'}</td></tr>`).join('')}</table></div>`:''}
+<h2>Questões da prova</h2><ul class="li qp">${X.map(([bb,q])=>`<li><a href="/questao/NQ${bb+q.n}"><b>Questão ${q.n}</b><span>${E([/confer/.test(q.m||'')?'':q.m,q.s].filter(Boolean).join(', '))}${q.anu?' (anulada)':''}</span><span class="tr">${E(corta(q.q,170))}</span></a></li>`).join('')}${p.n.map(n=>{const q=I.get(n),m=p.m[p.q[n]?.[0]]?.[0],s=p.s[p.q[n]?.[1]]?.[0];return q?`<li><a href="/questao/NQ${b+n}"><b>Questão ${n}</b><span>${E([m==='A conferir'?'':m,s].filter(Boolean).join(', '))}${q.anu?' (anulada)':''}</span><span class="tr">${E(corta(q.q,170))}</span></a></li>`:''}).join('')}</ul>
 ${p.o?.length?`<h2>Outras provas deste órgão</h2><ul class="li">${p.o.map(([u,g,y,bc])=>`<li><a href="/prova/${E(u)}"><b>${E(g)}</b><span>${E(bc)}, ${y}</span></a></li>`).join('')}</ul>`:''}
 <h2>Mais questões</h2><ul class="li">${[p.lb&&[p.lb,'Provas da banca '+p.banca],p.lc&&[p.lc,p.car],p.lu&&[p.lu,p.uf==='Nacional'?'Órgãos nacionais':p.uf]].filter(Boolean).map(([u,t])=>`<li><a href="/questoes-de-concurso/${E(u)}"><b>${E(t)}</b></a></li>`).join('')}</ul>`;
-  return resp(pagina({url:SITE+'/prova/'+a,tit:corta(`Prova ${p.cargo}, ${p.org} ${p.ano}, ${p.banca}`,110),desc:corta(`Prova ${p.banca} ${p.ano}, ${nome}: ${p.n.length} questões com o gabarito da banca, para resolver online.`,200),trilha:[[corta(nome,80),'/prova/'+a]],corpo}))}
+  return resp(pagina({url:SITE+'/prova/'+a,tit:corta(`Prova ${p.cargo}, ${p.org} ${p.ano}, ${p.banca}`,110),desc:corta(`Prova ${p.banca} ${p.ano}, ${nome}: ${tot} questões com o gabarito da banca, para resolver online.`,200),trilha:[[corta(nome,80),'/prova/'+a]],corpo}))}
 
 async function mapa(ano,parte){
   const L=await get(`/questoes/nq/mapa-${ano}.json`);if(!L)return naoTem();

@@ -57,13 +57,16 @@ def linhas(P):
 CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
 TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|ESPECIALIZADOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
-EV=[];COLM=[]   # onde começa cada comando e cada item, e a caixa de cada coluna: servem para recortar a questão do caderno
+MEIO=set();EV=[];COLM=[]   # onde começa cada comando e cada item, e a caixa de cada coluna: servem para recortar a questão do caderno
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
     PE={}
     for W,P in palavras(pdf):
         for w in P:
             if w[4].startswith('||') or COD.match(w[4]) and w[1]>600:PE[w[5]]=min(PE.get(w[5],9999),w[1]-1)
+    MEIO.clear()
+    for _,P in palavras(pdf):          # código no meio da página (caderno com justificativa) não é o fim dela
+        if P and P[0][5] in PE and sum(w[1]>PE[P[0][5]]+6 for w in P)>14:MEIO.add(P[0][5]);PE.pop(P[0][5])
     PG=[(W,[w for w in P if not COD.match(w[4]) and not re.fullmatch(r'<[A-Z0-9_]+>|<FimJust>',w[4]) and not w[4].startswith('||')]) for W,P in palavras(pdf)]
     for traco in(1,0,-1):   # -1: o título ficou na capa, junto das instruções; começa na página seguinte
         o=[];ok=False;COLM.clear()

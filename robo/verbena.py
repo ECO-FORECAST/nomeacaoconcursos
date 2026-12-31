@@ -56,7 +56,7 @@ def lista():
     with ThreadPoolExecutor(4) as ex:
         for a,b in ex.map(um,C):L+=a;S+=b
     D={};[D.setdefault(f['pdf'],f) for f in L];L=list(D.values())
-    L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/verbena_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
+    L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());L=auto.guarda(LISTA,L);json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/verbena_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
 MIN=lambda s:re.sub(r'\s+',' ',re.sub(r'[^a-z0-9 ]+',' ',re.sub(r'\((?:a|o|as|os)\)','',sem(s)))).strip()
 ORG=[('ufscar|sao carlos','Universidade Federal de São Carlos (UFSCar)'),('sebrae','Sebrae (Goiás)'),('cotec','Cotec (Colégios Tecnológicos de Goiás)'),('escolas? do futuro','Escolas do Futuro de Goiás'),('filarmonica','Orquestra Filarmônica de Goiás'),('tribunal de justica.*goias|\\btj.?go','Tribunal de Justiça de Goiás'),('defensor publico|defensoria','Defensoria Pública de Goiás'),(r'\bifg\b|instituto federal de goias','Instituto Federal de Goiás (IFG)'),('instituto federal goiano|\\bif goiano','Instituto Federal Goiano'),(r'tecnico.administrativ\w*.*\bufg\b|^concurso.*\bufg\b|universidade federal de goias','Universidade Federal de Goiás (UFG)'),(r'\bufj\b|federal de jatai','Universidade Federal de Jataí (UFJ)'),(r'\bufcat\b|federal de catalao','Universidade Federal de Catalão (UFCAT)')]
 def orgao(t):
