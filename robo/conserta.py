@@ -2,7 +2,7 @@
 Uso: conserta.py pede | conserta.py le I N   (quem grava é aplica(), chamada pelo auto.py junta)
 pede: junta o que saiu, o que falta na numeração de cada prova e o que parece defeituoso -> robo/conserta_pede.json {prova:{n:motivo}}"""
 import sys,re,os,json,time,glob,copy,subprocess,urllib.request,urllib.parse
-sys.path.insert(0,'robo');import provas,auto
+sys.path.insert(0,'robo');import provas,auto,limpa
 T0=time.time();VELHO='https://raw.githubusercontent.com/ECO-FORECAST/nomeacaoconcursos/26abc55e7fe149a72eca7ac0937af9625e313c10/questoes/%s.json'
 def fichas():
     L={}
@@ -33,6 +33,9 @@ def suspeita(q,serie=False):
     if q.get('k') and (q.get('o') and not all(x.strip() for x in q['o']) or len(q['q'])<40 or '[…]' in q['q']):return 'sem o recorte'
     if serie:
         r=auto.faxina(copy.deepcopy(q),True)
+        if r:return r
+    if serie=='a':
+        r=limpa.defeito(q)
         if r:return r
     o=q.get('o');t=LS(q)
     if auto.RUIMT.search(t):return 'fórmula perdida'

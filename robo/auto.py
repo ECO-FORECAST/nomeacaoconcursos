@@ -406,8 +406,9 @@ def revisa(diz=print):
                 for k in('s','sr','w'):q.pop(k,0)
             json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     random.shuffle(EX);open('robo/revisa_rel.txt','w').write(f'{modo}: {len(EX)} de {len(X)}\n'+'\n'.join(f'{n} {a} > {b}' for (a,b),n in T.most_common(120))+'\n\n'+'\n'.join(EX[:260]));diz('revisão da matéria:',modo,len(EX))
+CARTM=set(JUR)-{'Conhecimentos específicos','Disciplina em conferência'}|{'Direito Notarial e Registral','Atualidades e Conhecimentos Gerais','Teoria do Direito e Formação Humanística'}
 ENAM_T=[(16,'Direito Constitucional'),(26,'Direito Administrativo'),(32,'Teoria do Direito e Formação Humanística'),(38,'Direitos Humanos'),(50,'Direito Processual Civil'),(62,'Direito Civil'),(68,'Direito Empresarial'),(80,'Direito Penal')]
-NOTF=re.compile(r'8\.935|6\.015|9\.492|Código Nacional de Normas|usucapi[ãa]o extrajudicial|d[úu]vida registral|suscit\w+ (?:de )?d[úu]vida|ata notarial|prenota[çc]|emolument',re.I)
+NOTF=re.compile(r'Lei de Registros P[úu]blicos|registro civil das pessoas|8\.935|6\.015|9\.492|Código Nacional de Normas|usucapi[ãa]o extrajudicial|d[úu]vida registral|suscit\w+ (?:de )?d[úu]vida|ata notarial|prenota[çc]|emolument',re.I)
 NOTV=re.compile(r'tabeli\w+|not[áa]ri\w+|registrador\w*|ofici(?:al|ais) (?:de|do) registro|registros? de im[óo]ve\w+|registro de t[íi]tulos|registro civil|matr[íi]cula|escritura p[úu]blica|protest\w+|serventia\w*|delegat[áa]ri\w+|averba\w+|registros? p[úu]blicos?|incorpora[çc][ãa]o imobili|loteament\w+|apostil\w+|cart[óo]rio|nubente\w*|circunscri[çc][ãa]o|assento de|Provimento n',re.I)
 def exames(diz=print):
     """Enam e Enac: a matéria é a da ordem do edital, que o caderno segue. Provas de cartório: o que é de notas e registro sai de Civil e das que estavam sem matéria."""
@@ -425,9 +426,15 @@ def exames(diz=print):
             if enam:n=next(x for k,x in ENAM_T if q['n']<=k)
             elif enac and q['n']<=60:n='Direito Notarial e Registral'
             elif enac and q['n']<=68:n='Direito Constitucional'
-            elif not enac and m in('Direito Civil','Direito Administrativo','Direito Empresarial','Direito Urbanístico','Conhecimentos específicos','Disciplina em conferência','Direito Processual Civil','Administração Geral e Pública'):
+            elif not enac and (m in('Direito Civil','Direito Administrativo','Direito Empresarial','Direito Constitucional','Direito Processual Civil') or m not in CARTM):
                 t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);v={x.lower()[:9] for x in NOTV.findall(t)};k=len(v)+2*len({x.lower() for x in NOTF.findall(t)})
-                if k>=(4 if m in('Direito Administrativo','Direito Processual Civil') else 3 if m in('Direito Empresarial','Direito Civil') else 2):n='Direito Notarial e Registral'
+                if k>=(4 if m in('Direito Administrativo','Direito Processual Civil') else 3 if m in('Direito Empresarial','Direito Civil','Direito Constitucional') else 1 if m in('Conhecimentos específicos','Disciplina em conferência') and NOTF.search(t) else 2):n='Direito Notarial e Registral'
+            if n==m and not(enam or enac) and m not in CARTM:n=''          # matéria que não cai em cartório ou em branco: decide abaixo
+            if not n:
+                i=I.index(q);t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);viz=Counter(x.get('m') for x in I[max(0,i-4):i+5] if x is not q and x.get('m') in CARTM).most_common(1)
+                if NOTV.search(t) and not re.search(r'\bcrime|\bpena\b|tribut|imposto',t,re.I):n='Direito Notarial e Registral'
+                elif q['n']>len(I)-8 and not re.search(r'\blei\b|\bart\.|c[óo]digo|tribunal|jur[íi]d|direito|crime',t,re.I):n='Atualidades e Conhecimentos Gerais'
+                else:n=viz[0][0] if viz and viz[0][1]>=3 else m
             if n!=m:
                 q['m']=n;mu=1;T[(m,n)]+=1;q.pop('w',0)
                 if q.pop('sr',0) or q.get('s'):q.pop('s',0)
@@ -578,7 +585,7 @@ def justif():
     print('justificativa:',lim,'mexidas,',sai,'com defeito')
 LEI=re.compile(r'\b(?:lei|leis|decreto|constitui[çc][ãa]o|constitucional|STF|STJ|TST|s[úu]mula|jurisprud[êe]ncia|c[óo]digo (?:civil|penal|de processo|tribut)|r[ée]u|crime|penal|direito|jur[íi]dic[oa]s?|licita[çc][ãa]o|ato administrativo|tribut[áa]ri[oa]s?|mandado de seguran[çc]a|servidor p[úu]blico)\b',re.I)
 def junta():
-    import materia,cmd_mat
+    import materia,cmd_mat,limpa
     recupera()
     L={f['arq']:f for a in('robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json','robo/ieses_lista.json') if os.path.exists(a) for f in json.load(open(a))};FE=json.load(open('robo/auto_feitas.json')) if os.path.exists('robo/auto_feitas.json') else {};NV={}
     for f in glob.glob('saida/**/rel-*.txt',recursive=True):
@@ -609,6 +616,7 @@ def junta():
         J=json.load(open(f))
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
+        if a[:2]=='a-':mu=bool(limpa.prova(J['itens']))
         for q in J['itens']:
             if q.get('tx') and re.match(r'(?:CONHECIMENTOS|ESPECÍFICOS|BÁSICOS|COMPLEMENTARES|GERAIS|ESPECIALIZADOS)\s',q['tx']):q['tx']=re.sub(r'^(?:(?:CONHECIMENTOS|ESPECÍFICOS|BÁSICOS|COMPLEMENTARES|GERAIS|ESPECIALIZADOS|E|--?)\s+)+(?=[A-ZÀ-Ú][a-zà-ú ])','',q['tx']);mu=1
             if q.get('im') or q.get('pg'):          # o texto da questão com imagem aparece nas listas e na busca: sem símbolo perdido
