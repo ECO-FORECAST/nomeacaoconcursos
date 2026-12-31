@@ -1,5 +1,5 @@
 faxina: {}
-7899 na lista, 6661 lidas, 5548 aprovadas, 325774 questões, 22960 com recorte do caderno, 25601 com a página do caderno, 6659 na leitura nova
+7899 na lista, 6741 lidas, 5625 aprovadas, 329474 questões, 23177 com recorte do caderno, 26657 com a página do caderno, 6739 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
@@ -30,6 +30,7 @@ faxina: {}
 3 gabarito preliminar
 3 item #: sem gabarito'] #
 3 dois gabaritos para o cargo: Professor de Educação Básica - 
+3 # questões mal lidas
 3 # questões de #; última: c.) apresentavam o mesmo nível de d
 3 dois gabaritos para o cargo: Técnico em Desenvolvimento de T
 3 cargo não achado no gabarito: Técnico do Ministério Público 
@@ -43,7 +44,6 @@ faxina: {}
 Sobre essa distinção, assina
 2 # questões de #; última: rincípio que preconiza atingir os o
 2 # questões de #; última: eza tem a codificação #.#.#.#.#.#.#
-2 # questões mal lidas
 2 # questões de #; última:  || NAV BRASIL SERVIÇOS DE NAVEGAÇÃ
 2 dois gabaritos para o cargo: Técnico de Arrecadação de Tribu
 2 dois gabaritos para o cargo: Analista de Tecnologia da Infor

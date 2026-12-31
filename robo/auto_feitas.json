@@ -43406,5 +43406,630 @@
 "pg": 15,
 "q": 50,
 "dt": "2026-06-14"
+},
+"u-17-concurso-ifgoiano-ta-64889": {
+"v": "u4",
+"e": "linha do gabarito não lida: C       D         C       B       C       A       C       B "
+},
+"u-25-prefeitura-senador-canedo-a5b4f": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 9,
+"q": 50,
+"dt": "2026-06-21"
+},
+"u-23-concurso-cidade-ocidental-fd8d9": {
+"v": "u4",
+"n": 50,
+"im": 3,
+"pg": 10,
+"q": 50,
+"dt": "2023-10-29"
+},
+"u-22-concurso-itiquira-22070": {
+"v": "u4",
+"n": 30,
+"im": 3,
+"pg": 17,
+"q": 30,
+"dt": "2022-10-23"
+},
+"u-25-prefeitura-itumbiara-92240": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 14,
+"q": 50,
+"dt": "2025-03-30"
+},
+"u-22-concurso-goiania-bd157": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 6,
+"q": 50,
+"dt": "2022-06-26"
+},
+"u-22-concurso-tae-ufg-99dad": {
+"v": "u4",
+"e": "linha do gabarito não lida: A        *B          C         C          B         A       "
+},
+"u-23-concurso-morrinhos-74d16": {
+"v": "u4",
+"n": 30,
+"im": 0,
+"pg": 15,
+"q": 30,
+"dt": "2023-07-02"
+},
+"u-24-concurso-ifs-tae-26187": {
+"v": "u4",
+"n": 50,
+"im": 4,
+"pg": 15,
+"q": 50,
+"dt": "2024-04-07"
+},
+"u-20-concurso-rialma-02334": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 18,
+"q": 50
+},
+"u-25-prefeitura-gameleira-51d05": {
+"v": "u4",
+"n": 40,
+"im": 1,
+"pg": 16,
+"q": 40,
+"dt": "2026-02-01"
+},
+"u-23-concurso-inhumas-747e1": {
+"v": "u4",
+"n": 40,
+"im": 2,
+"pg": 11,
+"q": 40,
+"dt": "2024-02-18"
+},
+"u-23-ps-saude-anapolis-bab63": {
+"v": "u4",
+"n": 60,
+"im": 0,
+"pg": 19,
+"q": 60,
+"dt": "2023-10-22"
+},
+"u-25-concurso-camara-morrinhos-e9c0e": {
+"v": "u4",
+"n": 30,
+"im": 1,
+"pg": 11,
+"q": 30,
+"dt": "2025-04-13"
+},
+"u-24-concurso-carmo-de-rio-verde-d6184": {
+"v": "u4",
+"n": 50,
+"im": 4,
+"pg": 11,
+"q": 50,
+"dt": "2024-11-24"
+},
+"u-23-concurso-cidade-ocidental-0f4b1": {
+"v": "u4",
+"n": 50,
+"im": 5,
+"pg": 10,
+"q": 50,
+"dt": "2023-10-29"
+},
+"u-24-concurso-ifs-docente-3e90d": {
+"v": "u4",
+"n": 60,
+"im": 4,
+"pg": 3,
+"q": 60,
+"dt": "2024-07-21"
+},
+"u-23-ps-saude-anapolis-c86d8": {
+"v": "u4",
+"n": 60,
+"im": 4,
+"pg": 19,
+"q": 60,
+"dt": "2023-10-22"
+},
+"u-25-concurso-camara-goiania-55d98": {
+"v": "u4",
+"n": 60,
+"im": 1,
+"pg": 12,
+"q": 60,
+"dt": "2026-03-15"
+},
+"u-24-concurso-ifs-tae-35318": {
+"v": "u4",
+"n": 50,
+"im": 5,
+"pg": 18,
+"q": 50,
+"dt": "2024-04-07"
+},
+"u-22-concurso-ifg-tae-c1a5f": {
+"v": "u4",
+"n": 50,
+"im": 2,
+"pg": 12,
+"q": 50,
+"dt": "2022-10-16"
+},
+"u-23-concurso-inhumas-ec2b4": {
+"v": "u4",
+"n": 40,
+"im": 2,
+"pg": 11,
+"q": 40,
+"dt": "2024-02-18"
+},
+"u-23-concurso-turvania-82b74": {
+"v": "u4",
+"n": 40,
+"im": 3,
+"pg": 15,
+"q": 40,
+"dt": "2024-02-04"
+},
+"u-22-concurso-itiquira-1f587": {
+"v": "u4",
+"n": 40,
+"im": 1,
+"pg": 20,
+"q": 40,
+"dt": "2022-10-23"
+},
+"u-23-concurso-tae-ufg-1dc41": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 16,
+"q": 50,
+"dt": "2023-06-25"
+},
+"u-22-concurso-itiquira-5e6cd": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 20,
+"q": 50,
+"dt": "2022-10-23"
+},
+"u-22-concurso-goiania-16774": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 25,
+"q": 50,
+"dt": "2022-06-05"
+},
+"u-25-concurso-camara-goiania-e6e5a": {
+"v": "u4",
+"n": 60,
+"im": 1,
+"pg": 12,
+"q": 60,
+"dt": "2026-03-15"
+},
+"u-25-prefeitura-itumbiara-fe3f2": {
+"v": "u4",
+"n": 50,
+"im": 8,
+"pg": 15,
+"q": 50,
+"dt": "2025-07-20"
+},
+"u-23-concurso-itumbiara-8fcc0": {
+"v": "u4",
+"n": 40,
+"im": 3,
+"pg": 12,
+"q": 40,
+"dt": "2024-01-14"
+},
+"u-24-tj-ac-dd9b1": {
+"v": "u4",
+"n": 60,
+"im": 5,
+"pg": 14,
+"q": 60,
+"dt": "2024-03-24"
+},
+"u-24-tj-ac-dc0e9": {
+"v": "u4",
+"n": 60,
+"im": 6,
+"pg": 13,
+"q": 60,
+"dt": "2024-03-24"
+},
+"u-25-prefeitura-itumbiara-1496d": {
+"v": "u4",
+"e": "17 questões mal lidas"
+},
+"u-22-concurso-itiquira-2c295": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 21,
+"q": 50,
+"dt": "2022-10-23"
+},
+"u-22-concurso-diorama-57733": {
+"v": "u4",
+"n": 50,
+"im": 4,
+"pg": 27,
+"q": 50,
+"dt": "2023-02-12"
+},
+"u-23-concurso-tae-ufr-7cc2a": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 14,
+"q": 50,
+"dt": "2023-11-19"
+},
+"u-23-ps-saude-anapolis-32131": {
+"v": "u4",
+"n": 60,
+"im": 0,
+"pg": 19,
+"q": 60,
+"dt": "2023-10-22"
+},
+"u-25-prefeitura-senador-canedo-0d258": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 9,
+"q": 50,
+"dt": "2026-06-21"
+},
+"u-23-concurso-inhumas-83c67": {
+"v": "u4",
+"n": 50,
+"im": 4,
+"pg": 13,
+"q": 50,
+"dt": "2024-02-18"
+},
+"u-25-concurso-camara-goiania-bd9a7": {
+"v": "u4",
+"n": 60,
+"im": 1,
+"pg": 12,
+"q": 60,
+"dt": "2026-03-15"
+},
+"u-25-prefeitura-gameleira-c2fcc": {
+"v": "u4",
+"n": 40,
+"im": 1,
+"pg": 16,
+"q": 40,
+"dt": "2026-02-01"
+},
+"u-26-concurso-ufscar-tae-998f8": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 10,
+"q": 50,
+"dt": "2026-03-22"
+},
+"u-23-concurso-morrinhos-0fcc5": {
+"v": "u4",
+"n": 40,
+"im": 4,
+"pg": 13,
+"q": 40,
+"dt": "2023-07-09"
+},
+"u-20-concurso-cidade-goias-0b608": {
+"v": "u4",
+"n": 40,
+"im": 4,
+"pg": 20,
+"q": 40
+},
+"u-23-concurso-tae-ufdpar-63ebd": {
+"v": "u4",
+"n": 60,
+"im": 5,
+"pg": 14,
+"q": 60,
+"dt": "2023-11-19"
+},
+"u-24-concurso-ifs-docente-09753": {
+"v": "u4",
+"n": 60,
+"im": 1,
+"pg": 3,
+"q": 60,
+"dt": "2024-07-21"
+},
+"u-26-concurso-ufscar-tae-c6412": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 10,
+"q": 50,
+"dt": "2026-03-22"
+},
+"u-25-concurso-camara-porangatu-f51a7": {
+"v": "u4",
+"n": 30,
+"im": 5,
+"pg": 10,
+"q": 30,
+"dt": "2025-08-24"
+},
+"u-24-concurso-tae-ufg-986ef": {
+"v": "u4",
+"n": 50,
+"im": 6,
+"pg": 16,
+"q": 50,
+"dt": "2024-09-22"
+},
+"u-23-concurso-inhumas-22c2a": {
+"v": "u4",
+"n": 40,
+"im": 2,
+"pg": 11,
+"q": 40,
+"dt": "2024-02-18"
+},
+"u-22-concurso-goiania-6e19f": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 13,
+"q": 50,
+"dt": "2022-06-05"
+},
+"u-24-tj-ac-ea017": {
+"v": "u4",
+"n": 60,
+"im": 0,
+"pg": 14,
+"q": 60,
+"dt": "2024-03-24"
+},
+"u-24-concurso-ifs-docente-8a0ca": {
+"v": "u4",
+"n": 60,
+"im": 16,
+"pg": 3,
+"q": 60,
+"dt": "2024-07-21"
+},
+"u-22-concurso-goiania-cfe85": {
+"v": "u4",
+"n": 50,
+"im": 10,
+"pg": 18,
+"q": 50,
+"dt": "2022-06-05"
+},
+"u-24-camara-santo-antonio-descoberto-21ce0": {
+"v": "u4",
+"n": 60,
+"im": 2,
+"pg": 19,
+"q": 60,
+"dt": "2024-04-28"
+},
+"u-25-prefeitura-flores-goias-0759c": {
+"v": "u4",
+"n": 50,
+"im": 1,
+"pg": 11,
+"q": 50,
+"dt": "2025-06-15"
+},
+"u-25-concurso-camara-goiania-dc0ea": {
+"v": "u4",
+"n": 60,
+"im": 2,
+"pg": 20,
+"q": 60,
+"dt": "2026-03-15"
+},
+"u-23-concurso-turvania-340b8": {
+"v": "u4",
+"n": 30,
+"im": 1,
+"pg": 11,
+"q": 30,
+"dt": "2024-02-04"
+},
+"u-22-concurso-itiquira-af4e1": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 20,
+"q": 50,
+"dt": "2022-10-23"
+},
+"u-24-concurso-tae-ufg-fc578": {
+"v": "u4",
+"n": 60,
+"im": 19,
+"pg": 13,
+"q": 60,
+"dt": "2024-09-22"
+},
+"u-23-concurso-tae-ufnt-9e6ab": {
+"v": "u4",
+"n": 60,
+"im": 3,
+"pg": 14,
+"q": 60,
+"dt": "2023-11-19"
+},
+"u-23-concurso-morrinhos-d2acb": {
+"v": "u4",
+"n": 60,
+"im": 3,
+"pg": 15,
+"q": 60,
+"dt": "2023-07-02"
+},
+"u-25-concurso-goiasfomento-e5fb0": {
+"v": "u4",
+"n": 50,
+"im": 5,
+"pg": 15,
+"q": 50,
+"dt": "2025-10-26"
+},
+"u-22-concurso-goiania-84f4b": {
+"v": "u4",
+"n": 50,
+"im": 4,
+"pg": 7,
+"q": 50,
+"dt": "2022-06-26"
+},
+"u-24-concurso-jussara-60905": {
+"v": "u4",
+"n": 40,
+"im": 2,
+"pg": 15,
+"q": 40,
+"dt": "2024-10-13"
+},
+"u-25-prefeitura-gameleira-2ddcc": {
+"v": "u4",
+"n": 40,
+"im": 1,
+"pg": 16,
+"q": 40,
+"dt": "2026-02-01"
+},
+"u-22-concurso-goiania-53ccb": {
+"v": "u4",
+"n": 20,
+"im": 0,
+"pg": 0,
+"q": 20,
+"dt": "2022-08-14"
+},
+"u-24-concurso-buriti-alegre-2f23b": {
+"v": "u4",
+"n": 40,
+"im": 4,
+"pg": 10,
+"q": 40,
+"dt": "2024-04-07"
+},
+"u-25-concurso-camara-goiania-b046f": {
+"v": "u4",
+"n": 50,
+"im": 0,
+"pg": 11,
+"q": 50,
+"dt": "2026-03-15"
+},
+"u-23-concurso-itumbiara-4058c": {
+"v": "u4",
+"n": 40,
+"im": 3,
+"pg": 12,
+"q": 40,
+"dt": "2024-01-14"
+},
+"u-24-concurso-jussara-5bdb0": {
+"v": "u4",
+"n": 30,
+"im": 1,
+"pg": 17,
+"q": 30,
+"dt": "2024-10-13"
+},
+"u-23-concurso-inhumas-2ad34": {
+"v": "u4",
+"n": 50,
+"im": 2,
+"pg": 14,
+"q": 50,
+"dt": "2024-02-18"
+},
+"u-24-concurso-buriti-alegre-bff86": {
+"v": "u4",
+"n": 40,
+"im": 4,
+"pg": 10,
+"q": 40,
+"dt": "2024-04-07"
+},
+"u-24-concurso-ifs-docente-e8bbe": {
+"v": "u4",
+"n": 60,
+"im": 0,
+"pg": 5,
+"q": 60,
+"dt": "2024-07-21"
+},
+"u-20-concurso-cidade-goias-01b0a": {
+"v": "u4",
+"n": 40,
+"im": 5,
+"pg": 20,
+"q": 40
+},
+"u-25-prefeitura-flores-goias-43c45": {
+"v": "u4",
+"n": 40,
+"im": 4,
+"pg": 14,
+"q": 40,
+"dt": "2025-06-15"
+},
+"u-23-concurso-goiatuba-39562": {
+"v": "u4",
+"n": 60,
+"im": 4,
+"pg": 12,
+"q": 60,
+"dt": "2023-05-21"
+},
+"u-22-concurso-goiania-2bd0b": {
+"v": "u4",
+"n": 50,
+"im": 5,
+"pg": 16,
+"q": 50,
+"dt": "2022-06-05"
+},
+"u-24-concurso-posse-5c0f9": {
+"v": "u4",
+"n": 40,
+"im": 1,
+"pg": 13,
+"q": 40,
+"dt": "2024-08-04"
+},
+"u-23-concurso-cidade-ocidental-74d20": {
+"v": "u4",
+"n": 30,
+"im": 1,
+"pg": 21,
+"q": 30,
+"dt": "2023-10-29"
 }
 }
