@@ -1001,6 +1001,12 @@ def main():
         import traceback
         (RAIZ / 'robo' / 'programa.txt').write_text('ERRO ' + traceback.format_exc())
         print(traceback.format_exc())
+    if (RAIZ / 'robo' / 'delta.json').exists() and not (RAIZ / 'robo' / 'delta_rel.txt').exists():   # conferência única do lote de 30/12
+        try:
+            import delta
+            delta.confere(pega)
+        except Exception as e:
+            (RAIZ / 'robo' / 'delta_rel.txt').write_text('ERRO ' + repr(e))
     try:
         import paginas
         print('páginas de concursos:', paginas.gera(True))
