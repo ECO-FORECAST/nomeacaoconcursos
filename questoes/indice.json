@@ -141,6 +141,9 @@
 "car": "Delegado de Polícia",
 "uf": "Paraíba",
 "total": 60,
+"bas": [
+"a-pc-pb-21-500cd"
+],
 "b": 187400
 },
 {
@@ -1527,9 +1530,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 312600
 },
 {
@@ -1568,6 +1568,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-c6"
+],
 "b": 310200
 },
 {
@@ -1642,6 +1645,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf1-17-servidor-c6"
+],
 "b": 110000
 },
 {
@@ -1659,6 +1665,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf1-17-servidor-c5"
+],
 "b": 109800
 },
 {
@@ -1676,6 +1685,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-trf1-17-servidor-c2"
+],
 "b": 109600
 },
 {
@@ -1693,6 +1705,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Bahia",
 "total": 40,
+"bas": [
+"a-tre-ba-17-c1"
+],
 "b": 109400
 },
 {
@@ -1750,6 +1765,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 100400
 },
 {
@@ -1767,6 +1785,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 100600
 },
 {
@@ -1784,6 +1805,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-86f47"
+],
 "b": 100800
 },
 {
@@ -2055,6 +2079,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mpu-18-c1"
+],
 "b": 122200
 },
 {
@@ -2072,6 +2099,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 383200
 },
 {
@@ -2089,6 +2119,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-28649"
+],
 "b": 383000
 },
 {
@@ -2106,6 +2139,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 121600
 },
 {
@@ -2123,6 +2159,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 196600
 },
 {
@@ -2140,6 +2179,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 42,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 196400
 },
 {
@@ -2157,6 +2199,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-pge-pe-18-servidor-c5"
+],
 "b": 175000
 },
 {
@@ -2174,6 +2219,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Rio de Janeiro",
 "total": 70,
+"bas": [
+"a-pge-rj-22-47965"
+],
 "b": 198600
 },
 {
@@ -2262,6 +2310,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Goiás",
 "total": 20,
+"bas": [
+"a-pc-go-16-c2-2",
+"a-pc-go-16-c2"
+],
 "b": 101400
 },
 {
@@ -2279,6 +2331,10 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Goiás",
 "total": 20,
+"bas": [
+"a-pc-go-16-c1-2",
+"a-pc-go-16-c1"
+],
 "b": 101200
 },
 {
@@ -2296,6 +2352,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Maranhão",
 "total": 40,
+"bas": [
+"a-pc-ma-17-apc-c2"
+],
 "b": 122600
 },
 {
@@ -2313,6 +2372,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Maranhão",
 "total": 40,
+"bas": [
+"a-pc-ma-17-apc-c1"
+],
 "b": 122400
 },
 {
@@ -2499,6 +2561,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-tce-pe-17-c5"
+],
 "b": 109200
 },
 {
@@ -2617,6 +2682,9 @@
 "car": "Fiscal",
 "uf": "Ceará",
 "total": 100,
+"bas": [
+"a-sefin-fortaleza-ce-23-92d0f"
+],
 "b": 251800
 },
 {
@@ -2634,6 +2702,9 @@
 "car": "Fiscal",
 "uf": "Espírito Santo",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 311600
 },
 {
@@ -2745,9 +2816,6 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 309600
 },
 {
@@ -2802,6 +2870,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 249600
 },
 {
@@ -3026,9 +3097,6 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-detran-al-26-91d05"
-],
 "b": 539800
 },
 {
@@ -3378,6 +3446,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 168000
 },
 {
@@ -3736,6 +3807,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 282200
 },
 {
@@ -3932,6 +4006,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 246400
 },
 {
@@ -4077,6 +4154,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 247200
 },
 {
@@ -4221,6 +4301,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 146000
 },
 {
@@ -4411,6 +4494,26 @@
 "b": 360800
 },
 {
+"arq": "a-uncisal-26-c11",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Fisioterapia Saúde do Adulto",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Fisioterapia Saúde do Adulto",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/E2DD9706D4959CE39F3F3AAFD6E8F86C39FA72263E994837898E5226503E9A86.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1498000
+},
+{
 "arq": "a-cnmp-23-c3-2",
 "nome": "Cebraspe, 2023, Conselho Nacional do Ministério Público, Analista do CNMP, Apoio Técnico Especializado, Comunicação Social",
 "banca": "Cebraspe",
@@ -4516,6 +4619,26 @@
 "a-fub-25-8d51b"
 ],
 "b": 473400
+},
+{
+"arq": "a-uncisal-26-c29",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Psiquiatria",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Psiquiatria",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/FF4731193647827DD2946A03554D6736BC94954DA86C7EF904BCBEA241AD93E4.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1501600
 },
 {
 "arq": "a-mcti-lna-23-tecnologista-c1",
@@ -4681,6 +4804,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 140800
 },
 {
@@ -4776,9 +4902,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c1-5"
-],
 "b": 129200
 },
 {
@@ -4816,6 +4939,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 42,
+"bas": [
+"a-dpe-ro-21-servidor-d605e"
+],
 "b": 208800
 },
 {
@@ -5017,6 +5143,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 260000
 },
 {
@@ -5419,6 +5548,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 261400
 },
 {
@@ -5472,6 +5604,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-42734"
+],
 "b": 1054400
 },
 {
@@ -5521,6 +5656,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 262000
 },
 {
@@ -5775,6 +5913,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 551200
 },
 {
@@ -6083,6 +6224,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 264400
 },
 {
@@ -6132,6 +6276,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 345200
 },
 {
@@ -6149,6 +6296,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 246200
 },
 {
@@ -6202,6 +6352,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ibama-21-e54d0"
+],
 "b": 208200
 },
 {
@@ -6345,6 +6498,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 352600
 },
 {
@@ -6540,9 +6696,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 375200
 },
 {
@@ -6580,6 +6733,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 282400
 },
 {
@@ -6597,6 +6753,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 353200
 },
 {
@@ -6634,6 +6793,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 248800
 },
 {
@@ -6651,6 +6813,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 549800
 },
 {
@@ -6774,6 +6939,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 146800
 },
 {
@@ -6921,6 +7089,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mcom-22-d5f16"
+],
 "b": 1120400
 },
 {
@@ -7132,6 +7303,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-48885"
+],
 "b": 283000
 },
 {
@@ -7186,10 +7360,27 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 268000
+},
+{
+"arq": "a-uncisal-26-c10",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde Mental",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde Mental",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/F0DE22A197EA3BE3EC7FD46A7670AA5C09A56A1E1BBBEBD8C4BB4DD75CEA4DD9.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1497800
 },
 {
 "arq": "a-sesau-al-21-c50",
@@ -7608,6 +7799,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 290600
 },
 {
@@ -8278,6 +8472,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 290800
 },
 {
@@ -8350,6 +8547,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 352000
 },
 {
@@ -8366,6 +8566,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-ade06"
+],
 "b": 248000
 },
 {
@@ -8435,6 +8638,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 104600
 },
 {
@@ -8452,6 +8658,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 343400
 },
 {
@@ -8772,6 +8981,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1049600
 },
 {
@@ -8789,9 +9001,6 @@
 "car": "Controladorias",
 "uf": "Rondônia",
 "total": 50,
-"bas": [
-"a-cgm-porto-velho-ro-26-c1"
-],
 "b": 533400
 },
 {
@@ -9007,6 +9216,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 265000
 },
 {
@@ -9060,6 +9272,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 298000
 },
 {
@@ -9126,6 +9341,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 355800
 },
 {
@@ -9240,6 +9458,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1048200
 },
 {
@@ -9314,6 +9535,26 @@
 "uf": "Alagoas",
 "total": 70,
 "b": 541600
+},
+{
+"arq": "a-uncisal-26-c2",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Farmacêuticas",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Farmacêuticas",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/B600A8338AF1BB981599A02D66C302B25C9ADB60CF42C96657AF6A3DA46FCA71.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1499800
 },
 {
 "arq": "a-embrapa-24-o40001496",
@@ -9449,6 +9690,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 290400
 },
 {
@@ -9538,6 +9782,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 281600
 },
 {
@@ -9595,9 +9842,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 385000
 },
 {
@@ -9672,6 +9916,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 262600
 },
 {
@@ -9689,6 +9936,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 435600
 },
 {
@@ -9706,6 +9956,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 350600
 },
 {
@@ -9808,6 +10061,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 1161200
 },
 {
@@ -9970,6 +10226,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-a7744"
+],
 "b": 204000
 },
 {
@@ -9991,6 +10250,26 @@
 "a-fub-22-b0167"
 ],
 "b": 216800
+},
+{
+"arq": "a-uncisal-26-c7",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde da Criança e do Adolescente",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde da Criança e do Adolescente",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/9599E35A553101ED3DEAA278952A7025B818AA40F9CD74263E22146FE9B81A5D.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1503600
 },
 {
 "arq": "a-ebserh-18-assistencial-c43",
@@ -10230,9 +10509,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 375800
 },
 {
@@ -10336,6 +10612,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1049800
 },
 {
@@ -10392,9 +10671,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 1134400
 },
 {
@@ -10462,6 +10738,26 @@
 "b": 1072600
 },
 {
+"arq": "a-uncisal-26-c1",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Biológicas",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Biológicas",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/6752E9B24C1763A4608B07CCAA09F0E754775237B030BEB54C283146CF730EDD.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1497600
+},
+{
 "arq": "a-pf-25-c11",
 "nome": "Cebraspe, 2025, Polícia Federal, Perito Criminal Federal, Área 19: Genética Forense",
 "banca": "Cebraspe",
@@ -10496,6 +10792,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 345800
 },
 {
@@ -10573,6 +10872,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 208400
 },
 {
@@ -11331,6 +11633,9 @@
 "car": "Prefeituras",
 "uf": "Goiás",
 "total": 70,
+"bas": [
+"a-pref-piresrio-go-21-6e332"
+],
 "b": 223000
 },
 {
@@ -11556,9 +11861,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 384800
 },
 {
@@ -11723,6 +12025,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stm-17-analista-tecnico-10056"
+],
 "b": 128200
 },
 {
@@ -11888,6 +12193,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-ef7ab"
+],
 "b": 1168400
 },
 {
@@ -11905,6 +12213,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1049000
 },
 {
@@ -11995,6 +12306,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 104000
 },
 {
@@ -12012,6 +12326,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 151000
 },
 {
@@ -12363,6 +12680,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-stj-18-ab71a"
+],
 "b": 136200
 },
 {
@@ -12886,6 +13206,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 344800
 },
 {
@@ -13100,6 +13423,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 149600
 },
 {
@@ -13149,6 +13475,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 148400
 },
 {
@@ -13203,9 +13532,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 278000
 },
 {
@@ -13223,6 +13549,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 342600
 },
 {
@@ -13277,6 +13606,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 257200
 },
 {
@@ -13314,6 +13646,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 292600
 },
 {
@@ -13442,6 +13777,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ibama-21-e5ce9"
+],
 "b": 207600
 },
 {
@@ -13705,6 +14043,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 1096400
 },
 {
@@ -13722,6 +14063,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-625f1"
+],
 "b": 420200
 },
 {
@@ -13791,6 +14135,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 434000
 },
 {
@@ -13845,6 +14192,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 151200
 },
 {
@@ -13985,9 +14335,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 376600
 },
 {
@@ -14037,6 +14384,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 264600
 },
 {
@@ -14278,7 +14628,30 @@
 "car": "Procuradorias: servidores",
 "uf": "Rio de Janeiro",
 "total": 70,
+"bas": [
+"a-pge-rj-22-47965"
+],
 "b": 219600
+},
+{
+"arq": "a-uncisal-26-c18",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cirurgia Ortopedia e Traumatologia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cirurgia Ortopedia e Traumatologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/587970B9BB975BB7E1BA84D4327D59A4CC47E30B3EDCBB7E20887D5CB692950F.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1499400
 },
 {
 "arq": "a-stj-24-c3",
@@ -14295,9 +14668,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 386200
 },
 {
@@ -14375,6 +14745,26 @@
 "b": 1182600
 },
 {
+"arq": "a-uncisal-26-c12",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Fonoaudiologia, Linguagem",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Fonoaudiologia, Linguagem",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/E88534C6220A9C3544EEED04E2BD8EC7BBC3E9FFDAD9FF5A196E91EA87B4E0E1.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1498200
+},
+{
 "arq": "a-tj-es-23-c10",
 "nome": "Cebraspe, 2023, Tribunal de Justiça do Espírito Santo, Analista Judiciário, Apoio Especializado, Especialidade, Enfermagem",
 "banca": "Cebraspe",
@@ -14441,6 +14831,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 169200
 },
 {
@@ -14495,6 +14888,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 147000
 },
 {
@@ -14512,9 +14908,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 376000
 },
 {
@@ -14620,6 +15013,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 149400
 },
 {
@@ -14897,9 +15293,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 385400
 },
 {
@@ -14999,6 +15392,26 @@
 "b": 201600
 },
 {
+"arq": "a-uncisal-26-c4",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Radiológicas",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Radiológicas",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/ABB2BCD34D7752A06EDF2F05E3FED432B27016F9B0A19BE9BD600C17A22AB1DC.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1503000
+},
+{
 "arq": "a-seduc-al-21-c8",
 "nome": "Cebraspe, 2021, Secretaria de Educação de Alagoas, Professor, Filosofia",
 "banca": "Cebraspe",
@@ -15089,6 +15502,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 145000
 },
 {
@@ -15254,6 +15670,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 144600
 },
 {
@@ -15308,6 +15727,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 247000
 },
 {
@@ -15503,9 +15925,6 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
-"bas": [
-"a-pref-saoluis-16-c5-2"
-],
 "b": 114200
 },
 {
@@ -15748,6 +16167,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 291200
 },
 {
@@ -15813,6 +16235,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-2c6dc"
+],
 "b": 367000
 },
 {
@@ -16025,6 +16450,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 210400
 },
 {
@@ -16256,6 +16684,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 1144400
 },
 {
@@ -16273,6 +16704,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 146600
 },
 {
@@ -16325,6 +16759,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 343800
 },
 {
@@ -16379,6 +16816,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 142200
 },
 {
@@ -16489,6 +16929,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1047200
 },
 {
@@ -16723,6 +17166,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 143800
 },
 {
@@ -17160,6 +17606,26 @@
 "b": 533000
 },
 {
+"arq": "a-uncisal-26-c3",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Humanas e Sociais",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Ciências Humanas e Sociais",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/706FA40B9174E7716ACE83B1325CB02559FF4F879C6D0EEBDCD9E1B8E1C72151.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1501800
+},
+{
 "arq": "a-emap-18-c6",
 "nome": "Cebraspe, 2018, Empresa Maranhense de Administração Portuária (Emap), Analista Portuário II, Planejamento e Controle",
 "banca": "Cebraspe",
@@ -17174,6 +17640,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 169400
 },
 {
@@ -17191,6 +17660,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 1162600
 },
 {
@@ -17228,6 +17700,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 42,
+"bas": [
+"a-dpe-ro-21-servidor-d605e"
+],
 "b": 209000
 },
 {
@@ -17374,6 +17849,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 172400
 },
 {
@@ -17440,6 +17918,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1047400
 },
 {
@@ -17489,6 +17970,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 141800
 },
 {
@@ -17795,6 +18279,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 298200
 },
 {
@@ -17865,6 +18352,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 258000
 },
 {
@@ -17976,6 +18466,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 291800
 },
 {
@@ -18314,6 +18807,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-pge-pe-18-servidor-52022"
+],
 "b": 177800
 },
 {
@@ -18426,6 +18922,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 289000
 },
 {
@@ -18545,6 +19044,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1048600
 },
 {
@@ -18637,6 +19139,26 @@
 "uf": "Paraná",
 "total": 50,
 "b": 506000
+},
+{
+"arq": "a-uncisal-26-c26",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Oncologia e Cuidados Paliativos",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Oncologia e Cuidados Paliativos",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/912136DA203A267A954CFDAECFCC06B27868E47CE813FBC05F4268091082607C.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1501200
 },
 {
 "arq": "a-pref-camacari-ba-23-c27",
@@ -18788,6 +19310,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 169000
 },
 {
@@ -18822,6 +19347,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 344400
 },
 {
@@ -19052,6 +19580,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 249200
 },
 {
@@ -19228,6 +19759,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 256600
 },
 {
@@ -19394,6 +19928,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 145800
 },
 {
@@ -19469,6 +20006,26 @@
 "b": 218200
 },
 {
+"arq": "a-uncisal-26-c16",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cardiologia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cardiologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/E0F1F035D7A302544B431F459A26BCD4D7F2138991CE1F5DE4193B2A375979CE.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1499000
+},
+{
 "arq": "a-tjdft-15-servidor-c9",
 "nome": "Cebraspe, 2016, Tribunal de Justiça do Distrito Federal e dos Territórios, Analista Judiciário, Apoio Especializado, Medicina, Ramo: Psiquiatria",
 "banca": "Cebraspe",
@@ -19483,6 +20040,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 105000
 },
 {
@@ -19661,6 +20221,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 1144200
 },
 {
@@ -19874,6 +20437,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 141400
 },
 {
@@ -20041,6 +20607,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 292800
 },
 {
@@ -20094,6 +20663,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 150000
 },
 {
@@ -20220,6 +20792,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 451400
 },
 {
@@ -20317,6 +20892,26 @@
 "b": 1093600
 },
 {
+"arq": "a-uncisal-26-c32",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional na Saúde da Criança",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional na Saúde da Criança",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/DFAA63FE2317E71122A2ADEF958FBBCF807708DE2428BA5F0BFAEADF722FC107.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1502400
+},
+{
 "arq": "a-tjdft-15-servidor-c8",
 "nome": "Cebraspe, 2016, Tribunal de Justiça do Distrito Federal e dos Territórios, Analista Judiciário, Apoio Especializado, Medicina, Ramo: Pediatria",
 "banca": "Cebraspe",
@@ -20331,6 +20926,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 104800
 },
 {
@@ -20369,6 +20967,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 147200
 },
 {
@@ -20464,9 +21065,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 269800
 },
 {
@@ -20664,6 +21262,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 263400
 },
 {
@@ -21213,6 +21814,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 550600
 },
 {
@@ -21269,9 +21873,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 270200
 },
 {
@@ -21362,6 +21963,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 143000
 },
 {
@@ -21379,6 +21983,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 1203400
 },
 {
@@ -21416,6 +22023,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1050200
 },
 {
@@ -21684,9 +22294,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 386800
 },
 {
@@ -21758,9 +22365,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c1-5"
-],
 "b": 129400
 },
 {
@@ -21873,9 +22477,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 270000
 },
 {
@@ -21893,6 +22494,9 @@
 "car": "Advogado de empresas e conselhos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 169600
 },
 {
@@ -21910,6 +22514,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 1094400
 },
 {
@@ -22218,6 +22825,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-7256d"
+],
 "b": 291400
 },
 {
@@ -22342,6 +22952,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 345000
 },
 {
@@ -22359,6 +22972,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 265400
 },
 {
@@ -22504,6 +23120,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 304000
 },
 {
@@ -22587,6 +23206,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 143600
 },
 {
@@ -22938,6 +23560,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 354600
 },
 {
@@ -22972,6 +23597,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 264000
 },
 {
@@ -23064,6 +23692,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1047800
 },
 {
@@ -23205,6 +23836,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 352400
 },
 {
@@ -23293,6 +23927,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-71852"
+],
 "b": 205600
 },
 {
@@ -23362,6 +23999,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 297400
 },
 {
@@ -23555,9 +24195,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 386000
 },
 {
@@ -23726,9 +24363,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 375400
 },
 {
@@ -23879,6 +24513,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 146200
 },
 {
@@ -23916,6 +24553,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 260600
 },
 {
@@ -23950,6 +24590,26 @@
 "uf": "Piauí",
 "total": 50,
 "b": 1038400
+},
+{
+"arq": "a-uncisal-26-c14",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Gestão em Saúde",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Gestão em Saúde",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/6C79743099ADDA2458D5D8ECE3E0B2364FEFDD591C71055026464024FCD748C6.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1498600
 },
 {
 "arq": "a-stj-18-c10",
@@ -24001,6 +24661,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-2c6dc"
+],
 "b": 366800
 },
 {
@@ -24143,6 +24806,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 344000
 },
 {
@@ -24179,9 +24845,6 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
-"bas": [
-"a-detran-al-26-91d05"
-],
 "b": 1226800
 },
 {
@@ -24310,6 +24973,26 @@
 "uf": "Alagoas",
 "total": 120,
 "b": 1108800
+},
+{
+"arq": "a-uncisal-26-c6",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem Geral",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem Geral",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/9940654F6F23D918681D1C413C0E1ECBAB6BBB90FB8BD8FE871F652505DD77F0.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1503400
 },
 {
 "arq": "a-pf-25-c7",
@@ -24464,6 +25147,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 141000
 },
 {
@@ -24498,9 +25184,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 277400
 },
 {
@@ -24537,6 +25220,26 @@
 "b": 450800
 },
 {
+"arq": "a-uncisal-26-c34",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional no Campo da Educação",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional no Campo da Educação",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/2B2B2FE970DF57C6A0747731755F58CECE0513ED1990F33A573749895C251F48.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1502800
+},
+{
 "arq": "a-mp-to-24-servidor-c9",
 "nome": "Cebraspe, 2024, Ministério Público do Tocantins, Analista Ministerial Especializado, Engenharia Civil",
 "banca": "Cebraspe",
@@ -24551,6 +25254,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 346000
 },
 {
@@ -24588,9 +25294,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-960c9"
-],
 "b": 1179000
 },
 {
@@ -24608,6 +25311,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 548800
 },
 {
@@ -24664,6 +25370,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stm-17-analista-tecnico-10056"
+],
 "b": 128600
 },
 {
@@ -24784,6 +25493,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 263800
 },
 {
@@ -24874,6 +25586,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 297800
 },
 {
@@ -24953,6 +25668,26 @@
 "uf": "Nacional",
 "total": 30,
 "b": 448800
+},
+{
+"arq": "a-uncisal-26-c17",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cirurgia Geral",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Cirurgia Geral",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/0806AACF2BE2353716898CCCF700F42242487A5BEE2BB90248A2A0B527D29B65.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1499200
 },
 {
 "arq": "a-semed-aracaju-24-c7",
@@ -25131,7 +25866,6 @@
 "uf": "Paraíba",
 "total": 20,
 "bas": [
-"a-cagepa-24-1ce44",
 "a-cagepa-24-1865e"
 ],
 "b": 378600
@@ -25300,6 +26034,26 @@
 "b": 106800
 },
 {
+"arq": "a-uncisal-26-c33",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional na Saúde Mental",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Terapia Ocupacional na Saúde Mental",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/FF3F4BA16BE55960947DBBCD7733E20B5B2CBAE308F3CDD931F6D38C11C470B5.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1502600
+},
+{
 "arq": "a-see-16-df-c25-2",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -25435,6 +26189,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 144400
 },
 {
@@ -25607,6 +26364,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ibama-21-e5ce9"
+],
 "b": 208000
 },
 {
@@ -25732,6 +26492,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 422600
 },
 {
@@ -25749,9 +26512,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 379600
 },
 {
@@ -25871,6 +26631,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 168600
 },
 {
@@ -25888,6 +26651,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 140600
 },
 {
@@ -26031,6 +26797,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 141200
 },
 {
@@ -26064,6 +26833,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 389200
 },
 {
@@ -26272,6 +27044,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stm-17-analista-tecnico-10056"
+],
 "b": 128400
 },
 {
@@ -26309,9 +27084,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 386400
 },
 {
@@ -26472,6 +27244,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 1143800
 },
 {
@@ -26509,6 +27284,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 1161000
 },
 {
@@ -26576,6 +27354,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 168200
 },
 {
@@ -26593,6 +27374,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 168800
 },
 {
@@ -26794,6 +27578,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 1098400
 },
 {
@@ -26954,9 +27741,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 386600
 },
 {
@@ -27308,6 +28092,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 355200
 },
 {
@@ -27345,6 +28132,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-cb6ff"
+],
 "b": 526600
 },
 {
@@ -27447,9 +28237,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 377000
 },
 {
@@ -27526,6 +28313,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-stj-18-ab71a"
+],
 "b": 135800
 },
 {
@@ -27617,6 +28407,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 209200
 },
 {
@@ -27634,6 +28427,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 144200
 },
 {
@@ -27671,6 +28467,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 1131200
 },
 {
@@ -27725,6 +28524,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1047000
 },
 {
@@ -27759,6 +28561,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 258200
 },
 {
@@ -28290,6 +29095,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 246000
 },
 {
@@ -28307,6 +29115,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 262200
 },
 {
@@ -28376,6 +29187,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 351400
 },
 {
@@ -28465,6 +29279,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 296800
 },
 {
@@ -28624,6 +29441,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 297200
 },
 {
@@ -28695,6 +29515,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 295000
 },
 {
@@ -28853,6 +29676,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 257400
 },
 {
@@ -28886,6 +29712,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 351200
 },
 {
@@ -28941,6 +29770,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 247800
 },
 {
@@ -28992,6 +29824,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 258400
 },
 {
@@ -29139,9 +29974,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 376200
 },
 {
@@ -29472,6 +30304,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 301800
 },
 {
@@ -29773,6 +30608,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 209800
 },
 {
@@ -29864,6 +30702,26 @@
 "a-ebserh-18-medica-2286b"
 ],
 "b": 159600
+},
+{
+"arq": "a-uncisal-26-c15",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Angiologia e Cirurgia Vascular",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Angiologia e Cirurgia Vascular",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/6073D0D906EF7B03F12DD208EF224BD314C5773F21521DAD1E2122A6B17682FD.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1498800
 },
 {
 "arq": "a-trf1-17-servidor-c4-2",
@@ -30198,6 +31056,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 342800
 },
 {
@@ -30215,6 +31076,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 140400
 },
 {
@@ -30232,6 +31096,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 292200
 },
 {
@@ -30440,6 +31307,26 @@
 "b": 508600
 },
 {
+"arq": "a-uncisal-26-c30",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Saúde Coletiva",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Saúde Coletiva",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/EFA804A39B44A5A9F366B639281EED2A97AED214B800B5EA6BC712B12823D2EB.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1502000
+},
+{
 "arq": "a-tce-mg-18-c7",
 "nome": "Cebraspe, 2018, Tribunal de Contas de Minas Gerais, Analista de Controle Externo, Engenharia",
 "banca": "Cebraspe",
@@ -30603,6 +31490,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 289600
 },
 {
@@ -30809,6 +31699,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 344600
 },
 {
@@ -30843,6 +31736,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 264800
 },
 {
@@ -31059,6 +31955,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1049400
 },
 {
@@ -31076,6 +31975,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1047600
 },
 {
@@ -31244,9 +32146,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 278800
 },
 {
@@ -31284,6 +32183,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 424000
 },
 {
@@ -31451,6 +32353,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 296200
 },
 {
@@ -31468,6 +32373,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 143200
 },
 {
@@ -31806,6 +32714,26 @@
 "b": 1059400
 },
 {
+"arq": "a-uncisal-26-c22",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Gastroenterologia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Gastroenterologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/844D2220FAD706559E1807590C7E346616BECD079D8D2857F331E95E43DD35EA.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1500400
+},
+{
 "arq": "a-cau-mg-25-c5",
 "nome": "Cebraspe, 2025, Conselho de Arquitetura e Urbanismo de Minas Gerais, Assistente de Fiscalização e Atendimento",
 "banca": "Cebraspe",
@@ -32005,6 +32933,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 261200
 },
 {
@@ -32103,6 +33034,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 549000
 },
 {
@@ -32136,6 +33070,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 343600
 },
 {
@@ -32153,6 +33090,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stm-17-analista-tecnico-10056"
+],
 "b": 1090000
 },
 {
@@ -32170,6 +33110,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 209600
 },
 {
@@ -32207,9 +33150,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 387400
 },
 {
@@ -32479,6 +33419,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 260800
 },
 {
@@ -32628,6 +33571,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 355400
 },
 {
@@ -32661,6 +33607,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-2c6dc"
+],
 "b": 366400
 },
 {
@@ -32805,6 +33754,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e54d0"
+],
 "b": 168400
 },
 {
@@ -32913,6 +33865,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 354000
 },
 {
@@ -32946,6 +33901,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-7256d"
+],
 "b": 291600
 },
 {
@@ -33035,6 +33993,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 351600
 },
 {
@@ -33140,6 +34101,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 260200
 },
 {
@@ -33318,6 +34282,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 142400
 },
 {
@@ -33428,9 +34395,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 278600
 },
 {
@@ -33464,6 +34428,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-c6ae7"
+],
 "b": 266000
 },
 {
@@ -33651,6 +34618,9 @@
 "car": "Prefeituras",
 "uf": "Goiás",
 "total": 70,
+"bas": [
+"a-pref-piresrio-go-21-6e332"
+],
 "b": 223200
 },
 {
@@ -33945,6 +34915,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 460800
 },
 {
@@ -34002,6 +34975,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cnj-24-ef7ab"
+],
 "b": 367200
 },
 {
@@ -34096,6 +35072,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 259000
 },
 {
@@ -34880,6 +35859,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 103400
 },
 {
@@ -34929,6 +35911,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 145400
 },
 {
@@ -34946,9 +35931,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 385800
 },
 {
@@ -35091,6 +36073,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 550400
 },
 {
@@ -35285,6 +36270,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-stj-18-ab71a"
+],
 "b": 135600
 },
 {
@@ -35360,6 +36348,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-pge-pe-18-servidor-52022"
+],
 "b": 178400
 },
 {
@@ -35413,6 +36404,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 246800
 },
 {
@@ -35474,6 +36468,22 @@
 "a-telebras-25-9f7b7"
 ],
 "b": 503200
+},
+{
+"arq": "a-uncisal-26-9f7b7",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/BBD4CF2EFA9CA02DA9B1E5A6FB3565ACA4646AB0839A5238FEAFF2223D3A736E.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 50,
+"b": 1497400
 },
 {
 "arq": "a-embrapa-24-o40000141",
@@ -35747,6 +36757,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 260400
 },
 {
@@ -35894,6 +36907,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 262800
 },
 {
@@ -36089,6 +37105,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 104400
 },
 {
@@ -36231,6 +37250,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 1200600
 },
 {
@@ -36319,6 +37341,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 548600
 },
 {
@@ -36426,6 +37451,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 289800
 },
 {
@@ -36496,6 +37524,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 259800
 },
 {
@@ -36571,10 +37602,29 @@
 "uf": "Paraíba",
 "total": 20,
 "bas": [
-"a-cagepa-24-1ce44",
 "a-cagepa-24-1865e"
 ],
 "b": 378400
+},
+{
+"arq": "a-uncisal-26-c25",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Medicina Legal e Bioética",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Medicina Legal e Bioética",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/F83818946831A41DEBE718BFBDE65ECD1C3E720C7CA7D6154A36BD631BB69828.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1501000
 },
 {
 "arq": "a-al-ce-20-c16",
@@ -36664,6 +37714,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 353000
 },
 {
@@ -36848,6 +37901,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 342400
 },
 {
@@ -36901,6 +37957,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 103800
 },
 {
@@ -36972,6 +38031,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 150200
 },
 {
@@ -37152,6 +38214,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 426600
 },
 {
@@ -37200,9 +38265,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c1-5"
-],
 "b": 129600
 },
 {
@@ -37410,9 +38472,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 387000
 },
 {
@@ -37480,6 +38539,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-48885"
+],
 "b": 282800
 },
 {
@@ -37955,6 +39017,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 420000
 },
 {
@@ -38025,6 +39090,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-625f1"
+],
 "b": 454600
 },
 {
@@ -38198,6 +39266,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 295600
 },
 {
@@ -38289,6 +39360,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 291000
 },
 {
@@ -38345,6 +39419,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 295200
 },
 {
@@ -38438,6 +39515,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 550000
 },
 {
@@ -38560,6 +39640,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 425600
 },
 {
@@ -38612,6 +39695,26 @@
 "b": 1207600
 },
 {
+"arq": "a-uncisal-26-c21",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Endocrinologia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Endocrinologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/20BA4842C5CFEDCE00CCF48EA7A3541ABE96B826D286811779CE3E48BCB06389.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1500200
+},
+{
 "arq": "a-sesau-al-21-c32",
 "nome": "Cebraspe, 2023, Secretaria da Saúde de Alagoas, Médico, Medicina Intensiva",
 "banca": "Cebraspe",
@@ -38626,6 +39729,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 261600
 },
 {
@@ -38677,6 +39783,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 461800
 },
 {
@@ -38734,6 +39843,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 266800
 },
 {
@@ -38817,6 +39929,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Rio de Janeiro",
 "total": 70,
+"bas": [
+"a-pge-rj-22-47965"
+],
 "b": 1121200
 },
 {
@@ -38923,6 +40038,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 345400
 },
 {
@@ -38980,6 +40098,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 262400
 },
 {
@@ -39016,6 +40137,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-13e5c"
+],
 "b": 549600
 },
 {
@@ -39144,6 +40268,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 550800
 },
 {
@@ -39361,6 +40488,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 60,
+"bas": [
+"a-pc-pb-21-99be0"
+],
 "b": 221600
 },
 {
@@ -39447,6 +40577,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Pará",
 "total": 40,
+"bas": [
+"a-mpc-pa-19-servidor-7256d"
+],
 "b": 1103200
 },
 {
@@ -39483,6 +40616,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 266600
 },
 {
@@ -39500,6 +40636,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 420600
 },
 {
@@ -39589,6 +40728,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 294800
 },
 {
@@ -39678,6 +40820,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 259200
 },
 {
@@ -39712,6 +40857,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 353800
 },
 {
@@ -39749,6 +40897,9 @@
 "car": "Prefeituras",
 "uf": "Goiás",
 "total": 70,
+"bas": [
+"a-pref-piresrio-go-21-6e332"
+],
 "b": 223600
 },
 {
@@ -39786,6 +40937,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-pge-pe-18-servidor-52022"
+],
 "b": 178000
 },
 {
@@ -39839,6 +40993,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tbg-23-c8"
+],
 "b": 302800
 },
 {
@@ -39944,6 +41101,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 258600
 },
 {
@@ -40186,9 +41346,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 379400
 },
 {
@@ -40319,6 +41476,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 352800
 },
 {
@@ -40356,6 +41516,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 289200
 },
 {
@@ -40483,9 +41646,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 375600
 },
 {
@@ -40520,9 +41680,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 278400
 },
 {
@@ -40777,6 +41934,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 149000
 },
 {
@@ -41202,6 +42362,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 352200
 },
 {
@@ -41401,6 +42564,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 351000
 },
 {
@@ -41555,6 +42721,26 @@
 "b": 396000
 },
 {
+"arq": "a-uncisal-26-c31",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Tecnologia da Informação",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/1CE59139213C39C482D38D8E8D6349F1D47FC9459913A639C87DE55190CC3886.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1502200
+},
+{
 "arq": "a-ipaam-25-c19",
 "nome": "Cebraspe, 2026, Instituto de Proteção Ambiental do Amazonas (Ipaam), Analista Ambiental, Sociologia",
 "banca": "Cebraspe",
@@ -41693,6 +42879,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 145200
 },
 {
@@ -41908,6 +43097,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 150400
 },
 {
@@ -41941,9 +43133,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 384600
 },
 {
@@ -42085,6 +43274,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 257800
 },
 {
@@ -42161,6 +43353,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 281800
 },
 {
@@ -42197,6 +43392,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 289400
 },
 {
@@ -42254,6 +43452,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 145600
 },
 {
@@ -42504,6 +43705,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-camara-municipal-maceio-24-2c6dc"
+],
 "b": 366600
 },
 {
@@ -42651,6 +43855,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 267200
 },
 {
@@ -42668,6 +43875,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1048000
 },
 {
@@ -42721,6 +43931,26 @@
 "uf": "Rio Grande do Norte",
 "total": 50,
 "b": 1222200
+},
+{
+"arq": "a-uncisal-26-c23",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Geriatria",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Geriatria",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/B83F43FE0B2ACA6172A0FA43D1B7DE479C5864361FA9E4DA9A2227CFD3C951CE.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1500600
 },
 {
 "arq": "a-cau-br-23-09b50",
@@ -43105,6 +44335,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 142800
 },
 {
@@ -43308,6 +44541,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-stj-18-ab71a"
+],
 "b": 136400
 },
 {
@@ -43402,6 +44638,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 143400
 },
 {
@@ -43438,6 +44677,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-7256d"
+],
 "b": 344200
 },
 {
@@ -43560,6 +44802,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-c6ae7"
+],
 "b": 266400
 },
 {
@@ -43593,6 +44838,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 282600
 },
 {
@@ -43610,6 +44858,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 248200
 },
 {
@@ -43777,9 +45028,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 377200
 },
 {
@@ -44044,10 +45292,27 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 379000
+},
+{
+"arq": "a-uncisal-26-c9",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde do Adulto e do Idoso",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde do Adulto e do Idoso",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/2335AB94009ED26CD5A34E4F073582FE3FEB2FC5D536CECCC03F924DF8F941D9.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1504000
 },
 {
 "arq": "a-inpi-23-c16",
@@ -44084,6 +45349,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 70,
+"bas": [
+"a-pref-sao-cristovao-se-23-e5ce9"
+],
 "b": 282000
 },
 {
@@ -44133,6 +45401,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 296400
 },
 {
@@ -44240,6 +45511,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 548400
 },
 {
@@ -44257,6 +45531,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-c6ae7"
+],
 "b": 266200
 },
 {
@@ -44407,9 +45684,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 279200
 },
 {
@@ -44427,6 +45701,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 245800
 },
 {
@@ -44596,6 +45873,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 257000
 },
 {
@@ -44633,6 +45913,26 @@
 "a-caesb-24-6f551"
 ],
 "b": 467400
+},
+{
+"arq": "a-uncisal-26-c19",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Clínica Médica",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Clínica Médica",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/DB43907CB01DE7D521FFD2812B5FA26492D1229321D43B90AAADE887AED04F86.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1499600
 },
 {
 "arq": "a-pref-maringa-22-ns-c9",
@@ -44702,6 +46002,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 259600
 },
 {
@@ -44735,6 +46038,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 148200
 },
 {
@@ -44827,6 +46133,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 298400
 },
 {
@@ -44916,6 +46225,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 142600
 },
 {
@@ -44952,6 +46264,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 295800
 },
 {
@@ -45054,6 +46369,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 1143600
 },
 {
@@ -45091,9 +46409,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 376400
 },
 {
@@ -45276,6 +46591,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 301600
 },
 {
@@ -45348,6 +46666,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 258800
 },
 {
@@ -45433,6 +46754,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 247400
 },
 {
@@ -45471,9 +46795,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 385600
 },
 {
@@ -45731,6 +47052,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 461400
 },
 {
@@ -45852,6 +47176,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-ade06"
+],
 "b": 247600
 },
 {
@@ -45869,6 +47196,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 50,
+"bas": [
+"a-al-ce-20-71852"
+],
 "b": 205000
 },
 {
@@ -46223,6 +47553,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 353400
 },
 {
@@ -46424,6 +47757,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ansa-26-cb6ff"
+],
 "b": 1223000
 },
 {
@@ -46458,6 +47794,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 167800
 },
 {
@@ -46492,6 +47831,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Rio de Janeiro",
 "total": 70,
+"bas": [
+"a-pge-rj-22-439b5"
+],
 "b": 219800
 },
 {
@@ -46820,9 +48162,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 279400
 },
 {
@@ -46840,6 +48179,9 @@
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
 "total": 70,
+"bas": [
+"a-pge-pe-18-servidor-52022"
+],
 "b": 178200
 },
 {
@@ -46934,6 +48276,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 343200
 },
 {
@@ -46951,6 +48296,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 354400
 },
 {
@@ -47023,6 +48371,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 442000
 },
 {
@@ -47040,6 +48391,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 264200
 },
 {
@@ -47225,9 +48579,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 267800
 },
 {
@@ -47375,6 +48726,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 259400
 },
 {
@@ -47532,6 +48886,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1046800
 },
 {
@@ -47856,9 +49213,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 378000
 },
 {
@@ -48058,6 +49412,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-625f1"
+],
 "b": 420400
 },
 {
@@ -48075,6 +49432,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 290200
 },
 {
@@ -48182,9 +49542,6 @@
 "car": "Polícia Militar e Bombeiros",
 "uf": "Maranhão",
 "total": 60,
-"bas": [
-"a-pm-ma-17-c1-2"
-],
 "b": 125800
 },
 {
@@ -48241,6 +49598,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-stm-17-analista-tecnico-10056"
+],
 "b": 1090200
 },
 {
@@ -48258,9 +49618,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 269400
 },
 {
@@ -48317,6 +49674,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 150800
 },
 {
@@ -48387,6 +49747,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 209400
 },
 {
@@ -48592,6 +49955,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 461000
 },
 {
@@ -48827,6 +50193,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 248400
 },
 {
@@ -48844,6 +50213,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 355000
 },
 {
@@ -48919,6 +50291,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 292000
 },
 {
@@ -48936,6 +50311,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 256800
 },
 {
@@ -49010,6 +50388,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-cpnuje-24-bc720"
+],
 "b": 1180400
 },
 {
@@ -49047,7 +50428,30 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 351800
+},
+{
+"arq": "a-uncisal-26-c8",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde da Mulher",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Enfermagem na Saúde da Mulher",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/F810CC59F1CC10104AC35B97919CE0121CA8708313F775D8087E2A801A0B1551.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1503800
 },
 {
 "arq": "a-pref-camacari-ba-23-c20",
@@ -49100,9 +50504,6 @@
 "car": "Controladorias",
 "uf": "Rondônia",
 "total": 50,
-"bas": [
-"a-cgm-porto-velho-ro-26-c1"
-],
 "b": 533200
 },
 {
@@ -49186,6 +50587,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-e914a"
+],
 "b": 295400
 },
 {
@@ -49219,6 +50623,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 148000
 },
 {
@@ -49346,6 +50753,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 265200
 },
 {
@@ -49548,6 +50958,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 248600
 },
 {
@@ -49615,6 +51028,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mcom-22-d5f16"
+],
 "b": 1120200
 },
 {
@@ -49648,6 +51064,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ibama-21-e5ce9"
+],
 "b": 207800
 },
 {
@@ -49893,6 +51312,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 246600
 },
 {
@@ -50020,6 +51442,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-ibama-21-e5ce9"
+],
 "b": 207400
 },
 {
@@ -50255,9 +51680,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 377600
 },
 {
@@ -50275,6 +51697,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 151400
 },
 {
@@ -50430,6 +51855,26 @@
 "b": 230200
 },
 {
+"arq": "a-uncisal-26-c20",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Doenças Infecciosas e Parasitárias",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Doenças Infecciosas e Parasitárias",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/3BFB64470E489491188272D5228B5D646DABD1D79BD6BBC3421FD3B5A5718A16.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1500000
+},
+{
 "arq": "a-ager-mt-23-c3",
 "nome": "Cebraspe, 2023, Agência Reguladora de Mato Grosso (Ager), Analista Regulador, Administração",
 "banca": "Cebraspe",
@@ -50444,9 +51889,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 278200
 },
 {
@@ -50896,6 +52338,9 @@
 "car": "Prefeituras",
 "uf": "Goiás",
 "total": 70,
+"bas": [
+"a-pref-piresrio-go-21-6e332"
+],
 "b": 223400
 },
 {
@@ -50933,6 +52378,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 171800
 },
 {
@@ -51003,6 +52451,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 461200
 },
 {
@@ -51019,6 +52470,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 297600
 },
 {
@@ -51036,6 +52490,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-13e5c"
+],
 "b": 549400
 },
 {
@@ -51395,6 +52852,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 141600
 },
 {
@@ -51445,9 +52905,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 378200
 },
 {
@@ -51517,6 +52974,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 292400
 },
 {
@@ -51641,9 +53101,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 1179400
 },
 {
@@ -51681,9 +53138,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 385200
 },
 {
@@ -51736,6 +53190,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 296000
 },
 {
@@ -52041,6 +53498,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 355600
 },
 {
@@ -52272,6 +53732,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 261000
 },
 {
@@ -52379,6 +53842,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 150600
 },
 {
@@ -52454,9 +53920,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 378800
 },
 {
@@ -52474,6 +53937,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 261800
 },
 {
@@ -52491,6 +53957,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 460600
 },
 {
@@ -52508,6 +53977,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 1144000
 },
 {
@@ -52581,6 +54053,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 461600
 },
 {
@@ -52598,9 +54073,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 270400
 },
 {
@@ -52693,6 +54165,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-db2c6"
+],
 "b": 1049200
 },
 {
@@ -52710,9 +54185,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 270600
 },
 {
@@ -52869,6 +54341,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-13e5c"
+],
 "b": 549200
 },
 {
@@ -52974,9 +54449,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 377400
 },
 {
@@ -53050,6 +54522,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 263000
 },
 {
@@ -53216,9 +54691,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 387200
 },
 {
@@ -53692,6 +55164,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 551000
 },
 {
@@ -53830,6 +55305,9 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Paraíba",
 "total": 60,
+"bas": [
+"a-pc-pb-21-30ade"
+],
 "b": 221800
 },
 {
@@ -53847,6 +55325,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 263200
 },
 {
@@ -53864,6 +55345,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-stj-18-ab71a"
+],
 "b": 136000
 },
 {
@@ -53917,6 +55401,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 146400
 },
 {
@@ -53953,6 +55440,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-86f47"
+],
 "b": 103600
 },
 {
@@ -54026,9 +55516,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 379200
 },
 {
@@ -54046,6 +55533,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 142000
 },
 {
@@ -54139,6 +55629,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 149200
 },
 {
@@ -54211,7 +55704,30 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 350800
+},
+{
+"arq": "a-uncisal-26-c13",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Fonoaudiologia, Motricidade Oral",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Fonoaudiologia, Motricidade Oral",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/AFB6A653E57C6D63D71B6B63B8B35A8794AF00E17106017B073443106BF30724.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1498400
 },
 {
 "arq": "a-anatel-24-c1",
@@ -54468,6 +55984,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 427400
 },
 {
@@ -54733,6 +56252,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 172000
 },
 {
@@ -54802,6 +56324,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 210000
 },
 {
@@ -54872,6 +56397,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-c6ae7"
+],
 "b": 265800
 },
 {
@@ -54965,9 +56493,6 @@
 "car": "Agências reguladoras",
 "uf": "Mato Grosso",
 "total": 35,
-"bas": [
-"a-ager-mt-23-0d3a5"
-],
 "b": 279000
 },
 {
@@ -55076,9 +56601,6 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 90,
-"bas": [
-"a-abin-17-c1-5"
-],
 "b": 129000
 },
 {
@@ -55136,6 +56658,26 @@
 "uf": "Nacional",
 "total": 30,
 "b": 1082400
+},
+{
+"arq": "a-uncisal-26-c24",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Ginecologia e Obstetrícia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Ginecologia e Obstetrícia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/91B4B10092C897B3B07D5E700E21578FDF3AA2F72C0968ED725452092FFD89E7.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1500800
 },
 {
 "arq": "a-pref-cachoeiro-24-guarda-5f33a",
@@ -55208,6 +56750,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 345600
 },
 {
@@ -55480,6 +57025,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-dataprev-23-b7e72"
+],
 "b": 290000
 },
 {
@@ -55530,6 +57078,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
 "total": 70,
+"bas": [
+"a-mp-pi-18-a7934"
+],
 "b": 172200
 },
 {
@@ -55874,6 +57425,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 263600
 },
 {
@@ -55984,6 +57538,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 446400
 },
 {
@@ -56285,6 +57842,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
 "total": 70,
+"bas": [
+"a-mp-to-24-servidor-b7e72"
+],
 "b": 343000
 },
 {
@@ -56410,6 +57970,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-e5ce9"
+],
 "b": 354800
 },
 {
@@ -56476,6 +58039,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 442200
 },
 {
@@ -56809,6 +58375,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Ceará",
 "total": 70,
+"bas": [
+"a-mp-ce-25-servidor-7a0be"
+],
 "b": 462000
 },
 {
@@ -56953,9 +58522,6 @@
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Alagoas",
 "total": 40,
-"bas": [
-"a-polc-al-22-82f64"
-],
 "b": 269600
 },
 {
@@ -57050,6 +58616,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 144000
 },
 {
@@ -57307,6 +58876,9 @@
 "car": "Prefeituras",
 "uf": "Sergipe",
 "total": 15,
+"bas": [
+"a-pref-estancia-21-se-6d4d9"
+],
 "b": 297000
 },
 {
@@ -57417,6 +58989,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 50,
+"bas": [
+"a-dpe-ro-21-servidor-b0167"
+],
 "b": 210200
 },
 {
@@ -57471,9 +59046,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Paraíba",
 "total": 40,
-"bas": [
-"a-cagepa-24-1ce44"
-],
 "b": 377800
 },
 {
@@ -57694,6 +59266,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-emap-18-e5ce9"
+],
 "b": 169800
 },
 {
@@ -58046,6 +59621,9 @@
 "car": "Prefeituras",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-pref-cachoeiro-24-adm-48885"
+],
 "b": 353600
 },
 {
@@ -58079,6 +59657,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-48885"
+],
 "b": 149800
 },
 {
@@ -58096,6 +59677,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 144800
 },
 {
@@ -58113,9 +59697,6 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-stj-24-c1"
-],
 "b": 1179200
 },
 {
@@ -58150,6 +59731,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tjdft-15-servidor-7a24e"
+],
 "b": 104200
 },
 {
@@ -58167,6 +59751,9 @@
 "car": "Defensoria Pública: servidores",
 "uf": "Rondônia",
 "total": 42,
+"bas": [
+"a-dpe-ro-21-servidor-d605e"
+],
 "b": 208600
 },
 {
@@ -58249,6 +59836,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 40,
+"bas": [
+"a-trt8-22-686c3"
+],
 "b": 249000
 },
 {
@@ -58487,6 +60077,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-embrapa-24-846a2"
+],
 "b": 420800
 },
 {
@@ -58504,6 +60097,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 257600
 },
 {
@@ -58752,6 +60348,26 @@
 "b": 1208600
 },
 {
+"arq": "a-uncisal-26-c27",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Pediatria",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Pediatria",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/5C37147749B755B4292BFCD91406B03DF389B7C13A3CC028AFA4C5693416D7AF.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1501400
+},
+{
 "arq": "a-pf-25-adm-c13",
 "nome": "Cebraspe, 2025, Polícia Federal, Técnico em Assuntos Educacionais, Pedagogia",
 "banca": "Cebraspe",
@@ -58806,6 +60422,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-tj-se-14-servidor-2c228"
+],
 "b": 1050000
 },
 {
@@ -58839,6 +60458,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-26-7f8e8"
+],
 "b": 550200
 },
 {
@@ -58915,6 +60537,26 @@
 "a-tj-pa-25-servidor-71bb2"
 ],
 "b": 484600
+},
+{
+"arq": "a-uncisal-26-c5",
+"nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Educação e Tecnologia",
+"banca": "Cebraspe",
+"org": "Universidade Estadual de Ciências da Saúde de Alagoas",
+"ano": 2026,
+"dt": "2026-12-30",
+"cargo": "Professor do Magistério Superior, Nível II, Professor Assistente, Educação e Tecnologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/UNCISAL_26",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNCISAL_26/arquivos/117729506E588553B05FE055340421528291EAC65C33D2788C2FFF91C0692DFA.pdf",
+"car": "Educação",
+"uf": "Alagoas",
+"total": 70,
+"bas": [
+"a-uncisal-26-9f7b7"
+],
+"b": 1503200
 },
 {
 "arq": "f-seadap-peritos22-d9814",
