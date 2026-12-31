@@ -1,9 +1,6 @@
-331 provas do site com algo a olhar
-541 texto sem começo
-231 imagem sem todas as alternativas
-41 comando partido
+139 provas do site com algo a olhar
+229 imagem sem todas as alternativas
 5 igual à questão N
-3 verso ou tabela
 3 sem o recorte
 1 alternativa cortada
 1 palavras partidas
@@ -11,221 +8,29 @@
 
 pc-pb-2021-delegado | 1 | #46 alternativa cortada
 tc-df-26-analista | 1 | #79 palavras partidas
-a-arsal-26-c6 | 2 | #86 texto sem começo; #87 texto sem começo
-a-stm-25-c5 | 3 | #58 texto sem começo; #59 texto sem começo; #60 texto sem começo
-a-sefin-fortaleza-ce-23-c2 | 1 | #61 texto sem começo
-a-tc-df-23-c3-3 | 11 | #142 texto sem começo; #143 texto sem começo; #145 texto sem começo; #146 texto sem começo; #147 texto sem começo; #151 texto sem começo; #152 texto sem começo; #153 texto sem começo; #154 texto sem começo; #155 texto sem começo; #156 texto sem começo
-a-pefo-al-13-7591e | 1 | #7 texto sem começo
-a-cprm-13-c13 | 3 | #112 texto sem começo; #113 texto sem começo; #114 texto sem começo
-a-trf6-24-c22 | 2 | #99 texto sem começo; #100 texto sem começo
-a-tjdft-15-servidor-c4 | 3 | #71 texto sem começo; #72 texto sem começo; #73 texto sem começo
-a-dpf-13-administrativo-c3 | 3 | #90 texto sem começo; #91 texto sem começo; #92 texto sem começo
-a-sesau-al-21-c45 | 3 | #106 texto sem começo; #107 texto sem começo; #108 texto sem começo
-a-seduc-am2011-3b0e1 | 3 | #90 comando partido; #91 comando partido; #92 comando partido
-a-trt8-15-c11 | 1 | #4 texto sem começo
-a-dpf-13-administrativo-c6 | 1 | #112 texto sem começo
-a-fub-2013-c3 | 4 | #98 texto sem começo; #99 texto sem começo; #100 texto sem começo; #115 texto sem começo
-a-trt8-15-c6 | 2 | #13 texto sem começo; #17 texto sem começo
-a-tce-pb-22-medico-0f5b8 | 3 | #28 texto sem começo; #29 texto sem começo; #30 texto sem começo
 a-banrisul-25-c1 | 3 | #57 imagem sem todas as alternativas; #58 imagem sem todas as alternativas; #59 imagem sem todas as alternativas
-a-aneel2010-c7 | 3 | #90 verso ou tabela; #91 verso ou tabela; #92 verso ou tabela
-a-mcti-12-1d05d | 1 | #84 texto sem começo
-a-petrobras-23-nm-c2 | 6 | #72 texto sem começo; #73 texto sem começo; #74 texto sem começo; #75 texto sem começo; #76 texto sem começo; #77 texto sem começo
-a-fub-22-c7 | 3 | #109 texto sem começo; #110 texto sem começo; #111 texto sem começo
-a-unipampa-13-62091 | 6 | #103 texto sem começo; #104 texto sem começo; #105 texto sem começo; #106 texto sem começo; #109 texto sem começo; #110 texto sem começo
-a-tj-am-19-servidor-c13 | 4 | #57 texto sem começo; #58 texto sem começo; #59 texto sem começo; #60 texto sem começo
-a-cade-13-c5 | 5 | #62 comando partido; #63 comando partido; #64 comando partido; #65 texto sem começo; #66 texto sem começo
-a-agu-adm2010-c1 | 1 | #35 texto sem começo
-a-previc2010-a824f | 2 | #20 texto sem começo; #21 texto sem começo
-a-trt17-13-c14-2 | 2 | #114 texto sem começo; #115 texto sem começo
-a-sds-pe-16-cientifica-c8 | 1 | #88 texto sem começo
 a-al-ce-20-c12 | 1 | #46 imagem sem todas as alternativas
-a-antt-13-c14 | 3 | #91 texto sem começo; #92 texto sem começo; #93 texto sem começo
-a-trt21rn2010-c5 | 1 | #94 comando partido
-a-fub-25-c18-2 | 3 | #118 texto sem começo; #119 texto sem começo; #120 texto sem começo
-a-tce-rn-25-c11 | 2 | #64 texto sem começo; #65 texto sem começo
-a-pf-18-c4 | 4 | #80 texto sem começo; #81 texto sem começo; #82 texto sem começo; #83 texto sem começo
-a-unipampa-13-5f96f | 1 | #97 comando partido
-a-mp-to-24-servidor-c8 | 9 | #57 texto sem começo; #58 texto sem começo; #59 texto sem começo; #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #65 texto sem começo; #66 texto sem começo
-a-seed-se-25-professor-c14 | 2 | #52 imagem sem todas as alternativas; #53 texto sem começo
 a-pc-ro-22-c4-2 | 1 | #33 imagem sem todas as alternativas
-a-inpi-23-c4 | 1 | #108 texto sem começo
 a-caesb-24-c23 | 1 | #68 imagem sem todas as alternativas
-a-suframa-13-c10 | 6 | #69 texto sem começo; #70 texto sem começo; #71 texto sem começo; #72 texto sem começo; #73 texto sem começo; #74 texto sem começo
-a-tj-pa-19-servidor-c3 | 1 | #35 texto sem começo
-a-banco-do-nordeste-18-c2 | 3 | #109 texto sem começo; #110 texto sem começo; #112 texto sem começo
-a-ijsn2010-d9bc9 | 1 | #9 texto sem começo
 a-caesb-24-c22 | 1 | #68 imagem sem todas as alternativas
-a-embrapa-24-o40000682 | 1 | #56 texto sem começo
-a-cbm-ce-13-tenente-64c29 | 1 | #59 texto sem começo
-a-slu-df-19-c8 | 1 | #65 texto sem começo
-a-pge-rj-22-c1 | 5 | #103 texto sem começo; #104 texto sem começo; #105 texto sem começo; #106 texto sem começo; #107 texto sem começo
-a-camara2012-7bada | 2 | #151 comando partido; #160 texto sem começo
-a-unipampa-13-33fb3 | 2 | #101 texto sem começo; #102 texto sem começo
-a-tjdft-13-c1 | 3 | #88 comando partido; #89 comando partido; #90 comando partido
-a-polc-al-22-c2 | 5 | #87 texto sem começo; #88 texto sem começo; #89 texto sem começo; #90 texto sem começo; #91 texto sem começo
-a-suframa-13-2d85c | 1 | #10 texto sem começo
 a-politec-ro-22-c8 | 1 | #78 imagem sem todas as alternativas
-a-embrapa-24-o40002220 | 5 | #91 texto sem começo; #92 texto sem começo; #93 texto sem começo; #94 texto sem começo; #95 texto sem começo
-a-mp-13-temporario-7f633 | 1 | #48 texto sem começo
-a-petrobras-23-ntj-c14 | 7 | #41 texto sem começo; #42 texto sem começo; #43 texto sem começo; #44 texto sem começo; #45 texto sem começo; #46 texto sem começo; #47 texto sem começo
-a-tj-se-14-servidor-c14 | 3 | #93 texto sem começo; #94 texto sem começo; #95 texto sem começo
-a-bacen-13-analista-tecnico-c3-2 | 3 | #104 texto sem começo; #105 texto sem começo; #106 texto sem começo
-a-mpo-24-c5 | 2 | #95 texto sem começo; #96 texto sem começo
-a-unipampa-13-b04ed | 1 | #86 texto sem começo
-a-telebras-13-c10 | 5 | #91 texto sem começo; #92 texto sem começo; #93 texto sem começo; #94 texto sem começo; #95 texto sem começo
 a-pc-ro-22-c5 | 1 | #14 imagem sem todas as alternativas
-a-ans-13-c2-2 | 4 | #114 texto sem começo; #115 texto sem começo; #116 texto sem começo; #117 texto sem começo
-a-anm-24-c25 | 3 | #83 texto sem começo; #84 texto sem começo; #85 texto sem começo
-a-ifb2010-4f4d6 | 3 | #36 texto sem começo; #37 texto sem começo; #38 texto sem começo
-a-mpu-13-2-88b76 | 1 | #10 texto sem começo
-a-banco-do-nordeste-22-90db4 | 4 | #35 texto sem começo; #36 texto sem começo; #37 texto sem começo; #38 texto sem começo
-a-bacen-13-analista-tecnico-c2-2 | 3 | #114 texto sem começo; #115 texto sem começo; #116 texto sem começo
-a-tj-pa-25-servidor-c3 | 2 | #76 texto sem começo; #77 texto sem começo
 a-politec-ro-22-c7 | 2 | #98 imagem sem todas as alternativas; #99 imagem sem todas as alternativas
-a-alprev-26-c2 | 1 | #113 texto sem começo
-a-fub-25-c19 | 7 | #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #65 texto sem começo; #66 texto sem começo; #67 texto sem começo
-a-petrobras-21-ns-c7 | 2 | #98 texto sem começo; #99 texto sem começo
-a-cprm-13-9c76e | 1 | #7 texto sem começo
-a-correios2011-79f5d | 5 | #71 texto sem começo; #72 texto sem começo; #90 texto sem começo; #91 texto sem começo; #92 texto sem começo
-a-sesdf-multidisciplinar2010-fb511 | 6 | #23 texto sem começo; #24 texto sem começo; #25 texto sem começo; #26 texto sem começo; #38 comando partido; #39 comando partido
-a-banco-do-nordeste-22-c1 | 4 | #63 texto sem começo; #64 texto sem começo; #65 texto sem começo; #66 texto sem começo
-a-petrobras-23-nm-c10 | 3 | #42 texto sem começo; #43 texto sem começo; #44 texto sem começo
-a-seduc-am2011-19be8 | 4 | #12 texto sem começo; #51 comando partido; #52 comando partido; #53 comando partido
-a-sesau-al-21-c43 | 5 | #112 texto sem começo; #113 texto sem começo; #114 texto sem começo; #115 texto sem começo; #116 texto sem começo
 a-trt8-22-ade06 | 1 | #7 imagem sem todas as alternativas
-a-mpu-13-2-c12 | 2 | #116 texto sem começo; #117 texto sem começo
-a-seduc-al-21-c13 | 4 | #77 texto sem começo; #78 texto sem começo; #79 texto sem começo; #102 texto sem começo
-a-tcu2011-c2 | 13 | #119 texto sem começo; #120 texto sem começo; #143 texto sem começo; #144 texto sem começo; #145 texto sem começo; #171 texto sem começo; #172 texto sem começo; #173 texto sem começo; #174 texto sem começo; #188 texto sem começo; #189 texto sem começo; #190 texto sem começo; #191 texto sem começo
-a-ebserh-18-administrativo-e2ab2 | 1 | #40 texto sem começo
 a-caesb-24-c9 | 1 | #32 imagem sem todas as alternativas
-a-sesdf-multidisciplinar2010-b9018 | 4 | #42 comando partido; #43 comando partido; #44 comando partido; #45 texto sem começo
-a-suframa-13-c9 | 4 | #62 texto sem começo; #64 texto sem começo; #65 texto sem começo; #66 texto sem começo
-a-ebserh-18-administrativa-e2ab2 | 1 | #40 texto sem começo
-a-cpnuje-24-c2 | 1 | #62 texto sem começo
-a-mps-simplificado2010-d09b9 | 3 | #67 texto sem começo; #68 texto sem começo; #69 texto sem começo
-a-tcu-13-auditor-2cd3c | 2 | #159 texto sem começo; #160 texto sem começo
-a-ijsn2010-b7631 | 1 | #9 texto sem começo
-a-trf6-24-c3 | 1 | #73 texto sem começo
-a-ebserh-18-assistencial-48885 | 1 | #40 texto sem começo
-a-dataprev-23-c17 | 1 | #102 texto sem começo
-a-emap-18-c3 | 6 | #51 texto sem começo; #52 texto sem começo; #53 texto sem começo; #54 texto sem começo; #55 texto sem começo; #56 texto sem começo
-a-trt10-24-c11-2 | 2 | #92 texto sem começo; #93 texto sem começo
-a-banrisul-22-c5 | 2 | #114 texto sem começo; #115 texto sem começo
-a-cnj-12-c14 | 5 | #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #65 texto sem começo
-a-cbm-to-21-c1 | 1 | #46 texto sem começo
-a-mp2012-e894d | 1 | #76 texto sem começo
-a-ansa-26-c12 | 3 | #38 texto sem começo; #39 texto sem começo; #40 texto sem começo
-a-tcu2011-c1-2 | 13 | #20 texto sem começo; #21 texto sem começo; #22 texto sem começo; #38 texto sem começo; #39 texto sem começo; #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #81 texto sem começo; #82 texto sem começo; #83 texto sem começo; #84 texto sem começo
-a-anp-12-c7 | 2 | #101 comando partido; #102 comando partido
-a-unipampa-13-d31a9 | 3 | #58 texto sem começo; #59 texto sem começo; #116 texto sem começo
-a-trf1-17-servidor-c3 | 2 | #57 texto sem começo; #58 texto sem começo
-a-ijsn2010-7cf71 | 1 | #9 texto sem começo
-a-petrobras-21-ns-c2 | 2 | #115 texto sem começo; #116 texto sem começo
-a-mpu-13-2-c14 | 1 | #100 texto sem começo
-a-funpresp-21-c5 | 2 | #70 texto sem começo; #71 texto sem começo
 a-caesb-24-c21 | 1 | #34 imagem sem todas as alternativas
 a-pc-ro-22-c2 | 1 | #19 imagem sem todas as alternativas
-a-trt8-13-c6 | 10 | #5 texto sem começo; #10 texto sem começo; #18 texto sem começo; #23 texto sem começo; #28 texto sem começo; #33 texto sem começo; #39 texto sem começo; #45 texto sem começo; #51 texto sem começo; #55 texto sem começo
-a-udesc-26-c9 | 1 | #62 texto sem começo
-a-pf-18-c9 | 4 | #73 texto sem começo; #74 texto sem começo; #75 texto sem começo; #76 texto sem começo
-a-tce-rj-20-c1 | 3 | #166 texto sem começo; #167 texto sem começo; #168 texto sem começo
-a-fub-18-c15-2 | 1 | #13 texto sem começo
-a-stm-17-analista-tecnico-c5 | 1 | #85 texto sem começo
-a-mp-ce-25-servidor-28649 | 6 | #36 texto sem começo; #37 texto sem começo; #38 texto sem começo; #39 texto sem começo; #40 texto sem começo; #41 texto sem começo
-a-mpu-13-2-c6 | 1 | #77 texto sem começo
-a-stf-13-972b0 | 1 | #7 texto sem começo
-a-dpdf-20-analista-c10 | 2 | #66 texto sem começo; #67 texto sem começo
-a-pref-joinville-sc-23-23b4a | 1 | #19 texto sem começo
-a-cnj-12-c5 | 2 | #63 texto sem começo; #64 texto sem começo
-a-ancine-12-c2 | 1 | #7 texto sem começo
-a-funpresp-26-jud-c10 | 3 | #84 texto sem começo; #85 texto sem começo; #86 texto sem começo
-a-bacen-13-analista-tecnico-c4 | 6 | #56 texto sem começo; #57 texto sem começo; #58 texto sem começo; #59 texto sem começo; #119 texto sem começo; #120 texto sem começo
-a-pref-sao-cristovao-se-19-prof-c9 | 6 | #96 texto sem começo; #97 texto sem começo; #98 texto sem começo; #99 texto sem começo; #100 texto sem começo; #101 texto sem começo
-a-ebc2011-c4-2 | 1 | #28 texto sem começo
-a-pf-25-adm-c6 | 6 | #51 texto sem começo; #52 texto sem começo; #53 texto sem começo; #54 texto sem começo; #55 texto sem começo; #56 texto sem começo
-a-embrapa-24-o40002098 | 2 | #109 texto sem começo; #110 texto sem começo
-a-cnj-12-c6 | 1 | #102 comando partido
-a-pm-ma-26-c1-2 | 3 | #81 texto sem começo; #82 texto sem começo; #83 texto sem começo
-a-cade-13-c3 | 3 | #84 texto sem começo; #85 texto sem começo; #86 texto sem começo
-a-infrasa-26-analista-c2 | 3 | #49 texto sem começo; #50 texto sem começo; #51 texto sem começo
-a-tcu2011-c1 | 7 | #115 texto sem começo; #116 texto sem começo; #117 texto sem começo; #118 texto sem começo; #162 texto sem começo; #163 texto sem começo; #164 texto sem começo
-a-banco-da-amazonia-12-c18 | 1 | #83 texto sem começo
-a-tcu2011-c2-2 | 5 | #16 texto sem começo; #17 texto sem começo; #18 texto sem começo; #83 texto sem começo; #84 texto sem começo
-a-mcti-12-9a5a8 | 1 | #108 comando partido
 a-cagepa-24-c12 | 1 | #46 imagem sem todas as alternativas
 a-pc-pe-23-c3-2 | 1 | #39 imagem sem todas as alternativas
-a-trt8-13-c8 | 9 | #4 texto sem começo; #8 texto sem começo; #12 texto sem começo; #16 texto sem começo; #25 texto sem começo; #32 texto sem começo; #44 texto sem começo; #50 texto sem começo; #56 texto sem começo
-a-trt21rn2010-c13 | 6 | #51 texto sem começo; #52 texto sem começo; #54 texto sem começo; #94 texto sem começo; #95 texto sem começo; #96 texto sem começo
-a-caesb-24-c6 | 5 | #36 sem o recorte; #37 sem o recorte; #39 sem o recorte; #69 imagem sem todas as alternativas; #70 texto sem começo
-a-cbmdfcomplementar-saude2011-c13 | 1 | #101 comando partido
-a-dpf-12-perito-c2 | 6 | #54 texto sem começo; #88 texto sem começo; #90 texto sem começo; #91 texto sem começo; #92 texto sem começo; #93 texto sem começo
-a-mpu-13-2-c33 | 1 | #10 texto sem começo
+a-caesb-24-c6 | 3 | #36 sem o recorte; #37 sem o recorte; #39 sem o recorte
 a-tce-mg-25-c1 | 1 | #48 imagem sem todas as alternativas
-a-sds-pe-16-cientifica-c14 | 1 | #94 texto sem começo
-a-cprm-13-c9 | 2 | #77 texto sem começo; #78 texto sem começo
 a-semec-porto-velho-ro-26-c1 | 1 | #23 imagem sem todas as alternativas
-a-abin-17-c2-4 | 1 | #112 texto sem começo
 a-caesb-24-c17 | 3 | #34 imagem sem todas as alternativas; #37 imagem sem todas as alternativas; #38 imagem sem todas as alternativas
-a-pref-cachoeiro-24-f19fb | 2 | #32 texto sem começo; #33 texto sem começo
-a-tre-rj-12-c8 | 9 | #1 texto sem começo; #2 texto sem começo; #3 texto sem começo; #4 texto sem começo; #5 texto sem começo; #6 texto sem começo; #46 texto sem começo; #47 texto sem começo; #48 texto sem começo
-a-sedu-es-12-professor-edda6 | 4 | #69 texto sem começo; #70 texto sem começo; #72 texto sem começo; #73 texto sem começo
-a-banco-da-amazonia-12-c12 | 3 | #71 texto sem começo; #98 texto sem começo; #99 texto sem começo
-a-petrobras-23-ntj-c8 | 3 | #49 texto sem começo; #50 texto sem começo; #51 texto sem começo
-a-unipampa-13-d01b0 | 4 | #99 texto sem começo; #100 texto sem começo; #101 texto sem começo; #102 texto sem começo
-a-ijsn2010-ebe5d | 10 | #9 texto sem começo; #80 texto sem começo; #81 texto sem começo; #82 texto sem começo; #83 texto sem começo; #84 texto sem começo; #85 texto sem começo; #113 texto sem começo; #114 texto sem começo; #116 texto sem começo
-a-tc-df-23-c3 | 1 | #32 texto sem começo
-a-cbm-al-21-c1 | 4 | #29 texto sem começo; #30 texto sem começo; #34 texto sem começo; #40 texto sem começo
-a-unipampa-13-e2d3e | 2 | #65 texto sem começo; #66 texto sem começo
-a-see-al-13-c17 | 1 | #85 texto sem começo
-a-pefo-al-13-c6 | 4 | #115 texto sem começo; #116 texto sem começo; #117 texto sem começo; #118 texto sem começo
-a-codevasf-24-c2 | 3 | #62 texto sem começo; #63 texto sem começo; #64 texto sem começo
-a-mpu-13-2-c26 | 5 | #75 comando partido; #76 comando partido; #77 comando partido; #78 texto sem começo; #79 texto sem começo
-a-cprm-13-c15 | 1 | #114 texto sem começo
-a-tre-rj-12-c1 | 7 | #97 texto sem começo; #98 texto sem começo; #99 texto sem começo; #100 texto sem começo; #106 texto sem começo; #107 texto sem começo; #108 texto sem começo
-a-pref-jp-17-cgm-c1 | 5 | #87 texto sem começo; #88 texto sem começo; #89 texto sem começo; #90 texto sem começo; #91 texto sem começo
-a-pc-se-18-delegado-8d18f | 2 | #109 texto sem começo; #110 texto sem começo
-a-stm-17-analista-tecnico-c6 | 3 | #88 texto sem começo; #89 texto sem começo; #90 texto sem começo
-a-banco-da-amazonia-12-c22 | 3 | #86 texto sem começo; #87 texto sem começo; #88 texto sem começo
-a-mcti-insa-24-c6 | 4 | #53 texto sem começo; #54 texto sem começo; #55 texto sem começo; #56 texto sem começo
-a-brb2011-c2 | 1 | #61 texto sem começo
-a-cpnuje-24-c17 | 1 | #102 texto sem começo
 a-pc-pb-21-c6 | 1 | #57 imagem sem todas as alternativas
-a-fub-2013-c8 | 2 | #57 texto sem começo; #58 texto sem começo
-a-pefo-al-13-c2 | 1 | #95 texto sem começo
-a-mp-go-24-servidor-c1 | 2 | #85 texto sem começo; #86 texto sem começo
-a-dpf-13-administrativo-c1 | 5 | #116 texto sem começo; #117 texto sem começo; #118 texto sem começo; #119 texto sem começo; #120 texto sem começo
-a-ebc-jornalista2011-c1 | 1 | #47 texto sem começo
-a-mcti-12-03145 | 1 | #108 comando partido
-a-emprel-23-c4-2 | 1 | #48 texto sem começo
-a-agu-adm2010-c2 | 2 | #36 texto sem começo; #37 texto sem começo
-a-unipampa-13-77416 | 1 | #113 comando partido
-a-pref-mossoro-rn-24-c7 | 1 | #115 texto sem começo
-a-cpnuje-24-c21 | 3 | #95 texto sem começo; #96 texto sem começo; #97 texto sem começo
-a-cade-13-fcdc5 | 1 | #7 texto sem começo
-a-trf6-24-c26 | 5 | #86 texto sem começo; #87 texto sem começo; #88 texto sem começo; #89 texto sem começo; #90 texto sem começo
 a-ipaam-25-c11 | 1 | #32 imagem sem todas as alternativas
-a-cprm-13-c14 | 2 | #62 comando partido; #63 comando partido
-a-telebras-25-c6 | 1 | #107 texto sem começo
-a-correios2011-74b3f | 5 | #63 comando partido; #64 comando partido; #65 comando partido; #66 texto sem começo; #67 texto sem começo
-a-stf-13-c2 | 1 | #90 texto sem começo
-a-tjdft-15-servidor-c1 | 4 | #77 texto sem começo; #78 texto sem começo; #79 texto sem começo; #80 texto sem começo
-a-stf-13-c10 | 1 | #10 texto sem começo
-a-tce-es-12-auditorcontroleexterno-55c26 | 9 | #53 texto sem começo; #54 texto sem começo; #55 texto sem começo; #59 texto sem começo; #60 texto sem começo; #61 texto sem começo; #62 texto sem começo; #63 texto sem começo; #64 texto sem começo
-a-dpf-12-perito-c3 | 2 | #71 texto sem começo; #72 texto sem começo
-a-sesau-al-21-c51 | 4 | #62 texto sem começo; #63 texto sem começo; #64 texto sem começo; #65 texto sem começo
-a-abin-17-c1 | 4 | #84 texto sem começo; #86 texto sem começo; #90 texto sem começo; #91 texto sem começo
-a-unipampa-13-1dd03 | 3 | #87 texto sem começo; #88 texto sem começo; #89 texto sem começo
-a-unipampa-13-9df38 | 1 | #7 texto sem começo
-a-unipampa-13-f0836 | 3 | #82 comando partido; #83 comando partido; #84 comando partido
 a-pc-df-24-adm-c17 | 1 | faltam as questões [61, 62, 63, 64, 65]
-a-dpf-12-perito-c5 | 3 | #75 texto sem começo; #76 texto sem começo; #77 texto sem começo
-a-detran-al-26-c6 | 1 | #108 texto sem começo
 a-aeb-24-c4 | 1 | #30 imagem sem todas as alternativas
-a-tc-df-13-analista-c6 | 4 | #117 comando partido; #118 comando partido; #119 comando partido; #120 texto sem começo
-a-fub-18-b0167 | 1 | #13 texto sem começo
 a-mpe-ro-23-c8 | 1 | #42 imagem sem todas as alternativas
-a-funasa-13-d9de4 | 11 | #58 texto sem começo; #59 texto sem começo; #60 texto sem começo; #61 texto sem começo; #62 texto sem começo; #64 texto sem começo; #65 texto sem começo; #67 texto sem começo; #68 texto sem começo; #69 texto sem começo; #70 texto sem começo
 f-inea13-cc642 | 5 | #22 imagem sem todas as alternativas; #30 imagem sem todas as alternativas; #43 imagem sem todas as alternativas; #52 imagem sem todas as alternativas; #61 imagem sem todas as alternativas
 f-cmfor-66361 | 1 | #66 imagem sem todas as alternativas
 f-compesa-884c8 | 3 | #2 imagem sem todas as alternativas; #29 imagem sem todas as alternativas; #38 imagem sem todas as alternativas

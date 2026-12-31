@@ -1,4 +1,4 @@
-2447 provas completadas com o caderno básico; 446 sem par
+2555 provas completadas com o caderno básico; 527 sem par
 pc-pb-2021-delegado | Delegado de Polícia Civil | começa na 21 | a-pc-pb-21-500cd: GABARITO DEFINITIVO - CONHECIMENTO GERAIS PARA O CARGO DE DELEGADO; a-pc-pb-21-5cbed: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 14 A 17; a-pc-pb-21-30ade: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE AGENTE DE INVESTIGAÇÃO; a-pc-pb-21-c0b79: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 4 A 13; a-pc-pb-21-99be0: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE ESCRIVÃO DE POLÍCIA
 pgm-ms-19-procurador | Procurador do Município | começa na 8 | nenhum caderno básico no site
 tc-df-20-procurador-p2 | Procurador do Ministério Público de Contas | começa na 71 | nenhum caderno básico no site
@@ -34,10 +34,12 @@ tc-df-26-analista | Analista Administrativo de Controle Externo | começa na 36 
 pm-df-25-cfo-p2 | Oficial da Polícia Militar (CFO) | começa na 41 | nenhum caderno básico no site
 sefaz-rj-25-auditor-p2 | Auditor Fiscal da Receita Estadual (P2) | começa na 21 | nenhum caderno básico no site
 a-sedu-es-12-professor-b95da | Sociologia | começa na 61 | nenhum caderno básico no site
+a-sedu-es-12-professor-1abe8 | Matemática | começa na 61 | nenhum caderno básico no site
 a-sedu-es-12-professor-66a4a | Biologia/Ciências | começa na 61 | nenhum caderno básico no site
 a-sedu-es-12-professor-edda6 | Física | começa na 61 | nenhum caderno básico no site
 a-sedu-es-12-professor-6e997 | História | começa na 61 | nenhum caderno básico no site
 a-sedu-es-12-professor-ae63f | Filosofia | começa na 61 | nenhum caderno básico no site
+a-sedu-es-12-professor-14981 | Educação Física | começa na 61 | nenhum caderno básico no site
 a-see-16-df-c34 | Cargo a ler | começa na 41 | a-see-16-df-c7-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 7: professor de educação básica; a-see-16-df-c32-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 32: analista de gestão educacio; a-see-16-df-c13-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 13: professor de educação básica � áre; a-see-16-df-c14-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 14: professor de educação básic; a-see-16-df-c9-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 9: professor de educação básica � área; a-see-16-df-c12-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 12: professor de educação básic
 a-see-16-df-c10 | Cargo a ler | começa na 41 | a-see-16-df-c7-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 7: professor de educação básica; a-see-16-df-c32-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 32: analista de gestão educacio; a-see-16-df-c13-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 13: professor de educação básica � áre; a-see-16-df-c14-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 14: professor de educação básic; a-see-16-df-c9-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 9: professor de educação básica � área; a-see-16-df-c12-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 12: professor de educação básic
 a-see-16-df-c21 | Cargo a ler | começa na 41 | a-see-16-df-c7-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 7: professor de educação básica; a-see-16-df-c32-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 32: analista de gestão educacio; a-see-16-df-c13-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 13: professor de educação básica � áre; a-see-16-df-c14-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 14: professor de educação básic; a-see-16-df-c9-3: Gabarito Definitivo - Conhecimentos B�sicos - cargo 9: professor de educação básica � área; a-see-16-df-c12-2: Gabarito Definitivo - Conhecimentos Complementares - cargo 12: professor de educação básic
@@ -91,29 +93,38 @@ a-seed-se-25-professor-c10 | Professor de Educação Básica, Grupo I, Ensino Fu
 a-seed-se-25-professor-c12 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c8 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c13 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
-a-mp2012-2447b | Analista de Infraestrutura, Área VII | começa na 71 | nenhum caderno básico no site
-a-mp2012-e894d | Analista de Infraestrutura, Área VI | começa na 71 | nenhum caderno básico no site
-a-mp2012-a57f8 | Analista de Infraestrutura, Área III | começa na 71 | nenhum caderno básico no site
-a-mp2012-91b2c | Analista de Infraestrutura, Área I | começa na 71 | nenhum caderno básico no site
-a-mp2012-fbd1f | Analista de Infraestrutura, Área V | começa na 71 | nenhum caderno básico no site
-a-mp2012-6b7fc | Analista de Infraestrutura, Área IV | começa na 71 | nenhum caderno básico no site
-a-fub-2013-c16 | Técnico em Assuntos Educacionais | começa na 51 | a-fub-2013-c18: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 18; a-fub-2013-c25: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 25; a-fub-2013-15147: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para os cargos 17, 19, 21 a 24; a-fub-2013-c26: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 26; a-fub-2013-c20: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 20; a-fub-2013-e05a3: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para todos os cargos de nível superio
+a-fub-2013-c16 | Técnico em Assuntos Educacionais | começa na 51 | a-fub-2013-c18: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 18; a-fub-2013-a0960: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para todos os cargos 2 e 9; a-fub-2013-c25: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 25; a-fub-2013-15147: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para os cargos 17, 19, 21 a 24; a-fub-2013-c26: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 26; a-fub-2013-c20: Gabarito definitivo - Tipo 1 - Conhecimentos básicos para o cargo 20
+a-suframa-13-c11 | Engenheiro  Grupo 3: Engenharia Mecanica | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c5 | Assistente Social | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c16 | Engenheiro Agronomo | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c1 | Administrador | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c6 | Bibliotecario | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c10 | Engenheiro  Grupo 2: Engenharia Eletrica e Eletro | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c14 | Engenheiro  Grupo 6: Engenharia de Pesca | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c2 | Analista de Sistemas | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c15 | Engenheiro  Grupo 7: Engenharia Quimica | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c9 | Engenheiro  Grupo 1: Engenharia Civil | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c13 | Engenheiro  Grupo 5: Engenharia Ambiental | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c7 | Contador | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c8 | Economista | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c12 | Engenheiro  Grupo 4: Engenharia Florestal | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
+a-suframa-13-c17 | Engenheiro de Operacoes | começa na 51 | a-suframa-13-2d85c: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (SOMENTE PARA; a-suframa-13-394da: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL SUPERIOR (exceto cargo; a-suframa-13-ac631: Gabarito Definitivo - CONHECIMENTOS BASICOS PARA OS CARGOS DE NIVEL INTERMEDIARIO
 a-pref-cachoeiro-24-c21 | Psicólogo | começa na 61 | a-pref-cachoeiro-24-63f74: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 1, 2, 6, 9 AO 20; a-pref-cachoeiro-24-7d4da: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 3, 4, 5, 7 E 8; a-pref-cachoeiro-24-f19fb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 23 AO 26
 a-pref-cachoeiro-24-c22 | Terapeuta Ocupacional | começa na 61 | a-pref-cachoeiro-24-63f74: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 1, 2, 6, 9 AO 20; a-pref-cachoeiro-24-7d4da: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 3, 4, 5, 7 E 8; a-pref-cachoeiro-24-f19fb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 23 AO 26
 a-ifb2010-c12 | Cargo a ler | começa na 51 | a-ifb2010-cb1b7: Gabarito Definitivo - Conhecimentos Básicos NS - Tipo I; a-ifb2010-4f4d6: Gabarito Definitivo - Conhecimentos Básicos NM - Tipo I
-a-pefo-al-13-c8 | Perito Criminal, Engenharia Mecânica/Mecatrônica | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c13 | Perito Médico-Legista | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c9 | Perito Criminal, Biomedicina/Ciências Biológicas | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c4 | Perito Criminal, Engenharia Agronômica | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c3 | Perito Criminal, Análise de Sistemas/Ciências da C | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c5 | Perito Criminal, Geologia/Mineralogia | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c1 | Perito Criminal, Ciências Contábeis/Ciências Econô | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c7 | Perito Criminal, Engenharia Civil | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c11 | Perito Criminal, Medicina Veterinária | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c6 | Perito Criminal, Engenharia Química/Bioquímica/Quí | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c2 | Perito Criminal, Engenharia Elétrica/Engenharia El | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c15 | Técnico Forense | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
-a-pefo-al-13-c12 | Perito Criminal, Farmácia | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec
+a-pefo-al-13-c8 | Perito Criminal, Engenharia Mecânica/Mecatrônica | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c13 | Perito Médico-Legista | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c9 | Perito Criminal, Biomedicina/Ciências Biológicas | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c4 | Perito Criminal, Engenharia Agronômica | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c10 | Perito Criminal, Física | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c3 | Perito Criminal, Análise de Sistemas/Ciências da C | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c5 | Perito Criminal, Geologia/Mineralogia | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c1 | Perito Criminal, Ciências Contábeis/Ciências Econô | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c7 | Perito Criminal, Engenharia Civil | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c11 | Perito Criminal, Medicina Veterinária | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c6 | Perito Criminal, Engenharia Química/Bioquímica/Quí | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c2 | Perito Criminal, Engenharia Elétrica/Engenharia El | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
+a-pefo-al-13-c12 | Perito Criminal, Farmácia | começa na 51 | a-pefo-al-13-7591e: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo De Perito Todas As Espec; a-pefo-al-13-4b510: Gabarito Definitivo - Tipo 1 - Conhecimentos Básicos Para O Cargo Técnico Forense
 a-sefaz-ce-21-c4 | Auditor Fiscal de Tecnologia da Informação da Rece | começa na 61 | nenhum caderno básico no site
 a-sefaz-ce-21-c2 | Auditor Fiscal Contábil-Financeiro da Receita Esta | começa na 61 | nenhum caderno básico no site
 a-sefaz-ce-21-c3 | Auditor Fiscal Jurídico da Receita Estadual | começa na 61 | nenhum caderno básico no site
@@ -136,6 +147,20 @@ a-cprm-13-c8 | Analista em Geociências, Área de Conhecimento: Car | começa na
 a-cprm-13-c14 | Analista em Geociências, Área de Conhecimento: Oce | começa na 51 | a-cprm-13-9c76e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Técnico de Geociência; a-cprm-13-63da7: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Pesquisador em Geociê; a-cprm-13-0997b: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista em Geociênci
 a-cprm-13-c10 | Analista em Geociências, Área de Conhecimento: Dir | começa na 51 | a-cprm-13-9c76e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Técnico de Geociência; a-cprm-13-63da7: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Pesquisador em Geociê; a-cprm-13-0997b: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista em Geociênci
 a-cprm-13-c1 | Pesquisador(a) em Geociências, Área de Conheciment | começa na 51 | a-cprm-13-9c76e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Técnico de Geociência; a-cprm-13-63da7: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Pesquisador em Geociê; a-cprm-13-0997b: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista em Geociênci
+a-tj-ro-2012-c5 | Analista Judiciário, Arquiteto | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c19 | Analista Judiciário, Oficial de Justiça | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c8 | Analista Judiciário, Contador | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c1 | Analista Judiciário, Administrador | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c21 | Analista Judiciário, Psicólogo | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c14 | Analista Judiciário, Estatístico | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c18 | Analista Judiciário, Médico Clínico Geral | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c7 | Analista Judiciário, Biblioteconomista | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c6 | Analista Judiciário, Assistente Social | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c12 | Analista Judiciário, Engenheiro Eletricista | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c20 | Analista Judiciário, Pedagogo | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c16 | Analista Judiciário, Matemático | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c17 | Analista Judiciário, Médico Cardiologista | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
+a-tj-ro-2012-c10 | Analista Judiciário, Enfermeiro | começa na 21 | a-tj-ro-2012-41d8e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos 2 e 3
 a-sebrae-25-pse-1-c1-2 | Analista Técnico II, Auditoria Interna | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
 a-sebrae-25-pse-1-c1 | Analista Técnico II, Auditoria Interna | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
 a-sebrae-25-pse-1-c2-2 | Analista Técnico II, Universidade Corporativa Sebr | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
@@ -146,7 +171,7 @@ a-sebrae-25-pse-1-c2-3 | Analista Técnico II, Universidade Corporativa Sebr | c
 a-sebrae-25-pse-1-c1-4 | Analista Técnico II, Auditoria Interna | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
 a-saeb-12-sei-0059c | Área de atuação II | começa na 51 | nenhum caderno básico no site
 a-saeb-12-sei-91e90 | Área de atuação I | começa na 51 | nenhum caderno básico no site
-a-camara2012-fa768 | Analista Legislativo - Atribuição: Técnico em Mate | começa na 111 | nenhum caderno básico no site
+a-saeb-12-sei-91a41 | Área de atuação III | começa na 51 | nenhum caderno básico no site
 a-anac-12-c1-3 | Analista Administrativo, Área 1 | começa na 51 | a-anac-12-c2: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de técnico em regulaçã; a-anac-12-f81f5: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Técnico em Regulaçã; a-anac-12-c5: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de Especialista em Reg; a-anac-12-9e594: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Especialista em Reg; a-anac-12-be2eb: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de técnico administrativ; a-anac-12-9b9a2: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de analista administrati
 a-anac-12-c2-4 | Analista Administrativo, Área 2 | começa na 51 | a-anac-12-c2: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de técnico em regulaçã; a-anac-12-f81f5: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Técnico em Regulaçã; a-anac-12-c5: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de Especialista em Reg; a-anac-12-9e594: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Especialista em Reg; a-anac-12-be2eb: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de técnico administrativ; a-anac-12-9b9a2: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de analista administrati
 a-anac-12-c3-3 | Analista Administrativo, Área 3 | começa na 51 | a-anac-12-c2: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de técnico em regulaçã; a-anac-12-f81f5: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Técnico em Regulaçã; a-anac-12-c5: Gabarito definitivo - Tipo I - Conhecimentos básicos para os cargos de Especialista em Reg; a-anac-12-9e594: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Especialista em Reg; a-anac-12-be2eb: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de técnico administrativ; a-anac-12-9b9a2: Gabarito definitivo - Tipo I - Conhecimentos básicos para o cargo de analista administrati
@@ -158,27 +183,106 @@ a-stf-13-c4 | Analista Judiciário, Apoio Especializado, Engenhar | começa na 5
 a-fub-22-c14 | Técnico em Assuntos Educacionais | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-fub-22-c16 | Técnico de Tecnologia da Informação | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-antt-13-c17 | Técnico em regulação de serviços de Transportes Te | começa na 51 | a-antt-13-073de: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Especialista (cargos ; a-antt-13-3d125: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo de Analista Administrati; a-antt-13-c6: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 6: Analista Administrati; a-antt-13-a5fc0: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Nível Intermediário
+a-sesa-es-13-c31 | Médico/Neurologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c20 | Médico/Hematologista e Hemoterapeuta | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c56 | Enfermeiro | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c66 | Técnico em Imobilização Ortopédica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c37 | Médico/Ortopedista e Traumatologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c3 | Médico/Cardiologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c30 | Médico/Neurocirurgião, Neurocirurgia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c42 | Médico/Proctologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c50 | Médico/Urologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c26 | Médico/Médico do Trabalho | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c47 | Médico/Reumatologista, Reumatologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c61 | Nutricionista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c54 | Assistente Social | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c59 | Fisioterapeuta | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c55 | Biólogo | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c6 | Médico/Cirurgião Crânio-Maxilo-Facial | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c25 | Médico/Intensivista Pediátrico | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c67 | Técnico em Laboratório | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c63 | Psicólogo | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c34 | Médico/Oftalmologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c16 | Médico/Fisiatra | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c33 | Médico/Nutrólogo | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c9 | Médico/Cirurgião Plástico | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c40 | Médico/Pediatra | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c68 | Técnico em Necrópsia | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c32 | Médico/Neurologista, Neurologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c1 | Médico/Alergista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c53 | Médico/Supervisor | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c35 | Médico/Hematologista, Hematologia e Hemoterapia Pe | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c12 | Médico/Clínico Geral | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c10 | Médico/Cirurgião Torácico | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c71 | Técnico em Radiologia | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c46 | Médico/Reumatologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c14 | Médico/Endocrinologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c45 | Médico/Radiologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c38 | Médico/Otorrinolaringologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c62 | Odontólogo Cirurgião Bucomaxilofacial | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c4 | Médico/Cardiologista, Cardiologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c7 | Médico/Cirurgião Geral | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c43 | Médico/Psiquiatra | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c15 | Médico/Endocrinologista, Endocrinologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c18 | Médico/Geriatra | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c44 | Médico/Psiquiatra Infantil | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c2 | Médico/Anestesiologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c13 | Médico/Dermatologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c21 | Médico/Homeopata | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c27 | Médico/Nefrologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c24 | Médico/Intensivista Neonatal | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c11 | Médico/Cirurgião Vascular | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c17 | Médico/Gastroenterologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c5 | Médico/Cirurgião Cabeça e Pescoço | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c48 | Médico/Socorrista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c28 | Médico/Nefrologista, Nefrologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c8 | Médico/Cirurgião Pediátrico | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c64 | Terapeuta Ocupacional | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c52 | Médico/Regulador | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c19 | Médico/Ginecologista e Obstetra | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c22 | Médico/Infectologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c49 | Médico/Ultrassonografista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c65 | Técnico em Enfermagem | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c69 | Técnico em Nutrição | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c39 | Médico/Patologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c36 | Médico/Cancerologista, Cancerologia Pediátrica | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c51 | Médico/Auditor | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c41 | Médico/Pneumologista | começa na 31 | nenhum caderno básico no site
+a-sesa-es-13-c60 | Fonoaudiólogo | começa na 31 | nenhum caderno básico no site
+a-tj-am-19-servidor-c7 | Analista Judiciário, Estatística | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c13 | Assistente Judiciário, Programador | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c2 | Analista Judiciário, Arquivologia | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c1 | Analista Judiciário, Analista de Sistemas | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c5 | Analista Judiciário, Direito | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c14 | Assistente Judiciário, Suporte ao Usuário de Infor | começa na 61 | nenhum caderno básico no site
+a-tj-am-19-servidor-c15 | Assistente Judiciário, Técnico de Segurança do Tra | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c4 | Analista Judiciário, Contabilidade | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c9 | Analista Judiciário, Oficial de Justiça Avaliador | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c3 | Analista Judiciário, Biblioteconomia | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c8 | Analista Judiciário, Médico do Trabalho | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c11 | Analista Judiciário, Serviço Social | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c10 | Analista Judiciário, Psicologia | começa na 41 | nenhum caderno básico no site
+a-tj-am-19-servidor-c12 | Assistente Judiciário | começa na 41 | nenhum caderno básico no site
 a-depen-13-c6 | Especialista em Assistência Penitenciária, Psicolo | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
+a-depen-13-c4 | Especialista em Assistência Penitenciária, Odontol | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-depen-13-c3 | Especialista em Assistência Penitenciária, Farmáci | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-depen-13-c5 | Especialista em Assistência Penitenciária, Pedagog | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-depen-13-c10 | Agente Penitenciário Federal | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-depen-13-c7 | Especialista em Assistência Penitenciária, Psiquia | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-depen-13-c11 | Técnico de Apoio à Assistência Penitenciária, Técn | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
+a-depen-13-c8 | Especialista em Assistência Penitenciária, Serviço | começa na 51 | a-depen-13-a431e: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Especialista Todas as
 a-pc-df-24-adm-c17-2 | Analista de Apoio às Atividades Policiais Civis, A | começa na 51 | a-pc-df-24-adm-0ee99: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS (EXCETO 1, 2, 3, 7 E 17); a-pc-df-24-adm-b6a6a: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3 E 7
 a-telebras-13-c8 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
+a-telebras-13-c7 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
+a-telebras-13-c5 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c12 | Especialista em Telecomunicações, Engenheiro de Te | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c10 | Especialista em Telecomunicações, Contador | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c3 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c4 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c9 | Especialista em Telecomunicações, Analista TI | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c2 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
+a-telebras-13-c11 | Especialista em Telecomunicações, Engenheiro Eletr | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
 a-telebras-13-c6 | Especialista em Telecomunicações, Analista Superio | começa na 51 | a-telebras-13-9b0fe: Gabarito definitivo - Tipo I - Conhecimentos Básicos Nível Médio; a-telebras-13-c1: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 1
-a-bacen-13-analista-tecnico-c1-2 | Análise e Desenvolvimento de Sistemas | começa na 51 | nenhum caderno básico no site
-a-bacen-13-analista-tecnico-c5 | Infraestrutura e Logística | começa na 51 | nenhum caderno básico no site
-a-bacen-13-analista-tecnico-c3-2 | Política Econômica e Monetária | começa na 51 | nenhum caderno básico no site
-a-bacen-13-analista-tecnico-c2-2 | Suporte à Infraestrutura de Tecnologia da Informaç | começa na 51 | nenhum caderno básico no site
-a-bacen-13-analista-tecnico-c6-2 | Gestão e Análise Processual | começa na 51 | nenhum caderno básico no site
-a-bacen-13-analista-tecnico-c4 | Contabilidade e Finanças | começa na 51 | nenhum caderno básico no site
 a-sesau-al-26-c9 | Especialista em Saúde, Odontologia (Hospitalar) | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
 a-sesau-al-26-c2 | Especialista em Saúde, Biomedicina | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
 a-sesau-al-26-c6 | Especialista em Saúde, Fonoaudiologia | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
@@ -194,19 +298,9 @@ a-sesau-al-26-c14 | Assistente em Saúde, Laboratório | começa na 51 | a-sesau
 a-sesau-al-26-c13 | Assistente em Saúde, Enfermagem | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
 a-sesau-al-26-c8 | Especialista em Saúde, Odontologia (Bucomaxilo) | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
 a-sesau-al-26-c4 | Especialista em Saúde, Farmácia | começa na 51 | a-sesau-al-26-13e5c: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ASSISTENTE EM SAÚDE; a-sesau-al-26-7f8e8: GABARITO DEFINITIVO – CONHECIMENTOS BÁSICOS PARA OS CARGOS DE ESPECIALISTA EM SAÚDE
-a-tj-ce-13-servidor-c1 | Analista judiciário  área judiciária | começa na 31 | a-tj-ce-13-servidor-6fe7a: Gabarito definitivo - conhecimentos básicos para os cargos de nível médio
-a-tj-ce-13-servidor-c8 | Analista judiciário  técnico-administrativa  eng | começa na 31 | a-tj-ce-13-servidor-6fe7a: Gabarito definitivo - conhecimentos básicos para os cargos de nível médio
-a-tj-ce-13-servidor-c2 | Analista judiciário  judiciária  execução de man | começa na 31 | a-tj-ce-13-servidor-6fe7a: Gabarito definitivo - conhecimentos básicos para os cargos de nível médio
+a-tj-ce-13-servidor-c6-3 | Analista judiciário  técnico-administrativa  ciê | começa na 31 | a-tj-ce-13-servidor-6fe7a: Gabarito definitivo - conhecimentos básicos para os cargos de nível médio; a-tj-ce-13-servidor-c6-2: Gabarito definitivo - conhecimentos básicos para os cargos de nível superior (exceto para 
 a-sefaz-se-21-auditor-ae3d6 | Auditor Técnico de Tributos | começa na 11 | a-sefaz-se-21-auditor-f6449: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS - TARDE; a-sefaz-se-21-auditor-866f1: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS - MANHÃ
 a-sefaz-se-21-auditor-1487e | Auditor Técnico de Tributos | começa na 11 | a-sefaz-se-21-auditor-f6449: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS - TARDE; a-sefaz-se-21-auditor-866f1: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS - MANHÃ
-a-mec-14-temporario-62dc7 | Posto de Trabalho 2: Analista Educacional | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-39983 | Posto de Trabalho 4: Analista Processual | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-c7803 | Posto de Trabalho 6: Analista Processual  Supervi | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-2be9b | Posto de Trabalho 7: Especialista em Processos de  | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-f840c | Posto de Trabalho 3: Analista de Política Regulató | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-c23fd | Posto de Trabalho 8: Especialista em Regulação da  | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-8b9b5 | Posto de Trabalho 1: Analista Contábil | começa na 61 | nenhum caderno básico no site
-a-mec-14-temporario-08b09 | Posto de Trabalho 5: Analista Processual  Regulaç | começa na 61 | nenhum caderno básico no site
 a-dpf-13-administrativo-c3 | Assistente Social | começa na 51 | nenhum caderno básico no site
 a-dpf-13-administrativo-c6 | Engenheiro Eletricista | começa na 51 | nenhum caderno básico no site
 a-dpf-13-administrativo-c7 | Engenheiro Mecânico | começa na 51 | nenhum caderno básico no site
@@ -215,7 +309,14 @@ a-dpf-13-administrativo-c8 | Psicologo | começa na 51 | nenhum caderno básico 
 a-dpf-13-administrativo-c4 | Contador | começa na 51 | nenhum caderno básico no site
 a-dpf-13-administrativo-c2 | Arquivista | começa na 51 | nenhum caderno básico no site
 a-dpf-13-administrativo-c1 | Administrador | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c2 | Analista Processual | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c4 | Contador | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c6 | Técnico Judiciário | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c1 | Administrador | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c3 | Biblioteconomista | começa na 51 | nenhum caderno básico no site
+a-tj-rr-12-c5 | Agente de Proteção | começa na 51 | nenhum caderno básico no site
 a-unipampa-13-1a672 | Farmacêutico Bioquímico | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
+a-unipampa-13-11134 | Arqueólogo | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-62091 | Engenheiro, Engenharia Elétrica | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-80c18 | Técnicos em Assuntos Educacionais | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-5f96f | Engenheiro, Engenharia Florestal | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
@@ -226,6 +327,7 @@ a-unipampa-13-b04ed | Contador | começa na 51 | a-unipampa-13-84367: Gabarito D
 a-unipampa-13-a81c5 | Enfermeiro | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-c3752 | Engenheiro, Engenharia de Segurança do Trabalho | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-87f57 | Zootecnista | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
+a-unipampa-13-fdbcf | Médico Veterinário | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-d31a9 | Engenheiro, Engenharia Química | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-75f85 | Técnico de Laboratório, Química | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
 a-unipampa-13-71eea | Técnico de Laboratório, Biologia | começa na 51 | a-unipampa-13-84367: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível superio; a-unipampa-13-9df38: Gabarito Definitivo - Tipo I - Conhecimentos básicos para todos os cargos de nível interme
@@ -262,6 +364,7 @@ a-trt17-13-c9 | Analista Judiciário, Apoio Especializado, Psicolog | começa na
 a-trt17-13-c6 | Analista Judiciário, Apoio Especializado, Engenhar | começa na 51 | a-trt17-13-c13: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 13; a-trt17-13-c14: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 14
 a-trt17-13-c1 | Analista Judiciário, Administrativa | começa na 51 | a-trt17-13-c13: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 13; a-trt17-13-c14: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 14
 a-trt17-13-c2 | Analista Judiciário, Administrativa, Contabilidade | começa na 51 | a-trt17-13-c13: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 13; a-trt17-13-c14: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 14
+a-trt17-13-c7 | Analista Judiciário, Apoio Especializado, Estatíst | começa na 51 | a-trt17-13-c13: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 13; a-trt17-13-c14: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Cargo 14
 a-seduc-al-17-c1 | Professor, Artes | começa na 51 | nenhum caderno básico no site
 a-seduc-al-17-c13 | Professor, Sociologia | começa na 51 | nenhum caderno básico no site
 a-seduc-al-17-c6 | Professor, Física | começa na 51 | nenhum caderno básico no site
@@ -274,27 +377,31 @@ a-seduc-al-17-c9 | Professor, Inglês | começa na 51 | nenhum caderno básico n
 a-seduc-al-17-c10 | Professor, Matemática | começa na 51 | nenhum caderno básico no site
 a-al-ce-20-c12 | Analista Legislativo, Informática | começa na 21 | a-al-ce-20-c7eff: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA O CARGO DE ANALISTA LEGISLATIVO – ; a-al-ce-20-c7eff-2: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA O CARGO DE ANALISTA LEGISLATIVO – ; a-al-ce-20-71852: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA OS CARGOS DE ANALISTA LEGISLATIVO ; a-al-ce-20-b4c76: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR, EXCETO ; a-al-ce-20-a7744: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE NÍVEL MÉDIO
 a-al-ce-20-c14 | Analista Legislativo, Língua Portuguesa, Gramática | começa na 21 | a-al-ce-20-c7eff: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA O CARGO DE ANALISTA LEGISLATIVO – ; a-al-ce-20-c7eff-2: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA O CARGO DE ANALISTA LEGISLATIVO – ; a-al-ce-20-71852: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS SOMENTE PARA OS CARGOS DE ANALISTA LEGISLATIVO ; a-al-ce-20-b4c76: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR, EXCETO ; a-al-ce-20-a7744: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE NÍVEL MÉDIO
+a-see-al-13-c7 | Professor Espanhol | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c4 | Professor Didatica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c16 | Professor Sociologia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c5 | Professor Educacao Fisica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c10 | Professor Geografia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c11 | Professor Historia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c9 | Professor Fisica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c2 | Professor Biologia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c1 | Professor Artes | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c6 | Professor Ensino Religioso | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c8 | Professor Filosofia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c3 | Professor Ciencias | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-see-al-13-c13 | Professor Matematica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
 a-cge-ce-18-c4 | Auditor de Controle Interno, Área de Correição | começa na 61 | nenhum caderno básico no site
 a-cge-ce-18-c5 | Auditor de Controle Interno, Área de Fomento ao Co | começa na 61 | nenhum caderno básico no site
 a-cge-ce-18-c2 | Auditor de Controle Interno, Área de Auditoria, Ca | começa na 61 | nenhum caderno básico no site
 a-cge-ce-18-c1 | Auditor de Controle Interno, Área de Auditoria, Ca | começa na 61 | nenhum caderno básico no site
 a-cge-ce-18-c3 | Auditor de Controle Interno, Área de Auditoria, Ca | começa na 61 | nenhum caderno básico no site
-a-ancine-13-c2 | Analista Administrativo, II | começa na 61 | a-ancine-13-2394f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg; a-ancine-13-8fd9f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
-a-ancine-13-c1 | Analista Administrativo, I | começa na 61 | a-ancine-13-2394f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg; a-ancine-13-8fd9f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
-a-ancine-13-c3 | Analista Administrativo, III | começa na 61 | a-ancine-13-2394f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg; a-ancine-13-8fd9f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
-a-ancine-13-c4 | Especialista em Regulação da Atividade Cinematográ | começa na 61 | a-ancine-13-2394f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg; a-ancine-13-8fd9f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
-a-tj-am-19-servidor-c13 | Assistente Judiciário, Programador | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c2 | Analista Judiciário, Arquivologia | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c1 | Analista Judiciário, Analista de Sistemas | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c5 | Analista Judiciário, Direito | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c14 | Assistente Judiciário, Suporte ao Usuário de Infor | começa na 61 | nenhum caderno básico no site
-a-tj-am-19-servidor-c15 | Assistente Judiciário, Técnico de Segurança do Tra | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c4 | Analista Judiciário, Contabilidade | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c9 | Analista Judiciário, Oficial de Justiça Avaliador | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c3 | Analista Judiciário, Biblioteconomia | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c11 | Analista Judiciário, Serviço Social | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c10 | Analista Judiciário, Psicologia | começa na 41 | nenhum caderno básico no site
-a-tj-am-19-servidor-c12 | Assistente Judiciário | começa na 41 | nenhum caderno básico no site
+a-ancine-13-c4 | Especialista em Regulação da Atividade Cinematográ | começa na 61 | a-ancine-13-2394f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg; a-ancine-13-7874b: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Analista Administra; a-ancine-13-8fd9f: Gabarito definitivo - Tipo 1 - Conhecimentos Básicos para os cargos de Especialista em Reg
+a-tce-ro-19-c6 | Auditor de Controle Externo, Engenharia Civil | começa na 21 | nenhum caderno básico no site
+a-tce-ro-19-c2 | Auditor de Controle Externo, Administração | começa na 21 | nenhum caderno básico no site
+a-tce-ro-19-c5 | Auditor de Controle Externo, Economia | começa na 21 | nenhum caderno básico no site
+a-tce-ro-19-c4 | Auditor de Controle Externo, Direito | começa na 21 | nenhum caderno básico no site
+a-tce-ro-19-c3 | Auditor de Controle Externo, Ciências Contábeis | começa na 21 | nenhum caderno básico no site
+a-tce-ro-19-c1 | Analista de Tecnologia da Informação, Desenvolvime | começa na 21 | nenhum caderno básico no site
 a-tj-se-14-servidor-c19-2 | Técnico Judiciário, Área Administrativa/Judiciária | começa na 51 | a-tj-se-14-servidor-2c228: Gabarito definitivo - Conhecimentos Básicos para os Cargos 3,8 a 18; a-tj-se-14-servidor-db2c6: Gabarito definitivo - Conhecimentos Básicos para os Cargos 1,2,4 a 7
 a-tj-se-14-servidor-c20-2 | Técnico Judiciário, Área Administrativa, Programaç | começa na 51 | a-tj-se-14-servidor-2c228: Gabarito definitivo - Conhecimentos Básicos para os Cargos 3,8 a 18; a-tj-se-14-servidor-db2c6: Gabarito definitivo - Conhecimentos Básicos para os Cargos 1,2,4 a 7
 a-cgm-porto-velho-ro-26-c3 | Técnico de Controle Interno | começa na 31 | a-cgm-porto-velho-ro-26-c1: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS – CARGO 1
@@ -310,8 +417,10 @@ a-funpresp-26-jud-c12 | Atuário | começa na 51 | a-funpresp-26-jud-c1: GABARIT
 a-funpresp-26-jud-c10 | Analista de Tecnologia da Informação, Desenvolvime | começa na 51 | a-funpresp-26-jud-c1: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS SOMENTE PARA O EMPREGO 1
 a-funpresp-26-jud-c4 | Analista, Comunicação Social, Jornalismo | começa na 51 | a-funpresp-26-jud-c1: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS SOMENTE PARA O EMPREGO 1
 a-funpresp-26-jud-c9 | Analista de Tecnologia da Informação, Ciência de D | começa na 51 | a-funpresp-26-jud-c1: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS SOMENTE PARA O EMPREGO 1
+a-cbm-ce-13-soldado-64c29 | Conhecimentos específicos | começa na 51 | nenhum caderno básico no site
 a-correios2011-648c6 | Analista de Correios, Técnico em Comunicação Socia | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-5c67f | Analista de Correios, Comércio Exterior | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
+a-correios2011-97925 | Analista de Correios, Contador | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-0119d | Analista de Correios, Engenharia, Engenharia de Pr | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-39d40 | Analista de Correios, Designer Gráfico | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-fa00e | Analista de Correios, Analista de Sistemas, Produç | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
@@ -323,9 +432,11 @@ a-correios2011-92536 | Analista de Correios, Engenharia, Engenharia de Re | come
 a-correios2011-50da3 | Analista de Correios, Arquivologia | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-f994e | Analista de Correios, Administrador | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-a6ab7 | Auxiliar de Enfermagem do Trabalho | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
+a-correios2011-c5f7a | Analista de Correios, Engenharia, Engenharia Elétr | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-d9a61 | Analista de Saúde, Odontologia | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-73ea5 | Analista de Correios, Museólogo | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-24932 | Analista de Correios, Economista | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
+a-correios2011-2f5c7 | Analista de Correios, Estatístico | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-a4e39 | Analista de Correios, Psicólogo | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-fd8ba | Analista de Correios, Advogado | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-4210b | Analista de Correios, Técnico em Comunicação Socia | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
@@ -335,11 +446,7 @@ a-correios2011-e2060 | Analista de Correios, Pedagogo | começa na 51 | a-correi
 a-correios2011-5abcb | Analista de Correios, Analista de Sistemas, Desenv | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-6f18c | Analista de Correios, Engenharia, Engenharia Civil | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-correios2011-9e7bb | Enfermeiro do Trabalho, Enfermagem | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
-a-tj-rr-12-c4 | Contador | começa na 51 | nenhum caderno básico no site
-a-tj-rr-12-c6 | Técnico Judiciário | começa na 51 | nenhum caderno básico no site
-a-tj-rr-12-c1 | Administrador | começa na 51 | nenhum caderno básico no site
-a-tj-rr-12-c3 | Biblioteconomista | começa na 51 | nenhum caderno básico no site
-a-tj-rr-12-c5 | Agente de Proteção | começa na 51 | nenhum caderno básico no site
+a-correios2011-3d2e0 | Analista de Correios, Engenharia, Engenharia Eletr | começa na 51 | a-correios2011-25d5b: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior (Cargos: 3, 4, 5 e 1; a-correios2011-c26: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Cargo 26 (Especial; a-correios2011-91ae9: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Superior - Todas as Especiali; a-correios2011-fc8f1: Gabarito Definitivo - conhecimentos básicos - tipo I - Nível Médio (Cargos: 35 e 36)
 a-depen-20-c6 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
 a-depen-20-c3 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
 a-depen-20-c7 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
@@ -349,6 +456,7 @@ a-depen-20-c8-3 | Agente Federal de Execução Penal | começa na 31 | nenhum ca
 a-depen-20-c4 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
 a-depen-20-c2 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
 a-cnj-12-c4 | Analista Judiciário, Administrativa, Pedagogia | começa na 51 | a-cnj-12-ecb54: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -; a-cnj-12-15cf2: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi; a-cnj-12-b6920: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário; a-cnj-12-6ebe0: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
+a-cnj-12-c10 | Analista Judiciário, Apoio Especializado, Estatíst | começa na 51 | a-cnj-12-ecb54: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -; a-cnj-12-15cf2: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi; a-cnj-12-b6920: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário; a-cnj-12-6ebe0: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
 a-cnj-12-c14 | Técnico Judiciário, Apoio Especializado, Programaç | começa na 51 | a-cnj-12-ecb54: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -; a-cnj-12-15cf2: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi; a-cnj-12-b6920: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário; a-cnj-12-6ebe0: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
 a-cnj-12-c12 | Analista Judiciário, Apoio Especializado, Ciências | começa na 51 | a-cnj-12-ecb54: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -; a-cnj-12-15cf2: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi; a-cnj-12-b6920: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário; a-cnj-12-6ebe0: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
 a-cnj-12-c5 | Analista Judiciário, Apoio Especializado, Análise  | começa na 51 | a-cnj-12-ecb54: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo de Analista Judiciário -; a-cnj-12-15cf2: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi; a-cnj-12-b6920: Gabarito definitivo - Tipo I - Conhecimentos Básicos para os cargos de Analista Judiciário; a-cnj-12-6ebe0: Gabarito definitivo - Tipo I - Conhecimentos Básicos somente para o cargo de Analista Judi
@@ -359,46 +467,21 @@ a-cnj-12-c11 | Analista Judiciário, Apoio Especializado, Psicolog | começa na 
 a-tcu2011-c3 | Auditor Federal de Controle Externo, Apoio Técnico | começa na 101 | nenhum caderno básico no site
 a-tcu2011-c2 | Auditor Federal de Controle Externo, Controle Exte | começa na 101 | nenhum caderno básico no site
 a-tcu2011-c1 | Auditor Federal de Controle Externo, Controle Exte | começa na 101 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c17 | Técnico Científico, Tecnologia da Informação, Anál | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c15 | Técnico Científico, Medicina Veterinária | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c2 | Técnico Científico, Arquitetura | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c20 | Técnico Científico, Tecnologia da Informação, Prod | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c4 | Técnico Científico, Contabilidade | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c16 | Técnico Científico, Tecnologia da Informação, Admi | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c13 | Técnico Científico, Engenharia de Pesca | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c11 | Técnico Científico, Engenharia Florestal | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c21 | Técnico Científico, Tecnologia da Informação, Rede | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c5 | Técnico Científico, Direito | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c3 | Técnico Científico, Biblioteconomia | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c6 | Técnico Científico, Economia | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c18 | Técnico Científico, Tecnologia da Informação, Banc | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c1 | Técnico Científico, Administração | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c12 | Técnico Científico, Engenharia Mecânica | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c22 | Técnico Científico, Tecnologia da Informação, Segu | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c9 | Técnico Científico, Engenharia Civil | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c7 | Técnico Científico, Engenharia Agronômica | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c8 | Técnico Científico, Engenharia Ambiental | começa na 51 | nenhum caderno básico no site
-a-banco-da-amazonia-12-c19 | Técnico Científico, Tecnologia da Informação, Gove | começa na 51 | nenhum caderno básico no site
-a-icmbio-14-c1 | Analista Administrativo | começa na 51 | nenhum caderno básico no site
-a-icmbio-14-c3 | Técnico Administrativo | começa na 51 | nenhum caderno básico no site
-a-icmbio-14-c2 | Analista Ambiental | começa na 51 | nenhum caderno básico no site
-a-icmbio-14-c4 | Técnico Ambiental | começa na 51 | nenhum caderno básico no site
-a-see-al-13-c4 | Professor Didatica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c16 | Professor Sociologia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c5 | Professor Educacao Fisica | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c10 | Professor Geografia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c11 | Professor Historia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c2 | Professor Biologia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c17 | Secretário Escolar | começa na 51 | nenhum caderno básico no site
-a-see-al-13-c1 | Professor Artes | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c6 | Professor Ensino Religioso | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c8 | Professor Filosofia | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
-a-see-al-13-c3 | Professor Ciencias | começa na 71 | a-see-al-13-e9a97: Gabarito Definitivo - Conhecimentos Básicos para os cargos de professor
+a-icmbio-14-c1 | Analista Administrativo | começa na 51 | a-icmbio-14-8148b: Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Médio
+a-icmbio-14-c2 | Analista Ambiental | começa na 51 | a-icmbio-14-8148b: Gabarito definitivo - Conhecimentos Básicos para os Cargos de Nível Médio
 a-cbm-ce-13-tenente-64c29 | Conhecimentos específicos | começa na 51 | nenhum caderno básico no site
+a-seger-es-12-4ff94 | Especialista, Ciências Contábeis | começa na 31 | a-seger-es-12-8816c: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Áreas 1, 2 e 3; a-seger-es-12-c4: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Área 4
+a-seger-es-12-852bf | Especialista, Ciências Econômicas | começa na 31 | a-seger-es-12-8816c: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Áreas 1, 2 e 3; a-seger-es-12-c4: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Área 4
+a-seger-es-12-0a5d3 | Especialista, Administração | começa na 31 | a-seger-es-12-8816c: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Áreas 1, 2 e 3; a-seger-es-12-c4: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Área 4
+a-seger-es-12-94f41 | Especialista, Direito | começa na 31 | a-seger-es-12-8816c: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Áreas 1, 2 e 3; a-seger-es-12-c4: Gabarito Definitivo - Tipo I - Conhecimentos Básicos - Área 4
 a-sefaz-al-21-auditor-c1 | Auditor de Finanças e Controle de Arrecadação da F | começa na 101 | nenhum caderno básico no site
 a-sefaz-al-21-auditor-c2 | Auditor Fiscal da Receita Estadual | começa na 101 | nenhum caderno básico no site
+a-pc-al-21-c2 | Escrivão de Polícia | começa na 51 | nenhum caderno básico no site
+a-pc-al-21-c1 | Agente de Polícia | começa na 51 | nenhum caderno básico no site
 a-stj2012-c5-3 | Analista Judiciário, Judiciária | começa na 51 | a-stj2012-c5: Gabarito definitivo - Tipo I - Conhecimentos Básicos para TODOS os cargos de Analista EXCE; a-stj2012-c6: Gabarito definitivo - Tipo I - Cargo 6: Técnico Judiciário - área: Apoio Especializado - E
 a-mp-ap-21-servidor-c2 | Analista Ministerial, Serviço Social | começa na 31 | nenhum caderno básico no site
+a-mp-ap-21-servidor-c3 | Analista Ministerial, Tecnologia da Informação | começa na 31 | nenhum caderno básico no site
+a-mp-ap-21-servidor-c4 | Técnico Ministerial, Auxiliar Administrativo | começa na 31 | nenhum caderno básico no site
 a-mp-ap-21-servidor-c1 | Analista Ministerial, Psicologia | começa na 31 | nenhum caderno básico no site
 a-ms-13-c8 | Engenheiro Eletricista | começa na 51 | nenhum caderno básico no site
 a-ms-13-c3 | Administrador | começa na 51 | nenhum caderno básico no site
@@ -412,6 +495,10 @@ a-tce-rj-20-c3 | Analista de Controle Externo, Controle Externo, Di | começa na
 a-tce-rj-20-c2 | Analista de Controle Externo, Controle Externo | começa na 101 | nenhum caderno básico no site
 a-tce-rj-20-c1 | Analista de Controle Externo, Controle Externo, Ci | começa na 101 | nenhum caderno básico no site
 a-tce-rj-20-c4 | Analista de Controle Externo, Controle Externo, Te | começa na 101 | nenhum caderno básico no site
+a-saeb-12-semainema-c1-2 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
+a-saeb-12-semainema-c1-7 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
+a-saeb-12-semainema-c2-2 | Técnico em Meio Ambiente e Recursos Hídricos | começa na 61 | nenhum caderno básico no site
+a-saeb-12-semainema-c1-8 | Especialista em Meio Ambiente e Recursos Hídricos  | começa na 61 | nenhum caderno básico no site
 a-mme-12-temporario-c3 | Gerente de Projeto | começa na 41 | nenhum caderno básico no site
 a-mme-12-temporario-c4 | Gerente Técnico de Projeto | começa na 41 | nenhum caderno básico no site
 a-mme-12-temporario-c2 | Analista Financeiro | começa na 41 | nenhum caderno básico no site
@@ -427,21 +514,15 @@ a-pref-sao-cristovao-se-19-prof-c6 | Professor de Educação Básica, Disciplina
 a-pref-sao-cristovao-se-19-prof-c3 | Professor de Educação Básica, Disciplina: Ciências | começa na 51 | nenhum caderno básico no site
 a-ans-13-c2-2 | Especialista em Regulação de Saúde Suplementar | começa na 61 | a-ans-13-c3: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 3; a-ans-13-c4: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 4
 a-ans-13-c1-2 | Analista Administrativo | começa na 61 | a-ans-13-c3: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 3; a-ans-13-c4: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o cargo 4
-a-mpu-13-c1 | Analista do MPU, Apoio Jurídico, Direito | começa na 51 | a-mpu-13-df7e9: Gabarito definitivo - Conhecimentos básicos para o Nível Médio - Tipo I
-a-tce-es-13-analista-c6 | Direito | começa na 31 | nenhum caderno básico no site
-a-mdic-13-c2-2 | Agente Administrativo | começa na 51 | a-mdic-13-c1: Gabarito definitivo Conhecimentos Basicos Cargo 1: Analista Tecnico-administrativo
 a-tcu-13-auditor-2cd3c | Tipo 1 - Tarde | começa na 101 | nenhum caderno básico no site
 a-banese-21-c2 | Técnico Bancário I | começa na 51 | nenhum caderno básico no site
 a-banese-21-c1 | Técnico Bancário III, Informática, Desenvolvimento | começa na 51 | nenhum caderno básico no site
+a-ebc2011-c27 | Inglês | começa na 51 | a-ebc2011-c4: Gabarito definitivo - Conhecimentos básicos - Cargo 4 - Tarde - Tipo 1; a-ebc2011-c4-2: Gabarito definitivo - Conhecimentos básicos - NS exceto cargo 4 - Manhã - Tipo 1; a-ebc2011-9b3b0: Gabarito definitivo - Conhecimentos básicos - NM - Tipo 1
+a-ebc2011-c27-2 | Espanhol | começa na 51 | a-ebc2011-c4: Gabarito definitivo - Conhecimentos básicos - Cargo 4 - Tarde - Tipo 1; a-ebc2011-c4-2: Gabarito definitivo - Conhecimentos básicos - NS exceto cargo 4 - Manhã - Tipo 1; a-ebc2011-9b3b0: Gabarito definitivo - Conhecimentos básicos - NM - Tipo 1
+a-ebc2011-c16 | Analista de Empresa de Comunicação Pública, Ativid | começa na 51 | a-ebc2011-c4: Gabarito definitivo - Conhecimentos básicos - Cargo 4 - Tarde - Tipo 1; a-ebc2011-c4-2: Gabarito definitivo - Conhecimentos básicos - NS exceto cargo 4 - Manhã - Tipo 1; a-ebc2011-9b3b0: Gabarito definitivo - Conhecimentos básicos - NM - Tipo 1
 a-tcu-15-aufc-c2 | Auditor Fereral de Controle Externo, Controle Exte | começa na 101 | a-tcu-15-aufc-eb716: Gabarito Definitivo para os Cargos 1 e 2 - Tipo 1 Conhecimentos gerais
 a-tcu-15-aufc-c1 | Auditor Federal de Controle Externo, Controle Exte | começa na 101 | a-tcu-15-aufc-eb716: Gabarito Definitivo para os Cargos 1 e 2 - Tipo 1 Conhecimentos gerais
-a-tre-ms-12-c5-2 | Técnico Judiciário, Administrativa | começa na 31 | a-tre-ms-12-c2: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 2: Analista Judiciário -
-a-tre-ms-12-c3 | Analista Judiciário, Administrativa | começa na 31 | a-tre-ms-12-c2: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 2: Analista Judiciário -
-a-tre-ms-12-c1 | Analista Judiciário, Judiciária | começa na 31 | a-tre-ms-12-c2: Gabarito definitivo - Tipo I - Conhecimentos Básicos para o Cargo 2: Analista Judiciário -
 a-serpro-21-c2 | Analista, Desenvolvimento de Sistemas | começa na 51 | nenhum caderno básico no site
 a-serpro-21-c1 | Analista, Ciência de Dados | começa na 51 | nenhum caderno básico no site
 a-mte-2013-0e0fc | Tarde | começa na 101 | nenhum caderno básico no site
 a-trf3juiz2011-537d3 | Juiz Substituto | começa na 41 | nenhum caderno básico no site
-a-bsf-14-spu-2978d | Conhecimentos específicos | começa na 61 | nenhum caderno básico no site
-a-seger-es-12-94f41 | Especialista, Direito | começa na 31 | nenhum caderno básico no site
-a-tc-df-13-ace-9e4e7 | Conhecimentos Específicos | começa na 81 | nenhum caderno básico no site

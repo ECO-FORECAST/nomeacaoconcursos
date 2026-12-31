@@ -3651,6 +3651,22 @@
 "b": 498600
 },
 {
+"arq": "a-bacen-13-analista-tecnico-c6",
+"nome": "Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco Central do Brasil",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO/arquivos/BACEN13_CB3_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 50,
+"b": 1663200
+},
+{
 "arq": "a-mpu-13-2-c18",
 "nome": "Cebraspe, 2013, Ministério Público da União, Analista do MPU, Perícia, Engenharia de Segurança do Trabalho",
 "banca": "Cebraspe",
@@ -3856,6 +3872,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1544400
 },
 {
@@ -4971,6 +4990,26 @@
 "b": 1564400
 },
 {
+"arq": "a-tj-ro-2012-c2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Analista de Sistemas - Desenvolvimento",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Analista de Sistemas - Desenvolvimento",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_002_03.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"bas": [
+"a-tj-ro-2012-41d8e"
+],
+"b": 1658400
+},
+{
 "arq": "a-seduc-al-21-c11",
 "nome": "Cebraspe, 2021, Secretaria de Educação de Alagoas, Professor, História",
 "banca": "Cebraspe",
@@ -5776,6 +5815,23 @@
 "b": 299800
 },
 {
+"arq": "a-sesa-es-13-c31",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Neurologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_031_31.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1674000
+},
+{
 "arq": "a-trt21rn2010-c4",
 "nome": "Cebraspe, 2010, Tribunal Regional do Trabalho da 21ª Região, Analista Judiciário, Administrativa, Contabilidade",
 "banca": "Cebraspe",
@@ -5868,6 +5924,23 @@
 "b": 459200
 },
 {
+"arq": "a-tj-am-19-servidor-c7",
+"nome": "Cebraspe, 2019, Tribunal de Justiça do Amazonas, Analista Judiciário, Estatística",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Amazonas",
+"ano": 2019,
+"dt": "2019-11-05",
+"cargo": "Analista Judiciário, Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM007__MATRIZ.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Amazonas",
+"total": 80,
+"b": 1689800
+},
+{
 "arq": "a-ansa-26-c19",
 "nome": "Cebraspe, 2026, Araucária Nitrogenados S.A., Manutenção, Instrumentação",
 "banca": "Cebraspe",
@@ -5905,6 +5978,23 @@
 "a-pf-18-f89b6"
 ],
 "b": 170400
+},
+{
+"arq": "a-sesa-es-13-c20",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Hematologista e Hemoterapeuta",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Hematologista e Hemoterapeuta",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_020_20.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1672000
 },
 {
 "arq": "a-depen-13-c6",
@@ -6118,6 +6208,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-8f8c6"
+],
 "b": 1560000
 },
 {
@@ -6384,6 +6477,26 @@
 "b": 538800
 },
 {
+"arq": "a-antt-13-c15",
+"nome": "Cebraspe, 2013, Agência Nacional de Transportes Terrestres (ANTT), Especialista em regulação de serviços de Transportes Terrestres, Estatística",
+"banca": "Cebraspe",
+"org": "Agência Nacional de Transportes Terrestres (ANTT)",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em regulação de serviços de Transportes Terrestres, Estatística",
+"nivel": "Superior",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANTT_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANTT_13/arquivos/ANTT13_015_29.pdf",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-antt-13-073de"
+],
+"b": 1662400
+},
+{
 "arq": "a-embrapa-24-o40002180",
 "nome": "Cebraspe, 2025, Embrapa, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -6467,6 +6580,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Ceará",
 "total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
 "b": 1607400
 },
 {
@@ -6553,6 +6669,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1621800
 },
 {
@@ -6878,6 +6997,22 @@
 "b": 345200
 },
 {
+"arq": "a-bacen-13-analista-tecnico-8f8c6",
+"nome": "Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco Central do Brasil",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO/arquivos/BACEN13_CB1_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 50,
+"b": 1662800
+},
+{
 "arq": "a-trt8-22-c11",
 "nome": "Cebraspe, 2022, Tribunal Regional do Trabalho da 8ª Região, Analista Judiciário, Apoio Especializado, Medicina do Trabalho",
 "banca": "Cebraspe",
@@ -7079,6 +7214,23 @@
 "b": 406600
 },
 {
+"arq": "a-sesa-es-13-c56",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Enfermeiro",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Enfermeiro",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_056_57.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1679400
+},
+{
 "arq": "a-pref-saoluis-16-c4",
 "nome": "Cebraspe, 2017, Prefeitura de São Luís, Professor Nível Superior/PNS-A, Educação Física",
 "banca": "Cebraspe",
@@ -7117,6 +7269,23 @@
 "a-pref-maringa-22-ns-bf803"
 ],
 "b": 242200
+},
+{
+"arq": "a-tj-rr-12-c2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Roraima, Analista Processual",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Roraima",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Processual",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RR_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RR_12/arquivos/TJRR12_002_03.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Roraima",
+"total": 70,
+"b": 1660200
 },
 {
 "arq": "a-pref-cachoeiro-24-adm-c19",
@@ -7489,6 +7658,23 @@
 "a-pref-cachoeiro-24-adm-48885"
 ],
 "b": 353200
+},
+{
+"arq": "a-telebras-13-c7",
+"nome": "Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Analista Superior, Marketing",
+"banca": "Cebraspe",
+"org": "Telebras",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em Telecomunicações, Analista Superior, Marketing",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/TELEBRAS_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_13/arquivos/TELEBRAS13_007_14.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1685400
 },
 {
 "arq": "a-pf-25-adm-c4",
@@ -7956,6 +8142,22 @@
 "b": 303800
 },
 {
+"arq": "a-al-es2011-c1",
+"nome": "Cebraspe, 2011, Assembleia Legislativa do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Assembleia Legislativa do Espírito Santo",
+"ano": 2011,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/al_es2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/al_es2011/arquivos/ALES11_CBNS1_01.pdf",
+"car": "Poder Legislativo",
+"uf": "Espírito Santo",
+"total": 10,
+"b": 1643400
+},
+{
 "arq": "a-trf6-24-c18",
 "nome": "Cebraspe, 2025, Tribunal Regional Federal da 6ª Região, Analista Judiciário, Apoio Especializado, Medicina (Psiquiatria)",
 "banca": "Cebraspe",
@@ -8104,6 +8306,22 @@
 "uf": "Amazonas",
 "total": 30,
 "b": 1219000
+},
+{
+"arq": "a-mpu-13-c99f3",
+"nome": "Cebraspe, 2013, Ministério Público da União, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Ministério Público da União",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPU_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPU_13/arquivos/MPU13_CBNS1_01.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 50,
+"b": 1666000
 },
 {
 "arq": "a-banrisul-25-c1",
@@ -8446,6 +8664,25 @@
 "b": 132800
 },
 {
+"arq": "a-tce-es-13-analista-c7",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Informática",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Informática",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_007_13.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1684800
+},
+{
 "arq": "a-see-16-df-c12-2",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -8479,6 +8716,22 @@
 "a-ager-mt-23-c12"
 ],
 "b": 1137200
+},
+{
+"arq": "a-unipampa-13-11134",
+"nome": "Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Arqueólogo",
+"banca": "Cebraspe",
+"org": "Universidade Federal do Pampa (Unipampa)",
+"ano": 2013,
+"dt": "",
+"cargo": "Arqueólogo",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/UNIPAMPA_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNIPAMPA_13/arquivos/UNIPAMPA13_003_03.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Rio Grande do Sul",
+"total": 70,
+"b": 1688600
 },
 {
 "arq": "a-al-ce-20-c1",
@@ -8654,6 +8907,23 @@
 "b": 470600
 },
 {
+"arq": "a-tj-ro-2012-c5",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Arquiteto",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Arquiteto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_005_09.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1659400
+},
+{
 "arq": "a-ebserh-18-medica-c14",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Médico, Cirurgia Pediátrica",
 "banca": "Cebraspe",
@@ -8728,6 +8998,23 @@
 "uf": "Nacional",
 "total": 25,
 "b": 1054600
+},
+{
+"arq": "a-see-al-13-c7",
+"nome": "Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Espanhol",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Professor Espanhol",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEE_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEE_AL_13/arquivos/SEEAL13_007_14.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 1669000
 },
 {
 "arq": "a-pref-joinville-22-e5ce9",
@@ -9018,6 +9305,25 @@
 "b": 1199400
 },
 {
+"arq": "a-tce-es-13-analista-c3",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Arquivologia",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Arquivologia",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_003_05.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1684200
+},
+{
 "arq": "a-petrobras-23-nm-c1",
 "nome": "Cebraspe, 2023, Petrobras, Enfermagem do Trabalho",
 "banca": "Cebraspe",
@@ -9273,6 +9579,26 @@
 "a-ebserh-18-medica-2286b"
 ],
 "b": 153600
+},
+{
+"arq": "a-tj-al-12-servidor-c2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Análise de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Análise de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_002_03.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1655000
 },
 {
 "arq": "a-anp-22-pss-c8",
@@ -9571,9 +9897,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1598400
 },
 {
@@ -9650,6 +9973,23 @@
 "a-apex-brasil-24-1-c3"
 ],
 "b": 1159600
+},
+{
+"arq": "a-tce-ro-19-c6",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Engenharia Civil",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Auditor de Controle Externo, Engenharia Civil",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_006_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1691200
 },
 {
 "arq": "a-pref-cachoeiro-24-adm-067ed",
@@ -9822,6 +10162,23 @@
 "b": 104600
 },
 {
+"arq": "a-telebras-13-c5",
+"nome": "Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Analista Superior, Estatística",
+"banca": "Cebraspe",
+"org": "Telebras",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em Telecomunicações, Analista Superior, Estatística",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/TELEBRAS_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_13/arquivos/TELEBRAS13_005_10.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1685200
+},
+{
 "arq": "a-mp-to-24-servidor-c15",
 "nome": "Cebraspe, 2024, Ministério Público do Tocantins, Analista Ministerial Especializado, Psicologia",
 "banca": "Cebraspe",
@@ -9907,9 +10264,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1600800
 },
 {
@@ -10827,6 +11181,22 @@
 "b": 1156600
 },
 {
+"arq": "a-cbm-ce-13-soldado-64c29",
+"nome": "Cebraspe, 2013, Corpo de Bombeiros Militar do Ceará, Conhecimentos específicos",
+"banca": "Cebraspe",
+"org": "Corpo de Bombeiros Militar do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos específicos",
+"at": "Segurança Pública",
+"pag": "https://www.cebraspe.org.br/concursos/CBM_CE_13_SOLDADO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CBM_CE_13_SOLDADO/arquivos/CBMCES13_001_01.pdf",
+"car": "Polícia Militar e Bombeiros",
+"uf": "Ceará",
+"total": 70,
+"b": 1663600
+},
+{
 "arq": "a-tj-rj-20-analista-c13",
 "nome": "Cebraspe, 2022, Tribunal de Justiça do Rio de Janeiro, Analista Judiciário, Grupo: Tecnologia da Informação, Analista de Segurança da Informação",
 "banca": "Cebraspe",
@@ -11069,9 +11439,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1599400
 },
 {
@@ -11611,6 +11978,23 @@
 "b": 1208400
 },
 {
+"arq": "a-sesa-es-13-c66",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Imobilização Ortopédica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Imobilização Ortopédica",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_066_73.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1681200
+},
+{
 "arq": "a-pf-25-c12",
 "nome": "Cebraspe, 2025, Polícia Federal, Perito Criminal Federal, Área 20: Engenharia Ambiental",
 "banca": "Cebraspe",
@@ -11687,6 +12071,22 @@
 "b": 204000
 },
 {
+"arq": "a-mp2012-6b3b8",
+"nome": "Cebraspe, 2012, Ministério do Planejamento, Orçamento e Gestão, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Ministério do Planejamento, Orçamento e Gestão",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MP2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MP2012/arquivos/MPOG12_CB_01.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"b": 1648800
+},
+{
 "arq": "a-fub-22-c1",
 "nome": "Cebraspe, 2022, Fundação Universidade de Brasília (FUB), Administrador",
 "banca": "Cebraspe",
@@ -11761,6 +12161,23 @@
 "uf": "Rondônia",
 "total": 100,
 "b": 1127200
+},
+{
+"arq": "a-sesa-es-13-c37",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ortopedista e Traumatologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Ortopedista e Traumatologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_037_37.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1675200
 },
 {
 "arq": "a-seduc-recife-23-professor-c9",
@@ -12164,6 +12581,26 @@
 "a-seduc-al-26-60bec"
 ],
 "b": 545400
+},
+{
+"arq": "a-seduc-ce-13-c2",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Biologia",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Biologia",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_002_03.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1667800
 },
 {
 "arq": "a-tce-rn-25-c11",
@@ -12716,6 +13153,23 @@
 "b": 1158400
 },
 {
+"arq": "a-tj-ro-2012-c19",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Oficial de Justiça",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Oficial de Justiça",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_019_28.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1658200
+},
+{
 "arq": "a-mec-14-temporario-39983",
 "nome": "Cebraspe, 2014, Ministério da Educação, Posto de Trabalho 4: Analista Processual",
 "banca": "Cebraspe",
@@ -12730,6 +13184,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1621600
 },
 {
@@ -12768,6 +13225,22 @@
 "a-embrapa-24-51d65"
 ],
 "b": 445000
+},
+{
+"arq": "a-bsf-14-spu-cb74f",
+"nome": "Cebraspe, 2014, Programa Brasília sem Fronteiras, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Programa Brasília sem Fronteiras",
+"ano": 2014,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/BSF_14_SPU",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BSF_14_SPU/arquivos/070BSF14_CB04_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Distrito Federal",
+"total": 60,
+"b": 1689200
 },
 {
 "arq": "a-tj-ce-13-servidor-6fe7a",
@@ -13198,6 +13671,23 @@
 "b": 522800
 },
 {
+"arq": "a-tce-ro-19-c2",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Administração",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Auditor de Controle Externo, Administração",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_002_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1690400
+},
+{
 "arq": "a-caesb-24-c18",
 "nome": "Cebraspe, 2025, Caesb (Saneamento do Distrito Federal), Analista de Suporte ao Negócio, Pedagogo",
 "banca": "Cebraspe",
@@ -13341,6 +13831,40 @@
 "b": 1075400
 },
 {
+"arq": "a-sesa-es-13-c3",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cardiologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cardiologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_003_03.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1673600
+},
+{
+"arq": "a-bacen-13-pgbc-9b640",
+"nome": "Cebraspe, 2013, Banco Central do Brasil, Procurador",
+"banca": "Cebraspe",
+"org": "Banco Central do Brasil",
+"ano": 2013,
+"dt": "",
+"cargo": "Procurador",
+"nivel": "Superior",
+"at": "Advocacia pública",
+"pag": "https://www.cebraspe.org.br/concursos/BACEN_13_PGBC",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BACEN_13_PGBC/arquivos/BACENPROC13_001_01.pdf",
+"car": "Procuradorias: servidores",
+"uf": "Nacional",
+"total": 100,
+"b": 1663400
+},
+{
 "arq": "a-al-ce-20-c15",
 "nome": "Cebraspe, 2022, Assembleia Legislativa do Ceará, Analista Legislativo, Psicologia",
 "banca": "Cebraspe",
@@ -13452,6 +13976,26 @@
 "uf": "Pará",
 "total": 20,
 "b": 1149400
+},
+{
+"arq": "a-antt-13-c5",
+"nome": "Cebraspe, 2013, Agência Nacional de Transportes Terrestres (ANTT), Analista Administrativo, Comunicação Social",
+"banca": "Cebraspe",
+"org": "Agência Nacional de Transportes Terrestres (ANTT)",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista Administrativo, Comunicação Social",
+"nivel": "Superior",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANTT_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANTT_13/arquivos/ANTT13_005_09.pdf",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-antt-13-a5fc0"
+],
+"b": 1662600
 },
 {
 "arq": "a-fub-18-c21",
@@ -13747,6 +14291,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1529000
 },
 {
@@ -13784,9 +14331,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1598000
 },
 {
@@ -14042,9 +14586,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1601000
 },
 {
@@ -14174,6 +14715,26 @@
 "uf": "Nacional",
 "total": 30,
 "b": 1081200
+},
+{
+"arq": "a-tj-al-12-servidor-c16",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Psicologia",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Psicologia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_016_31.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1653800
 },
 {
 "arq": "a-pref-camacari-ba-23-c30",
@@ -14458,9 +15019,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1598200
 },
 {
@@ -14814,6 +15372,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1528600
 },
 {
@@ -14998,6 +15559,26 @@
 "a-sefaz-al-19-auditor-c2"
 ],
 "b": 1104400
+},
+{
+"arq": "a-tj-al-12-servidor-c4",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Arquivologia",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Arquivologia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_004_07.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1655400
 },
 {
 "arq": "a-pref-camacari-ba-23-c41",
@@ -15488,6 +16069,23 @@
 "b": 1075200
 },
 {
+"arq": "a-tj-ro-2012-c8",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Contador",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Contador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_008_13.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1660000
+},
+{
 "arq": "a-ebserh-18-assistencial-c47",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Psicólogo, Neuropsicologia",
 "banca": "Cebraspe",
@@ -15542,9 +16140,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1599000
 },
 {
@@ -15948,9 +16543,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1600200
 },
 {
@@ -16344,6 +16936,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1529600
 },
 {
@@ -16701,6 +17296,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1529800
 },
 {
@@ -16852,6 +17450,26 @@
 "a-tre-ba-17-c4-2"
 ],
 "b": 116800
+},
+{
+"arq": "a-tj-al-12-servidor-c13",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Medicina do Trabalho",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Médica/Medicina do Trabalho",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_013_26.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1653400
 },
 {
 "arq": "a-pref-saoluis-16-c6",
@@ -17103,6 +17721,25 @@
 "a-embrapa-24-777d5"
 ],
 "b": 455000
+},
+{
+"arq": "a-ibama-12-analista-ambiental-2d78b",
+"nome": "Cebraspe, 2012, Ibama, Tema 1: Licenciamento Ambiental",
+"banca": "Cebraspe",
+"org": "Ibama",
+"ano": 2012,
+"dt": "",
+"cargo": "Tema 1: Licenciamento Ambiental",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/IBAMA_12_ANALISTA_AMBIENTAL",
+"pdf": "https://cdn.cebraspe.org.br/concursos/IBAMA_12_ANALISTA_AMBIENTAL/arquivos/IBAMA13_001_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-ibama-12-analista-ambiental-3fb66"
+],
+"b": 1648000
 },
 {
 "arq": "a-inoversasul-24-c22",
@@ -17395,6 +18032,23 @@
 "b": 507800
 },
 {
+"arq": "a-sesa-es-13-c30",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurocirurgião, Neurocirurgia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Neurocirurgião, Neurocirurgia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_030_30.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1673800
+},
+{
 "arq": "a-tce-ac-24-c19-2",
 "nome": "Cebraspe, 2024, Tribunal de Contas do Acre, Técnico de Controle Externo, Técnico Administrativo, Instrutivo",
 "banca": "Cebraspe",
@@ -17586,6 +18240,61 @@
 "b": 1614000
 },
 {
+"arq": "a-tj-al-12-servidor-c8",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Economia",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Economia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_008_15.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1656200
+},
+{
+"arq": "a-tre-ms-12-c4",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_CB_NM1_06.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 30,
+"b": 1660600
+},
+{
+"arq": "a-banco-da-amazonia-12-c10",
+"nome": "Cebraspe, 2012, Banco da Amazônia, Técnico Científico, Engenharia Elétrica",
+"banca": "Cebraspe",
+"org": "Banco da Amazônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Científico, Engenharia Elétrica",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12/arquivos/BASA12_010_21.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
+"b": 1647200
+},
+{
 "arq": "a-mec-23-0f5b8",
 "nome": "Cebraspe, 2023, Ministério da Educação, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -17620,6 +18329,22 @@
 "a-pref-boa-vista-25-saude-6a103"
 ],
 "b": 495200
+},
+{
+"arq": "a-seger-es-12-4ff94",
+"nome": "Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Ciências Contábeis",
+"banca": "Cebraspe",
+"org": "Secretaria de Gestão e Recursos Humanos do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista, Ciências Contábeis",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEGER_ES_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEGER_ES_12/arquivos/SEGER13_002_04.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1651400
 },
 {
 "arq": "a-trt21rn2010-c2",
@@ -17779,6 +18504,23 @@
 "b": 526800
 },
 {
+"arq": "a-depen-13-c4",
+"nome": "Cebraspe, 2013, Departamento Penitenciário Nacional (Depen), Especialista em Assistência Penitenciária, Odontologia",
+"banca": "Cebraspe",
+"org": "Departamento Penitenciário Nacional (Depen)",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em Assistência Penitenciária, Odontologia",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/DEPEN_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/DEPEN_13/arquivos/DEPEN13_004_07.pdf",
+"car": "Polícia Penal",
+"uf": "Nacional",
+"total": 70,
+"b": 1663800
+},
+{
 "arq": "a-trf1-17-servidor-c7-2",
 "nome": "Cebraspe, 2017, Tribunal Regional Federal da 1ª Região, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -17848,6 +18590,22 @@
 "b": 1035400
 },
 {
+"arq": "a-sedu-es-12-professor-df4b7",
+"nome": "Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR/arquivos/SEDUES12_008_21.pdf",
+"car": "Educação",
+"uf": "Espírito Santo",
+"total": 60,
+"b": 1651000
+},
+{
 "arq": "a-stj-24-c15",
 "nome": "Cebraspe, 2025, Superior Tribunal de Justiça, Analista Judiciário, Apoio Especializado, Odontologia (Dentística)",
 "banca": "Cebraspe",
@@ -17866,6 +18624,22 @@
 "a-stj-24-960c9"
 ],
 "b": 385400
+},
+{
+"arq": "a-pc-al-21-c2",
+"nome": "Cebraspe, 2021, Polícia Civil de Alagoas, Escrivão de Polícia",
+"banca": "Cebraspe",
+"org": "Polícia Civil de Alagoas",
+"ano": 2021,
+"dt": "2021-09-27",
+"cargo": "Escrivão de Polícia",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PC_AL_21",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_21/arquivos/MATRIZ_600_PCAL_002.PDF",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Alagoas",
+"total": 70,
+"b": 1692000
 },
 {
 "arq": "a-anm-24-c20",
@@ -18004,6 +18778,26 @@
 "b": 195600
 },
 {
+"arq": "a-mpu-13-2-c5",
+"nome": "Cebraspe, 2013, Ministério Público da União, Analista do MPU, Apoio Técnico-Administrativo, Estatística",
+"banca": "Cebraspe",
+"org": "Ministério Público da União",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista do MPU, Apoio Técnico-Administrativo, Estatística",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPU_13_2",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPU_13_2/arquivos/MPU13_005_11.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-mpu-13-2-9f04f"
+],
+"b": 1665800
+},
+{
 "arq": "a-mpu2010-c26",
 "nome": "Cebraspe, 2010, Ministério Público da União, Analista de Informática/Perito",
 "banca": "Cebraspe",
@@ -18091,6 +18885,9 @@
 "car": "Poder Legislativo",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-camara2012-f94d2"
+],
 "b": 1533400
 },
 {
@@ -18433,6 +19230,23 @@
 "b": 1147400
 },
 {
+"arq": "a-tce-ro-19-c5",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Economia",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Auditor de Controle Externo, Economia",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_005_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1691000
+},
+{
 "arq": "a-apex-brasil-22-1-c6",
 "nome": "Cebraspe, 2022, ApexBrasil, Tecnologia da Informação e Comunicação (TIC), Segurança da Informação",
 "banca": "Cebraspe",
@@ -18585,6 +19399,22 @@
 "b": 429400
 },
 {
+"arq": "a-fub-2013-a0960",
+"nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Fundação Universidade de Brasília (FUB)",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FUB_2013",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUB_2013/arquivos/FUB13_CB2_04.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"total": 50,
+"b": 1664200
+},
+{
 "arq": "a-cade-13-c4",
 "nome": "Cebraspe, 2013, Conselho Administrativo de Defesa Econômica (Cade), Economista",
 "banca": "Cebraspe",
@@ -18673,6 +19503,23 @@
 "uf": "Alagoas",
 "total": 70,
 "b": 134000
+},
+{
+"arq": "a-sesa-es-13-c42",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Proctologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Proctologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_042_42.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1676400
 },
 {
 "arq": "a-pref-maringa-22-ns-c29",
@@ -18984,9 +19831,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1599200
 },
 {
@@ -19044,6 +19888,23 @@
 "uf": "Nacional",
 "total": 15,
 "b": 1217400
+},
+{
+"arq": "a-correios2011-97925",
+"nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Contador",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Correios e Telégrafos (Correios)",
+"ano": 2011,
+"dt": "",
+"cargo": "Analista de Correios, Contador",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CORREIOS2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_009_29.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1644200
 },
 {
 "arq": "a-icmbio-24-c1",
@@ -19406,6 +20267,23 @@
 "b": 1548400
 },
 {
+"arq": "a-tjdft-13-notarios-cc7a6",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Distrito Federal e dos Territórios, Notários e registradores (provimento)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+"ano": 2013,
+"dt": "",
+"cargo": "Notários e registradores (provimento)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://www.cebraspe.org.br/concursos/TJDFT_13_NOTARIOS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJDFT_13_NOTARIOS/arquivos/TJDFTPROV14_001_01.pdf",
+"car": "Cartórios",
+"uf": "Distrito Federal",
+"total": 100,
+"b": 1688200
+},
+{
 "arq": "a-infrasa-26-analista-c5",
 "nome": "Cebraspe, 2026, Infra S.A., Analista, Economista",
 "banca": "Cebraspe",
@@ -19480,6 +20358,26 @@
 "a-tst-23-c4ca0"
 ],
 "b": 327800
+},
+{
+"arq": "a-anac-12-c4",
+"nome": "Cebraspe, 2012, Agência Nacional de Aviação Civil (Anac), Técnico em Regulação de Aviação Civil, Área 4",
+"banca": "Cebraspe",
+"org": "Agência Nacional de Aviação Civil (Anac)",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico em Regulação de Aviação Civil, Área 4",
+"nivel": "Médio",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANAC_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANAC_12/arquivos/ANAC12_017_38.pdf",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-anac-12-f81f5"
+],
+"b": 1646400
 },
 {
 "arq": "a-embrapa-24-b75bd",
@@ -19830,6 +20728,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1622400
 },
 {
@@ -19966,6 +20867,25 @@
 "a-tj-se-14-servidor-2c228"
 ],
 "b": 1047200
+},
+{
+"arq": "a-seduc-ce-13-c1",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Arte-Educação",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Arte-Educação",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_001_01.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1666600
 },
 {
 "arq": "a-pref-camacari-ba-23-c42",
@@ -20244,6 +21164,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-8f8c6"
+],
 "b": 1561000
 },
 {
@@ -20301,6 +21224,22 @@
 "a-mpu-13-2-88cda"
 ],
 "b": 1582400
+},
+{
+"arq": "a-bacen-13-analista-tecnico-c3",
+"nome": "Cebraspe, 2013, Banco Central do Brasil, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco Central do Brasil",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BACEN_13_ANALISTA_TECNICO/arquivos/BACEN13_CB2_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 50,
+"b": 1663000
 },
 {
 "arq": "a-ms-13-c8",
@@ -20944,6 +21883,23 @@
 "b": 1080600
 },
 {
+"arq": "a-sesa-es-13-c50",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Urologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Urologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_050_50.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1678200
+},
+{
 "arq": "a-unipampa-13-cabfc",
 "nome": "Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Biólogo",
 "banca": "Cebraspe",
@@ -21359,7 +22315,27 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-c3"
+],
 "b": 1560600
+},
+{
+"arq": "a-sesa-es-13-c26",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Médico do Trabalho",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Médico do Trabalho",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_026_26.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1673000
 },
 {
 "arq": "a-udesc-26-c6",
@@ -21417,6 +22393,23 @@
 "uf": "Nacional",
 "total": 70,
 "b": 1571600
+},
+{
+"arq": "a-sesa-es-13-c47",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Reumatologista, Reumatologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Reumatologista, Reumatologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_047_47.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1677400
 },
 {
 "arq": "a-ebserh-18-medica-c10",
@@ -21571,6 +22564,23 @@
 "a-embrapa-24-ae36c"
 ],
 "b": 434600
+},
+{
+"arq": "a-saeb-12-semainema-c1-2",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 7: Gestão Ambiental e de Recursos Hídricos",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Meio Ambiente e Recursos Hídricos - Tema 7: Gestão Ambiental e de Recursos Hídricos",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_007_13.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 40,
+"b": 1649600
 },
 {
 "arq": "a-agepar-pr-26-c8",
@@ -21781,6 +22791,23 @@
 "a-seplag-al-26-especialista-9f7b7"
 ],
 "b": 534800
+},
+{
+"arq": "a-sesa-es-13-c61",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Nutricionista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Nutricionista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_061_65.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1680200
 },
 {
 "arq": "a-tce-mg-25-c7",
@@ -22562,6 +23589,23 @@
 "b": 1169200
 },
 {
+"arq": "a-tj-ro-2012-c1",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Administrador",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Administrador",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1656800
+},
+{
 "arq": "a-tj-se-14-servidor-c2",
 "nome": "Cebraspe, 2014, Tribunal de Justiça de Sergipe, Analista Judiciário, Administrativa, Banco de Dados",
 "banca": "Cebraspe",
@@ -22873,6 +23917,23 @@
 "b": 277200
 },
 {
+"arq": "a-sesa-es-13-c54",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Assistente Social",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Assistente Social",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_054_54.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1679000
+},
+{
 "arq": "a-petrobras-21-ns-c18",
 "nome": "Cebraspe, 2022, Petrobras, Engenharia de Produção",
 "banca": "Cebraspe",
@@ -22925,6 +23986,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1530800
 },
 {
@@ -22943,6 +24007,23 @@
 "uf": "Alagoas",
 "total": 70,
 "b": 134200
+},
+{
+"arq": "a-sesa-es-13-c59",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Fisioterapeuta",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Fisioterapeuta",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_059_62.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1679600
 },
 {
 "arq": "a-unipampa-13-a81c5",
@@ -23160,6 +24241,23 @@
 "b": 1186600
 },
 {
+"arq": "a-tj-ro-2012-c21",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Psicólogo",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Psicólogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_021_33.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1658800
+},
+{
 "arq": "a-ebserh-18-medica-c40",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Médico, Infectologia",
 "banca": "Cebraspe",
@@ -23255,6 +24353,26 @@
 "uf": "Amazonas",
 "total": 20,
 "b": 516800
+},
+{
+"arq": "a-seduc-am2011-7a1b5",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Estatístico",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Estatístico",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_025_59.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 70,
+"bas": [
+"a-seduc-am2011-aa731"
+],
+"b": 1645600
 },
 {
 "arq": "a-stm-25-c2",
@@ -23447,6 +24565,25 @@
 "b": 286800
 },
 {
+"arq": "a-mp-13-temporario-9f331",
+"nome": "Cebraspe, 2013, Ministério do Planejamento, Orçamento e Gestão, Categoria Profissional 7: Técnico de nível superior V - GAB/UCP/CIII",
+"banca": "Cebraspe",
+"org": "Ministério do Planejamento, Orçamento e Gestão",
+"ano": 2013,
+"dt": "",
+"cargo": "Categoria Profissional 7: Técnico de nível superior V - GAB/UCP/CIII",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MP_13_TEMPORARIO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MP_13_TEMPORARIO/arquivos/MPOG13_007_12.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-mp-13-temporario-7f633"
+],
+"b": 1665200
+},
+{
 "arq": "a-pref-saoluis-16-c15",
 "nome": "Cebraspe, 2017, Prefeitura de São Luís, Professor Nível Superior/PNS-A, Língua Brasileira de Sinais",
 "banca": "Cebraspe",
@@ -23596,6 +24733,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-icmbio-14-8148b"
+],
 "b": 1620800
 },
 {
@@ -23846,6 +24986,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1528800
 },
 {
@@ -24137,6 +25280,23 @@
 "b": 1595200
 },
 {
+"arq": "a-tj-ro-2012-c14",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Estatístico",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Estatístico",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_014_21.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1657400
+},
+{
 "arq": "a-caesb-24-c12",
 "nome": "Cebraspe, 2025, Caesb (Saneamento do Distrito Federal), Analista de Sistemas de Saneamento, Químico",
 "banca": "Cebraspe",
@@ -24325,6 +25485,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mpu-13-c99f3"
+],
 "b": 1586200
 },
 {
@@ -24380,6 +25543,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1528400
 },
 {
@@ -24509,6 +25675,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-8f8c6"
+],
 "b": 1560400
 },
 {
@@ -24737,6 +25906,25 @@
 "b": 284000
 },
 {
+"arq": "a-seduc-ce-13-c7",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, História",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "História",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_007_17.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1668600
+},
+{
 "arq": "a-pc-pb-21-c11",
 "nome": "Cebraspe, 2022, Polícia Civil da Paraíba, Perito Oficial Odonto-legal, Geral",
 "banca": "Cebraspe",
@@ -24776,6 +25964,22 @@
 "a-tj-pa-25-servidor-74102"
 ],
 "b": 1212000
+},
+{
+"arq": "a-tc-df-13-tecnico-61b00",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Distrito Federal, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Distrito Federal",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TC_DF_13_TECNICO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_13_TECNICO/arquivos/TCDF14_CB1_01.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Distrito Federal",
+"total": 50,
+"b": 1683400
 },
 {
 "arq": "a-embrapa-24-o40002348",
@@ -25106,6 +26310,26 @@
 "b": 1032600
 },
 {
+"arq": "a-seduc-am2011-bacea",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Espanhol",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Professor - Espanhol",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_010_22.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 40,
+"bas": [
+"a-seduc-am2011-4ee9e"
+],
+"b": 1646000
+},
+{
 "arq": "a-pref-boa-vista-25-saude-c46",
 "nome": "Cebraspe, 2025, Prefeitura de Boa Vista, Assistente Técnico, Técnico em Imobilização Ortopédica",
 "banca": "Cebraspe",
@@ -25288,6 +26512,23 @@
 "a-sesau-al-21-281cb"
 ],
 "b": 263400
+},
+{
+"arq": "a-sesa-es-13-c55",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Biólogo",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Biólogo",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_055_56.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1679200
 },
 {
 "arq": "a-antt-23-1ad3e",
@@ -25478,6 +26719,23 @@
 "uf": "Acre",
 "total": 60,
 "b": 1167400
+},
+{
+"arq": "a-tce-ro-19-c4",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Direito",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Auditor de Controle Externo, Direito",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_004_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1690800
 },
 {
 "arq": "a-itaipu-23-96608",
@@ -25768,6 +27026,22 @@
 "b": 1165800
 },
 {
+"arq": "a-tre-ms-12-c6",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_CB_NM3_11.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 30,
+"b": 1661200
+},
+{
 "arq": "a-stm-25-3223d",
 "nome": "Cebraspe, 2025, Superior Tribunal Militar, Conhecimentos básicos, cargos 9 e 10",
 "banca": "Cebraspe",
@@ -25822,6 +27096,26 @@
 "a-pref-boa-vista-25-saude-cfc6e"
 ],
 "b": 493000
+},
+{
+"arq": "a-tj-al-12-servidor-c17",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Serviço Social",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Serviço Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_017_33.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1654000
 },
 {
 "arq": "a-see-16-df-c18-3",
@@ -25892,6 +27186,22 @@
 "b": 1579600
 },
 {
+"arq": "a-ancine-13-7874b",
+"nome": "Cebraspe, 2013, Agência Nacional do Cinema (Ancine), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Agência Nacional do Cinema (Ancine)",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANCINE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANCINE_13/arquivos/ANCINE13_CBNS1_01.pdf",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 60,
+"b": 1662200
+},
+{
 "arq": "a-univesp-25-pss-c7012",
 "nome": "Cebraspe, 2025, Universidade Virtual do Estado de São Paulo (Univesp), Área de atuação 2",
 "banca": "Cebraspe",
@@ -25925,6 +27235,43 @@
 "uf": "Nacional",
 "total": 40,
 "b": 1124000
+},
+{
+"arq": "a-seduc-am2011-faca3",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Ciências",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Professor - Ciências",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_004_11.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 40,
+"bas": [
+"a-seduc-am2011-4ee9e"
+],
+"b": 1646200
+},
+{
+"arq": "a-cnj-12-c10",
+"nome": "Cebraspe, 2012, Conselho Nacional de Justiça, Analista Judiciário, Apoio Especializado, Estatística",
+"banca": "Cebraspe",
+"org": "Conselho Nacional de Justiça",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/CNJ_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CNJ_12/arquivos/CNJ13_010_32.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 1647600
 },
 {
 "arq": "a-fub-25-c19",
@@ -26268,6 +27615,23 @@
 "b": 1602000
 },
 {
+"arq": "a-sesa-es-13-c6",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Crânio-Maxilo-Facial",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Crânio-Maxilo-Facial",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_006_06.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1679800
+},
+{
 "arq": "a-petrobras-21-ns-c7",
 "nome": "Cebraspe, 2022, Petrobras, Ciência de Dados",
 "banca": "Cebraspe",
@@ -26424,6 +27788,39 @@
 "a-pref-saoluis-16-c12-2"
 ],
 "b": 111000
+},
+{
+"arq": "a-tj-al-12-servidor-c11",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_CB2_04.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"b": 1652600
+},
+{
+"arq": "a-sesa-es-13-c25",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Intensivista Pediátrico",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Intensivista Pediátrico",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_025_25.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1672800
 },
 {
 "arq": "a-pref-cachoeiro-24-c14",
@@ -26807,6 +28204,39 @@
 "b": 328200
 },
 {
+"arq": "a-tj-ro-2012-c18",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Médico Clínico Geral",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Médico Clínico Geral",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_018_27.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1658000
+},
+{
+"arq": "a-see-al-13-de581",
+"nome": "Cebraspe, 2013, Secretaria de Educação de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEE_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEE_AL_13/arquivos/SEEAL13_CBNS04_01.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 1669400
+},
+{
 "arq": "a-pf-25-adm-c11",
 "nome": "Cebraspe, 2025, Polícia Federal, Psicólogo Clínico",
 "banca": "Cebraspe",
@@ -26961,6 +28391,40 @@
 "a-ebserh-18-assistencial-e5ce9"
 ],
 "b": 1094400
+},
+{
+"arq": "a-sesa-es-13-c67",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Laboratório",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Laboratório",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_067_74.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1681400
+},
+{
+"arq": "a-sesa-es-13-c63",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Psicólogo",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Psicólogo",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_063_68.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1680600
 },
 {
 "arq": "a-sesdf-multidisciplinar2010-fb511",
@@ -27267,6 +28731,23 @@
 "b": 279800
 },
 {
+"arq": "a-tj-ro-2012-c7",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Biblioteconomista",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Biblioteconomista",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_007_12.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1659800
+},
+{
 "arq": "a-depen-20-c5",
 "nome": "Cebraspe, 2021, Departamento Penitenciário Nacional (Depen), Especialista Federal em Assistência à Execução Penal, Psicologia",
 "banca": "Cebraspe",
@@ -27371,6 +28852,25 @@
 "b": 1066200
 },
 {
+"arq": "a-tce-es-13-analista-c5",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Ciências Contábeis",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Ciências Contábeis",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_005_09.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1684600
+},
+{
 "arq": "a-petrobras-23-ntj-c3",
 "nome": "Cebraspe, 2024, Petrobras, Logística de Transportes - Controle",
 "banca": "Cebraspe",
@@ -27430,6 +28930,43 @@
 "b": 479800
 },
 {
+"arq": "a-mp-ap-21-servidor-c3",
+"nome": "Cebraspe, 2021, Ministério Público do Amapá, Analista Ministerial, Tecnologia da Informação",
+"banca": "Cebraspe",
+"org": "Ministério Público do Amapá",
+"ano": 2021,
+"dt": "2021-08-25",
+"cargo": "Analista Ministerial, Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MP_AP_21_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MP_AP_21_SERVIDOR/arquivos/591_MPAP_003_MATRIZ.PDF",
+"car": "Ministério Público: servidores",
+"uf": "Amapá",
+"total": 30,
+"b": 1691400
+},
+{
+"arq": "a-tj-ce-13-servidor-c7",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  engenharia civil",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista judiciário  técnico-administrativa  engenharia civil",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_007_15.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
+"b": 1687200
+},
+{
 "arq": "a-mp-to-24-servidor-c3",
 "nome": "Cebraspe, 2024, Ministério Público do Tocantins, Analista Ministerial Especializado, Administração e Segurança de Redes",
 "banca": "Cebraspe",
@@ -27468,6 +29005,23 @@
 "a-sesau-al-21-281cb"
 ],
 "b": 265400
+},
+{
+"arq": "a-sesa-es-13-c34",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Oftalmologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Oftalmologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_034_34.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1674600
 },
 {
 "arq": "a-pge-rn-26-e3212",
@@ -27714,6 +29268,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1528000
 },
 {
@@ -27973,6 +29530,22 @@
 "b": 1625000
 },
 {
+"arq": "a-saeb-12-sei-91a41",
+"nome": "Cebraspe, 2012, Superintendência de Estudos Econômicos e Sociais da Bahia (SEI), Área de atuação III",
+"banca": "Cebraspe",
+"org": "Superintendência de Estudos Econômicos e Sociais da Bahia (SEI)",
+"ano": 2012,
+"dt": "",
+"cargo": "Área de atuação III",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEI",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEI/arquivos/SAEBSEI12_003_05.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 70,
+"b": 1649400
+},
+{
 "arq": "a-see-pe-22-educacao-basica-68925",
 "nome": "Cebraspe, 2022, Secretaria de Educação de Pernambuco, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -28007,6 +29580,22 @@
 "a-pc-pb-21-3df3e"
 ],
 "b": 221000
+},
+{
+"arq": "a-seger-es-12-852bf",
+"nome": "Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Ciências Econômicas",
+"banca": "Cebraspe",
+"org": "Secretaria de Gestão e Recursos Humanos do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista, Ciências Econômicas",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEGER_ES_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEGER_ES_12/arquivos/SEGER13_003_06.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1651600
 },
 {
 "arq": "a-fub-25-c14",
@@ -28318,6 +29907,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
 "total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
 "b": 1604000
 },
 {
@@ -28377,6 +29969,25 @@
 "uf": "Nacional",
 "total": 20,
 "b": 1130800
+},
+{
+"arq": "a-tj-ce-13-servidor-c12",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Técnico judiciário  técnico-administrativa  desenho auxiliado por computador",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico judiciário  técnico-administrativa  desenho auxiliado por computador",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_012_31.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-6fe7a"
+],
+"b": 1685800
 },
 {
 "arq": "a-tj-se-14-servidor-c16",
@@ -29334,6 +30945,22 @@
 "b": 146200
 },
 {
+"arq": "a-sedu-es-12-professor-1abe8",
+"nome": "Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Matemática",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Matemática",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR/arquivos/SEDUES12_007_18.pdf",
+"car": "Educação",
+"uf": "Espírito Santo",
+"total": 60,
+"b": 1650600
+},
+{
 "arq": "a-slu-df-19-c14",
 "nome": "Cebraspe, 2019, Serviço de Limpeza Urbana do Distrito Federal, Analista de Gestão de Resíduos Sólidos, Engenharia Mecânica",
 "banca": "Cebraspe",
@@ -29408,6 +31035,23 @@
 "uf": "Piauí",
 "total": 50,
 "b": 1038400
+},
+{
+"arq": "a-sesa-es-13-c16",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Fisiatra",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Fisiatra",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_016_16.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1671000
 },
 {
 "arq": "a-uncisal-26-c14",
@@ -29779,6 +31423,23 @@
 "b": 1636600
 },
 {
+"arq": "a-sesa-es-13-c33",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nutrólogo",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Nutrólogo",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_033_33.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1674400
+},
+{
 "arq": "a-seduc-al-21-c13",
 "nome": "Cebraspe, 2021, Secretaria de Educação de Alagoas, Professor, Matemática",
 "banca": "Cebraspe",
@@ -30059,6 +31720,22 @@
 "b": 1175000
 },
 {
+"arq": "a-seduc-ce-13-c10",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_010_25.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"b": 1666800
+},
+{
 "arq": "a-ager-mt-23-c10",
 "nome": "Cebraspe, 2023, Agência Reguladora de Mato Grosso (Ager), Analista Regulador, Engenharia Sanitária",
 "banca": "Cebraspe",
@@ -30131,6 +31808,22 @@
 "a-embrapa-24-d3424"
 ],
 "b": 450800
+},
+{
+"arq": "a-al-es2011-436e1",
+"nome": "Cebraspe, 2011, Assembleia Legislativa do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Assembleia Legislativa do Espírito Santo",
+"ano": 2011,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/al_es2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/al_es2011/arquivos/ALES11_CBNM3_01.pdf",
+"car": "Poder Legislativo",
+"uf": "Espírito Santo",
+"total": 25,
+"b": 1643200
 },
 {
 "arq": "a-dprf-12-administrativo-15157",
@@ -30227,6 +31920,23 @@
 "a-stj-24-c1"
 ],
 "b": 1179000
+},
+{
+"arq": "a-tj-ro-2012-c6",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Assistente Social",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Assistente Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_006_10.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1659600
 },
 {
 "arq": "a-sesau-al-26-c11",
@@ -30711,6 +32421,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mdic-13-c2"
+],
 "b": 1577000
 },
 {
@@ -30911,6 +32624,23 @@
 "a-cagepa-24-1865e"
 ],
 "b": 378600
+},
+{
+"arq": "a-sesa-es-13-c9",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Plástico",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Plástico",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_009_09.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1682600
 },
 {
 "arq": "a-pref-sao-cristovao-se-19-prof-c2",
@@ -31795,7 +33525,45 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ancine-13-7874b"
+],
 "b": 1554000
+},
+{
+"arq": "a-tre-ms-12-c6-2",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_006_13.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"bas": [
+"a-tre-ms-12-c6"
+],
+"b": 1661400
+},
+{
+"arq": "a-seger-es-12-8816c",
+"nome": "Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Gestão e Recursos Humanos do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEGER_ES_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEGER_ES_12/arquivos/SEGER13_CB1_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Espírito Santo",
+"total": 30,
+"b": 1651800
 },
 {
 "arq": "a-ebserh-18-assistencial-c10",
@@ -31998,9 +33766,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1601600
 },
 {
@@ -32086,6 +33851,23 @@
 "uf": "Nacional",
 "total": 100,
 "b": 1604200
+},
+{
+"arq": "a-saeb-12-semainema-c1-7",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 2: Conservação de Biodiversidade",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Meio Ambiente e Recursos Hídricos - Tema 2: Conservação de Biodiversidade",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_002_03.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 40,
+"b": 1649800
 },
 {
 "arq": "a-embrapa-24-o40001494-2",
@@ -32540,6 +34322,22 @@
 "b": 1202400
 },
 {
+"arq": "a-tj-al-12-servidor-c18",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_CB3_06.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"b": 1654200
+},
+{
 "arq": "a-embrapa-24-o40000361",
 "nome": "Cebraspe, 2025, Embrapa, Pesquisador",
 "banca": "Cebraspe",
@@ -32716,6 +34514,26 @@
 "a-emap-18-e5ce9"
 ],
 "b": 168800
+},
+{
+"arq": "a-tj-al-12-servidor-c6",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Comunicação Social",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Comunicação Social",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_006_11.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1655800
 },
 {
 "arq": "a-agepar-pr-26-c6",
@@ -32972,9 +34790,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1598800
 },
 {
@@ -33012,6 +34827,23 @@
 "uf": "Nacional",
 "total": 50,
 "b": 1114000
+},
+{
+"arq": "a-mpe-to-12-promotor-9b640",
+"nome": "Cebraspe, 2012, Ministério Público do Tocantins, Promotor de Justiça",
+"banca": "Cebraspe",
+"org": "Ministério Público do Tocantins",
+"ano": 2012,
+"dt": "",
+"cargo": "Promotor de Justiça",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPE_TO_12_PROMOTOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPE_TO_12_PROMOTOR/arquivos/MPETO12_001_01.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Tocantins",
+"total": 100,
+"b": 1649200
 },
 {
 "arq": "a-tce-ac-24-395e1",
@@ -33082,6 +34914,23 @@
 "b": 1107000
 },
 {
+"arq": "a-sesa-es-13-c40",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Pediatra",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Pediatra",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_040_40.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1676000
+},
+{
 "arq": "a-seduc-al-21-c5",
 "nome": "Cebraspe, 2021, Secretaria de Educação de Alagoas, Professor, Biologia",
 "banca": "Cebraspe",
@@ -33116,9 +34965,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1601200
 },
 {
@@ -33179,6 +35025,23 @@
 "a-stj-24-960c9"
 ],
 "b": 386600
+},
+{
+"arq": "a-tj-ro-2012-c12",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Engenheiro Eletricista",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Engenheiro Eletricista",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_012_19.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1657200
 },
 {
 "arq": "a-embrapa-24-o40000134",
@@ -33589,6 +35452,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1545200
 },
 {
@@ -33666,7 +35532,30 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ancine-13-7874b"
+],
 "b": 1553800
+},
+{
+"arq": "a-mme-12-temporario-c5",
+"nome": "Cebraspe, 2012, Ministério de Minas e Energia, Assistente Administrativo",
+"banca": "Cebraspe",
+"org": "Ministério de Minas e Energia",
+"ano": 2012,
+"dt": "",
+"cargo": "Assistente Administrativo",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/MME_12_TEMPORARIO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MME_12_TEMPORARIO/arquivos/MME13_005_08.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"bas": [
+"a-mme-12-temporario-1b31e"
+],
+"b": 1648400
 },
 {
 "arq": "a-anac-12-f81f5",
@@ -33736,6 +35625,22 @@
 "uf": "Nacional",
 "total": 30,
 "b": 1195800
+},
+{
+"arq": "a-tj-al-12-servidor-c19",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_CB4_09.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"b": 1654600
 },
 {
 "arq": "a-pc-ma-17-apc-c3-2",
@@ -34257,6 +36162,43 @@
 "b": 258200
 },
 {
+"arq": "a-tj-al-12-servidor-c10",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Engenharia",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Engenharia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_010_19.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1652400
+},
+{
+"arq": "a-unipampa-13-fdbcf",
+"nome": "Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Médico Veterinário",
+"banca": "Cebraspe",
+"org": "Universidade Federal do Pampa (Unipampa)",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico Veterinário",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/UNIPAMPA_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNIPAMPA_13/arquivos/UNIPAMPA13_019_19.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Rio Grande do Sul",
+"total": 70,
+"b": 1689000
+},
+{
 "arq": "a-embrapa-24-o40002408",
 "nome": "Cebraspe, 2025, Embrapa, Pesquisador",
 "banca": "Cebraspe",
@@ -34495,6 +36437,23 @@
 "b": 1607600
 },
 {
+"arq": "a-pefo-al-13-c10",
+"nome": "Cebraspe, 2013, Perícia Oficial de Alagoas, Perito Criminal, Física",
+"banca": "Cebraspe",
+"org": "Perícia Oficial de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Perito Criminal, Física",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/PEFO_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PEFO_AL_13/arquivos/POAL13_010_14.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 70,
+"b": 1666400
+},
+{
 "arq": "a-fub-22-c2",
 "nome": "Cebraspe, 2022, Fundação Universidade de Brasília (FUB), Arquiteto e Urbanista",
 "banca": "Cebraspe",
@@ -34682,6 +36641,23 @@
 "b": 1175600
 },
 {
+"arq": "a-sesa-es-13-c68",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Necrópsia",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Necrópsia",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_068_75.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1681600
+},
+{
 "arq": "a-ebserh-18-medica-c74",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Médico, Psiquiatria",
 "banca": "Cebraspe",
@@ -34844,6 +36820,23 @@
 "b": 1615800
 },
 {
+"arq": "a-tj-ro-2012-c20",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Pedagogo",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Pedagogo",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_020_31.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1658600
+},
+{
 "arq": "a-ebserh-18-medica-c37",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Médico, Hematologia e Hemoterapia Pediátrica",
 "banca": "Cebraspe",
@@ -34990,6 +36983,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-c6"
+],
 "b": 1561200
 },
 {
@@ -35308,6 +37304,23 @@
 "b": 297200
 },
 {
+"arq": "a-mp-ap-21-servidor-c4",
+"nome": "Cebraspe, 2021, Ministério Público do Amapá, Técnico Ministerial, Auxiliar Administrativo",
+"banca": "Cebraspe",
+"org": "Ministério Público do Amapá",
+"ano": 2021,
+"dt": "2021-08-25",
+"cargo": "Técnico Ministerial, Auxiliar Administrativo",
+"nivel": "Médio",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MP_AP_21_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MP_AP_21_SERVIDOR/arquivos/591_MPAP_004_MATRIZ.PDF",
+"car": "Ministério Público: servidores",
+"uf": "Amapá",
+"total": 30,
+"b": 1691600
+},
+{
 "arq": "a-mcti-insa-24-9f7b7",
 "nome": "Cebraspe, 2025, Instituto Nacional do Semiárido (Insa), Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -35380,6 +37393,23 @@
 "a-pref-estancia-21-se-6d4d9"
 ],
 "b": 295000
+},
+{
+"arq": "a-mpe-pi-12-promotor-9b640",
+"nome": "Cebraspe, 2012, Ministério Público do Piauí, Promotor de Justiça",
+"banca": "Cebraspe",
+"org": "Ministério Público do Piauí",
+"ano": 2012,
+"dt": "",
+"cargo": "Promotor de Justiça",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPE_PI_12_PROMOTOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPE_PI_12_PROMOTOR/arquivos/MPEPI12_001_01.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Piauí",
+"total": 100,
+"b": 1649000
 },
 {
 "arq": "a-arsal-26-c2",
@@ -35808,6 +37838,26 @@
 "b": 217600
 },
 {
+"arq": "a-tj-al-12-servidor-c7",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Contabilidade",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Contabilidade",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_007_13.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1656000
+},
+{
 "arq": "a-al-ce-20-c10",
 "nome": "Cebraspe, 2022, Assembleia Legislativa do Ceará, Analista Legislativo, Engenharia Civil",
 "banca": "Cebraspe",
@@ -35883,6 +37933,23 @@
 "uf": "Distrito Federal",
 "total": 50,
 "b": 1068200
+},
+{
+"arq": "a-sesa-es-13-c32",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Neurologista, Neurologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Neurologista, Neurologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_032_32.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1674200
 },
 {
 "arq": "a-pref-boa-vista-25-saude-c4",
@@ -36363,6 +38430,26 @@
 "b": 301800
 },
 {
+"arq": "a-correios2011-e680f",
+"nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Letras",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Correios e Telégrafos (Correios)",
+"ano": 2011,
+"dt": "",
+"cargo": "Analista de Correios, Letras",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CORREIOS2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_026_77.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-correios2011-c26"
+],
+"b": 1644600
+},
+{
 "arq": "a-aeb-24-e69a2",
 "nome": "Cebraspe, 2025, Agência Espacial Brasileira, Conhecimentos básicos, cargos 2, 3 e 4",
 "banca": "Cebraspe",
@@ -36377,6 +38464,23 @@
 "uf": "Nacional",
 "total": 20,
 "b": 1203800
+},
+{
+"arq": "a-sesa-es-13-c1",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Alergista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Alergista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_001_01.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1669600
 },
 {
 "arq": "a-iff-18-tecnico-9992e",
@@ -36809,9 +38913,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ebc2011-c4-2"
-],
 "b": 1515200
 },
 {
@@ -37053,6 +39154,23 @@
 "uf": "Rondônia",
 "total": 30,
 "b": 238200
+},
+{
+"arq": "a-sesa-es-13-c53",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Supervisor",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Supervisor",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_053_53.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1678800
 },
 {
 "arq": "a-tce-pr-24-auditor-c5",
@@ -37842,6 +39960,9 @@
 "car": "Agências reguladoras",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ancine-13-7874b"
+],
 "b": 1554200
 },
 {
@@ -37902,6 +40023,23 @@
 "a-stj-18-6a956"
 ],
 "b": 136800
+},
+{
+"arq": "a-sesa-es-13-c35",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Hematologista, Hematologia e Hemoterapia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Hematologista, Hematologia e Hemoterapia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_035_35.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1674800
 },
 {
 "arq": "a-dataprev-23-c13",
@@ -38028,6 +40166,23 @@
 "b": 120000
 },
 {
+"arq": "a-sesa-es-13-c12",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Clínico Geral",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Clínico Geral",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_012_12.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1670200
+},
+{
 "arq": "a-embrapa-24-o40006388",
 "nome": "Cebraspe, 2025, Embrapa, Analista",
 "banca": "Cebraspe",
@@ -38116,9 +40271,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1601400
 },
 {
@@ -38233,6 +40385,23 @@
 "b": 1168000
 },
 {
+"arq": "a-tj-es-13-notarios-fbb33",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Espírito Santo, Notários e registradores (provimento)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Notários e registradores (provimento)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_ES_13_NOTARIOS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_ES_13_NOTARIOS/arquivos/TJESPROV13_001_01.pdf",
+"car": "Cartórios",
+"uf": "Espírito Santo",
+"total": 100,
+"b": 1687400
+},
+{
 "arq": "a-see-16-df-c10-3",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -38283,6 +40452,22 @@
 "uf": "Paraná",
 "total": 32,
 "b": 1506600
+},
+{
+"arq": "a-tre-ms-12-c5",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_CB_NM2_08.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 30,
+"b": 1661000
 },
 {
 "arq": "a-pref-cachoeiro-24-c25",
@@ -38696,9 +40881,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1598600
 },
 {
@@ -38924,6 +41106,23 @@
 "b": 531200
 },
 {
+"arq": "a-fnde-12-c1",
+"nome": "Cebraspe, 2012, Fundo Nacional de Desenvolvimento da Educação (FNDE), Especialista em Financiamento e Execução de Programas e Projetos Educacionais",
+"banca": "Cebraspe",
+"org": "Fundo Nacional de Desenvolvimento da Educação (FNDE)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Financiamento e Execução de Programas e Projetos Educacionais",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FNDE_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FNDE_12/arquivos/FNDE12_001_01.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 120,
+"b": 1647800
+},
+{
 "arq": "a-see-16-df-c37",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Cargo a ler",
 "banca": "Cebraspe",
@@ -38958,6 +41157,26 @@
 "a-trt7-17-analista-tecnico-c5-2"
 ],
 "b": 119800
+},
+{
+"arq": "a-fub-2013-c2",
+"nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Analista de Tecnologia da Informação",
+"banca": "Cebraspe",
+"org": "Fundação Universidade de Brasília (FUB)",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista de Tecnologia da Informação",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FUB_2013",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUB_2013/arquivos/FUB13_002_04.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-fub-2013-a0960"
+],
+"b": 1664600
 },
 {
 "arq": "a-trf1-17-servidor-c6",
@@ -39068,6 +41287,26 @@
 "a-mp-13-temporario-7f633"
 ],
 "b": 1578400
+},
+{
+"arq": "a-tj-ro-2012-c3",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Analista de Sistemas - Suporte",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Analista de Sistemas - Suporte",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_003_05.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"bas": [
+"a-tj-ro-2012-41d8e"
+],
+"b": 1659200
 },
 {
 "arq": "a-trt8-15-c14",
@@ -39222,6 +41461,26 @@
 "a-abin-17-c2-11"
 ],
 "b": 130400
+},
+{
+"arq": "a-tj-ce-13-servidor-c5",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  ciências contábeis",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista judiciário  técnico-administrativa  ciências contábeis",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_005_11.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
+"b": 1686600
 },
 {
 "arq": "a-fub-2013-c6",
@@ -40022,6 +42281,22 @@
 "b": 1574000
 },
 {
+"arq": "a-seger-es-12-c4",
+"nome": "Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Gestão e Recursos Humanos do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEGER_ES_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEGER_ES_12/arquivos/SEGER13_CB2_04.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Espírito Santo",
+"total": 30,
+"b": 1652000
+},
+{
 "arq": "a-tcu-15-aufc-c2",
 "nome": "Cebraspe, 2015, Tribunal de Contas da União, Auditor Fereral de Controle Externo, Controle Externo, Controle Externo - Orientação: Tecnologia da Informação",
 "banca": "Cebraspe",
@@ -40502,6 +42777,23 @@
 "b": 307400
 },
 {
+"arq": "a-tj-pi-13-notarios-f8a8d",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Piauí, Notários e registradores (remoção)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Piauí",
+"ano": 2013,
+"dt": "",
+"cargo": "Notários e registradores (remoção)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_PI_13_NOTARIOS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_PI_13_NOTARIOS/arquivos/TJPIREM13_002_06.pdf",
+"car": "Cartórios",
+"uf": "Piauí",
+"total": 100,
+"b": 1687800
+},
+{
 "arq": "a-ms-13-c1",
 "nome": "Cebraspe, 2013, Ministério da Saúde, Analista Técnico Administrativo PGPE 1",
 "banca": "Cebraspe",
@@ -40957,6 +43249,23 @@
 "b": 1556400
 },
 {
+"arq": "a-sesa-es-13-c10",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Torácico",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Torácico",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_010_10.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1669800
+},
+{
 "arq": "a-tce-mg-25-c10",
 "nome": "Cebraspe, 2026, Tribunal de Contas de Minas Gerais, Médico",
 "banca": "Cebraspe",
@@ -41100,6 +43409,23 @@
 "uf": "Espírito Santo",
 "total": 20,
 "b": 1127000
+},
+{
+"arq": "a-sesa-es-13-c71",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Radiologia",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Radiologia",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_071_78.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1682200
 },
 {
 "arq": "a-detran-al-26-c4",
@@ -41303,6 +43629,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1530000
 },
 {
@@ -41485,6 +43814,22 @@
 "b": 1508200
 },
 {
+"arq": "a-seger-es-12-0a5d3",
+"nome": "Cebraspe, 2012, Secretaria de Gestão e Recursos Humanos do Espírito Santo, Especialista, Administração",
+"banca": "Cebraspe",
+"org": "Secretaria de Gestão e Recursos Humanos do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista, Administração",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEGER_ES_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEGER_ES_12/arquivos/SEGER13_001_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1651200
+},
+{
 "arq": "a-trt17-13-c9",
 "nome": "Cebraspe, 2013, Tribunal Regional do Trabalho da 17ª Região, Analista Judiciário, Apoio Especializado, Psicologia",
 "banca": "Cebraspe",
@@ -41629,6 +43974,23 @@
 "a-sesau-al-21-c6ae7"
 ],
 "b": 266000
+},
+{
+"arq": "a-sesa-es-13-c46",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Reumatologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Reumatologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_046_46.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1677200
 },
 {
 "arq": "a-trt7-17-analista-tecnico-c8",
@@ -41926,6 +44288,22 @@
 "b": 1135000
 },
 {
+"arq": "a-tj-ro-2012-c23",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Técnico Judiciário",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Judiciário",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_023_37.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 50,
+"b": 1659000
+},
+{
 "arq": "a-pref-saoluis-16-c9",
 "nome": "Cebraspe, 2017, Prefeitura de São Luís, Professor Nível Superior/PNS-A, Língua Inglesa",
 "banca": "Cebraspe",
@@ -42056,6 +44434,25 @@
 "a-univesp-25-pss-6635e"
 ],
 "b": 458600
+},
+{
+"arq": "a-seduc-ce-13-c4",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Filosofia",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Filosofia",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_004_09.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1668200
 },
 {
 "arq": "a-pref-saoluis-16-c11",
@@ -42280,6 +44677,23 @@
 "b": 1606200
 },
 {
+"arq": "a-sesa-es-13-c14",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Endocrinologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Endocrinologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_014_14.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1670600
+},
+{
 "arq": "a-inoversasul-24-c16",
 "nome": "Cebraspe, 2025, Fundação InoversaSul, Professor de Geografia, Anos Finais",
 "banca": "Cebraspe",
@@ -42298,6 +44712,23 @@
 "a-inoversasul-24-03f1c"
 ],
 "b": 394000
+},
+{
+"arq": "a-sesa-es-13-c45",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Radiologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Radiologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_045_45.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1677000
 },
 {
 "arq": "a-cnj-24-c1",
@@ -42491,6 +44922,25 @@
 "b": 1155600
 },
 {
+"arq": "a-seduc-ce-13-c11",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Matemática",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Matemática",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_011_28.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1667000
+},
+{
 "arq": "a-pc-pb-21-5cbed",
 "nome": "Cebraspe, 2022, Polícia Civil da Paraíba, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -42567,6 +45017,23 @@
 "b": 1224800
 },
 {
+"arq": "a-see-al-13-c9",
+"nome": "Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Fisica",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Professor Fisica",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEE_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEE_AL_13/arquivos/SEEAL13_009_18.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 1669200
+},
+{
 "arq": "a-mec-14-temporario-2be9b",
 "nome": "Cebraspe, 2014, Ministério da Educação, Posto de Trabalho 7: Especialista em Processos de Negócios",
 "banca": "Cebraspe",
@@ -42581,6 +45048,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1621400
 },
 {
@@ -42685,6 +45155,23 @@
 "b": 499400
 },
 {
+"arq": "a-sesa-es-13-c38",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Otorrinolaringologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Otorrinolaringologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_038_38.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1675400
+},
+{
 "arq": "a-finep-23-c2",
 "nome": "Cebraspe, 2024, Finep, Analista, Crédito, Finanças e Orçamento",
 "banca": "Cebraspe",
@@ -42737,6 +45224,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1531000
 },
 {
@@ -42796,6 +45286,26 @@
 "a-sebrae-26-pse-2-d585e"
 ],
 "b": 509600
+},
+{
+"arq": "a-mme-12-temporario-c6",
+"nome": "Cebraspe, 2012, Ministério de Minas e Energia, Assistente Financeiro",
+"banca": "Cebraspe",
+"org": "Ministério de Minas e Energia",
+"ano": 2012,
+"dt": "",
+"cargo": "Assistente Financeiro",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/MME_12_TEMPORARIO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MME_12_TEMPORARIO/arquivos/MME13_006_11.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"bas": [
+"a-mme-12-temporario-1b31e"
+],
+"b": 1648600
 },
 {
 "arq": "a-pref-camacari-ba-23-c5",
@@ -43093,6 +45603,22 @@
 "b": 464200
 },
 {
+"arq": "a-suframa-13-394da",
+"nome": "Cebraspe, 2013, Superintendência da Zona Franca de Manaus (Suframa), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Superintendência da Zona Franca de Manaus (Suframa)",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SUFRAMA_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SUFRAMA_13/arquivos/SUFRAMA14_CB1_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1683000
+},
+{
 "arq": "a-anac-23-129f7",
 "nome": "Cebraspe, 2024, Agência Nacional de Aviação Civil (Anac), Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -43107,6 +45633,26 @@
 "uf": "Nacional",
 "total": 50,
 "b": 1159800
+},
+{
+"arq": "a-mpu-13-2-c21",
+"nome": "Cebraspe, 2013, Ministério Público da União, Analista do MPU, Perícia, Engenharia Mecânica",
+"banca": "Cebraspe",
+"org": "Ministério Público da União",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista do MPU, Perícia, Engenharia Mecânica",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPU_13_2",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPU_13_2/arquivos/MPU13_021_44.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-mpu-13-2-88cda"
+],
+"b": 1665600
 },
 {
 "arq": "a-pref-boa-vista-25-saude-c13",
@@ -43183,6 +45729,23 @@
 "a-ansa-26-05966"
 ],
 "b": 527400
+},
+{
+"arq": "a-tj-pi-13-notarios-5de72",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Piauí, Notários e registradores (provimento)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Piauí",
+"ano": 2013,
+"dt": "",
+"cargo": "Notários e registradores (provimento)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_PI_13_NOTARIOS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_PI_13_NOTARIOS/arquivos/TJPIPROV13_001_01.pdf",
+"car": "Cartórios",
+"uf": "Piauí",
+"total": 100,
+"b": 1687600
 },
 {
 "arq": "a-stm-25-c1",
@@ -43299,6 +45862,23 @@
 "a-mcti-insa-24-9f7b7"
 ],
 "b": 414800
+},
+{
+"arq": "a-saeb-12-semainema-c2-2",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Técnico em Meio Ambiente e Recursos Hídricos",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico em Meio Ambiente e Recursos Hídricos",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_008_16.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 40,
+"b": 1650200
 },
 {
 "arq": "a-tre-rj-12-c4",
@@ -43447,6 +46027,23 @@
 "uf": "Pernambuco",
 "total": 25,
 "b": 1142000
+},
+{
+"arq": "a-correios2011-c5f7a",
+"nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Engenharia, Engenharia Elétrica",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Correios e Telégrafos (Correios)",
+"ano": 2011,
+"dt": "",
+"cargo": "Analista de Correios, Engenharia, Engenharia Elétrica",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CORREIOS2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_013_40.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1644400
 },
 {
 "arq": "a-tre-ba-17-c12-2",
@@ -43772,6 +46369,23 @@
 "b": 443800
 },
 {
+"arq": "a-saeb-12-semainema-c1-8",
+"nome": "Cebraspe, 2012, Secretaria da Administração da Bahia (Saeb), Especialista em Meio Ambiente e Recursos Hídricos - Tema 1: Ordenamento de Recursos Florestais",
+"banca": "Cebraspe",
+"org": "Secretaria da Administração da Bahia (Saeb)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Meio Ambiente e Recursos Hídricos - Tema 1: Ordenamento de Recursos Florestais",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SAEB_12_SEMAINEMA/arquivos/SAEBSEMA12_001_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Bahia",
+"total": 40,
+"b": 1650000
+},
+{
 "arq": "a-iphan-18-c2",
 "nome": "Cebraspe, 2018, Iphan, Técnico I, Área 11",
 "banca": "Cebraspe",
@@ -43822,6 +46436,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1545000
 },
 {
@@ -43858,6 +46475,22 @@
 "b": 1513600
 },
 {
+"arq": "a-tre-rj-12-c10",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral do Rio de Janeiro, Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral do Rio de Janeiro",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_RJ_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_RJ_12/arquivos/TRERJ12_010_27.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rio de Janeiro",
+"total": 120,
+"b": 1661600
+},
+{
 "arq": "a-ipaam-25-c14",
 "nome": "Cebraspe, 2026, Instituto de Proteção Ambiental do Amazonas (Ipaam), Analista Ambiental, Geografia",
 "banca": "Cebraspe",
@@ -43891,6 +46524,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-bacen-13-analista-tecnico-8f8c6"
+],
 "b": 1560800
 },
 {
@@ -43927,6 +46563,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1622600
 },
 {
@@ -43979,6 +46618,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1530600
 },
 {
@@ -44032,9 +46674,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-ebc2011-c4-2"
-],
 "b": 1515400
 },
 {
@@ -44187,6 +46826,22 @@
 "a-codevasf-24-9f7b7"
 ],
 "b": 1178000
+},
+{
+"arq": "a-mme-12-temporario-1b31e",
+"nome": "Cebraspe, 2012, Ministério de Minas e Energia, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Ministério de Minas e Energia",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/MME_12_TEMPORARIO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MME_12_TEMPORARIO/arquivos/MME13_CBNM_03.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1648200
 },
 {
 "arq": "a-dpdf-20-analista-129f7",
@@ -44429,6 +47084,23 @@
 "b": 1505200
 },
 {
+"arq": "a-tj-ro-2012-c16",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Matemático",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Matemático",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_016_24.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1657600
+},
+{
 "arq": "a-see-16-df-c4-2",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -44544,6 +47216,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1544800
 },
 {
@@ -45001,6 +47676,40 @@
 "b": 372800
 },
 {
+"arq": "a-sesa-es-13-c62",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Odontólogo Cirurgião Bucomaxilofacial",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Odontólogo Cirurgião Bucomaxilofacial",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_062_67.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1680400
+},
+{
+"arq": "a-sesa-es-13-c4",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cardiologista, Cardiologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cardiologista, Cardiologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_004_04.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1675800
+},
+{
 "arq": "a-antt-13-c6",
 "nome": "Cebraspe, 2013, Agência Nacional de Transportes Terrestres (ANTT), Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -45257,6 +47966,23 @@
 "b": 1120600
 },
 {
+"arq": "a-sesa-es-13-c7",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Geral",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Geral",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_007_07.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1682000
+},
+{
 "arq": "a-embrapa-24-o40002449",
 "nome": "Cebraspe, 2025, Embrapa, Técnico",
 "banca": "Cebraspe",
@@ -45380,6 +48106,22 @@
 "uf": "Alagoas",
 "total": 70,
 "b": 548600
+},
+{
+"arq": "a-seduc-ce-13-c14",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_CBNS1_01.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 30,
+"b": 1667600
 },
 {
 "arq": "a-pefo-al-13-c5",
@@ -45531,6 +48273,23 @@
 "a-embrapa-24-28eb5"
 ],
 "b": 440200
+},
+{
+"arq": "a-sesa-es-13-c43",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Psiquiatra",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Psiquiatra",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_043_43.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1676600
 },
 {
 "arq": "a-pref-camacari-ba-23-c24",
@@ -45989,6 +48748,26 @@
 "b": 1541200
 },
 {
+"arq": "a-seduc-am2011-16516",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Física",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Professor - Física",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_012_26.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 40,
+"bas": [
+"a-seduc-am2011-4ee9e"
+],
+"b": 1645200
+},
+{
 "arq": "a-stj2012-c1",
 "nome": "Cebraspe, 2012, Superior Tribunal de Justiça, Analista Judiciário, Apoio Especializado, Biblioteconomia",
 "banca": "Cebraspe",
@@ -46316,6 +49095,23 @@
 "b": 1147800
 },
 {
+"arq": "a-trf2-12-juiz-9b640",
+"nome": "Cebraspe, 2012, Tribunal Regional Federal da 2ª Região, Juiz Substituto",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Federal da 2ª Região",
+"ano": 2012,
+"dt": "",
+"cargo": "Juiz Substituto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRF2_12_JUIZ",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRF2_12_JUIZ/arquivos/TRF2R12_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 100,
+"b": 1661800
+},
+{
 "arq": "a-see-pe-22-especial-musica-c1",
 "nome": "Cebraspe, 2023, Secretaria de Educação de Pernambuco, Professor Braillista",
 "banca": "Cebraspe",
@@ -46334,6 +49130,26 @@
 "a-see-pe-22-especial-musica-129f7"
 ],
 "b": 1135800
+},
+{
+"arq": "a-tj-al-12-servidor-c9",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Enfermagem",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Enfermagem",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_009_17.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1656400
 },
 {
 "arq": "a-mpu-13-2-c20",
@@ -46369,6 +49185,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Mato Grosso do Sul",
 "total": 40,
+"bas": [
+"a-tre-ms-12-c5"
+],
 "b": 1550800
 },
 {
@@ -46385,6 +49204,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1531200
 },
 {
@@ -46741,6 +49563,22 @@
 "b": 1557600
 },
 {
+"arq": "a-banco-da-amazonia-12-983c3",
+"nome": "Cebraspe, 2012, Banco da Amazônia, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco da Amazônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12/arquivos/BASA12_CB_NS2_04.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 50,
+"b": 1647000
+},
+{
 "arq": "a-apex-brasil-22-2-c1",
 "nome": "Cebraspe, 2022, ApexBrasil, Comunicação",
 "banca": "Cebraspe",
@@ -46923,6 +49761,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-icmbio-14-8148b"
+],
 "b": 1621000
 },
 {
@@ -47279,6 +50120,25 @@
 "b": 1118800
 },
 {
+"arq": "a-tj-al-12-servidor-c18-2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Auxiliar Judiciário",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Auxiliar Judiciário",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_018_35.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c18"
+],
+"b": 1654400
+},
+{
 "arq": "a-fub-2013-c26",
 "nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -47313,6 +50173,25 @@
 "a-politec-ro-22-c6"
 ],
 "b": 226600
+},
+{
+"arq": "a-fub-2013-c10",
+"nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Físico",
+"banca": "Cebraspe",
+"org": "Fundação Universidade de Brasília (FUB)",
+"ano": 2013,
+"dt": "",
+"cargo": "Físico",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FUB_2013",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUB_2013/arquivos/FUB13_010_16.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-fub-2013-e05a3"
+],
+"b": 1664400
 },
 {
 "arq": "a-pref-saoluis-16-c8",
@@ -47920,6 +50799,26 @@
 "b": 335000
 },
 {
+"arq": "a-tj-al-12-servidor-c11-3",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Judiciária",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Judiciária",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_011_21.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11-2"
+],
+"b": 1653000
+},
+{
 "arq": "a-pref-estancia-21-se-c23",
 "nome": "Cebraspe, 2023, Prefeitura de Estância, Técnico Municipal de Nível Superior, Cirurgia Odontopediátrica",
 "banca": "Cebraspe",
@@ -47974,6 +50873,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1545400
 },
 {
@@ -48227,6 +51129,26 @@
 "b": 1207600
 },
 {
+"arq": "a-cbmdfcomplementar-saude2011-c14",
+"nome": "Cebraspe, 2011, Corpo de Bombeiros Militar do Distrito Federal, Estatística",
+"banca": "Cebraspe",
+"org": "Corpo de Bombeiros Militar do Distrito Federal",
+"ano": 2011,
+"dt": "",
+"cargo": "Estatística",
+"nivel": "Superior",
+"at": "Segurança Pública",
+"pag": "https://www.cebraspe.org.br/concursos/CBMDFCOMPLEMENTAR_SAUDE2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CBMDFCOMPLEMENTAR_SAUDE2011/arquivos/CBMDFSC11_014_12.pdf",
+"car": "Polícia Militar e Bombeiros",
+"uf": "Distrito Federal",
+"total": 50,
+"bas": [
+"a-cbmdfcomplementar-saude2011-ef9e9"
+],
+"b": 1643600
+},
+{
 "arq": "a-uncisal-26-c21",
 "nome": "Cebraspe, 2026, Universidade Estadual de Ciências da Saúde de Alagoas, Professor do Magistério Superior, Nível II, Professor Assistente, Medicina, Endocrinologia",
 "banca": "Cebraspe",
@@ -48245,6 +51167,23 @@
 "a-uncisal-26-9f7b7"
 ],
 "b": 1500200
+},
+{
+"arq": "a-tj-ba-13-notarios-00ae1",
+"nome": "Cebraspe, 2013, Tribunal de Justiça da Bahia, Notários e registradores (remoção)",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça da Bahia",
+"ano": 2013,
+"dt": "",
+"cargo": "Notários e registradores (remoção)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_BA_13_NOTARIOS",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_BA_13_NOTARIOS/arquivos/002TJBAREMV14_002_04.pdf",
+"car": "Cartórios",
+"uf": "Bahia",
+"total": 100,
+"b": 1685600
 },
 {
 "arq": "a-sesau-al-21-c32",
@@ -48355,6 +51294,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1529200
 },
 {
@@ -48472,9 +51414,6 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
-"bas": [
-"a-suframa-13-ac631"
-],
 "b": 1599600
 },
 {
@@ -48751,6 +51690,23 @@
 "a-capes-23-a5c08"
 ],
 "b": 347200
+},
+{
+"arq": "a-sesa-es-13-c15",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Endocrinologista, Endocrinologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Endocrinologista, Endocrinologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_015_15.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1670800
 },
 {
 "arq": "a-mp-go-24-servidor-c2",
@@ -49498,6 +52454,23 @@
 "b": 318800
 },
 {
+"arq": "a-sesa-es-13-c18",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Geriatra",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Geriatra",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_018_18.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1671400
+},
+{
 "arq": "a-alprev-26-c6",
 "nome": "Cebraspe, 2026, Alagoas Previdência, Analista Previdenciário, Tecnologia da Informação",
 "banca": "Cebraspe",
@@ -49855,6 +52828,22 @@
 "b": 178000
 },
 {
+"arq": "a-tc-df-13-ace-9226d",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Distrito Federal, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Distrito Federal",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TC_DF_13_ACE",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_13_ACE/arquivos/TCDF14_CBNS01_01.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Distrito Federal",
+"total": 80,
+"b": 1683200
+},
+{
 "arq": "a-cpnuje-24-c18",
 "nome": "Cebraspe, 2025, Justiça Eleitoral (concurso unificado do TSE), Conhecimentos básicos, cargos 18",
 "banca": "Cebraspe",
@@ -49905,9 +52894,6 @@
 "uf": "Nacional",
 "nivel": "Superior",
 "total": 70,
-"bas": [
-"a-ebc2011-c4-2"
-],
 "b": 1515000
 },
 {
@@ -50017,6 +53003,22 @@
 "uf": "Sergipe",
 "total": 30,
 "b": 1111000
+},
+{
+"arq": "a-mdic-13-c2",
+"nome": "Cebraspe, 2013, Ministério do Desenvolvimento, Indústria e Comércio Exterior, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Ministério do Desenvolvimento, Indústria e Comércio Exterior",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/MDIC_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MDIC_13/arquivos/MDIC13_CBNM_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1665000
 },
 {
 "arq": "a-sesau-al-21-c19",
@@ -50218,6 +53220,23 @@
 "b": 1510200
 },
 {
+"arq": "a-tce-ro-19-c3",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Auditor de Controle Externo, Ciências Contábeis",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Auditor de Controle Externo, Ciências Contábeis",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_003_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1690600
+},
+{
 "arq": "a-see-16-df-c24",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Cargo a ler",
 "banca": "Cebraspe",
@@ -50268,6 +53287,23 @@
 "uf": "Nacional",
 "total": 50,
 "b": 1176400
+},
+{
+"arq": "a-sesa-es-13-c44",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Psiquiatra Infantil",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Psiquiatra Infantil",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_044_44.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1676800
 },
 {
 "arq": "a-pref-aracaju-se-20-auditor-c1",
@@ -51363,6 +54399,23 @@
 "b": 1117000
 },
 {
+"arq": "a-tjdft-13-juiz-9b640",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Distrito Federal e dos Territórios, Juiz Substituto",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+"ano": 2013,
+"dt": "",
+"cargo": "Juiz Substituto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJDFT_13_JUIZ",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJDFT_13_JUIZ/arquivos/TJDFT14_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Distrito Federal",
+"total": 100,
+"b": 1688000
+},
+{
 "arq": "a-stm-25-c1-2",
 "nome": "Cebraspe, 2025, Superior Tribunal Militar, Analista Judiciário, Administrativa",
 "banca": "Cebraspe",
@@ -51531,6 +54584,23 @@
 "a-seduc-pi-25-professor-a5c08"
 ],
 "b": 513800
+},
+{
+"arq": "a-sesa-es-13-c2",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Anestesiologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Anestesiologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_002_02.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1671800
 },
 {
 "arq": "a-see-al-13-c2",
@@ -51735,6 +54805,43 @@
 "a-pref-joinville-22-e5ce9"
 ],
 "b": 254600
+},
+{
+"arq": "a-tj-am-19-servidor-c8",
+"nome": "Cebraspe, 2019, Tribunal de Justiça do Amazonas, Analista Judiciário, Médico do Trabalho",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Amazonas",
+"ano": 2019,
+"dt": "2019-11-05",
+"cargo": "Analista Judiciário, Médico do Trabalho",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AM_19_SERVIDOR/arquivos/481_TJAM008__MATRIZ.PDF",
+"car": "Tribunais: analista e técnico",
+"uf": "Amazonas",
+"total": 80,
+"b": 1690000
+},
+{
+"arq": "a-seduc-am2011-357dd",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Professor - Matemática",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Professor - Matemática",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_016_36.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 40,
+"bas": [
+"a-seduc-am2011-4ee9e"
+],
+"b": 1645400
 },
 {
 "arq": "a-pref-sao-cristovao-se-19-prof-c8",
@@ -51985,6 +55092,23 @@
 "b": 1584400
 },
 {
+"arq": "a-tj-ce-13-servidor-c6-3",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  ciências da computação",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista judiciário  técnico-administrativa  ciências da computação",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_006_13.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"b": 1687000
+},
+{
 "arq": "a-tce-rn-25-c14",
 "nome": "Cebraspe, 2026, Tribunal de Contas do Rio Grande do Norte, Conhecimentos básicos, cargos 14",
 "banca": "Cebraspe",
@@ -52058,6 +55182,23 @@
 "a-pref-cachoeiro-24-63f74"
 ],
 "b": 359600
+},
+{
+"arq": "a-correios2011-2f5c7",
+"nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Estatístico",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Correios e Telégrafos (Correios)",
+"ano": 2011,
+"dt": "",
+"cargo": "Analista de Correios, Estatístico",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CORREIOS2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_017_52.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1643800
 },
 {
 "arq": "a-tce-mg-25-c1",
@@ -52158,6 +55299,22 @@
 "a-anac-12-9e594"
 ],
 "b": 1523400
+},
+{
+"arq": "a-pefo-al-13-4b510",
+"nome": "Cebraspe, 2013, Perícia Oficial de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Perícia Oficial de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/PEFO_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PEFO_AL_13/arquivos/POAL13_CB2_03.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 1666200
 },
 {
 "arq": "a-embrapa-24-846a2",
@@ -52506,6 +55663,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Ceará",
 "total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
 "b": 1608200
 },
 {
@@ -52947,6 +56107,22 @@
 "b": 347800
 },
 {
+"arq": "a-pc-al-21-c1",
+"nome": "Cebraspe, 2021, Polícia Civil de Alagoas, Agente de Polícia",
+"banca": "Cebraspe",
+"org": "Polícia Civil de Alagoas",
+"ano": 2021,
+"dt": "2021-09-27",
+"cargo": "Agente de Polícia",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/PC_AL_21",
+"pdf": "https://cdn.cebraspe.org.br/concursos/PC_AL_21/arquivos/MATRIZ_600_PCAL_001.PDF",
+"car": "Polícia Civil: agente, escrivão e investigador",
+"uf": "Alagoas",
+"total": 70,
+"b": 1691800
+},
+{
 "arq": "a-ebserh-18-medica-c58",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Médico, Neonatologia",
 "banca": "Cebraspe",
@@ -52998,6 +56174,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1527800
 },
 {
@@ -53434,6 +56613,22 @@
 "uf": "Ceará",
 "total": 40,
 "b": 178800
+},
+{
+"arq": "a-tce-es-13-analista-9226d",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_CB1_01.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 30,
+"b": 1683600
 },
 {
 "arq": "a-sesau-al-21-c9",
@@ -53889,6 +57084,23 @@
 "a-anatel-24-129f7"
 ],
 "b": 379800
+},
+{
+"arq": "a-sesa-es-13-c13",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Dermatologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Dermatologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_013_13.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1670400
 },
 {
 "arq": "a-bcb-24-9f7b7",
@@ -54920,6 +58132,26 @@
 "b": 377200
 },
 {
+"arq": "a-tj-al-12-servidor-c5",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Biblioteconomia",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Biblioteconomia",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_005_09.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1655600
+},
+{
 "arq": "a-ibama-25-d2340",
 "nome": "Cebraspe, 2025, Ibama, Conhecimentos básicos, cargos 2 e 3",
 "banca": "Cebraspe",
@@ -55134,6 +58366,25 @@
 "a-seduc-recife-23-professor-129f7"
 ],
 "b": 283600
+},
+{
+"arq": "a-seduc-ce-13-c13",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Sociologia",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Sociologia",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_013_34.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1667400
 },
 {
 "arq": "a-pf-25-c9",
@@ -55800,6 +59051,23 @@
 "b": 368800
 },
 {
+"arq": "a-depen-13-c8",
+"nome": "Cebraspe, 2013, Departamento Penitenciário Nacional (Depen), Especialista em Assistência Penitenciária, Serviço Social",
+"banca": "Cebraspe",
+"org": "Departamento Penitenciário Nacional (Depen)",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em Assistência Penitenciária, Serviço Social",
+"nivel": "Superior",
+"at": "Policial",
+"pag": "https://www.cebraspe.org.br/concursos/DEPEN_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/DEPEN_13/arquivos/DEPEN13_008_14.pdf",
+"car": "Polícia Penal",
+"uf": "Nacional",
+"total": 70,
+"b": 1664000
+},
+{
 "arq": "a-slu-df-19-c15",
 "nome": "Cebraspe, 2019, Serviço de Limpeza Urbana do Distrito Federal, Analista de Gestão de Resíduos Sólidos, Engenharia Química",
 "banca": "Cebraspe",
@@ -56338,6 +59606,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1528200
 },
 {
@@ -57739,6 +61010,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-see-al-13-de581"
+],
 "b": 1592800
 },
 {
@@ -58568,6 +61842,22 @@
 "b": 1514400
 },
 {
+"arq": "a-tre-ms-12-842e7",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_CB_NS1_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 30,
+"b": 1660400
+},
+{
 "arq": "a-pc-df-24-adm-c12",
 "nome": "Cebraspe, 2025, Polícia Civil do Distrito Federal, Gestor de Apoio às Atividades Policiais Civis, Nutricionista",
 "banca": "Cebraspe",
@@ -58641,6 +61931,23 @@
 "a-infrasa-26-analista-a5c08"
 ],
 "b": 511000
+},
+{
+"arq": "a-sesa-es-13-c21",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Homeopata",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Homeopata",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_021_21.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1672200
 },
 {
 "arq": "a-anac-12-c1-2",
@@ -58854,6 +62161,26 @@
 "uf": "Distrito Federal",
 "total": 40,
 "b": 1625200
+},
+{
+"arq": "a-tj-al-12-servidor-c1",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Administrativa",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Administrativa",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1652200
 },
 {
 "arq": "a-telebras-13-c2",
@@ -59119,6 +62446,26 @@
 "uf": "Pará",
 "total": 50,
 "b": 1211400
+},
+{
+"arq": "a-seduc-ce-13-c12",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Química",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Química",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_012_31.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1667200
 },
 {
 "arq": "a-embrapa-24-o40001388",
@@ -59527,6 +62874,22 @@
 "a-fub-2013-e05a3"
 ],
 "b": 1574400
+},
+{
+"arq": "a-camara2012-f94d2",
+"nome": "Cebraspe, 2012, Câmara dos Deputados, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Câmara dos Deputados",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/CAMARA2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CAMARA2012/arquivos/CAMDEP12_CB2_01.pdf",
+"car": "Poder Legislativo",
+"uf": "Nacional",
+"total": 110,
+"b": 1647400
 },
 {
 "arq": "a-embrapa-24-o40001494",
@@ -60034,6 +63397,22 @@
 "b": 276200
 },
 {
+"arq": "a-ebc-gestor2011-09c55",
+"nome": "Cebraspe, 2011, Empresa Brasil de Comunicação (EBC), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Empresa Brasil de Comunicação (EBC)",
+"ano": 2011,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/EBC_GESTOR2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/EBC_GESTOR2011/arquivos/EBC311_CB1_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1644800
+},
+{
 "arq": "a-pc-pb-21-c16",
 "nome": "Cebraspe, 2022, Polícia Civil da Paraíba, Necrotomista, Geral",
 "banca": "Cebraspe",
@@ -60105,6 +63484,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
 "total": 60,
+"bas": [
+"a-bsf-14-spu-cb74f"
+],
 "b": 1619800
 },
 {
@@ -60605,6 +63987,26 @@
 "b": 317800
 },
 {
+"arq": "a-anp-12-c9",
+"nome": "Cebraspe, 2012, Agência Nacional do Petróleo (ANP), Especialista em Regulação de Petróleo e Derivados, Álcool Combustível e Gás Natural, Área II",
+"banca": "Cebraspe",
+"org": "Agência Nacional do Petróleo (ANP)",
+"ano": 2012,
+"dt": "",
+"cargo": "Especialista em Regulação de Petróleo e Derivados, Álcool Combustível e Gás Natural, Área II",
+"nivel": "Superior",
+"at": "Agência Reguladora",
+"pag": "https://www.cebraspe.org.br/concursos/ANP_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ANP_12/arquivos/ANP12_009_22.pdf",
+"car": "Agências reguladoras",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-anp-12-331eb"
+],
+"b": 1646600
+},
+{
 "arq": "a-stm-17-analista-tecnico-c6",
 "nome": "Cebraspe, 2018, Superior Tribunal Militar, Analista Judiciário, Apoio Especializado, Revisão de Texto",
 "banca": "Cebraspe",
@@ -60735,6 +64137,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Mato Grosso do Sul",
 "total": 40,
+"bas": [
+"a-tre-ms-12-842e7"
+],
 "b": 1550600
 },
 {
@@ -60769,6 +64174,40 @@
 "uf": "Paraíba",
 "total": 50,
 "b": 1087400
+},
+{
+"arq": "a-sesa-es-13-c27",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nefrologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Nefrologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_027_27.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1673200
+},
+{
+"arq": "a-tj-ro-2012-c17",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Médico Cardiologista",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Médico Cardiologista",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_017_26.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1657800
 },
 {
 "arq": "a-udesc-26-c2",
@@ -60903,6 +64342,25 @@
 "b": 1074800
 },
 {
+"arq": "a-seduc-ce-13-c5",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Física",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Física",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_005_12.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1668400
+},
+{
 "arq": "a-tst-23-c2",
 "nome": "Cebraspe, 2024, Tribunal Superior do Trabalho, Analista Judiciário, Área de Apoio Especializado, Engenharia Mecânica",
 "banca": "Cebraspe",
@@ -61029,6 +64487,25 @@
 "a-tce-rn-25-b966a"
 ],
 "b": 524400
+},
+{
+"arq": "a-tce-es-13-analista-c1",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Administração / Economia",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Administração / Economia",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_001_01.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1683800
 },
 {
 "arq": "a-mp-ce-25-servidor-c2",
@@ -61236,6 +64713,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1530200
 },
 {
@@ -61273,6 +64753,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Mato Grosso do Sul",
 "total": 40,
+"bas": [
+"a-tre-ms-12-842e7"
+],
 "b": 1550200
 },
 {
@@ -61451,6 +64934,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1622200
 },
 {
@@ -61681,6 +65167,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1531800
 },
 {
@@ -62132,6 +65621,26 @@
 "a-pref-camacari-ba-23-547ce"
 ],
 "b": 316600
+},
+{
+"arq": "a-tj-al-12-servidor-c14",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Psiquiatria",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Médica/Psiquiatria",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_014_28.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1653600
 },
 {
 "arq": "a-pc-ro-22-c5-2",
@@ -62749,6 +66258,25 @@
 "b": 1191800
 },
 {
+"arq": "a-tre-ms-12-c4-2",
+"nome": "Cebraspe, 2012, Tribunal Regional Eleitoral de Mato Grosso do Sul, Técnico Judiciário, Administrativa, Contabilidade",
+"banca": "Cebraspe",
+"org": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Judiciário, Administrativa, Contabilidade",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRE_MS_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRE_MS_12/arquivos/TREMS12_004_08.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"bas": [
+"a-tre-ms-12-c4"
+],
+"b": 1660800
+},
+{
 "arq": "a-anp-22-pss-c5",
 "nome": "Cebraspe, 2022, Agência Nacional do Petróleo (ANP), Atividades de Regulação de Novas Atribuições II",
 "banca": "Cebraspe",
@@ -62845,6 +66373,25 @@
 "b": 293800
 },
 {
+"arq": "a-tj-al-12-servidor-c19-2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Técnico Judiciário",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Técnico Judiciário",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_019_38.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c19"
+],
+"b": 1654800
+},
+{
 "arq": "a-fub-2013-c5",
 "nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Assistente Social",
 "banca": "Cebraspe",
@@ -62883,6 +66430,22 @@
 "a-mpu-13-2-88cda"
 ],
 "b": 1580000
+},
+{
+"arq": "a-banco-da-amazonia-12-11fbb",
+"nome": "Cebraspe, 2012, Banco da Amazônia, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Banco da Amazônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BANCO_DA_AMAZONIA_12/arquivos/BASA12_CB_NS1_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 50,
+"b": 1646800
 },
 {
 "arq": "a-aeb-24-c1",
@@ -62955,6 +66518,40 @@
 "b": 1568600
 },
 {
+"arq": "a-tj-ro-2012-c10",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Analista Judiciário, Enfermeiro",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário, Enfermeiro",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_010_16.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 40,
+"b": 1657000
+},
+{
+"arq": "a-sesa-es-13-c24",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Intensivista Neonatal",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Intensivista Neonatal",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_024_24.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1672600
+},
+{
 "arq": "a-tj-es-23-c14",
 "nome": "Cebraspe, 2023, Tribunal de Justiça do Espírito Santo, Analista Judiciário, Apoio Especializado, Especialidade, Estatística",
 "banca": "Cebraspe",
@@ -63025,6 +66622,23 @@
 "uf": "Rio Grande do Norte",
 "total": 50,
 "b": 1221200
+},
+{
+"arq": "a-sesa-es-13-c11",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Vascular",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Vascular",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_011_11.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1670000
 },
 {
 "arq": "a-banrisul-22-c3",
@@ -63100,6 +66714,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
 "total": 70,
+"bas": [
+"a-tc-df-13-ace-9226d"
+],
 "b": 1601800
 },
 {
@@ -63189,6 +66806,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1531400
 },
 {
@@ -63405,6 +67025,22 @@
 "b": 1221600
 },
 {
+"arq": "a-ebc2011-9b3b0",
+"nome": "Cebraspe, 2011, Empresa Brasil de Comunicação (EBC), Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Empresa Brasil de Comunicação (EBC)",
+"ano": 2011,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/EBC2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/EBC2011/arquivos/EBC111_CB3_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1645000
+},
+{
 "arq": "a-pref-joinville-sc-23-c10",
 "nome": "Cebraspe, 2024, Prefeitura de Joinville, Professor de Língua Portuguesa",
 "banca": "Cebraspe",
@@ -63476,6 +67112,23 @@
 "a-tjdft-13-15157"
 ],
 "b": 1609200
+},
+{
+"arq": "a-sesa-es-13-c17",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Gastroenterologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Gastroenterologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_017_17.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1671200
 },
 {
 "arq": "a-pf-18-c11",
@@ -63595,6 +67248,23 @@
 "a-funpresp-21-129f7"
 ],
 "b": 1113600
+},
+{
+"arq": "a-sesa-es-13-c5",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Cabeça e Pescoço",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Cabeça e Pescoço",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_005_05.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1678000
 },
 {
 "arq": "a-pref-estancia-21-se-c3",
@@ -63733,6 +67403,23 @@
 "b": 1061600
 },
 {
+"arq": "a-telebras-13-c11",
+"nome": "Cebraspe, 2013, Telebras, Especialista em Telecomunicações, Engenheiro Eletricista",
+"banca": "Cebraspe",
+"org": "Telebras",
+"ano": 2013,
+"dt": "",
+"cargo": "Especialista em Telecomunicações, Engenheiro Eletricista",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/TELEBRAS_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TELEBRAS_13/arquivos/TELEBRAS13_011_22.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1685000
+},
+{
 "arq": "a-emprel-23-c4-2",
 "nome": "Cebraspe, 2023, Emprel (Informática do Recife), Analista de Sistemas",
 "banca": "Cebraspe",
@@ -63751,6 +67438,41 @@
 "a-emprel-23-c4"
 ],
 "b": 1142200
+},
+{
+"arq": "a-unipampa-13-edcc3",
+"nome": "Cebraspe, 2013, Universidade Federal do Pampa (Unipampa), Técnico de Laboratório, Edificações",
+"banca": "Cebraspe",
+"org": "Universidade Federal do Pampa (Unipampa)",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico de Laboratório, Edificações",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/UNIPAMPA_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/UNIPAMPA_13/arquivos/UNIPAMPA13_031_32.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Rio Grande do Sul",
+"total": 70,
+"bas": [
+"a-unipampa-13-9df38"
+],
+"b": 1688800
+},
+{
+"arq": "a-mec-14-temporario-74255",
+"nome": "Cebraspe, 2014, Ministério da Educação, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Ministério da Educação",
+"ano": 2014,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/MEC_14_TEMPORARIO",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MEC_14_TEMPORARIO/arquivos/MEC14_CBNS01_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 60,
+"b": 1689600
 },
 {
 "arq": "a-see-16-df-c25-3",
@@ -64182,6 +67904,26 @@
 "b": 1509200
 },
 {
+"arq": "a-tj-al-12-servidor-c12",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Médica/Clinica Médica",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Médica/Clinica Médica",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_012_24.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1653200
+},
+{
 "arq": "a-infrasa-26-analista-c7",
 "nome": "Cebraspe, 2026, Infra S.A., Analista, Engenheiro Ambiental",
 "banca": "Cebraspe",
@@ -64292,6 +68034,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-pefo-al-13-4b510"
+],
 "b": 1590200
 },
 {
@@ -64309,6 +68054,23 @@
 "uf": "Maranhão",
 "total": 30,
 "b": 1072400
+},
+{
+"arq": "a-trt5-12-juiz-537d3",
+"nome": "Cebraspe, 2012, Tribunal Regional do Trabalho da 5ª Região, Juiz Substituto",
+"banca": "Cebraspe",
+"org": "Tribunal Regional do Trabalho da 5ª Região",
+"ano": 2012,
+"dt": "",
+"cargo": "Juiz Substituto",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRT5_12_JUIZ",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRT5_12_JUIZ/arquivos/TRT513_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 100,
+"b": 1662000
 },
 {
 "arq": "a-mp-ce-25-servidor-c3",
@@ -64555,6 +68317,26 @@
 "a-sebrae-26-pse-1-99828"
 ],
 "b": 507200
+},
+{
+"arq": "a-tce-es-13-analista-c2",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Arquitetura",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Arquitetura",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_002_03.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1684000
 },
 {
 "arq": "a-sebrae-26-pse-1-b050f",
@@ -65038,6 +68820,23 @@
 "b": 127000
 },
 {
+"arq": "a-sesa-es-13-c48",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Socorrista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Socorrista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_048_48.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1677600
+},
+{
 "arq": "a-stj-24-c18",
 "nome": "Cebraspe, 2025, Superior Tribunal de Justiça, Analista Judiciário, Apoio Especializado, Suporte em Tecnologia da Informação",
 "banca": "Cebraspe",
@@ -65229,6 +69028,22 @@
 "b": 275600
 },
 {
+"arq": "a-tj-ce-13-servidor-c6-2",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_CB1_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 30,
+"b": 1686800
+},
+{
 "arq": "a-cprm-13-c14",
 "nome": "Cebraspe, 2013, Companhia de Pesquisa de Recursos Minerais (CPRM), Analista em Geociências, Área de Conhecimento: Oceanografia",
 "banca": "Cebraspe",
@@ -65244,6 +69059,23 @@
 "uf": "Nacional",
 "total": 70,
 "b": 1564600
+},
+{
+"arq": "a-sesa-es-13-c28",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Nefrologista, Nefrologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Nefrologista, Nefrologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_028_28.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1673400
 },
 {
 "arq": "a-tre-to-17-c2-2",
@@ -65374,6 +69206,26 @@
 "b": 505400
 },
 {
+"arq": "a-tj-ce-13-servidor-c3",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  administração",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista judiciário  técnico-administrativa  administração",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_003_07.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
+"b": 1686200
+},
+{
 "arq": "a-embrapa-24-c30bf",
 "nome": "Cebraspe, 2025, Embrapa, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -65438,6 +69290,26 @@
 "b": 1092800
 },
 {
+"arq": "a-tj-al-12-servidor-c3",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Analista Judiciário Especializado, Arquitetura",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Analista Judiciário Especializado, Arquitetura",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_003_05.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"bas": [
+"a-tj-al-12-servidor-c11"
+],
+"b": 1655200
+},
+{
 "arq": "a-sds-pe-16-cientifica-c4",
 "nome": "Cebraspe, 2016, Polícia Científica de Pernambuco, Médico Legista",
 "banca": "Cebraspe",
@@ -65456,6 +69328,23 @@
 "a-sds-pe-16-cientifica-8dce5"
 ],
 "b": 106600
+},
+{
+"arq": "a-sesa-es-13-c8",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cirurgião Pediátrico",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cirurgião Pediátrico",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_008_08.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1682400
 },
 {
 "arq": "a-pref-cachoeiro-24-adm-c7",
@@ -66765,6 +70654,22 @@
 "b": 1198600
 },
 {
+"arq": "a-tj-ro-2012-41d8e",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Rondônia, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Rondônia",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_RO_2012",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_2012/arquivos/TJRO12_CBNS2_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Rondônia",
+"total": 20,
+"b": 1656600
+},
+{
 "arq": "a-embrapa-24-o40002553",
 "nome": "Cebraspe, 2025, Embrapa, Analista",
 "banca": "Cebraspe",
@@ -66784,6 +70689,22 @@
 "a-embrapa-24-f7065"
 ],
 "b": 452800
+},
+{
+"arq": "a-sedu-es-12-professor-14981",
+"nome": "Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Educação Física",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Educação Física",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR/arquivos/SEDUES12_003_06.pdf",
+"car": "Educação",
+"uf": "Espírito Santo",
+"total": 60,
+"b": 1650400
 },
 {
 "arq": "a-trf6-24-c8",
@@ -66912,6 +70833,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1622000
 },
 {
@@ -66985,6 +70909,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-11fbb"
+],
 "b": 1531600
 },
 {
@@ -67039,6 +70966,22 @@
 "a-fub-2013-15147"
 ],
 "b": 1573200
+},
+{
+"arq": "a-sesa-es-13-c64",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Terapeuta Ocupacional",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Terapeuta Ocupacional",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_064_70.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1680800
 },
 {
 "arq": "a-pref-camacari-ba-23-c43",
@@ -67889,6 +71832,22 @@
 "b": 1132200
 },
 {
+"arq": "a-tj-al-12-servidor-c11-2",
+"nome": "Cebraspe, 2012, Tribunal de Justiça de Alagoas, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça de Alagoas",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_AL_12_SERVIDOR/arquivos/TJAL12_CB1_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Alagoas",
+"total": 30,
+"b": 1652800
+},
+{
 "arq": "a-tjdft-15-servidor-c14",
 "nome": "Cebraspe, 2016, Tribunal de Justiça do Distrito Federal e dos Territórios, Técnico Judiciário, Apoio Especializado, Enfermagem",
 "banca": "Cebraspe",
@@ -68333,6 +72292,42 @@
 "b": 381600
 },
 {
+"arq": "a-seduc-ce-13-c3",
+"nome": "Cebraspe, 2013, Secretaria de Educação do Ceará, Educação Física",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Educação Física",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_CE_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_CE_13/arquivos/SEDUCCE13_003_06.pdf",
+"car": "Educação",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-seduc-ce-13-c14"
+],
+"b": 1668000
+},
+{
+"arq": "a-sesa-es-13-c52",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Regulador",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Regulador",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_052_52.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1678600
+},
+{
 "arq": "a-cti-23-c19",
 "nome": "Cebraspe, 2024, Centro de Tecnologia da Informação Renato Archer (CTI), Tecnologista Júnior, I, Inovação e Gestão de Infraestrutura de P&d, Desenvolvimento Tecnológico Voltado à Infraestrutura de Tecnologia da In",
 "banca": "Cebraspe",
@@ -68458,6 +72453,23 @@
 "a-anm-24-f6d6a"
 ],
 "b": 409400
+},
+{
+"arq": "a-sesa-es-13-c19",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ginecologista e Obstetra",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Ginecologista e Obstetra",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_019_19.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1671600
 },
 {
 "arq": "a-semec-porto-velho-ro-26-c1-2",
@@ -68654,6 +72666,23 @@
 "b": 110800
 },
 {
+"arq": "a-sesa-es-13-c22",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Infectologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Infectologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_022_22.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1672400
+},
+{
 "arq": "a-slu-df-19-c5",
 "nome": "Cebraspe, 2019, Serviço de Limpeza Urbana do Distrito Federal, Analista de Gestão de Resíduos Sólidos, Comunicação Social, Jornalismo",
 "banca": "Cebraspe",
@@ -68742,6 +72771,9 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "total": 80,
+"bas": [
+"a-mp2012-6b3b8"
+],
 "b": 1544600
 },
 {
@@ -68764,6 +72796,23 @@
 "a-embrapa-24-63ca5"
 ],
 "b": 449000
+},
+{
+"arq": "a-sesa-es-13-c49",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Ultrassonografista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Ultrassonografista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_049_49.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1677800
 },
 {
 "arq": "a-ebserh-18-medica-c64",
@@ -69240,6 +73289,23 @@
 "b": 423000
 },
 {
+"arq": "a-sesa-es-13-c65",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Enfermagem",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Enfermagem",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_065_71.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1681000
+},
+{
 "arq": "a-abin-17-c1",
 "nome": "Cebraspe, 2018, Agência Brasileira de Inteligência, Oficial de Inteligência, Área 4",
 "banca": "Cebraspe",
@@ -69411,6 +73477,23 @@
 "b": 1209000
 },
 {
+"arq": "a-tce-ro-19-c1",
+"nome": "Cebraspe, 2019, Tribunal de Contas de Rondônia, Analista de Tecnologia da Informação, Desenvolvimento de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas de Rondônia",
+"ano": 2019,
+"dt": "2019-11-14",
+"cargo": "Analista de Tecnologia da Informação, Desenvolvimento de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_RO_19",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_19/arquivos/487_TCERO_001_01_MATRIZ.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Rondônia",
+"total": 60,
+"b": 1690200
+},
+{
 "arq": "a-mp-to-24-servidor-c7",
 "nome": "Cebraspe, 2024, Ministério Público do Tocantins, Analista Ministerial Especializado, Biblioteconomia",
 "banca": "Cebraspe",
@@ -69522,6 +73605,23 @@
 "uf": "Sergipe",
 "total": 20,
 "b": 1214800
+},
+{
+"arq": "a-sesa-es-13-c69",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Técnico em Nutrição",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico em Nutrição",
+"nivel": "Médio",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_069_76.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1681800
 },
 {
 "arq": "a-see-pe-22-educacao-basica-c5",
@@ -69730,6 +73830,26 @@
 "a-embrapa-24-63ca5"
 ],
 "b": 421600
+},
+{
+"arq": "a-stf-13-c5",
+"nome": "Cebraspe, 2013, Supremo Tribunal Federal, Analista Judiciário, Apoio Especializado, Estatística",
+"banca": "Cebraspe",
+"org": "Supremo Tribunal Federal",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/stf_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/stf_13/arquivos/STF13_005_12.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-stf-13-972b0"
+],
+"b": 1682800
 },
 {
 "arq": "a-arsal-26-c7",
@@ -70072,6 +74192,23 @@
 "b": 337800
 },
 {
+"arq": "a-sesa-es-13-c39",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Patologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Patologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_039_39.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1675600
+},
+{
 "arq": "a-embrapa-24-o40001607",
 "nome": "Cebraspe, 2025, Embrapa, Analista",
 "banca": "Cebraspe",
@@ -70148,6 +74285,9 @@
 "car": "Bancos e fundos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-banco-da-amazonia-12-983c3"
+],
 "b": 1529400
 },
 {
@@ -70185,6 +74325,23 @@
 "a-univesp-25-pss-6635e"
 ],
 "b": 459000
+},
+{
+"arq": "a-trt17-13-c7",
+"nome": "Cebraspe, 2013, Tribunal Regional do Trabalho da 17ª Região, Analista Judiciário, Apoio Especializado, Estatística",
+"banca": "Cebraspe",
+"org": "Tribunal Regional do Trabalho da 17ª Região",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista Judiciário, Apoio Especializado, Estatística",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TRT17_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TRT17_13/arquivos/TRTES13_007_15.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Nacional",
+"total": 70,
+"b": 1688400
 },
 {
 "arq": "a-correios2011-5abcb",
@@ -71003,6 +75160,25 @@
 "b": 1033800
 },
 {
+"arq": "a-tj-ce-13-servidor-c13",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Técnico judiciário  técnico-administrativa  edificação",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Técnico judiciário  técnico-administrativa  edificação",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_013_33.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-6fe7a"
+],
+"b": 1686000
+},
+{
 "arq": "a-embrapa-24-o40001393",
 "nome": "Cebraspe, 2025, Embrapa, Técnico",
 "banca": "Cebraspe",
@@ -71283,6 +75459,22 @@
 "b": 1201800
 },
 {
+"arq": "a-icmbio-14-8148b",
+"nome": "Cebraspe, 2014, ICMBio, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "ICMBio",
+"ano": 2014,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/ICMBIO_14",
+"pdf": "https://cdn.cebraspe.org.br/concursos/ICMBIO_14/arquivos/ICMBio14_CBNM02_01.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 50,
+"b": 1689400
+},
+{
 "arq": "a-cnmp-23-50f44",
 "nome": "Cebraspe, 2023, Conselho Nacional do Ministério Público, Conhecimentos básicos, cargos 10 e 11",
 "banca": "Cebraspe",
@@ -71333,6 +75525,23 @@
 "uf": "Nacional",
 "total": 60,
 "b": 1051800
+},
+{
+"arq": "a-sesa-es-13-c36",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Cancerologista, Cancerologia Pediátrica",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Cancerologista, Cancerologia Pediátrica",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_036_36.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1675000
 },
 {
 "arq": "a-telebras-13-c6",
@@ -71539,6 +75748,23 @@
 "b": 153400
 },
 {
+"arq": "a-seduc-am2011-9e1a4",
+"nome": "Cebraspe, 2011, Secretaria de Educação do Amazonas, Assistente Administrativo",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Amazonas",
+"ano": 2011,
+"dt": "",
+"cargo": "Assistente Administrativo",
+"nivel": "Médio",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_AM2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AM2011/arquivos/SEDUCAM11_028_64.pdf",
+"car": "Educação",
+"uf": "Amazonas",
+"total": 100,
+"b": 1645800
+},
+{
 "arq": "a-embrapa-24-o40000408",
 "nome": "Cebraspe, 2025, Embrapa, Analista",
 "banca": "Cebraspe",
@@ -71600,6 +75826,26 @@
 "b": 1603000
 },
 {
+"arq": "a-tj-ce-13-servidor-c4",
+"nome": "Cebraspe, 2013, Tribunal de Justiça do Ceará, Analista judiciário  técnico-administrativa  arquitetura",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Ceará",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista judiciário  técnico-administrativa  arquitetura",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJ_CE_13_SERVIDOR/arquivos/TJCE14_004_09.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Ceará",
+"total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
+"b": 1686400
+},
+{
 "arq": "a-ebserh-18-administrativo-c9",
 "nome": "Cebraspe, 2018, Empresa Brasileira de Serviços Hospitalares (Ebserh), Analista Administrativo, Relações Públicas",
 "banca": "Cebraspe",
@@ -71634,6 +75880,26 @@
 "uf": "Santa Catarina",
 "total": 50,
 "b": 1220200
+},
+{
+"arq": "a-fub-2013-c9",
+"nome": "Cebraspe, 2013, Fundação Universidade de Brasília (FUB), Estatístico",
+"banca": "Cebraspe",
+"org": "Fundação Universidade de Brasília (FUB)",
+"ano": 2013,
+"dt": "",
+"cargo": "Estatístico",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/FUB_2013",
+"pdf": "https://cdn.cebraspe.org.br/concursos/FUB_2013/arquivos/FUB13_009_15.pdf",
+"car": "Educação",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-fub-2013-a0960"
+],
+"b": 1664800
 },
 {
 "arq": "a-mp-pi-18-c2-2",
@@ -72284,6 +76550,23 @@
 "b": 326400
 },
 {
+"arq": "a-sesa-es-13-c51",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Auditor",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Auditor",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_051_51.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1678400
+},
+{
 "arq": "a-cagepa-24-c24",
 "nome": "Cebraspe, 2024, Cagepa (Água e Esgotos da Paraíba), Técnico em Mecânica",
 "banca": "Cebraspe",
@@ -72630,6 +76913,42 @@
 "b": 1555400
 },
 {
+"arq": "a-mpu-13-2-c16",
+"nome": "Cebraspe, 2013, Ministério Público da União, Analista do MPU, Perícia, Engenharia Ambiental",
+"banca": "Cebraspe",
+"org": "Ministério Público da União",
+"ano": 2013,
+"dt": "",
+"cargo": "Analista do MPU, Perícia, Engenharia Ambiental",
+"nivel": "Superior",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPU_13_2",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPU_13_2/arquivos/MPU13_016_35.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"total": 70,
+"bas": [
+"a-mpu-13-2-88cda"
+],
+"b": 1665400
+},
+{
+"arq": "a-sedu-es-12-professor-2e6b2",
+"nome": "Cebraspe, 2012, Secretaria de Educação do Espírito Santo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Espírito Santo",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDU_ES_12_PROFESSOR/arquivos/SEDUES12_006_15.pdf",
+"car": "Educação",
+"uf": "Espírito Santo",
+"total": 60,
+"b": 1650800
+},
+{
 "arq": "a-pref-saoluis-16-c26",
 "nome": "Cebraspe, 2017, Prefeitura de São Luís, Técnico Municipal Nível Médio/Nível VII-A, Monitor de Transporte Escolar",
 "banca": "Cebraspe",
@@ -72794,6 +77113,23 @@
 "b": 408400
 },
 {
+"arq": "a-sesa-es-13-c41",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Médico/Pneumologista",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Médico/Pneumologista",
+"nivel": "Superior",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_041_41.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1676200
+},
+{
 "arq": "a-mme-12-temporario-c2",
 "nome": "Cebraspe, 2012, Ministério de Minas e Energia, Analista Financeiro",
 "banca": "Cebraspe",
@@ -72942,6 +77278,25 @@
 "a-fapeal-26-9f7b7"
 ],
 "b": 540200
+},
+{
+"arq": "a-tce-es-13-analista-c4",
+"nome": "Cebraspe, 2013, Tribunal de Contas do Espírito Santo, Biblioteconomia",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Biblioteconomia",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_13_ANALISTA/arquivos/TCEES13_004_07.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 50,
+"bas": [
+"a-tce-es-13-analista-9226d"
+],
+"b": 1684400
 },
 {
 "arq": "a-see-16-df-c18-2",
@@ -73144,6 +77499,22 @@
 "b": 1179200
 },
 {
+"arq": "a-sesa-es-13-c60",
+"nome": "Cebraspe, 2013, Secretaria da Saúde do Espírito Santo, Fonoaudiólogo",
+"banca": "Cebraspe",
+"org": "Secretaria da Saúde do Espírito Santo",
+"ano": 2013,
+"dt": "",
+"cargo": "Fonoaudiólogo",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/SESA_ES_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESA_ES_13/arquivos/SESAES13_060_64.pdf",
+"car": "Saúde",
+"uf": "Espírito Santo",
+"total": 50,
+"b": 1680000
+},
+{
 "arq": "a-correios2011-9e7bb",
 "nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Enfermeiro do Trabalho, Enfermagem",
 "banca": "Cebraspe",
@@ -73343,6 +77714,23 @@
 "b": 1580800
 },
 {
+"arq": "a-see-al-13-c13",
+"nome": "Cebraspe, 2013, Secretaria de Educação de Alagoas, Professor Matematica",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação de Alagoas",
+"ano": 2013,
+"dt": "",
+"cargo": "Professor Matematica",
+"nivel": "Superior",
+"at": "Legislativa",
+"pag": "https://www.cebraspe.org.br/concursos/SEE_AL_13",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEE_AL_13/arquivos/SEEAL13_013_28.pdf",
+"car": "Poder Legislativo",
+"uf": "Alagoas",
+"total": 50,
+"b": 1668800
+},
+{
 "arq": "a-cau-br-23-c1",
 "nome": "Cebraspe, 2024, Conselho de Arquitetura e Urbanismo do Brasil, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -73377,6 +77765,23 @@
 "a-cnmp-23-ae724"
 ],
 "b": 276400
+},
+{
+"arq": "a-correios2011-3d2e0",
+"nome": "Cebraspe, 2011, Empresa Brasileira de Correios e Telégrafos (Correios), Analista de Correios, Engenharia, Engenharia Eletrônica",
+"banca": "Cebraspe",
+"org": "Empresa Brasileira de Correios e Telégrafos (Correios)",
+"ano": 2011,
+"dt": "",
+"cargo": "Analista de Correios, Engenharia, Engenharia Eletrônica",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/CORREIOS2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_014_43.pdf",
+"car": "Empresas públicas e outros órgãos",
+"uf": "Nacional",
+"total": 70,
+"b": 1644000
 },
 {
 "arq": "a-see-16-df-c26-2",
@@ -73633,6 +78038,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 70,
+"bas": [
+"a-mec-14-temporario-74255"
+],
 "b": 1621200
 },
 {
@@ -73766,6 +78174,9 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Ceará",
 "total": 50,
+"bas": [
+"a-tj-ce-13-servidor-c6-2"
+],
 "b": 1608000
 },
 {
@@ -137052,6 +141463,132 @@
 "b": 1638200
 },
 {
+"arq": "i-0014-6104",
+"nome": "IESES, 2026, Tribunal de Justiça do Pará, Notário e registrador (remoção)",
+"banca": "IESES",
+"org": "Tribunal de Justiça do Pará",
+"ano": 2026,
+"dt": "2026-01-12",
+"cargo": "Notário e registrador (remoção)",
+"nivel": "Superior",
+"at": "Notarial e registral",
+"pag": "https://ieses.org/0014",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/tjpa_001_2025/documentos/provas/6104t1.pdf",
+"df": 0,
+"car": "Cartórios",
+"uf": "Pará",
+"total": 100,
+"b": 1693400
+},
+{
+"arq": "i-0022-1078",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Comercial",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "APT, Comercial",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/1078t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1692200
+},
+{
+"arq": "i-0022-1107",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), APT, Operação e Manutenção",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "APT, Operação e Manutenção",
+"nivel": "Superior",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/1107t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1692400
+},
+{
+"arq": "i-0022-2021",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPO, Organizacional",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "TPO, Organizacional",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/2021t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1692600
+},
+{
+"arq": "i-0022-2049",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Comercial",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "TPT, Comercial",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/2049t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1692800
+},
+{
+"arq": "i-0022-2052",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Engenharia e Tecnologia",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "TPT, Engenharia e Tecnologia",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/2052t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1693000
+},
+{
+"arq": "i-0022-2070",
+"nome": "IESES, 2025, Companhia de Gás de Mato Grosso do Sul (MSGÁS), TPT, Segurança do trabalho",
+"banca": "IESES",
+"org": "Companhia de Gás de Mato Grosso do Sul (MSGÁS)",
+"ano": 2025,
+"dt": "2025-12-08",
+"cargo": "TPT, Segurança do trabalho",
+"nivel": "Médio",
+"at": "Administrativa",
+"pag": "https://ieses.org/0022",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2025/msgas_001_2025/documentos/provas/2070t1.pdf",
+"df": 0,
+"car": "Empresas públicas e outros órgãos",
+"uf": "Mato Grosso do Sul",
+"total": 40,
+"b": 1693200
+},
+{
 "arq": "i-0024-1016",
 "nome": "IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Assistente Social",
 "banca": "IESES",
@@ -137068,6 +141605,24 @@
 "uf": "Santa Catarina",
 "total": 30,
 "b": 1638400
+},
+{
+"arq": "i-0024-1020",
+"nome": "IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Enfermeiro",
+"banca": "IESES",
+"org": "Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases)",
+"ano": 2026,
+"dt": "2026-04-27",
+"cargo": "Enfermeiro",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://ieses.org/0024",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/IBHASES_VR/documentos/1020_-_Enfermeiro_-_Tipo_1_20260427_092411.pdf",
+"df": 1,
+"car": "Educação",
+"uf": "Santa Catarina",
+"total": 30,
+"b": 1693600
 },
 {
 "arq": "i-0024-1033",
@@ -137176,6 +141731,42 @@
 "uf": "Santa Catarina",
 "total": 30,
 "b": 1639600
+},
+{
+"arq": "i-0024-2049",
+"nome": "IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Motorista de Carro",
+"banca": "IESES",
+"org": "Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases)",
+"ano": 2026,
+"dt": "2026-04-27",
+"cargo": "Motorista de Carro",
+"nivel": "Médio",
+"at": "Educação",
+"pag": "https://ieses.org/0024",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/IBHASES_VR/documentos/2049_-_Motorista_de_Carro_-_Tipo_1_20260427_092623.pdf",
+"df": 1,
+"car": "Educação",
+"uf": "Santa Catarina",
+"total": 30,
+"b": 1693800
+},
+{
+"arq": "i-0024-2052",
+"nome": "IESES, 2026, Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases), Técnico de Enfermagem",
+"banca": "IESES",
+"org": "Instituto Beneficente de Habitação, Assistência Social, Educação e Saúde (Ibhases)",
+"ano": 2026,
+"dt": "2026-04-27",
+"cargo": "Técnico de Enfermagem",
+"nivel": "Médio",
+"at": "Educação",
+"pag": "https://ieses.org/0024",
+"pdf": "https://iesesconcursos.nyc3.cdn.digitaloceanspaces.com/2026/IBHASES_VR/documentos/2052_-_Tecnico_de_Enfermagem_-_Tipo_1_20260427_092638.pdf",
+"df": 1,
+"car": "Educação",
+"uf": "Santa Catarina",
+"total": 30,
+"b": 1694000
 },
 {
 "arq": "i-0024-2066",

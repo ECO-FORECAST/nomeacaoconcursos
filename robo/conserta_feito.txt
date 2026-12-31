@@ -1,3904 +1,824 @@
-0 questões voltaram, 712 trocadas por recorte, 0 voltaram em texto, 2 provas com erro de leitura, 1 cadernos limpos
-a-pc-df-24-adm-c17 #61 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colu
-a-pc-df-24-adm-c17 #62 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colu
-a-pc-df-24-adm-c17 #63 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colu
-a-pc-df-24-adm-c17 #64 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colu
-a-pc-df-24-adm-c17 #65 | AINDA FALTA (buraco na numeração) ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colu
+0 questões voltaram, 6960 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+
 
 ERROS
-pc-pb-2021-delegado | ValueError("leitura: pc-pb-2021-delegado | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 60; último: ; colunas 17; início: Questão 21[51] / Suponha que Alan e Valério tenham sido condenados[28] / criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] 1")
-a-pc-df-24-adm-c17 | ValueError("leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colunas 9; início: -- CONHECIMENTOS[181] / Texto CB1A1[28] / Embora as instituições nacionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 1")
+
 
 RELATO
-f-agemg22-eafff {"ok": 1}
-f-alba-24034 {"ok": 6, "semalt": [59]}
-f-alba-38d0e {"ok": 7}
-f-alba-4411c {"ok": 10}
-f-alba-512c9 {"ok": 5}
-f-alba-784d8 {"ok": 10, "semalt": [57, 64]}
-f-alba-78ccf {"ok": 7, "semalt": [68]}
-f-alba-7d648 {"ok": 13, "semalt": [77]}
-f-alba-8ac17 {"ok": 7, "semalt": [66]}
-f-alba-8c64e {"ok": 12}
-f-alba-94218 {"ok": 7, "alt": [53], "im": 1, "q": 1, "semalt": [57]}
-f-alba-97a50 {"ok": 9}
-f-alba-b3683 {"ok": 8, "semalt": [80]}
-f-alba-b59f8 {"ok": 22, "semalt": [53, 61], "alt": [67], "im": 1, "q": 1}
-f-alba-b8e40 {"ok": 23}
-f-alba-bc00f {"ok": 3}
-f-alba-c276c {"ok": 8, "semalt": [69]}
-f-alba-e1d2c {"ok": 7}
-f-alba-f1c8e {"ok": 9}
-f-alep24-03-2837c {"ok": 8}
-f-alep24-03-28bcb {"ok": 4}
-f-alep24-03-c62d5 {"ok": 3}
-f-banestes22-1-29f5a {"ok": 18, "alt": [76], "im": 1, "q": 1}
-f-banestes22-1-464f8 {"ok": 9}
-f-banestes22-1-5cdfb {"ok": 8}
-f-banestes22-1-601c3 {"ok": 7}
-f-banestes22-1-8367f {"ok": 12}
-f-banestes22-1-caceb {"ok": 11}
-f-cdeputados23-2-016cf {"ok": 2}
-f-cdeputados23-2-0862d {"ok": 11}
-f-cdeputados23-2-59580 {"ok": 8}
-f-cdeputados23-2-783e5 {"ok": 1}
-f-cdeputados23-2-7e298 {"ok": 3}
-f-cdeputados23-2-c502b {"ok": 1}
-f-cdeputados23-2-cc9fe {"ok": 3}
-f-cdeputados23-2-d1148 {"ok": 3}
-f-cdeputados23-2-f2072 {"ok": 1}
-f-cdeputados23-4-0e0f0 {"ok": 1}
-f-cdeputados23-4-48c12 {"ok": 1}
-f-cdeputados23-4-51357 {"ok": 1}
-f-cdeputados23-4-79cd0 {"ok": 1}
-f-cdeputados23-4-8b024 {"ok": 8}
-f-cdeputados23-4-91eb5 {"ok": 5}
-f-cdeputados23-4-984e4 {"ok": 3}
-f-cdeputados23-4-9f091 {"ok": 1}
-f-cdeputados23-4-ab2bd {"ok": 2}
-f-cdeputados23-4-b7dd1 {"ok": 3}
-f-cdeputados23-4-cc33b {"ok": 5}
-f-cdeputados23-4-cc848 {"ok": 1}
-f-cdeputados23-4-db3b1 {"ok": 4}
-f-cdeputados23-4-e0bd0 {"ok": 3}
-f-cdeputados23-4-e4733 {"ok": 1}
-f-cdeputados23-4-fd4dd {"ok": 12}
-f-cmt22-01-071d6 {"ok": 7}
-f-cmt22-01-2fc81 {"ok": 2}
-f-cmt22-01-7a153 {"ok": 2}
-f-cmt22-01-ada39 {"ok": 7}
-f-cmt22-01-c4870 {"ok": 4}
-f-cmt22-01-dd55f {"ok": 5}
-f-concursocgu21-d4dce {"ok": 9, "alt": [68], "im": 1, "q": 1}
-f-cprm-07d43 {"ok": 4}
-f-cprm-092b1 {"ok": 2}
-f-cprm-0d40c {"ok": 5}
-f-cprm-0e2e5 {"ok": 4}
-f-cprm-1f4c2 {"ok": 3}
-f-cprm-2707f {"ok": 4}
-f-cprm-3a952 {"ok": 6}
-f-cprm-41d06 {"ok": 4}
-f-cprm-47947 {"ok": 4}
-f-cprm-4e62a {"ok": 2}
-f-cprm-50782 {"ok": 2}
-f-cprm-6970d {"ok": 3}
-f-cprm-6adae {"ok": 11, "alt": [64], "im": 1, "q": 1}
-f-cprm-7942f {"ok": 8}
-f-cprm-80295 {"ok": 14}
-f-cprm-82b28 {"ok": 2}
-f-cprm-907e6 {"ok": 19}
-f-cprm-a12dc {"ok": 17, "alt": [66], "im": 1, "q": 1}
-f-cprm-a4b99 {"ok": 3}
-f-cprm-a5535 {"ok": 4}
-f-cprm-a88c3 {"ok": 2}
-f-cprm-aa9a9 {"ok": 3}
-f-cprm-c31a5 {"ok": 2}
-f-cprm-d7680 {"ok": 6}
-f-cprm-db860 {"ok": 4}
-f-cprm-dd22d {"ok": 8}
-f-cprm-e1adf {"ok": 4, "alt": [44], "im": 1, "q": 1}
-f-cprm-e47bd {"ok": 9}
-f-cprm-e4d22 {"ok": 8}
-f-cprm-ebd3e {"ok": 4}
-f-cprm-f8137 {"ok": 9}
-f-cprm-f9005 {"ok": 12}
-f-cprm-fb644 {"ok": 2}
-f-cprm-fdf0f {"ok": 8}
-f-csjt23-3d70c {"ok": 2}
-f-dataprev24-0042b {"ok": 1}
-f-dataprev24-33d7e {"ok": 3}
-f-dataprev24-493e6 {"ok": 1}
-f-dataprev24-4de80 {"ok": 8}
-f-dataprev24-99486 {"ok": 1}
-f-dataprev24-9a9ad {"ok": 2}
-f-dataprev24-9f909 {"ok": 7}
-f-dataprev24-a297d {"ok": 4}
-f-dataprev24-a38a9 {"ok": 1}
-f-dataprev24-b10d4 {"ok": 2}
-f-dataprev24-bca4f {"ok": 3}
-f-dataprev24-be610 {"ok": 5}
-f-dataprev24-c356d {"ok": 1}
-f-dataprev24-e6d0e {"ok": 3}
-f-dataprev24-eddf4 {"ok": 16, "alt": [44], "im": 1, "q": 1}
-f-dataprev24-f99bc {"ok": 1}
-f-dnit23-18efa {"ok": 3}
-f-dnit23-35d98 {"ok": 5}
-f-dnit23-9eb1e {"ok": 2}
-f-dpe-rs2023-01-1ac52 {"ok": 15}
-f-dpe-rs2023-01-2fd33 {"ok": 2}
-f-dpe-rs2023-01-37245 {"ok": 4}
-f-dpe-rs2023-01-539e9 {"ok": 4}
-f-dpe-rs2023-01-82ac0 {"ok": 4}
-f-dpe-rs2023-01-838c5 {"ok": 2}
-f-dpe-rs2023-01-86fc7 {"ok": 2}
-f-dpe-rs2023-01-898da {"ok": 9}
-f-dpe-rs2023-01-c0828 {"ok": 2}
-f-dpe-rs2023-01-daa34 {"ok": 14}
-f-dpe-rs2023-02-1fc8e {"ok": 10}
-f-dpe-rs2023-02-443ea {"ok": 4}
-f-dpe-rs2023-02-5920c {"ok": 4}
-f-dpe-rs2023-02-73b04 {"ok": 4}
-f-dpe-rs2023-02-99dea {"ok": 6}
-f-dpe-rs2023-02-f3315 {"ok": 5}
-f-dperj2026-9c926 {"ok": 1}
-f-ebserh24-2-11fb9 {"ok": 1}
-f-ebserh24-2-12903 {"ok": 1}
-f-ebserh24-2-197c9 {"ok": 3}
-f-ebserh24-2-1ac13 {"ok": 2}
-f-ebserh24-2-489c3 {"ok": 2}
-f-ebserh24-2-57c2d {"ok": 4}
-f-ebserh24-2-6463c {"ok": 1}
-f-ebserh24-2-64f43 {"ok": 1}
-f-ebserh24-2-67b94 {"ok": 1}
-f-ebserh24-2-7d145 {"ok": 8}
-f-ebserh24-2-7fb8d {"ok": 1}
-f-ebserh24-2-8558f {"ok": 1}
-f-ebserh24-2-ac183 {"ok": 7}
-f-ebserh24-2-bb884 {"ok": 3}
-f-ebserh24-2-dc68f {"ok": 1}
-f-gestorsegurancario-a573e {"ok": 7}
-f-inea13-00c44 {"ok": 49, "semalt": [22, 30]}
-f-inea13-090f1 {"ok": 14, "semalt": [22, 30, 48, 52, 62]}
-f-inea13-1aa8e {"ok": 20, "semalt": [22, 30]}
-f-inea13-289c0 {"ok": 15, "semalt": [22, 30]}
-f-inea13-31070 {"ok": 20, "semalt": [22, 30, 42]}
-f-inea13-388fb {"ok": 16, "semalt": [22, 30, 61]}
-f-inea13-39c4b {"ok": 10, "semalt": [62, 68]}
-f-inea13-5cc2d {"ok": 23, "semalt": [22, 30, 45, 49, 66], "alt": [58], "im": 1, "q": 1}
-f-inea13-5fbdd {"ok": 14, "semalt": [22, 30, 60]}
-f-inea13-6084c {"ok": 52, "semalt": [22, 30]}
-f-inea13-6adfd {"ok": 44, "semalt": [22, 30, 66]}
-f-inea13-72352 {"ok": 14, "semalt": [22, 30]}
-f-inea13-870e3 {"ok": 10}
-f-inea13-98076 {"ok": 17, "semalt": [52, 69]}
-f-inea13-a5029 {"ok": 43, "semalt": [22, 30, 43], "alt": [56, 58, 62, 64], "im": 4, "q": 4}
-f-inea13-a53f3 {"ok": 26, "semalt": [22, 30], "alt": [60], "im": 1, "q": 1}
-f-inea13-aee80 {"ok": 44, "semalt": [22, 30]}
-f-inea13-b3c5c {"ok": 16, "semalt": [22, 30]}
-f-inea13-b4d0b {"ok": 48, "semalt": [22, 30, 43]}
-f-inea13-b8b07 {"ok": 15}
-f-inea13-b8b54 {"ok": 12, "semalt": [64]}
-f-inea13-c079d {"ok": 56, "semalt": [22, 30, 50]}
-f-inea13-c201d {"ok": 16, "semalt": [22, 30]}
-f-inea13-c54f7 {"ok": 15, "semalt": [22, 30, 53, 60]}
-f-inea13-cc642 {"ok": 19, "semalt": [22, 30, 43, 52, 61]}
-f-inea13-ce2a6 {"ok": 25, "semalt": [22, 30]}
-f-inea13-d43e4 {"ok": 19, "alt": [55], "im": 1, "q": 1, "semalt": [65]}
-f-inea13-d5776 {"ok": 16, "semalt": [51, 62]}
-f-inea13-d8fe2 {"ok": 13, "semalt": [22, 30]}
-f-inea13-da8fd {"ok": 14, "semalt": [22, 30]}
-f-inea13-dadd2 {"ok": 19, "semalt": [22, 30, 67], "alt": [45, 48], "im": 2, "q": 2}
-f-inea13-e6efa {"ok": 54, "semalt": [22, 30]}
-f-inea13-ed37a {"ok": 17, "semalt": [48, 52]}
-f-inea13-fb079 {"ok": 14, "semalt": [22, 30, 45], "alt": [48], "im": 1, "q": 1}
-f-mpgo22-2c722 {"ok": 5}
-f-mpgo22-3052f {"ok": 6}
-f-mpgo22-71127 {"ok": 2}
-f-mpgo22-802fe {"ok": 6}
-f-mpgo22-95ea4 {"ok": 12}
-f-mpgo22-a1254 {"ok": 5}
-f-mpgo22-d074a {"ok": 7}
-f-mpgo22-d1d35 {"ok": 2}
-f-mpgo22-fcc53 {"ok": 5}
-f-mprj2025-2d60b {"ok": 6}
-f-mprj2025-44a64 {"ok": 3}
-f-mprj2025-6fea1 {"ok": 5}
-f-mprj2025-75d8d {"ok": 1}
-f-mprj2025-f0896 {"ok": 6}
-f-navbrasil26-0df14 {"ok": 1}
-f-navbrasil26-18007 {"ok": 4}
-f-navbrasil26-19f3f {"ok": 10}
-f-navbrasil26-20b39 {"ok": 6}
-f-navbrasil26-28b81 {"ok": 9}
-f-navbrasil26-2bd88 {"ok": 1}
-f-navbrasil26-41222 {"ok": 1}
-f-navbrasil26-5a58c {"ok": 9}
-f-navbrasil26-61c7a {"ok": 15}
-f-navbrasil26-653ca {"ok": 5}
-f-navbrasil26-7a1a9 {"ok": 1}
-f-navbrasil26-86bb9 {"ok": 5}
-f-navbrasil26-8aa2c {"ok": 9}
-f-navbrasil26-8d589 {"ok": 1}
-f-navbrasil26-8fcec {"ok": 1}
-f-navbrasil26-aff46 {"ok": 2}
-f-navbrasil26-b3b3e {"ok": 10}
-f-navbrasil26-c7706 {"ok": 1}
-f-navbrasil26-c91ec {"ok": 9}
-f-navbrasil26-dad46 {"ok": 10}
-f-pcpi25-1-c7dc1 {"ok": 1}
-f-pcrj21-01-6e54f {"ok": 4}
-f-pgm-niteroi23-1-3b4d2 {"ok": 1}
-f-pgm-niteroi23-2-10983 {"ok": 7}
-f-pgm-niteroi23-2-ce068 {"ok": 4}
-f-pgm-niteroi23-2-fd5a5 {"ok": 15}
-f-pgmcmrio-6185e {"ok": 5}
-f-pgmcmrio-9eec6 {"ok": 3}
-f-pmerjsaude-3-df2ca {"ok": 7}
-f-pmesp22-f7f4d {"ok": 10, "alt": [45], "im": 1, "q": 1}
-f-pmf-0dc75 {"ok": 1}
-f-pmf-25920 {"ok": 5}
-f-pmf-62e15 {"ok": 4}
-f-pmf-68fb2 {"ok": 1}
-f-pmf-ae159 {"ok": 1}
-f-pmf-bfdba {"ok": 1}
-f-pmf-c49d6 {"ok": 1}
-f-pmf-c952f {"ok": 2}
-f-pmf-ea5d2 {"ok": 2}
-f-pmn20-76f8e {"ok": 10}
-f-pmn20-83b66 {"ok": 9}
-f-pmn20-dc40e {"ok": 4}
-f-pms2019-001-9f35f {"ok": 7}
-f-pmto-3-3a0ff {"ok": 2}
-f-prefcaraguatatuba-2-35846 {"ok": 3}
-f-prefeiturademacae24-2-08479 {"ok": 1}
-f-prefeiturademacae24-2-36b4a {"ok": 1}
-f-prefeiturademacae24-2-4aa42 {"ok": 2}
-f-prefeiturademacae24-2-a413b {"ok": 4}
-f-prefeiturademacae24-2-c002c {"ok": 5}
-f-prefeiturademacae24-2-cc735 {"ok": 1}
-f-prefeiturademacae24-2-e298a {"ok": 2}
-f-prefeiturademacae24-2-f7e77 {"ok": 2}
-f-prefsjc-administrativo23-05af9 {"ok": 4}
-f-prefsjc-administrativo23-085c9 {"ok": 3}
-f-prefsjc-administrativo23-1318c {"ok": 5}
-f-prefsjc-administrativo23-18fac {"ok": 4}
-f-prefsjc-administrativo23-197e9 {"ok": 3}
-f-prefsjc-administrativo23-1f995 {"ok": 9}
-f-prefsjc-administrativo23-244f2 {"ok": 7}
-f-prefsjc-administrativo23-466f8 {"ok": 10}
-f-prefsjc-administrativo23-4b0b4 {"ok": 15}
-f-prefsjc-administrativo23-6a708 {"ok": 4}
-f-prefsjc-administrativo23-815f1 {"ok": 6}
-f-prefsjc-administrativo23-8aec3 {"ok": 9}
-f-prefsjc-administrativo23-acc0f {"ok": 3}
-f-prefsjc-administrativo23-bee50 {"ok": 10}
-f-prefsjc23-05963 {"ok": 3}
-f-prefsjc23-aad49 {"ok": 3}
-f-procempa-01385 {"ok": 7}
-f-procempa-09a05 {"ok": 2}
-f-procempa-3103b {"ok": 4}
-f-procempa-3e164 {"ok": 15}
-f-procempa-49648 {"ok": 4}
-f-procempa-66019 {"ok": 10}
-f-procempa-79076 {"ok": 7, "semalt": [37, 52]}
-f-procempa-af658 {"ok": 6}
-f-procempa-c37af {"ok": 1}
-f-procempa-f05a5 {"ok": 5}
-f-pss-sejusp22-23186 {"ok": 2}
-f-seadap22-03011 {"ok": 6}
-f-seadap22-248c9 {"ok": 4}
-f-seadap22-2ea49 {"ok": 11, "alt": [50], "im": 1, "q": 1}
-f-seadap22-2ed89 {"ok": 14}
-f-seadap22-346f0 {"ok": 10}
-f-seadap22-488cf {"ok": 10}
-f-seadap22-4da26 {"ok": 2}
-f-seadap22-530cb {"ok": 1}
-f-seadap22-56b15 {"ok": 8}
-f-seadap22-622af {"ok": 4}
-f-seadap22-6a1a7 {"ok": 4}
-f-seadap22-72519 {"ok": 8}
-f-seadap22-928a9 {"ok": 18, "alt": [41, 49], "im": 2, "q": 2}
-f-seadap22-95441 {"ok": 4}
-f-seadap22-a039f {"ok": 9}
-f-seadap22-b1b07 {"ok": 6}
-f-seadap22-c005a {"ok": 5}
-f-seadap22-d035a {"ok": 7}
-f-seadap22-d190c {"ok": 14}
-f-seadap22-e0b23 {"ok": 10}
-f-seadap22-fd7f1 {"ok": 11}
-f-seducsp23-3b004 {"ok": 1}
-f-seducsp23-6404c {"ok": 8}
-f-seducsp23-84104 {"ok": 10}
-f-seducsp23-c76fe {"ok": 1}
-f-seducsp26tecnico-20431 {"ok": 1}
-f-seducsp26tecnico-f675f {"ok": 3}
-f-sefazam22-c8a68 {"ok": 5}
-f-sefazam22-d3913 {"ok": 4}
-f-sefazam22-d9650 {"ok": 6}
-f-sesto26-0152b {"ok": 2}
-f-sesto26-01b0b {"ok": 1}
-f-sesto26-04429 {"ok": 1}
-f-sesto26-0cecd {"ok": 2}
-f-sesto26-0fa31 {"ok": 2}
-f-sesto26-1a9e7 {"ok": 4}
-f-sesto26-1e419 {"ok": 2}
-f-sesto26-2254c {"ok": 1}
-f-sesto26-23442 {"ok": 2}
-f-sesto26-24e8a {"ok": 3}
-f-sesto26-257a7 {"ok": 8}
-f-sesto26-27c53 {"ok": 1}
-f-sesto26-29e28 {"ok": 1}
-f-sesto26-2a4cd {"ok": 2}
-f-sesto26-2fbb3 {"ok": 2}
-f-sesto26-334e9 {"ok": 1}
-f-sesto26-33699 {"ok": 1}
-f-sesto26-46006 {"ok": 1}
-f-sesto26-48ff2 {"ok": 1}
-f-sesto26-554c9 {"ok": 17}
-f-sesto26-5bdfb {"ok": 2}
-f-sesto26-62d82 {"ok": 1}
-f-sesto26-66e33 {"ok": 1}
-f-sesto26-69095 {"ok": 1}
-f-sesto26-6cbbe {"ok": 1}
-f-sesto26-6ec7a {"ok": 1}
-f-sesto26-72e89 {"ok": 1}
-f-sesto26-73a5e {"ok": 1}
-f-sesto26-7449e {"ok": 3}
-f-sesto26-7b0c1 {"ok": 1}
-f-sesto26-7dea7 {"ok": 4}
-f-sesto26-81976 {"ok": 1}
-f-sesto26-8451e {"ok": 1}
-f-sesto26-845e9 {"ok": 1}
-f-sesto26-872ea {"ok": 3}
-f-sesto26-8edd0 {"ok": 1}
-f-sesto26-8fd93 {"ok": 2}
-f-sesto26-8ffb7 {"ok": 2}
-f-sesto26-91739 {"ok": 2}
-f-sesto26-91cd7 {"ok": 1}
-f-sesto26-9229a {"ok": 2}
-f-sesto26-936a3 {"ok": 4}
-f-sesto26-96f70 {"ok": 8}
-f-sesto26-9c1ea {"ok": 1}
-f-sesto26-9e6dd {"ok": 2}
-f-sesto26-a271a {"ok": 2}
-f-sesto26-a3c31 {"ok": 2}
-f-sesto26-a41ac {"ok": 2}
-f-sesto26-aa707 {"ok": 2}
-f-sesto26-ad577 {"ok": 1}
-f-sesto26-b16aa {"ok": 1}
-f-sesto26-b31bf {"ok": 1}
-f-sesto26-b357e {"ok": 1}
-f-sesto26-b47a7 {"ok": 2}
-f-sesto26-b800a {"ok": 4}
-f-sesto26-bad08 {"ok": 1}
-f-sesto26-bae7a {"ok": 3}
-f-sesto26-bbed8 {"ok": 1}
-f-sesto26-bfa39 {"ok": 1}
-f-sesto26-c1ea8 {"ok": 2}
-f-sesto26-c5dd5 {"ok": 2}
-f-sesto26-d11bc {"ok": 1}
-f-sesto26-d4faf {"ok": 1}
-f-sesto26-d58b3 {"ok": 4}
-f-sesto26-d6f24 {"ok": 2}
-f-sesto26-d6fd9 {"ok": 2}
-f-sesto26-e0094 {"ok": 3}
-f-sesto26-ebce8 {"ok": 9}
-f-sesto26-f68f3 {"ok": 1}
-f-sesto26-f71bc {"ok": 1}
-f-sesto26-f7761 {"ok": 1}
-f-sesto26-fc3f3 {"ok": 2}
-f-sesto26-fe22e {"ok": 4}
-f-smacanaacarajas24-04f49 {"ok": 5}
-f-smacanaacarajas24-06b0b {"ok": 6}
-f-smacanaacarajas24-09aa0 {"ok": 3}
-f-smacanaacarajas24-0bc17 {"ok": 2}
-f-smacanaacarajas24-1105e {"ok": 5}
-f-smacanaacarajas24-12f3b {"ok": 5}
-f-smacanaacarajas24-15b98 {"ok": 5}
-f-smacanaacarajas24-179ee {"ok": 7}
-f-smacanaacarajas24-189e3 {"ok": 1}
-f-smacanaacarajas24-1ac07 {"ok": 4}
-f-smacanaacarajas24-1cde9 {"ok": 5}
-f-smacanaacarajas24-1d815 {"ok": 2}
-f-smacanaacarajas24-2453b {"ok": 3}
-f-smacanaacarajas24-27d98 {"ok": 2}
-f-smacanaacarajas24-2ce40 {"ok": 8}
-f-smacanaacarajas24-389d9 {"ok": 9}
-f-smacanaacarajas24-3af53 {"ok": 9}
-f-smacanaacarajas24-3daee {"ok": 3}
-f-smacanaacarajas24-42531 {"ok": 6}
-f-smacanaacarajas24-4c92a {"ok": 9}
-f-smacanaacarajas24-4d700 {"ok": 11}
-f-smacanaacarajas24-4d8df {"ok": 5}
-f-smacanaacarajas24-4dceb {"ok": 1}
-f-smacanaacarajas24-4f17b {"ok": 3}
-f-smacanaacarajas24-5bb04 {"ok": 7}
-f-smacanaacarajas24-6064a {"ok": 7}
-f-smacanaacarajas24-6db24 {"ok": 2}
-f-smacanaacarajas24-7204f {"ok": 12}
-f-smacanaacarajas24-7378e {"ok": 5}
-f-smacanaacarajas24-74cf5 {"ok": 3}
-f-smacanaacarajas24-75fde {"ok": 4}
-f-smacanaacarajas24-7e840 {"ok": 21, "alt": [56], "im": 1, "q": 1}
-f-smacanaacarajas24-7fb8f {"ok": 2}
-f-smacanaacarajas24-81733 {"ok": 6}
-f-smacanaacarajas24-95805 {"ok": 8}
-f-smacanaacarajas24-994e2 {"ok": 1}
-f-smacanaacarajas24-a016b {"ok": 10}
-f-smacanaacarajas24-a44ec {"ok": 1}
-f-smacanaacarajas24-a83f3 {"ok": 5}
-f-smacanaacarajas24-a8e52 {"ok": 7}
-f-smacanaacarajas24-abd24 {"ok": 4}
-f-smacanaacarajas24-b03ea {"ok": 5}
-f-smacanaacarajas24-b32b9 {"ok": 2}
-f-smacanaacarajas24-b90ea {"ok": 4}
-f-smacanaacarajas24-ca2d9 {"ok": 1}
-f-smacanaacarajas24-d608b {"ok": 7}
-f-smacanaacarajas24-d6a30 {"ok": 9}
-f-smacanaacarajas24-d99fe {"ok": 2}
-f-smacanaacarajas24-dbe90 {"ok": 13}
-f-smacanaacarajas24-e6372 {"ok": 9}
-f-smacanaacarajas24-e922d {"ok": 5}
-f-smacanaacarajas24-ec111 {"ok": 6}
-f-smacanaacarajas24-f5d85 {"ok": 6}
-f-smacanaacarajas24-f6919 {"ok": 5}
-f-smacanaacarajas24-fa7e2 {"ok": 1}
-f-smacanaacarajas24-ff784 {"ok": 5}
-f-sme-sp-01-0d1c5 {"ok": 12}
-f-sme-sp-01-1a3f5 {"ok": 2}
-f-sme-sp-01-31390 {"ok": 13}
-f-sme-sp-01-352a8 {"ok": 9}
-f-sme-sp-01-3f4dc {"ok": 2}
-f-sme-sp-01-6d686 {"ok": 3}
-f-sme-sp-01-7450a {"ok": 10}
-f-sme-sp-01-96550 {"ok": 16, "alt": [47], "im": 1, "q": 1}
-f-sme-sp-01-cce36 {"ok": 5}
-f-sme-sp-01-d9d95 {"ok": 7}
-f-sme-sp-01-df940 {"ok": 7}
-f-sme-sp-01-e825c {"ok": 19}
-f-sme-sp-01-f974b {"ok": 2}
-f-smesaolourencodamata24-1286c {"ok": 3}
-f-smesaolourencodamata24-1b706 {"ok": 6, "alt": [28, 37], "im": 2, "q": 2}
-f-smesaolourencodamata24-5bccd {"ok": 7}
-f-smesaolourencodamata24-825d3 {"ok": 5}
-f-smesaolourencodamata24-84087 {"ok": 17, "alt": [30, 38, 45], "im": 3, "q": 3}
-f-smesaolourencodamata24-8c133 {"ok": 6}
-f-smesaolourencodamata24-9d768 {"ok": 3}
-f-smesaolourencodamata24-bb4ef {"ok": 6}
-f-smesaolourencodamata24-ccb57 {"ok": 8}
-f-smesaolourencodamata24-ffb44 {"ok": 7}
-f-ssp-am-2dd7b {"ok": 3}
-f-ssp-am-7e78d {"ok": 12}
-f-sspam21-62bbc {"ok": 4}
-f-sspam21-bb6a8 {"ok": 6}
-f-tcees22-1-2c32b {"ok": 6}
-f-tcees22-1-42cf6 {"ok": 5}
-f-tcees22-1-56fc9 {"ok": 2}
-f-tcees22-1-77b96 {"ok": 13}
-f-tcees22-1-b5fe0 {"ok": 5}
-f-tcees22-1-d6a60 {"ok": 2}
-f-tcees22-1-e2b0d {"ok": 4}
-f-tcees22-1-f02be {"ok": 7, "alt": [69], "im": 1, "q": 1}
-f-tceto22-179e3 {"ok": 1}
-f-tceto22-209bc {"ok": 4}
-f-tceto22-383c2 {"ok": 13}
-f-tceto22-50206 {"ok": 10}
-f-tceto22-61e6a {"ok": 1}
-f-tceto22-8c0b5 {"ok": 2}
-f-tceto22-9d5dd {"ok": 7}
-f-tceto22-aa81e {"ok": 2}
-f-tceto22-ba544 {"ok": 14}
-f-tceto22-cf885 {"ok": 3}
-f-tceto22-ef97c {"ok": 4}
-f-tceto22-f3e21 {"ok": 1}
-f-tjap23-12c24 {"ok": 17}
-f-tjap23-1e22f {"ok": 5}
-f-tjap23-4a93b {"alt": [49], "im": 1, "q": 1, "ok": 3}
-f-tjap23-6ff4f {"ok": 6}
-f-tjap23-7047e {"ok": 5}
-f-tjap23-83a88 {"ok": 2}
-f-tjap23-a0193 {"ok": 18}
-f-tjap23-c9c85 {"ok": 3, "alt": [52], "im": 1, "q": 1}
-f-tjap23-e9617 {"ok": 1}
-f-tjap23-f06ef {"ok": 1}
-f-tjce25-f38c5 {"ok": 2}
-f-tjgo14-02ae6 {"ok": 1}
-f-tjgo14-059a8 {"ok": 7}
-f-tjgo14-22ba1 {"ok": 4, "alt": [19], "im": 1, "q": 1}
-f-tjgo14-2598b {"ok": 1}
-f-tjgo14-43488 {"ok": 11}
-f-tjgo14-59b12 {"ok": 2}
-f-tjgo14-5e45f {"ok": 4}
-f-tjgo14-944f5 {"ok": 4}
-f-tjgo14-ab3ff {"ok": 1}
-f-tjgo14-cfe17 {"ok": 10}
-f-tjgo14-ef59e {"ok": 5, "alt": [42], "im": 1, "q": 1}
-f-tjgo14-f85ee {"ok": 3}
-f-tjpr25-f98cc {"ok": 2}
-f-tjrs25-79827 {"ok": 9}
-f-tjrs25-a6c99 {"ok": 5}
-f-tjrs25-d9359 {"ok": 6}
-f-tjscservidor24-7d66f {"ok": 1}
-f-tjscservidor24-b96bd {"ok": 9}
-f-tjscservidor24-c1ca7 {"ok": 5}
-f-tjscservidor24-c6b56 {"ok": 1}
-f-tjscservidor26-0ef07 {"ok": 1}
-f-tjscservidor26-18e8c {"ok": 2}
-f-tjscservidor26-40573 {"ok": 2}
-f-tjscservidor26-58655 {"ok": 1}
-f-tjscservidor26-5aa0d {"ok": 3}
-f-tjscservidor26-84bcf {"ok": 6}
-f-tjscservidor26-905f5 {"ok": 2}
-f-tjscservidor26-92a47 {"ok": 1}
-f-tjscservidor26-9d0e1 {"ok": 1}
-f-tjscservidor26-ae3dd {"ok": 15}
-f-tjscservidor26-b07f3 {"ok": 6}
-f-tjscservidor26-c9185 {"ok": 2}
-f-tjscservidor26-f3f5e {"ok": 1}
-f-tjto22-a8489 {"ok": 2}
-f-tjto22-ac4ca {"ok": 5}
-f-tjto22-c72ff {"ok": 10}
-f-tjto25-ab1d5 {"ok": 2}
-f-trt13-0a57b {"ok": 1}
-f-trt13-0eb39 {"ok": 4, "alt": [16], "im": 1, "q": 1}
-f-trt13-39177 {"ok": 8, "alt": [16], "im": 1, "q": 1}
-f-trt13-3d434 {"ok": 3, "alt": [16], "im": 1, "q": 1}
-f-trt13-3dee0 {"ok": 3, "alt": [16], "im": 1, "q": 1}
-f-trt13-44eca {"ok": 8, "alt": [16], "im": 1, "q": 1}
-f-trt13-4a545 {"ok": 1}
-f-trt13-5fb51 {"ok": 4, "alt": [16], "im": 1, "q": 1}
-f-trt13-67d60 {"ok": 4, "alt": [16], "im": 1, "q": 1}
-f-trt13-6c266 {"ok": 7, "alt": [16], "im": 1, "q": 1}
-f-trt13-a5ea4 {"ok": 1}
-f-trt13-c05a1 {"ok": 12, "alt": [16], "im": 1, "q": 1}
-f-trt13-cee0b {"ok": 26, "alt": [16], "im": 1, "q": 1}
-f-trt13-d4a93 {"ok": 5, "alt": [16], "im": 1, "q": 1}
-f-trt13-d69ae {"ok": 3, "alt": [16], "im": 1, "q": 1}
-f-trt13-d69ee {"ok": 21, "alt": [16, 41], "im": 2, "q": 2}
-f-trt13-dc7f8 {"ok": 12}
-f-trt16-1f42c {"ok": 2}
-f-trt16-32642 {"ok": 6}
-f-trt16-35a3a {"ok": 8}
-f-trt16-45327 {"ok": 19}
-f-trt16-7aaa9 {"ok": 6}
-f-trt16-7e12c {"ok": 1}
-f-trt16-92ec1 {"ok": 12}
-f-trt16-bb126 {"ok": 7}
-f-trt16-cc0ae {"ok": 5}
-f-trt16-d053f {"ok": 1}
-f-trt16-dd280 {"ok": 1}
-f-trt16-e8b92 {"ok": 17}
-f-trt16-f52d8 {"ok": 1}
-f-oab-44-f771d {"ok": 1}
-u-20-concurso-cidade-goias-00010 {"ok": 1}
-u-20-concurso-cidade-goias-01b0a {"ok": 5}
-u-20-concurso-cidade-goias-0b608 {"ok": 4}
-u-20-concurso-cidade-goias-1e820 {"ok": 4}
-u-20-concurso-cidade-goias-28b94 {"ok": 1}
-u-20-concurso-cidade-goias-3e8b0 {"ok": 4}
-u-20-concurso-cidade-goias-4a484 {"ok": 4}
-u-20-concurso-cidade-goias-60f8a {"ok": 4}
-u-20-concurso-cidade-goias-6886a {"ok": 1}
-u-20-concurso-cidade-goias-7a921 {"ok": 4}
-u-20-concurso-cidade-goias-abd9d {"ok": 4}
-u-20-concurso-saneago-29250 {"ok": 5}
-u-22-concurso-cra-3cb36 {"ok": 2}
-u-22-concurso-cra-9ab4c {"ok": 1}
-u-22-concurso-cra-ebfd1 {"ok": 1}
-u-22-concurso-tae-ufg-3442a {"ok": 8}
-u-22-concurso-tae-ufg-49317 {"ok": 4}
-u-22-concurso-tae-ufg-7c4d1 {"ok": 3}
-u-22-concurso-tae-ufg-7c68d {"ok": 9}
-u-22-concurso-tae-ufg-904d4 {"ok": 4}
-u-22-concurso-tae-ufg-db5b5 {"ok": 3}
-u-22-concurso-tae-ufg-f9cca {"ok": 8}
-u-23-concurso-camara-anapolis-0792a {"ok": 2}
-u-23-concurso-camara-anapolis-0a9cf {"ok": 2}
-u-23-concurso-camara-anapolis-3050e {"ok": 3}
-u-23-concurso-camara-anapolis-4b49e {"ok": 3}
-u-23-concurso-camara-anapolis-5333a {"ok": 5}
-u-23-concurso-camara-anapolis-78f6e {"ok": 2}
-u-23-concurso-camara-anapolis-799ee {"ok": 3}
-u-23-concurso-camara-anapolis-82242 {"ok": 8}
-u-23-concurso-camara-anapolis-84e7f {"ok": 2}
-u-23-concurso-camara-anapolis-880bc {"ok": 2}
-u-23-concurso-camara-anapolis-899a9 {"ok": 3}
-u-23-concurso-camara-anapolis-b014b {"ok": 2}
-u-23-concurso-camara-anapolis-c3548 {"ok": 3}
-u-23-concurso-camara-anapolis-c5c31 {"ok": 2}
-u-23-concurso-camara-anapolis-d2bca {"ok": 3}
-u-23-concurso-camara-anapolis-dc5d8 {"ok": 3}
-u-23-concurso-camara-anapolis-fa32c {"ok": 2}
-u-23-concurso-camara-caldas-novas-3c30a {"ok": 11}
-u-23-concurso-camara-caldas-novas-4848a {"ok": 6}
-u-23-concurso-camara-caldas-novas-6eed2 {"ok": 4}
-u-23-concurso-camara-caldas-novas-772d9 {"ok": 7}
-u-23-concurso-camara-caldas-novas-7937a {"ok": 5}
-u-23-concurso-camara-caldas-novas-89de2 {"ok": 4}
-u-23-concurso-camara-caldas-novas-968dc {"ok": 4}
-u-23-concurso-camara-caldas-novas-c0dba {"ok": 7}
-u-23-concurso-camara-caldas-novas-c516b {"ok": 4}
-u-23-concurso-camara-caldas-novas-e7b8b {"ok": 2}
-u-23-concurso-camara-caldas-novas-fdd07 {"ok": 2}
-u-23-concurso-cidade-ocidental-guarda-78c2d {"ok": 2}
-u-23-concurso-tae-ufg-d0922 {"ok": 5}
-u-24-camara-cidade-ocidental-08ceb {"ok": 3}
-u-24-camara-cidade-ocidental-0c0ab {"ok": 3}
-u-24-camara-cidade-ocidental-1157b {"ok": 3}
-u-24-camara-cidade-ocidental-70500 {"ok": 1}
-u-24-camara-cidade-ocidental-9b70e {"ok": 1}
-u-24-camara-cidade-ocidental-f6ec5 {"ok": 3}
-u-24-concurso-rio-quente-20a60 {"ok": 6}
-u-24-concurso-rio-quente-42b3a {"ok": 1}
-u-24-concurso-rio-quente-48c7d {"ok": 6}
-u-24-concurso-rio-quente-49e9c {"ok": 6}
-u-24-concurso-rio-quente-8493d {"ok": 1}
-u-24-concurso-rio-quente-97b13 {"ok": 6}
-u-24-concurso-rio-quente-ae9a1 {"ok": 6}
-u-24-concurso-rio-quente-cb004 {"ok": 10}
-u-24-concurso-rio-quente-e73b3 {"ok": 1}
-u-24-ps-perolandia-009c8 {"ok": 2}
-u-24-ps-perolandia-16801 {"ok": 6}
-u-24-ps-perolandia-b605b {"ok": 3}
-u-24-ps-perolandia-ee758 {"ok": 6}
-u-25-prefeitura-flores-goias-0759c {"ok": 1}
-u-25-prefeitura-flores-goias-0fa46 {"ok": 2}
-u-25-prefeitura-flores-goias-1a063 {"ok": 4, "semalt": [40]}
-u-25-prefeitura-flores-goias-27eed {"ok": 1}
-u-25-prefeitura-flores-goias-316ec {"ok": 4}
-u-25-prefeitura-flores-goias-333d9 {"ok": 4}
-u-25-prefeitura-flores-goias-3dd2d {"ok": 1}
-u-25-prefeitura-flores-goias-3fe76 {"ok": 1}
-u-25-prefeitura-flores-goias-43c45 {"ok": 4}
-u-25-prefeitura-flores-goias-46f78 {"ok": 8}
-u-25-prefeitura-flores-goias-5432c {"ok": 4}
-u-25-prefeitura-flores-goias-585ac {"ok": 4}
-u-25-prefeitura-flores-goias-58dc4 {"ok": 1}
-u-25-prefeitura-flores-goias-5992d {"ok": 1}
-u-25-prefeitura-flores-goias-5a147 {"ok": 1}
-u-25-prefeitura-flores-goias-5e536 {"ok": 4}
-u-25-prefeitura-flores-goias-66b83 {"ok": 1}
-u-25-prefeitura-flores-goias-6a4eb {"ok": 1}
-u-25-prefeitura-flores-goias-6ed64 {"ok": 4}
-u-25-prefeitura-flores-goias-79204 {"ok": 4}
-u-25-prefeitura-flores-goias-7e93a {"ok": 1}
-u-25-prefeitura-flores-goias-86f97 {"ok": 4}
-u-25-prefeitura-flores-goias-9ab3d {"ok": 2}
-u-25-prefeitura-flores-goias-a8149 {"ok": 1}
-u-25-prefeitura-flores-goias-b11cf {"ok": 1}
-u-25-prefeitura-flores-goias-bad9c {"ok": 1}
-u-25-prefeitura-flores-goias-c0977 {"ok": 1}
-u-25-prefeitura-flores-goias-c3b23 {"ok": 4}
-u-25-prefeitura-flores-goias-c8ba2 {"ok": 4}
-u-25-prefeitura-flores-goias-d0a5d {"ok": 6}
-u-25-prefeitura-flores-goias-d37a8 {"ok": 4}
-u-25-prefeitura-flores-goias-da208 {"ok": 4}
-u-25-prefeitura-flores-goias-e10cd {"ok": 4}
-u-25-prefeitura-flores-goias-e66d5 {"ok": 1}
-u-25-prefeitura-flores-goias-e9e5a {"ok": 1}
-u-25-prefeitura-flores-goias-eb26a {"ok": 4}
-u-25-prefeitura-flores-goias-eecab {"ok": 4}
-u-25-prefeitura-flores-goias-f09b5 {"ok": 4}
-u-25-prefeitura-flores-goias-fa382 {"ok": 4}
-u-25-prefeitura-flores-goias-fb059 {"ok": 1}
-u-25-prefeitura-flores-goias-fce1d {"ok": 1}
-u-25-prefeitura-flores-goias-ff1ab {"ok": 4}
-u-25-prefeitura-gameleira-075cb {"ok": 1}
-u-25-prefeitura-gameleira-2291c {"ok": 9}
-u-25-prefeitura-gameleira-235f8 {"ok": 2}
-u-25-prefeitura-gameleira-248af {"ok": 1}
-u-25-prefeitura-gameleira-27629 {"ok": 1}
-u-25-prefeitura-gameleira-2ddcc {"ok": 1}
-u-25-prefeitura-gameleira-36983 {"ok": 1}
-u-25-prefeitura-gameleira-3beb8 {"ok": 4}
-u-25-prefeitura-gameleira-3dc00 {"ok": 2}
-u-25-prefeitura-gameleira-4a395 {"ok": 3}
-u-25-prefeitura-gameleira-51d05 {"ok": 1}
-u-25-prefeitura-gameleira-58af8 {"ok": 1}
-u-25-prefeitura-gameleira-6118a {"ok": 3}
-u-25-prefeitura-gameleira-6525a {"ok": 5}
-u-25-prefeitura-gameleira-6c2b2 {"ok": 3}
-u-25-prefeitura-gameleira-6dd8a {"ok": 2}
-u-25-prefeitura-gameleira-9ed31 {"ok": 3}
-u-25-prefeitura-gameleira-af1a4 {"ok": 1}
-u-25-prefeitura-gameleira-bd210 {"ok": 1}
-u-25-prefeitura-gameleira-c2fcc {"ok": 1}
-u-25-prefeitura-gameleira-c443b {"ok": 3}
-u-25-prefeitura-gameleira-d00ff {"ok": 3}
-u-25-prefeitura-gameleira-d36cf {"ok": 3}
-u-25-prefeitura-gameleira-e1980 {"ok": 3}
-u-25-prefeitura-gameleira-ed903 {"ok": 4}
-u-25-prefeitura-itumbiara-10c9b {"ok": 8}
-u-25-prefeitura-itumbiara-420ff {"ok": 8}
-u-25-prefeitura-itumbiara-59963 {"ok": 9}
-u-25-prefeitura-itumbiara-632dd {"ok": 8}
-u-25-prefeitura-itumbiara-e8244 {"ok": 8}
-u-25-prefeitura-itumbiara-e9472 {"ok": 8}
-u-25-prefeitura-itumbiara-f8aad {"ok": 9}
-u-25-prefeitura-itumbiara-fe3f2 {"ok": 8}
-a-abin-17-c3-2 {"im": 5, "q": 5}
-a-aeb-24-c3 {"ok": 3}
-a-aeb-24-c4 {"ok": 3, "semalt": [30]}
-a-agepar-pr-26-c2 {"ok": 1}
-a-agepar-pr-26-c4 {"ok": 5}
-a-agepar-pr-26-c5 {"ok": 1}
-a-agepar-pr-26-c6 {"ok": 2}
-a-agepar-pr-26-c7 {"ok": 4}
-a-agepar-pr-26-c8 {"ok": 1}
-a-ager-mt-23-0d3a5 {"ok": 2}
-a-ager-mt-23-c1 {"ok": 1}
-a-ager-mt-23-c10 {"ok": 1}
-a-ager-mt-23-c2 {"ok": 2}
-a-ager-mt-23-c4 {"ok": 5, "alt": [55], "im": 1, "q": 1}
-a-ager-mt-23-c5 {"ok": 6}
-a-ager-mt-23-c7 {"ok": 7}
-a-ager-mt-23-c8 {"ok": 2}
-a-ager-mt-23-c9 {"ok": 4}
-a-al-ce-20-a7744 {"ok": 2}
-a-al-ce-20-c1 {"ok": 2}
-a-al-ce-20-c10 {"ok": 9}
-a-al-ce-20-c11 {"ok": 11, "alt": [27], "im": 1, "q": 1}
-a-al-ce-20-c12 {"ok": 7, "semalt": [46]}
-a-al-ce-20-c13 {"ok": 1}
-a-al-ce-20-c15 {"ok": 1}
-a-al-ce-20-c16 {"ok": 1}
-a-al-ce-20-c2 {"ok": 4}
-a-al-ce-20-c3 {"ok": 3}
-a-al-ce-20-c4 {"ok": 1}
-a-al-ce-20-c5 {"ok": 12, "alt": [27], "im": 1, "q": 1}
-a-al-ce-20-c6 {"ok": 1}
-a-al-ce-20-c7 {"ok": 1}
-a-al-ce-20-c7eff-2 {"alt": [18], "im": 1, "q": 1, "ok": 2}
-a-al-ce-20-c8 {"ok": 9}
-a-apex-brasil-22-1-0f5b8 {"ok": 1}
-a-apex-brasil-22-1-c3 {"ok": 2, "alt": [77], "im": 1, "q": 1}
-a-apex-brasil-22-1-c5 {"ok": 1}
-a-apex-brasil-22-1-c6 {"ok": 1}
-a-apex-brasil-22-1-c7 {"ok": 4}
-a-cbm-ma-26-a5c08 {"ok": 2}
-a-cge-ce-18-4f05f {"ok": 1}
-a-cge-ce-18-c1 {"ok": 2}
-a-cge-ce-18-c2 {"ok": 7}
-a-cge-ce-18-c3 {"ok": 1}
-a-dpe-ro-21-servidor-b0167 {"ok": 1}
-a-dpe-ro-21-servidor-c1 {"ok": 6}
-a-dpe-ro-21-servidor-c11 {"ok": 2}
-a-dpe-ro-21-servidor-c3 {"ok": 1}
-a-dpe-ro-21-servidor-c4 {"ok": 6}
-a-dpe-ro-21-servidor-c5 {"ok": 2}
-a-dpe-ro-21-servidor-c7 {"ok": 5}
-a-dpe-ro-21-servidor-c8 {"ok": 1}
-a-dpe-ro-21-servidor-c9 {"ok": 1}
-a-emprel-23-c1 {"ok": 1}
-a-emprel-23-c3 {"ok": 1}
-a-emprel-23-c4-2 {"ok": 6, "alt": [47], "im": 1, "q": 1}
-a-emprel-23-c4 {"ok": 1}
-a-mcti-lna-23-tecnologista-c1 {"ok": 9}
-a-mcti-lna-23-tecnologista-c3 {"ok": 12}
-a-mcti-lna-23-tecnologista-c4 {"ok": 9, "alt": [39, 48], "im": 2, "q": 2}
-a-mcti-lna-23-tecnologista-c5 {"ok": 23, "alt": [9], "im": 1, "q": 1}
-a-mcti-lna-23-tecnologista-c6 {"ok": 11, "alt": [14], "im": 1, "q": 1}
-a-mj-13-32c8c {"im": 3, "q": 3}
-a-mj-13-c1 {"im": 3, "q": 3}
-a-mpc-sc-22-servidor-688a2 {"im": 1, "q": 1}
-a-mpu-18-c1 {"im": 3, "q": 3}
-a-pc-pb-21-30ade {"ok": 5}
-a-pc-pb-21-5cbed {"ok": 1}
-a-pc-pb-21-8c7db {"ok": 1}
-a-pc-pb-21-99be0 {"ok": 4}
-a-pc-pb-21-c0b79 {"ok": 1}
-a-pc-pb-21-c10 {"ok": 1}
-a-pc-pb-21-c11 {"ok": 2}
-a-pc-pb-21-c12 {"ok": 6}
-a-pc-pb-21-c13 {"ok": 12}
-a-pc-pb-21-c16 {"ok": 1}
-a-pc-pb-21-c17 {"ok": 1}
-a-pc-pb-21-c2 {"ok": 1}
-a-pc-pb-21-c5 {"ok": 4}
-a-pc-pb-21-c6 {"ok": 6, "semalt": [57]}
-a-pc-pb-21-c7 {"ok": 1}
-pc-pb-2021-delegado {"e": "ValueError(\"leitura: pc-pb-2021-delegado | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 60; último: ; colunas 17; início: Questão 21[51] / Suponha que Alan e Valério tenham sido condenados[28] / criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] 1\")"}
-pge-pi-25 {"ok": 1}
-a-pref-boa-vista-25-saude-c16 {"ok": 1}
-a-pref-boa-vista-25-saude-c17 {"ok": 1}
-a-pref-boa-vista-25-saude-c22 {"alt": [60], "im": 1, "q": 1}
-a-pref-boa-vista-25-saude-c23 {"ok": 2}
-a-pref-boa-vista-25-saude-c27 {"alt": [45], "im": 1, "q": 1, "ok": 2}
-a-pref-boa-vista-25-saude-c29 {"ok": 5}
-a-pref-boa-vista-25-saude-c32 {"ok": 1}
-a-pref-boa-vista-25-saude-c39 {"ok": 1}
-a-pref-boa-vista-25-saude-c4 {"ok": 1}
-a-pref-boa-vista-25-saude-c41 {"ok": 3}
-a-pref-boa-vista-25-saude-c49 {"ok": 2}
-a-pref-boa-vista-25-saude-c5 {"ok": 1}
-a-pref-boa-vista-25-saude-c50 {"ok": 2}
-a-pref-boa-vista-25-saude-c53 {"alt": [51], "im": 1, "q": 1, "ok": 2}
-a-pref-boa-vista-25-saude-c8 {"ok": 3}
-a-pref-boa-vista-25-saude-cfc6e {"ok": 1}
-a-sebrae-26-pse-2-4b916 {"ok": 3}
-a-sebrae-26-pse-2-62164 {"ok": 3}
-a-sebrae-26-pse-2-7027e {"ok": 3}
-a-sebrae-26-pse-2-d585e {"ok": 1}
-a-sebrae-26-pse-2-f736c {"ok": 3}
-a-seduc-am2011-4ee9e {"im": 8, "q": 8}
-a-seed-pr-20-professor-129ab {"ok": 2}
-a-seed-pr-20-professor-14f6d {"ok": 6}
-a-seed-pr-20-professor-63d39 {"alt": [3], "im": 1, "q": 1, "ok": 4}
-a-seed-pr-20-professor-6a175 {"ok": 1}
-a-seed-pr-20-professor-85101 {"ok": 1}
-a-seed-pr-20-professor-9eb44 {"ok": 4}
-a-seed-pr-20-professor-b7c03 {"ok": 26, "alt": [4, 12, 18, 22, 26, 30], "im": 6, "q": 6}
-a-seed-pr-20-professor-c5b24 {"ok": 9, "alt": [25], "im": 1, "q": 1}
-a-seed-pr-20-professor-e62c4 {"ok": 10}
-a-seed-pr-20-professor-f8a1f {"ok": 32}
-a-see-pe-22-c2 {"im": 1, "q": 1}
-a-see-pe-22-c9 {"im": 2, "q": 2}
-a-sefaz-rj-25-analista-a5c08 {"ok": 6}
-a-sefaz-rj-25-analista-c2 {"ok": 10}
-a-sefaz-rj-25-analista-c3 {"ok": 11}
-a-sefaz-se-21-auditor-1487e {"ok": 1}
-a-sefaz-se-21-auditor-866f1 {"ok": 3}
-a-sefaz-se-21-auditor-ae3d6 {"ok": 2}
-a-sefaz-se-21-auditor-f6449 {"ok": 2, "alt": [8], "im": 1, "q": 1}
-a-stj-18-c2 {"im": 4, "q": 4}
-a-tce-es-12-auditorcontroleexterno-55c26 {"im": 3, "q": 3}
-tj-mt-25-notarios-prov {"ok": 1}
-tj-rr-25-notarios-prov {"ok": 2}
-tj-rr-25-notarios-rem {"ok": 1}
-a-trt7-17-analista-tecnico-c1-2 {"ok": 1}
-a-trt7-17-analista-tecnico-c2-2 {"ok": 1}
-a-trt7-17-analista-tecnico-c5 {"ok": 1}
-a-trt7-17-analista-tecnico-c7-2 {"ok": 1}
-a-trt7-17-analista-tecnico-c8-2 {"ok": 1}
-a-trt7-17-analista-tecnico-c9-2 {"ok": 1}
-a-trt8-15-c14 {"ok": 1}
-a-trt8-15-c3 {"ok": 1}
-a-trt8-15-c6 {"ok": 2}
-a-trf1juiz2011-9b640 {"ok": 1}
-a-tc-df-23-c2-3 {"im": 1, "q": 1}
-a-tc-df-23-c2 {"im": 7, "q": 7}
-a-tc-df-23-c3-2 {"im": 7, "q": 7}
-a-tc-df-23-c3-3 {"im": 2, "q": 2}
-a-tc-df-23-c3 {"limpo": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF", "im": 11, "q": 11}
-f-agenersa2022-0957a {"ok": 8}
-f-agenersa2022-5d288 {"ok": 8}
-f-agenersa2022-795d3 {"ok": 5}
-f-alema23-0e57f {"ok": 10}
-f-alema23-0f233 {"ok": 3}
-f-alema23-12338 {"ok": 4, "semalt": [34, 53], "alt": [52], "im": 1, "q": 1}
-f-alema23-2ad84 {"ok": 8}
-f-alema23-3b62b {"ok": 2}
-f-alema23-3debe {"ok": 1}
-f-alema23-3ffd4 {"ok": 1}
-f-alema23-52fc7 {"ok": 5}
-f-alema23-55bd3 {"ok": 5}
-f-alema23-62ee9 {"ok": 1}
-f-alema23-6aa40 {"ok": 1}
-f-alema23-743bf {"ok": 2}
-f-alema23-7b899 {"ok": 1}
-f-alema23-80f87 {"ok": 16}
-f-alema23-8441f {"ok": 1}
-f-alema23-8445e {"ok": 3, "alt": [50], "im": 1, "q": 1}
-f-alema23-865ce {"ok": 2}
-f-alema23-8bee2 {"ok": 3}
-f-alema23-8cab1 {"ok": 2}
-f-alema23-8e306 {"ok": 2}
-f-alema23-969c4 {"ok": 2}
-f-alema23-9b536 {"ok": 2}
-f-alema23-9c849 {"ok": 17}
-f-alema23-a30c5 {"ok": 10}
-f-alema23-a5eaa {"ok": 2}
-f-alema23-aa9c5 {"ok": 1}
-f-alema23-b234a {"ok": 1}
-f-alema23-b7e3f {"ok": 8}
-f-alema23-c1cfd {"ok": 1}
-f-alema23-c3057 {"ok": 1}
-f-alema23-c5a58 {"ok": 8}
-f-alema23-cc04f {"ok": 2}
-f-alema23-cf5af {"ok": 2}
-f-alema23-d23ca {"ok": 3}
-f-alema23-d5e49 {"ok": 1}
-f-alema23-dda9f {"ok": 1}
-f-alema23-e866e {"ok": 1}
-f-alema23-ece70 {"ok": 4}
-f-alema23-fb98d {"ok": 6}
-f-alerj2025-1-0f219 {"ok": 1}
-f-alerj2025-1-47f10 {"ok": 4}
-f-alerj2025-1-5ee95 {"ok": 1}
-f-alerj2025-1-aff7a {"ok": 2}
-f-alerj2025-1-e7a17 {"ok": 1}
-f-alero25-00c54 {"ok": 1}
-f-alero25-06f39 {"ok": 7}
-f-alero25-0a321 {"ok": 3}
-f-alero25-0a81f {"ok": 7}
-f-alero25-1dc68 {"ok": 18}
-f-alero25-27e16 {"ok": 1}
-f-alero25-2e643 {"ok": 14}
-f-alero25-317e7 {"ok": 11}
-f-alero25-32e21 {"ok": 6}
-f-alero25-44fc1 {"ok": 13}
-f-alero25-4c654 {"ok": 2}
-f-alero25-506f2 {"ok": 10}
-f-alero25-5c4f5 {"ok": 9}
-f-alero25-5ccfa {"ok": 1}
-f-alero25-67af6 {"ok": 28}
-f-alero25-6a3e2 {"ok": 10}
-f-alero25-6cc95 {"ok": 2}
-f-alero25-6e6da {"ok": 2}
-f-alero25-7e7ee {"ok": 17}
-f-alero25-8d804 {"ok": 5}
-f-alero25-9552c {"ok": 4}
-f-alero25-a1c74 {"ok": 3}
-f-alero25-aad2b {"ok": 4}
-f-alero25-af0e7 {"ok": 5}
-f-alero25-b14ad {"ok": 4}
-f-alero25-b260c {"ok": 7}
-f-alero25-b2cc7 {"ok": 3}
-f-alero25-c740c {"ok": 15}
-f-alero25-ce9c6 {"ok": 4}
-f-alero25-e109e {"ok": 19}
-f-alero25-fbf2c {"ok": 19, "alt": [54, 59, 65], "im": 3, "q": 3}
-f-amazul-016ff {"ok": 11}
-f-amazul-07d26 {"ok": 16, "alt": [56], "im": 1, "q": 1}
-f-amazul-15210 {"ok": 10}
-f-amazul-16bc6 {"ok": 3}
-f-amazul-181bb {"ok": 12}
-f-amazul-20bc1 {"ok": 8}
-f-amazul-2f81b {"ok": 11}
-f-amazul-30a34 {"ok": 6}
-f-amazul-3eb67 {"ok": 15}
-f-amazul-4e398 {"ok": 3}
-f-amazul-4ffff {"ok": 3}
-f-amazul-556eb {"ok": 4}
-f-amazul-606b0 {"ok": 3}
-f-amazul-641f4 {"ok": 3}
-f-amazul-66398 {"ok": 7}
-f-amazul-7164b {"ok": 4}
-f-amazul-8564e {"ok": 6}
-f-amazul-90a13 {"ok": 15}
-f-amazul-a0631 {"ok": 6}
-f-amazul-a4384 {"ok": 4}
-f-amazul-a80bf {"ok": 4}
-f-amazul-aad45 {"ok": 15}
-f-amazul-ac948 {"ok": 4}
-f-amazul-b5f8a {"ok": 3}
-f-amazul-b6df7 {"ok": 4}
-f-amazul-b7ee8 {"ok": 14}
-f-amazul-bea75 {"ok": 12}
-f-amazul-c6aea {"ok": 9}
-f-amazul-db0ca {"ok": 20, "alt": [53], "im": 1, "q": 1}
-f-amazul-eae39 {"ok": 3}
-f-amazul-ee7fc {"ok": 7}
-f-amazul-ff285 {"ok": 3}
-f-banestes22-2-b7caa {"ok": 7}
-f-banestes22-3-819bb {"ok": 8}
-f-camaracaruaru-39b8f {"ok": 8}
-f-camaracaruaru-59bad {"ok": 9}
-f-camaracaruaru-8951b {"ok": 7}
-f-camaracaruaru-96348 {"ok": 9}
-f-camaracaruaru-aaa57 {"ok": 7, "semalt": [42]}
-f-camaracaruaru-d1097 {"ok": 8}
-f-camaracaruaru-d1b51 {"ok": 8, "semalt": [33]}
-f-camaracaruaru-d7789 {"ok": 19}
-f-camaradorecife-071c7 {"ok": 1}
-f-camaradorecife-0df59 {"ok": 1}
-f-camaradorecife-14f1c {"ok": 2}
-f-camaradorecife-173e8 {"ok": 11, "alt": [43], "im": 1, "q": 1}
-f-camaradorecife-34153 {"ok": 1}
-f-camaradorecife-3b5ba {"ok": 5, "alt": [67], "im": 1, "q": 1}
-f-camaradorecife-43064 {"ok": 5}
-f-camaradorecife-5435d {"ok": 1}
-f-camaradorecife-66cf5 {"ok": 3}
-f-camaradorecife-778e8 {"ok": 3}
-f-camaradorecife-796a7 {"ok": 2}
-f-camaradorecife-988a9 {"ok": 9}
-f-camaradorecife-9ed5d {"ok": 1}
-f-camaradorecife-a82bc {"ok": 17}
-f-camaradorecife-aa4d1 {"ok": 1}
-f-camaradorecife-aa9e9 {"ok": 2}
-f-camaradorecife-c6718 {"ok": 2}
-f-camaradorecife-d188c {"ok": 1}
-f-camaradorecife-dccf0 {"ok": 1}
-f-camaradorecife-eb61e {"ok": 1}
-f-camaradorecife-f226a {"ok": 8}
-f-camaradorecife-f8111 {"ok": 4}
-f-camaradorecife-ffaa5 {"ok": 2}
-f-cgepb23-0a344 {"ok": 10, "alt": [63], "im": 1, "q": 1}
-f-cgepb23-3689c {"ok": 18}
-f-cgepb23-3a567 {"ok": 6}
-f-cgepb23-4846b {"ok": 8}
-f-compesa2016-23f3f {"ok": 7, "semalt": [60]}
-f-compesa2016-2eae2 {"ok": 2, "semalt": [18, 34]}
-f-compesa2016-4a485 {"ok": 3}
-f-compesa2016-4cbd4 {"ok": 3, "semalt": [45]}
-f-compesa2016-5a40b {"ok": 6}
-f-compesa2016-6b941 {"ok": 1}
-f-compesa2016-7626d {"ok": 7, "semalt": [47]}
-f-compesa2016-7f9bf {"ok": 19}
-f-compesa2016-8edec {"ok": 11, "alt": [32, 35], "im": 2, "q": 2, "semalt": [54]}
-f-compesa2016-93b35 {"ok": 13}
-f-compesa2016-a53ad {"ok": 3}
-f-compesa2016-a76d0 {"ok": 20}
-f-compesa2016-b4418 {"ok": 3}
-f-compesa2016-c9594 {"ok": 8}
-f-compesa2016-cb114 {"ok": 7, "semalt": [55]}
-f-compesa2016-e74da {"ok": 8}
-f-compesa2016-fd5ca {"ok": 11}
-f-cvm24-14f15 {"ok": 6}
-f-cvm24-20a88 {"ok": 1}
-f-cvm24-2b0e8 {"ok": 1}
-f-cvm24-2fb90 {"ok": 1}
-f-cvm24-39361 {"ok": 1}
-f-cvm24-42778 {"ok": 1}
-f-cvm24-5bd90 {"ok": 1}
-f-cvm24-6eaa4 {"ok": 1}
-f-cvm24-7b481 {"ok": 2}
-f-cvm24-85936 {"ok": 1}
-f-cvm24-c8040 {"ok": 1}
-f-cvm24-d3bea {"ok": 1}
-f-cvm24-d488c {"ok": 1}
-f-cvm24-eb7d8 {"ok": 15}
-f-cvm24-fc04d {"ok": 4}
-f-dpe-ro-169bd {"ok": 6, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-22c34 {"ok": 3}
-f-dpe-ro-2563b {"ok": 3}
-f-dpe-ro-26067 {"ok": 6, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-2d78b {"ok": 8, "alt": [45], "im": 1, "q": 1}
-f-dpe-ro-2e19a {"ok": 8}
-f-dpe-ro-47d7f {"ok": 5}
-f-dpe-ro-5e5c9 {"ok": 4}
-f-dpe-ro-5f010 {"ok": 3}
-f-dpe-ro-69d8a {"ok": 11}
-f-dpe-ro-7e681 {"ok": 9, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-a8326 {"ok": 3}
-f-dpe-ro-adf58 {"ok": 5, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-dfddf {"ok": 3, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-e1add {"ok": 7}
-f-dpe-ro-e3b21 {"ok": 3}
-f-dpe-ro-f1610 {"ok": 3, "alt": [53], "im": 1, "q": 1}
-f-dpe-ro-f221c {"ok": 5, "alt": [53], "im": 1, "q": 1}
-f-dpero25-04e31 {"ok": 4}
-f-dpero25-1950c {"ok": 5}
-f-dpero25-2bd96 {"ok": 2}
-f-dpero25-32bc5 {"ok": 4}
-f-dpero25-355b1 {"ok": 1}
-f-dpero25-5cd75 {"ok": 1}
-f-dpero25-5dec2 {"ok": 10}
-f-dpero25-6948b {"ok": 1}
-f-dpero25-77025 {"ok": 7, "alt": [69], "im": 1, "q": 1}
-f-dpero25-826da {"ok": 6}
-f-dpero25-ab45d {"ok": 1}
-f-dpero25-bcc72 {"ok": 3}
-f-dpero25-d5b59 {"ok": 17}
-f-dpero25-e49c1 {"ok": 1}
-f-dpero25-e9e8b {"ok": 7}
-f-dpero25-ecdd0 {"ok": 16}
-f-dpero25-fffe5 {"ok": 1}
-f-dpmt-34b61 {"ok": 14, "semalt": [49]}
-f-dpmt-58f63 {"ok": 9, "semalt": [67]}
-f-dpmt-7d13d {"ok": 5}
-f-dpmt-91d34 {"ok": 12}
-f-dpmt-9686e {"ok": 10}
-f-dpmt-a4bd4 {"ok": 10, "semalt": [54]}
-f-dpmt-abc98 {"ok": 4, "semalt": [35]}
-f-dpmt-b20bb {"ok": 7}
-f-dpmt-d5692 {"ok": 7}
-f-dpmt-e2008 {"ok": 6}
-f-dpmt-e66fd {"ok": 10}
-f-dpmt-fd9a7 {"ok": 6, "semalt": [46]}
-f-ebserh24-4-03c9f {"ok": 4}
-f-ebserh24-4-10dbf {"ok": 4}
-f-ebserh24-4-16f6f {"ok": 1}
-f-ebserh24-4-1e6ff {"ok": 9}
-f-ebserh24-4-21c25 {"ok": 2, "alt": [41], "im": 1, "q": 1}
-f-ebserh24-4-3a11c {"ok": 2}
-f-ebserh24-4-57023 {"ok": 1}
-f-ebserh24-4-6242b {"ok": 3}
-f-ebserh24-4-9c353 {"ok": 3}
-f-ebserh26-0a66b {"ok": 1}
-f-ebserh26-3d92f {"ok": 4}
-f-ebserh26-627e7 {"ok": 1}
-f-ebserh26-67582 {"ok": 2}
-f-ebserh26-702cc {"ok": 3}
-f-ebserh26-74547 {"ok": 2}
-f-ebserh26-76fdf {"ok": 3}
-f-ebserh26-7c40b {"ok": 1}
-f-ebserh26-8447b {"ok": 2}
-f-ebserh26-d8f53 {"ok": 3}
-f-ebserh26-d98e7 {"ok": 6}
-f-ebserh26-fa9a7 {"ok": 5}
-f-ebserh26-fe84c {"ok": 5}
-f-enam-ad149 {"ok": 1}
-f-enam-bedf9 {"ok": 1}
-f-mpes26-0018a {"ok": 3}
-f-mpes26-024be {"ok": 7}
-f-mpes26-06463 {"ok": 5}
-f-mpes26-204a8 {"ok": 6}
-f-mpes26-26d97 {"ok": 15}
-f-mpes26-2b1f3 {"ok": 6}
-f-mpes26-2e2e8 {"ok": 7}
-f-mpes26-3ed14 {"ok": 6}
-f-mpes26-455a2 {"ok": 9}
-f-mpes26-527e5 {"ok": 6}
-f-mpes26-5b3ec {"ok": 5}
-f-mpes26-5f136 {"ok": 6}
-f-mpes26-5f3ec {"ok": 4}
-f-mpes26-647d6 {"ok": 4}
-f-mpes26-6be3f {"ok": 3}
-f-mpes26-6efb7 {"ok": 4}
-f-mpes26-6fb87 {"ok": 13}
-f-mpes26-76acf {"ok": 5}
-f-mpes26-7729f {"ok": 17}
-f-mpes26-797b8 {"ok": 5}
-f-mpes26-80fd7 {"ok": 11}
-f-mpes26-81579 {"ok": 4}
-f-mpes26-846b3 {"ok": 3}
-f-mpes26-8d0bf {"ok": 8}
-f-mpes26-9743a {"ok": 7}
-f-mpes26-a8ecc {"ok": 3}
-f-mpes26-a9494 {"ok": 1}
-f-mpes26-b17c0 {"ok": 3}
-f-mpes26-b6d63 {"ok": 6}
-f-mpes26-bc49c {"ok": 3}
-f-mpes26-c039e {"ok": 3}
-f-mpes26-c5611 {"ok": 7}
-f-mpes26-cb612 {"ok": 8}
-f-mpes26-cefd9 {"ok": 4}
-f-mpes26-d0b89 {"ok": 3}
-f-mpes26-e5e9a {"ok": 3}
-f-mpes26-e90bd {"ok": 7}
-f-mpes26-f12c9 {"ok": 3}
-f-mpes26-f1ee9 {"ok": 4}
-f-mpmt-0c962 {"ok": 1}
-f-pcmg24-04-d1478 {"ok": 3}
-f-pcpr26-0e355 {"ok": 11}
-f-pcpr26-553bb {"ok": 15, "alt": [71], "im": 1, "q": 1}
-f-pcpr26-af514 {"ok": 3}
-f-pcrj21-06-1b9b9 {"ok": 2}
-f-pcrn20-49b4f {"ok": 2}
-f-pcsc23-2-2ff69 {"ok": 1}
-f-pmam21-0595c {"ok": 1}
-f-pmam21-0cba0 {"ok": 4}
-f-pmam21-11086 {"ok": 3}
-f-pmam21-22ffa {"ok": 1}
-f-pmam21-3a37d {"ok": 11}
-f-pmam21-3bcb1 {"ok": 2}
-f-pmam21-51690 {"ok": 4}
-f-pmam21-5b4b5 {"ok": 10}
-f-pmam21-5d23c {"ok": 3}
-f-pmam21-740b1 {"ok": 1}
-f-pmam21-871bc {"ok": 1}
-f-pmam21-9135f {"ok": 2}
-f-pmam21-ae44c {"ok": 1}
-f-pmam21-c0c4c {"ok": 3}
-f-pmam21-cc98f {"ok": 1}
-f-pmam21-cdc50 {"ok": 1}
-f-pmam21-eb630 {"ok": 3}
-f-pmam21-ef71d {"ok": 2}
-f-pmam21-f9cc2 {"ok": 17}
-f-pmespcabo22-67d6b {"ok": 2}
-f-pmespsoldado24-0444d {"ok": 5}
-f-pms2026-46f95 {"ok": 11}
-f-pms2026-52dc6 {"ok": 5}
-f-pms2026-532e4 {"ok": 12}
-f-pms2026-5986d {"ok": 14}
-f-pms2026-5c134 {"ok": 10}
-f-pms2026-6b596 {"ok": 5}
-f-pms2026-6ff49 {"ok": 5}
-f-pms2026-96b5a {"ok": 13}
-f-pms2026-bdf40 {"ok": 9}
-f-pms2026-be1b8 {"ok": 16}
-f-pms2026-c3349 {"ok": 9}
-f-pms2026-c7df9 {"ok": 10}
-f-pms2026-c9c46 {"ok": 7}
-f-pmto-2-397f2 {"ok": 2}
-f-prefeiturademacae24-1-0720a {"ok": 7}
-f-prefeiturademacae24-1-138ef {"ok": 3}
-f-prefeiturademacae24-1-1cabc {"ok": 5}
-f-prefeiturademacae24-1-28b62 {"ok": 3}
-f-prefeiturademacae24-1-3b440 {"ok": 2}
-f-prefeiturademacae24-1-3c24d {"ok": 8}
-f-prefeiturademacae24-1-49928 {"ok": 1}
-f-prefeiturademacae24-1-531d5 {"ok": 1}
-f-prefeiturademacae24-1-54bc3 {"ok": 3}
-f-prefeiturademacae24-1-5bd44 {"ok": 3}
-f-prefeiturademacae24-1-905d0 {"ok": 6}
-f-prefeiturademacae24-1-92619 {"ok": 1}
-f-prefeiturademacae24-1-945bf {"ok": 2}
-f-prefeiturademacae24-1-9a434 {"ok": 1}
-f-prefeiturademacae24-1-a21ae {"ok": 2}
-f-prefeiturademacae24-1-aace2 {"ok": 9}
-f-prefeiturademacae24-1-b2cb5 {"ok": 6}
-f-prefeiturademacae24-1-c6d7a {"ok": 2}
-f-prefeiturademacae24-1-cd8ac {"ok": 1}
-f-prefeiturademacae24-1-d9f8b {"ok": 3}
-f-prefeiturademacae24-1-e430d {"ok": 4}
-f-prefeiturademacae24-1-e9f42 {"ok": 2}
-f-prefeiturademacae24-3-32bac {"ok": 1}
-f-prefeituradepaulinia2016-00ca1 {"ok": 4}
-f-prefeituradepaulinia2016-0180b {"ok": 20, "semalt": [48]}
-f-prefeituradepaulinia2016-023f3 {"ok": 12, "alt": [58], "im": 1, "q": 1}
-f-prefeituradepaulinia2016-1cf70 {"ok": 6}
-f-prefeituradepaulinia2016-23320 {"ok": 4}
-f-prefeituradepaulinia2016-3282a {"ok": 6}
-f-prefeituradepaulinia2016-424bd {"ok": 2}
-f-prefeituradepaulinia2016-487b8 {"ok": 6}
-f-prefeituradepaulinia2016-72fe6 {"ok": 11, "alt": [38, 41, 44], "im": 3, "q": 3}
-f-prefeituradepaulinia2016-8b5df {"ok": 8}
-f-prefeituradepaulinia2016-8cf94 {"ok": 16, "semalt": [41]}
-f-prefeituradepaulinia2016-95125 {"ok": 5, "semalt": [36, 55]}
-f-prefeituradepaulinia2016-9e8d7 {"ok": 7}
-f-prefeituradepaulinia2016-a40de {"ok": 5, "semalt": [55]}
-f-prefeituradepaulinia2016-aa435 {"ok": 5}
-f-prefeituradepaulinia2016-b2430 {"ok": 4}
-f-prefeituradepaulinia2016-df80f {"semalt": [35]}
-f-prefeituradepaulinia2016-e1dc8 {"ok": 5}
-f-prefeituradepaulinia2016-e6877 {"ok": 8}
-f-prefeituradepaulinia2016-e74ad {"ok": 10}
-f-prefeituradepaulinia2016-ef963 {"ok": 5}
-f-prefeituradepaulinia2016-f8cd6 {"ok": 5}
-f-prefeituradepaulinia2016-fb012 {"ok": 15}
-f-prefsjc-agentes23-2-680e2 {"ok": 1}
-f-prefsjc-agentes23-2-7d400 {"ok": 1}
-f-prefsjc-auditor-dbf3a {"ok": 2}
-f-prefsjc-educacao23-24b89 {"ok": 13, "alt": [45], "im": 1, "q": 1}
-f-prefsjc-educacao23-28f73 {"ok": 2}
-f-prefsjc-educacao23-cc749 {"ok": 1}
-f-prefsjc-educacao23-d65da {"ok": 8}
-f-prefsjc-educacao23-dda03 {"ok": 10}
-f-prefsjc-educacao23-eedf5 {"ok": 3}
-f-prefsjc-educacao23-f6c77 {"ok": 8}
-f-prefsjc-procurador-5c633 {"ok": 1}
-f-prefsjc-sa-c3-bade23-0e84a {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-146c8 {"ok": 9, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-14ac6 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-1b7cb {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-21fe1 {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-22654 {"ok": 9, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-29486 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-2beaa {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-314f3 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-37364 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-39ba4 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-53998 {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-57ef3 {"ok": 8}
-f-prefsjc-sa-c3-bade23-5fd7d {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-6fef1 {"ok": 2}
-f-prefsjc-sa-c3-bade23-7c25c {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-85282 {"ok": 2}
-f-prefsjc-sa-c3-bade23-8b926 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-8c497 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-8c4ab {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-988ac {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-a1da5 {"ok": 6, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-a7d18 {"ok": 8, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-b3499 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-b36ae {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-b7a3e {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-be3dd {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-c03e2 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-c17f5 {"ok": 9, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-c6efd {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-c7ea6 {"ok": 8, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-c85f7 {"ok": 6, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-d23e3 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-ddc00 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-dfcfa {"ok": 6, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-eec98 {"ok": 5, "alt": [22], "im": 1, "q": 1}
-f-prefsjc-sa-c3-bade23-fa638 {"ok": 4, "alt": [22], "im": 1, "q": 1}
-f-prefvitoria-3-22096 {"ok": 3}
-f-prefvitoria-3-2b5e3 {"ok": 6}
-f-prefvitoria-3-5a90e {"ok": 1}
-f-prefvitoria-3-6f92b {"ok": 9, "alt": [44, 47, 53], "im": 3, "q": 3}
-f-prefvitoria-3-8c1bc {"ok": 3}
-f-prefvitoria-3-bfebd {"ok": 2}
-f-prefvitoria-3-c6442 {"ok": 1}
-f-prefvitoria-3-d4750 {"ok": 1}
-f-psstjgo2025-c9943 {"ok": 2}
-f-saebba22-461b4 {"ok": 8, "alt": [32], "im": 1, "q": 1}
-f-saebba22-bfea4 {"ok": 4, "alt": [32], "im": 1, "q": 1}
-f-saebba22-d47dc {"ok": 7, "alt": [32], "im": 1, "q": 1}
-f-seadap-peritos22-088c9 {"ok": 12}
-f-seadap-peritos22-0e9f4 {"ok": 5}
-f-seadap-peritos22-1aa71 {"ok": 12}
-f-seadap-peritos22-3076d {"ok": 2}
-f-seadap-peritos22-33051 {"ok": 1}
-f-seadap-peritos22-42df8 {"ok": 12}
-f-seadap-peritos22-46503 {"ok": 4}
-f-seadap-peritos22-4a885 {"ok": 4}
-f-seadap-peritos22-4e186 {"ok": 12}
-f-seadap-peritos22-5b4ad {"ok": 15}
-f-seadap-peritos22-7190e {"ok": 12}
-f-seadap-peritos22-77ff0 {"ok": 12}
-f-seadap-peritos22-78361 {"ok": 14}
-f-seadap-peritos22-9992a {"ok": 12}
-f-seadap-peritos22-9ce13 {"ok": 3}
-f-seadap-peritos22-a184b {"ok": 7}
-f-seadap-peritos22-a5873 {"ok": 5}
-f-seadap-peritos22-a7bb1 {"ok": 1}
-f-seadap-peritos22-b75fb {"ok": 7}
-f-seadap-peritos22-b7faf {"ok": 8}
-f-seadap-peritos22-c4a98 {"ok": 12}
-f-seadap-peritos22-cbfec {"ok": 7}
-f-seadap-peritos22-d9814 {"ok": 22, "alt": [32, 39, 41, 47, 57, 59], "im": 6, "q": 6}
-f-seadap-peritos22-d9de4 {"ok": 12}
-f-seadap-peritos22-dd209 {"ok": 20, "alt": [58], "im": 1, "q": 1}
-f-seadap-peritos22-e1a5b {"ok": 12}
-f-seadap-peritos22-f1041 {"ok": 3}
-f-seec-rn24-00b05 {"ok": 11}
-f-seec-rn24-0a204 {"ok": 8}
-f-seec-rn24-0f8c6 {"ok": 2}
-f-seec-rn24-24815 {"ok": 19}
-f-seec-rn24-2754c {"ok": 12, "alt": [62], "im": 1, "q": 1}
-f-seec-rn24-358c4 {"ok": 4}
-f-seec-rn24-42b64 {"ok": 5}
-f-seec-rn24-45cbc {"ok": 1}
-f-seec-rn24-4b8b5 {"ok": 4}
-f-seec-rn24-74837 {"ok": 1}
-f-seec-rn24-c176b {"ok": 8, "alt": [61], "im": 1, "q": 1}
-f-seec-rn24-d7959 {"ok": 1}
-f-seec-rn24-e9a5a {"ok": 3}
-f-seec-rn24-eef18 {"ok": 11}
-f-sefazes22-42ba4 {"ok": 5}
-f-semefnovaiguacu-0926c {"ok": 6}
-f-semefnovaiguacu-b7bd8 {"ok": 4}
-f-semefnovaiguacu-bf4a7 {"ok": 6}
-f-senado22-5-d3af4 {"ok": 4}
-f-smejaboatao23-05a1d {"ok": 18, "alt": [64], "im": 1, "q": 1}
-f-smejaboatao23-0f117 {"ok": 6}
-f-smejaboatao23-37fa3 {"ok": 15}
-f-smejaboatao23-91f68 {"ok": 2}
-f-smejaboatao23-a3f80 {"ok": 3}
-f-smejaboatao23-b968b {"ok": 6}
-f-smejaboatao23-f95f2 {"ok": 7}
-f-smejaboatao23-fc8ed {"ok": 4}
-f-tce-se-10646 {"ok": 10}
-f-tce-se-6b310 {"ok": 3}
-f-tce-se-8d5aa {"ok": 6}
-f-tce-se-9476d {"ok": 10}
-f-tce-se-ba940 {"ok": 5, "alt": [65], "im": 1, "q": 1}
-f-tce-se-f5c59 {"ok": 9}
-f-tcego24-688b0 {"ok": 4}
-f-tcego24-803dd {"ok": 2}
-f-tcego24-83896 {"ok": 1}
-f-tcerr24-00d9e {"ok": 5}
-f-tcerr24-0a706 {"ok": 4}
-f-tcerr24-35031 {"ok": 6}
-f-tcerr24-377d6 {"ok": 7}
-f-tcerr24-6905b {"ok": 18}
-f-tcerr24-9fa5e {"ok": 6}
-f-tcerr24-ae588 {"ok": 5}
-f-tcerr24-b6d79 {"ok": 6}
-f-tcerr24-cf93f {"ok": 9, "alt": [89], "im": 1, "q": 1}
-f-tcerr24-f538b {"ok": 9, "alt": [69, 71, 74], "im": 3, "q": 3}
-f-tjap21-a41d7 {"ok": 1}
-f-tjba-04104 {"ok": 5}
-f-tjba-04f87 {"ok": 5}
-f-tjba-0d128 {"ok": 4}
-f-tjba-300a6 {"ok": 4}
-f-tjba-3d30d {"ok": 4}
-f-tjba-47a5b {"ok": 5}
-f-tjba-514b0 {"ok": 9}
-f-tjba-52dfb {"ok": 19}
-f-tjba-5570b {"ok": 7}
-f-tjba-7205b {"ok": 4}
-f-tjba-7e09f {"ok": 9}
-f-tjba-8b426 {"ok": 5}
-f-tjba-9e2da {"ok": 7}
-f-tjba-b9025 {"ok": 7}
-f-tjba-ba255 {"ok": 23}
-f-tjba-c7554 {"ok": 16, "alt": [56, 61], "im": 2, "q": 2}
-f-tjba-e1b0a {"ok": 14}
-f-tjdft22-1d473 {"ok": 4}
-f-tjdft22-293a6 {"ok": 13}
-f-tjdft22-3a00a {"ok": 1}
-f-tjdft22-4cebb {"ok": 1}
-f-tjdft22-4e247 {"ok": 6}
-f-tjdft22-542dc {"ok": 4}
-f-tjdft22-adb83 {"ok": 17}
-f-tjdft22-b1f9d {"ok": 20}
-f-tjdft22-b838d {"ok": 1}
-f-tjdft22-c4cc8 {"ok": 1}
-f-tjdft22-d0775 {"ok": 14}
-f-tjesnotarial25-15a1c {"ok": 1}
-f-tjesnotarial25-e45bf {"ok": 1}
-f-tjmsnotarial25-52994 {"ok": 1}
-f-tjmtservidor-19785 {"ok": 5}
-f-tjmtservidor-2265f {"ok": 16}
-f-tjmtservidor-283c3 {"ok": 4}
-f-tjmtservidor-4fa61 {"ok": 5}
-f-tjmtservidor-51960 {"ok": 15}
-f-tjmtservidor-6ffa9 {"ok": 6}
-f-tjmtservidor-7890c {"ok": 5}
-f-tjmtservidor-b3f19 {"ok": 4}
-f-tjmtservidor-b9de4 {"ok": 5}
-f-tjrn2023-02-ab4fb {"ok": 1}
-f-tjrn2023-02-bf6e3 {"ok": 7}
-f-tjsc-166f2 {"ok": 3}
-f-tjsc-1776b {"ok": 5}
-f-tjsc-4429d {"ok": 13}
-f-tjsc-5b6aa {"ok": 2}
-f-tjsc-79784 {"ok": 4}
-f-tjsc-b6b65 {"ok": 4}
-f-tjsc-e4e14 {"ok": 5}
-f-tjsc20-38dd4 {"ok": 3}
-f-tjsc20-3d4f7 {"ok": 4}
-f-tjsc2018-3e242 {"ok": 3}
-f-tjsc2023-3a80f {"ok": 1}
-f-tjscjuiz24-e89dc {"ok": 1}
-f-tjsenotarial23-0a482 {"ok": 1}
-f-tjseservidor23-01881 {"ok": 7}
-f-tjseservidor23-39673 {"ok": 5}
-f-tjseservidor23-3cb2f {"ok": 7}
-f-tjseservidor23-3de1a {"ok": 1}
-f-tjseservidor23-4c9be {"ok": 9}
-f-tjseservidor23-7409a {"ok": 1}
-f-tjseservidor23-7802a {"ok": 2}
-f-tjseservidor23-8e2a2 {"ok": 5}
-f-tjseservidor23-9ba91 {"ok": 1}
-f-tjseservidor23-c4201 {"ok": 1}
-f-tjseservidor23-c51de {"ok": 1}
-f-tjseservidor23-c7627 {"ok": 3}
-f-tjseservidor23-dd9ad {"ok": 2}
-f-tjseservidor23-e72ae {"ok": 1}
-f-tjseservidor23-eaecc {"ok": 10}
-f-tjseservidor23-efd77 {"ok": 6}
-f-tjseservidor23-f92b7 {"ok": 1}
-f-trf1servidor24-086ff {"ok": 3}
-f-trf1servidor24-1b4a0 {"ok": 8}
-f-trf1servidor24-23d40 {"ok": 8}
-f-trf1servidor24-38dc6 {"ok": 5}
-f-trf1servidor24-40c81 {"ok": 2}
-f-trf1servidor24-5684e {"ok": 4}
-f-trf1servidor24-687a2 {"ok": 2}
-f-trf1servidor24-6b4af {"ok": 3}
-f-trf1servidor24-7211f {"ok": 10}
-f-trf1servidor24-76772 {"ok": 1}
-f-trf1servidor24-78ed4 {"ok": 3}
-f-trf1servidor24-88554 {"ok": 4}
-f-trf1servidor24-8b083 {"ok": 6}
-f-trf1servidor24-aaeb4 {"ok": 2}
-f-trf1servidor24-aecb9 {"ok": 3}
-f-trf1servidor24-c3faa {"ok": 8}
-f-trf1servidor24-c60ca {"ok": 1}
-f-trf1servidor24-d4dcf {"ok": 1}
-f-trf1servidor24-e22e6 {"ok": 3}
-f-trf1servidor24-e500a {"ok": 8}
-f-trf1servidor24-e89ec {"ok": 1}
-f-trf1servidor24-f0c22 {"ok": 6, "alt": [57], "im": 1, "q": 1}
-f-enac-4exame-3b975 {"ok": 2}
-f-enam-4exame-93269 {"ok": 2}
-f-oab-38-7efbb {"ok": 5}
-u-22-concurso-diorama-111b8 {"ok": 5}
-u-22-concurso-diorama-249cd {"ok": 5}
-u-22-concurso-diorama-3a91c {"ok": 7}
-u-22-concurso-diorama-3be1d {"ok": 5}
-u-22-concurso-diorama-3c64b {"ok": 5}
-u-22-concurso-diorama-57733 {"ok": 4}
-u-22-concurso-diorama-5864d {"ok": 4}
-u-22-concurso-diorama-b62d9 {"ok": 7}
-u-22-concurso-diorama-c2e67 {"ok": 7}
-u-22-concurso-diorama-d70c4 {"ok": 4}
-u-22-concurso-diorama-e4709 {"ok": 7}
-u-22-concurso-diorama-e4e2b {"ok": 5}
-u-22-concurso-goiania-dfe1c {"ok": 3}
-u-22-concurso-itiquira-00cf8 {"ok": 3}
-u-22-concurso-itiquira-1ca08 {"ok": 1}
-u-22-concurso-itiquira-1f587 {"ok": 2}
-u-22-concurso-itiquira-20b6d {"ok": 2}
-u-22-concurso-itiquira-22070 {"ok": 3}
-u-22-concurso-itiquira-24d45 {"ok": 2}
-u-22-concurso-itiquira-2bd73 {"ok": 3}
-u-22-concurso-itiquira-2c295 {"ok": 1}
-u-22-concurso-itiquira-33bf6 {"ok": 1}
-u-22-concurso-itiquira-40801 {"ok": 1}
-u-22-concurso-itiquira-499cb {"ok": 1}
-u-22-concurso-itiquira-502eb {"ok": 1}
-u-22-concurso-itiquira-5e6cd {"ok": 1}
-u-22-concurso-itiquira-5eebd {"ok": 2}
-u-22-concurso-itiquira-69ed5 {"ok": 3}
-u-22-concurso-itiquira-7f74b {"ok": 3}
-u-22-concurso-itiquira-89e1b {"ok": 3}
-u-22-concurso-itiquira-8fec4 {"ok": 3}
-u-22-concurso-itiquira-9779d {"ok": 4}
-u-22-concurso-itiquira-9a5a5 {"ok": 2}
-u-22-concurso-itiquira-9c45d {"ok": 2}
-u-22-concurso-itiquira-9fbfb {"ok": 3}
-u-22-concurso-itiquira-a0bc4 {"ok": 12}
-u-22-concurso-itiquira-a50b0 {"ok": 3}
-u-22-concurso-itiquira-a78ba {"ok": 7}
-u-22-concurso-itiquira-af4e1 {"ok": 1}
-u-22-concurso-itiquira-b218b {"ok": 2}
-u-22-concurso-itiquira-c54e7 {"ok": 1}
-u-22-concurso-itiquira-c8d9f {"ok": 3}
-u-22-concurso-itiquira-caf71 {"ok": 1}
-u-22-concurso-itiquira-cf85b {"ok": 2}
-u-22-concurso-itiquira-d4fe1 {"ok": 2}
-u-22-concurso-itiquira-e25e8 {"ok": 1}
-u-22-concurso-itiquira-e395a {"ok": 1, "semalt": [50]}
-u-22-concurso-itiquira-e56f1 {"ok": 2}
-u-22-concurso-itiquira-ec728 {"ok": 3}
-u-22-concurso-itiquira-ecfc1 {"ok": 1}
-u-22-concurso-itiquira-f0b10 {"ok": 5}
-u-22-concurso-itiquira-f682c {"ok": 1}
-u-22-concurso-itiquira-f7e7a {"ok": 1}
-u-22-concurso-itiquira-fae38 {"ok": 2}
-u-22-concurso-itiquira-fb7ea {"ok": 1}
-u-23-concurso-cidade-ocidental-017fb {"ok": 1}
-u-23-concurso-cidade-ocidental-0c6cb {"ok": 8}
-u-23-concurso-cidade-ocidental-0f4b1 {"ok": 5}
-u-23-concurso-cidade-ocidental-10261 {"ok": 6}
-u-23-concurso-cidade-ocidental-115fe {"ok": 11}
-u-23-concurso-cidade-ocidental-11cd4 {"ok": 1}
-u-23-concurso-cidade-ocidental-1423a {"ok": 1}
-u-23-concurso-cidade-ocidental-1bdc8 {"ok": 5}
-u-23-concurso-cidade-ocidental-24795 {"ok": 8}
-u-23-concurso-cidade-ocidental-33b8c {"ok": 10}
-u-23-concurso-cidade-ocidental-387fe {"ok": 8}
-u-23-concurso-cidade-ocidental-3d46f {"ok": 3}
-u-23-concurso-cidade-ocidental-3d50f {"ok": 3}
-u-23-concurso-cidade-ocidental-50bc4 {"ok": 1}
-u-23-concurso-cidade-ocidental-581c7 {"ok": 1}
-u-23-concurso-cidade-ocidental-5a736 {"ok": 3}
-u-23-concurso-cidade-ocidental-65a27 {"ok": 10}
-u-23-concurso-cidade-ocidental-68bba {"ok": 4}
-u-23-concurso-cidade-ocidental-70c96 {"ok": 4}
-u-23-concurso-cidade-ocidental-74d20 {"ok": 1}
-u-23-concurso-cidade-ocidental-7da59 {"ok": 4}
-u-23-concurso-cidade-ocidental-800fc {"ok": 1}
-u-23-concurso-cidade-ocidental-9072d {"ok": 1}
-u-23-concurso-cidade-ocidental-95485 {"ok": 3}
-u-23-concurso-cidade-ocidental-9bebb {"ok": 3}
-u-23-concurso-cidade-ocidental-a5171 {"ok": 4}
-u-23-concurso-cidade-ocidental-a8666 {"ok": 8}
-u-23-concurso-cidade-ocidental-abc04 {"ok": 5}
-u-23-concurso-cidade-ocidental-b9634 {"ok": 3}
-u-23-concurso-cidade-ocidental-bbfea {"ok": 3}
-u-23-concurso-cidade-ocidental-bca1b {"ok": 8}
-u-23-concurso-cidade-ocidental-c957c {"ok": 3}
-u-23-concurso-cidade-ocidental-cf28e {"ok": 3}
-u-23-concurso-cidade-ocidental-d494e {"ok": 10}
-u-23-concurso-cidade-ocidental-d99b1 {"ok": 3}
-u-23-concurso-cidade-ocidental-e09c1 {"ok": 3}
-u-23-concurso-cidade-ocidental-ead72 {"ok": 12}
-u-23-concurso-cidade-ocidental-ecbc3 {"ok": 8}
-u-23-concurso-cidade-ocidental-ecd23 {"ok": 3}
-u-23-concurso-cidade-ocidental-f32b9 {"ok": 5}
-u-23-concurso-cidade-ocidental-f927a {"ok": 8}
-u-23-concurso-cidade-ocidental-fd699 {"ok": 8}
-u-23-concurso-cidade-ocidental-fd8d9 {"ok": 3}
-u-23-concurso-ifgoiano-0ead1 {"ok": 6}
-u-23-concurso-ifgoiano-17add {"ok": 6}
-u-23-concurso-ifgoiano-19a0b {"ok": 7}
-u-23-concurso-ifgoiano-4ce4d {"ok": 9}
-u-23-concurso-ifgoiano-661f4 {"ok": 8}
-u-23-concurso-ifgoiano-77b77 {"ok": 10}
-u-23-concurso-ifgoiano-7d42f {"ok": 5}
-u-23-concurso-ifgoiano-8c6c7 {"ok": 6}
-u-23-concurso-ifgoiano-92d48 {"ok": 3}
-u-23-concurso-ifgoiano-97df9 {"ok": 5}
-u-23-concurso-ifgoiano-af107 {"ok": 4}
-u-23-concurso-ifgoiano-d7806 {"ok": 9}
-u-23-concurso-ifgoiano-fbd85 {"ok": 4}
-u-23-concurso-itumbiara-0955a {"ok": 2}
-u-23-concurso-itumbiara-1aab1 {"ok": 3}
-u-23-concurso-itumbiara-1d3c4 {"ok": 3}
-u-23-concurso-itumbiara-27464 {"ok": 3}
-u-23-concurso-itumbiara-2cf98 {"ok": 3}
-u-23-concurso-itumbiara-4058c {"ok": 4}
-u-23-concurso-itumbiara-74cd6 {"ok": 4}
-u-23-concurso-itumbiara-7d244 {"ok": 4}
-u-23-concurso-itumbiara-7e33d {"ok": 2}
-u-23-concurso-itumbiara-8081c {"ok": 4}
-u-23-concurso-itumbiara-88372 {"ok": 4}
-u-23-concurso-itumbiara-8fcc0 {"ok": 4}
-u-23-concurso-itumbiara-90af0 {"ok": 3}
-u-23-concurso-itumbiara-b80b8 {"ok": 1}
-u-23-concurso-itumbiara-cef59 {"ok": 3}
-u-23-concurso-itumbiara-ea773 {"ok": 3}
-u-23-concurso-morrinhos-00c3a {"ok": 5}
-u-23-concurso-morrinhos-0d7d7 {"ok": 5}
-u-23-concurso-morrinhos-0fbe3 {"ok": 4}
-u-23-concurso-morrinhos-0fcc5 {"ok": 5}
-u-23-concurso-morrinhos-27d26 {"ok": 6}
-u-23-concurso-morrinhos-3e575 {"ok": 4}
-u-23-concurso-morrinhos-4c8ba {"ok": 4}
-u-23-concurso-morrinhos-4f0ca {"ok": 7}
-u-23-concurso-morrinhos-63c11 {"ok": 5}
-u-23-concurso-morrinhos-6906c {"ok": 4}
-u-23-concurso-morrinhos-69b47 {"ok": 5}
-u-23-concurso-morrinhos-6a253 {"ok": 5}
-u-23-concurso-morrinhos-755b1 {"ok": 5}
-u-23-concurso-morrinhos-97a7b {"ok": 5}
-u-23-concurso-morrinhos-a9d46 {"ok": 4}
-u-23-concurso-morrinhos-dd782 {"ok": 5}
-u-23-concurso-tae-ufr-00082 {"ok": 3}
-u-23-concurso-tae-ufr-0c089 {"ok": 3}
-u-23-concurso-tae-ufr-10296 {"ok": 2}
-u-23-concurso-tae-ufr-19ae7 {"ok": 3}
-u-23-concurso-tae-ufr-524b8 {"ok": 14}
-u-23-concurso-tae-ufr-6a985 {"ok": 2}
-u-23-concurso-tae-ufr-7cc2a {"ok": 1}
-u-23-concurso-tae-ufr-88055 {"ok": 2}
-u-23-concurso-tae-ufr-959b7 {"ok": 3}
-u-23-concurso-tae-ufr-9b1f2 {"ok": 4}
-u-23-concurso-tae-ufr-a3e78 {"ok": 3}
-u-23-concurso-tae-ufr-ac553 {"ok": 4}
-u-23-concurso-tae-ufr-bee1f {"ok": 4}
-u-23-concurso-tae-ufr-cbe47 {"ok": 8}
-u-23-concurso-tae-ufr-cc954 {"ok": 4}
-u-23-concurso-tae-ufr-d0baf {"ok": 5}
-u-23-concurso-tae-ufr-e5484 {"ok": 3}
-u-23-concurso-tae-ufr-f4447 {"ok": 1}
-u-23-concurso-tae-ufr-fa413 {"ok": 5}
-u-23-ps-saude-anapolis-030cd {"ok": 2}
-u-23-ps-saude-anapolis-1debd {"ok": 3}
-u-23-ps-saude-anapolis-575d4 {"ok": 1}
-u-23-ps-saude-anapolis-61969 {"ok": 4}
-u-23-ps-saude-anapolis-6d009 {"ok": 1}
-u-23-ps-saude-anapolis-9c603 {"ok": 1}
-u-23-ps-saude-anapolis-a634d {"ok": 8}
-u-23-ps-saude-anapolis-adb11 {"ok": 3}
-u-23-ps-saude-anapolis-ba92a {"ok": 1}
-u-23-ps-saude-anapolis-bff59 {"ok": 1}
-u-23-ps-saude-anapolis-c86d8 {"ok": 4}
-u-23-ps-saude-anapolis-e8401 {"ok": 1}
-u-23-ps-saude-anapolis-ed0cd {"ok": 1}
-u-23-ps-saude-anapolis-f2bfc {"ok": 9}
-u-24-concurso-camara-rio-quente-557e0 {"ok": 3}
-u-24-concurso-camara-rio-quente-8b031 {"ok": 3}
-u-24-concurso-camara-rio-quente-efbc2 {"ok": 3}
-u-24-concurso-camara-rio-quente-ffb36 {"ok": 6}
-u-24-concurso-ifnmg-docente-1716a {"ok": 3}
-u-24-concurso-ifnmg-docente-461bf {"ok": 1}
-u-24-concurso-ifnmg-docente-57e6b {"ok": 4}
-u-24-concurso-ifnmg-docente-b721a {"ok": 4}
-u-24-concurso-ifs-tae-143b0 {"ok": 5}
-u-24-concurso-ifs-tae-26187 {"ok": 4}
-u-24-concurso-ifs-tae-32884 {"ok": 4}
-u-24-concurso-ifs-tae-32d01 {"ok": 7}
-u-24-concurso-ifs-tae-3455c {"ok": 4}
-u-24-concurso-ifs-tae-35318 {"ok": 5}
-u-24-concurso-ifs-tae-39e6a {"ok": 1}
-u-24-concurso-ifs-tae-3eb0a {"ok": 5}
-u-24-concurso-ifs-tae-5203d {"ok": 3}
-u-24-concurso-ifs-tae-6dbad {"ok": 3}
-u-24-concurso-ifs-tae-7ee3d {"ok": 1}
-u-24-concurso-ifs-tae-9d013 {"ok": 3}
-u-24-concurso-ifs-tae-a4d71 {"ok": 1}
-u-24-concurso-ifs-tae-ab834 {"ok": 4}
-u-24-concurso-ifs-tae-b7071 {"ok": 3}
-u-24-concurso-ifs-tae-db54b {"ok": 2}
-u-24-concurso-ifs-tae-e4841 {"ok": 4}
-u-24-concurso-ifs-tae-ea6cd {"ok": 3, "semalt": [48]}
-u-24-concurso-ifs-tae-f2501 {"ok": 2}
-u-24-concurso-jussara-19b0b {"ok": 8}
-u-24-concurso-jussara-1da06 {"ok": 7}
-u-24-concurso-jussara-24e3e {"ok": 2}
-u-24-concurso-jussara-3194a {"ok": 7}
-u-24-concurso-jussara-37e88 {"ok": 2}
-u-24-concurso-jussara-5974f {"ok": 6}
-u-24-concurso-jussara-5bdb0 {"ok": 1}
-u-24-concurso-jussara-60905 {"ok": 2}
-u-24-concurso-jussara-6f0ac {"ok": 6}
-u-24-concurso-jussara-7cf40 {"ok": 7}
-u-24-concurso-jussara-7fbcb {"ok": 2}
-u-24-concurso-jussara-7fe39 {"ok": 6}
-u-24-concurso-jussara-85ae3 {"ok": 2}
-u-24-concurso-jussara-90d46 {"ok": 2}
-u-24-concurso-jussara-93c2c {"ok": 6}
-u-24-concurso-jussara-968a1 {"ok": 2}
-u-24-concurso-jussara-a8041 {"ok": 6}
-u-24-concurso-jussara-b9c20 {"ok": 7}
-u-24-concurso-jussara-cfeb4 {"ok": 2}
-u-24-concurso-jussara-e5c96 {"ok": 6}
-u-24-concurso-jussara-f99d3 {"ok": 2}
-u-24-concurso-posse-0abc4 {"ok": 3}
-u-24-concurso-posse-11592 {"ok": 1}
-u-24-concurso-posse-1995f {"ok": 3}
-u-24-concurso-posse-23706 {"ok": 1}
-u-24-concurso-posse-3aa8a {"ok": 1}
-u-24-concurso-posse-3e4d7 {"ok": 3}
-u-24-concurso-posse-5493a {"ok": 1}
-u-24-concurso-posse-5c0f9 {"ok": 1}
-u-24-concurso-posse-61d7f {"ok": 1}
-u-24-concurso-posse-6e897 {"ok": 2}
-u-24-concurso-posse-7451f {"ok": 3}
-u-24-concurso-posse-793d9 {"ok": 2}
-u-24-concurso-posse-8537b {"ok": 3}
-u-24-concurso-posse-8b366 {"ok": 1}
-u-24-concurso-posse-8c4bf {"ok": 2}
-u-24-concurso-posse-97f98 {"ok": 1}
-u-24-concurso-posse-a44ef {"ok": 1}
-u-24-concurso-posse-bf76e {"ok": 1}
-u-24-concurso-posse-c3e93 {"ok": 2}
-u-24-concurso-posse-ca1af {"ok": 3}
-u-24-concurso-posse-cd247 {"ok": 1}
-u-24-concurso-posse-e3324 {"ok": 1}
-u-24-concurso-posse-fd93b {"ok": 1}
-u-24-concurso-tae-ufg-15ec2 {"ok": 12}
-u-24-concurso-tae-ufg-21973 {"ok": 11}
-u-24-concurso-tae-ufg-3b944 {"ok": 2}
-u-24-concurso-tae-ufg-4dd2f {"ok": 11}
-u-24-concurso-tae-ufg-67457 {"ok": 7}
-u-24-concurso-tae-ufg-7cbf9 {"ok": 5}
-u-24-concurso-tae-ufg-8356c {"ok": 5}
-u-24-concurso-tae-ufg-8a02f {"ok": 6}
-u-24-concurso-tae-ufg-986ef {"ok": 6}
-u-24-concurso-tae-ufg-a9d39 {"ok": 11}
-u-24-concurso-tae-ufg-abe7b {"ok": 6}
-u-24-concurso-tae-ufg-bdb7f {"ok": 7}
-u-24-concurso-tae-ufg-c40db {"ok": 11}
-u-24-concurso-tae-ufg-dc967 {"ok": 15}
-u-24-concurso-tae-ufg-e1eab {"ok": 11}
-u-24-concurso-tae-ufg-fb3f9 {"ok": 6}
-u-24-concurso-tae-ufg-fc578 {"ok": 19}
-u-24-tj-ac-fe010 {"ok": 2}
-u-25-concurso-camara-goiania-03caf {"ok": 2}
-u-25-concurso-camara-goiania-12945 {"ok": 1}
-u-25-concurso-camara-goiania-19156 {"ok": 1}
-u-25-concurso-camara-goiania-26339 {"ok": 3}
-u-25-concurso-camara-goiania-3efac {"ok": 4}
-u-25-concurso-camara-goiania-3f1b6 {"ok": 2}
-u-25-concurso-camara-goiania-40054 {"ok": 1}
-u-25-concurso-camara-goiania-55d98 {"ok": 1}
-u-25-concurso-camara-goiania-9362a {"ok": 1}
-u-25-concurso-camara-goiania-a9655 {"ok": 2}
-u-25-concurso-camara-goiania-b59b6 {"ok": 3}
-u-25-concurso-camara-goiania-bd9a7 {"ok": 1}
-u-25-concurso-camara-goiania-c0f4d {"ok": 3}
-u-25-concurso-camara-goiania-c1ee4 {"ok": 1}
-u-25-concurso-camara-goiania-c1f5c {"ok": 1}
-u-25-concurso-camara-goiania-d0fa3 {"ok": 5}
-u-25-concurso-camara-goiania-daa71 {"ok": 3}
-u-25-concurso-camara-goiania-dc0ea {"ok": 2}
-u-25-concurso-camara-goiania-e6e5a {"ok": 1}
-u-25-concurso-camara-goiania-f5c27 {"ok": 4}
-u-25-concurso-camara-morrinhos-2565b {"ok": 4}
-u-25-concurso-camara-morrinhos-2f937 {"ok": 1}
-u-25-concurso-camara-morrinhos-3b42c {"ok": 4}
-u-25-concurso-camara-morrinhos-74d58 {"ok": 2}
-u-25-concurso-camara-morrinhos-83180 {"ok": 4}
-u-25-concurso-camara-morrinhos-85240 {"ok": 7}
-u-25-concurso-camara-morrinhos-8703b {"ok": 2}
-u-25-concurso-camara-morrinhos-8b645 {"ok": 1}
-u-25-concurso-camara-morrinhos-99053 {"ok": 4}
-u-25-concurso-camara-morrinhos-a2827 {"ok": 2}
-u-25-concurso-camara-morrinhos-b5cef {"ok": 2}
-u-25-concurso-camara-morrinhos-d7e01 {"ok": 4}
-u-25-concurso-camara-morrinhos-de278 {"ok": 1}
-u-25-concurso-camara-morrinhos-e9c0e {"ok": 1}
-u-25-concurso-camara-porangatu-6ce4d {"ok": 3}
-u-25-concurso-camara-porangatu-803df {"ok": 6}
-u-25-concurso-camara-porangatu-f51a7 {"ok": 5}
-u-25-concurso-camara-porangatu-fad0a {"ok": 4}
-u-25-concurso-goiasfomento-010d1 {"ok": 2}
-u-25-concurso-goiasfomento-1f4d1 {"ok": 7}
-u-25-concurso-goiasfomento-5cc8f {"ok": 1}
-u-25-concurso-goiasfomento-a2cea {"ok": 2}
-u-25-concurso-goiasfomento-e5fb0 {"ok": 5}
-u-26-concurso-prefeitura-carmo-do-rio-verde-8c54a {"ok": 1}
-a-adapar-pr-20-c1 {"ok": 5}
-a-adapar-pr-20-c2 {"ok": 1}
-a-agu-adm2010-c1 {"im": 6, "q": 6}
-a-banrisul-25-a8ec7 {"ok": 3}
-a-banrisul-25-c1 {"ok": 5, "semalt": [57, 58, 59], "alt": [77], "im": 1, "q": 1}
-a-banrisul-25-c2 {"ok": 6}
-a-banrisul-25-c3 {"ok": 1}
-a-cagepa-24-1865e {"ok": 2}
-a-cagepa-24-1ce44 {"alt": [24, 26], "im": 2, "q": 2, "ok": 3}
-a-cagepa-24-c11 {"ok": 2}
-a-cagepa-24-c12 {"ok": 9, "alt": [32], "im": 1, "q": 1, "semalt": [46]}
-a-cagepa-24-c13 {"ok": 9}
-a-cagepa-24-c14 {"ok": 3}
-a-cagepa-24-c16 {"ok": 1}
-a-cagepa-24-c18 {"ok": 6}
-a-cagepa-24-c19 {"ok": 9, "alt": [33, 38, 40], "im": 3, "q": 3}
-a-cagepa-24-c20 {"ok": 10, "alt": [49], "im": 1, "q": 1}
-a-cagepa-24-c21 {"ok": 1}
-a-cagepa-24-c22 {"ok": 10}
-a-cagepa-24-c23 {"ok": 2}
-a-cagepa-24-c24 {"ok": 2}
-a-cagepa-24-c25 {"ok": 1}
-a-cagepa-24-c3 {"ok": 6}
-a-cagepa-24-c4 {"ok": 1}
-a-cagepa-24-c5 {"ok": 1}
-a-cagepa-24-c6 {"ok": 2}
-a-cagepa-24-c8 {"ok": 2}
-a-cagepa-24-c9 {"ok": 11}
-a-coren-se-21-c1-2 {"ok": 1}
-a-coren-se-21-c2 {"ok": 3}
-a-cpnuje-24-c19 {"im": 3, "q": 3}
-a-fub-18-c15-2 {"im": 4, "q": 4}
-a-fub-18-c15-3 {"im": 3, "q": 3}
-a-fub-18-c21 {"im": 1, "q": 1}
-a-inpi-23-c8 {"im": 5, "q": 5}
-a-pc-al-12-8115d {"im": 9, "q": 9}
-a-petrobras-21-ns-c21 {"im": 1, "q": 1}
-a-politec-ro-22-c1 {"ok": 2}
-a-politec-ro-22-c10 {"ok": 9, "alt": [76], "im": 1, "q": 1}
-a-politec-ro-22-c11 {"ok": 6}
-a-politec-ro-22-c12 {"ok": 7}
-a-politec-ro-22-c13 {"ok": 4}
-a-politec-ro-22-c14 {"ok": 1}
-a-politec-ro-22-c15 {"ok": 2}
-a-politec-ro-22-c2 {"ok": 3}
-a-politec-ro-22-c3 {"ok": 9}
-a-politec-ro-22-c4 {"ok": 1}
-a-politec-ro-22-c5 {"ok": 1}
-a-politec-ro-22-c6-2 {"ok": 6}
-a-politec-ro-22-c6-3 {"ok": 6}
-a-politec-ro-22-c6 {"ok": 6}
-a-politec-ro-22-c7 {"ok": 16, "alt": [73, 82, 87, 95, 97], "im": 5, "q": 5, "semalt": [98, 99]}
-a-politec-ro-22-c8 {"ok": 11, "semalt": [78]}
-a-politec-ro-22-c9 {"ok": 4, "alt": [85], "im": 1, "q": 1}
-a-pref-aracaju-se-20-auditor-129f7 {"ok": 4}
-a-pref-aracaju-se-20-auditor-c1 {"ok": 1}
-a-pref-aracaju-se-20-auditor-c2 {"ok": 1}
-a-pref-cachoeiro-24-adm-c20 {"im": 1, "q": 1}
-a-pref-camacari-ba-23-547ce {"ok": 1}
-a-pref-camacari-ba-23-6b0a9 {"ok": 2}
-a-pref-camacari-ba-23-970d8 {"ok": 3}
-a-pref-camacari-ba-23-c1 {"ok": 1}
-a-pref-camacari-ba-23-c10 {"ok": 1}
-a-pref-camacari-ba-23-c11 {"ok": 1}
-a-pref-camacari-ba-23-c12 {"ok": 3}
-a-pref-camacari-ba-23-c13 {"ok": 2}
-a-pref-camacari-ba-23-c15 {"ok": 4}
-a-pref-camacari-ba-23-c16 {"ok": 1}
-a-pref-camacari-ba-23-c17 {"ok": 2}
-a-pref-camacari-ba-23-c19 {"ok": 1}
-a-pref-camacari-ba-23-c22 {"ok": 1}
-a-pref-camacari-ba-23-c23 {"ok": 1}
-a-pref-camacari-ba-23-c24 {"ok": 3}
-a-pref-camacari-ba-23-c27 {"ok": 1}
-a-pref-camacari-ba-23-c28 {"ok": 1}
-a-pref-camacari-ba-23-c3 {"ok": 1}
-a-pref-camacari-ba-23-c32 {"ok": 2}
-a-pref-camacari-ba-23-c34 {"ok": 5}
-a-pref-camacari-ba-23-c37 {"ok": 1}
-a-pref-camacari-ba-23-c39 {"ok": 3}
-a-pref-camacari-ba-23-c42 {"ok": 3}
-a-pref-camacari-ba-23-c43 {"ok": 8, "alt": [31, 36], "im": 2, "q": 2}
-a-pref-camacari-ba-23-c47 {"ok": 1}
-a-pref-camacari-ba-23-c48 {"ok": 5, "alt": [36, 39], "im": 2, "q": 2}
-a-pref-camacari-ba-23-c51 {"ok": 2}
-a-pref-camacari-ba-23-c52 {"ok": 3}
-a-pref-camacari-ba-23-c53 {"ok": 1}
-a-pref-camacari-ba-23-c55 {"ok": 1}
-a-pref-camacari-ba-23-c7 {"ok": 1}
-a-pref-joinville-22-48885 {"alt": [16], "im": 1, "q": 1, "ok": 6}
-a-pref-joinville-22-c11 {"ok": 7}
-a-pref-joinville-22-c2 {"ok": 1}
-a-pref-joinville-22-c4 {"ok": 1}
-a-pref-joinville-22-c6 {"ok": 1}
-a-pref-joinville-22-c7 {"ok": 1}
-a-pref-joinville-22-c8 {"ok": 2}
-a-pref-joinville-22-e5ce9 {"ok": 2}
-pgm-porto-velho-26 {"ok": 1}
-a-pref-saoluis-16-c1 {"ok": 1}
-a-pref-saoluis-16-c11 {"ok": 4}
-a-pref-saoluis-16-c12 {"ok": 1}
-a-pref-saoluis-16-c14 {"ok": 1}
-a-pref-saoluis-16-c20 {"ok": 1}
-a-sebrae-26-pse-1-3fc34 {"ok": 1}
-a-sebrae-26-pse-1-8f78c {"ok": 1}
-a-sebrae-26-pse-1-99828 {"ok": 1}
-a-sebrae-26-pse-1-b050f {"ok": 1}
-a-sebrae-26-pse-1-cb2de {"ok": 1}
-a-sebrae-26-pse-1-eada8 {"ok": 1}
-a-seduc-pi-25-professor-a5c08 {"ok": 2}
-a-seduc-pi-25-professor-c1 {"ok": 2}
-a-seduc-pi-25-professor-c10 {"ok": 1}
-a-seduc-pi-25-professor-c11 {"ok": 32, "alt": [19, 26, 29], "im": 3, "q": 3}
-a-seduc-pi-25-professor-c12 {"ok": 2}
-a-seduc-pi-25-professor-c13 {"ok": 8}
-a-seduc-pi-25-professor-c2 {"ok": 1}
-a-seduc-pi-25-professor-c3 {"ok": 1}
-a-seduc-pi-25-professor-c4 {"ok": 35}
-a-seduc-pi-25-professor-c7 {"ok": 2}
-a-seduc-pi-25-professor-c9 {"ok": 5}
-a-sefaz-ac-23-c1-2 {"ok": 4}
-a-sefaz-ac-23-c1 {"ok": 3}
-a-sefaz-ac-23-c3 {"ok": 1}
-a-sefaz-ac-23-c4 {"ok": 4}
-sefaz-rj-25-auditor-p1 {"ok": 2}
-sefaz-rj-25-auditor-p2 {"ok": 4}
-a-sesau-al-21-c7 {"im": 1, "q": 1}
-a-tce-mg-25-c1 {"ok": 6, "semalt": [48]}
-a-tce-mg-25-c10 {"ok": 1}
-a-tce-mg-25-c2 {"ok": 1}
-a-tce-mg-25-c3 {"ok": 1}
-a-tce-mg-25-c5 {"ok": 2}
-a-tce-mg-25-c6 {"ok": 1}
-a-tce-mg-25-c7 {"ok": 1}
-a-tce-mg-25-c8 {"ok": 4}
-a-tce-pr-24-auditor-a5c08 {"ok": 2}
-a-tce-pr-24-auditor-c1 {"ok": 6}
-a-tce-pr-24-auditor-c2 {"ok": 11, "alt": [87, 96], "im": 2, "q": 2}
-a-tce-pr-24-auditor-c3 {"ok": 7}
-a-tce-pr-24-auditor-c4 {"ok": 1}
-a-tce-pr-24-auditor-c5 {"ok": 4}
-a-tce-rn-25-ae90c {"im": 3, "q": 3}
-a-tce-rn-25-c12 {"im": 3, "q": 3}
-a-tce-rn-25-c9 {"im": 3, "q": 3}
-tcu-15-procurador {"ok": 1}
-a-tj-rj-20-tecnico-68925 {"ok": 1}
-a-tj-se-14-servidor-c14 {"im": 1, "q": 1}
-a-trf1-17-servidor-c4 {"im": 5, "q": 5}
-a-uncisal-26-c20 {"im": 7, "q": 7}
-a-uncisal-26-c32 {"im": 1, "q": 1}
-f-adab24-340a6 {"ok": 2}
-f-adab24-9fe92 {"ok": 2, "alt": [77], "im": 1, "q": 1}
-f-alep24-01-900cb {"ok": 1}
-f-bancodonordeste-d1f33 {"ok": 11}
-f-banestes21-2daf3 {"ok": 13}
-f-banestes21-8b5d5 {"ok": 7}
-f-banestes21-9d634 {"ok": 8}
-f-cbmam21-2f339 {"ok": 6}
-f-cbmam21-cfb77 {"ok": 14, "alt": [44, 54, 56, 59], "im": 4, "q": 4}
-f-cdeputados23-1-6b693 {"ok": 16}
-f-cdeputados23-1-99be3 {"ok": 2}
-f-cdeputados23-1-c0a7e {"ok": 8}
-f-cgmcuiaba24-f6a72 {"ok": 2}
-f-cgmrj23-5f2c2 {"ok": 4}
-f-cmsp23-1-01ca8 {"ok": 10}
-f-cmsp23-1-2e557 {"ok": 5}
-f-cmsp23-1-30865 {"ok": 7}
-f-cmsp23-1-32eb1 {"ok": 6}
-f-cmsp23-1-47569 {"ok": 5}
-f-cmsp23-1-65028 {"ok": 5}
-f-cmsp23-1-6a343 {"ok": 7}
-f-cmsp23-1-75d43 {"ok": 17}
-f-cmsp23-1-7b746 {"ok": 5}
-f-cmsp23-1-83fdb {"ok": 14}
-f-cmsp23-1-8bea9 {"ok": 7}
-f-cmsp23-1-95ad1 {"ok": 12}
-f-cmsp23-1-b5b6e {"ok": 6}
-f-cmsp23-1-b6554 {"ok": 8}
-f-cmsp23-1-d5fb9 {"ok": 12}
-f-cmsp23-1-d6498 {"ok": 8}
-f-cmsp23-1-e2dfe {"ok": 5}
-f-cmsp23-1-e57d5 {"ok": 11}
-f-cmsp23-1-f6522 {"ok": 12}
-f-conselhotutelardf-c4e8b {"ok": 7}
-f-dpe-pe-4410d {"ok": 1}
-f-dpgerj2023-f7ac8 {"ok": 1, "alt": [75], "im": 1, "q": 1}
-f-ebserh24-3-09723 {"ok": 1}
-f-ebserh24-3-300f6 {"ok": 3}
-f-ebserh24-3-31b9e {"ok": 1}
-f-ebserh24-3-40fe8 {"ok": 1}
-f-ebserh24-3-58881 {"ok": 2}
-f-ebserh24-3-5ba5c {"ok": 2}
-f-ebserh24-3-5ea23 {"ok": 3}
-f-ebserh24-3-60362 {"ok": 2}
-f-ebserh24-3-85e49 {"ok": 1}
-f-ebserh24-3-bf6ec {"ok": 1}
-f-ebserh24-3-ccce6 {"ok": 1}
-f-ebserh24-3-d8035 {"ok": 1}
-f-ebserh24-3-dc7f6 {"ok": 1}
-f-ebserh24-3-dd6c8 {"ok": 1}
-f-ebserh24-3-e346d {"ok": 5}
-f-ebserh24-3-f9ae4 {"ok": 1}
-f-ebserh24-3-fa89f {"ok": 3}
-f-guardavitoria24-5db2f {"ok": 1}
-f-iphan24-3a7db {"ok": 1}
-f-iphan24-5da0c {"ok": 1}
-f-iphan24-c7a0e {"ok": 1}
-f-iphan24-d1b75 {"ok": 1}
-f-mpes25promotor-cfcd3 {"ok": 3}
-f-mprj-8c369 {"ok": 5}
-f-mpsc22-12bf4 {"ok": 16}
-f-mpsc22-32e36 {"ok": 5}
-f-mpsc22-565ee {"ok": 5}
-f-mpsc22-57764 {"ok": 5}
-f-mpsc22-a7d5e {"ok": 20}
-f-mpsc22-e4ca1 {"ok": 3}
-f-mpsc22-f3710 {"ok": 19, "alt": [56], "im": 1, "q": 1}
-f-mpu2025-01223 {"ok": 1}
-f-mpu2025-0e3ad {"ok": 2}
-f-mpu2025-15117 {"ok": 2}
-f-mpu2025-2671b {"ok": 1}
-f-mpu2025-2a8ff {"ok": 1}
-f-mpu2025-2ea00 {"ok": 1}
-f-mpu2025-46cfb {"ok": 4}
-f-mpu2025-4ad4e {"ok": 2}
-f-mpu2025-6d668 {"ok": 1}
-f-mpu2025-713b4 {"ok": 13}
-f-mpu2025-7c0ef {"ok": 9}
-f-mpu2025-8005e {"ok": 11}
-f-mpu2025-86784 {"ok": 3}
-f-mpu2025-8f323 {"ok": 14}
-f-mpu2025-9d248 {"ok": 6}
-f-mpu2025-a0ee7 {"ok": 1}
-f-mpu2025-bcc07 {"ok": 1}
-f-mpu2025-d268c {"ok": 6}
-f-mpu2025-def4b {"ok": 4}
-f-mpu2025-e37a1 {"ok": 2}
-f-mpu2025-e54d9 {"ok": 13}
-f-mpu2025-eaf90 {"alt": [72], "im": 1, "q": 1, "semalt": [73, 74, 75], "ok": 1}
-f-mpu2025-f1b51 {"ok": 6}
-f-mpu2025-fc9e8 {"ok": 7, "alt": [69, 71], "im": 2, "q": 2}
-f-pcmg24-01-b5a51 {"ok": 5}
-f-pcr-aadee-85ae7 {"ok": 4, "semalt": [8]}
-f-pcrj21-03-b78f3 {"ok": 3}
-f-pmsa22-43064 {"ok": 12}
-f-prefcaraguatatuba-1-0b1d5 {"ok": 8}
-f-prefcaraguatatuba-1-34563 {"ok": 9, "alt": [7], "im": 1, "q": 1}
-f-prefcaraguatatuba-1-5147d {"ok": 3}
-f-prefcaraguatatuba-1-79545 {"ok": 9, "alt": [7], "im": 1, "q": 1}
-f-prefcaraguatatuba-1-8455f {"ok": 11}
-f-prefcaraguatatuba-1-85588 {"ok": 9, "alt": [7], "im": 1, "q": 1}
-f-prefcaraguatatuba-1-8bc19 {"ok": 10}
-f-prefcaraguatatuba-1-8f423 {"ok": 9}
-f-prefcaraguatatuba-1-9fdd5 {"ok": 1}
-f-prefeiturademacae26-380a3 {"ok": 1}
-f-prefeiturademacae26-552e9 {"ok": 1}
-f-prefeiturademacae26-69e24 {"ok": 1}
-f-prefeiturademacae26-6fb1c {"ok": 1}
-f-prefeiturademacae26-7fa43 {"ok": 4}
-f-prefeiturademacae26-ad0f6 {"ok": 1}
-f-prefeiturademacae26-af215 {"ok": 3}
-f-prefeiturademacae26-bb914 {"ok": 2}
-f-prefeiturademacae26-d0c43 {"ok": 5}
-f-prefeiturademacae26-d1a87 {"ok": 2}
-f-prefeiturademacae26-da4dd {"ok": 1}
-f-prefeiturademacae26-ddaa7 {"alt": [61, 67, 76], "im": 3, "q": 3, "semalt": [77, 78, 79], "ok": 1}
-f-prefeiturademacae26-e3908 {"ok": 1}
-f-prefeituradepaulinia-14fda {"ok": 4}
-f-prefsjc-agentes23-3-8a110 {"ok": 1}
-f-prefsjc-analistaetecnico-d7d98 {"ok": 10}
-f-prefsjc-analistaetecnico-f4da9 {"ok": 6}
-f-prefsjceducacao25-19136 {"ok": 12, "alt": [28], "im": 1, "q": 1}
-f-prefsjceducacao25-21c18 {"ok": 8}
-f-prefsjceducacao25-62f99 {"ok": 10}
-f-prefsjceducacao25-71634 {"ok": 4}
-f-prefsjceducacao25-76ea9 {"ok": 4}
-f-prefsjceducacao25-aef20 {"ok": 13, "alt": [49, 56], "im": 2, "q": 2}
-f-prefsjceducacao25-b0eb1 {"ok": 4}
-f-prefsjceducacao25-da096 {"ok": 9}
-f-pssfamema21-0b910 {"ok": 3}
-f-pssfamema21-17b88 {"ok": 2}
-f-pssfamema21-3524b {"ok": 2}
-f-pssfamema21-c2eb5 {"ok": 3}
-f-pssfamema21-d0a28 {"ok": 3}
-f-pssfamema21-da73d {"ok": 2}
-f-pssfamema21-e61b0 {"ok": 5}
-f-psstjgo2022-c82b1 {"ok": 2}
-f-seapba24-cfb9e {"ok": 3}
-f-seappr25-6bbd3 {"ok": 9}
-f-seappr25-cff2b {"ok": 6}
-f-seasic25-0e868 {"ok": 5}
-f-seasic25-25105 {"ok": 1}
-f-seasic25-2dcff {"ok": 1}
-f-seasic25-5ef86 {"ok": 1}
-f-seasic25-e0984 {"ok": 1}
-f-seasic25-ef97e {"ok": 7}
-f-secad-to-02-74977 {"ok": 7}
-f-secad-to-02-9b70a {"ok": 8}
-f-secad-to-03-6a62e {"ok": 2}
-f-secad-to-03-9e2f9 {"ok": 3}
-f-seemg23-099b7 {"ok": 3}
-f-seemg23-0fd4a {"ok": 1}
-f-seemg23-1f5db {"ok": 1}
-f-seemg23-26b70 {"ok": 3}
-f-seemg23-42aca {"ok": 4}
-f-seemg23-aa4f1 {"ok": 2}
-f-seemg23-ad30f {"ok": 10}
-f-seemg23-b6c97 {"ok": 1}
-f-seemg23-c006e {"ok": 5}
-f-seemg23-cd4d7 {"ok": 4}
-f-seemg23-cff56 {"ok": 1}
-f-seemg23-e1c16 {"ok": 5}
-f-seemg23-eb391 {"ok": 1}
-f-seemg23-f9f2f {"ok": 2}
-f-seemg23-fe981 {"ok": 1}
-f-sefazmt23-345c6 {"ok": 5}
-f-sefazmt23-71705 {"ok": 5}
-f-semevitoria24-054c6 {"ok": 15}
-f-semevitoria24-13288 {"ok": 1}
-f-semevitoria24-13e6a {"ok": 9}
-f-semevitoria24-2290b {"ok": 1}
-f-semevitoria24-3641a {"ok": 3}
-f-semevitoria24-38c6d {"ok": 2}
-f-semevitoria24-5ba80 {"ok": 8}
-f-semevitoria24-8717d {"ok": 5, "semalt": [57]}
-f-semevitoria24-8be13 {"ok": 15}
-f-semevitoria24-9c0f4 {"ok": 1}
-f-semevitoria24-9ec7a {"ok": 6}
-f-semevitoria24-af147 {"ok": 6}
-f-semevitoria24-b65bb {"ok": 15}
-f-semevitoria24-bb711 {"ok": 1}
-f-semevitoria24-bdc18 {"ok": 3}
-f-semevitoria24-c03d4 {"ok": 3}
-f-semevitoria24-d549a {"ok": 2}
-f-semevitoria24-e0918 {"ok": 2}
-f-senado22-1-0244e {"ok": 2}
-f-senado22-1-0498e {"ok": 5}
-f-senado22-1-2e55a {"ok": 3}
-f-senado22-1-37d6a {"ok": 2}
-f-senado22-1-6367e {"ok": 2}
-f-senado22-1-84751 {"ok": 14}
-f-senado22-1-a4503 {"ok": 10}
-f-senado22-1-e5f34 {"ok": 6}
-f-senado22-1-e7c48 {"ok": 3}
-f-senado22-1-f3178 {"ok": 10}
-f-senado22-3-a2cfb {"ok": 3}
-f-sme-sp-02-761f5 {"ok": 5}
-f-sme-sp16-014f0 {"ok": 12}
-f-sme-sp16-1c268 {"ok": 12}
-f-sme-sp16-423c8 {"ok": 8}
-f-sme-sp16-45939 {"ok": 27, "semalt": [33]}
-f-sme-sp16-67d56 {"ok": 12}
-f-sme-sp16-92596 {"ok": 11, "semalt": [53]}
-f-sme-sp16-94ce1 {"ok": 18, "alt": [41], "im": 1, "q": 1}
-f-sme-sp16-9b295 {"ok": 24}
-f-sme-sp16-a6b3a {"ok": 12}
-f-sme-sp16-de271 {"ok": 21}
-f-sme-sp16-e7125 {"ok": 22}
-f-smfcuiaba24-00ca2 {"ok": 5}
-f-smfcuiaba24-26ba1 {"ok": 28}
-f-smfcuiaba24-56c96 {"ok": 4}
-f-smfcuiaba24-c8538 {"ok": 2}
-f-smfcuiaba24-d21cb {"ok": 4}
-f-smfniteroi-c14c9 {"ok": 16, "alt": [36], "im": 1, "q": 1}
-f-smfniteroi-c346f {"ok": 14}
-f-smfniteroi-cda51 {"ok": 8}
-f-smfniteroi-e98e2 {"ok": 8, "alt": [33], "im": 1, "q": 1}
-f-smfrj-apo-e7932 {"ok": 2}
-f-tcepe-0bd17 {"ok": 1}
-f-tcepe-18806 {"ok": 16}
-f-tcepe-1de3c {"ok": 4}
-f-tcepe-2fef1 {"ok": 2}
-f-tcepe-403ad {"ok": 11}
-f-tcepe-452c5 {"ok": 2}
-f-tcepe-56ffa {"ok": 2}
-f-tcepe-aa59f {"ok": 4, "semalt": [80]}
-f-tcepe-b107c {"ok": 1}
-f-tcepe-b8459 {"ok": 3}
-f-tcepe-b8a24 {"ok": 4}
-f-tcepe-c30a0 {"ok": 2}
-f-tcepe-e92a7 {"ok": 4}
-f-tjrjservidores25-01-7f3e4 {"ok": 1}
-f-tjrjservidores25-01-996e8 {"ok": 1}
-f-tjrjservidores25-01-e2415 {"ok": 2}
-f-tjse24-f5a56 {"ok": 1}
-f-trt24-00c7e {"ok": 4}
-f-trt24-0765a {"ok": 4}
-f-trt24-2303c {"ok": 9}
-f-trt24-35fa9 {"ok": 7}
-f-trt24-396ac {"ok": 5}
-f-trt24-45861 {"ok": 22}
-f-trt24-4dad7 {"ok": 1}
-f-trt24-58374 {"ok": 6}
-f-trt24-8fcb5 {"ok": 5}
-f-trt24-97d9a {"ok": 8}
-f-trt24-9b268 {"ok": 3}
-f-trt24-a3186 {"ok": 1}
-f-trt24-d504f {"ok": 4}
-f-enac-3exame-f4a03 {"ok": 1}
-u-17-concurso-ifgoiano-ta-0f6b4 {"ok": 3}
-u-17-concurso-ifgoiano-ta-63f5c {"ok": 1}
-u-17-concurso-ifgoiano-ta-6ee2a {"ok": 2}
-u-17-concurso-ifgoiano-ta-97e2d {"ok": 3}
-u-17-concurso-ifgoiano-ta-b70c2 {"ok": 3}
-u-17-concurso-ifgoiano-ta-c78ee {"ok": 6}
-u-17-concurso-ifgoiano-ta-f61db {"ok": 2}
-u-22-concurso-goiania-01a6f {"ok": 1}
-u-22-concurso-goiania-15edd {"ok": 4}
-u-22-concurso-goiania-3eb24 {"ok": 1}
-u-22-concurso-goiania-63fa1 {"ok": 1}
-u-22-concurso-goiania-69bb0 {"ok": 1}
-u-22-concurso-goiania-79a6a {"ok": 1}
-u-22-concurso-goiania-b37fa {"ok": 2}
-u-22-concurso-goiania-bc943 {"ok": 1}
-u-22-concurso-goiania-cc851 {"ok": 2}
-u-22-concurso-goiania-e6a24 {"ok": 4}
-u-22-concurso-goiania-e9f0f {"ok": 4}
-u-22-concurso-goiania-f2f69 {"ok": 1}
-u-22-concurso-goiania-fda26 {"ok": 1}
-u-22-concurso-ifg-tae-0bd10 {"ok": 5}
-u-22-concurso-ifg-tae-0f455 {"ok": 1}
-u-22-concurso-ifg-tae-11030 {"ok": 14}
-u-22-concurso-ifg-tae-1276d {"ok": 4}
-u-22-concurso-ifg-tae-329a7 {"ok": 9}
-u-22-concurso-ifg-tae-7798c {"ok": 2}
-u-22-concurso-ifg-tae-810bb {"ok": 5}
-u-22-concurso-ifg-tae-8498e {"ok": 5}
-u-22-concurso-ifg-tae-84b22 {"ok": 3}
-u-22-concurso-ifg-tae-97079 {"ok": 7}
-u-22-concurso-ifg-tae-a2918 {"ok": 2}
-u-22-concurso-ifg-tae-c1a5f {"ok": 2}
-u-22-concurso-ifg-tae-e0131 {"ok": 2}
-u-23-concurso-morrinhos-04a64 {"ok": 6}
-u-23-concurso-morrinhos-07260 {"ok": 8}
-u-23-concurso-morrinhos-0af77 {"ok": 1}
-u-23-concurso-morrinhos-0b11c {"ok": 6}
-u-23-concurso-morrinhos-0d6e0 {"ok": 1}
-u-23-concurso-morrinhos-11522 {"ok": 1}
-u-23-concurso-morrinhos-2c030 {"ok": 11}
-u-23-concurso-morrinhos-32608 {"ok": 7}
-u-23-concurso-morrinhos-3458b {"ok": 1}
-u-23-concurso-morrinhos-35712 {"ok": 5}
-u-23-concurso-morrinhos-41114 {"ok": 5}
-u-23-concurso-morrinhos-487a7 {"ok": 5}
-u-23-concurso-morrinhos-4c661 {"ok": 3}
-u-23-concurso-morrinhos-5df7b {"ok": 1}
-u-23-concurso-morrinhos-5f1d2 {"ok": 5}
-u-23-concurso-morrinhos-641c2 {"ok": 1}
-u-23-concurso-morrinhos-660e0 {"ok": 3}
-u-23-concurso-morrinhos-6a51e {"ok": 1}
-u-23-concurso-morrinhos-6c580 {"ok": 5}
-u-23-concurso-morrinhos-79ca5 {"ok": 5}
-u-23-concurso-morrinhos-7e7a0 {"ok": 5}
-u-23-concurso-morrinhos-80023 {"ok": 3}
-u-23-concurso-morrinhos-8dd17 {"ok": 5}
-u-23-concurso-morrinhos-91633 {"ok": 3}
-u-23-concurso-morrinhos-91e47 {"ok": 5}
-u-23-concurso-morrinhos-98067 {"ok": 1}
-u-23-concurso-morrinhos-9b3fd {"ok": 1}
-u-23-concurso-morrinhos-a3149 {"ok": 1}
-u-23-concurso-morrinhos-a5aac {"ok": 11}
-u-23-concurso-morrinhos-a819c {"ok": 3}
-u-23-concurso-morrinhos-aab00 {"ok": 1}
-u-23-concurso-morrinhos-af7ac {"ok": 3}
-u-23-concurso-morrinhos-b7e57 {"ok": 6}
-u-23-concurso-morrinhos-bd718 {"ok": 1}
-u-23-concurso-morrinhos-c670d {"ok": 6}
-u-23-concurso-morrinhos-c853a {"ok": 1}
-u-23-concurso-morrinhos-ca790 {"ok": 7}
-u-23-concurso-morrinhos-cd23b {"ok": 3}
-u-23-concurso-morrinhos-d2acb {"ok": 5}
-u-23-concurso-morrinhos-d6b16 {"ok": 6}
-u-23-concurso-morrinhos-e342e {"ok": 3}
-u-23-concurso-morrinhos-e69c4 {"ok": 5}
-u-23-concurso-morrinhos-e8ec1 {"ok": 1}
-u-23-concurso-morrinhos-e9542 {"ok": 5}
-u-23-concurso-morrinhos-eb0a5 {"ok": 1}
-u-23-concurso-morrinhos-ef72d {"ok": 5}
-u-23-concurso-santa-helena-guarda-40b56 {"ok": 1}
-u-23-concurso-tae-ufcat-03995 {"ok": 14}
-u-23-concurso-tae-ufcat-1b7b6 {"ok": 8}
-u-23-concurso-tae-ufcat-261e4 {"ok": 3}
-u-23-concurso-tae-ufcat-2ec9b {"ok": 1}
-u-23-concurso-tae-ufcat-3ca79 {"ok": 3}
-u-23-concurso-tae-ufcat-45c76 {"ok": 3}
-u-23-concurso-tae-ufcat-5492c {"ok": 7}
-u-23-concurso-tae-ufcat-6cea2 {"ok": 3}
-u-23-concurso-tae-ufcat-7b9ab {"ok": 2}
-u-23-concurso-tae-ufcat-875b0 {"ok": 2}
-u-23-concurso-tae-ufcat-89e7d {"ok": 3}
-u-23-concurso-tae-ufcat-91705 {"ok": 2}
-u-23-concurso-tae-ufcat-92762 {"ok": 2}
-u-23-concurso-tae-ufcat-92e04 {"ok": 4}
-u-23-concurso-tae-ufcat-98396 {"ok": 4}
-u-23-concurso-tae-ufcat-abca3 {"ok": 2}
-u-23-concurso-tae-ufcat-afab2 {"ok": 3}
-u-23-concurso-tae-ufcat-b6382 {"ok": 2}
-u-23-concurso-tae-ufcat-be4fc {"ok": 3}
-u-23-concurso-tae-ufcat-d48bc {"ok": 8}
-u-23-concurso-tae-ufcat-d8e1a {"ok": 1}
-u-23-concurso-tae-ufcat-d910c {"ok": 2}
-u-23-concurso-tae-ufcat-dac65 {"ok": 2}
-u-23-concurso-tae-ufcat-e261c {"ok": 3}
-u-23-concurso-tae-ufcat-e73d7 {"ok": 3}
-u-23-concurso-tae-ufcat-f58d7 {"ok": 4}
-u-23-concurso-tae-ufcat-f96b8 {"ok": 1}
-u-23-concurso-tae-ufg-059a6 {"ok": 6}
-u-23-concurso-tae-ufg-0facf {"ok": 4}
-u-23-concurso-tae-ufg-114e4 {"ok": 5}
-u-23-concurso-tae-ufg-1dc41 {"ok": 3}
-u-23-concurso-tae-ufg-3f897 {"ok": 6}
-u-23-concurso-tae-ufg-68b10 {"ok": 3}
-u-23-concurso-tae-ufg-74d9a {"ok": 3}
-u-23-concurso-tae-ufg-78590 {"ok": 4}
-u-23-concurso-tae-ufg-7d371 {"ok": 9}
-u-23-concurso-tae-ufg-8aa11 {"ok": 4}
-u-23-concurso-tae-ufg-8c6ac {"ok": 4}
-u-23-concurso-tae-ufg-aae45 {"ok": 4}
-u-23-concurso-tae-ufg-b56e1 {"ok": 7}
-u-23-concurso-tae-ufg-c8b71 {"ok": 4}
-u-23-concurso-tae-ufg-d1b6c {"ok": 7}
-u-23-concurso-tae-ufg-f2174 {"ok": 4}
-u-23-concurso-tae-ufnt-1fa64 {"ok": 4}
-u-23-concurso-tae-ufnt-27053 {"ok": 4}
-u-23-concurso-tae-ufnt-48ecf {"ok": 8}
-u-23-concurso-tae-ufnt-4cf26 {"ok": 3}
-u-23-concurso-tae-ufnt-58b77 {"ok": 8}
-u-23-concurso-tae-ufnt-5b78f {"ok": 4}
-u-23-concurso-tae-ufnt-6f1ee {"ok": 4}
-u-23-concurso-tae-ufnt-80b87 {"ok": 2}
-u-23-concurso-tae-ufnt-9e6ab {"ok": 3}
-u-23-concurso-tae-ufnt-a08d4 {"ok": 1}
-u-23-concurso-tae-ufnt-ab7c1 {"ok": 3}
-u-23-concurso-tae-ufnt-c3d24 {"ok": 1}
-u-23-concurso-tae-ufnt-d1162 {"ok": 14}
-u-23-concurso-tae-ufnt-db348 {"ok": 3}
-u-23-concurso-tae-ufnt-e26c0 {"ok": 3}
-u-23-concurso-tae-ufnt-f0ac2 {"ok": 4}
-u-23-concurso-tae-uft-376f7 {"ok": 2}
-u-23-concurso-tae-uft-5b3ae {"ok": 2}
-u-23-concurso-tae-uft-5c625 {"ok": 4}
-u-23-concurso-tae-uft-641d3 {"ok": 2}
-u-23-concurso-tae-uft-689d4 {"ok": 3}
-u-23-concurso-tae-uft-6c955 {"ok": 1}
-u-23-concurso-tae-uft-98ebe {"ok": 3}
-u-23-concurso-tae-uft-d5c1d {"ok": 3}
-u-23-concurso-tae-uft-e9fa2 {"ok": 4}
-u-23-concurso-turvania-025bd {"ok": 1}
-u-23-concurso-turvania-0a0d5 {"ok": 3}
-u-23-concurso-turvania-0e3f7 {"ok": 7}
-u-23-concurso-turvania-1a406 {"ok": 4}
-u-23-concurso-turvania-29ecb {"ok": 3}
-u-23-concurso-turvania-2a499 {"ok": 7}
-u-23-concurso-turvania-2a67d {"ok": 3}
-u-23-concurso-turvania-2cb61 {"ok": 7}
-u-23-concurso-turvania-340b8 {"ok": 1}
-u-23-concurso-turvania-34203 {"ok": 3}
-u-23-concurso-turvania-397fb {"ok": 1}
-u-23-concurso-turvania-4c95d {"ok": 3}
-u-23-concurso-turvania-5ceac {"ok": 3}
-u-23-concurso-turvania-5ec76 {"ok": 3}
-u-23-concurso-turvania-6226a {"ok": 1}
-u-23-concurso-turvania-68dcb {"ok": 7}
-u-23-concurso-turvania-6ba52 {"ok": 3}
-u-23-concurso-turvania-74d80 {"ok": 3}
-u-23-concurso-turvania-752a7 {"ok": 1}
-u-23-concurso-turvania-80fe1 {"ok": 8}
-u-23-concurso-turvania-82b74 {"ok": 3}
-u-23-concurso-turvania-90b84 {"ok": 1}
-u-23-concurso-turvania-9110f {"ok": 3}
-u-23-concurso-turvania-9924b {"ok": 1}
-u-23-concurso-turvania-9b195 {"ok": 7}
-u-23-concurso-turvania-9d589 {"ok": 1}
-u-23-concurso-turvania-9f01e {"ok": 8}
-u-23-concurso-turvania-a28f5 {"ok": 7}
-u-23-concurso-turvania-a6293 {"ok": 7}
-u-23-concurso-turvania-a7148 {"ok": 3}
-u-23-concurso-turvania-b2412 {"ok": 1}
-u-23-concurso-turvania-b2f1c {"ok": 8}
-u-23-concurso-turvania-bd1c4 {"ok": 1}
-u-23-concurso-turvania-bf170 {"ok": 7}
-u-23-concurso-turvania-bf4f5 {"ok": 3}
-u-23-concurso-turvania-c1c5f {"ok": 7}
-u-23-concurso-turvania-ca023 {"ok": 10}
-u-23-concurso-turvania-cbd10 {"ok": 3}
-u-23-concurso-turvania-cf195 {"ok": 3}
-u-23-concurso-turvania-d2ed7 {"ok": 3}
-u-23-concurso-turvania-d8f7f {"ok": 8}
-u-23-concurso-turvania-da18d {"ok": 7}
-u-23-concurso-turvania-dcd44 {"ok": 7}
-u-23-concurso-turvania-dd5f7 {"ok": 7}
-u-23-concurso-turvania-e02be {"ok": 3}
-u-23-concurso-turvania-e36c2 {"ok": 7}
-u-23-concurso-turvania-f0f58 {"ok": 7}
-u-23-concurso-turvania-f2c15 {"ok": 1}
-u-23-concurso-turvania-f615c {"ok": 3}
-u-23-concurso-turvania-f67e6 {"ok": 7}
-u-24-concurso-padre-bernardo-0625b {"ok": 3}
-u-24-concurso-padre-bernardo-0cde1 {"ok": 3}
-u-24-concurso-padre-bernardo-0e146 {"ok": 2}
-u-24-concurso-padre-bernardo-17108 {"ok": 2}
-u-24-concurso-padre-bernardo-1a7b9 {"ok": 3}
-u-24-concurso-padre-bernardo-27f03 {"ok": 3}
-u-24-concurso-padre-bernardo-40099 {"ok": 3}
-u-24-concurso-padre-bernardo-41d79 {"ok": 2}
-u-24-concurso-padre-bernardo-47044 {"ok": 3}
-u-24-concurso-padre-bernardo-4e39e {"ok": 2}
-u-24-concurso-padre-bernardo-51d31 {"ok": 3}
-u-24-concurso-padre-bernardo-59090 {"ok": 3}
-u-24-concurso-padre-bernardo-5afc4 {"ok": 3}
-u-24-concurso-padre-bernardo-6438a {"ok": 3}
-u-24-concurso-padre-bernardo-6866e {"ok": 3}
-u-24-concurso-padre-bernardo-711cd {"ok": 3}
-u-24-concurso-padre-bernardo-71e6d {"ok": 3}
-u-24-concurso-padre-bernardo-782ad {"ok": 3}
-u-24-concurso-padre-bernardo-84a9c {"ok": 3}
-u-24-concurso-padre-bernardo-861b0 {"ok": 4}
-u-24-concurso-padre-bernardo-8c486 {"ok": 5}
-u-24-concurso-padre-bernardo-ac1a8 {"ok": 3}
-u-24-concurso-padre-bernardo-aded3 {"ok": 5}
-u-24-concurso-padre-bernardo-b1adf {"ok": 3}
-u-24-concurso-padre-bernardo-b340a {"ok": 3}
-u-24-concurso-padre-bernardo-bcc81 {"ok": 3}
-u-24-concurso-padre-bernardo-c37d7 {"ok": 2}
-u-24-concurso-padre-bernardo-c7b10 {"ok": 3}
-u-24-concurso-padre-bernardo-c9f85 {"ok": 10}
-u-24-concurso-padre-bernardo-cb598 {"ok": 2}
-u-24-concurso-padre-bernardo-d4cbe {"ok": 3}
-u-24-concurso-padre-bernardo-e4ce2 {"ok": 2}
-u-24-concurso-padre-bernardo-e4d73 {"ok": 2}
-u-24-concurso-padre-bernardo-f3feb {"ok": 5}
-u-24-concurso-padre-bernardo-fca89 {"ok": 3}
-u-24-concurso-padre-bernardo-fead8 {"ok": 3}
-u-24-concurso-tj-go-3095d {"ok": 2}
-u-24-concurso-tj-go-3b4a5 {"ok": 3}
-u-25-prefeitura-senador-canedo-393ab {"ok": 3}
-u-25-prefeitura-senador-canedo-56a28 {"ok": 3}
-u-25-prefeitura-senador-canedo-5f951 {"ok": 3}
-u-25-prefeitura-senador-canedo-63959 {"ok": 3}
-u-25-prefeitura-senador-canedo-6cc60 {"ok": 3}
-u-25-prefeitura-senador-canedo-88c67 {"ok": 3}
-u-25-prefeitura-senador-canedo-a6f1f {"ok": 3}
-u-25-prefeitura-senador-canedo-e866b {"ok": 4}
-u-25-prefeitura-senador-canedo-ed65d {"ok": 3}
-u-25-prefeitura-senador-canedo-05f2b {"ok": 1}
-u-25-prefeitura-senador-canedo-0d258 {"ok": 1}
-u-25-prefeitura-senador-canedo-0e36c {"ok": 2}
-u-25-prefeitura-senador-canedo-0fdbc {"ok": 2}
-u-25-prefeitura-senador-canedo-12871 {"ok": 1}
-u-25-prefeitura-senador-canedo-23738 {"ok": 2}
-u-25-prefeitura-senador-canedo-24f0d {"ok": 1}
-u-25-prefeitura-senador-canedo-2c511 {"ok": 1}
-u-25-prefeitura-senador-canedo-3c7c4 {"ok": 4}
-u-25-prefeitura-senador-canedo-3cacc {"ok": 3}
-u-25-prefeitura-senador-canedo-43e8c {"ok": 1}
-u-25-prefeitura-senador-canedo-481a7 {"ok": 3}
-u-25-prefeitura-senador-canedo-53d9a {"ok": 1}
-u-25-prefeitura-senador-canedo-56e86 {"ok": 1}
-u-25-prefeitura-senador-canedo-59f43 {"ok": 9}
-u-25-prefeitura-senador-canedo-5f1e9 {"ok": 1}
-u-25-prefeitura-senador-canedo-6045e {"ok": 1}
-u-25-prefeitura-senador-canedo-6f6e6 {"ok": 1}
-u-25-prefeitura-senador-canedo-80dca {"ok": 6}
-u-25-prefeitura-senador-canedo-8ccb6 {"ok": 1}
-u-25-prefeitura-senador-canedo-a4491 {"ok": 1}
-u-25-prefeitura-senador-canedo-a5b4f {"ok": 1}
-u-25-prefeitura-senador-canedo-b0410 {"ok": 1}
-u-25-prefeitura-senador-canedo-b92ae {"ok": 1}
-u-25-prefeitura-senador-canedo-c5f08 {"ok": 1}
-u-25-prefeitura-senador-canedo-d4200 {"ok": 1}
-u-25-prefeitura-senador-canedo-d66eb {"ok": 2}
-u-25-prefeitura-senador-canedo-d798a {"ok": 3}
-u-25-prefeitura-senador-canedo-dd084 {"ok": 1}
-u-25-prefeitura-senador-canedo-e3944 {"ok": 1}
-u-25-prefeitura-senador-canedo-e58b9 {"ok": 1}
-u-25-prefeitura-senador-canedo-eb3f3 {"ok": 2}
-u-25-prefeitura-senador-canedo-f1983 {"ok": 7}
-u-25-prefeitura-senador-canedo-f21e1 {"ok": 1}
-u-25-prefeitura-senador-canedo-fbcf4 {"ok": 1}
-u-25-prefeitura-senador-canedo-fca72 {"ok": 1}
-u-25-prefeitura-senador-canedo-fec68 {"ok": 1}
-a-anvisa-16-7de9e {"im": 5, "q": 5}
-a-apex-brasil-21-analista-c2 {"ok": 3}
-a-apex-brasil-21-analista-c3 {"ok": 2}
-a-apex-brasil-24-1-1aa69 {"ok": 2}
-a-apex-brasil-24-1-336ea {"ok": 2}
-a-apex-brasil-24-1-c1 {"ok": 2}
-a-apex-brasil-24-1-c3 {"ok": 2}
-a-apex-brasil-24-1-c4 {"ok": 2}
-a-correios2011-91ae9 {"im": 5, "q": 5}
-a-ebserh-18-assistencial-c43 {"im": 5, "q": 5}
-a-finep-23-c2 {"ok": 7, "alt": [34, 39], "im": 2, "q": 2}
-a-finep-23-c4 {"ok": 1}
-a-finep-23-c5 {"ok": 8}
-a-finep-23-c6 {"ok": 5}
-a-iff-18-tecnico-3dfe4 {"ok": 7}
-a-iff-18-tecnico-c24 {"ok": 4}
-a-iff-18-tecnico-f49d8 {"ok": 1}
-a-ipaam-25-5f32d {"ok": 1}
-a-ipaam-25-c10 {"ok": 5}
-a-ipaam-25-c11 {"ok": 9, "semalt": [32], "alt": [34, 36], "im": 2, "q": 2}
-a-ipaam-25-c12 {"ok": 6}
-a-ipaam-25-c13 {"ok": 7}
-a-ipaam-25-c14 {"ok": 4}
-a-ipaam-25-c15 {"ok": 8}
-a-ipaam-25-c17 {"ok": 1}
-a-ipaam-25-c18 {"ok": 5, "alt": [41], "im": 1, "q": 1}
-a-ipaam-25-c19 {"ok": 1}
-a-ipaam-25-c2 {"ok": 2}
-a-ipaam-25-c20-2 {"ok": 3}
-a-ipaam-25-c5 {"ok": 1}
-a-ipaam-25-c7 {"ok": 5}
-a-ipaam-25-c8 {"ok": 6}
-a-ipaam-25-c9 {"ok": 7}
-a-itaipu-23-2979f {"ok": 1}
-a-itaipu-23-96608 {"ok": 2}
-a-itaipu-23-c10 {"alt": [43], "im": 1, "q": 1, "ok": 7}
-a-itaipu-23-c11 {"ok": 10, "alt": [43], "im": 1, "q": 1}
-a-itaipu-23-c12 {"ok": 12, "alt": [24, 43], "im": 2, "q": 2}
-a-itaipu-23-c13 {"ok": 12, "alt": [40, 43], "im": 2, "q": 2}
-a-itaipu-23-c14 {"alt": [21], "im": 1, "q": 1, "ok": 18}
-a-itaipu-23-c15 {"alt": [43], "im": 1, "q": 1, "ok": 7}
-a-itaipu-23-c16 {"ok": 11, "alt": [43], "im": 1, "q": 1}
-a-itaipu-23-c17 {"ok": 2}
-a-itaipu-23-c18 {"ok": 1}
-a-itaipu-23-c2 {"ok": 1}
-a-itaipu-23-c20 {"ok": 2}
-a-itaipu-23-c21 {"ok": 4}
-a-itaipu-23-c24 {"ok": 3}
-a-itaipu-23-c25 {"ok": 2}
-a-itaipu-23-c26 {"ok": 8}
-a-itaipu-23-c27 {"ok": 4}
-a-itaipu-23-c28 {"ok": 3}
-a-itaipu-23-c29 {"ok": 8, "alt": [35], "im": 1, "q": 1}
-a-itaipu-23-c3 {"ok": 2}
-a-itaipu-23-c30 {"alt": [29], "im": 1, "q": 1, "ok": 1}
-a-itaipu-23-c4 {"ok": 2}
-a-itaipu-23-c6 {"ok": 1}
-a-itaipu-23-c7 {"ok": 2}
-a-itaipu-23-c8 {"ok": 1}
-a-itaipu-23-c9 {"alt": [21], "im": 1, "q": 1, "ok": 13}
-a-mpe-ro-23-c1 {"ok": 3}
-a-mpe-ro-23-c3 {"ok": 3, "alt": [44], "im": 1, "q": 1}
-a-mpe-ro-23-c4 {"alt": [44, 54], "im": 2, "q": 2, "ok": 1}
-a-mpe-ro-23-c6 {"alt": [32, 40, 47], "im": 3, "q": 3, "ok": 16}
-a-mpe-ro-23-c7-2 {"ok": 4}
-a-mpe-ro-23-c7-3 {"ok": 1}
-a-mpe-ro-23-c7 {"ok": 2}
-a-mpe-ro-23-c8 {"alt": [38, 41], "im": 2, "q": 2, "ok": 5, "semalt": [42]}
-a-mpe-ro-23-c9 {"ok": 1}
-mp-rr-17-promotor {"ok": 1}
-pc-rj-2021-delegado {"ok": 1}
-a-pc-ro-22-c1-2 {"ok": 6, "alt": [33, 44], "im": 2, "q": 2}
-a-pc-ro-22-c1 {"ok": 4}
-a-pc-ro-22-c2-2 {"ok": 15}
-a-pc-ro-22-c2 {"ok": 3, "semalt": [19]}
-a-pc-ro-22-c4-2 {"ok": 4, "semalt": [33]}
-a-pc-ro-22-c4 {"ok": 1}
-a-pc-ro-22-c5 {"ok": 4, "semalt": [14]}
-a-pc-ro-22-c6-2 {"ok": 12, "alt": [33], "im": 1, "q": 1}
-pc-ro-22-delegado {"ok": 1}
-a-petrobras-23-nm-d0c12 {"im": 1, "q": 1}
-a-pf-25-48c5d {"im": 1, "q": 1}
-a-pref-joinville-sc-23-23b4a {"ok": 1}
-a-pref-joinville-sc-23-c1 {"ok": 2}
-a-pref-joinville-sc-23-c10 {"ok": 3}
-a-pref-joinville-sc-23-c11 {"ok": 1}
-a-pref-joinville-sc-23-c12 {"ok": 8}
-a-pref-joinville-sc-23-c2 {"ok": 5}
-a-pref-joinville-sc-23-c3 {"ok": 7}
-a-pref-joinville-sc-23-c7 {"ok": 1}
-a-pref-joinville-sc-23-dfd84 {"ok": 1}
-a-pref-maringa-22-medico-psf-68925 {"ok": 1}
-a-pref-maringa-22-ns-bf803 {"ok": 1}
-a-pref-maringa-22-ns-c1 {"ok": 3}
-a-pref-maringa-22-ns-c11 {"ok": 2}
-a-pref-maringa-22-ns-c12 {"ok": 2}
-a-pref-maringa-22-ns-c14 {"ok": 11, "alt": [18], "im": 1, "q": 1}
-a-pref-maringa-22-ns-c15 {"ok": 1}
-a-pref-maringa-22-ns-c16 {"ok": 1}
-a-pref-maringa-22-ns-c18 {"ok": 1}
-a-pref-maringa-22-ns-c19 {"ok": 1}
-a-pref-maringa-22-ns-c2 {"ok": 2}
-a-pref-maringa-22-ns-c20 {"ok": 2}
-a-pref-maringa-22-ns-c21 {"ok": 1}
-a-pref-maringa-22-ns-c24 {"ok": 2}
-a-pref-maringa-22-ns-c25 {"ok": 1}
-a-pref-maringa-22-ns-c27 {"ok": 2}
-a-pref-maringa-22-ns-c28 {"ok": 2}
-a-pref-maringa-22-ns-c29 {"ok": 3}
-a-pref-maringa-22-ns-c3 {"ok": 7}
-a-pref-maringa-22-ns-c33 {"ok": 1}
-a-pref-sao-cristovao-se-23-48885 {"ok": 2}
-a-pref-sao-cristovao-se-23-c2 {"ok": 3}
-a-pref-sao-cristovao-se-23-c4 {"ok": 4}
-a-pref-sao-cristovao-se-23-c5 {"ok": 1}
-a-pref-sao-cristovao-se-23-c6 {"ok": 1}
-a-pref-sao-cristovao-se-23-c8 {"ok": 4}
-a-pref-sao-cristovao-se-23-e5ce9 {"ok": 3}
-a-seed-se-25-professor-9f7b7 {"alt": [13], "im": 1, "q": 1, "ok": 4}
-a-seed-se-25-professor-c1 {"ok": 3}
-a-seed-se-25-professor-c10 {"ok": 20}
-a-seed-se-25-professor-c12 {"ok": 1}
-a-seed-se-25-professor-c13 {"ok": 8, "alt": [46], "im": 1, "q": 1}
-a-seed-se-25-professor-c14 {"alt": [51, 56], "im": 2, "q": 2, "semalt": [52]}
-a-seed-se-25-professor-c3 {"ok": 4, "alt": [57], "im": 1, "q": 1}
-a-seed-se-25-professor-c4 {"ok": 1}
-a-seed-se-25-professor-c5 {"ok": 3}
-a-seed-se-25-professor-c6 {"ok": 3}
-a-seed-se-25-professor-c7 {"ok": 8}
-a-seed-se-25-professor-c8 {"ok": 1}
-a-seed-se-25-professor-c9 {"ok": 1}
-a-sefaz-rn-25-auditor-53a11 {"ok": 4}
-a-semed-aracaju-24-c3 {"im": 4, "q": 4}
-a-sesi-sp-23-0e933 {"ok": 1}
-a-sesi-sp-23-1c7fa {"ok": 1}
-a-sesi-sp-23-381fe {"ok": 1}
-a-sesi-sp-23-3a17e {"ok": 6}
-a-sesi-sp-23-4cf74 {"ok": 5, "alt": [25], "im": 1, "q": 1}
-a-sesi-sp-23-633a8 {"ok": 2}
-a-sesi-sp-23-7a201 {"ok": 2}
-a-sesi-sp-23-8cbe3 {"ok": 1}
-a-sesi-sp-23-9df17 {"ok": 11, "alt": [17], "im": 1, "q": 1}
-a-sesi-sp-23-ada74 {"ok": 5}
-a-sesi-sp-23-c1403 {"ok": 5}
-a-sesi-sp-23-c4d4d {"ok": 5}
-a-sesi-sp-23-d801a {"ok": 10}
-a-sesi-sp-23-de255 {"ok": 1}
-a-sesi-sp-23-e216f {"ok": 2}
-a-tce-sc-21-auditor-c2 {"im": 1, "q": 1}
-a-tcm-ba-17-c1 {"ok": 5}
-a-tcm-ba-17-c2 {"ok": 6}
-tj-ma-22-juiz {"ok": 1}
-tj-ro-25-notarios-prov {"ok": 1}
-a-tre-to-17-c5 {"ok": 1}
-a-trt8-22-686c3 {"ok": 4}
-a-trt8-22-ade06 {"semalt": [7], "ok": 4, "alt": [10], "im": 1, "q": 1}
-a-trt8-22-c1 {"ok": 1}
-a-trt8-22-c11 {"ok": 1}
-a-trt8-22-c12 {"ok": 1}
-a-trt8-22-c15 {"ok": 2, "alt": [45], "im": 1, "q": 1}
-a-trt8-22-c16 {"ok": 1}
-a-trt8-22-c17 {"ok": 1}
-a-trt8-22-c18-3 {"ok": 1}
-a-trt8-22-c19 {"ok": 1}
-a-trt8-22-c2 {"ok": 1}
-a-trt8-22-c20 {"ok": 6, "alt": [43], "im": 1, "q": 1}
-a-trt8-22-c3 {"ok": 1}
-a-trt8-22-c5 {"ok": 3}
-a-trt8-22-c8 {"ok": 3}
-a-trt8-22-c9 {"ok": 15, "alt": [24, 30, 35], "im": 3, "q": 3}
-a-caesb-24-6f551 {"im": 11, "q": 11}
-a-caesb-24-c12 {"im": 11, "q": 11}
-a-caesb-24-c16 {"im": 5, "q": 5}
-a-caesb-24-c17 {"im": 19, "q": 19, "semalt": [34, 37, 38]}
-a-caesb-24-c19 {"im": 1, "q": 1}
-a-caesb-24-c2 {"im": 2, "q": 2}
-a-caesb-24-c20 {"im": 2, "q": 2}
-a-caesb-24-c21 {"semalt": [34], "im": 3, "q": 3, "ok": 1}
-a-caesb-24-c22 {"im": 2, "q": 2, "semalt": [68], "ok": 1}
-a-caesb-24-c23 {"im": 5, "q": 5, "semalt": [68], "ok": 35}
-a-caesb-24-c25 {"im": 11, "q": 11}
-a-caesb-24-c26 {"im": 4, "q": 4}
-a-caesb-24-c27 {"im": 10, "q": 10}
-a-caesb-24-c3 {"im": 1, "q": 1}
-a-caesb-24-c4 {"im": 1, "q": 1}
-a-caesb-24-c6 {"im": 9, "q": 12, "semalt": [36, 37, 39, 69], "vazio": [36, 37, 39]}
-a-caesb-24-c7 {"im": 6, "q": 6, "ok": 1}
-a-caesb-24-c9 {"semalt": [32], "im": 15, "q": 15, "ok": 1}
-a-caesb-24-ed145 {"im": 10, "q": 10}
-a-pc-df-24-adm-c17 {"e": "ValueError(\"leitura: a-pc-df-24-adm-c17 | aviso da banca: nenhum //    42 itens; 1 anulados; 0 comentados; problemas: ['42 itens de 50; último: ção, sem mencionar o acesso aos recursos naturais.; colunas 9; início: -- CONHECIMENTOS[181] / Texto CB1A1[28] / Embora as instituições nacionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 1\")"}
-a-pc-pe-23-c1-2 {"im": 17, "q": 17}
-a-pc-pe-23-c1 {"im": 1, "q": 1}
-a-pc-pe-23-c3-2 {"im": 18, "q": 18, "semalt": [39]}
-f-agesan25-49948 {"ok": 9, "alt": [41, 56], "im": 2, "q": 2}
-f-agesan25-e9250 {"ok": 1}
-f-agesan25-eb49e {"ok": 2}
-f-aleam25-29edb {"ok": 8}
-f-aleam25-2ea94 {"ok": 1}
-f-aleam25-31ce3 {"ok": 4}
-f-aleam25-3b909 {"ok": 7}
-f-aleam25-3d583 {"ok": 2}
-f-aleam25-468c4 {"ok": 2}
-f-aleam25-47991 {"ok": 1}
-f-aleam25-48c36 {"ok": 3}
-f-aleam25-52eb9 {"ok": 4}
-f-aleam25-5574b {"ok": 5, "alt": [56], "im": 1, "q": 1}
-f-aleam25-582b9 {"ok": 1}
-f-aleam25-60d19 {"ok": 2}
-f-aleam25-6d8b9 {"ok": 1}
-f-aleam25-72a0e {"ok": 10}
-f-aleam25-73510 {"ok": 3}
-f-aleam25-739ab {"ok": 7}
-f-aleam25-74de8 {"ok": 2}
-f-aleam25-7a9a9 {"ok": 5}
-f-aleam25-7becf {"ok": 1}
-f-aleam25-7fb50 {"ok": 1}
-f-aleam25-84a3f {"ok": 1}
-f-aleam25-86846 {"ok": 5}
-f-aleam25-879a9 {"ok": 4}
-f-aleam25-95f25 {"ok": 3}
-f-aleam25-992f9 {"ok": 6}
-f-aleam25-9bef1 {"ok": 12}
-f-aleam25-a0983 {"ok": 1}
-f-aleam25-aa4a5 {"ok": 2}
-f-aleam25-b81cc {"ok": 8}
-f-aleam25-b844d {"ok": 2}
-f-aleam25-bdf96 {"ok": 1}
-f-aleam25-d7ca8 {"ok": 1}
-f-aleam25-e6b95 {"ok": 8}
-f-aleam25-f3585 {"ok": 2}
-f-aleam25-f4671 {"ok": 1}
-f-alep24-02-315da {"ok": 7}
-f-alep24-02-33ec5 {"ok": 2}
-f-alep24-02-5d52e {"ok": 5}
-f-alep24-02-8020b {"ok": 4}
-f-alep24-02-848fd {"ok": 2}
-f-alep24-02-ab755 {"ok": 2}
-f-alep24-02-db1c2 {"ok": 2}
-f-alep24-02-df769 {"ok": 3}
-f-alep24-02-f519f {"ok": 2}
-f-alep24-02-fb9ae {"ok": 20}
-f-alesc24-42a75 {"ok": 1}
-f-alesc24-5be44 {"ok": 1}
-f-alesc24-83313 {"ok": 2}
-f-alesc24-846f2 {"ok": 4}
-f-alesc24-8e39c {"ok": 1}
-f-alesc24-e24e8 {"ok": 1}
-f-alesc24-f4476 {"ok": 2}
-f-aleto-1-08711 {"ok": 3}
-f-aleto-1-0d63c {"ok": 2}
-f-aleto-1-115b0 {"ok": 4}
-f-aleto-1-2202d {"ok": 3}
-f-aleto-1-2d776 {"ok": 3}
-f-aleto-1-2f5aa {"ok": 4}
-f-aleto-1-3411a {"ok": 5}
-f-aleto-1-38422 {"ok": 5}
-f-aleto-1-38b82 {"ok": 12}
-f-aleto-1-3da5d {"ok": 4}
-f-aleto-1-747f4 {"ok": 1}
-f-aleto-1-7e9dd {"ok": 5}
-f-aleto-1-8e24e {"ok": 6}
-f-aleto-1-8ed76 {"ok": 11}
-f-aleto-1-99a7f {"ok": 4}
-f-aleto-1-99dd0 {"ok": 3}
-f-aleto-1-a14fd {"ok": 3}
-f-aleto-1-a7333 {"ok": 11}
-f-aleto-1-b74ec {"ok": 3}
-f-aleto-1-c2df6 {"ok": 6}
-f-aleto-1-d2401 {"ok": 1}
-f-aleto-1-d671b {"ok": 4}
-f-aleto-1-e8ec3 {"ok": 4}
-f-aleto-1-ec63f {"ok": 3}
-f-aleto-1-ec6bd {"ok": 4}
-f-aleto-1-efdef {"ok": 3}
-f-aleto-1-f4dda {"ok": 12}
-f-aleto-1-f8eeb {"ok": 5}
-f-aleto-1-f93de {"ok": 4}
-f-bbts23-1843e {"ok": 11}
-f-bbts23-37cf9 {"ok": 15, "alt": [35], "im": 1, "q": 1}
-f-bbts23-9eb75 {"ok": 8}
-f-bbts23-c6c40 {"ok": 5}
-f-cbmerj22-eab3f {"ok": 27}
-f-cgesc22-002cf {"ok": 5}
-f-cgesc22-0929f {"ok": 1}
-f-cgesc22-148e1 {"ok": 11}
-f-cgesc22-32398 {"ok": 1}
-f-cgesc22-53e41 {"ok": 1}
-f-cgesc22-768be {"ok": 19}
-f-cgesc22-9db07 {"ok": 1}
-f-cgesc22-d3e8c {"ok": 1}
-f-cgesc22-f1c11 {"ok": 11}
-f-cgesc22-f7cc3 {"ok": 1}
-f-cgesc22-fc631 {"ok": 5}
-f-cmfor-03e9b {"ok": 1}
-f-cmfor-063f9 {"ok": 14}
-f-cmfor-1a87a {"ok": 4}
-f-cmfor-1cbc8 {"ok": 1}
-f-cmfor-2d24d {"ok": 1}
-f-cmfor-66361 {"semalt": [66]}
-f-cmfor-8f379 {"ok": 2}
-f-cmfor-a399f {"ok": 2}
-f-cmfor-a8f91 {"ok": 1}
-f-cmfor-b5444 {"ok": 1}
-f-cmfor-f460d {"ok": 7}
-f-codemig-12215 {"ok": 2}
-f-codemig-13416 {"ok": 2}
-f-codemig-1dcb8 {"ok": 2}
-f-codemig-270d1 {"ok": 3}
-f-codemig-28056 {"ok": 2}
-f-codemig-483bb {"ok": 2}
-f-codemig-48a7b {"ok": 3}
-f-codemig-68d41 {"ok": 2}
-f-codemig-6f72e {"ok": 3}
-f-codemig-7b5b9 {"ok": 10}
-f-codemig-a5f68 {"ok": 9}
-f-codemig-e4969 {"ok": 2}
-f-codemig-e5add {"ok": 2}
-f-codemig-e825a {"ok": 2}
-f-codemig-fa377 {"ok": 7}
-f-compesa-0214a {"ok": 19, "semalt": [17, 23]}
-f-compesa-1c974 {"semalt": [2, 29], "ok": 10}
-f-compesa-4708f {"ok": 8, "semalt": [17, 23, 48, 62]}
-f-compesa-635f4 {"ok": 8, "semalt": [17, 23, 53]}
-f-compesa-695fa {"ok": 20, "semalt": [17, 23, 39], "alt": [32, 45], "im": 2, "q": 2}
-f-compesa-7159c {"ok": 22, "semalt": [17, 23, 52, 63]}
-f-compesa-76a83 {"ok": 8, "semalt": [17, 23, 53]}
-f-compesa-884c8 {"semalt": [2, 29, 38], "ok": 10}
-f-compesa-9b223 {"ok": 31, "semalt": [2, 19, 28, 39]}
-f-compesa-acee3 {"ok": 36, "semalt": [45]}
-f-compesa-d6a42 {"ok": 13, "semalt": [17, 23]}
-f-compesa-db48f {"ok": 7, "semalt": [17, 23, 63]}
-f-compesa-de923 {"ok": 33, "semalt": [2, 18, 29]}
-f-concursoprefsjc2025ed1-11efa {"ok": 1}
-f-concursoprefsjc2025ed1-30792 {"ok": 3}
-f-concursoprefsjc2025ed1-4a3a1 {"ok": 2}
-f-concursoprefsjc2025ed1-5c790 {"ok": 3}
-f-concursoprefsjc2025ed1-68350 {"ok": 1}
-f-concursoprefsjc2025ed1-70cc9 {"ok": 3}
-f-concursoprefsjc2025ed1-80d3b {"ok": 3}
-f-concursoprefsjc2025ed1-b3995 {"ok": 3}
-f-concursoprefsjc2025ed1-b89ea {"ok": 4}
-f-concursoprefsjc2025ed1-bbcb1 {"ok": 2}
-f-concursoprefsjc2025ed1-c3d5c {"ok": 1}
-f-concursoprefsjc2025ed1-f15e4 {"ok": 6}
-f-conder-023ec {"ok": 22, "semalt": [72]}
-f-conder-070ce {"ok": 8}
-f-conder-31409 {"ok": 21, "semalt": [69, 73]}
-f-conder-3c9d7 {"ok": 12, "semalt": [32]}
-f-conder-4e3b0 {"ok": 14}
-f-conder-56379 {"ok": 10, "semalt": [57]}
-f-conder-6ad62 {"ok": 10}
-f-conder-72573 {"ok": 37, "semalt": [32]}
-f-conder-759a5 {"ok": 16, "semalt": [26, 59, 69]}
-f-conder-81890 {"ok": 13}
-f-conder-8e8ee {"ok": 26, "semalt": [26]}
-f-conder-a2166 {"ok": 9, "semalt": [26, 73]}
-f-conder-a3532 {"ok": 11, "semalt": [32, 56]}
-f-conder-c2a03 {"ok": 65}
-f-conder-d18c8 {"ok": 10, "semalt": [32]}
-f-conder-d666c {"ok": 12, "semalt": [26, 56]}
-f-conder-d947a {"ok": 13, "semalt": [26, 64]}
-f-conder-df2b1 {"ok": 12}
-f-conder-e6ec4 {"ok": 13, "semalt": [62]}
-f-conder-efb5f {"ok": 9, "semalt": [26]}
-f-conder-f45f6 {"ok": 11, "semalt": [26]}
-f-dataprev26-050cd {"ok": 12}
-f-dataprev26-0d632 {"ok": 13}
-f-dataprev26-3d247 {"ok": 9}
-f-dataprev26-6a5aa {"ok": 9}
-f-dataprev26-97485 {"ok": 9}
-f-dataprev26-9e16f {"ok": 9}
-f-dataprev26-a354a {"ok": 6}
-f-dataprev26-aa5d3 {"ok": 12}
-f-dataprev26-ab76f {"ok": 7}
-f-dataprev26-b4892 {"ok": 9}
-f-dataprev26-bceeb {"ok": 5}
-f-dataprev26-cbad2 {"ok": 6}
-f-dataprev26-e6235 {"ok": 9}
-f-dpgems21-ee499 {"ok": 1}
-f-epe22-30e0f {"ok": 7}
-f-epe22-31169 {"ok": 16}
-f-epe22-64c1c {"ok": 1}
-f-epe22-99280 {"ok": 12, "alt": [41, 65], "im": 2, "q": 2}
-f-epe22-a764b {"ok": 11, "alt": [37], "im": 1, "q": 1}
-f-epe22-b348a {"ok": 11}
-f-epe22-e7301 {"ok": 13, "alt": [60], "im": 1, "q": 1}
-f-epe22-f410c {"ok": 12, "alt": [69], "im": 1, "q": 1}
-f-fhemig23-08f50 {"alt": [35], "im": 1, "q": 1}
-f-fhemig23-0df7c {"ok": 1}
-f-fhemig23-0e9db {"ok": 1}
-f-fhemig23-1187d {"ok": 1}
-f-fhemig23-141f8 {"ok": 1}
-f-fhemig23-279c3 {"ok": 2}
-f-fhemig23-33171 {"ok": 2}
-f-fhemig23-3a740 {"ok": 2}
-f-fhemig23-54699 {"ok": 4}
-f-fhemig23-54819 {"ok": 2}
-f-fhemig23-58400 {"ok": 1}
-f-fhemig23-5d190 {"ok": 4}
-f-fhemig23-6423a {"ok": 1}
-f-fhemig23-69c9e {"ok": 3}
-f-fhemig23-6ba33 {"ok": 1}
-f-fhemig23-77427 {"ok": 1}
-f-fhemig23-7d479 {"ok": 3}
-f-fhemig23-7f233 {"ok": 4}
-f-fhemig23-878e3 {"ok": 1}
-f-fhemig23-8cfac {"ok": 2}
-f-fhemig23-8edcf {"ok": 2}
-f-fhemig23-91d0b {"ok": 3}
-f-fhemig23-93a5a {"ok": 3}
-f-fhemig23-97f4c {"ok": 2}
-f-fhemig23-9e704 {"ok": 1}
-f-fhemig23-a6f97 {"ok": 4}
-f-fhemig23-ad56d {"ok": 2}
-f-fhemig23-ae57d {"ok": 2}
-f-fhemig23-af694 {"ok": 1}
-f-fhemig23-b0bb9 {"ok": 1}
-f-fhemig23-b419c {"ok": 1}
-f-fhemig23-cd89f {"ok": 2}
-f-fhemig23-ce762 {"ok": 1}
-f-fhemig23-d1d44 {"ok": 3}
-f-fhemig23-d9aaa {"ok": 1}
-f-fhemig23-f9b20 {"ok": 1}
-f-fhemig23-fa024 {"ok": 2}
-f-inpe23-1-01ddb {"ok": 30}
-f-inpe23-1-0637a {"ok": 28}
-f-inpe23-1-0794f {"ok": 34}
-f-inpe23-1-09faf {"ok": 30}
-f-inpe23-1-0df1c {"ok": 25}
-f-inpe23-1-215cf {"ok": 27}
-f-inpe23-1-22ded {"ok": 18}
-f-inpe23-1-23d06 {"ok": 18}
-f-inpe23-1-2725f {"ok": 27}
-f-inpe23-1-2d690 {"ok": 19}
-f-inpe23-1-35fac {"ok": 25}
-f-inpe23-1-40a87 {"ok": 34}
-f-inpe23-1-49d5f {"ok": 34}
-f-inpe23-1-4cf4d {"ok": 21}
-f-inpe23-1-5532c {"ok": 21, "alt": [25], "im": 1, "q": 1}
-f-inpe23-1-72453 {"alt": [4, 15], "im": 2, "q": 2, "ok": 28}
-f-inpe23-1-79501 {"ok": 23}
-f-inpe23-1-7f321 {"ok": 29}
-f-inpe23-1-8249c {"ok": 20}
-f-inpe23-1-86aa3 {"ok": 24}
-f-inpe23-1-8d25f {"ok": 19}
-f-inpe23-1-98611 {"ok": 32}
-f-inpe23-1-9a79f {"ok": 28}
-f-inpe23-1-9e30c {"ok": 28}
-f-inpe23-1-a507c {"ok": 30}
-f-inpe23-1-a8381 {"ok": 20}
-f-inpe23-1-aaa77 {"ok": 18}
-f-inpe23-1-b2132 {"ok": 20}
-f-inpe23-1-b9a61 {"ok": 23, "alt": [35], "im": 1, "q": 1}
-f-inpe23-1-bfdd5 {"ok": 23}
-f-inpe23-1-c377d {"ok": 18}
-f-inpe23-1-c597d {"ok": 17, "alt": [41], "im": 1, "q": 1}
-f-inpe23-1-c77ee {"ok": 29}
-f-inpe23-1-dd0ce {"ok": 30}
-f-inpe23-1-df89d {"ok": 18}
-f-inpe23-1-e3e5c {"ok": 22}
-f-mprjpromotor2025-36654 {"ok": 2}
-f-nittrans25-106a8 {"ok": 4}
-f-nittrans25-43c73 {"ok": 5}
-f-nittrans25-5f1d5 {"ok": 4}
-f-nittrans25-7425b {"ok": 2}
-f-nittrans25-7fa01 {"ok": 5}
-f-nittrans25-87d4c {"ok": 3}
-f-nittrans25-9a230 {"ok": 2}
-f-nittrans25-b309b {"ok": 3}
-f-nittrans25-cbd10 {"ok": 5, "alt": [60], "im": 1, "q": 1}
-f-nittrans25-eeece {"ok": 12}
-f-nittrans25-fbc95 {"ok": 16}
-f-pcmg24-02-70f74 {"ok": 4}
-f-pcmg24-03-956dd {"ok": 14, "alt": [70], "im": 1, "q": 1}
-f-pcpi25-2-1c11f {"ok": 5}
-f-pcpi25-2-25e41 {"ok": 6}
-f-pcpi25-2-2f7e4 {"ok": 5}
-f-pcpi25-2-433ad {"ok": 10}
-f-pcpi25-2-5dc9e {"ok": 6}
-f-pcpi25-2-774af {"ok": 8}
-f-pcpi25-2-7a5c0 {"ok": 7}
-f-pcpi25-2-84a29 {"ok": 23}
-f-pcpi25-2-89d84 {"ok": 10}
-f-pcpi25-2-9335c {"ok": 5}
-f-pcpi25-2-ba18f {"ok": 11}
-f-pcpi25-2-e18aa {"ok": 5}
-f-pcpi25-2-f8987 {"ok": 2}
-f-pcrj21-04-bf99a {"ok": 22}
-f-pcrj21-04-dace1 {"ok": 14}
-f-pcrj21-04-db4b8 {"ok": 2}
-f-pgeac-a2ff0 {"alt": [70], "im": 1, "q": 1, "ok": 1}
-f-pgero-04751 {"ok": 7}
-f-pgero-22205 {"ok": 6}
-f-pgero-3e4b9 {"ok": 9}
-f-pgero-405cb {"ok": 1}
-f-pgero-5b327 {"ok": 2}
-f-pgero-73d7f {"ok": 7}
-f-pgero-9532c {"ok": 3}
-f-pgero-d93e6 {"ok": 5}
-f-pgero-f6d56 {"ok": 4}
-f-pmac23-2c3c9 {"ok": 1}
-f-pmac23-3f256 {"ok": 2}
-f-pmac23-56636 {"ok": 2}
-f-pmac23-9b3ed {"ok": 1}
-f-pmac23-a9b41 {"ok": 2}
-f-pmac23-c5399 {"ok": 1}
-f-pmac23-c957c {"ok": 2}
-f-prefcaraguatatuba-3-05488 {"ok": 7}
-f-prefcaraguatatuba-3-08de7 {"ok": 3}
-f-prefcaraguatatuba-3-08fce {"ok": 3}
-f-prefcaraguatatuba-3-099bf {"ok": 2}
-f-prefcaraguatatuba-3-13a8f {"ok": 1}
-f-prefcaraguatatuba-3-13d6b {"ok": 6}
-f-prefcaraguatatuba-3-156ca {"ok": 4}
-f-prefcaraguatatuba-3-15a2a {"ok": 2}
-f-prefcaraguatatuba-3-167be {"ok": 3}
-f-prefcaraguatatuba-3-19a32 {"ok": 6}
-f-prefcaraguatatuba-3-21771 {"ok": 8}
-f-prefcaraguatatuba-3-22a45 {"ok": 3}
-f-prefcaraguatatuba-3-25e02 {"ok": 2}
-f-prefcaraguatatuba-3-28280 {"ok": 3}
-f-prefcaraguatatuba-3-2bc1c {"ok": 2}
-f-prefcaraguatatuba-3-2d68c {"ok": 5}
-f-prefcaraguatatuba-3-3005e {"ok": 4}
-f-prefcaraguatatuba-3-388a2 {"ok": 3}
-f-prefcaraguatatuba-3-3d41f {"ok": 3}
-f-prefcaraguatatuba-3-441e7 {"ok": 6}
-f-prefcaraguatatuba-3-446ea {"ok": 4}
-f-prefcaraguatatuba-3-452e2 {"ok": 7}
-f-prefcaraguatatuba-3-46d30 {"ok": 5}
-f-prefcaraguatatuba-3-49ada {"ok": 11}
-f-prefcaraguatatuba-3-4e164 {"ok": 3}
-f-prefcaraguatatuba-3-5590a {"ok": 2}
-f-prefcaraguatatuba-3-55a6b {"ok": 5}
-f-prefcaraguatatuba-3-56f42 {"ok": 3}
-f-prefcaraguatatuba-3-5aba7 {"ok": 3}
-f-prefcaraguatatuba-3-5d5a9 {"ok": 6}
-f-prefcaraguatatuba-3-5e447 {"ok": 9, "alt": [7], "im": 1, "q": 1}
-f-prefcaraguatatuba-3-67e87 {"ok": 2}
-f-prefcaraguatatuba-3-67f1c {"ok": 3}
-f-prefcaraguatatuba-3-7258d {"ok": 1}
-f-prefcaraguatatuba-3-7390d {"ok": 4}
-f-prefcaraguatatuba-3-76223 {"ok": 4}
-f-prefcaraguatatuba-3-804a0 {"ok": 2}
-f-prefcaraguatatuba-3-86cad {"ok": 2}
-f-prefcaraguatatuba-3-8857e {"ok": 3}
-f-prefcaraguatatuba-3-89255 {"ok": 4}
-f-prefcaraguatatuba-3-92349 {"ok": 1}
-f-prefcaraguatatuba-3-99200 {"ok": 4}
-f-prefcaraguatatuba-3-9b254 {"ok": 4}
-f-prefcaraguatatuba-3-9c948 {"ok": 5}
-f-prefcaraguatatuba-3-9d7f5 {"ok": 1}
-f-prefcaraguatatuba-3-a4059 {"ok": 3}
-f-prefcaraguatatuba-3-a61ac {"ok": 14}
-f-prefcaraguatatuba-3-ac779 {"ok": 1}
-f-prefcaraguatatuba-3-ace46 {"ok": 3}
-f-prefcaraguatatuba-3-b1a6d {"ok": 3}
-f-prefcaraguatatuba-3-b2bf6 {"ok": 7}
-f-prefcaraguatatuba-3-b41f8 {"ok": 3}
-f-prefcaraguatatuba-3-b4201 {"ok": 3}
-f-prefcaraguatatuba-3-b8bae {"ok": 5}
-f-prefcaraguatatuba-3-bd3c1 {"ok": 8}
-f-prefcaraguatatuba-3-bd514 {"ok": 2}
-f-prefcaraguatatuba-3-bf64a {"ok": 3}
-f-prefcaraguatatuba-3-c2e50 {"ok": 3}
-f-prefcaraguatatuba-3-c36ea {"ok": 4}
-f-prefcaraguatatuba-3-c456b {"ok": 6}
-f-prefcaraguatatuba-3-c4bac {"ok": 9}
-f-prefcaraguatatuba-3-c8355 {"ok": 2}
-f-prefcaraguatatuba-3-d3f68 {"ok": 4}
-f-prefcaraguatatuba-3-d4861 {"ok": 4}
-f-prefcaraguatatuba-3-db082 {"ok": 3}
-f-prefcaraguatatuba-3-db31d {"ok": 5}
-f-prefcaraguatatuba-3-ddd5d {"ok": 3}
-f-prefcaraguatatuba-3-e0748 {"ok": 9}
-f-prefcaraguatatuba-3-e2729 {"ok": 9}
-f-prefcaraguatatuba-3-e2955 {"ok": 10}
-f-prefcaraguatatuba-3-e917f {"ok": 10}
-f-prefcaraguatatuba-3-ea15e {"ok": 3}
-f-prefcaraguatatuba-3-ef6e7 {"ok": 8}
-f-prefcaraguatatuba-3-f374e {"ok": 3}
-f-prefcaraguatatuba-3-fccbd {"ok": 3}
-f-rfb22-16d42 {"ok": 2}
-f-rfb22-1c335 {"ok": 7}
-f-rfb22-35c3d {"ok": 1}
-f-rfb22-97fb2 {"ok": 2}
-f-rfb22-a498a {"semalt": [26], "ok": 2}
-f-rfb22-aa911 {"ok": 2}
-f-rfb22-bb45b {"ok": 4, "alt": [30], "im": 1, "q": 1}
-f-rfb22-e6ef6 {"ok": 2}
-f-secad-to-01-14eaf {"ok": 13}
-f-secad-to-01-1dc9e {"ok": 21, "alt": [53], "im": 1, "q": 1}
-f-secad-to-01-1fc00 {"ok": 21}
-f-secad-to-01-403b9 {"ok": 11}
-f-secad-to-01-4f159 {"ok": 8}
-f-secad-to-01-55069 {"ok": 6}
-f-secad-to-01-5bf96 {"ok": 2}
-f-secad-to-01-6a62e {"ok": 2}
-f-secad-to-01-9e2f9 {"ok": 3}
-f-secad-to-01-b46a6 {"ok": 4}
-f-secad-to-01-cbfc7 {"ok": 5}
-f-secad-to-01-ce4dc {"ok": 2}
-f-secad-to-01-db85c {"ok": 9}
-f-secad-to-01-dcd7a {"ok": 33, "alt": [46], "im": 1, "q": 1}
-f-secad-to-01-e19db {"ok": 20}
-f-seducsp26edbasica-08042 {"ok": 13}
-f-seducsp26edbasica-13984 {"ok": 7}
-f-seducsp26edbasica-14e37 {"ok": 7}
-f-seducsp26edbasica-65ce2 {"ok": 10}
-f-seducsp26edbasica-79811 {"ok": 1}
-f-seducsp26edbasica-94c3d {"ok": 2}
-f-seducsp26edbasica-c903b {"ok": 10}
-f-seducsp26edbasica-d01f2 {"ok": 3}
-f-seducsp26edbasica-ea94a {"ok": 13}
-f-seducsp26edbasica-eb225 {"ok": 6}
-f-seducsp26edbasica-eb838 {"ok": 7, "alt": [15], "im": 1, "q": 1}
-f-seducsp26edbasica-ecb22 {"ok": 1}
-f-seducsp26edbasica-ed3c2 {"ok": 9}
-f-seducsp26edbasica-f4b9b {"ok": 4}
-f-sefmg22-03898 {"ok": 4}
-f-sefmg22-26366 {"ok": 6}
-f-sefmg22-625ec {"ok": 8}
-f-sefmg22-9e146 {"ok": 4}
-f-sefmg22-a9559 {"ok": 4}
-f-senado22-4-0a7e7 {"ok": 4}
-f-senado22-4-0c1e7 {"ok": 4}
-f-senado22-4-0e8df {"ok": 5}
-f-senado22-4-10e9b {"ok": 7}
-f-senado22-4-12a4a {"ok": 6}
-f-senado22-4-195df {"ok": 5}
-f-senado22-4-1b19f {"ok": 4}
-f-senado22-4-58656 {"ok": 5}
-f-senado22-4-73bb9 {"ok": 6}
-f-senado22-4-7c2a6 {"ok": 5}
-f-senado22-4-a527b {"ok": 7}
-f-senado22-4-a631c {"ok": 4}
-f-senado22-4-e466b {"ok": 4}
-f-senado22-4-f32ee {"ok": 6}
-f-senado22-4-f485e {"ok": 5}
-f-senado22-4-f4892 {"ok": 4}
-f-sesmt23-06677 {"ok": 4}
-f-sesmt23-13757 {"ok": 17}
-f-sesmt23-173b1 {"ok": 5}
-f-sesmt23-17b8e {"ok": 5}
-f-sesmt23-192d3 {"ok": 7}
-f-sesmt23-20dd6 {"ok": 4}
-f-sesmt23-2340d {"ok": 6}
-f-sesmt23-27832 {"ok": 5}
-f-sesmt23-2c33d {"ok": 4}
-f-sesmt23-2e29e {"ok": 5}
-f-sesmt23-33297 {"ok": 5}
-f-sesmt23-34642 {"ok": 4}
-f-sesmt23-35151 {"ok": 7}
-f-sesmt23-35b3a {"ok": 6}
-f-sesmt23-365f0 {"ok": 5}
-f-sesmt23-38b9a {"ok": 4}
-f-sesmt23-3b9e5 {"ok": 6}
-f-sesmt23-3bbb8 {"ok": 6}
-f-sesmt23-40923 {"ok": 10}
-f-sesmt23-4583a {"ok": 6}
-f-sesmt23-47a1e {"ok": 4}
-f-sesmt23-49aa9 {"ok": 10}
-f-sesmt23-50ffb {"ok": 4}
-f-sesmt23-531d8 {"ok": 5}
-f-sesmt23-576cc {"ok": 7}
-f-sesmt23-57b92 {"ok": 7}
-f-sesmt23-64317 {"ok": 4}
-f-sesmt23-67b67 {"ok": 7}
-f-sesmt23-74359 {"ok": 6}
-f-sesmt23-74e6a {"ok": 11}
-f-sesmt23-7c0ea {"ok": 4}
-f-sesmt23-7d4ae {"ok": 4}
-f-sesmt23-82055 {"ok": 5}
-f-sesmt23-82f6c {"ok": 5}
-f-sesmt23-8f179 {"ok": 5}
-f-sesmt23-90477 {"ok": 10}
-f-sesmt23-97688 {"ok": 4}
-f-sesmt23-99016 {"ok": 4}
-f-sesmt23-a09fa {"ok": 4}
-f-sesmt23-a0d1b {"ok": 4}
-f-sesmt23-a2822 {"ok": 7}
-f-sesmt23-a2da9 {"ok": 4}
-f-sesmt23-a6952 {"ok": 5}
-f-sesmt23-aa85f {"ok": 4}
-f-sesmt23-b00d7 {"ok": 4}
-f-sesmt23-b3a98 {"ok": 4}
-f-sesmt23-c104b {"ok": 5}
-f-sesmt23-d5272 {"ok": 6}
-f-sesmt23-d6891 {"ok": 7}
-f-sesmt23-da0a4 {"ok": 7}
-f-sesmt23-dc02c {"ok": 4}
-f-sesmt23-dfa2f {"ok": 4}
-f-sesmt23-e6c9f {"ok": 9}
-f-sesmt23-e83a1 {"ok": 5}
-f-sesmt23-ed40f {"ok": 4}
-f-sesmt23-f5551 {"ok": 5}
-f-sesmt23-f6534 {"ok": 6}
-f-smsnovaiguacu-2c198 {"ok": 4}
-f-smsnovaiguacu-5cf0a {"ok": 4}
-f-smsnovaiguacu-67087 {"ok": 5}
-f-smsnovaiguacu-6f9d8 {"ok": 4}
-f-smsnovaiguacu-6fa0f {"ok": 3}
-f-smsnovaiguacu-80dbb {"ok": 3}
-f-smsnovaiguacu-81222 {"ok": 2}
-f-smsnovaiguacu-985aa {"ok": 3}
-f-smsnovaiguacu-a54cb {"ok": 3}
-f-smsnovaiguacu-ab3e8 {"ok": 4}
-f-smsnovaiguacu-af44a {"ok": 4}
-f-smsnovaiguacu-cffd0 {"ok": 3}
-f-smsnovaiguacu-d2860 {"ok": 4}
-f-smsnovaiguacu-db776 {"ok": 3}
-f-smsnovaiguacu-f0cd1 {"ok": 4}
-f-smsnovaiguacu-f2021 {"ok": 3}
-f-smsnovaiguacu-fd159 {"ok": 5}
-f-sudene-1a7d1 {"ok": 31, "semalt": [23, 27]}
-f-sudene-28d82 {"ok": 44, "semalt": [47]}
-f-sudene-2dc8c {"ok": 42}
-f-sudene-35189 {"ok": 44, "alt": [41, 45, 51, 54], "im": 4, "q": 4, "semalt": [46]}
-f-sudene-9c1ff {"ok": 50, "semalt": [50, 66]}
-f-sudene-b884d {"ok": 39, "alt": [54, 58, 63, 65], "im": 4, "q": 4}
-f-sudene-bd34b {"ok": 47, "semalt": [43]}
-f-sudene-bef48 {"ok": 50}
-f-sudene-d7be6 {"ok": 47, "semalt": [54, 67]}
-f-tceba23-6274b {"ok": 6}
-f-tcepa24-0aa1a {"ok": 4}
-f-tcepa24-24835 {"ok": 19}
-f-tcepa24-28e3d {"ok": 15}
-f-tcepa24-2a853 {"ok": 4}
-f-tcepa24-3d710 {"ok": 8}
-f-tcepa24-43f6b {"ok": 10}
-f-tcepa24-497cf {"ok": 6}
-f-tcepa24-4e978 {"ok": 6}
-f-tcepa24-54528 {"ok": 20, "alt": [61], "im": 1, "q": 1}
-f-tcepa24-59993 {"ok": 13}
-f-tcepa24-61675 {"ok": 4}
-f-tcepa24-67ae9 {"ok": 10}
-f-tcepa24-7c0f6 {"ok": 3}
-f-tcepa24-82a03 {"ok": 5}
-f-tcepa24-8f01d {"ok": 4}
-f-tcepa24-94ee4 {"ok": 4}
-f-tcepa24-99212 {"ok": 4}
-f-tcepa24-a4c78 {"ok": 3}
-f-tcepa24-a5bce {"ok": 20}
-f-tcepa24-abdb2 {"ok": 4}
-f-tcepa24-b9c5a {"ok": 5}
-f-tcepa24-c1092 {"ok": 6}
-f-tcepa24-c2db7 {"ok": 3}
-f-tcepa24-c3dbc {"ok": 6}
-f-tcepa24-ca3ab {"ok": 8}
-f-tcepi-2e574 {"ok": 5}
-f-tcepi-7bf6b {"ok": 8, "alt": [67], "im": 1, "q": 1}
-f-tcepi-8c6f8 {"ok": 8}
-f-tcepi-f518a {"ok": 11}
-f-tcerj-82616 {"ok": 12}
-f-tcesc26-297b1 {"ok": 4}
-f-tcesc26-46a26 {"ok": 5}
-f-tcesc26-657d6 {"ok": 8}
-f-tcesc26-66c3d {"ok": 3}
-f-tcesc26-b3fd5 {"ok": 4}
-f-tcesc26-dcfb6 {"ok": 5}
-f-tcesc26-df652 {"ok": 4}
-f-tcesc26-fd440 {"ok": 12}
-f-tcesp23-2615b {"ok": 14}
-f-tcesp23-487a4 {"ok": 9}
-f-tcm-sp-3d721 {"ok": 12}
-f-tcm-sp-778ce {"ok": 8, "alt": [90], "im": 1, "q": 1}
-f-tcm-sp-7978f {"ok": 2}
-f-tcm-sp-8e579 {"ok": 5}
-f-tcm-sp-91583 {"ok": 2}
-f-tcm-sp-e2534 {"ok": 2}
-f-tcm-sp-ee4dc {"ok": 11}
-f-tcu21-3800e {"ok": 19, "alt": [17], "im": 1, "q": 1, "semalt": [59]}
-f-tjes23-d5de7 {"ok": 1}
-f-tjms24-3923b {"ok": 1}
-f-tjms24-3f858 {"ok": 1}
-f-tjms24-3ff3f {"ok": 6}
-f-tjms24-476ec {"ok": 7}
-f-tjms24-5776a {"ok": 1}
-f-tjms24-59bf6 {"ok": 1}
-f-tjms24-7c123 {"ok": 3}
-f-tjms24-7d954 {"ok": 1}
-f-tjms24-8e618 {"ok": 1}
-f-tjms24-a2d50 {"ok": 1}
-f-tjms24-ac590 {"ok": 6, "alt": [40], "im": 1, "q": 1}
-f-tjms24-bdd5a {"ok": 1}
-f-tjms24-c93c8 {"ok": 8}
-f-tjms24-e247f {"ok": 1}
-f-tjpe26-94c27 {"ok": 2}
-f-tjpi-042aa {"ok": 8, "alt": [37], "im": 1, "q": 1}
-f-tjpi-1803b {"ok": 6}
-f-tjpi-18f3b {"ok": 6, "alt": [72], "im": 1, "q": 1}
-f-tjpi-1e1e1 {"ok": 7, "alt": [37], "im": 1, "q": 1}
-f-tjpi-32611 {"ok": 7, "alt": [37], "im": 1, "q": 1}
-f-tjpi-6089a {"ok": 6}
-f-tjpi-6f567 {"ok": 11, "alt": [86], "im": 1, "q": 1}
-f-tjpi-7ff67 {"ok": 7, "alt": [37], "im": 1, "q": 1}
-f-tjpi-807b8 {"ok": 26, "alt": [37, 88], "im": 2, "q": 2}
-f-tjpi-81a4e {"ok": 11, "alt": [37], "im": 1, "q": 1}
-f-tjpi-8c48a {"ok": 9}
-f-tjpi-968a8 {"ok": 9, "alt": [37], "im": 1, "q": 1}
-f-tjpi-a876e {"ok": 7, "alt": [37], "im": 1, "q": 1}
-f-tjpi-b9a99 {"ok": 18, "alt": [87], "im": 1, "q": 1}
-f-tjpi-cf952 {"ok": 21, "alt": [37], "im": 1, "q": 1}
-f-tjpi-d4300 {"ok": 7, "alt": [37], "im": 1, "q": 1}
-f-tjrn2023-01-8b2e0 {"ok": 5}
-f-tjrn2023-01-aa98a {"ok": 2}
-f-tjrn2023-01-da832 {"ok": 1}
-f-tjro-00716 {"ok": 1}
-f-tjro-052fe {"ok": 9}
-f-tjro-17ffc {"ok": 1}
-f-tjro-27657 {"ok": 2}
-f-tjro-29169 {"ok": 8}
-f-tjro-291d7 {"ok": 5}
-f-tjro-3d8d9 {"ok": 2}
-f-tjro-601f0 {"ok": 3}
-f-tjro-60b0c {"ok": 13, "alt": [46, 47], "im": 2, "q": 2}
-f-tjro-64da3 {"ok": 1}
-f-tjro-67c5a {"ok": 1}
-f-tjro-6954c {"ok": 1}
-f-tjro-73a68 {"ok": 1}
-f-tjro-a6691 {"ok": 1}
-f-tjro-b0a42 {"ok": 13}
-f-tjro-b35ef {"ok": 4}
-f-tjro-b8151 {"ok": 5}
-f-tjro-b9cec {"ok": 9}
-f-tjro-bbb68 {"ok": 1}
-f-tjro-bed91 {"ok": 1}
-f-tjro-f7ad1 {"ok": 10}
-f-tjrr24-299be {"ok": 1}
-f-tjrr24-38912 {"ok": 1}
-f-tjrr24-563b5 {"ok": 5}
-f-tjrr24-6e3e5 {"ok": 3}
-f-tjrr24-75be2 {"ok": 18}
-f-tjrr24-a5db2 {"ok": 2}
-f-tjrr24-e1a12 {"ok": 1}
-f-tjrr24-f17c6 {"ok": 5}
-f-trf2juiz-f3825 {"ok": 1}
-f-enac-2exame-65987 {"ok": 1}
-f-oab-46-25a99 {"ok": 1}
-f-oab-47-648f4 {"ok": 1}
-u-19-concurso-inhumas-3f89c {"ok": 1}
-u-19-concurso-inhumas-6e3ff {"ok": 1}
-u-19-concurso-inhumas-9a533 {"ok": 1}
-u-20-concurso-rialma-02334 {"ok": 1}
-u-20-concurso-rialma-09fef {"ok": 1}
-u-20-concurso-rialma-0d34d {"ok": 2}
-u-20-concurso-rialma-1078b {"ok": 1}
-u-20-concurso-rialma-1972c {"ok": 1}
-u-20-concurso-rialma-1b132 {"ok": 2}
-u-20-concurso-rialma-1b4cf {"ok": 1}
-u-20-concurso-rialma-26370 {"ok": 5}
-u-20-concurso-rialma-2e5c7 {"ok": 2}
-u-20-concurso-rialma-33db0 {"ok": 1}
-u-20-concurso-rialma-3a5c5 {"ok": 4}
-u-20-concurso-rialma-45f91 {"ok": 1}
-u-20-concurso-rialma-46129 {"ok": 3}
-u-20-concurso-rialma-53926 {"ok": 2}
-u-20-concurso-rialma-5b9e0 {"ok": 1}
-u-20-concurso-rialma-62a9b {"ok": 2}
-u-20-concurso-rialma-6dd96 {"ok": 2}
-u-20-concurso-rialma-949d9 {"ok": 2}
-u-20-concurso-rialma-9958d {"ok": 3}
-u-20-concurso-rialma-a2a11 {"ok": 3}
-u-20-concurso-rialma-b115c {"ok": 1}
-u-20-concurso-rialma-bd795 {"ok": 3}
-u-20-concurso-rialma-be496 {"ok": 1}
-u-20-concurso-rialma-d8209 {"ok": 2}
-u-20-concurso-rialma-ee5fb {"ok": 11}
-u-20-concurso-rialma-f26d5 {"ok": 2}
-u-20-concurso-rialma-f414b {"ok": 3}
-u-20-concurso-rialma-f54f2 {"ok": 2}
-u-22-concurso-goiania-0074e {"ok": 5}
-u-22-concurso-goiania-03794 {"ok": 3}
-u-22-concurso-goiania-16774 {"ok": 1}
-u-22-concurso-goiania-16c53 {"ok": 1}
-u-22-concurso-goiania-23be7 {"ok": 1}
-u-22-concurso-goiania-28e97 {"ok": 1}
-u-22-concurso-goiania-29637 {"ok": 1}
-u-22-concurso-goiania-2bd0b {"ok": 5}
-u-22-concurso-goiania-2da71 {"ok": 3}
-u-22-concurso-goiania-4ba68 {"ok": 3}
-u-22-concurso-goiania-4c895 {"ok": 3}
-u-22-concurso-goiania-57bad {"ok": 7}
-u-22-concurso-goiania-737eb {"ok": 1}
-u-22-concurso-goiania-7ddc6 {"ok": 1}
-u-22-concurso-goiania-897cc {"ok": 3}
-u-22-concurso-goiania-8f448 {"ok": 10}
-u-22-concurso-goiania-a09f8 {"ok": 14}
-u-22-concurso-goiania-a6c7a {"ok": 7}
-u-22-concurso-goiania-bf698 {"ok": 3}
-u-22-concurso-goiania-eaf8b {"ok": 1}
-u-22-concurso-goiania-ec528 {"ok": 1}
-u-22-concurso-goiania-ffb63 {"ok": 5}
-u-22-concurso-goiania-01840 {"ok": 1}
-u-22-concurso-goiania-0372c {"ok": 1}
-u-22-concurso-goiania-0a927 {"ok": 3}
-u-22-concurso-goiania-0b04e {"ok": 3}
-u-22-concurso-goiania-0ba3a {"ok": 1}
-u-22-concurso-goiania-0e348 {"ok": 1}
-u-22-concurso-goiania-133e2 {"ok": 7}
-u-22-concurso-goiania-13cd2 {"ok": 2}
-u-22-concurso-goiania-187ee {"ok": 2}
-u-22-concurso-goiania-1d60f {"ok": 1}
-u-22-concurso-goiania-22a74 {"ok": 1}
-u-22-concurso-goiania-25f70 {"ok": 2}
-u-22-concurso-goiania-27ebc {"ok": 2}
-u-22-concurso-goiania-299f8 {"ok": 1}
-u-22-concurso-goiania-2ba14 {"ok": 1}
-u-22-concurso-goiania-3180e {"ok": 1}
-u-22-concurso-goiania-31b79 {"ok": 1}
-u-22-concurso-goiania-360c0 {"ok": 8}
-u-22-concurso-goiania-38083 {"ok": 1}
-u-22-concurso-goiania-38222 {"ok": 1}
-u-22-concurso-goiania-38d12 {"ok": 1}
-u-22-concurso-goiania-3f726 {"ok": 7}
-u-22-concurso-goiania-417cf {"ok": 1}
-u-22-concurso-goiania-43550 {"ok": 5}
-u-22-concurso-goiania-43e7c {"ok": 1}
-u-22-concurso-goiania-44ce8 {"ok": 3}
-u-22-concurso-goiania-4577a {"ok": 8}
-u-22-concurso-goiania-45c95 {"ok": 3}
-u-22-concurso-goiania-46dca {"ok": 2}
-u-22-concurso-goiania-47fdf {"ok": 1}
-u-22-concurso-goiania-48596 {"ok": 3}
-u-22-concurso-goiania-49906 {"ok": 2}
-u-22-concurso-goiania-4b5b5 {"ok": 1}
-u-22-concurso-goiania-4cb57 {"ok": 4}
-u-22-concurso-goiania-4d6b3 {"ok": 3}
-u-22-concurso-goiania-50f7b {"ok": 1}
-u-22-concurso-goiania-52abc {"ok": 3}
-u-22-concurso-goiania-53cc2 {"ok": 1}
-u-22-concurso-goiania-5ef5a {"ok": 1}
-u-22-concurso-goiania-5fb2a {"ok": 2}
-u-22-concurso-goiania-61368 {"ok": 14}
-u-22-concurso-goiania-62842 {"ok": 1}
-u-22-concurso-goiania-6bace {"ok": 1}
-u-22-concurso-goiania-6d129 {"ok": 2}
-u-22-concurso-goiania-6e19f {"ok": 1}
-u-22-concurso-goiania-7324b {"ok": 1}
-u-22-concurso-goiania-79335 {"ok": 1}
-u-22-concurso-goiania-7a5bf {"ok": 4}
-u-22-concurso-goiania-7d0fd {"ok": 1}
-u-22-concurso-goiania-7f979 {"ok": 1}
-u-22-concurso-goiania-844fa {"ok": 3}
-u-22-concurso-goiania-84f4b {"ok": 4}
-u-22-concurso-goiania-8a260 {"ok": 3}
-u-22-concurso-goiania-8ad57 {"ok": 1}
-u-22-concurso-goiania-8d920 {"ok": 4}
-u-22-concurso-goiania-91996 {"ok": 2}
-u-22-concurso-goiania-934e3 {"ok": 2}
-u-22-concurso-goiania-93509 {"ok": 2}
-u-22-concurso-goiania-9434d {"ok": 1}
-u-22-concurso-goiania-9e8f2 {"ok": 1}
-u-22-concurso-goiania-9fad8 {"ok": 1}
-u-22-concurso-goiania-a7b4c {"ok": 1}
-u-22-concurso-goiania-aaaa0 {"ok": 1}
-u-22-concurso-goiania-b0962 {"ok": 3}
-u-22-concurso-goiania-b24a0 {"ok": 3}
-u-22-concurso-goiania-b33ba {"ok": 1}
-u-22-concurso-goiania-b36fb {"ok": 5}
-u-22-concurso-goiania-b39fe {"ok": 1}
-u-22-concurso-goiania-b5e23 {"ok": 5}
-u-22-concurso-goiania-b5ecc {"ok": 4}
-u-22-concurso-goiania-b7aa6 {"ok": 2}
-u-22-concurso-goiania-b9bd5 {"ok": 1}
-u-22-concurso-goiania-bb9cc {"ok": 2}
-u-22-concurso-goiania-bc90e {"ok": 3}
-u-22-concurso-goiania-bd157 {"ok": 1}
-u-22-concurso-goiania-c4ede {"ok": 1}
-u-22-concurso-goiania-c98a7 {"ok": 1}
-u-22-concurso-goiania-cb4d5 {"ok": 1}
-u-22-concurso-goiania-ce396 {"ok": 1}
-u-22-concurso-goiania-cf896 {"ok": 2}
-u-22-concurso-goiania-cfe85 {"ok": 10}
-u-22-concurso-goiania-d0667 {"ok": 1}
-u-22-concurso-goiania-d4060 {"ok": 2}
-u-22-concurso-goiania-de183 {"ok": 4}
-u-22-concurso-goiania-e1403 {"ok": 1}
-u-22-concurso-goiania-e27b6 {"ok": 1}
-u-22-concurso-goiania-e956e {"ok": 1}
-u-22-concurso-goiania-e9993 {"ok": 2}
-u-22-concurso-goiania-ebc52 {"ok": 2}
-u-22-concurso-goiania-ed3b0 {"ok": 1}
-u-22-concurso-goiania-f973f {"ok": 2}
-u-22-concurso-goiania-fa23f {"ok": 1}
-u-22-concurso-goiania-fba1b {"ok": 1}
-u-22-concurso-goiania-ff841 {"ok": 2}
-u-23-concurso-goiatuba-0e6fa {"ok": 2}
-u-23-concurso-goiatuba-266a3 {"ok": 4}
-u-23-concurso-goiatuba-2b720 {"ok": 2}
-u-23-concurso-goiatuba-39562 {"ok": 4}
-u-23-concurso-goiatuba-3f179 {"ok": 4}
-u-23-concurso-goiatuba-423da {"ok": 2}
-u-23-concurso-goiatuba-4405b {"ok": 2}
-u-23-concurso-goiatuba-46a90 {"ok": 3}
-u-23-concurso-goiatuba-48f8d {"ok": 2}
-u-23-concurso-goiatuba-4f7f6 {"ok": 2}
-u-23-concurso-goiatuba-5017a {"ok": 2}
-u-23-concurso-goiatuba-55718 {"ok": 4}
-u-23-concurso-goiatuba-5d80c {"ok": 2}
-u-23-concurso-goiatuba-5fb8b {"ok": 2}
-u-23-concurso-goiatuba-61053 {"ok": 4}
-u-23-concurso-goiatuba-69b68 {"ok": 2}
-u-23-concurso-goiatuba-6f5d9 {"ok": 2}
-u-23-concurso-goiatuba-704cc {"ok": 2}
-u-23-concurso-goiatuba-7c278 {"ok": 3}
-u-23-concurso-goiatuba-7cfdb {"ok": 2}
-u-23-concurso-goiatuba-848fe {"ok": 4}
-u-23-concurso-goiatuba-95606 {"ok": 3}
-u-23-concurso-goiatuba-95fe6 {"ok": 3}
-u-23-concurso-goiatuba-9a153 {"ok": 2}
-u-23-concurso-goiatuba-b3308 {"ok": 2}
-u-23-concurso-goiatuba-bcb39 {"ok": 4}
-u-23-concurso-goiatuba-ca719 {"ok": 2}
-u-23-concurso-goiatuba-cf63f {"ok": 2}
-u-23-concurso-goiatuba-d7133 {"ok": 2}
-u-23-concurso-goiatuba-da744 {"ok": 2}
-u-23-concurso-goiatuba-db8a4 {"ok": 2}
-u-23-concurso-goiatuba-dc267 {"ok": 2}
-u-23-concurso-goiatuba-e0383 {"ok": 2}
-u-23-concurso-goiatuba-e6811 {"ok": 2}
-u-23-concurso-goiatuba-e7981 {"ok": 2}
-u-23-concurso-goiatuba-e8b1a {"ok": 4}
-u-23-concurso-goiatuba-e8c38 {"ok": 2}
-u-23-concurso-goiatuba-fd69d {"ok": 4}
-u-23-concurso-goiatuba-feca2 {"ok": 2}
-u-23-concurso-inhumas-0109f {"ok": 2}
-u-23-concurso-inhumas-02dc6 {"ok": 2}
-u-23-concurso-inhumas-04072 {"ok": 2}
-u-23-concurso-inhumas-05b96 {"ok": 2}
-u-23-concurso-inhumas-07dde {"ok": 2}
-u-23-concurso-inhumas-0addd {"ok": 2}
-u-23-concurso-inhumas-0b850 {"ok": 3}
-u-23-concurso-inhumas-0bf53 {"ok": 2}
-u-23-concurso-inhumas-17254 {"ok": 2}
-u-23-concurso-inhumas-19ce6 {"ok": 2}
-u-23-concurso-inhumas-1f5c1 {"ok": 3}
-u-23-concurso-inhumas-203b2 {"ok": 2}
-u-23-concurso-inhumas-22c2a {"ok": 2}
-u-23-concurso-inhumas-244e9 {"ok": 10}
-u-23-concurso-inhumas-294c7 {"ok": 3}
-u-23-concurso-inhumas-2a995 {"ok": 1}
-u-23-concurso-inhumas-2ad34 {"ok": 2}
-u-23-concurso-inhumas-2d1ec {"ok": 2}
-u-23-concurso-inhumas-311f0 {"ok": 2}
-u-23-concurso-inhumas-45ae1 {"ok": 2}
-u-23-concurso-inhumas-4d9f9 {"ok": 2}
-u-23-concurso-inhumas-522b6 {"ok": 2}
-u-23-concurso-inhumas-536f1 {"ok": 3}
-u-23-concurso-inhumas-540ad {"ok": 3}
-u-23-concurso-inhumas-5497f {"ok": 6}
-u-23-concurso-inhumas-5c307 {"ok": 2}
-u-23-concurso-inhumas-60d25 {"ok": 2}
-u-23-concurso-inhumas-65169 {"ok": 2}
-u-23-concurso-inhumas-65ad6 {"ok": 3}
-u-23-concurso-inhumas-66af3 {"ok": 2}
-u-23-concurso-inhumas-6c5d4 {"ok": 3}
-u-23-concurso-inhumas-6dc10 {"ok": 3}
-u-23-concurso-inhumas-6e050 {"ok": 3}
-u-23-concurso-inhumas-6f40d {"ok": 2}
-u-23-concurso-inhumas-7060d {"ok": 2}
-u-23-concurso-inhumas-711f6 {"ok": 2}
-u-23-concurso-inhumas-73827 {"ok": 2}
-u-23-concurso-inhumas-747e1 {"ok": 2}
-u-23-concurso-inhumas-7a955 {"ok": 2}
-u-23-concurso-inhumas-7c16b {"ok": 2}
-u-23-concurso-inhumas-7dc29 {"ok": 2}
-u-23-concurso-inhumas-7fc2c {"ok": 2}
-u-23-concurso-inhumas-826d2 {"ok": 2}
-u-23-concurso-inhumas-83c67 {"ok": 4}
-u-23-concurso-inhumas-86761 {"ok": 2}
-u-23-concurso-inhumas-8726e {"ok": 3}
-u-23-concurso-inhumas-87565 {"ok": 2}
-u-23-concurso-inhumas-876a2 {"ok": 3}
-u-23-concurso-inhumas-8f925 {"ok": 4}
-u-23-concurso-inhumas-8fcb1 {"ok": 2}
-u-23-concurso-inhumas-9285b {"ok": 3}
-u-23-concurso-inhumas-9da71 {"ok": 2}
-u-23-concurso-inhumas-9f0ab {"ok": 2}
-u-23-concurso-inhumas-a9683 {"ok": 2}
-u-23-concurso-inhumas-aab1c {"ok": 2}
-u-23-concurso-inhumas-aed8d {"ok": 2}
-u-23-concurso-inhumas-b03fb {"ok": 2}
-u-23-concurso-inhumas-b23a3 {"ok": 3}
-u-23-concurso-inhumas-b4701 {"ok": 2}
-u-23-concurso-inhumas-b614b {"ok": 2}
-u-23-concurso-inhumas-b6231 {"ok": 2}
-u-23-concurso-inhumas-b86d2 {"ok": 2}
-u-23-concurso-inhumas-b8f37 {"ok": 2}
-u-23-concurso-inhumas-bcd6b {"ok": 2}
-u-23-concurso-inhumas-bcdc5 {"ok": 2}
-u-23-concurso-inhumas-c6b26 {"ok": 2}
-u-23-concurso-inhumas-cd880 {"ok": 2}
-u-23-concurso-inhumas-d1565 {"ok": 5}
-u-23-concurso-inhumas-d43cd {"ok": 2}
-u-23-concurso-inhumas-debe0 {"ok": 3}
-u-23-concurso-inhumas-e522e {"ok": 4}
-u-23-concurso-inhumas-ec2b4 {"ok": 2}
-u-23-concurso-inhumas-ec8c9 {"ok": 2}
-u-23-concurso-inhumas-edeaa {"ok": 2}
-u-23-concurso-inhumas-eeee3 {"ok": 2}
-u-23-concurso-inhumas-ef418 {"ok": 4}
-u-23-concurso-inhumas-efc6c {"ok": 2}
-u-23-concurso-inhumas-f5e52 {"ok": 2}
-u-23-concurso-inhumas-fd8f3 {"ok": 2}
-u-23-concurso-itapuranga-02837 {"ok": 4}
-u-23-concurso-itapuranga-06b3c {"ok": 4}
-u-23-concurso-itapuranga-156a3 {"ok": 4}
-u-23-concurso-itapuranga-23a6b {"ok": 5}
-u-23-concurso-itapuranga-31588 {"ok": 6}
-u-23-concurso-itapuranga-3229d {"ok": 5}
-u-23-concurso-itapuranga-4630f {"ok": 4}
-u-23-concurso-itapuranga-568ce {"ok": 6}
-u-23-concurso-itapuranga-64708 {"ok": 4}
-u-23-concurso-itapuranga-a4bed {"ok": 5}
-u-23-concurso-itapuranga-ad90f {"ok": 3}
-u-23-concurso-itapuranga-afbca {"ok": 4}
-u-23-concurso-itapuranga-c1b98 {"ok": 4}
-u-23-concurso-itapuranga-d7274 {"ok": 4}
-u-23-concurso-itapuranga-d73fe {"ok": 4}
-u-23-concurso-itapuranga-dc26f {"ok": 4}
-u-23-concurso-itapuranga-e9135 {"ok": 8}
-u-23-concurso-itapuranga-f13a9 {"ok": 4}
-u-23-concurso-itapuranga-f7f6a {"ok": 4}
-u-23-concurso-mpac-17f47 {"ok": 3}
-u-23-concurso-mpac-2319b {"ok": 11}
-u-23-concurso-mpac-29f19 {"ok": 13}
-u-23-concurso-mpac-2d059 {"ok": 4}
-u-23-concurso-mpac-3bf23 {"ok": 4}
-u-23-concurso-mpac-4e915 {"ok": 3}
-u-23-concurso-mpac-723b3 {"ok": 8}
-u-23-concurso-mpac-811e0 {"ok": 2}
-u-23-concurso-mpac-98589 {"ok": 4}
-u-23-concurso-mpac-9afb9 {"ok": 6}
-u-23-concurso-mpac-caeec {"ok": 3}
-u-23-concurso-mpac-d9b12 {"ok": 4}
-u-23-concurso-mpac-f77e8 {"ok": 1}
-u-23-concurso-tae-ufdpar-00424 {"ok": 4}
-u-23-concurso-tae-ufdpar-5383b {"ok": 3}
-u-23-concurso-tae-ufdpar-5e0be {"ok": 1}
-u-23-concurso-tae-ufdpar-60a67 {"ok": 3}
-u-23-concurso-tae-ufdpar-63ebd {"ok": 5}
-u-23-concurso-tae-ufdpar-647c5 {"ok": 3}
-u-23-concurso-tae-ufdpar-68479 {"ok": 3}
-u-23-concurso-tae-ufdpar-8693e {"ok": 4}
-u-23-concurso-tae-ufdpar-a185b {"ok": 3}
-u-23-concurso-tae-ufdpar-a876e {"ok": 2}
-u-23-concurso-tae-ufdpar-e103e {"ok": 1}
-u-23-concurso-tae-ufdpar-f3c7e {"ok": 3}
-u-23-concurso-tae-ufdpar-fa343 {"ok": 8}
-u-23-ps-mapa-c7dca {"ok": 2}
-u-23-ps-mapa-eacd0 {"ok": 3}
-u-23-sescoop-go-81dce {"ok": 1}
-u-23-sescoop-go-c70fc {"ok": 3}
-u-23-sescoop-go-d7d07 {"ok": 1}
-u-23-sescoop-go-f198f {"ok": 2}
-u-23-sescoop-go-f292e {"ok": 1}
-u-24-camara-palmeiras-de-goias-03d54 {"ok": 4}
-u-24-camara-palmeiras-de-goias-94fd1 {"ok": 4}
-u-24-camara-palmeiras-de-goias-fff1d {"ok": 3}
-u-24-camara-santo-antonio-descoberto-21ce0 {"ok": 2}
-u-24-camara-santo-antonio-descoberto-292ad {"ok": 1}
-u-24-camara-santo-antonio-descoberto-42813 {"ok": 1}
-u-24-camara-santo-antonio-descoberto-541b2 {"ok": 1}
-u-24-camara-santo-antonio-descoberto-77a77 {"ok": 2}
-u-24-camara-santo-antonio-descoberto-7ae12 {"ok": 1}
-u-24-camara-santo-antonio-descoberto-969ab {"ok": 1}
-u-24-camara-santo-antonio-descoberto-d0cd4 {"ok": 5}
-u-24-camara-santo-antonio-descoberto-d8ce0 {"ok": 5}
-u-24-concurso-buriti-alegre-01391 {"ok": 6}
-u-24-concurso-buriti-alegre-09bd4 {"ok": 1}
-u-24-concurso-buriti-alegre-110b4 {"ok": 4}
-u-24-concurso-buriti-alegre-123ec {"ok": 4}
-u-24-concurso-buriti-alegre-17d67 {"ok": 1}
-u-24-concurso-buriti-alegre-2a5d0 {"ok": 1}
-u-24-concurso-buriti-alegre-2a7a5 {"ok": 4}
-u-24-concurso-buriti-alegre-2cbd2 {"ok": 1}
-u-24-concurso-buriti-alegre-2f23b {"ok": 4}
-u-24-concurso-buriti-alegre-49f2c {"ok": 1}
-u-24-concurso-buriti-alegre-506d5 {"ok": 3}
-u-24-concurso-buriti-alegre-5fe05 {"ok": 4}
-u-24-concurso-buriti-alegre-6f2a9 {"ok": 4}
-u-24-concurso-buriti-alegre-81620 {"ok": 4}
-u-24-concurso-buriti-alegre-91816 {"ok": 5}
-u-24-concurso-buriti-alegre-9686b {"ok": 4}
-u-24-concurso-buriti-alegre-9b750 {"ok": 4}
-u-24-concurso-buriti-alegre-b796b {"ok": 1}
-u-24-concurso-buriti-alegre-bae70 {"ok": 4}
-u-24-concurso-buriti-alegre-be4fd {"ok": 1}
-u-24-concurso-buriti-alegre-bff86 {"ok": 4}
-u-24-concurso-buriti-alegre-cb7a5 {"ok": 3}
-u-24-concurso-buriti-alegre-cd95b {"ok": 4}
-u-24-concurso-buriti-alegre-d00e6 {"ok": 4}
-u-24-concurso-buriti-alegre-d9429 {"ok": 4}
-u-24-concurso-buriti-alegre-e3e4c {"ok": 1}
-u-24-concurso-buriti-alegre-e546e {"ok": 5}
-u-24-concurso-buriti-alegre-e9ab5 {"ok": 1}
-u-24-concurso-carmo-de-rio-verde-01873 {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-08778 {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-0d765 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-0f35e {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-1f88b {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-23b61 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-28d75 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-332e0 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-34d7d {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-36f76 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-43e8b {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-49d63 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-4e124 {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-5245e {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-5e6b2 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-65e75 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-762bb {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-7778b {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-79998 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-818d0 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-97e3d {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-ad550 {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-b4e77 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-b9fed {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-c537c {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-c86ba {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-cb376 {"ok": 9}
-u-24-concurso-carmo-de-rio-verde-d0998 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-d6184 {"ok": 4}
-u-24-concurso-carmo-de-rio-verde-e43e8 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-efe44 {"ok": 8}
-u-24-concurso-carmo-de-rio-verde-f19f2 {"ok": 2}
-u-24-concurso-carmo-de-rio-verde-fcbac {"ok": 5}
-u-24-concurso-ifs-docente-0773b {"ok": 1}
-u-24-concurso-ifs-docente-09753 {"ok": 1}
-u-24-concurso-ifs-docente-0a0fb {"ok": 1}
-u-24-concurso-ifs-docente-3b957 {"ok": 1}
-u-24-concurso-ifs-docente-3e90d {"ok": 4}
-u-24-concurso-ifs-docente-5a8a9 {"ok": 1}
-u-24-concurso-ifs-docente-5c0d5 {"ok": 7}
-u-24-concurso-ifs-docente-5e786 {"ok": 1}
-u-24-concurso-ifs-docente-7bf4a {"ok": 1}
-u-24-concurso-ifs-docente-8a0ca {"ok": 16}
-u-24-concurso-ifs-docente-8c933 {"ok": 11}
-u-24-concurso-ifs-docente-91a27 {"ok": 3}
-u-24-concurso-ifs-docente-9941a {"ok": 3}
-u-24-concurso-ifs-docente-9b010 {"ok": 11}
-u-24-concurso-ifs-docente-b969c {"ok": 10}
-u-24-concurso-ifs-docente-d372b {"ok": 4}
-u-24-concurso-ifs-docente-dc145 {"ok": 1}
-u-24-concurso-ifs-docente-ec625 {"ok": 15}
-u-24-concurso-ifs-docente-f0322 {"ok": 1}
-u-24-tj-ac-00375 {"ok": 2}
-u-24-tj-ac-03fa9 {"ok": 1}
-u-24-tj-ac-0836d {"ok": 1}
-u-24-tj-ac-12c96 {"ok": 1}
-u-24-tj-ac-263c2 {"ok": 1}
-u-24-tj-ac-2c1fd {"ok": 2}
-u-24-tj-ac-403d6 {"ok": 8}
-u-24-tj-ac-422b2 {"ok": 4}
-u-24-tj-ac-427ea {"ok": 3}
-u-24-tj-ac-4ede8 {"ok": 2, "semalt": [35]}
-u-24-tj-ac-54219 {"ok": 2}
-u-24-tj-ac-5c2bc {"ok": 1}
-u-24-tj-ac-5e1d7 {"ok": 2}
-u-24-tj-ac-5e267 {"ok": 4}
-u-24-tj-ac-8530e {"ok": 1}
-u-24-tj-ac-9d906 {"alt": [56], "im": 1, "q": 1}
-u-24-tj-ac-aed10 {"ok": 3}
-u-24-tj-ac-b4047 {"ok": 2}
-u-24-tj-ac-dc0e9 {"ok": 6}
-u-24-tj-ac-dd9b1 {"ok": 5}
-u-24-tj-ac-e0f25 {"ok": 1}
-u-24-tj-ac-ee7fe {"ok": 1}
-u-24-tj-ac-ef9b3 {"ok": 1}
-u-24-tj-ac-fe910 {"ok": 2}
-u-25-concurso-camara-goiania-895e2 {"ok": 1}
-u-25-concurso-tae-ufg-02d80 {"ok": 2}
-u-25-concurso-tae-ufg-1bc5d {"ok": 1}
-u-25-concurso-tae-ufg-4f328 {"ok": 1}
-u-25-concurso-tae-ufg-9032c {"ok": 1}
-u-25-concurso-tae-ufg-a4a43 {"ok": 2}
-u-25-concurso-tae-ufg-a83f0 {"ok": 2}
-u-25-concurso-tae-ufg-ab421 {"ok": 1}
-u-25-concurso-tae-ufg-f7d09 {"ok": 1}
-u-25-prefeitura-itumbiara-057b1 {"ok": 5}
-u-25-prefeitura-itumbiara-1ef6e {"ok": 7}
-u-25-prefeitura-itumbiara-66c7e {"ok": 7}
-u-25-prefeitura-itumbiara-6dfca {"ok": 8}
-u-25-prefeitura-itumbiara-8e5c3 {"ok": 5}
-u-25-prefeitura-itumbiara-91329 {"ok": 5}
-u-25-prefeitura-itumbiara-92240 {"ok": 1}
-u-25-prefeitura-itumbiara-e2734 {"ok": 7}
-u-25-sebrae-go-01-dc568 {"ok": 1}
-u-26-concurso-ufscar-tae-0c4c5 {"ok": 1}
-u-26-concurso-ufscar-tae-5313f {"ok": 1}
-u-26-concurso-ufscar-tae-53752 {"ok": 5}
-u-26-concurso-ufscar-tae-67f91 {"ok": 2}
-u-26-concurso-ufscar-tae-68318 {"ok": 1}
-u-26-concurso-ufscar-tae-7a873 {"ok": 3}
-u-26-concurso-ufscar-tae-ca715 {"ok": 3}
-u-26-concurso-ufscar-tae-fa593 {"ok": 2}
-a-apex-brasil-22-2-c1 {"ok": 2}
-a-apex-brasil-22-2-c2 {"ok": 1}
+i-0014-6104 {"ok": 2}
+i-0022-1078 {"ok": 3}
+i-0022-1107 {"ok": 2}
+i-0022-2021 {"ok": 3}
+i-0022-2049 {"ok": 3}
+i-0022-2052 {"ok": 3}
+i-0022-2070 {"ok": 3}
+a-abin-17-c1 {"im": 4, "q": 4}
+a-abin-17-c2-4 {"im": 1, "q": 1}
+a-alprev-26-c2 {"im": 1, "q": 1}
+a-anac-12-30021 {"im": 4, "q": 4}
+a-anac-12-9b9a2 {"im": 7, "q": 7}
+a-anac-12-9e594 {"im": 4, "q": 4}
+a-anac-12-be2eb {"im": 2, "q": 2}
+a-anac-12-c1-2 {"im": 26, "q": 26}
+a-anac-12-c1-3 {"im": 3, "q": 3}
+a-anac-12-c2-3 {"im": 15, "q": 15}
+a-anac-12-c3-2 {"im": 4, "q": 4}
+a-anac-12-c3-3 {"im": 1, "q": 1}
+a-anac-12-c3 {"im": 13, "q": 13}
+a-anac-12-c4 {"im": 6, "q": 6}
+a-anac-12-c5-2 {"im": 9, "q": 9}
+a-anac-12-c5-3 {"im": 1, "q": 1}
+a-anac-12-c5 {"im": 2, "q": 2}
+a-anac-12-c6 {"im": 10, "q": 10}
+a-ancine-12-c2 {"im": 8, "q": 8}
+a-anm-24-c25 {"im": 3, "q": 3}
+a-arsal-26-c6 {"im": 2, "q": 2}
+a-banco-da-amazonia-12-11fbb {"im": 3, "q": 3}
+a-banco-da-amazonia-12-983c3 {"im": 3, "q": 3}
+a-banco-da-amazonia-12-c10 {"im": 70, "q": 70}
+a-banco-da-amazonia-12-c11 {"im": 15, "q": 15}
+a-banco-da-amazonia-12-c12 {"im": 28, "q": 28}
+a-banco-da-amazonia-12-c13 {"im": 5, "q": 5}
+a-banco-da-amazonia-12-c16 {"im": 5, "q": 5}
+a-banco-da-amazonia-12-c17 {"im": 9, "q": 9}
+a-banco-da-amazonia-12-c18 {"im": 22, "q": 22}
+a-banco-da-amazonia-12-c19 {"im": 20, "q": 20}
+a-banco-da-amazonia-12-c2 {"im": 23, "q": 23}
+a-banco-da-amazonia-12-c20 {"im": 1, "q": 1}
+a-banco-da-amazonia-12-c21 {"im": 26, "q": 26}
+a-banco-da-amazonia-12-c22 {"im": 16, "q": 16}
+a-banco-da-amazonia-12-c24 {"im": 7, "q": 7}
+a-banco-da-amazonia-12-c3 {"im": 2, "q": 2}
+a-banco-da-amazonia-12-c4 {"im": 8, "q": 8}
+a-banco-da-amazonia-12-c6 {"im": 6, "q": 6}
+a-banco-da-amazonia-12-c7 {"im": 4, "q": 4}
+a-banco-da-amazonia-12-c8 {"im": 2, "q": 2}
+a-banco-da-amazonia-12-c9 {"im": 11, "q": 11}
+a-banco-do-nordeste-18-c2 {"ok": 3, "im": 3, "q": 3}
+a-cade-13-bcdb4 {"im": 7, "q": 7}
+a-cade-13-c3 {"im": 3, "q": 3}
+a-cade-13-c4 {"im": 15, "q": 15}
+a-cade-13-c5 {"im": 6, "q": 6}
+a-cade-13-fcdc5 {"im": 6, "q": 6}
+a-capes-12-3831d {"im": 1, "q": 1}
+a-depen-13-a431e {"im": 7, "q": 7}
+a-depen-13-c10 {"im": 2, "q": 2}
+a-depen-13-c11 {"im": 8, "q": 8}
+a-depen-13-c4 {"im": 1, "q": 1}
+a-depen-13-c7 {"im": 3, "q": 3}
+a-depen-13-c8 {"im": 4, "q": 4}
+a-dpdf-20-analista-c10 {"im": 2, "q": 2}
+a-ebserh-18-administrativa-e2ab2 {"im": 1, "q": 1}
+a-emap-18-c3 {"im": 6, "q": 6}
+a-emprel-23-c4-2 {"im": 1, "q": 1}
+a-funasa-13-001f8 {"im": 10, "q": 10}
+a-funasa-13-d3fa2 {"im": 1, "q": 1}
+a-funasa-13-d9de4 {"im": 20, "q": 20}
+a-funasa-13-dd56c {"im": 2, "q": 2}
+a-funasa-13-f19dd {"im": 4, "q": 4}
+a-funpresp-21-c5 {"im": 2, "q": 2}
+a-ifb2010-4f4d6 {"im": 3, "q": 3}
+a-infrasa-26-analista-c2 {"im": 3, "q": 3}
+a-mcti-insa-24-c6 {"im": 4, "q": 4}
+a-mdic-13-c1 {"im": 3, "q": 3}
+a-mdic-13-c2 {"im": 1, "q": 1}
+a-mpe-to-12-promotor-9b640 {"im": 4, "q": 4}
+a-mps-simplificado2010-d09b9 {"im": 3, "q": 3}
+a-mp-ap-21-servidor-c3 {"ok": 4}
+a-mp-ap-21-servidor-c4 {"ok": 2}
+a-ms-13-c2 {"ok": 8}
+a-ms-13-c6 {"ok": 9}
+a-ms-13-c7 {"ok": 13}
+a-ms-13-c8 {"ok": 22}
+a-mte-14-nm-ns-3af52 {"im": 2, "q": 2}
+a-mte-14-nm-ns-c1 {"im": 6, "q": 6}
+a-mte-2013-0e0fc {"im": 8, "q": 8}
+a-mte-2013-d40a7 {"im": 32, "q": 32}
+a-pc-se-18-delegado-8d18f {"im": 2, "q": 2}
+a-pefoce2011-62a51 {"im": 4, "q": 4}
+a-pf-18-c4 {"ok": 12, "im": 4, "q": 4}
+a-pf-18-c9 {"im": 4, "q": 4}
+a-seduc-am2011-068bf {"im": 2, "q": 2}
+a-seduc-am2011-16516 {"im": 40, "q": 40}
+a-seduc-am2011-19be8 {"im": 28, "q": 28}
+a-seduc-am2011-1d484 {"im": 18, "q": 18}
+a-seduc-am2011-2005a {"im": 4, "q": 4}
+a-seduc-am2011-28ea8 {"im": 5, "q": 5}
+a-seduc-am2011-357dd {"im": 40, "q": 40}
+a-seduc-am2011-3b0e1 {"im": 4, "q": 4}
+a-seduc-am2011-466d4 {"im": 11, "q": 11}
+a-seduc-am2011-4793d {"im": 2, "q": 2}
+a-seduc-am2011-494cc {"im": 1, "q": 1}
+a-seduc-am2011-4b9a7 {"im": 6, "q": 6}
+a-seduc-am2011-6c4ec {"im": 6, "q": 6}
+a-seduc-am2011-7a1b5 {"im": 70, "q": 70}
+a-seduc-am2011-8bdff {"im": 2, "q": 2}
+a-seduc-am2011-9e1a4 {"im": 9, "q": 9}
+a-seduc-am2011-a87c0 {"im": 14, "q": 14}
+a-seduc-am2011-aa731 {"im": 12, "q": 12}
+a-seduc-am2011-bacea {"im": 40, "q": 40}
+a-seduc-am2011-cf8d4 {"im": 3, "q": 3}
+a-seduc-am2011-d3dd8 {"im": 3, "q": 3}
+a-seduc-am2011-e2bd8 {"im": 4, "q": 4}
+a-seduc-am2011-f06dc {"im": 20, "q": 20}
+a-seduc-am2011-faca3 {"im": 13, "q": 13}
+a-see-al-13-c1 {"im": 10, "q": 10}
+a-see-al-13-c13 {"im": 50, "q": 50}
+a-see-al-13-c16 {"im": 1, "q": 1}
+a-see-al-13-c17 {"im": 16, "q": 16}
+a-see-al-13-c2 {"im": 5, "q": 5}
+a-see-al-13-c3 {"im": 8, "q": 8}
+a-see-al-13-c6 {"im": 2, "q": 2}
+a-see-al-13-c7 {"im": 50, "q": 50}
+a-see-al-13-c9 {"im": 50, "q": 50}
+a-see-al-13-de581 {"im": 14, "q": 14}
+a-see-al-13-e9a97 {"im": 12, "q": 12}
+a-sefin-fortaleza-ce-23-c2 {"im": 1, "q": 1}
+a-sesa-es-13-064bf {"im": 8, "q": 8, "semalt": [29]}
+a-sesa-es-13-c1 {"im": 8, "q": 8}
+a-sesa-es-13-c10 {"im": 8, "q": 8}
+a-sesa-es-13-c11 {"im": 7, "q": 7}
+a-sesa-es-13-c12 {"im": 10, "q": 10}
+a-sesa-es-13-c13 {"im": 7, "q": 7}
+a-sesa-es-13-c14 {"im": 7, "q": 7}
+a-sesa-es-13-c15 {"im": 10, "q": 10}
+a-sesa-es-13-c16 {"im": 7, "q": 7}
+a-sesa-es-13-c17 {"im": 6, "q": 6}
+a-sesa-es-13-c18 {"im": 9, "q": 9}
+a-sesa-es-13-c19 {"im": 6, "q": 6}
+a-sesa-es-13-c2 {"im": 7, "q": 7}
+a-sesa-es-13-c20 {"im": 11, "q": 11}
+a-sesa-es-13-c21 {"im": 6, "q": 6}
+a-sesa-es-13-c22 {"im": 10, "q": 10, "alt": [47]}
+a-sesa-es-13-c24 {"im": 8, "q": 8}
+a-sesa-es-13-c25 {"im": 8, "q": 8}
+a-sesa-es-13-c26 {"im": 6, "q": 6}
+a-sesa-es-13-c27 {"im": 7, "q": 7}
+a-sesa-es-13-c28 {"im": 7, "q": 7}
+a-sesa-es-13-c29 {"im": 17, "q": 17, "semalt": [41, 42]}
+a-sesa-es-13-c3 {"im": 10, "q": 10}
+a-sesa-es-13-c30 {"im": 11, "q": 11}
+a-sesa-es-13-c31 {"im": 9, "q": 9}
+a-sesa-es-13-c32 {"im": 8, "q": 8}
+a-sesa-es-13-c33 {"im": 8, "q": 8}
+a-sesa-es-13-c34 {"im": 7, "q": 7}
+a-sesa-es-13-c35 {"im": 8, "q": 8}
+a-sesa-es-13-c36 {"im": 9, "q": 9}
+a-sesa-es-13-c37 {"im": 7, "q": 7}
+a-sesa-es-13-c38 {"im": 15, "q": 15}
+a-sesa-es-13-c39 {"im": 9, "q": 9}
+a-sesa-es-13-c4 {"im": 9, "q": 9}
+a-sesa-es-13-c40 {"im": 13, "q": 13}
+a-sesa-es-13-c41 {"im": 8, "q": 8}
+a-sesa-es-13-c42 {"im": 6, "q": 6}
+a-sesa-es-13-c43 {"im": 7, "q": 7}
+a-sesa-es-13-c44 {"im": 5, "q": 5}
+a-sesa-es-13-c45 {"im": 7, "q": 7}
+a-sesa-es-13-c46 {"im": 6, "q": 6}
+a-sesa-es-13-c47 {"im": 8, "q": 8}
+a-sesa-es-13-c48 {"im": 6, "q": 6}
+a-sesa-es-13-c49 {"im": 7, "q": 7}
+a-sesa-es-13-c5 {"im": 6, "q": 6}
+a-sesa-es-13-c50 {"im": 7, "q": 7}
+a-sesa-es-13-c51 {"im": 8, "q": 8}
+a-sesa-es-13-c52 {"im": 15, "q": 15}
+a-sesa-es-13-c53 {"im": 12, "q": 12}
+a-sesa-es-13-c54 {"im": 7, "q": 7}
+a-sesa-es-13-c55 {"im": 15, "q": 15}
+a-sesa-es-13-c56 {"im": 10, "q": 10}
+a-sesa-es-13-c59 {"im": 7, "q": 7}
+a-sesa-es-13-c6 {"im": 7, "q": 7}
+a-sesa-es-13-c60 {"im": 12, "q": 12, "alt": [49]}
+a-sesa-es-13-c61 {"im": 14, "q": 14}
+a-sesa-es-13-c62 {"im": 7, "q": 7}
+a-sesa-es-13-c63 {"im": 8, "q": 8}
+a-sesa-es-13-c64 {"im": 8, "q": 8}
+a-sesa-es-13-c65 {"im": 12, "q": 12}
+a-sesa-es-13-c66 {"im": 6, "q": 6}
+a-sesa-es-13-c67 {"im": 15, "q": 15}
+a-sesa-es-13-c68 {"im": 6, "q": 6}
+a-sesa-es-13-c69 {"im": 10, "q": 10}
+a-sesa-es-13-c7 {"im": 7, "q": 7}
+a-sesa-es-13-c70 {"im": 10, "q": 10, "alt": [70], "semalt": [71, 72, 73]}
+a-sesa-es-13-c71 {"im": 9, "q": 9}
+a-sesa-es-13-c8 {"im": 10, "q": 10}
+a-sesa-es-13-c9 {"im": 7, "q": 7}
+a-stm-25-c5 {"im": 3, "q": 3}
+a-suframa-13-2d85c {"im": 1, "q": 1}
+a-suframa-13-394da {"im": 5, "q": 5}
+a-suframa-13-ac631 {"im": 1, "q": 1}
+a-suframa-13-c10 {"im": 26, "q": 26}
+a-suframa-13-c11 {"im": 11, "q": 11}
+a-suframa-13-c15 {"im": 26, "q": 26}
+a-suframa-13-c18 {"im": 1, "q": 1}
+a-suframa-13-c19 {"im": 10, "q": 10}
+a-suframa-13-c2 {"im": 10, "q": 10}
+a-suframa-13-c7 {"im": 5, "q": 5}
+a-suframa-13-c8 {"im": 12, "q": 12}
+a-suframa-13-c9 {"im": 15, "q": 15}
+a-tce-es-12-auditorcontroleexterno-55c26 {"im": 9, "q": 9}
+a-tce-es-13-analista-9226d {"ok": 5}
+a-tce-es-13-analista-c1 {"ok": 4}
+a-tce-es-13-analista-c2 {"ok": 5}
+a-tce-es-13-analista-c3 {"ok": 1}
+a-tce-es-13-analista-c4 {"ok": 1}
+a-tce-es-13-analista-c5 {"ok": 4}
+a-tce-es-13-analista-c7 {"ok": 4}
+a-tce-ro-19-c1 {"ok": 2}
+a-tce-ro-19-c2 {"ok": 2}
+a-tce-ro-19-c3 {"ok": 10}
+a-tce-ro-19-c4 {"ok": 3}
+a-tce-ro-19-c5 {"ok": 4, "im": 3, "q": 3}
+a-tce-ro-19-c6 {"ok": 6}
+a-tcu-15-tfce-6ef2f {"ok": 5}
+a-tc-df-13-analista-c2 {"im": 16, "q": 16}
+a-tc-df-13-analista-c4 {"im": 2, "q": 2}
+a-tc-df-13-analista-c6 {"im": 5, "q": 5}
+a-tc-df-13-analista-c8 {"im": 16, "q": 16}
+a-tc-df-13-tecnico-61b00 {"im": 8, "q": 8}
+a-telebras-25-c6 {"im": 1, "q": 1}
+a-tj-es-13-notarios-fbb33 {"im": 5, "q": 5}
+a-trf6-24-c22 {"im": 2, "q": 2}
+a-trf6-24-c26 {"im": 5, "q": 5}
+a-trf6-24-c3 {"im": 1, "q": 1}
+a-trt10-12-8cd2e {"im": 15, "q": 15}
+a-trt10-12-c12-2 {"im": 8, "q": 8}
+a-trt10-12-c7-2 {"im": 5, "q": 5}
+a-trt5-12-juiz-537d3 {"im": 3, "q": 3}
+a-trt8-15-c11 {"im": 1, "q": 1}
+a-trt8-15-c6 {"im": 2, "q": 2}
+a-udesc-26-c9 {"im": 1, "q": 1}
+a-agu-adm2010-c1 {"im": 1, "q": 1}
+a-agu-adm2010-c2 {"im": 2, "q": 2}
+a-anatel-12-c1 {"im": 2, "q": 2}
+a-anatel-12-c2 {"im": 7, "q": 7}
+a-aneel2010-c7 {"im": 3, "q": 3}
+a-anp-12-331eb {"ok": 14}
+a-anp-12-c10 {"im": 5, "q": 5}
+a-anp-12-c11 {"ok": 17}
+a-anp-12-c12 {"ok": 20}
+a-anp-12-c13 {"ok": 10}
+a-anp-12-c14 {"ok": 8}
+a-anp-12-c15 {"ok": 8}
+a-anp-12-c16 {"im": 2, "q": 2}
+a-anp-12-c17 {"im": 3, "q": 3}
+a-anp-12-c18 {"ok": 33}
+a-anp-12-c2 {"ok": 7}
+a-anp-12-c3 {"ok": 11}
+a-anp-12-c5 {"im": 4, "q": 4}
+a-anp-12-c6 {"im": 4, "q": 4}
+a-anp-12-c7 {"ok": 19, "im": 2, "q": 2}
+a-anp-12-c9 {"ok": 13, "im": 1, "q": 1}
+a-ans-13-c2-2 {"im": 4, "q": 4}
+a-ans-13-c3 {"im": 18, "q": 18}
+a-ans-13-c4 {"im": 16, "q": 16}
+a-antt-13-073de {"ok": 2}
+a-antt-13-3d125 {"ok": 3}
+a-antt-13-a5fc0 {"ok": 8}
+a-antt-13-c1 {"ok": 5}
+a-antt-13-c11 {"ok": 8}
+a-antt-13-c13 {"ok": 4}
+a-antt-13-c14 {"ok": 12, "im": 3, "q": 3}
+a-antt-13-c15 {"ok": 33, "im": 37, "q": 37}
+a-antt-13-c2 {"ok": 1}
+a-antt-13-c5 {"im": 4, "q": 4}
+a-antt-13-c6 {"ok": 3}
+a-antt-13-c7 {"ok": 10}
+a-antt-13-c8 {"ok": 3}
+a-bacen-13-analista-tecnico-6af5d {"im": 13, "q": 13}
+a-bacen-13-analista-tecnico-8f8c6 {"im": 8, "q": 8}
+a-bacen-13-analista-tecnico-c1-2 {"im": 13, "q": 13}
+a-bacen-13-analista-tecnico-c1 {"im": 4, "q": 4}
+a-bacen-13-analista-tecnico-c2-2 {"im": 10, "q": 10}
+a-bacen-13-analista-tecnico-c3-2 {"im": 4, "q": 4}
+a-bacen-13-analista-tecnico-c3 {"im": 12, "q": 12}
+a-bacen-13-analista-tecnico-c4 {"im": 15, "q": 15}
+a-bacen-13-analista-tecnico-c5 {"im": 7, "q": 7}
+a-bacen-13-analista-tecnico-c6-2 {"im": 2, "q": 2}
+a-bacen-13-analista-tecnico-c6 {"im": 8, "q": 8}
+a-bacen-13-pgbc-9b640 {"ok": 4}
+a-bsf-14-spu-2978d {"im": 5, "q": 5}
+a-bsf-14-spu-cb74f {"im": 5, "q": 5}
+a-bsf-14-uni-2978d {"im": 6, "q": 6}
+a-bsf-14-uni-cb74f {"im": 7, "q": 7}
+a-cnj-12-15cf2 {"im": 2, "q": 2}
+a-cnj-12-6ebe0 {"im": 6, "q": 6}
+a-cnj-12-b6920 {"im": 2, "q": 2}
+a-cnj-12-c1 {"im": 1, "q": 1}
+a-cnj-12-c10 {"im": 44, "q": 44}
+a-cnj-12-c14 {"im": 17, "q": 17}
+a-cnj-12-c2 {"im": 2, "q": 2}
+a-cnj-12-c4 {"im": 1, "q": 1}
+a-cnj-12-c5 {"im": 5, "q": 5}
+a-cnj-12-c6 {"im": 24, "q": 24}
+a-cnj-12-c7 {"im": 7, "q": 7}
+a-cnj-12-ecb54 {"im": 2, "q": 2}
+a-codevasf-24-c2 {"im": 3, "q": 3}
+a-cpnuje-24-c17 {"im": 1, "q": 1}
+a-cpnuje-24-c2 {"im": 1, "q": 1}
+a-cpnuje-24-c21 {"im": 3, "q": 3}
+a-cprm-13-0997b {"im": 1, "q": 1}
+a-cprm-13-63da7 {"im": 19, "q": 19}
+a-cprm-13-9c76e {"im": 6, "q": 6}
+a-cprm-13-c1 {"im": 2, "q": 2}
+a-cprm-13-c12 {"im": 2, "q": 2}
+a-cprm-13-c13 {"im": 13, "q": 13}
+a-cprm-13-c14 {"im": 9, "q": 9}
+a-cprm-13-c15 {"im": 25, "q": 25}
+a-cprm-13-c16 {"ok": 4}
+a-cprm-13-c17 {"im": 5, "q": 5}
+a-cprm-13-c2 {"im": 20, "q": 20}
+a-cprm-13-c3 {"im": 9, "q": 9}
+a-cprm-13-c4 {"im": 10, "q": 10}
+a-cprm-13-c5 {"im": 7, "q": 7}
+a-cprm-13-c8 {"im": 10, "q": 10}
+a-cprm-13-c9 {"im": 5, "q": 5}
+a-detran-al-26-c6 {"im": 1, "q": 1}
+a-dpf-13-administrativo-c1 {"im": 6, "q": 6}
+a-dpf-13-administrativo-c2 {"im": 5, "q": 5}
+a-dpf-13-administrativo-c3 {"im": 4, "q": 4}
+a-dpf-13-administrativo-c4 {"im": 6, "q": 6}
+a-dpf-13-administrativo-c5 {"im": 10, "q": 10}
+a-dpf-13-administrativo-c6 {"im": 34, "q": 37, "just": [71, 73, 119]}
+a-dpf-13-administrativo-c7 {"im": 31, "q": 32, "just": [52]}
+a-dpf-13-administrativo-c8 {"im": 1, "q": 1}
+a-ebc2011-9b3b0 {"im": 18, "q": 18}
+a-ebc2011-c16 {"im": 19, "q": 19}
+a-ebc2011-c27-2 {"im": 3, "q": 3}
+a-ebc2011-c27 {"im": 15, "q": 15}
+a-ebc2011-c4-2 {"im": 4, "q": 4}
+a-ebc2011-c4 {"im": 7, "q": 7}
+a-ebc-gestor2011-09c55 {"im": 2, "q": 2}
+a-fub-18-b0167 {"im": 1, "q": 1}
+a-fub-18-c15-2 {"im": 1, "q": 1}
+a-fub-25-c18-2 {"im": 3, "q": 3}
+a-fub-25-c19 {"im": 7, "q": 7}
+a-inpi-12-48f57 {"im": 8, "q": 8}
+a-inpi-12-66348 {"ok": 10}
+a-inpi-12-c6 {"ok": 3}
+a-inpi-23-c4 {"im": 1, "q": 1}
+a-mi-13-c2 {"im": 8, "q": 8}
+a-mi-13-c720f {"im": 10, "q": 10}
+a-mme-12-temporario-1b31e {"im": 4, "q": 4}
+a-mme-12-temporario-c5 {"im": 2, "q": 2}
+a-mme-12-temporario-c6 {"im": 2, "q": 2}
+a-mp2012-6b3b8 {"im": 1, "q": 1}
+a-mp2012-6b7fc {"im": 17, "q": 17}
+a-mp2012-91b2c {"im": 4, "q": 4}
+a-mp2012-a57f8 {"im": 2, "q": 2}
+a-mp2012-e894d {"im": 19, "q": 19}
+a-mp2012-fbd1f {"im": 3, "q": 3}
+a-mpo-24-c5 {"im": 2, "q": 2}
+a-mpu-13-c1 {"im": 1, "q": 1}
+a-mpu-13-c2 {"im": 9, "q": 9}
+a-mpu-13-c99f3 {"im": 9, "q": 9}
+a-mpu-13-df7e9 {"im": 4, "q": 4}
+a-mp-13-temporario-7f633 {"im": 5, "q": 5}
+a-mp-13-temporario-8f802 {"im": 3, "q": 3}
+a-mp-13-temporario-9f331 {"im": 8, "q": 8}
+a-mp-13-temporario-b746a {"im": 3, "q": 3}
+a-mp-13-temporario-ce4fe {"im": 14, "q": 14}
+a-mp-13-temporario-f2fa8 {"im": 7, "q": 7}
+a-petrobras-21-ns-c2 {"im": 2, "q": 2}
+a-petrobras-21-ns-c7 {"im": 2, "q": 2}
+a-polc-al-22-c2 {"im": 5, "q": 5}
+a-pref-cachoeiro-24-f19fb {"im": 2, "q": 2}
+a-seduc-ce-13-c1 {"im": 13, "q": 13}
+a-seduc-ce-13-c10 {"im": 9, "q": 9}
+a-seduc-ce-13-c11 {"im": 50, "q": 50}
+a-seduc-ce-13-c12 {"im": 20, "q": 20}
+a-seduc-ce-13-c13 {"im": 7, "q": 7}
+a-seduc-ce-13-c14 {"im": 6, "q": 6}
+a-seduc-ce-13-c2 {"im": 16, "q": 16}
+a-seduc-ce-13-c3 {"im": 11, "q": 11}
+a-seduc-ce-13-c4 {"im": 14, "q": 14}
+a-seduc-ce-13-c5 {"im": 18, "q": 18}
+a-seduc-ce-13-c6 {"im": 14, "q": 14, "semalt": [71]}
+a-seduc-ce-13-c7 {"im": 14, "q": 14}
+a-sefaz-al-21-auditor-c1 {"ok": 4}
+a-sefaz-al-21-auditor-c2 {"ok": 7}
+a-serpro-21-c1 {"ok": 5}
+a-serpro-21-c2 {"ok": 9}
+a-sesau-al-21-c43 {"im": 5, "q": 5}
+a-sesau-al-21-c45 {"im": 3, "q": 3}
+a-sesau-al-21-c51 {"im": 4, "q": 4}
+a-tce-pb-22-medico-0f5b8 {"im": 3, "q": 3}
+a-tce-rn-25-c11 {"im": 2, "q": 2}
+a-tc-df-23-c3-3 {"im": 11, "q": 11}
+a-tc-df-23-c3 {"limpo": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF", "im": 1, "q": 1}
+a-telebras-13-9b0fe {"im": 6, "q": 6}
+a-telebras-13-c1 {"im": 7, "q": 7}
+a-telebras-13-c10 {"im": 8, "q": 8}
+a-telebras-13-c11 {"im": 49, "q": 49}
+a-telebras-13-c12 {"im": 14, "q": 14}
+a-telebras-13-c13 {"im": 4, "q": 4}
+a-telebras-13-c3 {"im": 4, "q": 4}
+a-telebras-13-c4 {"im": 4, "q": 4}
+a-telebras-13-c5 {"im": 70, "q": 70}
+a-telebras-13-c6 {"im": 15, "q": 15}
+a-telebras-13-c7 {"im": 2, "q": 2}
+a-telebras-13-c8 {"im": 3, "q": 3}
+a-telebras-13-c9 {"im": 1, "q": 1}
+a-tjdft-13-c1 {"im": 8, "q": 8}
+a-tjdft-13-c4 {"im": 4, "q": 4}
+a-tjdft-13-notarios-cc7a6 {"im": 1, "q": 1}
+a-tj-pa-25-servidor-c3 {"im": 2, "q": 2}
+a-tj-pi-13-notarios-5de72 {"im": 18, "q": 18}
+a-tj-pi-13-notarios-f8a8d {"ok": 23, "im": 1, "q": 1}
+a-tj-se-14-servidor-c14 {"im": 3, "q": 3}
+a-tre-rj-12-c1 {"im": 7, "q": 7}
+a-tre-rj-12-c10 {"im": 16, "q": 16}
+a-tre-rj-12-c2 {"im": 5, "q": 5}
+a-tre-rj-12-c3-2 {"im": 6, "q": 6}
+a-tre-rj-12-c4 {"im": 11, "q": 11}
+a-tre-rj-12-c5 {"im": 6, "q": 6}
+a-tre-rj-12-c6 {"im": 34, "q": 34}
+a-tre-rj-12-c7 {"im": 6, "q": 6}
+a-tre-rj-12-c8 {"im": 14, "q": 14}
+a-trf1-17-servidor-c3 {"im": 2, "q": 2}
+a-trf2-12-juiz-9b640 {"im": 1, "q": 1}
+a-trt10-24-c11-2 {"im": 2, "q": 2}
+a-unipampa-13-11134 {"im": 4, "q": 4}
+a-unipampa-13-1a672 {"im": 4, "q": 4}
+a-unipampa-13-1dd03 {"im": 33, "q": 33}
+a-unipampa-13-33fb3 {"im": 42, "q": 42}
+a-unipampa-13-4035c {"im": 6, "q": 6}
+a-unipampa-13-5f96f {"im": 6, "q": 6}
+a-unipampa-13-62091 {"im": 33, "q": 33}
+a-unipampa-13-71eea {"im": 10, "q": 10}
+a-unipampa-13-75f85 {"im": 7, "q": 7}
+a-unipampa-13-77416 {"im": 4, "q": 4}
+a-unipampa-13-84367 {"im": 18, "q": 18}
+a-unipampa-13-87f57 {"im": 3, "q": 3}
+a-unipampa-13-880dd {"im": 3, "q": 3}
+a-unipampa-13-9df38 {"im": 5, "q": 5}
+a-unipampa-13-b04ed {"im": 6, "q": 6}
+a-unipampa-13-b165a {"im": 22, "q": 22}
+a-unipampa-13-bff57 {"im": 1, "q": 1}
+a-unipampa-13-c3752 {"im": 4, "q": 4}
+a-unipampa-13-d01b0 {"im": 4, "q": 4}
+a-unipampa-13-d31a9 {"im": 32, "q": 32}
+a-unipampa-13-e15fd {"im": 3, "q": 3}
+a-unipampa-13-e2d3e {"im": 40, "q": 40}
+a-unipampa-13-e4da8 {"im": 21, "q": 21}
+a-unipampa-13-edcc3 {"im": 11, "q": 11}
+a-unipampa-13-f0836 {"im": 12, "q": 12}
+a-unipampa-13-fdbcf {"im": 3, "q": 3}
+i-0024-1020 {"ok": 1}
+i-0024-2049 {"ok": 2}
+i-0024-2052 {"ok": 1}
+a-banco-do-nordeste-22-90db4 {"im": 4, "q": 4}
+a-banco-do-nordeste-22-c1 {"im": 4, "q": 4}
+a-banrisul-22-c5 {"im": 2, "q": 2}
+a-cbm-al-21-c1 {"im": 4, "q": 4}
+a-cbm-ce-13-soldado-64c29 {"im": 26, "q": 26, "vao": [91]}
+a-cbm-ce-13-tenente-64c29 {"im": 12, "q": 12}
+a-correios2011-00a9c {"im": 3, "q": 3}
+a-correios2011-0119d {"im": 4, "q": 4}
+a-correios2011-1a08a {"ok": 8}
+a-correios2011-24932 {"im": 10, "q": 10}
+a-correios2011-2f5c7 {"im": 70, "q": 70}
+a-correios2011-39d40 {"im": 2, "q": 2}
+a-correios2011-3d2e0 {"im": 62, "q": 62, "ok": 8}
+a-correios2011-4210b {"im": 2, "q": 2}
+a-correios2011-5abcb {"ok": 1}
+a-correios2011-6f18c {"im": 5, "q": 5}
+a-correios2011-74b3f {"im": 6, "q": 6}
+a-correios2011-79f5d {"ok": 11, "im": 5, "q": 5}
+a-correios2011-92536 {"ok": 2}
+a-correios2011-97925 {"im": 9, "q": 9}
+a-correios2011-a4e39 {"im": 8, "q": 8}
+a-correios2011-a5ee2 {"im": 11, "q": 11}
+a-correios2011-a6ab7 {"im": 8, "q": 8}
+a-correios2011-be98f {"im": 6, "q": 6}
+a-correios2011-c5f7a {"im": 17, "q": 17}
+a-correios2011-d9a61 {"im": 9, "q": 9}
+a-correios2011-e680f {"ok": 12, "im": 1, "q": 1}
+a-correios2011-fa00e {"im": 7, "q": 7}
+a-correios2011-fe633 {"im": 3, "q": 3}
+a-dprf-12-administrativo-15157 {"im": 10, "q": 10}
+a-ebc-jornalista2011-c1 {"im": 9, "q": 9}
+a-ebserh-18-assistencial-48885 {"im": 1, "q": 1}
+a-fub-22-c7 {"im": 3, "q": 3}
+a-mcti-12-03145 {"ok": 7, "im": 1, "q": 1}
+a-mcti-12-1d05d {"ok": 20, "im": 1, "q": 1}
+a-mcti-12-4395c {"ok": 2}
+a-mcti-12-45361 {"ok": 15}
+a-mcti-12-9a5a8 {"ok": 7, "im": 1, "q": 1}
+a-mcti-12-ab40a {"ok": 1}
+a-mcti-12-b6b46 {"ok": 3}
+a-mcti-12-e753e {"ok": 2}
+a-mcti-12-f740e {"ok": 4}
+a-mec2011-32c23 {"im": 14, "q": 14}
+a-mec-14-temporario-39983 {"im": 5, "q": 5}
+a-mec-14-temporario-74255 {"im": 3, "q": 3}
+a-mec-14-temporario-8b9b5 {"im": 1, "q": 1}
+a-mec-14-temporario-c23fd {"im": 3, "q": 3}
+a-mec-14-temporario-f840c {"im": 4, "q": 4}
+a-mp-ce-25-servidor-28649 {"im": 6, "q": 6}
+a-mp-go-24-servidor-c1 {"im": 2, "q": 2}
+a-pc-al-21-c1 {"im": 1, "q": 1}
+a-pc-al-21-c2 {"im": 5, "q": 5}
+a-petrobras-23-nm-c10 {"im": 3, "q": 3}
+a-petrobras-23-nm-c2 {"im": 6, "q": 6}
+a-petrobras-23-ntj-c14 {"im": 7, "q": 7}
+a-petrobras-23-ntj-c8 {"im": 3, "q": 3}
+a-pge-rj-22-c1 {"im": 5, "q": 5}
+a-pref-joinville-sc-23-23b4a {"im": 1, "q": 1}
+a-pref-jp-17-cgm-c1 {"im": 5, "q": 5}
+a-pref-mossoro-rn-24-c7 {"im": 1, "q": 1}
+a-saeb-12-sei-0059c {"im": 10, "q": 10}
+a-saeb-12-sei-91a41 {"im": 30, "q": 30}
+a-saeb-12-sei-91e90 {"im": 13, "q": 13}
+a-saeb-12-sei-b4698 {"im": 3, "q": 3}
+a-sedu-es-12-professor-14981 {"im": 7, "q": 7}
+a-sedu-es-12-professor-1abe8 {"im": 60, "q": 60}
+a-sedu-es-12-professor-2e6b2 {"im": 60, "q": 60}
+a-sedu-es-12-professor-5d74a {"im": 14, "q": 14}
+a-sedu-es-12-professor-66a4a {"im": 1, "q": 1}
+a-sedu-es-12-professor-6e997 {"im": 2, "q": 2}
+a-sedu-es-12-professor-b95da {"im": 2, "q": 2}
+a-sedu-es-12-professor-df4b7 {"im": 60, "q": 60}
+a-sedu-es-12-professor-edda6 {"im": 18, "q": 18}
+a-seed-se-25-professor-c14 {"im": 1, "q": 1}
+a-sefaz-ce-21-c1 {"ok": 9}
+a-sefaz-ce-21-c2 {"ok": 12}
+a-sefaz-ce-21-c4 {"ok": 13}
+a-seger-es-12-0a5d3 {"im": 2, "q": 2}
+a-seger-es-12-4ff94 {"im": 1, "q": 1}
+a-seger-es-12-852bf {"im": 1, "q": 1}
+a-seger-es-12-8816c {"im": 4, "q": 4}
+a-seger-es-12-c4 {"im": 4, "q": 4}
+a-stj2012-c1 {"im": 8, "q": 8}
+a-stj2012-c2 {"im": 9, "q": 9}
+a-stj2012-c3 {"im": 5, "q": 5}
+a-stj2012-c4 {"ok": 6}
+a-stj2012-c5 {"im": 7, "q": 7}
+a-stj2012-c6-2 {"im": 22, "q": 22}
+a-stj2012-c6 {"im": 5, "q": 5}
+a-stj-24-c18-2 {"ok": 9}
+a-tce-rj-20-c1 {"im": 4, "q": 4}
+a-tce-rj-20-c2 {"im": 1, "q": 1}
+a-tce-rj-20-c4 {"im": 12, "q": 12}
+a-tcu2011-c1-2 {"im": 13, "q": 13}
+a-tcu2011-c1 {"im": 7, "q": 7}
+a-tcu2011-c2-2 {"im": 5, "q": 5}
+a-tcu2011-c2 {"im": 13, "q": 13}
+a-tc-df-13-ace-9226d {"im": 6, "q": 6}
+a-tc-df-13-ace-9e4e7 {"im": 8, "q": 8}
+a-tjdft-13-juiz-9b640 {"im": 2, "q": 2}
+a-tjdft-15-servidor-c1 {"im": 4, "q": 4}
+a-tjdft-15-servidor-c4 {"im": 3, "q": 3}
+a-tj-al-12-servidor-c1 {"im": 4, "q": 4}
+a-tj-al-12-servidor-c10 {"im": 4, "q": 4}
+a-tj-al-12-servidor-c11-2 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c11-3 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c11 {"im": 7, "q": 7}
+a-tj-al-12-servidor-c12 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c13 {"im": 11, "q": 11}
+a-tj-al-12-servidor-c14 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c16 {"im": 4, "q": 4}
+a-tj-al-12-servidor-c17 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c18-2 {"im": 6, "q": 6}
+a-tj-al-12-servidor-c18 {"im": 9, "q": 9}
+a-tj-al-12-servidor-c19-2 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c19 {"im": 9, "q": 9}
+a-tj-al-12-servidor-c2 {"im": 9, "q": 9}
+a-tj-al-12-servidor-c3 {"im": 13, "q": 13, "alt": [54, 58]}
+a-tj-al-12-servidor-c4 {"im": 3, "q": 3}
+a-tj-al-12-servidor-c5 {"im": 5, "q": 5}
+a-tj-al-12-servidor-c6 {"im": 6, "q": 6}
+a-tj-al-12-servidor-c7 {"im": 7, "q": 7}
+a-tj-al-12-servidor-c8 {"im": 7, "q": 7}
+a-tj-al-12-servidor-c9 {"im": 6, "q": 6}
+a-tj-am-19-servidor-c1 {"ok": 3}
+a-tj-am-19-servidor-c13 {"ok": 6, "im": 4, "q": 4}
+a-tj-am-19-servidor-c14 {"ok": 3}
+a-tj-am-19-servidor-c15 {"ok": 13}
+a-tj-am-19-servidor-c2 {"ok": 1}
+a-tj-am-19-servidor-c3 {"ok": 4}
+a-tj-am-19-servidor-c4 {"ok": 16}
+a-tj-am-19-servidor-c7 {"ok": 24, "im": 5, "q": 5}
+a-tj-am-19-servidor-c8 {"im": 3, "q": 3}
+a-tj-ro-2012-41d8e {"im": 3, "q": 3}
+a-tj-ro-2012-c1 {"im": 6, "q": 6}
+a-tj-ro-2012-c10 {"im": 7, "q": 7}
+a-tj-ro-2012-c12 {"im": 19, "q": 19, "alt": [39]}
+a-tj-ro-2012-c14 {"im": 40, "q": 40, "alt": [25, 27, 29]}
+a-tj-ro-2012-c15 {"im": 10, "q": 10, "semalt": [56, 57, 58, 59, 60]}
+a-tj-ro-2012-c16 {"im": 14, "q": 14}
+a-tj-ro-2012-c17 {"im": 7, "q": 7}
+a-tj-ro-2012-c18 {"im": 9, "q": 9}
+a-tj-ro-2012-c19 {"im": 7, "q": 7}
+a-tj-ro-2012-c2 {"im": 7, "q": 7}
+a-tj-ro-2012-c20 {"im": 7, "q": 7}
+a-tj-ro-2012-c21 {"im": 7, "q": 7}
+a-tj-ro-2012-c23 {"im": 11, "q": 11}
+a-tj-ro-2012-c3 {"im": 11, "q": 11}
+a-tj-ro-2012-c5 {"im": 9, "q": 9}
+a-tj-ro-2012-c6 {"im": 7, "q": 7}
+a-tj-ro-2012-c7 {"im": 5, "q": 5}
+a-tj-ro-2012-c8 {"im": 8, "q": 8}
+a-tj-rr-12-c2 {"im": 5, "q": 5}
+a-tj-rr-12-c3 {"im": 6, "q": 6}
+a-tj-rr-12-c4 {"im": 20, "q": 20}
+a-tj-rr-12-c5 {"im": 2, "q": 2}
+a-trt17-13-c1 {"im": 2, "q": 2}
+a-trt17-13-c10-3 {"im": 6, "q": 6}
+a-trt17-13-c13 {"im": 8, "q": 8}
+a-trt17-13-c14-2 {"im": 20, "q": 20}
+a-trt17-13-c14 {"im": 7, "q": 7}
+a-trt17-13-c2 {"im": 11, "q": 11}
+a-trt17-13-c4 {"im": 3, "q": 3}
+a-trt17-13-c5 {"im": 6, "q": 6}
+a-trt17-13-c6 {"im": 33, "q": 33}
+a-trt17-13-c7 {"im": 70, "q": 70}
+a-trt17-13-c8 {"im": 2, "q": 2}
+a-trt17-13-c9 {"im": 2, "q": 2}
+a-stf-13-972b0 {"im": 4, "q": 4}
+a-stf-13-c10-2 {"im": 7, "q": 7}
+a-stf-13-c10 {"im": 10, "q": 10}
+a-stf-13-c11-2 {"im": 3, "q": 3}
+a-stf-13-c11 {"im": 5, "q": 5}
+a-stf-13-c12-2 {"im": 5, "q": 5}
+a-stf-13-c13-2 {"im": 3, "q": 3}
+a-stf-13-c13 {"im": 4, "q": 4}
+a-stf-13-c2 {"im": 16, "q": 16}
+a-stf-13-c3 {"im": 8, "q": 8}
+a-stf-13-c4 {"im": 37, "q": 37}
+a-stf-13-c5 {"im": 70, "q": 70}
+a-stf-13-c6 {"im": 4, "q": 4}
+a-stf-13-c8 {"im": 2, "q": 2}
+a-stf-13-c9 {"im": 2, "q": 2}
+a-ancine-13-2394f {"im": 5, "q": 5}
+a-ancine-13-7874b {"im": 1, "q": 1}
+a-ancine-13-8fd9f {"im": 3, "q": 3}
+a-ancine-13-c1 {"im": 1, "q": 1}
+a-ancine-13-c2 {"im": 4, "q": 4}
+a-ancine-13-c3 {"im": 8, "q": 8}
+a-ansa-26-c12 {"im": 3, "q": 3}
+a-banese-21-c1 {"ok": 8}
+a-banese-21-c2 {"ok": 9}
 a-brb2011-c2 {"im": 1, "q": 1}
-a-brb2011-c8 {"im": 3, "q": 3}
-a-cbm-ro-22-c1 {"ok": 1}
-a-cbm-ro-22-c2 {"ok": 14}
-a-cbm-to-21-c1 {"ok": 15, "alt": [13, 15], "im": 2, "q": 2}
-a-cbm-to-21-c2 {"ok": 2}
-a-cbm-to-22-c1 {"ok": 12, "alt": [41], "im": 1, "q": 1}
-a-cbm-to-22-c2 {"ok": 7, "alt": [26, 29], "im": 2, "q": 2}
-a-cgm-porto-velho-ro-26-c1-2 {"ok": 5}
-a-cgm-porto-velho-ro-26-c1 {"ok": 2}
-a-cgm-porto-velho-ro-26-c2 {"ok": 4}
-a-cgm-porto-velho-ro-26-c3 {"ok": 1}
-a-dataprev-23-c23 {"im": 6, "q": 6}
-a-depen-20-c6 {"im": 4, "q": 4}
-a-mpu2010-c24 {"im": 7, "q": 7}
-a-mpu2010-c25 {"im": 7, "q": 7}
-a-mpu2010-c26 {"im": 7, "q": 7}
-a-mpu2010-c27 {"im": 7, "q": 7}
-a-mpu2010-c45 {"im": 7, "q": 7}
-a-pge-pe-18-procurador-38d5f {"ok": 2}
-pge-ro-21 {"ok": 4}
-a-pref-estancia-21-se-2c588 {"ok": 1}
-a-pref-estancia-21-se-2c778 {"ok": 1}
-a-pref-estancia-21-se-6d4d9 {"ok": 3}
-a-pref-estancia-21-se-c1 {"ok": 1}
-a-pref-estancia-21-se-c11 {"ok": 1}
-a-pref-estancia-21-se-c12 {"ok": 6, "alt": [31], "im": 1, "q": 1}
-a-pref-estancia-21-se-c14 {"alt": [31], "im": 1, "q": 1}
-a-pref-estancia-21-se-c18 {"ok": 2}
-a-pref-estancia-21-se-c19 {"ok": 1}
-a-pref-estancia-21-se-c2 {"ok": 1}
-a-pref-estancia-21-se-c21 {"ok": 1}
-a-pref-estancia-21-se-c22 {"ok": 1}
-a-pref-estancia-21-se-c23 {"ok": 1}
-a-pref-estancia-21-se-c25 {"ok": 1}
-a-pref-estancia-21-se-c26 {"ok": 2}
-a-pref-estancia-21-se-c27 {"ok": 2}
-a-pref-estancia-21-se-c28 {"ok": 2}
-a-pref-estancia-21-se-c3 {"ok": 1}
-a-pref-estancia-21-se-c31 {"ok": 6}
-a-pref-estancia-21-se-c32 {"ok": 1}
-a-pref-estancia-21-se-c33 {"ok": 1}
-a-pref-estancia-21-se-c34 {"ok": 2}
-a-pref-estancia-21-se-c35 {"ok": 2}
-a-pref-estancia-21-se-c36 {"ok": 1}
-a-pref-estancia-21-se-c39 {"ok": 1}
-a-pref-estancia-21-se-c4 {"ok": 3}
-a-pref-estancia-21-se-c45 {"ok": 1}
-a-pref-estancia-21-se-c46 {"ok": 1}
-a-pref-estancia-21-se-c48 {"ok": 1}
-a-pref-estancia-21-se-c5 {"ok": 1}
-a-pref-estancia-21-se-c6 {"ok": 2}
-a-pref-estancia-21-se-c8 {"ok": 3}
-a-pref-estancia-21-se-c9 {"ok": 1}
-a-pref-estancia-21-se-cb1ff {"ok": 1}
-a-pref-estancia-21-se-e914a {"ok": 3}
-a-pref-maringa-22-professor-68925 {"alt": [11], "im": 1, "q": 1, "ok": 1}
-a-pref-sao-cristovao-se-19-prof-c7 {"im": 8, "q": 8}
-a-pref-sao-cristovao-se-19-prof-c9 {"im": 8, "q": 8}
-a-previc2010-a824f {"im": 1, "q": 1}
-a-previc2010-c6 {"im": 4, "q": 4}
-a-sds-pe-16-cientifica-c10 {"ok": 1}
-a-sds-pe-16-cientifica-c11 {"ok": 1}
-a-sds-pe-16-cientifica-c14 {"ok": 3}
-a-sds-pe-16-cientifica-c15 {"ok": 2}
-a-sds-pe-16-cientifica-c6 {"ok": 1}
-a-sds-pe-16-cientifica-c7 {"ok": 4}
-a-sds-pe-16-cientifica-c8 {"ok": 1}
-a-sebrae-24-c1 {"ok": 6}
-a-sebrae-24-c10 {"ok": 6}
-a-sebrae-24-c11 {"ok": 5}
-a-sebrae-24-c12 {"ok": 8}
-a-sebrae-24-c13 {"ok": 5}
-a-sebrae-24-c14 {"ok": 17}
-a-sebrae-24-c2 {"ok": 6}
-a-sebrae-24-c3 {"ok": 5}
-a-sebrae-24-c4 {"ok": 5}
-a-sebrae-24-c5 {"ok": 5}
-a-sebrae-24-c6 {"ok": 5}
-a-sebrae-24-c7 {"ok": 5}
-a-sebrae-24-c8 {"ok": 9}
-a-sebrae-24-c9 {"ok": 5}
-a-sebrae-24-psi-c2-2 {"ok": 1}
-a-seduc-al-17-c1 {"im": 1, "q": 1}
-a-seduc-al-17-c4 {"im": 2, "q": 2}
-a-seduc-al-17-c8 {"im": 5, "q": 5}
-a-sefaz-rs-18-assistente-7a2dc {"ok": 6}
-a-sefaz-rs-18-tecnico-a1d99 {"ok": 8}
-a-sefaz-rs-18-tecnico-cf7cc {"ok": 7}
-a-sefa-pr-25-b2e17 {"ok": 3}
-a-sefa-pr-25-c1 {"ok": 3}
-a-sefa-pr-25-c2 {"ok": 1}
-a-sefa-pr-25-c3 {"ok": 4}
-a-sefa-pr-25-c4 {"ok": 5}
-a-sefa-pr-25-c5 {"ok": 11, "alt": [5, 16], "im": 2, "q": 2}
-a-sefa-pr-25-c6 {"ok": 5}
-a-sema-am-25-19c76 {"ok": 2}
-a-sema-am-25-c1 {"ok": 2}
-a-sema-am-25-c2 {"ok": 1}
-a-sema-am-25-c3 {"ok": 1}
-a-sema-am-25-c5 {"ok": 2}
-a-sema-am-25-c6 {"ok": 2}
-a-sema-am-25-c9 {"ok": 2}
-a-semec-porto-velho-ro-26-c1-2 {"ok": 2}
-a-semec-porto-velho-ro-26-c1 {"ok": 4, "semalt": [23]}
-a-semec-porto-velho-ro-26-c2-2 {"ok": 1}
-a-semec-porto-velho-ro-26-c2 {"ok": 1}
-a-slu-df-19-c1 {"im": 1, "q": 1}
-a-slu-df-19-f5749 {"im": 7, "q": 7}
-a-tce-ms-25-9d975 {"ok": 2}
-a-tce-ms-25-c1-2 {"ok": 2}
-a-tce-ms-25-c2 {"ok": 4, "alt": [72], "im": 1, "q": 1}
-a-tce-ms-25-c3 {"ok": 1}
-a-tce-ms-25-c4 {"ok": 3}
-a-tce-ms-25-c5-2 {"ok": 3}
-a-tce-ms-25-c5 {"ok": 1}
-tce-ms-25-conselheiro {"ok": 2}
-a-tce-rs-25-8c6a0 {"im": 1, "q": 1}
-tc-df-26-analista {"just": [79], "im": 0, "q": 1}
-a-tjba-juiz2012-537d3 {"ok": 1}
-a-tj-ce-23-servidor-90db4 {"ok": 1}
-tj-pa-19-juiz {"ok": 1}
-a-tj-rj-20-analista-c10 {"ok": 3}
-a-tj-rj-20-analista-c14 {"ok": 3}
-a-tj-rj-20-analista-c5 {"ok": 2}
-a-tj-rj-20-analista-c9 {"ok": 2}
-a-trt8-13-c2 {"ok": 1}
-a-trt8-13-c6 {"ok": 1}
-a-trt8-13-c8 {"ok": 1}
-a-tst-23-c2 {"ok": 6, "alt": [42], "im": 1, "q": 1}
-a-tst-23-c3-2 {"ok": 5}
-a-tst-23-c3 {"ok": 3}
-a-tst-23-c4ca0 {"ok": 4}
-a-univesp-25-pss-0e20d {"ok": 6, "alt": [40], "im": 1, "q": 1}
-a-univesp-25-pss-3b302 {"ok": 10, "alt": [34, 38, 40], "im": 3, "q": 3}
-a-univesp-25-pss-6635e {"ok": 3, "alt": [15], "im": 1, "q": 1}
-a-univesp-25-pss-7ed5b {"ok": 2}
-a-univesp-25-pss-8eb37 {"ok": 5}
-a-univesp-25-pss-9016a {"ok": 1}
-a-univesp-25-pss-c0fe7 {"ok": 1}
-a-univesp-25-pss-c7012 {"ok": 7}
-a-univesp-25-pss-d0c4f {"ok": 1}
+a-caesb-24-c6 {"im": 1, "q": 1}
+a-camara2012-04078 {"im": 7, "q": 7}
+a-camara2012-15016 {"im": 19, "q": 19}
+a-camara2012-235fc {"ok": 1}
+a-camara2012-2552f {"im": 15, "q": 15}
+a-camara2012-4e624 {"im": 21, "q": 21}
+a-camara2012-7bada {"im": 14, "q": 14}
+a-camara2012-b71f5 {"im": 1, "q": 1}
+a-camara2012-f94d2 {"ok": 14, "im": 13, "q": 13}
+a-cbmdfcomplementar-saude2011-a5b04 {"im": 3, "q": 3}
+a-cbmdfcomplementar-saude2011-c11 {"im": 11, "q": 11}
+a-cbmdfcomplementar-saude2011-c13 {"im": 15, "q": 15}
+a-cbmdfcomplementar-saude2011-c14 {"im": 50, "q": 50}
+a-cbmdfcomplementar-saude2011-c15 {"im": 1, "q": 1}
+a-cbmdfcomplementar-saude2011-e4320 {"im": 10, "q": 10}
+a-cbmdfcomplementar-saude2011-ef9e9 {"im": 12, "q": 12}
+a-cbm-to-21-c1 {"im": 1, "q": 1}
+a-dataprev-23-c17 {"im": 1, "q": 1}
+a-dpf-12-perito-95e76 {"im": 5, "q": 5}
+a-dpf-12-perito-c1 {"im": 16, "q": 16}
+a-dpf-12-perito-c10 {"im": 1, "q": 1}
+a-dpf-12-perito-c12 {"im": 27, "q": 27}
+a-dpf-12-perito-c13 {"im": 23, "q": 23}
+a-dpf-12-perito-c2 {"im": 28, "q": 28}
+a-dpf-12-perito-c3 {"im": 11, "q": 11}
+a-dpf-12-perito-c4 {"im": 1, "q": 1}
+a-dpf-12-perito-c5 {"im": 9, "q": 9}
+a-dpf-12-perito-c6 {"im": 57, "q": 57}
+a-dpf-12-perito-c7 {"im": 16, "q": 16}
+a-dpf-12-perito-c8 {"im": 9, "q": 9}
+a-dpf-12-perito-c9 {"im": 8, "q": 8}
+a-ebserh-18-administrativo-e2ab2 {"im": 1, "q": 1}
+a-embrapa-24-o40000682 {"im": 1, "q": 1}
+a-embrapa-24-o40002098 {"im": 2, "q": 2}
+a-embrapa-24-o40002220 {"im": 5, "q": 5}
+a-fnde-12-c1 {"im": 16, "q": 16}
+a-fnde-12-c2 {"im": 11, "q": 11}
+a-fub-2013-15147 {"im": 9, "q": 9}
+a-fub-2013-a0960 {"im": 12, "q": 12}
+a-fub-2013-c1 {"im": 3, "q": 3}
+a-fub-2013-c10 {"im": 70, "q": 70}
+a-fub-2013-c12 {"im": 9, "q": 9}
+a-fub-2013-c18 {"im": 16, "q": 16}
+a-fub-2013-c19 {"im": 12, "q": 12}
+a-fub-2013-c2 {"im": 11, "q": 11}
+a-fub-2013-c20-2 {"im": 1, "q": 1}
+a-fub-2013-c20 {"im": 2, "q": 2}
+a-fub-2013-c21 {"im": 1, "q": 1}
+a-fub-2013-c25-2 {"im": 2, "q": 2}
+a-fub-2013-c25 {"im": 11, "q": 11}
+a-fub-2013-c26 {"im": 14, "q": 14}
+a-fub-2013-c3 {"im": 21, "q": 21}
+a-fub-2013-c6 {"im": 4, "q": 4}
+a-fub-2013-c7 {"im": 6, "q": 6}
+a-fub-2013-c8 {"im": 16, "q": 16}
+a-fub-2013-c9 {"im": 57, "q": 57}
+a-fub-2013-e05a3 {"im": 13, "q": 13}
+a-funpresp-26-jud-c10 {"im": 3, "q": 3}
+a-ibama-12-analista-ambiental-2d78b {"im": 6, "q": 6}
+a-ibama-12-analista-ambiental-3fb66 {"im": 7, "q": 7}
+a-ibama-12-analista-ambiental-96045 {"im": 6, "q": 6}
+a-icmbio-14-8148b {"im": 1, "q": 1}
+a-icmbio-14-c2 {"im": 5, "q": 5}
+a-icmbio-14-c3 {"im": 5, "q": 5}
+a-icmbio-14-c4 {"im": 2, "q": 2}
+a-ijsn2010-7cf71 {"im": 1, "q": 1}
+a-ijsn2010-b7631 {"im": 1, "q": 1}
+a-ijsn2010-d9bc9 {"im": 1, "q": 1}
+a-ijsn2010-ebe5d {"im": 10, "q": 10}
+a-mpe-pi-12-promotor-9b640 {"im": 1, "q": 1}
+a-mpu-13-2-88b76 {"im": 6, "q": 6}
+a-mpu-13-2-88cda {"im": 7, "q": 7}
+a-mpu-13-2-9f04f {"im": 7, "q": 7}
+a-mpu-13-2-c11 {"im": 1, "q": 1}
+a-mpu-13-2-c12 {"im": 14, "q": 14}
+a-mpu-13-2-c13 {"im": 10, "q": 10}
+a-mpu-13-2-c14 {"im": 8, "q": 8}
+a-mpu-13-2-c15 {"im": 7, "q": 7}
+a-mpu-13-2-c16 {"im": 6, "q": 6}
+a-mpu-13-2-c17 {"im": 9, "q": 9}
+a-mpu-13-2-c18 {"im": 9, "q": 9}
+a-mpu-13-2-c19 {"im": 23, "q": 23}
+a-mpu-13-2-c20 {"im": 10, "q": 10}
+a-mpu-13-2-c21 {"im": 28, "q": 28}
+a-mpu-13-2-c22 {"im": 5, "q": 5}
+a-mpu-13-2-c23 {"im": 17, "q": 17}
+a-mpu-13-2-c24 {"im": 6, "q": 6}
+a-mpu-13-2-c25 {"im": 19, "q": 19}
+a-mpu-13-2-c26 {"im": 10, "q": 10}
+a-mpu-13-2-c27 {"im": 2, "q": 2}
+a-mpu-13-2-c29 {"im": 3, "q": 3}
+a-mpu-13-2-c3 {"im": 7, "q": 7}
+a-mpu-13-2-c31 {"im": 9, "q": 9}
+a-mpu-13-2-c33-2 {"im": 6, "q": 6}
+a-mpu-13-2-c33 {"im": 2, "q": 2}
+a-mpu-13-2-c35 {"im": 10, "q": 10}
+a-mpu-13-2-c4 {"im": 4, "q": 4}
+a-mpu-13-2-c5 {"im": 70, "q": 70}
+a-mpu-13-2-c6 {"im": 6, "q": 6}
+a-mpu-13-2-c9 {"im": 6, "q": 6}
+a-mp-to-24-servidor-c8 {"im": 9, "q": 9}
+a-pc-df-13-agente-9b640 {"im": 12, "q": 12}
+a-pefo-al-13-4b510 {"im": 5, "q": 5}
+a-pefo-al-13-7591e {"im": 19, "q": 19}
+a-pefo-al-13-c10 {"im": 70, "q": 70}
+a-pefo-al-13-c12 {"im": 2, "q": 2}
+a-pefo-al-13-c13 {"im": 1, "q": 1}
+a-pefo-al-13-c14 {"im": 13, "q": 13}
+a-pefo-al-13-c2 {"im": 42, "q": 42}
+a-pefo-al-13-c3 {"im": 2, "q": 2}
+a-pefo-al-13-c4 {"im": 3, "q": 3}
+a-pefo-al-13-c5 {"im": 13, "q": 13}
+a-pefo-al-13-c6 {"im": 44, "q": 44}
+a-pefo-al-13-c7 {"im": 2, "q": 2}
+a-pefo-al-13-c8 {"im": 27, "q": 27}
+a-pefo-al-13-c9 {"im": 17, "q": 17}
+a-pf-25-adm-c6 {"im": 6, "q": 6}
+a-pm-ma-26-c1-2 {"im": 3, "q": 3}
+a-pref-sao-cristovao-se-19-prof-c9 {"im": 6, "q": 6}
+a-previc2010-a824f {"im": 2, "q": 2}
+a-saeb-12-semainema-c1-2 {"im": 8, "q": 8}
+a-saeb-12-semainema-c1-5 {"im": 11, "q": 11, "semalt": [74]}
+a-saeb-12-semainema-c1-7 {"im": 7, "q": 7}
+a-saeb-12-semainema-c1-8 {"im": 8, "q": 8}
+a-saeb-12-semainema-c1 {"im": 13, "q": 13, "alt": [38], "semalt": [40, 41, 42]}
+a-saeb-12-semainema-c2-2 {"im": 8, "q": 8}
+a-sds-pe-16-cientifica-c14 {"im": 1, "q": 1}
+a-sds-pe-16-cientifica-c8 {"im": 1, "q": 1}
+a-seduc-al-21-c13 {"im": 4, "q": 4}
+a-sesdf-multidisciplinar2010-b9018 {"im": 4, "q": 4}
+a-sesdf-multidisciplinar2010-fb511 {"im": 6, "q": 6}
+a-slu-df-19-c8 {"im": 1, "q": 1}
+a-stm-17-analista-tecnico-c5 {"im": 1, "q": 1}
+a-stm-17-analista-tecnico-c6 {"im": 3, "q": 3}
+a-tcu-13-auditor-2cd3c {"im": 14, "q": 14}
+a-tcu-13-auditor-c9099 {"im": 1, "q": 1}
+a-tcu-15-aufc-c1 {"im": 8, "q": 8}
+a-tcu-15-aufc-c2 {"im": 8, "q": 8}
+a-tcu-15-aufc-eb716 {"ok": 4}
+a-tj-ba-13-notarios-00ae1 {"ok": 1}
+a-tj-ce-13-servidor-c12 {"im": 15, "q": 15}
+a-tj-ce-13-servidor-c13 {"im": 13, "q": 13, "alt": [61]}
+a-tj-ce-13-servidor-c3 {"im": 1, "q": 1}
+a-tj-ce-13-servidor-c4 {"im": 11, "q": 11, "alt": [52]}
+a-tj-ce-13-servidor-c5 {"im": 4, "q": 4, "alt": [79]}
+a-tj-ce-13-servidor-c6-2 {"im": 3, "q": 3}
+a-tj-ce-13-servidor-c6-3 {"im": 3, "q": 3}
+a-tj-ce-13-servidor-c7 {"im": 5, "q": 5}
+a-tj-pa-19-servidor-c3 {"im": 1, "q": 1}
+a-tre-ms-12-842e7 {"ok": 2}
+a-tre-ms-12-c2-2 {"im": 8, "q": 8, "semalt": [70]}
+a-tre-ms-12-c4-2 {"im": 7, "q": 7, "alt": [36]}
+a-tre-ms-12-c4 {"im": 9, "q": 9, "alt": [17]}
+a-tre-ms-12-c5 {"im": 2, "q": 2}
+a-tre-ms-12-c6-2 {"im": 8, "q": 8, "alt": [49]}
+a-tre-ms-12-c6 {"im": 2, "q": 2, "alt": [22]}
+a-trt8-13-c6 {"im": 10, "q": 10}
+a-trt8-13-c8 {"im": 9, "q": 9}
+a-al-es2011-436e1 {"ok": 3}
+a-al-es2011-c1 {"ok": 1}
+a-trt21rn2010-c13 {"im": 6, "q": 6}
+a-trt21rn2010-c5 {"im": 1, "q": 1}

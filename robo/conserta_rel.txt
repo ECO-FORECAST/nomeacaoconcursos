@@ -1,48 +1,146 @@
-20140 questões em 3892 provas
-19739 alternativas do recorte
-185 comando partido
+7702 questões em 817 provas
+6064 recorte a conferir
+815 caderno sem espaço entre as palavras
+607 texto sem começo
 122 saiu: texto só no caderno que traz a resposta
+113 comando partido
 39 saiu: depende da figura
+23 alternativas do recorte
 20 saiu: fórmula perdida
-14 palavras fora do lugar
+20 alternativa cortada
+19 palavras fora do lugar
+11 palavras coladas
 9 saiu: alternativa
+9 palavras partidas
+8 verso ou tabela
+8 fórmula perdida
+6 alternativa vazia ou repetida
 5 buraco na numeração
 4 saiu: fórmula partida
 1 saiu: enunciado cortado
-1 alternativa cortada
-1 palavras partidas
+1 enunciado curto
 
-== comando partido
-a-mj-13-c1 #4 'de Marilena Chauí acerca do conceito de democracia diverge O texto defende a ideia de que a sociedade brasileira conforma-se com o sistema político vigente e, por essa razão, não reivindica mudanças.'
-a-mpu2010-c25 #18 ' do 10 imaginário social. Estudos a respeito de riqueza e pobreza ora Da leitura do texto conclui-se que o imaginário, ao “pôr ordem no caos” ( R .17) simplifica a complexa organização de classes na sociedade brasileira.'
-a-cpnuje-24-c19 #3 'a Filho apresentada no texto, as cartas e os documentos reunidos pelo Sr. Homero Pires deixam clara a inexistência de consenso sobre a candidatura de Rui Barbosa ao cargo de deputado na Província da Bahia no ano de 1878.'
-a-uncisal-26-c20 #91 'os itens A infecção respiratória, transmissível e causada pela bactéria Bordetella pertussis, está presente em todo o mundo e a sua principal característica são crises de tosse seca, podendo atingir traqueia e brônquios.'
-a-pc-al-12-8115d #19 'CESPE/UnB – PCAL Com referência ao texto antecedente, julgue os itens a seguir. 16 Em “e não viu” (R.11), seriam mantidos a correção gramatical O pronome “que” (R.4) refere-se a “Charlize Theron” (R.3).'
-a-pref-sao-cristovao-se-19-prof-c9 #56 'gipana e do município de São Cristóvão, julgue os itens que se seguem. 47 As manifestações culturais sergipanas refletem, em larga No verso 11, o vocábulo “entre”, em suas duas ocorrências, classifica-se como preposição.'
-a-ebserh-18-assistencial-c43 #47 'a cidadania e à qualificação para o trabalho. Acerca do direito à educação, o ECA assegura às crianças e aos adolescentes o direito de ser respeitado por seus educadores, desde que também mostrem respeito e consideração.'
-a-correios2011-91ae9 #14 'ue se seguem. 10 O texto pode ser considerado, simultaneamente, poético e Infere-se da sexta estrofe do texto que as pessoas, a maior parte do tempo, passam despercebidas, isto é, sem chamar a atenção das outras pessoas.'
-a-brb2011-c8 #94 'apenas um desses bancos e o restante não era correntista de nenhum desses 2 bancos. A respeito dessa pesquisa, é correto afirmar que a probabilidade de um dos entrevistados ser correntista dos 2 bancos é superior a 0,20.'
-a-agu-adm2010-c1 #2 'conscientização desse consumidor acerca de seu poder de No Brasil, as pessoas tendem a consumir menos do que em outros países, fato que se verificou especialmente a partir do ano de 2008.'
-a-pc-al-12-8115d #20 ' itens a seguir. 16 Em “e não viu” (R.11), seriam mantidos a correção gramatical A preposição “Para” (R.6), que expressa uma ideia de finalidade, poderia ser corretamente substituída por Com o intuito de ou por A fim de.'
-a-seduc-am2011-4ee9e #5 'do novo e do desconhecido e é referida por expressões como “dependência” ( R .6), “conformismo” ( R .7), “terra firme” ( R .12), “reproduzir” ( R .26), “repetir” ( R .27) e “fidelidade à tradição” ( R .28), entre outras.'
-a-mpu2010-c25 #15 'reza ora Na linha 4, para se evitar a repetição de “que”, seria adequado substituir o trecho “que classificar” ( R .4-5) por ao classificar, preservando-se tanto a coerência textual quanto a correção gramatical do texto.'
-a-anvisa-16-7de9e #6 'higidez Na linha 18, a forma “no” desempenha a função de complemento direto da forma verbal “Sabem” e funciona como elemento de coesão, uma vez que retoma a informação segundo a qual o diálogo com o corpo é gratificante.'
+== texto sem começo
+a-ijsn2010-ebe5d #83 'rnalidades e da economia da informação, julgue os próximos itens. Considere que um chefe não tenha condições de analisar o quão dedicado é seu funcionário. Esse caso é um exemplo do problema de azar moral (moral hazard).'
+a-petrobras-23-nm-c2 #73 ' níquel, −0,25 V e o do ferro, −0,44 V. Com base nessas considerações, é correto afirmar que, a despeito da baixa taxa de corrosão de todos os metais citados, entre eles a maior taxa de corrosão observada é a o do ferro.'
+a-cnj-12-c10 #115 '. Acerca desse assunto e considerando que Z 1 , ..., Z N seja uma série temporal, julgue os itens seguintes. Se a serie temporal for 7, 8, 10, 12, 11, 9, 15, 16, 18, 20, então a quantidade de runs obtidos será igual a 4.'
+a-stf-13-c2 #90 'ão necessárias funções de conversão de dados. Julgue o item abaixo, relativo à situação hipotética apresentada. Na hipótese em questão, o tamanho funcional do projeto de novo desenvolvimento será de 239 pontos de função.'
+a-tcu2011-c2 #188 'às juntas de dilatação das placas de concreto de revestimento do seu perímetro molhado. O lançamento do concreto deve ser feito de modo que o concreto da placa seguinte fique perfeitamente adjacente ao da placa anterior.'
+a-dpf-13-administrativo-c6 #112 'ogo, a intensidade da corrente\nde falta fase-fase é inferior à magnitude da corrente de falta\ntrifásica. No ponto em questão, a corrente de curto-circuito monofásico é 20% superior à corrente de curto-circuito trifásico.'
+a-cnj-12-c10 #75 ', é corretamente representado por O estimador de máxima verossimilhança para um parâmetro θ é obtido, independentemente da distribuição dos dados, igualando-se a zero a derivada do logaritmo da função de verossimilhança.'
+a-cade-13-c3 #84 'imônio líquido de uma companhia, em 31/12/2013. Com base nesses dados, julgue os próximos itens, de acordo com a Lei n.º 6.404/1976. A companhia poderá deixar de constituir a reserva legal a partir do exercício em vigor.'
+a-antt-13-c14 #91 'ise resource planning) serem uma ferramenta para o planejamento e a gestão integrada, eles ainda são falhos, pois não tratam de aspectos operacionais relevantes, a exemplo do controle de estoques e da folha de pagamento.'
+a-stm-25-c5 #59 'errado o exercício, a empresa tenha adquirido R$ 2 milhões em ações de sua própria emissão, a preço de mercado. Nesse caso, houve aumento do saldo do patrimônio social da empresa, bem como aumento no grupo investimentos.'
+a-trt8-13-c6 #5 ' Má percepção do grau de obstrução, uso frequente de corticosteroide inalatório e história familiar de morte súbita. Depressão, duas visitas à emergência no último ano e internação prévia em unidade de terapia intensiva.'
+a-pefo-al-13-7591e #7 'adores, alunos e peritos da Polícia Federal, desenvolveu\nmarcadores visuais que possibilitam rastrear um projétil,\nidentificar a distância de um tiro em até 12 metros do local do disparo e apontar a estatura do atirador.'
+a-banco-do-nordeste-22-90db4 #38 'om a mesma função. Com base nessa situação hipotética, julgue os itens seguintes. Se o chefe escolhesse aleatoriamente as pessoas da comissão, a probabilidade de tanto Antônio e Maria serem selecionados é inferior a 15%.'
+a-funpresp-21-c5 #71 'seu impacto e as ações tomadas para tratar o vazamento e respondeu perguntas dos jornalistas. No que se refere a essa situação hipotética, julgue os próximos itens. O primeiro comunicado se caracteriza como nota oficial.'
 == palavras fora do lugar
-a-petrobras-23-nm-d0c12 #15 '1A1-II, julgue os itens que se seguem. A expressão “sob uma nova ótica” (último parágrafo) poderia ser substituída por em outra perspectiva, respeitando-se a ortografia oficial em vigor e a coerência das ideias do texto.'
-a-sesau-al-21-c7 #55 'acidade de manter a projeção vertical do centro de massa dentro de uma base de suporte menor. Dessa forma, convém que o idoso, ao passar da posição sentada para em pé, afaste mais os pés, para garantir melhor equilíbrio.'
-a-tj-se-14-servidor-c14 #120 'm que N é o tamanho da população, S² é a variância amostral e sendo B o erro máximo de estimação e z o quantil da distribuição normal. Dessa forma, é correto afirmar que o maior tamanho amostral na AASs será menor que N.'
-a-pref-sao-cristovao-se-19-prof-c9 #79 'A respeito das propriedades linguísticas do texto 9A2-I, julgue os itens subsecutivos. O vocábulo “num” (R.9) é formado pela contração da preposição em com o numeral um.'
-a-pf-25-48c5d #43 ' casamento com um estrangeiro nem a mudança de nacionalidade do marido durante o casamento modifiquem automaticamente a nacionalidade da esposa, convertam-na em apátrida ou a obriguem a adotar a nacionalidade do cônjuge.'
-a-petrobras-21-ns-c21 #113 'és, amarração e fundeio, movimentação de carga, sistema de carga e sistema de lastro, head e NPSH bombas. De acordo com a utilização a bordo, as âncoras são classificadas em de leva, de roça, da roda, de popa e ancorote.'
-a-mpc-sc-22-servidor-688a2 #18 'spectos linguísticos do texto CB2A1-I, julgue os itens que se seguem. No terceiro período do segundo parágrafo, a substituição da expressão “para apoiar” por em apoio não causaria prejuízo à correção gramatical do texto.'
-a-tce-sc-21-auditor-c2 #71 'uração de ativos do setor público, julgue os itens subsequentes. Caso o bem entre em condições de uso somente no decorrer do mês, a taxa de depreciação pode ser ajustada pro-rata em relação à quantidade de dias corridos.'
-a-see-pe-22-c2 #57 'ções de informática aplicada à biblioteconomia, julgue os próximos itens. Os dispositivos de entrada de dados aceitam dados, convertem-nos em uma forma legível por computador e transmitem-nos para a unidade processadora.'
-a-fub-18-c21 #115 'à cultura e à comunidade surda, julgue os itens a seguir. O artefato cultural familiar identifica um problema social quando do nascimento de uma criança surda, tanto em famílias de pais surdos quanto em de pais ouvintes.'
-a-seduc-al-17-c1 #94 ' o avanço tecnológico ter surgido uma grande variedade de frequência de quadros (fotogramas) por segundo na produção audiovisual, o cinema clássico, tradicional, faz uso de uma frequência de 30 qps (quadros por segundo).'
-a-tce-rs-25-8c6a0 #15 'mo as emissões de GEE ganharam destaque” (último período do texto), fosse substituída por por que, o sentido do texto seria alterado, mas não seriam prejudicadas a correção gramatical nem a coerência das ideias do texto.'
-a-slu-df-19-c1 #120 'e ser instruído com a estimativa do impacto orçamentário-financeiro no exercício em que tal ato entre em vigor e nos dois exercícios subsequentes, com a demonstração da origem dos recursos para o custeio dessas despesas.'
-a-uncisal-26-c32 #87 'ra as intervenções de reabilitação, cabe ao serviço de referência assumir a responsabilidade pela condução do cuidado, sendo a participação da atenção primária à saúde restrita ao acompanhamento clínico geral da criança.'
-== alternativa cortada
-pc-pb-2021-delegado #46 ' período. caberia concessão de liberdade provisória mediante o pagamento de fiança arbitrada pelo delegado. admite-se liberdade provisória mediante o pagamento de fiança arbitrada pelo juiz independentemente de oitiva do'
+a-tc-df-13-tecnico-61b00 #26 ' lei federal a respeito do mesmo tema, contrariando algumas das determinações da lei distrital, essa lei distrital deverá ser inteiramente revogada, haja vista o seu caráter suplementar e a superveniência de lei federal.'
+a-unipampa-13-11134 #63 'entes. O Homo sapiens sapiens originou-se na África e difundiu-se pelo mundo por uma série de ondas migratórias, atravessando o estreito de Bering e atingindo o continente americano, há quinze mil anos antes do presente.'
+a-mec-14-temporario-74255 #5 ' O termo “porque” (R.19) poderia, sem prejuízo para a correção gramatical e o sentido do texto, ser substituído por por que.'
+a-ebc2011-9b3b0 #5 ' A substituição da expressão “acerca do” ( R .2) por em cerca do manteria a correção gramatical do período.'
+a-mpu-13-2-c21 #66 '. Se a função de confiabilidade com base na qual foi projetado um componente de máquina for dada por em que t é dado em horas, a probabilidade de que esse componente tenha falhado até as 3.000 horas de operação é de 50%.'
+a-bacen-13-analista-tecnico-8f8c6 #2 'rma verbal “entrar” (R.6), seria mantida a correção gramatical do texto caso a combinação da preposição em com o artigo o fosse empregada apenas no primeiro núcleo — “no parlamento” —, sendo suprimida nos demais núcleos.'
+a-ancine-13-7874b #10 'Com base nos aspectos linguísticos do texto, julgue os itens que se seguem. A substituição do vocábulo “onde” (R.14) por em que manteria a correção gramatical e o sentido original do texto.'
+a-bacen-13-analista-tecnico-c6 #6 'rma verbal “entrar” (R.6), seria mantida a correção gramatical do texto caso a combinação da preposição em com o artigo o fosse empregada apenas no primeiro núcleo — “no parlamento” —, sendo suprimida nos demais núcleos.'
+a-bacen-13-analista-tecnico-c3 #8 'rma verbal “entrar” (R.6), seria mantida a correção gramatical do texto caso a combinação da preposição em com o artigo o fosse empregada apenas no primeiro núcleo — “no parlamento” —, sendo suprimida nos demais núcleos.'
+a-anac-12-c4 #81 'ação, confirmada a comunicação estabelecida entre a aeronave e o Centro, o piloto poderá manter o sistema ativado, não sendo mais necessário manter a escuta, pois o sistema SELCAL automaticamente satisfaz esse requisito.'
+a-unipampa-13-edcc3 #112 'ecutivos. No projeto de uma barra ideal submetida a esforços axiais, pode-se calcular a seção transversal para que a barra não entre em colapso com a base apenas pelo esforço axial máximo e o momento de inércia da barra.'
+a-seduc-am2011-9e1a4 #82 ' em equipe, julgue os itens subsequentes. O retardamento ou a não realização de ato de ofício constitui ato ímprobo e viola regra deontológica, além de ser causa de de grave dano moral aos usuários dos serviços públicos.'
+a-pc-al-21-c2 #110 'e Alagoas, das Autarquias e das Fundações Públicas Estaduais), julgue os itens a seguir. Considera-se regularmente investido em cargo público aquele que, mesmo não tendo sido empossado, entre em exercício no prazo legal.'
+a-correios2011-97925 #81 'altere a base de cálculo do imposto territorial rural, visando aumento de sua alíquota, deve ser publicada e promulgada até o último dia útil do exercício, para que entre em vigor no primeiro dia útil do ano subsequente.'
+== verso ou tabela
+a-cnj-12-c10 #67 'dade do tempo gasto (t, em meses) para se analisar um processo em determinada vara civil. Com relação essa função, julgue os itens seguintes. O tempo médio para se avaliar sequencialmente 10 processos é superior a 1 ano.'
+a-aneel2010-c7 #92 'esa apresenta lucro líquido que deve ser transferido para o balanço patrimonial, grupo patrimônio líquido, para fins de destinação nos termos da legislação em vigor e de possíveis disposições estatutárias ou contratuais.'
+a-cnj-12-c10 #68 'sponde à função densidade de probabilidade do tempo gasto (t, em meses) para se analisar um processo em determinada vara civil. Com relação essa função, julgue os itens seguintes. A curtose da distribuição é maior que 5.'
+a-cnj-12-c10 #69 'a se analisar um processo em determinada vara civil. Com relação essa função, julgue os itens seguintes. A probabilidade de um processo, escolhido ao acaso, demorar mais de dois meses para ser analisado é superior a 0,4.'
+a-aneel2010-c7 #90 'X9, apresentava, no encerramento do exercício, os saldos da tabela acima, julgue os itens de 89 a 92. Do confronto entre as receitas e despesas do período em questão, constata-se que a empresa teve prejuízo de R$ 15.000.'
+a-cnj-12-c10 #70 'se analisar um processo em determinada vara civil. Com relação essa função, julgue os itens seguintes. A probabilidade de um processo, escolhido ao acaso, demorar menos de três meses para ser analisado é superior a 0,99.'
+a-aneel2010-c7 #91 ' da tabela acima, julgue os itens de 89 a 92. O seguro contratado pela empresa em 31 de janeiro de X9, com validade por um ano, pelo valor de R$ 1.200, está adequadamente representado nas contas do balancete apresentado.'
+a-cnj-12-c10 #66 'robabilidade do tempo gasto (t, em meses) para se analisar um processo em determinada vara civil. Com relação essa função, julgue os itens seguintes. Cada processo demora, em média, pelo menos 1,5 mês para ser analisado.'
+== comando partido
+a-see-al-13-de581 #4 'A amplitude de suas funções coloca-o em relação 7 direta e permanente com diferentes áreas de atuação da unidade Em “mais do que” (R.1), a eliminação do termo “do” prejudicaria a correção gramatical do período.'
+a-depen-13-c8 #106 'om relação às políticas de educação e trabalho no âmbito do sistema penitenciário, julgue os próximos itens. os O sistema prisional é contemplado apenas pela educação básica na modalidade de educação de jovens e adultos.'
+a-correios2011-74b3f #64 'ns de A previdência social é a política social que provê o atendimento das necessidades básicas, traduzidas em proteção à família, à maternidade, à infância, à adolescência, à velhice e à pessoa portadora de deficiência.'
+a-seduc-am2011-3b0e1 #92 'ansformação do processo avaliativo em notas ou conceitos deve assumir mais uma função de punição, castigo ou enaltecimento do aluno do que a informação sobre os percursos vivenciados no processo de ensino e aprendizagem.'
+a-fub-2013-c2 #99 's de software, é correto afirmar que seus requisitos podem ser utilizados como parte de um contrato para a implementação do sistema, portanto eles devem apresentar as suas funcionalidades de forma completa e consistente.'
+a-bacen-13-analista-tecnico-c3 #16 'por “Mas” (R.5), identificam-se as causas No segmento “mas foi o que lhe restou” (R.2), a referência do pronome “o” é a expressão nominal “uma loja de sapatos” (R.1), e a do pronome “lhe” é o substantivo “gerente” (R.1).'
+a-trt21rn2010-c5 #94 'Acerca de microfilmagem aplicada aos arquivos, julgue os itens de A lei que regulamenta a microfilmagem de documentos oficiais no Brasil foi concebida em decorrência da Lei de Arquivos brasileira.'
+a-unipampa-13-f0836 #82 'alicerces, muros de arrimo, pavimentação de pisos rústicos e, algumas vezes, para revestimento de paredes, indicando-se, preferencialmente, nesses casos, as pedras porosas, que são mais homogêneas que as duras e pesadas.'
+a-sesdf-multidisciplinar2010-fb511 #38 'Com relação à mortalidade materna no Brasil, julgue os itens de Eclâmpsia, hemorragias, infecção puerperal e aborto são causas diretas de morte materna.'
+a-unipampa-13-edcc3 #118 ' relação às propriedades e às características dos aços estruturais, é correto afirmar que quanto maior for o teor de carbono no aço, maior será seu limite de resistência a tração e, consequentemente, mais tenaz ele será.'
+a-mcti-12-9a5a8 #108 'Com relação à ética no serviço público, julgue os itens de Na moralidade administrativa, a conduta dos servidores públicos baseia-se nos valores subjacentes à atividade estatal.'
+a-anp-12-c7 #101 'e, entre outros. Acerca desse assunto, julgue os itens de Os perfis de ressonância magnética usam o tempo de relaxação dos spins após a passagem do magneto. Esse tempo é proporcional ao tamanho dos poros do reservatório.'
+a-mcti-12-03145 #108 'Com relação à ética no serviço público, julgue os itens de Na moralidade administrativa, a conduta dos servidores públicos baseia-se nos valores subjacentes à atividade estatal.'
+a-suframa-13-394da #7 'stas florestas (...) em fevereiro de 1541” (R.4-7) seja reescrito da seguinte forma: Orellana deixou Quito, no Equador, em fevereiro de 1541, em busca de vastas florestas de canela e da lendária cidade do ouro El Dorado.'
+== fórmula perdida
+a-saeb-12-sei-91a41 #108 '⎛ 2 2 ⎞ ⎛ x ⎞\nobtida pelo produto das matrizes ⎜ ⎟ e ⎜ ⎟ .\n⎝ 2 2 ⎠ ⎝ y ⎠ A imagem de um vetor por meio da função T pode ser obtida por meio de uma rotação.'
+a-saeb-12-sei-91a41 #110 '⎛ 2 2 ⎞ ⎛ x ⎞\nobtida pelo produto das matrizes ⎜ ⎟ e ⎜ ⎟ .\n⎝ 2 2 ⎠ ⎝ y ⎠ Para quaisquer números reais x e y, o vetor T(x, y) tem o dobro do comprimento do vetor (x, y).'
+a-tre-ms-12-c2-2 #69 '8!) × (7!) / 2! × 2! × 3! 24 8 7 3 ⎛ ⎞ ⎛ ⎞ ⎛ ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 8 ⎠ ⎝ 7 ⎠ ⎝ 3 ⎠ ⎛ 8 ⎞ ⎛ 7 ⎞ ⎛ 3 ⎞ ⎛ 3 ⎞ ⎛ 3 ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 2 ⎠ ⎝ 2 ⎠ ⎝ 1 ⎠ ⎝ 1 ⎠ ⎝ 1 ⎠ ⎛ 9 ⎞ ⎛ 8 ⎞ ⎛ 7 ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 3 ⎠ ⎝ 2 ⎠ ⎝ 2 ⎠'
+a-camara2012-f94d2 #83 ' as regras relativas à execução do orçamento dispostas na Lei n.º 4.320/1964, julgue os itens subsequentes com base nas informações apresentadas. A despesa de pessoal só poderá ser liquidada após o seu efetivo pagamento.'
+a-camara2012-f94d2 #85 'Lei n.º 4.320/1964, julgue os itens subsequentes com base nas informações apresentadas. Como se trata de despesa de pessoal — de caráter interno à entidade, portanto —, essa despesa pode ser realizada sem prévio empenho.'
+a-saeb-12-sei-91a41 #109 '⎛ 2 2 ⎞ ⎛ x ⎞\nobtida pelo produto das matrizes ⎜ ⎟ e ⎜ ⎟ .\n⎝ 2 2 ⎠ ⎝ y ⎠ A função T possui mais de um autovalor.'
+a-camara2012-f94d2 #84 ', julgue os itens subsequentes com base nas informações apresentadas. No momento em que a despesa de pessoal for empenhada, será criada uma obrigação de pagamento para o Estado, pendente ou não de implemento de condição.'
+a-anp-12-c9 #68 'de regressão linear por mínimos quadrados ordinários (MQO), julgue os seguintes itens. Considerando o resultado da estatística \x19 do modelo MQO, os valores obtidos são inconsistentes sob a presença de heterocedasticidade.'
+== caderno sem espaço entre as palavras
+a-seduc-am2011-16516 #109 'ro diretamenteàfrentedofeixeincidente. Apartirdessasinformaçõeseacercadasleisfísicasbásicas,julgue ositenssubsecutivos. Sealargura a dafendaforodobrodocomprimentodeondada luz λ, haveráumafranjaescuranoanteparoem 2 =30 o.'
+a-correios2011-3d2e0 #88 'têm surgido para viabilizar as chamadas de voz pela rede mundial de computadores. Nesse contexto, o SIP (session initiationprotocol)éusadoparacriar,modificar e terminar sessões,comoaschamadastelefônicasatravésdaInternet.'
+a-mpu-13-2-c5 #51 'mentação em determinado estado, e os respectivoshistogramasdasdistribuiçõesdosvaloresXeY.Com basenessasinformações,julgueositensaseguir. AdistribuiçãodeXapresentouassimetriapositiva,enquanto adeYexibiuassimetrianegativa.'
+a-pefo-al-13-c10 #120 'poçodepotencialunidimensionalinfinito,descritopelaenergiapotencialU(x),dadaporU=0para0>x>L eU÷4,parax<0ex>L,julgueositensaseguir. ParaumpoçoU(x)delarguraLfixa,aseparaçãoentreaenergiadedoisestadosconsecutivosésempreigual.'
+a-pefo-al-13-c10 #51 'cas, que podem ser consideradas precursoras da cosmologia antiga. Com base no pensamento e na física aristotélicos,julgueositensseguintes. Todomovimentorequerummotorinternoouexterno,oqual podeseridentificadocomasuacausa.'
+a-banco-da-amazonia-12-c10 #75 'esenvolvido combase no sistema operacional UNIX, foi substituído pelo OS X, que se baseia em novo paradigma,caracterizando-sepelaausênciadeumalinhade comando, isto é, trata-se de um sistema operacional unicamentegráfico.'
+a-banco-da-amazonia-12-c10 #114 'çãocoletiva.Quandotaismedidasdeproteçãocoletiva foremtecnicamenteinviáveisouinsuficientesparacontrolaros riscos, devem ser adotados equipamentos de proteção individual específicos e adequados às atividades desenvolvidas.'
+a-banco-da-amazonia-12-c10 #78 'Acercadosmicrocomputadores,julgueositensqueseseguem. Atécnicadepipelineaumentaacapacidadedeprocessamento deummicrocomputador,aopermitirasobreposiçãotemporal dasdiversasfasesdaexecuçãodeinstruções.'
+a-seduc-am2011-357dd #90 'Com relação a geometria plana, espacial e analítica, julgue os próximositens. EmumsistemadecoordenadascartesianasortogonaisxOy,as retas de equações x + 5y ! 7 = 0 e 3x + 15y + 2 = 0 são paralelas.'
+a-see-al-13-c7 #102 ' El término “su” (R.12) está empleado como pronombre demostrativo.'
+a-pefo-al-13-c10 #73 'ções\n⎛2πt⎞ ⎛2πt⎞ parametrizadas: x(t)=4cos⎜ ⎟; y(t)=4sen⎜ ⎟;z(t)=0;em\n⎝30⎠ ⎝30⎠ quetrepresentaotempoemsegundos,julgueositensseguintes. Ovetorquedeterminaataxadevariaçãoespacialnotempoé igualtantonascoordenadasxquantoemy.'
+a-seduc-am2011-bacea #104 'xtosI,IIyIII. Escorrectoinferirdelostrestextosque,segúnelautor,las personas deberían escribir “coscientemente” en lugar de “conscientemente”,porquelaprimeraformaseajustamásala maneracomosepronuncianormalmenteestapalabra.'
+a-seduc-ce-13-c11 #35 'sdosnúmeroscorrespondentesàsidadesdesses4 alunossãodivisíveispor7. Osnúmeroscorrespondentesàsidadesdesses4alunosformam umaprogressãoaritmética. Oalunomaisnovotemmaisde15anosdeidade. Todosos4alunostêmmenosde20anosdeidade.'
+a-see-al-13-c9 #95 '×10-19C,avelocidadedaluzc,iguala1×108m/sea constante de Planck h, igual a 6,63×10-34 J.s, julgue os itens subsecutivos. Considerando-se g₀ =2,0V,omáximocomprimentodeonda daluzincidentenaplacaestaránaregiãodoultravioleta.'
+== enunciado curto
+a-cbm-ce-13-soldado-64c29 #91 ' corrente máxima estabelecida, a temperatura das barras aumenta, fazendo que elas se dilatem. Em seguida, a mola expande-se, desligando o circuito. Considerando as figuras e as informações acima, julgue os itens de a 93.'
+== palavras coladas
+a-sesa-es-13-c48 #55 'ão das plaquetas na fase inicial de formação do trombo. A atividade antiplaquetária do ácido acetilsalicílico decorre da acetilação reversível da enzima ciclo-oxigênase, redundando em aumento da síntese de tromboxane A2.'
+a-seduc-am2011-faca3 #118 'adamente, entre 10⁴ (vermelho) e 10²⁰ (violeta), julgue o tem abaixo. Caso a luz esteja se propagando no vácuo, seu comprimento de onda será o mesmo ao longo de todo o espectro, apesar de as frequências serem diferentes.'
+a-sesa-es-13-c38 #70 'as emissões otoacústicas. exame otorrinolaringológico básico; audiometria tonal e vocal; vectoeletronistagmografia. exame otorrinolaringológico básico; audiometria tonal e vocal; potenciais evocados do tronco encefálico.'
+a-mpu-13-2-c16 #115 'ção e transporte de poluentes orgânicos persistentes, decidiram banir a produção e utilização de diclorodifeniltricloretano (DDT), considerando a sua elevada toxidade para o meio ambiente e os riscos para a saúde humana.'
+a-sesa-es-13-c60 #60 'ente lenta do nistagmo, de acordo com a projeção vetorial, considerando a influência da direção, e permitir a avaliação do nistagmo oblíquo resultante da estimulação dos canais semicirculares verticais à prova rotatória.'
+a-sesa-es-13-c6 #64 'ivo e sem efetividade. Os dispositivos empregados para retenção da língua e posicionamento mandibular são efetivos para o tratamento da apneia obstrutiva do sono , sendo bem tolerados pelo paciente, ao contrário do CPAP.'
+a-sesa-es-13-c5 #55 'em contraste de cavidade oral; biópsia incisional da lesão de língua exame físico; videonasofaringolaringoscopia; tomografia computadorizada com contraste de cavidade oral e pescoço; biópsia excisional da lesão de língua'
+a-tj-al-12-servidor-c13 #46 'zação. Caso se verifique, após exame específico, que a dosagem de ácido delta aminolevulínico na urina do paciente é superior a 5mg/g, o resultado será patognomônico de intoxicação por metal pesado de origem ocupacional.'
+a-depen-13-c4 #66 'bjetivo de reabilitar a mastigação e a oclusão. A respeito desse tema, julgue os itens subsequentes. O dimetilaminoetilmetacrilato (DMAEMA) é uma amina ativadora presente na formulação de resinas compostas fotoativáveis.'
+a-unipampa-13-fdbcf #108 'sultados dos exames indicam hiperplasia endometrial cística/piometra aberta em fase inicial, devendo o animal ser submetido a uma ovariosalpingohisterectomia, seguida de terapia antibiótica e anti-inflamatória sistêmica.'
+a-sesa-es-13-c47 #54 'l, assinale a opção correta. ciclosporina,corticoide, infliximabe metotrexate,corticoide, ciclofosfamida metotrexate, corticoide, gamaglobulina ciclosporina, corticoide, etanercepte tracolimus, metotrexate, gamaglobulina'
 == palavras partidas
+a-telebras-13-c11 #116 'formada z do sistema. Com base nessas informações, julgue os itens a seguir. Se for submetido a uma excitação de entrada do tipo degrau unitário, o sistema em questão não apresentará resposta finita em regime permanente.'
+a-tce-ro-19-c5 #27 'e quando x = 4. A produtividade marginal do insumo é sempre positiva. No lucro máximo, a receita marginal é superior a 100 unidades monetárias. No lucro máximo, a distância entre a receita total e o custo total é mínima.'
+a-tce-ro-19-c5 #22 'dos dois bens. será estimulado a aumentar o consumo do bem y via efeito substituição. será estimulado a aumentar o consumo do bem y via efeito renda. não alterará o consumo do bem y. terá aumento em sua função utilidade.'
+a-fnde-12-c1 #29 'divisores em comum, para que todos os presentes recebam a mesma quantidade de fatias do bolo, o número correspondente à menor quantidade de fatias que o bolo deverá ser repartido é o mínimo múltiplo comum (mmc) de x e y.'
 tc-df-26-analista #79 'n×0,9 n\nx i x i\nx ̅ = ∑ + ∑\nn n\ni=1 i=n×0,9 + 1\n100 70\nx ̅ > 0,9 × n × +0,1 × n × = 97.\nn n\nLogo, x ̅ > 97. O desvio padrão dos preços observados no levantamento é igual a R$ 130.'
+a-tce-ro-19-c5 #21 'nidades do bem x e 20 unidades do bem y. 10 unidades do bem x e 10 unidades do bem y. 15 unidades do bem x e 15 unidades do bem y. 20 unidades do bem x e 15 unidades do bem y. 20 unidades do bem x e 20 unidades do bem y.'
+a-tj-am-19-servidor-c7 #90 'gue a distribuição normal padrão e que o modelo apresenta coeficiente de determinação R² igual a 85%. Com base nessas informações, julgue os itens que se seguem. O intercepto do referido modelo é igual ou superior a 0,8.'
+a-telebras-13-c11 #115 ' z por meio da expressão z = e sT. A transformação efetuada permite a obtenção da transformada z do sistema. Com base nessas informações, julgue os itens a seguir. No plano z, há, nesse sistema, um polo simples em z = 1.'
+a-tj-am-19-servidor-c7 #86 'y segue a distribuição normal padrão e que o modelo apresenta coeficiente de determinação R² igual a 85%. Com base nessas informações, julgue os itens que se seguem. O erro aleatório ε segue a distribuição normal padrão.'
+== alternativa cortada
+a-sesa-es-13-c50 #61 ' colo uterino, anal, peniano, orofaringe e pele. A Agencia Nacional de Vigilância Sanitária (ANVISA) recomenda que todos os meninos e homens entre nove e vinte e seis anos de idade recebam a vacina quadrivalente contra o'
+a-saeb-12-semainema-c1-7 #77 'erados becape. à adoção, nos receptores de GPS, de um sistema mais preciso, conhecido como dGPS. à remoção de distorção proposital dos sinais dos satélites. ao lançamento de novos satélites na constelação de satélites do'
+a-sesa-es-13-c31 #53 ' 19. CADASIL não evolui para uma demência vascular. CADASIL e doença de Biswanger são espectros diferentes da mesma doença, sendo esta última mais frequente em idosos. a migraina com aura é a que mais se correlaciona com'
+a-tj-ce-13-servidor-c4 #42 'mento de qualquer implantação de sistema viário deve ser precedido da elaboração e aprovação do EIA-RIMA. O licenciamento de linhas de transmissão de energia elétrica acima de 230 KV dependem da elaboração e aprovação do'
+a-mpe-pi-12-promotor-9b640 #56 ' por resolução específica aprovada pelo TSE para participação obrigatória da justiça eleitoral. De acordo com o Código Eleitoral, as citadas eleições serão realizadas sob a presidência de juiz eleitoral e fiscalização do'
+a-tj-ce-13-servidor-c6-2 #28 ' indisponibilizar O remetente tem como saber se o destinatário de sua mensagem, ele o fez. É possível utilizar assinatura digital e criptografar uma mensagem lida por quem não for o seu destinatário, de modo a garantir a'
+a-trf2-12-juiz-9b640 #76 'entar sobre a separação das instâncias. Segundo a jurisprudência do STF, não há, entre o Estado e a OAB, relação de hierarquia; todavia, o Estado poderá realizar o controle de finalidade das atividades desenvolvidas pela'
+a-sesa-es-13-c65 #41 'da pela bactéria Treponema pallidum, que pode atingir qualquer tecido ou órgão e tende a evoluir cronicamente. O conjunto de anti-inflamatórios popularmente conhecido como coquetel melhorou o prognóstico para doentes com'
+a-mpe-to-12-promotor-9b640 #44 'os de entidades governamentais ou de caráter público. Todavia, o consumidor não poderá socorrer-se de tal medida para obter informações mantidas em banco de dados de pessoas jurídicas de direito privado, como é o caso da'
+a-mpe-to-12-promotor-9b640 #69 'lgada, analítica, histórica e rígida. Poder constituinte derivado decorrente é o poder que os entes da Federação (estados, DF e municípios) têm de estabelecer sua própria organização fundamental, nos termos impostos pela'
+a-tj-ce-13-servidor-c13 #77 '. Todos os estabelecimentos onde haja trabalhadores devidamente registrados devem elaborar e implantar o O empregador deve designar o técnico em edificações mais experiente de sua empresa para participar da elaboração do'
+a-tj-ce-13-servidor-c6-3 #32 ' segurança da informação das organizações. Elicitar e identificar riscos fazem parte da fase Plan — estabelecer o SGSI —, ao passo que analisar e avaliar os riscos devem ser realizados na fase Do — implementar e operar o'
+a-tj-pi-13-notarios-f8a8d #36 'para proteger direito líquido e certo, caso haja outra ação específica para impugnar a decisão jurisdicional. O STJ tem competência originária para julgar ação de mandado de segurança contra ato ou decisão do plenário do'
+a-mpe-to-12-promotor-9b640 #56 'cituro. ação popular, mandado de segurança, ação de usucapião, ação demarcatória e ação de divisão. conflitos de competência, execução de obrigação de fazer, inventário, procedimentos especiais de jurisdição voluntária e'
+== alternativa vazia ou repetida
+a-tj-ro-2012-c16 #23 'mes das 21 pessoas foram colocados em uma urna e retirados os 7, um a um. Se os 5 primeiros jurados foram do sexo masculino, então a probabilidade de pelo menos uma mulher ser jurado naquela sessão será igual a . . . . .'
+a-sesa-es-13-064bf #21 'guardam em uma sala de espera de um ambulatório para serem atendidos. A probabilidade de o primeiro paciente atendido ser mulher e de, após a saída desta, o segundo paciente atendido também ser mulher é igual a . . . . .'
+a-tj-ro-2012-c16 #38 ' Se F(x) = 3x³ ! 2x + 1 e , em que i é tal que i² = !1, então F(θ) é igual a . . . . .'
+a-tj-ro-2012-c3 #21 'o /etc/fstab , para o sucesso da //192.168.1.5/FINANCEIRO /mnt/samba xfs //192.168.1.5/FINANCEIRO /mnt/samba nfs //192.168.1.5/FINANCEIRO /mnt/samba //192.168.1.5/FINANCEIRO /mnt/samba //192.168.1.5/FINANCEIRO /mnt/samba'
+a-seduc-ce-13-c5 #48 ' Para que o trabalho realizado pelas forças de atrito que atuam em cada um dos blocos seja igual, a relação entre os coeficientes de atrito dos blocos deve corresponder a . . . . .'
+a-tj-ro-2012-c20 #34 'o ponto de partida e gestão democrática. igualdade de condições e liberdade ou autonomia. qualidade política em detrimento da técnica e gestão democrática. igualdade de condições no ponto de partida e gestão democrática.'
