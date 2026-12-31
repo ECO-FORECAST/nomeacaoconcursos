@@ -46,6 +46,7 @@ def pede():
         if a not in L:C['fora da lista: '+a]+=1;return
         if str(n) not in P.setdefault(a,{}):P[a][str(n)]=m;C[m]+=1;ex and EX.setdefault(m,[]).append(f'{a} #{n} {ex[:220]!r}')
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set()
+    AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set()
     if os.path.exists('questoes/numeros.json'):
         for a in json.load(open('questoes/numeros.json')):
             if a in L and not os.path.exists(f'questoes/{a}.json') and str(FE.get(a,{}).get('e','')).startswith('sobrou'):poe(a,0,'faltam questões: a prova toda')
@@ -66,6 +67,9 @@ def pede():
         if a[:2]=='a-' and a not in CF:
             for q in I:
                 if q.get('im'):poe(a,q['n'],'recorte a conferir')
+        if a not in AL:
+            for q in I:
+                if q.get('im') and q.get('o'):poe(a,q['n'],'alternativas do recorte')
         cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
         for q in I:
             if cola and not q.get('im') and a[:2]=='a-':poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
@@ -149,6 +153,18 @@ def abre(f,parte=None):
         return I,RC,''
     import verbena
     I,_=verbena.uma(f);NA=provas.NA[0];_,RC=verbena.prova('/tmp/pdf.pdf',len(I),NA);return I,RC,''
+LET=re.compile(r'^\W{0,2}([A-Ea-e])(?:\W{0,2}$|\)|\s|\W\s)')
+def letras(tr,PG):
+    """letras das alternativas que aparecem no começo das linhas do recorte"""
+    V=set()
+    for pg,x0,y0,x1,y1 in tr or []:
+        for _,l in provas.linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1]):
+            for w in l:          # alternativas lado a lado também contam
+                m=re.fullmatch(r'\(([A-E])\)',w[4])
+                if m:V.add(m[1])
+            m=LET.match(' '.join(w[4] for w in l));m and V.add(m[1].upper())
+    return V
+def inteiro(tr,PG,NA):return bool({'ABCDE'[NA-1]}&letras(tr,PG))
 def vao(RC,x,so=0):
     """do começo da questão x até o começo da seguinte, para quando o trecho do leitor ficou curto"""
     A,B=(RC[0].get(x) or RC[1].get(x)),(RC[so].get(x+1) or RC[1].get(x+1))
@@ -181,7 +197,7 @@ def le(i,n):
                 I,RC,lj=abre(f,pt);ME=any(q.get('o') for q in I);J={q['n']:q for q in I};no={q['n'] for q in json.load(open(f'questoes/{a}.json'))['itens']} if os.path.exists(f'questoes/{a}.json') else set()
                 A={int(x):m for x,m in P[a].items() if int(x)}
                 if '0' in P[a]:A.update({q:'falta' for q in J if q not in no and q not in A})
-                ju=f['_k'] in 'am' and tem_just();PG=provas.palavras('/tmp/pdf.pdf') if ju else None
+                ju=f['_k'] in 'am' and tem_just();PG=provas.palavras('/tmp/pdf.pdf') if ju or ME else None
                 if lj:r['limpo']=lj;r['pgs']={x:v for x,v in RC[2].items()}
                 pasta=f'saida/img/{a}';NA=provas.NA[0]
                 for x,m in A.items():
@@ -204,6 +220,12 @@ def le(i,n):
                         elif tr and z['tx']:z['tv']=1          # o comando fica em texto, em cima do recorte
                         if not tr:r.setdefault('just',[]).append(x)
                     d=None
+                    if ME and not inteiro(tr,PG,NA):          # o recorte tem de mostrar até a última alternativa
+                        v=next((v for v in(vao(RC,x,0),vao(RC,x,1)) if v and inteiro(v,PG,NA)),None) if not alheio and not ju else None
+                        if v:tr=v;r.setdefault('alt',[]).append(x)
+                        else:r.setdefault('semalt',[]).append(x)
+                        if m=='alternativas do recorte' and not v:continue
+                    elif m=='alternativas do recorte':r['ok']=r.get('ok',0)+1;continue
                     if tr:
                         try:d=provas.imagem('/tmp/pdf.pdf',tr,f'{pasta}/{x}.webp')
                         except Exception as e:r['ie']=repr(e)[:120]
@@ -259,10 +281,11 @@ def aplica():
                 if z['o'] is None:z.pop('o')
                 E[n]=z;vt+=1;O.append(f'{a} #{n} | voltou em texto, falta o recorte ({m}) {str(R.get(a,{}).get("e",""))[:160]}')
             elif n and n not in E:O.append(f'{a} #{n} | AINDA FALTA ({m}) {str(R.get(a,{}).get("e",""))[:200]}')
-            if a in R and m!='recorte a conferir':FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
+            if a in R and m not in('recorte a conferir','alternativas do recorte'):FT[f'{a}#{n}']=FT.get(f'{a}#{n}',0)+1
         if not E:continue
         json.dump({**J,'itens':[E[n] for n in sorted(E)]},open(s,'w'),ensure_ascii=False,separators=(',',':'))
     CF=set(json.load(open('robo/conserta_ok.json'))) if os.path.exists('robo/conserta_ok.json') else set();CF|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};OL={a:r.pop('olha') for a,r in R.items() if r.get('olha')};open('robo/conserta_olha.txt','w').write('\n\n'.join('### '+a+'\n'+'\n'.join(x) for a,x in OL.items())) if OL else 0;json.dump(sorted(CF),open('robo/conserta_ok.json','w'),indent=0)
+    AL=set(json.load(open('robo/conserta_alt.json'))) if os.path.exists('robo/conserta_alt.json') else set();AL|={a for a,r in R.items() if not r.get('e') and not r.get('olha')};json.dump(sorted(AL),open('robo/conserta_alt.json','w'),indent=0)
     json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
     er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
     open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))
