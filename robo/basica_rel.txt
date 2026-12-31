@@ -1,4 +1,4 @@
-2190 provas completadas com o caderno básico; 157 sem par
+2211 provas completadas com o caderno básico; 142 sem par
 pc-pb-2021-delegado | Delegado de Polícia Civil | começa na 21 | a-pc-pb-21-500cd: GABARITO DEFINITIVO - CONHECIMENTO GERAIS PARA O CARGO DE DELEGADO; a-pc-pb-21-5cbed: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 14 A 17; a-pc-pb-21-30ade: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE AGENTE DE INVESTIGAÇÃO; a-pc-pb-21-c0b79: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS DE 4 A 13; a-pc-pb-21-99be0: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA O CARGO DE ESCRIVÃO DE POLÍCIA
 pgm-ms-19-procurador | Procurador do Município | começa na 8 | nenhum caderno básico no site
 tc-df-20-procurador-p2 | Procurador do Ministério Público de Contas | começa na 71 | nenhum caderno básico no site
@@ -47,25 +47,10 @@ a-seed-se-25-professor-c3 | Professor de Educação Básica, Grupo I, Ensino Fun
 a-seed-se-25-professor-c11 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c1 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c15 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
+a-seed-se-25-professor-c10 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c12 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c8 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
 a-seed-se-25-professor-c13 | Professor de Educação Básica, Grupo I, Ensino Fund | começa na 41 | nenhum caderno básico no site
-a-ihb-df-18-c3 | Médico, Emergência | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c2 | Médico, Cirurgia do Trauma | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c7 | Técnico de Enfermagem | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c1 | Enfermeiro | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c6 | Médico, Nefrologia | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c4 | Médico, Anestesiologista | começa na 31 | nenhum caderno básico no site
-a-ihb-df-18-c5 | Médico, Clínica Médica | começa na 31 | nenhum caderno básico no site
-a-sesau-al-21-c50 | Terapeuta Ocupacional | começa na 51 | a-sesau-al-21-c6ae7: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL MÉDIO; a-sesau-al-21-281cb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
-a-sesau-al-21-c8 | Fonoaudiólogo | começa na 51 | a-sesau-al-21-c6ae7: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL MÉDIO; a-sesau-al-21-281cb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
-a-tce-es-12-auditorcontroleexterno-c4 | Auditor | começa na 91 | nenhum caderno básico no site
-a-tce-es-12-auditorcontroleexterno-c1 | Auditor | começa na 91 | nenhum caderno básico no site
-a-ebserh-18-assistencial-c41 | Fonoaudiólogo | começa na 41 | a-ebserh-18-assistencial-48885: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL MÉDIO; a-ebserh-18-assistencial-e5ce9: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL SUPERIOR
-a-ebserh-18-assistencial-c43 | Pedagogo | começa na 41 | a-ebserh-18-assistencial-48885: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL MÉDIO; a-ebserh-18-assistencial-e5ce9: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL SUPERIOR
-a-ebserh-18-assistencial-c49 | Terapeuta Ocupacional | começa na 41 | a-ebserh-18-assistencial-48885: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL MÉDIO; a-ebserh-18-assistencial-e5ce9: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL SUPERIOR
-a-ebserh-18-assistencial-c44 | Profissional de Educação Física | começa na 41 | a-ebserh-18-assistencial-48885: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL MÉDIO; a-ebserh-18-assistencial-e5ce9: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL SUPERIOR
-a-ebserh-18-assistencial-c48 | Tecnólogo em Radiologia | começa na 41 | a-ebserh-18-assistencial-48885: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL MÉDIO; a-ebserh-18-assistencial-e5ce9: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS DE NÍVEL SUPERIOR
 a-pref-cachoeiro-24-c21 | Psicólogo | começa na 61 | a-pref-cachoeiro-24-63f74: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 1, 2, 6, 9 AO 20; a-pref-cachoeiro-24-7d4da: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 3, 4, 5, 7 E 8; a-pref-cachoeiro-24-f19fb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 23 AO 26
 a-pref-cachoeiro-24-c22 | Terapeuta Ocupacional | começa na 61 | a-pref-cachoeiro-24-63f74: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 1, 2, 6, 9 AO 20; a-pref-cachoeiro-24-7d4da: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 3, 4, 5, 7 E 8; a-pref-cachoeiro-24-f19fb: GABARITO DEFINITIVO - CONHECIMENTOS GERAIS PARA OS CARGOS 23 AO 26
 a-ifb2010-c12 | Cargo a ler | começa na 51 | a-ifb2010-cb1b7: Gabarito Definitivo - Conhecimentos Básicos NS - Tipo I; a-ifb2010-4f4d6: Gabarito Definitivo - Conhecimentos Básicos NM - Tipo I
@@ -77,7 +62,6 @@ a-sebrae-25-pse-1-c2 | Analista Técnico II, Universidade Corporativa Sebr | com
 a-sebrae-25-pse-1-c1-3 | Analista Técnico II, Auditoria Interna | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
 a-sebrae-25-pse-1-c2-3 | Analista Técnico II, Universidade Corporativa Sebr | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
 a-sebrae-25-pse-1-c1-4 | Analista Técnico II, Auditoria Interna | começa na 16 | a-sebrae-25-pse-1-9ee48: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 4; a-sebrae-25-pse-1-97305: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 2; a-sebrae-25-pse-1-7513e: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 1; a-sebrae-25-pse-1-fe4ca: GABARITO DEFINITIVO – CONHECIMENTOS GERAIS PARA OS PERFIS 1 E 2 - TIPO 3
-a-seduc-pi-25-professor-c4 | Professor da Educação Básica - Disciplina: Espanho | começa na 31 | nenhum caderno básico no site
 a-fub-22-c14 | Técnico em Assuntos Educacionais | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-fub-22-c16 | Técnico de Tecnologia da Informação | começa na 51 | a-fub-22-c161: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA O CARGO 161; a-fub-22-9963d: GABARITO DEFINITIVO - CONHECIMENTOS ESPECÍFICOS PARA OS CARGOS 15 E 17; a-fub-22-b0167: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS DE NÍVEL SUPERIOR
 a-pc-df-24-adm-c17-2 | Analista de Apoio às Atividades Policiais Civis, A | começa na 51 | a-pc-df-24-adm-0ee99: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS (EXCETO 1, 2, 3, 7 E 17); a-pc-df-24-adm-b6a6a: GABARITO DEFINITIVO - CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3 E 7
@@ -147,6 +131,7 @@ a-depen-20-c4 | Especialista Federal em Assistência à Execução Pen | começa
 a-depen-20-c2 | Especialista Federal em Assistência à Execução Pen | começa na 41 | nenhum caderno básico no site
 a-tcu2011-c3 | Auditor Federal de Controle Externo, Apoio Técnico | começa na 101 | nenhum caderno básico no site
 a-tcu2011-c2 | Auditor Federal de Controle Externo, Controle Exte | começa na 101 | nenhum caderno básico no site
+a-tcu2011-c1 | Auditor Federal de Controle Externo, Controle Exte | começa na 101 | nenhum caderno básico no site
 a-pref-sao-cristovao-se-19-prof-c1 | Professor de Educação Básica, Educação Infantil e  | começa na 51 | nenhum caderno básico no site
 a-pref-sao-cristovao-se-19-prof-c2 | Professor de Educação Básica, Disciplina: Arte | começa na 51 | nenhum caderno básico no site
 a-pref-sao-cristovao-se-19-prof-c4 | Professor de Educação Básica, Disciplina: Educação | começa na 51 | nenhum caderno básico no site

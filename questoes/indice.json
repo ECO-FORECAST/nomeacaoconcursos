@@ -3819,6 +3819,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 131800
 },
 {
@@ -3925,6 +3928,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
 "total": 90,
+"bas": [
+"a-tce-es-12-auditorcontroleexterno-55c26"
+],
 "b": 551600
 },
 {
@@ -5400,6 +5406,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 147400
 },
 {
@@ -7516,6 +7525,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 265600
 },
 {
@@ -10472,6 +10484,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 147600
 },
 {
@@ -15799,6 +15814,23 @@
 "b": 195600
 },
 {
+"arq": "a-mpu2010-c26",
+"nome": "Cebraspe, 2010, Ministério Público da União, Analista de Informática/Perito",
+"banca": "Cebraspe",
+"org": "Ministério Público da União",
+"ano": 2010,
+"dt": "",
+"cargo": "Analista de Informática/Perito",
+"at": "Ministério Público",
+"pag": "https://www.cebraspe.org.br/concursos/MPU2010",
+"pdf": "https://cdn.cebraspe.org.br/concursos/MPU2010/arquivos/MPU10_026_59.pdf",
+"car": "Ministério Público: servidores",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 150,
+"b": 1504200
+},
+{
 "arq": "a-trf6-24-815be",
 "nome": "Cebraspe, 2025, Tribunal Regional Federal da 6ª Região, Conhecimentos básicos, cargos 2, 3, 13 e 22",
 "banca": "Cebraspe",
@@ -17963,6 +17995,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 148800
 },
 {
@@ -18911,6 +18946,9 @@
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
 "total": 90,
+"bas": [
+"a-tce-es-12-auditorcontroleexterno-55c26"
+],
 "b": 1040200
 },
 {
@@ -20877,6 +20915,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 131600
 },
 {
@@ -26825,6 +26866,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 147800
 },
 {
@@ -29154,6 +29198,23 @@
 "a-dpe-ro-21-servidor-b0167"
 ],
 "b": 209200
+},
+{
+"arq": "a-tcu2011-c1-2",
+"nome": "Cebraspe, 2011, Tribunal de Contas da União, Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria Governamental",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas da União",
+"ano": 2011,
+"dt": "",
+"cargo": "Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria Governamental",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCU2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCU2011/arquivos/TCU111_001_01.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 100,
+"b": 1504800
 },
 {
 "arq": "a-ebserh-18-assistencial-c27",
@@ -31497,6 +31558,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-c7-2"
+],
 "b": 132600
 },
 {
@@ -32627,6 +32691,22 @@
 "a-pref-camacari-ba-23-547ce"
 ],
 "b": 315400
+},
+{
+"arq": "a-seed-pr-20-professor-b7c03",
+"nome": "Cebraspe, 2021, Secretaria da Educação do Paraná, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria da Educação do Paraná",
+"ano": 2021,
+"dt": "2021-01-28",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR/arquivos/566_SEED_006_01.PDF",
+"car": "Educação",
+"uf": "Paraná",
+"total": 32,
+"b": 1506600
 },
 {
 "arq": "a-pref-cachoeiro-24-c25",
@@ -33864,7 +33944,10 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_PI_25_PROFESSOR/arquivos/02BD9AE28F4142254FFAE5DB4A506957AA212E5B2F0CD1FDE6ADCF57005178DB.pdf",
 "car": "Educação",
 "uf": "Piauí",
-"total": 14,
+"total": 35,
+"bas": [
+"a-seduc-pi-25-professor-a5c08"
+],
 "b": 513600
 },
 {
@@ -37509,6 +37592,23 @@
 "b": 516200
 },
 {
+"arq": "a-tcu2011-c3-2",
+"nome": "Cebraspe, 2011, Tribunal de Contas da União, Auditor Federal de Controle Externo, Apoio Técnico e Administrativo, Psicologia",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas da União",
+"ano": 2011,
+"dt": "",
+"cargo": "Auditor Federal de Controle Externo, Apoio Técnico e Administrativo, Psicologia",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCU2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCU2011/arquivos/TCU111_003_10.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 100,
+"b": 1505200
+},
+{
 "arq": "a-see-16-df-c4-2",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Conhecimentos básicos",
 "banca": "Cebraspe",
@@ -39585,6 +39685,26 @@
 "b": 334200
 },
 {
+"arq": "a-tce-es-12-auditorcontroleexterno-c5",
+"nome": "Cebraspe, 2012, Tribunal de Contas do Espírito Santo - Tce/es, Auditor",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo - Tce/es",
+"ano": 2012,
+"dt": "",
+"cargo": "Auditor",
+"nivel": "Superior",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno/arquivos/TCEES_EX12_005_14.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 90,
+"bas": [
+"a-tce-es-12-auditorcontroleexterno-55c26"
+],
+"b": 1505600
+},
+{
 "arq": "a-see-16-df-c38",
 "nome": "Cebraspe, 2017, Secretaria de Educação do Distrito Federal, Monitor de gestão educacional",
 "banca": "Cebraspe",
@@ -40739,6 +40859,23 @@
 "b": 261600
 },
 {
+"arq": "a-tcu2011-c1",
+"nome": "Cebraspe, 2011, Tribunal de Contas da União, Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria Governamental",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas da União",
+"ano": 2011,
+"dt": "",
+"cargo": "Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria Governamental",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCU2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCU2011/arquivos/TCU211_001_13.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 100,
+"b": 1504600
+},
+{
 "arq": "a-embrapa-24-o40004353",
 "nome": "Cebraspe, 2025, Embrapa, Analista",
 "banca": "Cebraspe",
@@ -41036,6 +41173,26 @@
 "b": 1041200
 },
 {
+"arq": "a-seduc-pi-25-professor-c11",
+"nome": "Cebraspe, 2026, Secretaria de Educação do Piauí, Professor da Educação Básica - Disciplina: Matemática",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação do Piauí",
+"ano": 2026,
+"dt": "2026-04-24",
+"cargo": "Professor da Educação Básica - Disciplina: Matemática",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEDUC_PI_25_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_PI_25_PROFESSOR/arquivos/7F030CF1CF1B990615CFAC9C79FF5299A06F22B5BAB0B929446DD0077FF1BBCE.pdf",
+"car": "Educação",
+"uf": "Piauí",
+"total": 35,
+"bas": [
+"a-seduc-pi-25-professor-a5c08"
+],
+"b": 1507400
+},
+{
 "arq": "a-mp-to-24-servidor-c6",
 "nome": "Cebraspe, 2024, Ministério Público do Tocantins, Analista Ministerial Especializado, Assistência Social",
 "banca": "Cebraspe",
@@ -41224,6 +41381,23 @@
 "a-tj-es-23-129f7"
 ],
 "b": 273800
+},
+{
+"arq": "a-tcu2011-c2-2",
+"nome": "Cebraspe, 2011, Tribunal de Contas da União, Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria de Obras Públicas",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas da União",
+"ano": 2011,
+"dt": "",
+"cargo": "Auditor Federal de Controle Externo, Controle Externo, Orientação: Auditoria de Obras Públicas",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCU2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCU2011/arquivos/TCU111_002_06.pdf",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Nacional",
+"nivel": "Superior",
+"total": 100,
+"b": 1505000
 },
 {
 "arq": "a-tj-pa-25-servidor-c7",
@@ -45528,6 +45702,25 @@
 "b": 283800
 },
 {
+"arq": "a-tjdft-15-servidor-c15",
+"nome": "Cebraspe, 2016, Tribunal de Justiça do Distrito Federal e dos Territórios, Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+"ano": 2016,
+"dt": "2016-01-20",
+"cargo": "Técnico Judiciário, Apoio Especializado, Programação de Sistemas",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJDFT_15_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJDFT_15_SERVIDOR/arquivos/216TJDFTSER_015_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Distrito Federal",
+"total": 70,
+"bas": [
+"a-tjdft-15-servidor-c15-2"
+],
+"b": 1506000
+},
+{
 "arq": "a-tre-ba-17-c7",
 "nome": "Cebraspe, 2017, Tribunal Regional Eleitoral da Bahia, Analista Judiciário, Apoio Especializado, Medicina (Clínica Geral)",
 "banca": "Cebraspe",
@@ -48334,6 +48527,22 @@
 "b": 127400
 },
 {
+"arq": "a-sesi-sp-23-d801a",
+"nome": "Cebraspe, 2023, Sesi de São Paulo, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Sesi de São Paulo",
+"ano": 2023,
+"dt": "2023-12-08",
+"cargo": "Conhecimentos básicos",
+"at": "Administrativa",
+"pag": "https://www.cebraspe.org.br/concursos/SESI_SP_23",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SESI_SP_23/arquivos/919_SESI_SP_CG2_01.PDF",
+"car": "Empresas públicas e outros órgãos",
+"uf": "São Paulo",
+"total": 10,
+"b": 1507000
+},
+{
 "arq": "a-mps-simplificado2010-e995d",
 "nome": "Cebraspe, 2010, Ministério da Previdência Social, Análise de Comprovantes de Repasse e Parcelamento",
 "banca": "Cebraspe",
@@ -48627,6 +48836,23 @@
 "a-sebrae-26-pse-2-d6444"
 ],
 "b": 509800
+},
+{
+"arq": "a-seed-se-25-professor-c10",
+"nome": "Cebraspe, 2026, Secretaria de Educação de Sergipe, Professor de Educação Básica, Grupo I, Ensino Fundamental e Ensino Médio, Disciplina: Língua Espanhola",
+"banca": "Cebraspe",
+"org": "Secretaria de Educação de Sergipe",
+"ano": 2026,
+"dt": "2026-02-10",
+"cargo": "Professor de Educação Básica, Grupo I, Ensino Fundamental e Ensino Médio, Disciplina: Língua Espanhola",
+"nivel": "Superior",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEED_SE_25_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEED_SE_25_PROFESSOR/arquivos/0D3EFA6C4DFB7D5D21E47051AF84781C68A62D599321328A6A6198C20BB40A33.pdf",
+"car": "Educação",
+"uf": "Sergipe",
+"total": 20,
+"b": 1507200
 },
 {
 "arq": "a-slu-df-19-c12",
@@ -50411,6 +50637,9 @@
 "car": "Saúde",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-ebserh-18-assistencial-e5ce9"
+],
 "b": 148600
 },
 {
@@ -50604,6 +50833,22 @@
 "a-univesp-25-pss-6635e"
 ],
 "b": 460200
+},
+{
+"arq": "a-ihb-df-18-c7-2",
+"nome": "Cebraspe, 2018, Instituto Hospital de Base do Distrito Federal, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Instituto Hospital de Base do Distrito Federal",
+"ano": 2018,
+"dt": "2018-04-19",
+"cargo": "Conhecimentos básicos",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/IHB_DF_18",
+"pdf": "https://cdn.cebraspe.org.br/concursos/IHB_DF_18/arquivos/383_IHBDF_CG2_01.PDF",
+"car": "Saúde",
+"uf": "Distrito Federal",
+"total": 30,
+"b": 1506400
 },
 {
 "arq": "a-tce-ac-24-c8",
@@ -51651,6 +51896,22 @@
 "b": 414400
 },
 {
+"arq": "a-brb2011-c2",
+"nome": "Cebraspe, 2011, Brb2011 Banco de Brasília (Brb) o Banco de Brasília, Modelo",
+"banca": "Cebraspe",
+"org": "Brb2011 Banco de Brasília (Brb) o Banco de Brasília",
+"ano": 2011,
+"dt": "",
+"cargo": "Modelo",
+"at": "Bancária",
+"pag": "https://www.cebraspe.org.br/concursos/BRB2011",
+"pdf": "https://cdn.cebraspe.org.br/concursos/BRB2011/arquivos/BRB11_002_01.pdf",
+"car": "Bancos e fundos",
+"uf": "Nacional",
+"total": 120,
+"b": 1504400
+},
+{
 "arq": "a-fub-25-c16",
 "nome": "Cebraspe, 2025, Fundação Universidade de Brasília (FUB), Técnico de Laboratório, Análises Clínicas",
 "banca": "Cebraspe",
@@ -52293,6 +52554,9 @@
 "car": "Poder Legislativo",
 "uf": "Alagoas",
 "total": 70,
+"bas": [
+"a-sesau-al-21-281cb"
+],
 "b": 267000
 },
 {
@@ -53434,6 +53698,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 131400
 },
 {
@@ -53604,6 +53871,22 @@
 "a-pref-mossoro-rn-24-68155"
 ],
 "b": 369400
+},
+{
+"arq": "a-seed-pr-20-professor-f8a1f",
+"nome": "Cebraspe, 2021, Secretaria da Educação do Paraná, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Secretaria da Educação do Paraná",
+"ano": 2021,
+"dt": "2021-01-28",
+"cargo": "Conhecimentos básicos",
+"at": "Educação",
+"pag": "https://www.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/SEED_PR_20_PROFESSOR/arquivos/566_SEED_004_01.PDF",
+"car": "Educação",
+"uf": "Paraná",
+"total": 32,
+"b": 1506800
 },
 {
 "arq": "a-cpnuje-24-c21",
@@ -54169,6 +54452,22 @@
 "b": 179000
 },
 {
+"arq": "a-ihb-df-18-bd1f3",
+"nome": "Cebraspe, 2018, Instituto Hospital de Base do Distrito Federal, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Instituto Hospital de Base do Distrito Federal",
+"ano": 2018,
+"dt": "2018-04-19",
+"cargo": "Conhecimentos básicos",
+"at": "Saúde",
+"pag": "https://www.cebraspe.org.br/concursos/IHB_DF_18",
+"pdf": "https://cdn.cebraspe.org.br/concursos/IHB_DF_18/arquivos/383_IHBDF_CG1_01.PDF",
+"car": "Saúde",
+"uf": "Distrito Federal",
+"total": 30,
+"b": 1506200
+},
+{
 "arq": "a-ihb-df-18-c6",
 "nome": "Cebraspe, 2018, Instituto Hospital de Base do Distrito Federal, Médico, Nefrologia",
 "banca": "Cebraspe",
@@ -54183,6 +54482,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 132400
 },
 {
@@ -56438,6 +56740,26 @@
 "b": 438000
 },
 {
+"arq": "a-tjdft-15-servidor-c1",
+"nome": "Cebraspe, 2016, Tribunal de Justiça do Distrito Federal e dos Territórios, Analista Judiciário, Apoio Especializado, Análise de Sistemas",
+"banca": "Cebraspe",
+"org": "Tribunal de Justiça do Distrito Federal e dos Territórios",
+"ano": 2016,
+"dt": "2016-01-20",
+"cargo": "Analista Judiciário, Apoio Especializado, Análise de Sistemas",
+"nivel": "Superior",
+"at": "Tribunal",
+"pag": "https://www.cebraspe.org.br/concursos/TJDFT_15_SERVIDOR",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TJDFT_15_SERVIDOR/arquivos/216TJDFTSER_001_01.pdf",
+"car": "Tribunais: analista e técnico",
+"uf": "Distrito Federal",
+"total": 70,
+"bas": [
+"a-tjdft-15-servidor-42734"
+],
+"b": 1505800
+},
+{
 "arq": "a-tj-pa-25-servidor-c16",
 "nome": "Cebraspe, 2025, Tribunal de Justiça do Pará, Analista Judiciário, Fiscal de Arrecadação",
 "banca": "Cebraspe",
@@ -56643,6 +56965,22 @@
 "uf": "Nacional",
 "total": 30,
 "b": 1071600
+},
+{
+"arq": "a-tce-es-12-auditorcontroleexterno-55c26",
+"nome": "Cebraspe, 2012, Tribunal de Contas do Espírito Santo - Tce/es, Conhecimentos básicos",
+"banca": "Cebraspe",
+"org": "Tribunal de Contas do Espírito Santo - Tce/es",
+"ano": 2012,
+"dt": "",
+"cargo": "Conhecimentos básicos",
+"at": "Tribunal de Contas",
+"pag": "https://www.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TCE_ES_12_AuditorControleExterno/arquivos/TCEES_EX12_CB1_01.PDF",
+"car": "Tribunais de Contas: auditor e analista",
+"uf": "Espírito Santo",
+"total": 90,
+"b": 1505400
 },
 {
 "arq": "a-depen-20-c1",
@@ -57116,6 +57454,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 132000
 },
 {
@@ -59357,6 +59698,9 @@
 "car": "Saúde",
 "uf": "Distrito Federal",
 "total": 50,
+"bas": [
+"a-ihb-df-18-bd1f3"
+],
 "b": 132200
 },
 {

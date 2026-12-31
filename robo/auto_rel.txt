@@ -1,12 +1,12 @@
 faxina: {}
-7974 na lista, 7984 lidas, 6835 aprovadas, 387959 questões, 26696 com recorte do caderno, 43908 com a página do caderno, 7982 na leitura nova
+7974 na lista, 7984 lidas, 6852 aprovadas, 389159 questões, 26862 com recorte do caderno, 44098 com a página do caderno, 7982 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
-112 sem o nome do cargo no caderno
+121 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 53 gabarito ilegível
 53 # itens de #; último: ; colunas #; início: ', 'linhas: ', 't
 45 # questões de #; última: de uma dessas expressões por lingua
-37  e incrementar[#] / a eficiência, a produtividade e a compet
+36  e incrementar[#] / a eficiência, a produtividade e a compet
 29 # questões de #; última: adjetivo sublinhado é classificado 
 21 # questões de #; última:  || Amazônia Azul Tecnologias de De
 17 cargo não achado no gabarito: Agente Administrativo – Tipo #
@@ -31,7 +31,6 @@ faxina: {}
 4 dois gabaritos para o cargo: Auditor Federal de Finanças e C
 4 # questões de #; última:  || Ministério das Relações Exterio
 4 cargo não achado no gabarito: Analista de Políticas Públicas
-4 o[#] / A ausência de marcação ou a marcação de ambos os camp
 3 item #: sem gabarito'] #
 3 dois gabaritos para o cargo: Professor de Educação Básica - 
 3 # questões de #; última: c.) apresentavam o mesmo nível de d
@@ -61,6 +60,7 @@ Sobre essa distinção, assina
 2 cargo não achado no gabarito: Informação (CBO: #) - # - Turn
 2 dois gabaritos para o cargo: Professor Educação Básica II - 
 2 # questões de #; última: sposições do Código Penal, Matheus 
+2 dois gabaritos para o cargo: Médico - Cardiologista Infantil
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
@@ -80,14 +80,11 @@ a-agsus-25-ec-c3 |  GABARITO DEFINITIVO\n\nBLOCO I1 | CARGO 3\nPROVA DE CONHECIM
 a-agsus-26-rd-c6 |                                                 GABARITO DEFINITIVO\n\n                                                    -- BLOCO II | C6 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gest'
 a-agsus-26-rd-c18 |                                                   GABARITO DEFINITIVO\n\n                                                     -- BLOCO II | C18 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apoio à'
 a-agsus-26-rd-c29 |                                                   GABARITO DEFINITIVO\n\n                                                     -- BLOCO II | C29 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apoio à'
-a-seduc-pi-25-professor-c11 | ; 0 comentados; problemas: ['0 itens de 35; último: ; colunas 10; início: --CONHECIMENTOSESPECÍFICOS--[189] / Questão16[71] / Assinale a opção que apresenta corretamente o número real[28] / correspondenteaoquocienteentreasduasdízimasperiódicasa[28] / seguir.[28] / A 3,4646464...[28] / B 3,21[28]'] 1
 a-agsus-26-rd-c52 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C52 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
 a-pref-estancia-21-se-c16 |                                    ESTADO DE SERGIPE\n                               PREFEITURA MUNICIPAL DE ESTÂNCIA\n                 SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO E DO PLANEJAMENTO\nCONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS\n               '
 a-agsus-26-rd-c40 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C40 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apoio à Ges'
 a-agsus-26-rd-c10 |                                                 GABARITO DEFINITIVO\n\n                                                    -- BLOCO II | C10 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gest'
-a-seed-se-25-professor-c10 | sclasesalentornodigital deundía para[28] / otro. Plataformas de videoconferencias, recursos interactivo[28] / sistemasdeevaluaciónenlíneaseconvirtieronenherramientas[28] / esencialesparamantenerlaenseñanzaenmarcha.Pero,¿quéha[28] / sucedido con el uso de estas tecnologías una vez superada la[28]'] 1
 a-ebserh-18-administrativo-c6 | eadeterminadamicrorregião[64] / hipotéticadoBrasil,mostraonúmerodenascidosvivosnoanode[28] / 2014,apopulaçãodessamicrorregiãoemmeadosde2014eototal[28] / deóbitosregistradosnessemesmoanoelocal.[28] / nascidosvivos(em2014) 5.000[78] / população(emmeadosde2014) 60.000[78] / óbitos(em2014) 2.000[78]'] 1
-a-tjdft-15-servidor-c1 | incluem os testes unitários e [28] / aceitação.[47] / 52 Denomina-se defeito de usabilidade a dificuldade encontra[28] / por usuário para navegar em sítio na Internet.[47] / 53 Os testes de interconexão contemplam a validação dos dado[28] / a integração de arquivos e as trilhas de auditoria.[47]'] 1
 a-agsus-26-rd-c46 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C46 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão d'
 a-ebserh-18-medica-c55 | caderno de outro cargo
 a-slu-df-19-c6 | d, Lasswell, Lewin e Hovland fundaram os estudos[46] / conhecidos como mass communication research, que tratam[46] / dos efeitos e das funções dos meios de comunicação.[46] / JUSTIFICATIVA - CERTO. Fundado por Lazarsfeld, Lasswell,[46] / Lewin e Hovland, o mass communication research marca o[46]'] 1
@@ -152,7 +149,6 @@ a-pref-piresrio-go-21-c1-2 | gabarito preliminar
 a-agsus-26-rd-c33 |                                                GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C33 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão '
 a-agsus-26-rd-c36 |                                                GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C36 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão'
 a-agsus-26-rd-c55 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C55 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestã'
-a-tjdft-15-servidor-c15 | colunas 8; início: No que se refere ao funcionamento do HTML5 e do CSS3, julgue[28] / 51 O elemento <acronym> , usado em versão anterior, não faz [28] / 52 Considere o seguinte código HTML.[28] / <!DOCTYPE HTML>[47] / <html>[47] / <body>[57] / <canvas id="meuCanvas" width="578" height="200">[68]'] 1
 a-seduc-al-17-c7 | a-seduc-al-17-c7 | aviso da banca: nenhum //    70 itens; 2 anulados; 0 comentados; problemas: ['item 77: sem gabarito', 'item 98: sem gabarito'] 2
 a-fub-18-c20 | 51 A PNSST tem, entre seus princípios, a universalidade, a[28] / prevenção, o diálogo social e a integralidade.[47] / 52 Compete à Fundação Jorge Duprat Figueiredo de Segurança e[28] / Medicina do Trabalho (FUNDACENTRO) desenvolver e[47] / executar ações educativas e difundir informações que[47]'] 1
 a-agsus-26-rd-c19 |                                                   GABARITO DEFINITIVO\n\n                                                     -- BLOCO II | C19 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apoio à'
@@ -883,16 +879,15 @@ a-irbr-13-diplomacia-fefb0 | ISTÉRIO DAS RELAÇÕES EXTERIORES\n             IN
 a-tce-ro-13-c4 | sem o nome do cargo no caderno
 a-al-ce2011-c9 | sem o nome do cargo no caderno
 a-pefoce2011-c12 | sem o nome do cargo no caderno
-a-mpu2010-c1 |  capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]', 'leitura ruim em 30 itens: [(1, "\'Inovar é recriar de modo a agregar valor e incrementar\'"), (2, "\'\'"), (3, "\'\'"), (4, "\'\'")]'] 2
+a-mpu2010-c1 | dade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]', 'leitura ruim em 30 itens: [(1, "\'Hipermodernidade é o termo usado para denominar a\'"), (2, "\'\'"), (3, "\'\'"), (4, "\'\'")]'] 2
 a-mpu2010-c38 | s gerenciais e nos produtos e serviços das[47] / 4 organizações. Ou seja, é o fermento do crescimento[34] / econômico e social de um país. Para isso, é preciso[47] / criatividade, capacidade de inventar e coragem para sair dos[47] / 7 esquemas tradicionais. Inovador é o indivíduo que procura[34]'] 1
 a-cd-12-at-c3 | sem o nome do cargo no caderno
 a-mj-13-c3 | sem o nome do cargo no caderno
 a-pg-df-13-procurador-9b640 | DO DISTRITO FEDERAL[231] / PROCURADORIA-GERAL DO DISTRITO FEDERAL[198] / CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS NO CARGO DE PROCUR[113] / DO DISTRITO FEDERAL, CATEGORIA I[223] / RELAÇÃO DAS IMPUGNAÇÕES DO EDITAL Nº 1 – PGDF, DE 15 DE AGOS[113] / 1 DEFERIDAS[69] / SUBITEM 5.1 – DEFERIMENTO[69]'] 1
 a-dpe-to-12-defensor-537d3 | ltimo: ; colunas 17; início: 1/14[561] / C O N F I D E N C I A L[265] / ESTADO DO TOCANTINS[198] / DEFENSORIA PÚBLICA DO ESTADO DO TOCANTINS[135] / CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADA[53] / RESERVA PARA O CARGO DE DEFENSOR PÚBLICO SUBSTITUTO DO ESTAD[68] / TOCANTINS[228]'] 1
 a-aneel2010-c1 | 8] / Sistema Elétrico Brasileiro (SEB).[28] / 51 Integram o sistema de governança do setor elétrico brasil[28] / o Conselho Nacional de Política Energética (CNPE), o[47] / Ministério de Minas e Energia (MME), a ANEEL, a Empresa[47] / de Pesquisa Energética (EPE), o Comitê de Monitoramento do[47]'] 1
-a-tcu2010-034b1 | 28] / marcação ou a marcação de ambos os campos não serão apenadas[28] / use a folha de respostas, único documento válido para a corr[28] / PROVA OBJETIVA P₂ —[96] / Julgue os itens seguintes, a respeito de engenharia de requi[28] / 101 Para o desenvolvimento de casos de uso, é fundamental a[28]'] 1
+a-tcu2010-034b1 | sem o nome do cargo no caderno
 a-prosaude2010-c14 | a-prosaude2010-c14 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-mpu2010-c26 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-mc-13-c6 | sem o nome do cargo no caderno
 a-tjpb-leigo2010-9b640 | O ESTADO DA PARAÍBA[159] / SELEÇÃO PÚBLICA PARA PROVIMENTO DE ENCARGOS DE JUIZ LEIGO DO[48] / JUSTIÇA[274] / 1 Inclusão de candidato na relação dos candidatos que tivera[43] / pagamento da taxa de inscrição deferidos, na seguinte ordem:[43] / candidato.[43] / 10000174 Josemar Felipe da Silva[43]'] 1
 a-prosaude2010-c2 | a-prosaude2010-c2 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
@@ -916,12 +911,11 @@ a-mpu2010-c30 | iços das organizações. Ou se[46] / 4 é o fermento do crescim
 a-ifb2010-c15 | sem o nome do cargo no caderno
 a-previc2010-c3 | sem o nome do cargo no caderno
 a-cd-12-at-c60a3 | fosse[46] / política, e dispensando-os de citar Aristóteles, Maquiavelli[46] / 4 Spencer, Comte. (...)[34] / Não tardou que o correio começasse a entregar-me as[81] / respostas; e, como eu não pagava o porte, reconheci que há[46] / 7 neste mundo uma infinidade de filhos de Deus ou do diabo q[34]'] 1
-a-pc-al-12-28a59 |  prática regular de exercícios ajuda a pensar 7[46]', 'leitura ruim em 28 itens: [(1, "\'Não é segredo que a atividade física produz 1\'"), (2, "\'te substituído, sem prejuízo para a correção gramatical ou a\'"), (3, "\'A supressão do acento indicativo de crase, em “à sua lista\'"), (6, "\'\'")]'] 2
+a-pc-al-12-28a59 | r de exercícios ajuda a pensar 7[46]', 'leitura ruim em 28 itens: [(1, "\'ertas no âmbito da neurociência confirmam estudos anteriores\'"), (2, "\'te substituído, sem prejuízo para a correção gramatical ou a\'"), (3, "\'A supressão do acento indicativo de crase, em “à sua lista\'"), (6, "\'\'")]'] 2
 a-cd-12-at-c2 | sem o nome do cargo no caderno
 a-pefoce2011-c1 | sem o nome do cargo no caderno
 a-mc-13-c15 | sem o nome do cargo no caderno
 a-prosaude2010-c15 | a-prosaude2010-c15 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-tce-es-12-auditorcontroleexterno-c5 | [28] / marcação ou a marcação de ambos os campos não serão apenadas[28] / use a folha de respostas, único documento válido para a corr[28] / PROVA OBJETIVA P₂ —[96] / Segundo as normas NBR ISO/IEC 27001 e 27002, julgue os itens[28] / a seguir, a respeito de gestão de segurança da informação.[28]'] 1
 a-serpro2010-c11 | a-serpro2010-c11 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-cd-12-at-c4 | sem o nome do cargo no caderno
 a-mpu2010-c8 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
@@ -936,11 +930,9 @@ a-mpu2010-c40 | iços das organizações. Ou se[46] / 4 é o fermento do crescim
 a-tj-pajuiz2011-9b640 |  as siglas subsequentes devem ser[28] / seguinte forma: CDC = Código de Defesa do Consumidor; CF =[46] / DF = Distrito Federal; ECA = Estatuto da Criança e do Adoles[46] / produtos industrializados; IPTU = imposto predial e territor[46] / MP = Ministério Público; OAB = Ordem dos Advogados do[46]'] 1
 a-mpu2010-c50 |  do euro, que já não eram[44] / 4 robustos ou mesmo convincentes, é agora algo semelhante à[34] / paralisia. Os Estados Unidos da América cresceram a uma taxa[44] / superior a 3% em 12 meses, mas a maioria dos analistas apost[44] / 7 que a economia americana perderá força no segundo semestre[34]'] 1
 a-mpe-pi2011-c4 | sem o nome do cargo no caderno
-a-sesi-sp-23-d801a | 1] / A distância entre Boa Vista, capital de Roraima, e Curitiba,[28] / capital do Paraná, é de aproximadamente 4.800 km.[28] / Considerando-se que se percorra, de forma ininterrupta, esse[28] / caminhoaumavelocidademédiade40km/h,otempogastopara[28] / serealizaropercursoseráde[28] / A 3dias.[28]'] 1
 a-mj-13-c5 | sem o nome do cargo no caderno
 a-mpu2010-c10 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-mc-13-c18 | sem o nome do cargo no caderno
-a-tce-es-12-auditorcontroleexterno-55c26 |  marcação de ambos os campos não[46] / devidas marcações, use a folha de respostas, único documento[46] / • Nos itens que avaliam noções de informática, a menos que[28] / programas mencionados estão em configuração-padrão, em[46] / uso em relação aos programas, arquivos, diretórios, recursos[46]'] 1
 a-mpu2010-c28 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-sebrae022010-b6346 | sem o nome do cargo no caderno
 a-mpe-pi2011-c10-2 | sem o nome do cargo no caderno
@@ -971,9 +963,7 @@ a-cd-12-at-c5 | sem o nome do cargo no caderno
 a-pefoce2011-c8 | sem o nome do cargo no caderno
 a-mc-13-c17 | sem o nome do cargo no caderno
 a-mj-13-c4 | sem o nome do cargo no caderno
-a-tcu2011-c1-2 | igna[28] / marcação ou a marcação de ambos os campos não serão apenadas[28] / use a folha de respostas, único documento válido para a corr[28] / PROVA OBJETIVA P₁ —[107] / Na história das ideias, são raras as proposições gerais[81] / que não se desfazem em exceções. É necessário, no entanto,[46]'] 1
 a-prosaude2010-c39 | a-prosaude2010-c39 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-seed-pr-20-professor-b7c03 | nhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 32; último: ; colunas 12; início: Questão1[51] / Se a√18 é um número inteiro, então é correto concluir que o[28] / \x02[63] / número é[28] / √\x04[61] / A umnúmeroracionalcujarepresentaçãodecimaléumadízima[28] / periódica.[43]'] 1
 a-tj-esjuiz2011-9b640 |  BLOCO[266] / QUESTÃO 1[35] / A respeito da proteção contratual do consumidor, assinale a [28] / correta.[28] / A Sendo o bem contratado entregue e o preço pago no ato da[28] / contratação, não cabe revisão da cláusula-preço.[47] / B Considera-se nula de pleno direito cláusula que estipule a[28]'] 1
 a-mpu2010-c15 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-al-ce2011-c11 | sem o nome do cargo no caderno
@@ -982,12 +972,10 @@ a-mpu2010-c42 | iços das organizações. Ou se[46] / 4 é o fermento do crescim
 a-tj-se-14-servidor-c10 | pelo menor valor apurado[28] / entre o valor realizável líquido e o valor de custo, que inc[47] / os custos incorridos para trazer os estoques à condição de v[47] / 52 Entidades que adquirem peças de reposição com expectativa[28] / utilizá-las por mais de um período contábil devem reconhecer[47]'] 1
 a-prosaude2010-c12 | a-prosaude2010-c12 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-prosaude2010-c10 | a-prosaude2010-c10 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-mpu2010-c21 | çãoaosprogramas,arquivos,diretórios,recursoseequi[46] / 1 Inovarérecriardemodoaagregarvaloreincrementar[34] / aeficiência,aprodutividadeeacompetitividadenosprocessos[46]', 'leitura ruim em 27 itens: [(1, "\'Inovarérecriardemodoaagregarvaloreincrementar\'"), (5, "\'\'"), (6, "\'\'"), (7, "\'\'")]'] 2
+a-mpu2010-c21 | as,únicodocumentová[46] / •[28] / deusoemrelaçãoaosprogramas,arquivos,diretórios,recursoseequi[46] / 1 Inovarérecriardemodoaagregarvaloreincrementar[34] / aeficiência,aprodutividadeeacompetitividadenosprocessos[46]', 'leitura ruim em 26 itens: [(5, "\'\'"), (6, "\'\'"), (7, "\'\'"), (8, "\'\'")]'] 2
 a-coren-se-21-c2-2 |                                 CONSELHO REGIONAL DE ENFERMAGEM DE SERGIPE\n                               CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS\n                                   DE ENFERMEIRO FISCAL E DE TÉCNICO ADMINISTRATIVO\n                                    EDITAL Nº 1 – CO'
-a-tcu2011-c3-2 | na[28] / marcação ou a marcação de ambos os campos não serão apenadas[28] / use a folha de respostas, único documento válido para a corr[28] / PROVA OBJETIVA P₁ –[112] / 1 Na história das ideias, são raras as proposições gerais[34] / que não se desfazem em exceções. É necessário, no entanto,[46]'] 1
 a-mc-13-c9 | sem o nome do cargo no caderno
 a-mpu2010-c2 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
-a-tcu2011-c2-2 | na[28] / marcação ou a marcação de ambos os campos não serão apenadas[28] / use a folha de respostas, único documento válido para a corr[28] / PROVA OBJETIVA P₁ –[112] / 1 Na história das ideias, são raras as proposições gerais[34] / que não se desfazem em exceções. É necessário, no entanto,[46]'] 1
 a-cgm-porto-velho-ro-26-3a7f2 | ergentes mais promissores na tecnologia[28] / educacional. Essa tecnologia possibilita que máquinas simule[28] / habilidades humanas, como aprendizagem e resolução de[28] / problemas. Apesar de a IA estar há mais de 30 anos em[28] / desenvolvimento, o debate sobre sua aplicação pedagógica em[28]'] 1
 a-cd-12-at-c8 | sem o nome do cargo no caderno
 a-mpu2010-c11 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
@@ -998,9 +986,7 @@ a-mpu2010-c7 | iços das organizações. Ou se[46] / 4 é o fermento do crescime
 a-pefoce2011-c3 | sem o nome do cargo no caderno
 a-tce-ro-13-c8-2 | sem o nome do cargo no caderno
 a-secge-pe2010-c3 | sem o nome do cargo no caderno
-a-ihb-df-18-c7-2 | do com o código E, caso julgue o item ERRA[46] / apenadas, ou seja, não receberão pontuação negativa. Para as[46] / da sua prova geral e da sua prova técnica.[46] / • Em suas provas, caso haja item(ns) constituído(s) pela est[28] / situação hipotética deverão ser considerados premissa(s) par[46]'] 1
 a-mpu2010-c6 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
-a-brb2011-c2 | de 2008 e que se estendeu ao ano seguinte contribu[46] / e muito, para uma forte mudança no cenário econômico.[46] / 4 As incertezas sobre a recuperação rápida dos países europe[34] / e dos Estados Unidos da América (EUA), até então[46] / considerados seguros para a maioria dos investidores,[46]'] 1
 a-mc-13-c16 | sem o nome do cargo no caderno
 a-mpu2010-c41 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-irbr-14-diplomacia-f7272 |                          CONCURSO DE ADMISSÃO À CARREIRA DE DIPLOMATA\n\n\n                                                  Aplicação: 18/5/2014\n                                          ADMISSÃO À CARREIRA DE DIPLOMATA\n\n\n\n\n                                             GABARITOS OFICIAIS DEFI'
@@ -1012,7 +998,7 @@ a-mc-13-c3 | sem o nome do cargo no caderno
 a-mpu2010-c12 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-tce-ro-13-c6 | sem o nome do cargo no caderno
 a-mpu2010-c33 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
-a-sebrae022010-4359a | s, único[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / os programas mencionados estão em configuração padrão, em[46] / expressões como clicar, clique simples e clique duplo refere[46]', 'leitura ruim em 20 itens: [(11, "\'\'"), (12, "\'\'"), (13, "\'\'"), (14, "\'\'")]'] 2
+a-sebrae022010-4359a | sem o nome do cargo no caderno
 a-tc-df-23-c1-2 | ando \'eito privado que recebam contribuições e prestem serviço de\\\\ninteresse público ou social.”.\'"), (50, "comando \'eito privado que recebam contribuições e prestem serviço de\\\\ninteresse público ou social.”.\'"), (51, "\'iência não tenha discernimento para os atos da vida civil’.)\'")]'] 1
 a-mpu2010-c37 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-mc-13-c20 | sem o nome do cargo no caderno
@@ -1035,19 +1021,19 @@ a-dprf-13-9b640 | ens de 120; último: ; colunas 2; início: MINISTÉRIO DA JUST
 a-al-ce2011-c8-2 | sem o nome do cargo no caderno
 a-mpu2010-c19 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-prosaude2010-c9 | a-prosaude2010-c9 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-pc-al-12-7379e | tos, recolhidos em conversas fora dos inquéritos 2[34] / policiais, um grande móvel para sua adesão ao crime do[46] / tráfico de drogas é o enriquecimento rápido. Após a[46]', 'leitura ruim em 30 itens: [(1, "\'A figura do jovem revoltado precisa ser 1\'"), (2, "\'\'"), (3, "\'\'"), (4, "\'\'")]'] 2
+a-pc-al-12-7379e | colhidos em conversas fora dos inquéritos 2[34] / policiais, um grande móvel para sua adesão ao crime do[46] / tráfico de drogas é o enriquecimento rápido. Após a[46]', 'leitura ruim em 30 itens: [(1, "\'Em alguns países, as porcentagens de ingresso de\'"), (2, "\'\'"), (3, "\'\'"), (4, "\'\'")]'] 2
 a-prosaude2010-c23 | a-prosaude2010-c23 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-prosaude2010-c37 | a-prosaude2010-c37 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-prosaude2010-c22 | a-prosaude2010-c22 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-prosaude2010-c36 | a-prosaude2010-c36 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-sebrae022010-7d79b |  informática, a meno[28] / os programas mencionados estão em configuração padrão, em[46] / expressões como clicar, clique simples e clique duplo refere[46]', 'leitura ruim em 21 itens: [(10, "\'The Internet is an open platform, rather than one built\'"), (11, "\'\'"), (12, "\'\'"), (13, "\'\'")]'] 2
+a-sebrae022010-7d79b | sem o nome do cargo no caderno
 a-mc-13-c5 | sem o nome do cargo no caderno
 a-irbr-13-diplomacia-43ce2 | ISTÉRIO DAS RELAÇÕES EXTERIORES\n             INSTITUTO RIO BRANCO\nCONCURSO DE ADMISSÃO À CARREIRA DE DIPLOMATA\n           1.ª FASE − PRIMEIRA ETAPA\n\n          Data da Aplicação: 4/8/2013 — Manhã\n  GABARITOS OFICIAIS DEFINITIVOS DA PROVA OBJETIVA\n                                              '
 a-mpu2010-c52 |  do euro, que já não eram[46] / 4 robustos ou mesmo convincentes, é agora algo semelhante à[34] / paralisia. Os Estados Unidos da América cresceram a uma taxa[46] / superior a 3% em 12 meses, mas a maioria dos analistas apost[46] / 7 que a economia americana perderá força no segundo semestre[34]'] 1
 a-agsus-26-sesmt-0fbbc |                                               GABARITO DEFINITIVO\n\n                                           -- CONHECIMENTOS BÁSICOS --\n                                     Curso: Agência Brasileira de Apoio à Gestão do SUS\n<<N. Cargo/>>   <<Nome do Cargo/>>\n\n    CB2         CONHECIMENTOS B'
 a-mpu2010-c43 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-prosaude2010-c21 | a-prosaude2010-c21 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-sebrae022010-bb928 | espostas, único[42] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / programas mencionados estão em configuração padrão, em[42] / expressões como clicar, clique simples e clique duplo refere[42]', 'leitura ruim em 25 itens: [(6, "\'\'"), (7, "\'\'"), (8, "\'\'"), (9, "\'\'")]'] 2
+a-sebrae022010-bb928 | sem o nome do cargo no caderno
 a-mpu2010-c20 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-cd-12-at-18bb3 | uancy. There’s the posit[28] / approach, in which students are rewarded with iPads, sneaker[28] / cards, and other incentives merely for showing up at school.[28] / there’s the flip side, in which students and parents are pen[28] / unexcused absences. In the past, parents have been sentenced[28]'] 1
 a-ifb2010-c9 | sem o nome do cargo no caderno
@@ -1067,7 +1053,6 @@ a-mpu2010-c9 | iços das organizações. Ou se[46] / 4 é o fermento do crescime
 a-tce-ro-13-c5 | sem o nome do cargo no caderno
 a-mc-13-c21 | sem o nome do cargo no caderno
 a-mpu2010-c44 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
-a-ihb-df-18-bd1f3 | do com o código E, caso julgue o item ERRA[46] / apenadas, ou seja, não receberão pontuação negativa. Para as[46] / da sua prova geral e da sua prova técnica.[46] / • Em suas provas, caso haja item(ns) constituído(s) pela est[28] / situação hipotética deverão ser considerados premissa(s) par[46]'] 1
 a-tre-ba-17-c17 | o: ém compõe a sinalização de emergência é denominada; colunas 11; início: QUESTÃO 21[33] / Um princípio de incêndio em uma lata de lixo contendo apenas[28] / papéis pode ser caracterizado como um incêndio de[28] / A classe C.[28] / B classes B ou C.[28] / C classe A.[28] / D classes A ou B.[28]'] 1
 a-mpe-pi2011-c11-2 | sem o nome do cargo no caderno
 a-mpe-pi2011-c7 | sem o nome do cargo no caderno
@@ -1098,7 +1083,7 @@ a-mp2010-c1 | a-mp2010-c1 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 
 a-al-ce2011-c1 | sem o nome do cargo no caderno
 a-mp2010-c2 | a-mp2010-c2 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 150; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-mpu2010-c3 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
-a-sebrae022010-885f6 | s, único[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / os programas mencionados estão em configuração padrão, em[46] / uso em relação aos programas, arquivos, diretórios, recursos[46]', 'leitura ruim em 18 itens: [(13, "\'\'"), (14, "\'\'"), (15, "\'\'"), (16, "\'\'")]'] 2
+a-sebrae022010-885f6 | sem o nome do cargo no caderno
 a-prosaude2010-c13 | a-prosaude2010-c13 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-previc2010-c6-2 | sem o nome do cargo no caderno
 a-pefoce2011-c11 | sem o nome do cargo no caderno
@@ -1110,10 +1095,46 @@ a-dpu2010-c1 | sem o nome do cargo no caderno
 a-cd-12-at-c1 | sem o nome do cargo no caderno
 a-tce-ro-13-c7-2 | sem o nome do cargo no caderno
 a-prosaude2010-c34 | a-prosaude2010-c34 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
-a-sebrae022010-3235c | s, único[46] / • Nos itens que avaliam conhecimentos de informática, a meno[28] / os programas mencionados estão em configuração padrão, em[46] / expressões como clicar, clique simples e clique duplo refere[46]', 'leitura ruim em 20 itens: [(11, "\'\'"), (12, "\'\'"), (13, "\'\'"), (14, "\'\'")]'] 2
+a-sebrae022010-3235c | sem o nome do cargo no caderno
 a-mpu2010-c13 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-mpu2010-c18 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
 a-prosaude2010-c43 | a-prosaude2010-c43 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
 a-agsus-25-ec-6017e | GABARITO DEFINITIVO\n\nBLOCO 1 | CB2\nPROVA DE CONHECIMENTOS BÁSICOS\n\nCurso: Agência Brasileira de Apoio à Gestão do SUS EC\n\n\n\n                              COM BASE NO DECRETO N.º 11.790/2023, QUE DISPÕE SOBRE A AGSUS,\n ITEM 1                       JULGUE O PRÓXIMO ITEM.\n GABARITO: CERTO  '
 a-pc-df-13-escrivao-9b640 | / CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADA[75] / NO CARGO DE ESCRIVÃO DE POLÍCIA[211] / RELAÇÃO DAS IMPUGNAÇÕES DO EDITAL Nº 1 – PCDF/2013[153] / 1 DEFERIDAS[42] / SUBITEM 6.4.8.2, ALÍNEA “A” – DEFERIMENTO[42] / Em face da impugnação apresentada, a alínea terá nova redaçã[42]'] 1
-a-tj-se-14-servidor-c19 | ucedida missão Shenzhou VII,[46] / 4 o paí
+a-tj-se-14-servidor-c19 | ucedida missão Shenzhou VII,[46] / 4 o país planeja estar cada vez mais presente no cosmos. Os[34] / próximos passos serão o lançamento de uma estação espacial[46] / e o envio de astronaves à Lua e a Marte. Tecnologia para ess[46] / 7 empreitada os chineses têm. Dinheiro, também. E motivação[34]'] 1
+a-prosaude2010-c3 | a-prosaude2010-c3 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
+a-serpro2010-c14 | a-serpro2010-c14 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
+a-secge-pe2010-c1 | sem o nome do cargo no caderno
+a-prosaude2010-c7 | a-prosaude2010-c7 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
+a-mpu2010-c29 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
+a-dpe-rr-12-9b640 |  CADASTRO [47] / DE DEFENSOR PÚBLICO SUBSTITUTO DO ESTADO DE RORAIMA[142] / A DEFENSORIA PÚBLICA DO ESTADO DE RORAIMA comunica que, em a[71] / 9.2.1 do Edital nº 1 – DPE/RR, de 22 de novembro de 2012, as[36] / consulta para a realização das provas escritas.[36] / 1 MATERIAL DE USO PERMITIDO:[54]'] 1
+a-al-ce2011-c10-2 | sem o nome do cargo no caderno
+a-cd-12-at-c7 | sem o nome do cargo no caderno
+a-agsus-25-cce-f9443 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO 1 | CB2 --\n                                          PROVA DE CONHECIMENTOS BÁSICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão do S'
+a-aneel2010-c4 | 8] / Sistema Elétrico Brasileiro (SEB).[28] / 51 Integram o sistema de governança do setor elétrico brasil[28] / o Conselho Nacional de Política Energética (CNPE), o[47] / Ministério de Minas e Energia (MME), a ANEEL, a Empresa[47] / de Pesquisa Energética (EPE), o Comitê de Monitoramento do[47]'] 1
+a-sebrae022010-4acdf | sem o nome do cargo no caderno
+a-agsus-26-rd-6017e |                                                 GABARITO DEFINITIVO\n\n                                                    -- BLOCO I | CB2 --\n                                           PROVA DE CONHECIMENTOS BÁSICOS\n                                      Curso: Agência Brasileira de Apoio à Gestã'
+a-dpf-12-escrivao-9b640 | )[193] / DIRETORIA DE GESTÃO DE PESSOAL (DGP)[198] / COORDENAÇÃO DE RECRUTAMENTO E SELEÇÃO[183] / CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS NO CARGO DE ESCRIV[63] / O Centro de Seleção e de Promoção de Eventos da Universidade[69] / a inclusão de candidatos na relação final dos candidatos que[42]'] 1
+a-mpe-pi2011-c5 | sem o nome do cargo no caderno
+a-mc-13-c19 | sem o nome do cargo no caderno
+a-ifb2010-c14 | sem o nome do cargo no caderno
+a-mpu2010-c17 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
+a-mj-13-c6 | sem o nome do cargo no caderno
+a-mpe-ac-13-89b9d |  DE CADA[43] / CARGO DE PROMOTOR DE JUSTIÇA SUBSTITUTO[178] / O PROCURADOR-GERAL DE JUSTIÇA, PRESIDENTE DA COMISSÃO DO CON[103] / disposto no subitem 8.2 do Edital nº 1 – MPE/AC, de 12 de ju[71] / utilização de material de consulta para a realização das pro[71] / 1 MATERIAL DE USO PERMITIDO:[55]'] 1
+a-ifb2010-c5 | sem o nome do cargo no caderno
+a-tc-df-24-auditor-a2956 | ession, and individual l[28] / rights. Furthermore, the “panopticon” is a type of instituti[28] / building that has long dominated Bentham’s legacy. As a work[28] / architecture, the panopticon allows a watchman in a central [28] / to observe occupants of surrounding cells without the occupa[28]'] 1
+a-ifb2010-c7 | sem o nome do cargo no caderno
+a-mpu2010-c35 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
+a-agsus-25-cce-f65e3 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO 1 | CB1 --\n                                          PROVA DE CONHECIMENTOS BÁSICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão do S'
+a-ifb2010-c18 | sem o nome do cargo no caderno
+a-sebrae022010-d8348 | sem o nome do cargo no caderno
+a-mc-13-c12 |  serviços de radiodifusão analógica e digital, jul[28] / os itens subsequentes.[28] / 61[292] / 51 Para que a qualidade do sinal de TV no padrão digital[28] / seja melhor que a do padrão analógico, a largura de banda[47] / do canal de transmissão deve ser alterada de 6 MHz para[47] / 12 MHz.[47]'] 1
+a-ifb2010-c4 | sem o nome do cargo no caderno
+a-pefoce2011-c13 | sem o nome do cargo no caderno
+a-mpe-pi2011-c2 | sem o nome do cargo no caderno
+a-mc-13-c7 | sem o nome do cargo no caderno
+a-sebrae022010-d0a8e | sem o nome do cargo no caderno
+a-agsus-26-rd-c8269 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO I | CB1 --\n                                          PROVA DE CONHECIMENTOS BÁSICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão do S'
+a-mpu2010-c23 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capacidade de inventar e[46] / coragem para sair dos esquemas tradicionais. Inovador é o[46] / 7 indivíduo que procura respostas originais e pertinentes em[34]'] 1
+a-prosaude2010-c19 | a-prosaude2010-c19 | aviso da banca: nenhum //    0 itens; 0 anulados; 0 comentados; problemas: ['0 itens de 120; último: ; colunas 0; início: ', 'linhas: ', 'títulos: '] 3
+a-mpu2010-c5 | iços das organizações. Ou se[46] / 4 é o fermento do crescimento econômico e social de um país.[34] / Para isso, é preciso criatividade, capaci

@@ -1,3 +1,5 @@
-2 mexidas, 2 com defeito
-DEFEITO fórmula partida | f-smejaboatao23-05a1d #55 | c=3 | pg=1 | TX '' | 'Seja 𝑟 uma reta no espaço descrita pelas seguintes equações paramétricas:\n𝑥 =3−𝑘 { 𝑦 = 2𝑘 + 1 com 𝑘 ∈ ℝ. 𝑧 =𝑘+2 Assinale a opção que indica um plano p' | '2𝑥 − 𝑦 + 𝑧 = 5.'
-DEFEITO fórmula partida | f-smejaboatao23-05a1d #56 | c=None | pg=1 | TX '' | 'Seja 𝑄 = 101,111. .. uma dízima periódica e 𝑅 a centésima parte 𝑄−𝑅 de 𝑄. O valor de vale 99 999' | '. 99'
+4 mexidas, 3 com defeito
+DEFEITO fórmula perdida | a-seed-pr-20-professor-b7c03 #7 | c=4 | pg=None | TX '' | 'Considerando-se{x,y,z}comosoluçãodosistema \x192\x1a \x1b\x0e\x192 \x183 \x1a\x19\x1b\x0e\x194 2 \x19\x1a 4\x1b\x0e8 , entãoovalordex+y+zéiguala' | '4.'
+DEFEITO fórmula perdida | a-seed-pr-20-professor-b7c03 #28 | c=4 | pg=None | TX '' | 'A fim de contornar a queda no número de clientes, a direção de determinada pousada decidiu fazer um empréstimo bancárioparafinanciarinvestimentosemren' | 'R=2/5'
+DEFEITO fórmula perdida | a-seed-pr-20-professor-b7c03 #29 | c=None | pg=None | TX '' | 'Como estratégia de preparação dos alunos para uma olimpíada de ciências da natureza, os professores de biologia, físicaequímicadeumaescolaestadualelab' | 'M∊[40,50]'
+LIMPA | a-sesi-sp-23-d801a #39 | c=2 | pg=None | TX '' | 'Em uma equação química, os coeficientes descrevem relaçõesfixasentreasquantidadesdosreagentesedosprodutos. Considereaequaçãoaseguir,querepresentasimpl' | 'a=4;b=2;c=4;d=8'
