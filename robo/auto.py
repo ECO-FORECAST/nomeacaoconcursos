@@ -515,6 +515,15 @@ def junta():
         if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
         a=os.path.basename(f)[:-5];N=[];mu=0
         for q in J['itens']:
+            if q.get('im') or q.get('pg'):          # o texto da questão com imagem aparece nas listas e na busca: sem símbolo perdido
+                t0=(q.get('tx'),q['q']);b=q['q'].replace('<R>','').replace('<L>','')
+                if RUIMT.search(b):b=re.split(RUIMT,b)[0].strip(' ,.;:(=');b=b+' […]' if len(b)>24 else 'Questão com fórmula: veja a imagem do caderno.'
+                q['q']=b.strip() or 'Veja a questão na imagem do caderno.'
+                if q.get('tx'):
+                    q['tx']=q['tx'].replace('<R>','').replace('<L>','').strip()
+                    if RUIMT.search(q['tx']) and q.get('im') and not q.get('tv'):q.pop('tx')
+                if q.get('im') and q.get('o'):q['o']=['' if RUIMT.search(x or '') else x for x in q['o']]
+                mu|=(q.get('tx'),q['q'])!=t0
             r='' if q.get('k') else faxina(q,a[:2] in('a-','f-','u-'));mu|=q.pop('_m',False);N.append(q)
             if r:mot[r]=mot.get(r,0)+1
         if mu:J['itens']=N;json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
