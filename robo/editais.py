@@ -1014,3 +1014,4 @@ if __name__ == '__main__':
 # Goiás conferido à mão em 30/12
 
 # nomes de cargo, filtro 5 (30/12)
+# inteligência artificial não é a matéria Inteligência (30/12)

@@ -92,7 +92,7 @@ def gera():
     F = {}
     li = lambda K: '<ul class="li">' + ''.join(f'<li><a href="/{U[k]}"><b>{E(nuf(k[1]) if k[0] == "uf" else k[1])}</b><span>{mil(len(G[k]["v"]))} questões</span></a></li>' for k in K) + '</ul>'
     maior = lambda t, f=lambda k: True: sorted((k for k in G if k[0] == t and f(k)), key=lambda k: -len(G[k]['v']))
-    raiz = ('Questões de concurso', H); bancas = ' e '.join(sorted({p['banca'] for p in ix}))
+    raiz = ('Questões de concurso', H); bl = sorted({p['banca'] for p in ix}); bancas = ', '.join(bl[:-1]) + (' e ' if len(bl) > 1 else '') + bl[-1]
     for k, g in G.items():
         t, nome = k[0], k[1]; n = mil(len(g['v']))
         h1 = {'m': f'Questões de {nome}', 's': f'Questões sobre {nome}' + (f' em {k[2]}' if len(k) > 2 else ''), 'banca': f'Questões da banca {nome}', 'car': f'Questões para {nome}', 'uf': f'Questões de concursos de {nuf(nome)}'}[t]
@@ -197,3 +197,4 @@ def cada_questao(ix, rs, abre, U, dia):
 
 if __name__ == '__main__':
     gera()
+# inclui as provas do Verbena (30/12)

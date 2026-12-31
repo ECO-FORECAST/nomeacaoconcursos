@@ -54,7 +54,7 @@ def analisa(T,B,MAT):
             esf=' estadual' if 'estad' in m[2] else ' municipal' if 'munic' in m[2] else ''
             F[f"{NM[m[1]]}{esf} {int(n):,}/{a}".replace(',','.')]=1
         r['falta']=list(F)[:40]
-        s=t;r['mat']=[x for x in MAT if len(x)>8 and re.search(r'\b'+re.escape(sem(x))+r'\b',s)]
+        s=t;r['mat']=[x for x in MAT if len(x)>8 and re.search(r'\b'+re.escape(sem(x))+r'\b(?! artificial)',s)]
         return r
     R.update(ler(P));G=cargos(P,T[:max(0,len(T)-len(P))],ler)
     if G:R['cg']=G
