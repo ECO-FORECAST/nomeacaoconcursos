@@ -352,6 +352,7 @@ def coerencia(diz=print):
         if re.search(r'advogad|procurador|juridic|direito|delegad|juiz|promotor|defensor',k):esp=False
         if not esp and ar=='Tecnologia da Informação':continue
         J=json.load(open(f));I=J['itens'];M=[q.get('m') or '' for q in I];mu=0
+        AR=ar or 'Conhecimentos específicos';s0=next((i for i in range(len(M)) if M[i]==AR and AR in M[i+1:i+2] and M[i:i+6].count(AR)>=min(4,len(M)-i)),0) if esp else 0          # onde começa a parte específica do caderno
         for i,q in enumerate(I):
             m=M[i]
             if m in GERAL or m==ar or m in PERTO.get(ar,()) or not m or q.get('com'):continue
@@ -366,11 +367,21 @@ def coerencia(diz=print):
                 continue
             c=Counter(v for v in viz if v in GERAL and v not in('Conhecimentos específicos','Disciplina em conferência')).most_common(1)
             d=ar or ('Conhecimentos específicos' if esp else 'Disciplina em conferência')
+            if i<s0:          # parte básica: nunca vira a área do cargo
+                if m not in('Tecnologia da Informação','Biologia'):continue
+                d='Língua Portuguesa' if viz.count('Língua Portuguesa')>=3 else 'Disciplina em conferência'
             if c and c[0][1]>=4 and d not in viz:d=c[0][0]          # dentro do bloco de conhecimentos básicos
             q['m']=d;q.pop('w',0);mu=1;nt+=1;T[(m,d)]+=1
             if q.pop('sr',0):q.pop('s',0)
             elif q.get('s'):q.pop('s')
             EX.append(f"{a} #{q['n']} {cg[:40]} | {m} > {d} | {q['q'][:170]!r}")
+        import materia
+        for i in range(s0):          # questão da área do cargo perdida no meio da parte básica
+            q=I[i];viz=[M[j] for j in range(max(0,i-3),min(len(M),i+4)) if j!=i]
+            if not ar or q['m']!=ar or sum(M[j]==ar for j in range(max(0,i-3),min(s0,i+4)) if j!=i)>1 or q.get('com'):continue
+            t=materia.txt(q);d=cmd_mat.comando(q) or cmd_mat.comando(q,True) or materia.outra(t) or ('Língua Portuguesa' if viz.count('Língua Portuguesa')>=4 and len(t)>250 else 'Disciplina em conferência')
+            if d==ar:continue
+            q['m']=d;q.pop('s',0);q.pop('sr',0);q.pop('w',0);mu=1;nt+=1;T[('básica: '+ar,d)]+=1;EX.append(f"{a} #{q['n']} {cg[:40]} | {ar} > {d} (básica) | {q['q'][:170]!r}")
         if mu:json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     random.shuffle(EX);open('robo/coer_rel.txt','w').write(f'{nt} trocadas\n'+'\n'.join(f'{x} > {y}: {n}' for (x,y),n in T.most_common(70))+'\n\nFICARAM '+str(fica.most_common(30))+'\n\n'+'\n'.join(EX[:130])+'\n\n'+'\n'.join(EF[:60]));diz('coerência com o cargo:',nt,'trocadas')
 def assuntos_todos():
