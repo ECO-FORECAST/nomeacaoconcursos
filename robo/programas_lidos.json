@@ -1,16 +1,16 @@
 {
 "_hist": {
-"v": 4
+"v": 5
 },
 "https://www.in.gov.br/web/dou/-/edital-progep-n-206/2026-750636227": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "2027-03-14",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://arquivos-site.avalia.org.br/publicacoes/6472805e-0491-4fb4-9a55-884dcc8c0a03.pdf": {
-"v": 4,
+"v": 5,
 "tam": 3295,
 "leis": [],
 "falta": [],
@@ -22,7 +22,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pref-parintins_retificado-em-22.12.pdf": {
-"v": 4,
+"v": 5,
 "tam": 138866,
 "leis": [
 "cf",
@@ -719,7 +719,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/362/bfc2a11e3dae884f65acfc795436f660.pdf": {
-"v": 4,
+"v": 5,
 "tam": 133868,
 "leis": [
 "l9394",
@@ -935,21 +935,21 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGSUS_26_SNF/arquivos/50B3F5258C111C1D240FC4E750F4A72B6392970FD8A3513790DEB533691BCFA9.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/103/anexos/3fa99f39-edb1-4722-817b-929ae6abb478.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/19E649EFD47D414D072E0EBB585FDBE3E315F1A3D8F6C94626FB29E70ECB66FB.pdf": {
-"v": 4,
+"v": 5,
 "tam": 202663,
 "leis": [
 "l9394",
@@ -1053,7 +1053,7 @@
 "em": "2026-12-30"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/352/f021b6de6f03fedb12cb4a03a36a2d2a.pdf": {
-"v": 4,
+"v": 5,
 "tam": 58164,
 "leis": [
 "l13146",
@@ -1273,7 +1273,7 @@
 "em": "2026-12-30"
 },
 "https://data.queridodiario.ok.org.br/3556602/2026-11-30/5344ce2785f642bd62702b09799da51d98ad96db.pdf": {
-"v": 4,
+"v": 5,
 "tam": 80878,
 "leis": [
 "cf",
@@ -1915,7 +1915,7 @@
 "em": "2026-12-30"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1305/b2b8f7a304f94306989a2e97c076dd52.pdf": {
-"v": 4,
+"v": 5,
 "tam": 360697,
 "leis": [
 "cf",
@@ -2980,7 +2980,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2586/413c56a6879f9e8d33ff1a6d8fc40bcc.pdf": {
-"v": 4,
+"v": 5,
 "tam": 45405,
 "leis": [
 "l9868",
@@ -3233,12 +3233,39 @@
 "em": "2026-12-30"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/f3490dd0-e410-42f6-b896-579e42cbe369.pdf": {
-"v": 4,
+"v": 5,
+"tam": 83916,
+"leis": [
+"l9394",
+"cf",
+"l8112",
+"l12527",
+"l13709",
+"cc"
+],
+"falta": [
+"Decreto 9.739/2019"
+],
+"mat": [
+"Direitos Humanos",
+"Informática",
+"Conhecimentos específicos",
+"Tecnologia da Informação",
+"Língua Portuguesa",
+"Matemática",
+"Políticas Públicas",
+"Administração de Materiais",
+"Geografia",
+"Pedagogia",
+"Engenharia Mecânica",
+"Inteligência"
+],
+"prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1350/a02622b6e69f4c6295809e961614cdf6.pdf": {
-"v": 4,
+"v": 5,
 "tam": 175695,
 "leis": [
 "cf",
@@ -3594,7 +3621,7 @@
 "em": "2026-12-30"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/7ec33494-04e2-4935-a04c-91e7f587e354.pdf": {
-"v": 4,
+"v": 5,
 "tam": 122586,
 "leis": [
 "l9394",
@@ -3650,7 +3677,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/dpepb126/edital_de_abertura_dpepb_16_09_2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 168347,
 "leis": [
 "cf",
@@ -3989,7 +4016,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3074/anexos/e3894c97-4ef4-47fd-bbbb-a7030e8e5405.pdf": {
-"v": 4,
+"v": 5,
 "tam": 68440,
 "leis": [
 "l8429",
@@ -4199,7 +4226,7 @@
 "em": "2026-12-30"
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/26/39b50c36736477a9830dc9d4c002d7f9.pdf": {
-"v": 4,
+"v": 5,
 "tam": 92203,
 "leis": [
 "l9394",
@@ -4411,14 +4438,14 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2578/c91846196426e192f6edd22a4eadcf1f.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/96/anexos/a40c2f44-e903-438b-b48c-79230ef82e44.pdf": {
-"v": 4,
+"v": 5,
 "tam": 43271,
 "leis": [
 "cf",
@@ -4532,14 +4559,14 @@
 "em": "2026-12-30"
 },
 "https://www.in.gov.br/web/dou/-/edital-n-29-de-3-de-dezembro-de-2026-748706238": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/135/d7e79fc519edd89460221302fb843444.pdf": {
-"v": 4,
+"v": 5,
 "tam": 37962,
 "leis": [
 "cf",
@@ -4636,14 +4663,14 @@
 "em": "2026-12-30"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/ee814583-51b8-425b-babc-8faed03ca293.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2589/70c6624a2a7cd186f8f1641dcb27eb26.pdf": {
-"v": 4,
+"v": 5,
 "tam": 104296,
 "leis": [
 "cf",
@@ -5055,7 +5082,7 @@
 "em": "2026-12-30"
 },
 "https://cepasf.com.br/arquivo.php?file=edital/1/27/b611b62a5a1dfd71e1f5e99e0e295b85.pdf": {
-"v": 4,
+"v": 5,
 "tam": 51789,
 "leis": [
 "l13709",
@@ -5342,7 +5369,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2590/73895c93022f89bea0734531d0df8053.pdf": {
-"v": 4,
+"v": 5,
 "tam": 139779,
 "leis": [
 "cf",
@@ -5931,21 +5958,21 @@
 "em": "2026-12-30"
 },
 "https://www.in.gov.br/web/dou/-/edital-ufsm-n-282-de-22-de-dezembro-de-2026-752364292": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2636/anexos/0cfbea46-4be5-4c19-9a20-b45361f8785e.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://mbgestaopublica.com.br/arquivo.php?file=edital/1/120/50d876d0804ea1ca096b1f4506798e07.pdf": {
-"v": 4,
+"v": 5,
 "tam": 34810,
 "leis": [
 "l14133",
@@ -5964,7 +5991,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf": {
-"v": 4,
+"v": 5,
 "tam": 145501,
 "leis": [
 "cf",
@@ -6011,7 +6038,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/govba326/edital_de_abertura_de_inscricoes_analista_assistente_para_publicacao.pdf": {
-"v": 4,
+"v": 5,
 "tam": 106899,
 "leis": [
 "l10741",
@@ -6244,7 +6271,7 @@
 "em": "2026-12-30"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/137/a773a3d71ded3054702b3d1d956b9cfa.pdf": {
-"v": 4,
+"v": 5,
 "tam": 49328,
 "leis": [
 "cf",
@@ -6367,7 +6394,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/593/anexos/6ba78ce9-8c07-4c4b-9cf8-4aedb5f05172.pdf": {
-"v": 4,
+"v": 5,
 "tam": 5503,
 "leis": [],
 "falta": [],
@@ -6411,7 +6438,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/807/concursos/39/anexos/f62368de-b785-4ae3-8a07-d0bbaf48bcca.pdf": {
-"v": 4,
+"v": 5,
 "tam": 124565,
 "leis": [
 "cf",
@@ -6858,7 +6885,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2573/5ec37a9543900219070573aadc40152c.pdf": {
-"v": 4,
+"v": 5,
 "tam": 88810,
 "leis": [
 "cf",
@@ -7165,7 +7192,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/ANPD_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf": {
-"v": 4,
+"v": 5,
 "tam": 109808,
 "leis": [
 "l9394",
@@ -7217,7 +7244,7 @@
 "em": "2026-12-30"
 },
 "https://versatilsolucoesadm.com.br/arquivo.php?file=edital/1/52/023fb6e4735c5af98ea901be02563760.pdf": {
-"v": 4,
+"v": 5,
 "tam": 331358,
 "leis": [
 "cp",
@@ -7788,7 +7815,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/212/anexos/c23c7990-6d4b-4d8b-8c13-607066a37cfa.pdf": {
-"v": 4,
+"v": 5,
 "tam": 98483,
 "leis": [
 "cf",
@@ -8298,7 +8325,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/592/anexos/d5dac62b-72a8-45fe-9878-df7a85eb5756.pdf": {
-"v": 4,
+"v": 5,
 "tam": 54576,
 "leis": [
 "cf",
@@ -8693,7 +8720,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/5b3399b4-0cd2-4655-8670-48752addab56.pdf": {
-"v": 4,
+"v": 5,
 "tam": 37700,
 "leis": [
 "l8069",
@@ -8920,7 +8947,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3081/anexos/8c2208c8-755a-487e-9d5f-26ccff83bdf0.pdf": {
-"v": 4,
+"v": 5,
 "tam": 285500,
 "leis": [
 "l11340",
@@ -9800,7 +9827,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/pmsor126/pmsor126_edital_de_abertura_de_inscricoes_final_publicar.pdf": {
-"v": 4,
+"v": 5,
 "tam": 89004,
 "leis": [
 "cdc",
@@ -10293,7 +10320,7 @@
 "em": "2026-12-30"
 },
 "https://cdnsite.institutoconsulplan.org.br/concursos/1351/ab88de5d31c143b7ab6ab5e62f90ca25.pdf": {
-"v": 4,
+"v": 5,
 "tam": 47498,
 "leis": [
 "cf",
@@ -10426,7 +10453,7 @@
 "em": "2026-12-30"
 },
 "https://imais2023.blob.core.windows.net/concursospv/84/c/USCS_CP_03_2026_Professor_Graduacao_Edital_de_abertura_Retificacao_02.pdf?sv=2025-11-05&st=2026-12-08T13%3A00%3A00Z&se=2027-08-01T02%3A59%3A00Z&sr=b&sp=r&sig=olG0x%2BqSpc9iB%2FPRRCZbwb6FNAa5rkAODFrPgmXPi9k%3D": {
-"v": 4,
+"v": 5,
 "tam": 64645,
 "leis": [
 "cf"
@@ -10446,7 +10473,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2585/a65c6e51700fc803edfa8103cf155385.pdf": {
-"v": 4,
+"v": 5,
 "tam": 31264,
 "leis": [
 "cf",
@@ -10476,7 +10503,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_OFICIAL/arquivos/9AA639E159051A4D037572AAB72400EC68C7C5BBDA6A371FFE7E92A2FFC723B6.pdf": {
-"v": 4,
+"v": 5,
 "tam": 143723,
 "leis": [
 "cf",
@@ -10529,7 +10556,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/589/anexos/698a11f4-864c-4b58-b36f-d526ed4d3891.pdf": {
-"v": 4,
+"v": 5,
 "tam": 63762,
 "leis": [
 "cf",
@@ -10677,7 +10704,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/137/anexos/b30f563c-85e8-4790-8a3a-23cb8d1f19dc.pdf": {
-"v": 4,
+"v": 5,
 "tam": 48120,
 "leis": [
 "cf",
@@ -10705,14 +10732,14 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/353/4fa8300f3f2cf53b45f02942063d9af7.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/SEFAZ_AL_26/arquivos/2B5730DDD358C0CDBDC1FB3C376F3E90E50A11D503FA6742A63289214E9CD983.pdf": {
-"v": 4,
+"v": 5,
 "tam": 68206,
 "leis": [
 "cf",
@@ -10753,7 +10780,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/359/b45d44273727247357b2c2e9d4706d36.pdf": {
-"v": 4,
+"v": 5,
 "tam": 76379,
 "leis": [
 "l13146",
@@ -10789,7 +10816,7 @@
 "em": "2026-12-30"
 },
 "https://sead.ac.gov.br/wp-content/uploads/2026/11/Edital-no-001-PCAC-Edital-de-abertura-05-11-2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 163058,
 "leis": [
 "l14735",
@@ -10949,13 +10976,6 @@
 }
 },
 "g": [
-[
-"Oficial do Estado",
-"",
-[],
-[],
-[]
-],
 [
 "Delegado de Polícia",
 "",
@@ -11157,7 +11177,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/360/2515326e6fc11f6a1d93cf299686f6b5.pdf": {
-"v": 4,
+"v": 5,
 "tam": 129205,
 "leis": [
 "l9394",
@@ -11379,7 +11399,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/352/de56f3be1d9b2a1bd8170cddd26dce76.pdf": {
-"v": 4,
+"v": 5,
 "tam": 163257,
 "leis": [
 "l11343",
@@ -11751,7 +11771,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/SES_DF_26_ESPECIALISTA/arquivos/1028DFC9A6E8A024E75FC207B2CB6634243946F77D55E8BBFFC948D0BC379162.pdf": {
-"v": 4,
+"v": 5,
 "tam": 229170,
 "leis": [
 "l11340",
@@ -11892,7 +11912,7 @@
 "em": "2026-12-30"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/353/81ac32814d8e05ff0e3005d4f2d2b525.pdf": {
-"v": 4,
+"v": 5,
 "tam": 47456,
 "leis": [
 "l13146",
@@ -12161,14 +12181,14 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/136/anexos/203db2b5-3f52-487f-ba0f-0e618e163989.pdf": {
-"v": 4,
+"v": 5,
 "tam": 63655,
 "leis": [
 "cf",
@@ -12264,7 +12284,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2582/564ebbca74180425be9e0dc038fb5382.pdf": {
-"v": 4,
+"v": 5,
 "tam": 133373,
 "leis": [
 "ctb",
@@ -12934,7 +12954,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_DELEGADO/arquivos/20F85C2861FDA6790000B75AB78FB5EB2F52852F2C4A79DD9485CB5CF670254D.pdf": {
-"v": 4,
+"v": 5,
 "tam": 173498,
 "leis": [
 "l9394",
@@ -13019,7 +13039,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2587/0880da96a8c1514cb9673e5b8ba3fb57.pdf": {
-"v": 4,
+"v": 5,
 "tam": 176655,
 "leis": [
 "cf",
@@ -13596,14 +13616,14 @@
 "em": "2026-12-30"
 },
 "https://concursos.ufopa.edu.br/concursos/publicacoes/5/download/": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/594/anexos/940e1885-c363-4819-9116-0138f1ac9db6.pdf": {
-"v": 4,
+"v": 5,
 "tam": 3196,
 "leis": [
 "l4320"
@@ -13619,7 +13639,7 @@
 "em": "2026-12-30"
 },
 "https://imais2023.blob.core.windows.net/concursospv/87/c/PM_Itapira_CP_03_26_07-12-26.pdf?sv=2025-11-05&st=2026-12-07T16%3A00%3A00Z&se=2031-12-26T02%3A59%3A00Z&sr=b&sp=r&sig=Bew6q5m%2FtwbIHn5oUV1%2FGuRPOcqsvoYGSE09%2BPkrHM4%3D": {
-"v": 4,
+"v": 5,
 "tam": 211995,
 "leis": [
 "ctb",
@@ -13680,7 +13700,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/193/anexos/2888a0ca-2960-4132-a5af-70964f815033.pdf": {
-"v": 4,
+"v": 5,
 "tam": 120138,
 "leis": [
 "l9784",
@@ -13902,7 +13922,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2588/7efddf66c07a1891eaf5e9880c0f37fa.pdf": {
-"v": 4,
+"v": 5,
 "tam": 111679,
 "leis": [
 "ctb",
@@ -14263,7 +14283,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/356/145d5fd73896d829bb7998d4a424a868.pdf": {
-"v": 4,
+"v": 5,
 "tam": 84145,
 "leis": [
 "l13146",
@@ -14303,7 +14323,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR/arquivos/38FE6508788FC50DFC8352AB35FB0F0D8F64F6B5114E7A3CB3F00AEFA4C6A92F.pdf": {
-"v": 4,
+"v": 5,
 "tam": 142007,
 "leis": [
 "l9394",
@@ -14412,7 +14432,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2631/anexos/a152a2c9-442d-4fe2-840a-4ae164a039ef.pdf": {
-"v": 4,
+"v": 5,
 "tam": 167175,
 "leis": [
 "cf",
@@ -14700,7 +14720,7 @@
 "em": "2026-12-30"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/351/0fd7e016da97061707a436573f2c73d1.pdf": {
-"v": 4,
+"v": 5,
 "tam": 7950,
 "leis": [
 "l8069"
@@ -14717,7 +14737,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2650/anexos/5fc32c1a-8222-49f2-a164-3c0dc2cb00d7.pdf": {
-"v": 4,
+"v": 5,
 "tam": 177200,
 "leis": [
 "cf",
@@ -14834,7 +14854,7 @@
 "em": "2026-12-30"
 },
 "https://portalfaperp.com.br/site/wp-content/uploads/2026/11/Edital_Normativo_Cedral_CP_01-2026_versao_final.pdf": {
-"v": 4,
+"v": 5,
 "tam": 27869,
 "leis": [
 "l8069",
@@ -14865,7 +14885,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/361/concursos/2595/anexos/e2789e51-4d01-4902-a314-34b5286eb5f5.pdf": {
-"v": 4,
+"v": 5,
 "tam": 128396,
 "leis": [
 "cf",
@@ -14953,7 +14973,7 @@
 "em": "2026-12-30"
 },
 "https://cmmconcursos.com.br/arquivo.php?file=edital/1/354/166592a33544b846c7bae56848573661.pdf": {
-"v": 4,
+"v": 5,
 "tam": 22273,
 "leis": [
 "l13146",
@@ -15043,7 +15063,7 @@
 "em": "2026-12-30"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/182/cc4454e7efdd5962244199255a284b7e.pdf": {
-"v": 4,
+"v": 5,
 "tam": 116061,
 "leis": [
 "l8080",
@@ -15683,7 +15703,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/352/concursos/41/anexos/b9e2dd86-4164-4065-a3ca-b3fa6c2222db.pdf": {
-"v": 4,
+"v": 5,
 "tam": 258378,
 "leis": [
 "ctb",
@@ -16044,7 +16064,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3075/anexos/a10260c5-f08b-4290-9ee3-b3be6d126724.pdf": {
-"v": 4,
+"v": 5,
 "tam": 94152,
 "leis": [
 "l13146",
@@ -16299,7 +16319,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/dpesp126/minuta_2081469_dpesp126_minuta_edital_x_concurso_final.pdf": {
-"v": 4,
+"v": 5,
 "tam": 154878,
 "leis": [
 "cf",
@@ -16455,7 +16475,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3002/anexos/f767d6a5-b395-4eb0-ba0c-c608c2b4eaf0.pdf": {
-"v": 4,
+"v": 5,
 "tam": 84087,
 "leis": [
 "cf",
@@ -16790,7 +16810,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf": {
-"v": 4,
+"v": 5,
 "tam": 156757,
 "leis": [
 "cf",
@@ -16895,7 +16915,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pefm_2027_retificado_02-25.11.2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 133835,
 "leis": [
 "l8429",
@@ -16939,7 +16959,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2580/c607b8200801326bed14727b4b601764.pdf": {
-"v": 4,
+"v": 5,
 "tam": 131180,
 "leis": [
 "cf",
@@ -17414,7 +17434,7 @@
 "em": "2026-12-30"
 },
 "https://fenix.selecao.site/arquivo.php?file=edital/1/138/a5a58cf634a86cfbb9a4a5247f2309bd.pdf": {
-"v": 4,
+"v": 5,
 "tam": 12394,
 "leis": [
 "l8080",
@@ -17556,7 +17576,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/banes226/edital_01-2027_-_banestes_revisado_03_12_2026_retificado.pdf": {
-"v": 4,
+"v": 5,
 "tam": 144090,
 "leis": [
 "cpc",
@@ -17725,14 +17745,14 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/828/concursos/124/anexos/1f0c1c68-2597-46f6-94d7-ddd4f623cbc9.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/358/eba09cb39794f8a2a0f0dd2f53533bac.pdf": {
-"v": 4,
+"v": 5,
 "tam": 291072,
 "leis": [
 "l11343",
@@ -18581,7 +18601,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/711c1a8a-29eb-42e5-a0a3-d9f51a5c8959.pdf": {
-"v": 4,
+"v": 5,
 "tam": 161027,
 "leis": [
 "cf",
@@ -18960,7 +18980,7 @@
 "em": "2026-12-30"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/186/a090ffdb395cdc2ead2475fc78e73d6e.pdf": {
-"v": 4,
+"v": 5,
 "tam": 48940,
 "leis": [
 "l13709",
@@ -19172,14 +19192,14 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/781/concursos/57/anexos/9bc03fb7-a364-4a8a-9b13-40edf27f8747.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "2027-02-14",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/cetes126/edital_01_2026_10_27__abertura_de_inscricao_ensino_superior_final.pdf": {
-"v": 4,
+"v": 5,
 "tam": 202894,
 "leis": [
 "l13709",
@@ -19344,7 +19364,7 @@
 []
 ],
 [
-"Engenheiro- Engenha",
+"Analista de Tecnolo",
 "",
 [],
 [],
@@ -20120,7 +20140,7 @@
 "em": "2026-12-30"
 },
 "https://imperioconcursos.com.br/arquivo.php?file=edital/1/183/42962b7e199287483589653c9a63a5eb.pdf": {
-"v": 4,
+"v": 5,
 "tam": 37625,
 "leis": [
 "ctb",
@@ -20183,13 +20203,6 @@
 [
 "Arquivologia"
 ],
-[]
-],
-[
-"Secretaria de Educação Cultura e Desporto",
-"m",
-[],
-[],
 []
 ],
 [
@@ -20269,7 +20282,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf": {
-"v": 4,
+"v": 5,
 "tam": 109580,
 "leis": [
 "l8112",
@@ -20327,7 +20340,7 @@
 "em": "2026-12-30"
 },
 "https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf": {
-"v": 4,
+"v": 5,
 "tam": 222916,
 "leis": [
 "l9394",
@@ -20578,7 +20591,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/342/concursos/591/anexos/55e7e47c-58d1-4ce2-9647-abd4e8f5e8ae.pdf": {
-"v": 4,
+"v": 5,
 "tam": 123599,
 "leis": [
 "l8069",
@@ -20733,7 +20746,7 @@
 "em": "2026-12-30"
 },
 "https://concursos.ufopa.edu.br/concursos/publicacoes/11/download/": {
-"v": 4,
+"v": 5,
 "tam": 193394,
 "leis": [
 "l14126",
@@ -20777,7 +20790,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/172/anexos/4feebd81-0625-4f77-b79b-80664cd8fdc1.pdf": {
-"v": 4,
+"v": 5,
 "tam": 149368,
 "leis": [
 "l11340",
@@ -20872,14 +20885,14 @@
 "em": "2026-12-30"
 },
 "https://arquivos-site.institutoaocp.org.br/publicacoes/829460fe-d200-4218-8c64-ccad77a11f2f.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-n-33-2026-edital-de-abertura-retificado.pdf": {
-"v": 4,
+"v": 5,
 "tam": 100356,
 "leis": [
 "cf",
@@ -21064,7 +21077,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/361/f73ad4f0588156d5f12318bbc27e4b29.pdf": {
-"v": 4,
+"v": 5,
 "tam": 170017,
 "leis": [
 "l11343",
@@ -21478,7 +21491,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PERICIA_OFICIAL_MA_26/arquivos/F257D3CCABAA4570C81B7CE65B0E80D2F9D9D1FCFE634D6B7C1E3BBC54B42BE9.pdf": {
-"v": 4,
+"v": 5,
 "tam": 197001,
 "leis": [
 "l9394",
@@ -21578,7 +21591,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/48/concursos/207/anexos/2d4d6955-ee48-4589-bfa4-b9b57f0fc32d.pdf": {
-"v": 4,
+"v": 5,
 "tam": 49801,
 "leis": [
 "ctb",
@@ -21600,7 +21613,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/194/anexos/f404bc90-4b34-4868-9cae-b781d597523a.pdf": {
-"v": 4,
+"v": 5,
 "tam": 254979,
 "leis": [
 "cf",
@@ -22535,7 +22548,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital_sp_aguas_versao-final-revisao-comissao-retificacao-1-17.12.26.pdf": {
-"v": 4,
+"v": 5,
 "tam": 45750,
 "leis": [
 "l9433",
@@ -22589,14 +22602,14 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/422/concursos/189/anexos/82636396-2502-409b-9ec5-c43b12468d5a.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PC_TO_26_PERITO/arquivos/6BD799F3624F0A60B59873FC1C2865080DB1E698A6038F25831F5775C44EFD89.pdf": {
-"v": 4,
+"v": 5,
 "tam": 171520,
 "leis": [
 "cpp",
@@ -22645,7 +22658,7 @@
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/trt23126/trt23_edital_de_abertura_versao_fcc_15.12.2026_atualizado.pdf": {
-"v": 4,
+"v": 5,
 "tam": 212058,
 "leis": [
 "l8429",
@@ -23170,7 +23183,7 @@
 "em": "2026-12-30"
 },
 "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2581/f0f1117e2950067cf2cd39545b048208.pdf": {
-"v": 4,
+"v": 5,
 "tam": 118754,
 "leis": [
 "cf",
@@ -23458,7 +23471,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-retificado-cro-pr-2-retificacao.pdf": {
-"v": 4,
+"v": 5,
 "tam": 64599,
 "leis": [
 "cf",
@@ -23712,7 +23725,7 @@
 "em": "2026-12-30"
 },
 "https://glconsultoria.com.br/arquivo.php?file=edital/1/355/83b2fc66b1bc241684b9fb63b60efe59.pdf": {
-"v": 4,
+"v": 5,
 "tam": 251728,
 "leis": [
 "l11343",
@@ -24221,7 +24234,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/SEAP_PE_26/arquivos/2327822CE642EE75B289D1FEF1BD0A9FCD699F971AC65A85CA07D3786DCF7AC4.pdf": {
-"v": 4,
+"v": 5,
 "tam": 146881,
 "leis": [
 "l8112",
@@ -24286,7 +24299,7 @@
 "em": "2026-12-30"
 },
 "gz:76": {
-"v": 4,
+"v": 5,
 "tam": 141614,
 "leis": [
 "cf",
@@ -24693,7 +24706,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/41192B02866ED9B1554EDD62CD891996C8B532B2F5F37C8EC30B391371C7F8BF.pdf": {
-"v": 4,
+"v": 5,
 "tam": 117315,
 "leis": [
 "l12813",
@@ -24714,74 +24727,19 @@
 "Políticas Públicas",
 "Inteligência"
 ],
-"cg": {
-"c": {
-"": {
-"leis": [
-"l12813",
-"l9784"
-],
-"falta": [],
-"mat": [
-"Conhecimentos específicos",
-"Língua Portuguesa",
-"Políticas Públicas",
-"Inteligência"
-]
-}
-},
-"g": [
-[
-"Auditor Federal de Finanças e Controle (Affc) – Especialidade – Auditoria",
-"",
-[
-"l13709"
-],
-[
-"Contabilidade",
-"Estatística",
-"Tecnologia da Informação",
-"Políticas Públicas",
-"Inteligência"
-],
-[]
-],
-[
-"Secretário Executivo Adjunto",
-"",
-[],
-[
-"Contabilidade"
-],
-[]
-],
-[
-"Controladoria-Geral da União (CGU)",
-"",
-[
-"l8112"
-],
-[],
-[
-"Portaria 814/2020",
-"Lei 13.844/2019"
-]
-]
-]
-},
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/scmsp226/edital_de_abertura_06_10_26.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-sao-luis-dos-montes-belos/sistema/arquivos/editais/Edital_de_Abertura_Consolidado_Concurso_P%C3%BAblico_da_Prefeitura_Municipal_de_S%C3%A3o_Lu%C3%ADs_de_Montes_Belos-GO.pdf": {
-"v": 4,
+"v": 5,
 "tam": 116953,
 "leis": [
 "cf",
@@ -25131,7 +25089,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/CBM_AL_26/arquivos/6BFA9F0426CD88BF63320B6DA1CD2920B93240E7AE5975E738DD9BAF4643256F.pdf": {
-"v": 4,
+"v": 5,
 "tam": 148140,
 "leis": [
 "l14751",
@@ -25165,7 +25123,7 @@
 "em": "2026-12-30"
 },
 "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_2.pdf": {
-"v": 4,
+"v": 5,
 "tam": 96455,
 "leis": [
 "cf",
@@ -25208,7 +25166,7 @@
 "em": "2026-12-30"
 },
 "https://sistemas.institutoverbena.ufg.br/2025/concurso-prefeitura-valparaiso/sistema/arquivos/EDITAL_DE_ABERTURA_N02_2025_CONSOLIDADO_EC3_2026_PREFEITURA_VALPARAISO.pdf": {
-"v": 4,
+"v": 5,
 "tam": 201422,
 "leis": [
 "cf",
@@ -25884,7 +25842,7 @@
 "em": "2026-12-30"
 },
 "http://www.vestibularunirv.com.br/unirv/vest/fckfiles/files/Edital%20004-2026%20-%20Prefeitura%20de%20Rio%20Verde%20-%20Auditor%20Fiscal%20da%20Receita%20Municipal%20-%20Retificado%20pela%20ERRATA%20002.pdf|http://www.vestibularunirv.com.br/unirv/vest/fckfiles/files/Anexo%20VIII%20-%20Conte%C3%BAdo%20Program%C3%A1tico%20-%20Edital%20004-2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 19113,
 "leis": [
 "cf",
@@ -25931,7 +25889,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/E688593023689F1D37AA63ABA2D913FC7B9BA86134008EF9170ECEC2A937871F.pdf": {
-"v": 4,
+"v": 5,
 "tam": 153955,
 "leis": [
 "cf",
@@ -25982,7 +25940,7 @@
 "em": "2026-12-30"
 },
 "gz:75": {
-"v": 4,
+"v": 5,
 "tam": 201787,
 "leis": [
 "l10436",
@@ -26572,7 +26530,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 108450,
 "leis": [
 "l13709",
@@ -26635,7 +26593,7 @@
 "em": "2026-12-30"
 },
 "https://conhecimento.fgv.br/sites/default/files/concursos/edital-tecnico_bcn-2026.pdf": {
-"v": 4,
+"v": 5,
 "tam": 55691,
 "leis": [
 "l13709",
@@ -26671,7 +26629,7 @@
 "em": "2026-12-30"
 },
 "https://anexos-r2.selecao.net.br/uploads/807/concursos/40/anexos/1889a0de-17d2-4177-838d-4f41841413e0.pdf": {
-"v": 4,
+"v": 5,
 "tam": 227187,
 "leis": [
 "l13460",
@@ -27499,12 +27457,422 @@
 "em": "2026-12-30"
 },
 "https://www.fateccacu.edu.br/static/docs/concursos/inaciolandia/edital-001-2026.pdf": {
-"v": 4,
+"v": 5,
+"tam": 150050,
+"leis": [
+"cf",
+"l14133",
+"lc101",
+"l8429",
+"l10741",
+"l8069",
+"cp",
+"l8662",
+"l8742",
+"l13935",
+"l8080",
+"l8142",
+"d7508",
+"clt",
+"l7210",
+"l13140",
+"l12527",
+"l9394"
+],
+"falta": [
+"Lei 8.666/1993",
+"Lei 10.520/2002",
+"Lei 3.555/2000",
+"Decreto 206/2025",
+"Lei 10.239/2018",
+"Lei 10.570/2020",
+"Lei estadual 21.104/2021",
+"Lei 5.517/1968",
+"Lei 15.425/2026",
+"Decreto 64.704/1969",
+"Resolução 1.138/2016",
+"Resolução 1.573/2023",
+"Lei 12.435/2011",
+"Resolução 33/2012",
+"Resolução 109/2009",
+"Lei 12.550/2011",
+"Portaria 344/1998",
+"Lei 13.021/2014",
+"Lei 5.991/1973",
+"Lei 6.360/1976",
+"Lei 3.820/1960",
+"Resolução 724/2022",
+"Decreto 85.878/1981",
+"Portaria 587/2004",
+"Instrução Normativa 16/2017",
+"Lei 13.722/2018"
+],
+"mat": [
+"Direito Administrativo",
+"Direito Constitucional",
+"Direitos Humanos",
+"Contabilidade",
+"Informática",
+"Legislação de Trânsito",
+"Estatística",
+"Conhecimentos específicos",
+"Administração Financeira e Orçamentária",
+"Língua Portuguesa",
+"Matemática",
+"Serviço Social",
+"Saúde Pública",
+"Políticas Públicas",
+"Psicologia",
+"Enfermagem",
+"Geografia",
+"Fonoaudiologia",
+"Ética no Serviço Público",
+"Pedagogia"
+],
+"cg": {
+"c": {
+"": {
+"leis": [
+"cf",
+"l14133",
+"lc101",
+"l8429",
+"l10741",
+"l8069"
+],
+"falta": [
+"Lei 8.666/1993",
+"Lei 10.520/2002",
+"Lei 3.555/2000",
+"Decreto 206/2025"
+],
+"mat": [
+"Direitos Humanos",
+"Contabilidade",
+"Legislação de Trânsito",
+"Serviço Social",
+"Saúde Pública",
+"Políticas Públicas",
+"Psicologia",
+"Enfermagem",
+"Fonoaudiologia",
+"Pedagogia"
+]
+},
+"s": {
+"leis": [
+"cf"
+],
+"falta": [],
+"mat": [
+"Direito Constitucional",
+"Informática",
+"Estatística",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia",
+"Ética no Serviço Público"
+]
+},
+"f": {
+"leis": [],
+"falta": [],
+"mat": []
+},
+"m": {
+"leis": [],
+"falta": [],
+"mat": []
+}
+},
+"g": [
+[
+"Auxiliar Administrativo",
+"",
+[
+"l8429",
+"l12527",
+"l14133",
+"cf",
+"lc101"
+],
+[
+"Direito Administrativo",
+"Direito Constitucional",
+"Contabilidade",
+"Informática",
+"Conhecimentos específicos",
+"Administração Financeira e Orçamentária",
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+[]
+],
+[
+"Auxiliar de Serviços Gerais",
+"",
+[],
+[
+"Informática",
+"Conhecimentos específicos",
+"Matemática",
+"Geografia"
+],
+[]
+],
+[
+"Professor",
+"s",
+[
+"cf",
+"cp"
+],
+[
+"Informática",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Saúde Pública",
+"Geografia",
+"Pedagogia"
+],
+[
+"Lei 10.239/2018",
+"Lei 10.570/2020",
+"Lei estadual 21.104/2021",
+"Lei 5.517/1968",
+"Lei 15.425/2026",
+"Decreto 64.704/1969",
+"Resolução 1.138/2016",
+"Resolução 1.573/2023"
+]
+],
+[
+"Assistente Social",
+"s",
+[
+"l8069",
+"l8662",
+"l8742",
+"l13935",
+"cf"
+],
+[
+"Conhecimentos específicos",
+"Serviço Social",
+"Psicologia"
+],
+[
+"Lei 12.435/2011",
+"Resolução 33/2012",
+"Resolução 109/2009"
+]
+],
+[
+"Biomédico",
+"s",
+[
+"cf",
+"l8080",
+"l8142",
+"d7508",
+"clt"
+],
+[
+"Conhecimentos específicos",
+"Saúde Pública",
+"Enfermagem"
+],
+[
+"Lei 12.550/2011"
+]
+],
+[
+"Farmacêutico",
+"s",
+[
+"l8080"
+],
+[
+"Conhecimentos específicos",
+"Saúde Pública"
+],
+[
+"Portaria 344/1998",
+"Lei 13.021/2014",
+"Lei 5.991/1973",
+"Lei 6.360/1976",
+"Lei 3.820/1960",
+"Resolução 724/2022",
+"Decreto 85.878/1981"
+]
+],
+[
+"Fonoaudiólogo",
+"s",
+[
+"cf",
+"l8080",
+"l8142"
+],
+[
+"Conhecimentos específicos",
+"Fonoaudiologia"
+],
+[
+"Portaria 587/2004"
+]
+],
+[
+"Nutricionista",
+"s",
+[
+"cf"
+],
+[
+"Conhecimentos específicos",
+"Saúde Pública"
+],
+[
+"Instrução Normativa 16/2017"
+]
+],
+[
+"Psicólogo",
+"s",
+[
+"l8069",
+"l10741",
+"l7210",
+"l13140",
+"cf"
+],
+[
+"Direitos Humanos",
+"Conhecimentos específicos",
+"Psicologia"
+],
+[]
+],
+[
+"Auxiliar de Licitação",
+"s",
+[
+"l14133",
+"cf",
+"l12527"
+],
+[
+"Direito Administrativo",
+"Direito Constitucional",
+"Conhecimentos específicos"
+],
+[]
+],
+[
+"Almoxarife",
+"s",
+[
+"l12527",
+"l14133",
+"cf"
+],
+[
+"Conhecimentos específicos"
+],
+[]
+],
+[
+"Técnico em Radiologia",
+"s",
+[
+"cf",
+"l8069",
+"l9394"
+],
+[
+"Direito Constitucional",
+"Informática",
+"Conhecimentos específicos"
+],
+[
+"Lei 13.722/2018"
+]
+],
+[
+"Eletricista Automotivo",
+"s",
+[
+"l12527",
+"l14133",
+"cf"
+],
+[
+"Conhecimentos específicos"
+],
+[]
+],
+[
+"Eletricista de Manutenção Predial",
+"s",
+[
+"l12527",
+"l14133",
+"cf"
+],
+[
+"Direito Administrativo",
+"Direito Constitucional",
+"Conhecimentos específicos",
+"Administração Financeira e Orçamentária"
+],
+[]
+],
+[
+"Operador Máquina",
+"f",
+[],
+[
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+[]
+],
+[
+"Eletricista",
+"m",
+[],
+[
+"Informática",
+"Conhecimentos específicos",
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+[]
+],
+[
+"Auxiliar de Serviços",
+"f",
+[],
+[
+"Língua Portuguesa",
+"Matemática",
+"Geografia"
+],
+[]
+]
+]
+},
+"prova": "",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://www.concursosfcc.com.br/concursos/tcego125/edital_de_abertura_versaex771_o_15_09_2026_-_consolidado_com_retificacoes__1_.pdf": {
-"v": 4,
+"v": 5,
 "tam": 91885,
 "leis": [
 "cf",
@@ -27662,7 +28030,7 @@
 "em": "2026-12-30"
 },
 "https://aroeira.org.br/wp-content/uploads/2026/12/EDITAL-012026-ABERTURA-E-REGULAMENTO-.pdf": {
-"v": 4,
+"v": 5,
 "tam": 45189,
 "leis": [],
 "falta": [],
@@ -27676,21 +28044,21 @@
 "em": "2026-12-30"
 },
 "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-29-de-dezembro-de-2026-753194428": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "2027-04-04",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://arquivos-site.avalia.org.br/publicacoes/1a06eed5-1368-41b2-b4d5-11fc49cc5634.pdf": {
-"v": 4,
+"v": 5,
 "tam": 0,
 "prova": "2027-03-14",
 "nl": 984,
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGU_26_ENAP/arquivos/8CCBE90C930FA3007990EA60B165969C60F8F1CB2866F5928654FEECD9F021B4.pdf": {
-"v": 4,
+"v": 5,
 "tam": 56747,
 "leis": [
 "l12527",
@@ -27718,7 +28086,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_BCB/arquivos/F69AA8C6139AB78DE118922401A8B0CA79A6BF223F3A3956C6F76CF75482B9A5.pdf": {
-"v": 4,
+"v": 5,
 "tam": 117798,
 "leis": [
 "l9394",
@@ -27817,7 +28185,7 @@
 "em": "2026-12-30"
 },
 "https://funvapi.com.br/wp-content/uploads/2026/12/Copia-de-EDITAL-DE-CONCURSO-PUBLICO-PENDENCIAS-4.pdf": {
-"v": 4,
+"v": 5,
 "tam": 132322,
 "leis": [
 "cf",
@@ -28069,7 +28437,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/DPU_26_DEFENSOR/arquivos/0456741281038BF66F719809F2AD061E5775853ABB1F2164A725386E863E9175.pdf": {
-"v": 4,
+"v": 5,
 "tam": 317568,
 "leis": [
 "cf",
@@ -28383,7 +28751,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FAZENDA/arquivos/7157CE3021A28C1EA7FA000379F9C6829CD22DCA06C1DCB57FC1BCDD37DA52B8.pdf": {
-"v": 4,
+"v": 5,
 "tam": 153141,
 "leis": [
 "l9394",
@@ -28517,7 +28885,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGU_26_ADVOGADO/arquivos/95238C8423D9B140878FFF03BB288E046F950E830C129B87FAFB76D0D5B0F2EA.pdf": {
-"v": 4,
+"v": 5,
 "tam": 128142,
 "leis": [
 "cf",
@@ -28546,7 +28914,7 @@
 "em": "2026-12-30"
 },
 "https://cdn.cebraspe.org.br/concursos/AGU_26_PROCURADOR_FEDERAL/arquivos/A353CC8D52C6E0181C5038427CDCEF588587FEC56811FC5B100E8F282EA82316.pdf": {
-"v": 4,
+"v": 5,
 "tam": 147870,
 "leis": [
 "l9394",
@@ -28587,7 +28955,7 @@
 "em": "2026-12-30"
 },
 "https://transparencia.terranovadonorte.mt.gov.br/fotos_downloads/7476.pdf": {
-"v": 4,
+"v": 5,
 "tam": 35760,
 "leis": [
 "cf",
