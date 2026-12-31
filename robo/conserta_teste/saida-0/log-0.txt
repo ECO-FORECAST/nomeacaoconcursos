@@ -1,11 +1,14 @@
-Traceback (most recent call last):
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 209, in <module>
-    c=sys.argv[1];pede() if c=='pede' else le(int(sys.argv[2]),int(sys.argv[3]))
-                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 129, in le
-    D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 129, in <genexpr>
-    D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
-                                               ~^^^
-KeyError: 'f-pcrj21-04-bf99a'
+297 provas para esta máquina
+a-caesb-24-c23 | aviso da banca: nenhum
+   40 itens; 3 anulados; 0 comentados; problemas: nenhum 0
+a-mpu2010-c25 | aviso da banca: É permitida a reprodução deste material apenas para fins didáticos, desde que citada a fonte.
+   150 itens; 7 anulados; 0 comentados; problemas: nenhum 0
+a-trt21rn2010-c1 | aviso da banca: nenhum
+   120 itens; 2 anulados; 0 comentados; problemas: nenhum 0
+a-cd-14-at-f96a4 | aviso da banca: nenhum
+   110 itens; 10 anulados; 0 comentados; problemas: nenhum 0
+a-see-16-df-c12-2 | aviso da banca: nenhum
+   40 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+a-see-16-df-c34-2 | aviso da banca: nenhum
+   40 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+12 provas, 64 questões, 59 com recorte, 0 com erro, 55 s

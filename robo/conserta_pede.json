@@ -146,8 +146,7 @@
 },
 "a-caesb-24-c4": {
 "52": "saiu: alternativa",
-"46": "buraco na numeração",
-"51": "palavras partidas"
+"46": "buraco na numeração"
 },
 "a-caesb-24-c6": {
 "31": "saiu: depende da figura",
@@ -209,8 +208,7 @@
 },
 "a-cbm-ro-22-c2": {
 "24": "saiu: fórmula perdida",
-"27": "saiu: fórmula perdida",
-"26": "palavras partidas"
+"27": "saiu: fórmula perdida"
 },
 "a-cbm-to-21-c1": {
 "18": "saiu: fórmula perdida"
@@ -480,8 +478,7 @@
 "1": "saiu: enunciado cortado"
 },
 "a-seduc-al-26-c11": {
-"72": "saiu: fórmula partida",
-"87": "palavras partidas"
+"72": "saiu: fórmula partida"
 },
 "a-see-pe-22-educacao-basica-c11": {
 "100": "saiu: fórmula perdida"
@@ -725,8 +722,7 @@
 "31": "saiu: fórmula partida"
 },
 "f-dpe-rs2023-02-5920c": {
-"31": "saiu: fórmula partida",
-"68": "palavras partidas"
+"31": "saiu: fórmula partida"
 },
 "f-dpe-rs2023-02-73b04": {
 "31": "saiu: fórmula partida"
@@ -754,7 +750,37 @@
 "17": "saiu: fórmula partida"
 },
 "f-inea13-a5029": {
-"62": "saiu: alternativa"
+"62": "saiu: alternativa",
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"41": "palavras coladas",
+"49": "palavras coladas",
+"68": "palavras coladas",
+"70": "palavras coladas"
 },
 "f-inea13-dadd2": {
 "48": "saiu: alternativa",
@@ -835,9 +861,6 @@
 },
 "f-pcmg24-03-956dd": {
 "69": "saiu: fórmula partida"
-},
-"f-pcrj21-04-bf99a": {
-"45": "saiu: fórmula partida"
 },
 "f-prefcaraguatatuba-1-34563": {
 "7": "saiu: alternativa"
@@ -1140,31 +1163,118 @@
 "63": "alternativa vazia ou repetida"
 },
 "f-sudene-35189": {
-"51": "saiu: alternativa"
+"51": "saiu: alternativa",
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"42": "palavras coladas",
+"47": "palavras coladas",
+"50": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"66": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
 },
 "f-sudene-b884d": {
 "63": "saiu: alternativa",
-"65": "saiu: alternativa"
+"65": "saiu: alternativa",
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"45": "palavras coladas",
+"52": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
 },
 "f-sudene-bef48": {
 "22": "saiu: alternativa",
-"57": "palavras partidas"
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"23": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"41": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"63": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"69": "palavras coladas"
 },
 "f-tcees22-1-2c32b": {
-"69": "saiu: fórmula partida",
-"9": "palavras partidas"
+"69": "saiu: fórmula partida"
 },
 "f-tcees22-1-77b96": {
 "64": "saiu: fórmula partida",
 "65": "saiu: fórmula partida",
 "66": "saiu: fórmula partida",
 "68": "saiu: fórmula partida",
-"9": "palavras partidas",
 "79": "palavras partidas"
 },
 "f-tcees22-1-f02be": {
-"64": "saiu: fórmula partida",
-"9": "palavras partidas"
+"64": "saiu: fórmula partida"
 },
 "f-tcepa24-24835": {
 "61": "saiu: fórmula partida",
@@ -1179,9 +1289,6 @@
 },
 "f-tceto22-cf885": {
 "30": "saiu: fórmula partida"
-},
-"f-tjap23-4a93b": {
-"49": "saiu: alternativa"
 },
 "f-tjpi-042aa": {
 "37": "saiu: alternativa",
@@ -1267,19 +1374,92 @@
 "74": "enunciado cortado"
 },
 "a-abin-17-c2-4": {
+"61": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
 "70": "enunciado cortado",
+"71": "palavras coladas",
+"72": "palavras coladas",
+"73": "palavras coladas",
 "74": "enunciado cortado",
 "75": "enunciado curto",
+"76": "palavras coladas",
+"77": "palavras coladas",
+"78": "palavras coladas",
+"79": "palavras coladas",
+"80": "palavras coladas",
+"81": "palavras coladas",
+"82": "palavras coladas",
+"83": "palavras coladas",
+"84": "palavras coladas",
+"85": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas",
 "89": "enunciado curto",
+"90": "palavras coladas",
+"91": "palavras coladas",
+"92": "palavras coladas",
+"93": "palavras coladas",
+"94": "palavras coladas",
+"95": "palavras coladas",
+"96": "palavras coladas",
+"97": "palavras coladas",
+"98": "palavras coladas",
 "99": "enunciado curto",
 "100": "enunciado curto",
+"101": "palavras coladas",
+"102": "palavras coladas",
+"103": "palavras coladas",
+"104": "palavras coladas",
+"105": "palavras coladas",
+"106": "palavras coladas",
+"107": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
 "111": "enunciado cortado",
+"113": "palavras coladas",
+"114": "palavras coladas",
+"115": "palavras coladas",
 "116": "enunciado curto",
 "117": "enunciado curto",
+"118": "palavras coladas",
 "119": "enunciado cortado",
-"128": "palavras partidas",
-"129": "palavras partidas",
-"130": "palavras partidas"
+"120": "palavras coladas",
+"121": "palavras coladas",
+"122": "palavras coladas",
+"123": "palavras coladas",
+"124": "palavras coladas",
+"125": "palavras coladas",
+"126": "palavras coladas",
+"127": "palavras coladas",
+"128": "palavras coladas",
+"129": "palavras coladas",
+"130": "palavras coladas",
+"131": "palavras coladas",
+"132": "palavras coladas",
+"133": "palavras coladas",
+"134": "palavras coladas",
+"135": "palavras coladas",
+"136": "palavras coladas",
+"137": "palavras coladas",
+"138": "palavras coladas",
+"140": "palavras coladas",
+"141": "palavras coladas",
+"142": "palavras coladas",
+"143": "palavras coladas",
+"144": "palavras coladas",
+"145": "palavras coladas",
+"146": "palavras coladas",
+"147": "palavras coladas",
+"148": "palavras coladas",
+"149": "palavras coladas",
+"150": "palavras coladas"
 },
 "a-abin-17-c2-7": {
 "132": "enunciado curto",
@@ -1308,6 +1488,12 @@
 "a-alprev-26-c3": {
 "60": "palavras partidas"
 },
+"a-ansa-26-cb6ff": {
+"27": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas"
+},
 "a-brb2011-c8": {
 "1": "enunciado cortado"
 },
@@ -1321,6 +1507,9 @@
 "44": "buraco na numeração",
 "50": "figura faltando",
 "57": "figura faltando"
+},
+"a-cagepa-24-c14": {
+"38": "palavras coladas"
 },
 "a-cagepa-24-c9": {
 "42": "alternativa vazia ou repetida"
@@ -1348,30 +1537,132 @@
 "a-dpe-ro-21-servidor-c1": {
 "44": "alternativa vazia ou repetida"
 },
+"a-fub-22-c13": {
+"85": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas"
+},
+"a-funpresp-21-c2": {
+"51": "palavras coladas",
+"52": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"72": "palavras coladas",
+"73": "palavras coladas",
+"74": "palavras coladas",
+"75": "palavras coladas",
+"81": "palavras coladas",
+"82": "palavras coladas",
+"83": "palavras coladas",
+"84": "palavras coladas",
+"85": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas",
+"91": "palavras coladas",
+"94": "palavras coladas",
+"95": "palavras coladas",
+"96": "palavras coladas",
+"97": "palavras coladas",
+"98": "palavras coladas",
+"99": "palavras coladas",
+"100": "palavras coladas",
+"101": "palavras coladas",
+"102": "palavras coladas",
+"103": "palavras coladas",
+"104": "palavras coladas",
+"105": "palavras coladas",
+"106": "palavras coladas",
+"107": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
+"111": "palavras coladas",
+"112": "palavras coladas",
+"113": "palavras coladas",
+"114": "palavras coladas",
+"115": "palavras coladas",
+"116": "palavras coladas",
+"117": "palavras coladas",
+"118": "palavras coladas",
+"119": "palavras coladas",
+"120": "palavras coladas"
+},
 "a-iff-18-tecnico-3dfe4": {
 "21": "alternativa vazia ou repetida"
 },
-"a-ihb-df-18-c7": {
-"60": "palavras partidas"
-},
 "a-inoversasul-24-c15": {
-"63": "palavras partidas",
-"64": "palavras partidas"
+"41": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"66": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"71": "palavras coladas",
+"72": "palavras coladas",
+"73": "palavras coladas",
+"75": "palavras coladas",
+"76": "palavras coladas",
+"77": "palavras coladas",
+"78": "palavras coladas",
+"79": "palavras coladas",
+"80": "palavras coladas",
+"81": "palavras coladas",
+"83": "palavras coladas",
+"85": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas",
+"89": "palavras coladas",
+"90": "palavras coladas",
+"91": "palavras coladas",
+"92": "palavras coladas",
+"93": "palavras coladas",
+"94": "palavras coladas",
+"95": "palavras coladas",
+"96": "palavras coladas",
+"97": "palavras coladas",
+"98": "palavras coladas",
+"100": "palavras coladas"
+},
+"a-ipaam-25-c18": {
+"43": "palavras coladas"
 },
 "a-ipaam-25-c2": {
 "56": "alternativa cortada"
 },
 "a-itaipu-23-c18": {
-"46": "palavras partidas",
-"48": "palavras partidas"
+"46": "palavras partidas"
 },
 "a-itaipu-23-c20": {
-"46": "palavras partidas",
-"48": "palavras partidas"
+"46": "palavras partidas"
 },
 "a-itaipu-23-c21": {
-"46": "palavras partidas",
-"48": "palavras partidas"
+"46": "palavras partidas"
 },
 "a-mc-13-25bf2": {
 "1": "enunciado cortado",
@@ -1390,6 +1681,9 @@
 },
 "a-mj-13-c1": {
 "1": "enunciado cortado"
+},
+"a-mp-to-24-servidor-c13": {
+"101": "palavras coladas"
 },
 "a-mpe-pi2011-1bf0c": {
 "1": "enunciado cortado"
@@ -1412,6 +1706,9 @@
 "15": "enunciado cortado",
 "16": "enunciado cortado"
 },
+"a-pc-df-24-adm-c11": {
+"114": "palavras coladas"
+},
 "a-pc-df-24-adm-c17": {
 "61": "buraco na numeração",
 "62": "buraco na numeração",
@@ -1419,14 +1716,39 @@
 "64": "buraco na numeração",
 "65": "buraco na numeração"
 },
-"a-pc-ma-17-apc-c5-2": {
-"19": "palavras partidas"
-},
 "a-pc-pb-21-30ade": {
 "19": "alternativa vazia ou repetida"
 },
 "a-pc-pb-21-c11": {
 "57": "alternativa vazia ou repetida"
+},
+"a-petrobras-21-ns-c22": {
+"51": "palavras coladas",
+"52": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"79": "palavras coladas",
+"80": "palavras coladas",
+"81": "palavras coladas",
+"82": "palavras coladas",
+"83": "palavras coladas",
+"84": "palavras coladas",
+"89": "palavras coladas",
+"90": "palavras coladas",
+"106": "palavras coladas",
+"107": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
+"111": "palavras coladas",
+"112": "palavras coladas",
+"113": "palavras coladas",
+"116": "palavras coladas",
+"117": "palavras coladas",
+"118": "palavras coladas"
+},
+"a-pf-25-adm-c9": {
+"79": "palavras coladas"
 },
 "a-pge-ba-13-procurador-05c39": {
 "120": "enunciado cortado"
@@ -1464,20 +1786,14 @@
 "a-pref-aracaju-se-20-auditor-c2": {
 "81": "alternativa vazia ou repetida"
 },
-"a-pref-boa-vista-25-saude-c23": {
-"41": "palavras partidas"
-},
-"a-pref-camacari-ba-23-c13": {
-"45": "palavras partidas"
-},
 "a-pref-camacari-ba-23-c16": {
 "26": "alternativa cortada"
 },
+"a-pref-camacari-ba-23-c24": {
+"47": "palavras coladas"
+},
 "a-pref-camacari-ba-23-c27": {
 "38": "alternativa cortada"
-},
-"a-pref-camacari-ba-23-c34": {
-"33": "palavras partidas"
 },
 "a-pref-camacari-ba-23-c39": {
 "21": "alternativa cortada"
@@ -1485,8 +1801,8 @@
 "a-pref-camacari-ba-23-c51": {
 "28": "alternativa cortada"
 },
-"a-pref-camacari-ba-23-c54": {
-"37": "palavras partidas"
+"a-pref-camacari-ba-23-c53": {
+"22": "palavras coladas"
 },
 "a-pref-estancia-21-se-c19": {
 "40": "alternativa vazia ou repetida"
@@ -1500,15 +1816,18 @@
 "a-pref-jp-17-cgm-c4-2": {
 "1": "enunciado cortado"
 },
+"a-pref-maringa-22-ns-c15": {
+"35": "palavras coladas"
+},
 "a-pref-maringa-22-ns-c2": {
 "26": "alternativa vazia ou repetida",
 "34": "alternativa vazia ou repetida"
 },
-"a-pref-maringa-22-ns-c3": {
-"61": "palavras partidas"
+"a-pref-maringa-22-ns-c27": {
+"27": "palavras coladas"
 },
-"a-pref-maringa-22-professor-68925": {
-"9": "palavras partidas"
+"a-pref-maringa-22-ns-c29": {
+"32": "palavras coladas"
 },
 "a-pref-sao-cristovao-se-19-prof-c7": {
 "87": "palavras partidas",
@@ -1526,16 +1845,9 @@
 "54": "enunciado curto",
 "64": "enunciado curto",
 "66": "enunciado curto",
-"70": "palavras partidas",
 "83": "enunciado cortado",
 "86": "enunciado cortado",
 "108": "enunciado cortado"
-},
-"a-pref-sao-cristovao-se-23-c4": {
-"63": "palavras partidas"
-},
-"a-pref-sao-cristovao-se-23-c8": {
-"91": "palavras partidas"
 },
 "a-pref-saoluis-16-c1": {
 "45": "palavras partidas"
@@ -1552,9 +1864,8 @@
 "a-pref-saoluis-16-c14": {
 "61": "alternativa cortada"
 },
-"a-pref-saoluis-16-c21": {
-"65": "palavras partidas",
-"67": "palavras partidas"
+"a-pref-saoluis-16-c20": {
+"65": "palavras coladas"
 },
 "a-sds-pe-16-cientifica-c10": {
 "59": "palavras partidas"
@@ -1590,6 +1901,61 @@
 },
 "a-sebrae-26-pse-2-d585e": {
 "9": "alternativa cortada"
+},
+"a-seduc-al-17-c10": {
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"75": "palavras coladas",
+"76": "palavras coladas",
+"77": "palavras coladas",
+"78": "palavras coladas",
+"79": "palavras coladas",
+"80": "palavras coladas",
+"85": "palavras coladas",
+"86": "palavras coladas",
+"88": "palavras coladas",
+"89": "palavras coladas",
+"90": "palavras coladas",
+"96": "palavras coladas",
+"97": "palavras coladas",
+"98": "palavras coladas",
+"99": "palavras coladas",
+"100": "palavras coladas",
+"101": "palavras coladas",
+"102": "palavras coladas",
+"104": "palavras coladas",
+"105": "palavras coladas",
+"106": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
+"111": "palavras coladas",
+"112": "palavras coladas",
+"113": "palavras coladas",
+"114": "palavras coladas",
+"115": "palavras coladas",
+"116": "palavras coladas",
+"117": "palavras coladas",
+"118": "palavras coladas",
+"119": "palavras coladas",
+"120": "palavras coladas"
+},
+"a-seduc-al-17-c3": {
+"115": "palavras coladas"
+},
+"a-seduc-al-21-c5": {
+"97": "palavras coladas"
 },
 "a-seduc-am2011-4ee9e": {
 "1": "enunciado cortado"
@@ -1720,12 +2086,12 @@
 "a-see-16-df-c9-2": {
 "1": "enunciado cortado"
 },
+"a-see-pe-22-educacao-basica-c2": {
+"87": "palavras coladas"
+},
 "a-see-pe-22-educacao-basica-c8": {
 "82": "palavras partidas",
 "84": "palavras partidas"
-},
-"a-seed-se-25-professor-c14": {
-"47": "palavras partidas"
 },
 "a-seed-se-25-professor-c4": {
 "52": "alternativa cortada"
@@ -1745,7 +2111,6 @@
 "72": "alternativa vazia ou repetida"
 },
 "a-sefaz-rs-18-tecnico-a1d99": {
-"64": "palavras partidas",
 "78": "alternativa vazia ou repetida"
 },
 "a-sefaz-se-21-auditor-ae3d6": {
@@ -1762,6 +2127,49 @@
 },
 "a-sema-am-25-c6": {
 "47": "alternativa cortada"
+},
+"a-semed-aracaju-24-c9": {
+"57": "palavras coladas",
+"58": "palavras coladas",
+"65": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas",
+"71": "palavras coladas",
+"72": "palavras coladas",
+"73": "palavras coladas",
+"85": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas",
+"89": "palavras coladas",
+"90": "palavras coladas",
+"91": "palavras coladas",
+"92": "palavras coladas",
+"93": "palavras coladas",
+"94": "palavras coladas",
+"107": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
+"111": "palavras coladas"
+},
+"a-sesau-al-21-c2": {
+"68": "palavras coladas"
+},
+"a-sesau-al-21-c41": {
+"117": "palavras coladas"
+},
+"a-sesau-al-21-c8": {
+"101": "palavras coladas",
+"102": "palavras coladas",
+"103": "palavras coladas",
+"104": "palavras coladas",
+"105": "palavras coladas",
+"106": "palavras coladas"
+},
+"a-slu-df-19-c13": {
+"71": "palavras coladas"
 },
 "a-stm-17-analista-tecnico-10056": {
 "1": "enunciado cortado",
@@ -1795,13 +2203,68 @@
 "a-stm-17-analista-tecnico-c5": {
 "51": "enunciado cortado",
 "56": "enunciado curto",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
 "65": "enunciado curto",
 "66": "enunciado curto",
 "67": "enunciado curto",
+"69": "palavras coladas",
 "70": "enunciado cortado",
+"71": "palavras coladas",
+"72": "palavras coladas",
+"73": "palavras coladas",
+"74": "palavras coladas",
+"75": "palavras coladas",
+"76": "palavras coladas",
+"77": "palavras coladas",
+"78": "palavras coladas",
+"79": "palavras coladas",
+"80": "palavras coladas",
+"81": "palavras coladas",
 "82": "enunciado cortado",
+"83": "palavras coladas",
+"84": "palavras coladas",
+"86": "palavras coladas",
+"87": "palavras coladas",
+"88": "palavras coladas",
+"89": "palavras coladas",
+"90": "palavras coladas",
+"91": "palavras coladas",
+"92": "palavras coladas",
+"93": "palavras coladas",
+"94": "palavras coladas",
+"95": "palavras coladas",
+"96": "palavras coladas",
 "97": "enunciado cortado",
-"112": "enunciado cortado"
+"98": "palavras coladas",
+"99": "palavras coladas",
+"100": "palavras coladas",
+"101": "palavras coladas",
+"102": "palavras coladas",
+"103": "palavras coladas",
+"104": "palavras coladas",
+"105": "palavras coladas",
+"106": "palavras coladas",
+"107": "palavras coladas",
+"108": "palavras coladas",
+"109": "palavras coladas",
+"110": "palavras coladas",
+"111": "palavras coladas",
+"112": "enunciado cortado",
+"113": "palavras coladas",
+"114": "palavras coladas",
+"115": "palavras coladas",
+"116": "palavras coladas",
+"117": "palavras coladas",
+"118": "palavras coladas",
+"119": "palavras coladas",
+"120": "palavras coladas"
 },
 "a-stm-17-analista-tecnico-c8-2": {
 "1": "enunciado cortado",
@@ -1896,8 +2359,7 @@
 "a-tj-se-14-servidor-c4": {
 "51": "enunciado cortado",
 "99": "enunciado cortado",
-"119": "enunciado cortado",
-"120": "justificativa no texto"
+"119": "enunciado cortado"
 },
 "a-tj-se-14-servidor-db2c6": {
 "1": "enunciado cortado",
@@ -1926,8 +2388,8 @@
 "78": "enunciado cortado",
 "99": "palavras partidas"
 },
-"a-tre-ba-17-c5": {
-"32": "palavras partidas"
+"a-tre-ba-17-c4": {
+"36": "palavras coladas"
 },
 "a-tre-rj-12-213bb": {
 "1": "enunciado cortado"
@@ -1973,17 +2435,21 @@
 "a-trt8-13-c6": {
 "43": "alternativa cortada"
 },
+"a-trt8-13-c8": {
+"1": "palavras coladas"
+},
 "a-trt8-15-c14": {
 "7": "alternativa cortada"
 },
 "a-trt8-15-c3": {
-"17": "palavras partidas",
-"20": "palavras partidas",
 "29": "alternativa cortada"
 },
 "a-trt8-15-c6": {
 "7": "alternativa vazia ou repetida",
 "16": "alternativa cortada"
+},
+"a-udesc-26-c9": {
+"75": "palavras coladas"
 },
 "agu-15-adv": {
 "4": "buraco na numeração",
@@ -2001,9 +2467,6 @@
 },
 "cnmp-23-c1": {
 "54": "buraco na numeração"
-},
-"dpe-to-21-defensor": {
-"100": "palavras partidas"
 },
 "f-agesan25-eb49e": {
 "54": "alternativa vazia ou repetida"
@@ -2077,9 +2540,6 @@
 },
 "f-alema23-a5eaa": {
 "60": "alternativa vazia ou repetida"
-},
-"f-alema23-cf5af": {
-"43": "justificativa no texto"
 },
 "f-aleto-1-8e24e": {
 "60": "alternativa vazia ou repetida"
@@ -2160,17 +2620,81 @@
 "14": "alternativa vazia ou repetida"
 },
 "f-compesa-9b223": {
+"1": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"7": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
 "14": "alternativa vazia ou repetida",
-"25": "alternativa vazia ou repetida"
+"22": "palavras coladas",
+"23": "palavras coladas",
+"25": "alternativa vazia ou repetida",
+"30": "palavras coladas",
+"36": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"40": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"51": "palavras coladas",
+"57": "palavras coladas",
+"60": "palavras coladas"
 },
 "f-compesa-acee3": {
-"17": "alternativa vazia ou repetida"
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"7": "palavras coladas",
+"8": "palavras coladas",
+"9": "palavras coladas",
+"10": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "alternativa vazia ou repetida",
+"19": "palavras coladas",
+"21": "palavras coladas",
+"22": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"33": "palavras coladas",
+"37": "palavras coladas",
+"50": "palavras coladas"
 },
 "f-compesa-db48f": {
 "49": "alternativa vazia ou repetida"
 },
 "f-compesa-de923": {
-"14": "alternativa vazia ou repetida"
+"1": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"7": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"14": "alternativa vazia ou repetida",
+"20": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"35": "palavras coladas",
+"40": "palavras coladas",
+"43": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"55": "palavras coladas",
+"58": "palavras coladas",
+"60": "palavras coladas"
 },
 "f-compesa2016-23f3f": {
 "10": "alternativa cortada"
@@ -2206,9 +2730,6 @@
 "f-compesa2016-fd5ca": {
 "10": "alternativa cortada"
 },
-"f-concursoprefsjc2025ed1-11efa": {
-"45": "palavras partidas"
-},
 "f-conder-023ec": {
 "21": "palavras partidas"
 },
@@ -2232,6 +2753,36 @@
 "21": "palavras partidas",
 "71": "alternativa vazia ou repetida"
 },
+"f-conder-72573": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"7": "palavras coladas",
+"8": "palavras coladas",
+"10": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"14": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"19": "palavras coladas",
+"21": "palavras coladas",
+"25": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"31": "palavras coladas",
+"35": "palavras coladas",
+"36": "palavras coladas",
+"37": "palavras coladas",
+"40": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"45": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"50": "palavras coladas"
+},
 "f-conder-759a5": {
 "21": "palavras partidas"
 },
@@ -2245,6 +2796,61 @@
 },
 "f-conder-a2166": {
 "21": "palavras partidas"
+},
+"f-conder-c2a03": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"7": "palavras coladas",
+"9": "palavras coladas",
+"10": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"19": "palavras coladas",
+"21": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"33": "palavras coladas",
+"34": "palavras coladas",
+"35": "palavras coladas",
+"36": "palavras coladas",
+"41": "palavras coladas",
+"44": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"67": "palavras coladas",
+"69": "palavras coladas",
+"71": "palavras coladas",
+"73": "palavras coladas",
+"74": "palavras coladas",
+"75": "palavras coladas",
+"76": "palavras coladas",
+"77": "palavras coladas",
+"79": "palavras coladas"
 },
 "f-conder-d666c": {
 "21": "palavras partidas",
@@ -2290,11 +2896,6 @@
 "45": "palavras partidas",
 "61": "alternativa vazia ou repetida"
 },
-"f-cprm-82b28": {
-"52": "palavras partidas",
-"53": "palavras partidas",
-"55": "palavras partidas"
-},
 "f-cprm-aa9a9": {
 "66": "alternativa vazia ou repetida"
 },
@@ -2323,15 +2924,11 @@
 "f-dpero25-5dec2": {
 "65": "alternativa vazia ou repetida"
 },
-"f-dpmt-34b61": {
-"46": "palavras partidas"
-},
 "f-dpmt-58f63": {
 "7": "alternativa cortada"
 },
 "f-dpmt-91d34": {
-"41": "alternativa vazia ou repetida",
-"50": "palavras partidas"
+"41": "alternativa vazia ou repetida"
 },
 "f-dpmt-e66fd": {
 "7": "alternativa cortada"
@@ -2366,6 +2963,54 @@
 },
 "f-guardavitoria24-5db2f": {
 "5": "alternativa vazia ou repetida"
+},
+"f-inea13-00c44": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"44": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"56": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"61": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"70": "palavras coladas"
 },
 "f-inea13-090f1": {
 "17": "palavras partidas",
@@ -2443,6 +3088,93 @@
 "28": "palavras partidas",
 "39": "alternativa cortada"
 },
+"f-inea13-6084c": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"41": "palavras coladas",
+"43": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"56": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
+},
+"f-inea13-6adfd": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"45": "palavras coladas",
+"50": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"61": "palavras coladas",
+"65": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
+},
 "f-inea13-72352": {
 "17": "palavras partidas",
 "21": "palavras partidas",
@@ -2472,6 +3204,47 @@
 "45": "alternativa vazia ou repetida",
 "57": "palavras partidas"
 },
+"f-inea13-aee80": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"41": "palavras coladas",
+"47": "palavras coladas",
+"49": "palavras coladas",
+"51": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"70": "palavras coladas"
+},
 "f-inea13-b3c5c": {
 "17": "palavras partidas",
 "21": "palavras partidas",
@@ -2483,12 +3256,110 @@
 "39": "alternativa cortada",
 "46": "alternativa cortada"
 },
+"f-inea13-b4d0b": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"42": "palavras coladas",
+"44": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
+},
 "f-inea13-b8b07": {
 "33": "palavras partidas",
 "57": "palavras partidas"
 },
 "f-inea13-b8b54": {
 "33": "palavras partidas"
+},
+"f-inea13-c079d": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"41": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"65": "palavras coladas",
+"67": "palavras coladas"
 },
 "f-inea13-c201d": {
 "17": "palavras partidas",
@@ -2558,6 +3429,45 @@
 "28": "palavras partidas",
 "39": "alternativa cortada"
 },
+"f-inea13-e6efa": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"8": "palavras coladas",
+"11": "palavras coladas",
+"13": "palavras coladas",
+"14": "palavras coladas",
+"15": "palavras coladas",
+"16": "palavras coladas",
+"17": "palavras coladas",
+"18": "palavras coladas",
+"21": "palavras coladas",
+"23": "palavras coladas",
+"24": "palavras coladas",
+"26": "palavras coladas",
+"27": "palavras coladas",
+"28": "palavras coladas",
+"31": "palavras coladas",
+"32": "palavras coladas",
+"34": "palavras coladas",
+"36": "palavras coladas",
+"38": "palavras coladas",
+"39": "palavras coladas",
+"40": "palavras coladas",
+"41": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"49": "palavras coladas",
+"52": "palavras coladas",
+"55": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas"
+},
 "f-inea13-ed37a": {
 "17": "palavras partidas",
 "21": "palavras partidas",
@@ -2589,12 +3499,6 @@
 "f-iphan24-c7a0e": {
 "54": "alternativa vazia ou repetida"
 },
-"f-mpes26-bc49c": {
-"44": "palavras partidas"
-},
-"f-mpes26-c039e": {
-"24": "palavras partidas"
-},
 "f-mpgo22-95ea4": {
 "44": "alternativa vazia ou repetida"
 },
@@ -2607,14 +3511,8 @@
 "f-mpu2025-a0ee7": {
 "59": "alternativa vazia ou repetida"
 },
-"f-navbrasil26-5a58c": {
-"66": "palavras partidas"
-},
 "f-pcr-aadee-85ae7": {
 "20": "alternativa vazia ou repetida"
-},
-"f-pgm-niteroi23-2-fd5a5": {
-"43": "justificativa no texto"
 },
 "f-pmn20-83b66": {
 "15": "alternativa vazia ou repetida"
@@ -2628,9 +3526,6 @@
 "f-prefcaraguatatuba-3-99200": {
 "40": "alternativa vazia ou repetida"
 },
-"f-prefcaraguatatuba-3-bf64a": {
-"50": "justificativa no texto"
-},
 "f-prefcaraguatatuba-3-c36ea": {
 "39": "alternativa vazia ou repetida"
 },
@@ -2642,9 +3537,6 @@
 },
 "f-prefeituradepaulinia2016-487b8": {
 "43": "alternativa vazia ou repetida"
-},
-"f-prefsjc-educacao23-28f73": {
-"61": "justificativa no texto"
 },
 "f-prefsjc-sa-c3-bade23-57ef3": {
 "17": "alternativa vazia ou repetida",
@@ -2759,9 +3651,6 @@
 "f-semevitoria24-e0918": {
 "12": "alternativa vazia ou repetida"
 },
-"f-senado22-1-e5f34": {
-"59": "justificativa no texto"
-},
 "f-senado22-4-0a7e7": {
 "28": "alternativa vazia ou repetida"
 },
@@ -2814,9 +3703,6 @@
 "f-sesmt23-17b8e": {
 "58": "alternativa vazia ou repetida"
 },
-"f-sesmt23-33297": {
-"65": "justificativa no texto"
-},
 "f-sesmt23-74359": {
 "54": "alternativa cortada"
 },
@@ -2832,21 +3718,9 @@
 "f-sesto26-9e6dd": {
 "47": "alternativa cortada"
 },
-"f-sesto26-d58b3": {
-"54": "palavras partidas"
-},
-"f-sesto26-fc3f3": {
-"56": "palavras partidas"
-},
 "f-smacanaacarajas24-4d700": {
 "44": "alternativa vazia ou repetida",
 "56": "alternativa vazia ou repetida"
-},
-"f-smacanaacarajas24-4f17b": {
-"18": "palavras partidas"
-},
-"f-smacanaacarajas24-a8e52": {
-"43": "palavras partidas"
 },
 "f-smacanaacarajas24-e6372": {
 "39": "alternativa cortada"
@@ -2889,30 +3763,232 @@
 "34": "alternativa vazia ou repetida"
 },
 "f-sudene-1a7d1": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"10": "palavras coladas",
+"12": "palavras coladas",
+"17": "palavras coladas",
+"25": "palavras coladas",
+"30": "palavras coladas",
 "31": "alternativa vazia ou repetida",
-"34": "alternativa vazia ou repetida"
+"33": "palavras coladas",
+"34": "alternativa vazia ou repetida",
+"36": "palavras coladas",
+"42": "palavras coladas",
+"43": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"51": "palavras coladas",
+"55": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas"
 },
 "f-sudene-28d82": {
-"63": "alternativa vazia ou repetida"
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"41": "palavras coladas",
+"42": "palavras coladas",
+"44": "palavras coladas",
+"46": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"55": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"62": "palavras coladas",
+"63": "alternativa vazia ou repetida",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas"
+},
+"f-sudene-2dc8c": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"41": "palavras coladas",
+"42": "palavras coladas",
+"45": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"67": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
+},
+"f-sudene-9c1ff": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"41": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"56": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"65": "palavras coladas",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"69": "palavras coladas",
+"70": "palavras coladas"
 },
 "f-sudene-bd34b": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"31": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"45": "palavras coladas",
+"46": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"51": "palavras coladas",
+"53": "palavras coladas",
+"54": "palavras coladas",
+"55": "palavras coladas",
+"57": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
 "60": "alternativa cortada",
-"66": "alternativa cortada"
+"61": "palavras coladas",
+"62": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"66": "alternativa cortada",
+"67": "palavras coladas",
+"68": "palavras coladas",
+"70": "palavras coladas"
 },
-"f-tcees22-1-42cf6": {
-"9": "palavras partidas"
-},
-"f-tcees22-1-56fc9": {
-"9": "palavras partidas"
-},
-"f-tcees22-1-b5fe0": {
-"9": "palavras partidas"
-},
-"f-tcees22-1-d6a60": {
-"9": "palavras partidas"
-},
-"f-tcees22-1-e2b0d": {
-"9": "palavras partidas"
+"f-sudene-d7be6": {
+"1": "palavras coladas",
+"2": "palavras coladas",
+"3": "palavras coladas",
+"4": "palavras coladas",
+"5": "palavras coladas",
+"6": "palavras coladas",
+"9": "palavras coladas",
+"11": "palavras coladas",
+"12": "palavras coladas",
+"15": "palavras coladas",
+"28": "palavras coladas",
+"29": "palavras coladas",
+"30": "palavras coladas",
+"33": "palavras coladas",
+"35": "palavras coladas",
+"37": "palavras coladas",
+"38": "palavras coladas",
+"41": "palavras coladas",
+"44": "palavras coladas",
+"45": "palavras coladas",
+"47": "palavras coladas",
+"48": "palavras coladas",
+"49": "palavras coladas",
+"50": "palavras coladas",
+"51": "palavras coladas",
+"52": "palavras coladas",
+"53": "palavras coladas",
+"58": "palavras coladas",
+"59": "palavras coladas",
+"60": "palavras coladas",
+"61": "palavras coladas",
+"62": "palavras coladas",
+"63": "palavras coladas",
+"64": "palavras coladas",
+"65": "palavras coladas",
+"66": "palavras coladas",
+"68": "palavras coladas"
 },
 "f-tcepa24-c1092": {
 "77": "alternativa cortada"
@@ -2981,12 +4057,8 @@
 "f-tjgo14-944f5": {
 "27": "alternativa vazia ou repetida"
 },
-"f-tjms24-3923b": {
-"40": "palavras partidas"
-},
-"f-tjms24-ac590": {
-"23": "palavras partidas",
-"39": "palavras partidas"
+"f-tjms24-bdd5a": {
+"39": "palavras coladas"
 },
 "f-tjmtservidor-4fa61": {
 "45": "alternativa vazia ou repetida"
@@ -2994,21 +4066,13 @@
 "f-tjmtservidor-7890c": {
 "65": "alternativa vazia ou repetida"
 },
-"f-tjro-052fe": {
-"42": "palavras partidas"
-},
-"f-tjro-601f0": {
-"23": "justificativa no texto"
-},
 "f-tjro-b0a42": {
 "31": "alternativa vazia ou repetida",
 "34": "alternativa vazia ou repetida",
 "37": "alternativa vazia ou repetida"
 },
-"f-tjscservidor24-b96bd": {
-"41": "palavras partidas",
-"44": "palavras partidas",
-"67": "palavras partidas"
+"f-tjseservidor23-3cb2f": {
+"36": "palavras coladas"
 },
 "f-trf1servidor24-76772": {
 "42": "alternativa vazia ou repetida"
@@ -3036,6 +4100,9 @@
 },
 "pc-pb-2021-delegado": {
 "46": "alternativa cortada"
+},
+"pc-rj-2021-delegado": {
+"92": "palavras coladas"
 },
 "pc-ro-22-delegado": {
 "16": "alternativa cortada"
@@ -3132,17 +4199,8 @@
 "92": "buraco na numeração",
 "93": "buraco na numeração"
 },
-"u-20-concurso-rialma-f26d5": {
-"39": "palavras partidas"
-},
-"u-20-concurso-saneago-29250": {
-"46": "palavras partidas"
-},
 "u-22-concurso-diorama-3a91c": {
 "18": "alternativa vazia ou repetida"
-},
-"u-22-concurso-diorama-5864d": {
-"38": "palavras partidas"
 },
 "u-22-concurso-diorama-b62d9": {
 "18": "alternativa vazia ou repetida"
@@ -3150,23 +4208,8 @@
 "u-22-concurso-diorama-c2e67": {
 "18": "alternativa vazia ou repetida"
 },
-"u-22-concurso-diorama-d70c4": {
-"18": "palavras partidas"
-},
 "u-22-concurso-diorama-e4709": {
 "18": "alternativa vazia ou repetida"
-},
-"u-22-concurso-goiania-133e2": {
-"49": "palavras partidas"
-},
-"u-22-concurso-goiania-57bad": {
-"49": "palavras partidas"
-},
-"u-22-concurso-goiania-b36fb": {
-"44": "palavras partidas"
-},
-"u-22-concurso-goiania-ffb63": {
-"44": "palavras partidas"
 },
 "u-22-concurso-ifg-tae-84b22": {
 "43": "alternativa vazia ou repetida"
@@ -3288,10 +4331,6 @@
 },
 "u-23-concurso-camara-caldas-novas-772d9": {
 "52": "alternativa vazia ou repetida"
-},
-"u-23-concurso-cidade-ocidental-f32b9": {
-"39": "palavras partidas",
-"49": "palavras partidas"
 },
 "u-23-concurso-itumbiara-0955a": {
 "10": "palavras partidas"
@@ -3423,8 +4462,7 @@
 },
 "u-23-concurso-morrinhos-b7e57": {
 "12": "alternativa vazia ou repetida",
-"14": "alternativa vazia ou repetida",
-"52": "palavras partidas"
+"14": "alternativa vazia ou repetida"
 },
 "u-23-concurso-morrinhos-c670d": {
 "12": "alternativa vazia ou repetida",
@@ -3465,74 +4503,44 @@
 "u-23-concurso-mpac-811e0": {
 "15": "alternativa vazia ou repetida"
 },
-"u-23-concurso-mpac-98589": {
-"41": "palavras partidas"
-},
 "u-23-concurso-mpac-d9b12": {
 "35": "alternativa vazia ou repetida"
-},
-"u-23-concurso-tae-ufcat-261e4": {
-"34": "palavras partidas"
 },
 "u-23-concurso-tae-ufcat-5492c": {
 "49": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-1dc41": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
 "13": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-68b10": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
 "13": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-74d9a": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
 "13": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-7d371": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
-"13": "alternativa vazia ou repetida",
-"40": "palavras partidas",
-"42": "palavras partidas"
-},
-"u-23-concurso-tae-ufg-8c6ac": {
-"57": "palavras partidas"
+"13": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-b56e1": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
 "13": "alternativa vazia ou repetida"
 },
 "u-23-concurso-tae-ufg-f2174": {
-"11": "palavras partidas",
 "12": "alternativa vazia ou repetida",
 "13": "alternativa vazia ou repetida"
 },
-"u-23-concurso-tae-ufr-fa413": {
-"41": "palavras partidas",
-"43": "palavras partidas"
-},
 "u-23-concurso-turvania-80fe1": {
 "44": "alternativa vazia ou repetida"
-},
-"u-23-concurso-turvania-9f01e": {
-"46": "palavras partidas"
 },
 "u-23-concurso-turvania-d8f7f": {
 "46": "alternativa vazia ou repetida"
 },
 "u-24-camara-palmeiras-de-goias-94fd1": {
 "17": "palavras partidas"
-},
-"u-24-camara-santo-antonio-descoberto-21ce0": {
-"26": "palavras partidas"
-},
-"u-24-camara-santo-antonio-descoberto-77a77": {
-"26": "palavras partidas"
 },
 "u-24-concurso-buriti-alegre-01391": {
 "14": "alternativa vazia ou repetida"
@@ -3561,31 +4569,8 @@
 "u-24-concurso-ifs-docente-0773b": {
 "58": "alternativa vazia ou repetida"
 },
-"u-24-concurso-ifs-docente-41eb3": {
-"41": "palavras partidas"
-},
-"u-24-concurso-ifs-docente-422d3": {
-"58": "palavras partidas"
-},
-"u-24-concurso-ifs-docente-52eb9": {
-"34": "palavras partidas",
-"52": "palavras partidas"
-},
 "u-24-concurso-ifs-docente-5a8a9": {
 "43": "alternativa vazia ou repetida"
-},
-"u-24-concurso-ifs-docente-9b010": {
-"43": "palavras partidas"
-},
-"u-24-concurso-ifs-tae-6dbad": {
-"42": "palavras partidas",
-"43": "palavras partidas",
-"45": "palavras partidas",
-"46": "palavras partidas"
-},
-"u-24-concurso-jussara-5974f": {
-"46": "palavras partidas",
-"48": "palavras partidas"
 },
 "u-24-concurso-rio-quente-20a60": {
 "12": "alternativa vazia ou repetida"
@@ -3611,10 +4596,6 @@
 "u-24-tj-ac-12c96": {
 "48": "alternativa vazia ou repetida"
 },
-"u-24-tj-ac-aed10": {
-"52": "justificativa no texto",
-"60": "justificativa no texto"
-},
 "u-24-tj-ac-ef9b3": {
 "52": "alternativa vazia ou repetida"
 },
@@ -3624,34 +4605,7 @@
 "u-25-concurso-tae-ufg-02d80": {
 "33": "palavras partidas"
 },
-"u-25-concurso-tae-ufg-10791": {
-"14": "palavras partidas"
-},
-"u-25-concurso-tae-ufg-16def": {
-"14": "palavras partidas"
-},
-"u-25-concurso-tae-ufg-1bc5d": {
-"14": "palavras partidas"
-},
-"u-25-concurso-tae-ufg-56daa": {
-"14": "palavras partidas"
-},
-"u-25-concurso-tae-ufg-9032c": {
-"14": "palavras partidas"
-},
-"u-25-concurso-tae-ufg-a83f0": {
-"14": "palavras partidas"
-},
 "u-25-prefeitura-gameleira-3beb8": {
 "43": "palavras partidas"
-},
-"u-25-prefeitura-senador-canedo-3cacc": {
-"31": "palavras partidas"
-},
-"u-26-concurso-ufscar-tae-0c4c5": {
-"36": "palavras partidas"
-},
-"u-26-concurso-ufscar-tae-ff9e5": {
-"41": "palavras partidas"
 }
 }

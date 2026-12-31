@@ -1,11 +1,8 @@
-Traceback (most recent call last):
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 209, in <module>
-    c=sys.argv[1];pede() if c=='pede' else le(int(sys.argv[2]),int(sys.argv[3]))
-                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 129, in le
-    D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/conserta.py", line 129, in <genexpr>
-    D=sorted((a for a in P if int(hashlib.sha1(L[a].get('pag','').encode()).hexdigest(),16)%n==i),key=lambda a:(not any(m.startswith(('saiu','buraco','faltam')) for m in P[a].values()),L[a].get('pag','')));print(len(D),'provas para esta máquina')
-                                               ~^^^
-KeyError: 'f-pcrj21-04-bf99a'
+147 provas para esta máquina
+mp-sc-20-promotor-p1 | aviso da banca: nenhum
+   200 itens; 18 anulados; 0 comentados; problemas: nenhum 0
+a-itaipu-23-c21 | aviso da banca: nenhum
+   30 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+a-sefaz-al-19-auditor-c2 | aviso da banca: nenhum
+   100 itens; 1 anulados; 0 comentados; problemas: nenhum 0
+12 provas, 28 questões, 27 com recorte, 0 com erro, 84 s
