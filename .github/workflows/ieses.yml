@@ -1,0 +1,29 @@
+name: Robo do IESES
+on:
+  workflow_dispatch:
+  push:
+    paths: ['robo/ieses_lote.txt']
+permissions:
+  contents: write
+concurrency: ieses
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get install -y -q poppler-utils && pip install -q pillow playwright && python -m playwright install --with-deps chromium
+      - run: |
+          for p in $(sed -n 1p robo/ieses_lote.txt); do python robo/ieses.py $p > /tmp/$p.log 2>&1 || true; tail -20 /tmp/$p.log; done
+          rm -rf saida
+          git config user.name robo-provas
+          git config user.email robo@users.noreply.github.com
+          git add -A robo/ieses_sonda.txt robo/ieses_teste 2>/dev/null || git add -A robo
+          git diff --cached --quiet || (git commit -q -m "IESES: leitura" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 8; done; exit 1)
