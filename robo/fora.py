@@ -54,6 +54,7 @@ def cnj(L,k):
     fim=False
     for l in L:
         l=re.sub(r'⟧(\s*)⟦',r'\1',l).strip()
+        l=re.sub(r'^rt\. ?(?=\d)','Art. ',l)          # a letra A caiu na página do CNJ
         l=re.sub(r'\((revogad|redação dada|inclu[ií]d)',lambda m:'('+m[1][0].upper()+m[1][1:],l)
         if re.fullmatch(r'[\s.,;()]*',re.sub(r'⟦[^⟦⟧]*⟧','',l)):
             # riscado por inteiro: só interessa quando a revogação vem escrita na própria linha
