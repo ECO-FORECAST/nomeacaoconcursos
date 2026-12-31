@@ -17,8 +17,8 @@ pc-ce-2025-delegado-79: achou cpc-56 (texto); comentário tem ['cpc-55', 'cpc-63
 pc-ce-2025-delegado-82: achou tstj-1130 (texto); comentário tem ['cdc-93', 'l7347-16']
 pc-ce-2025-delegado-82: achou tstf-1075 (texto); comentário tem ['cdc-93', 'l7347-16']
 pc-ce-2025-delegado-83: achou cpc-392 (texto); comentário tem ['cpc-393', 'cpc-395', 'cpc-429']
-pc-ce-2025-delegado-86: achou ctn-114 (texto); comentário tem ['ctn-116']
 pc-ce-2025-delegado-86: achou ctn-115 (texto); comentário tem ['ctn-116']
+pc-ce-2025-delegado-86: achou ctn-114 (texto); comentário tem ['ctn-116']
 
 ## amostra pelo número
 f-cgmrj23-5f2c2-73 ['lc101-4'] << te trecho: “Em atendimento às disposições do Art. 4º, I, e), da Lei Complementar nº 101, de 4 de maio de 2000, esta lei esta
