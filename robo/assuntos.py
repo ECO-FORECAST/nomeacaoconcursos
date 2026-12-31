@@ -71,6 +71,24 @@ Direito de família: casament\w+|matrimoni\w+|divorci\w+|separacao (?:judicial|d
 Direito das sucessões: sucess\w+ (?:legitima|testamentaria|hereditaria|aberta)|heranca|herdeir\w+|testament\w+|testador\w*|legad\w+|legatari\w+|inventario|partilha|deserdac\w+|indignidade|jacente|vacante|codicil\w+|fideicomiss\w+|colac\w+|sonegados|de cujus|legitima dos
 Registros públicos: registros? publicos?|6\.015|registro civil|averbac\w+|matricula do imovel
 ''',
+'Direito Notarial e Registral':r'''
+Delegação e regime dos notários e registradores: 8\.935|delegac\w+|delegatari\w+|interin\w+|prepost\w+|escrevente\w*|responsabilidade (?:civil )?dos notarios|infrac\w+ disciplinar\w*|fiscalizac\w+ (?:pelo|judiciari\w+)|corregedori\w+|teto remuneratorio|incompatibilidade
+Emolumentos: emolumento\w*|10\.169|gratuidade dos atos|selo\w*
+Tabelionato de notas: tabelionato de notas|tabeli\w+ de notas|escritura\w* publica\w*|ata notarial|reconhecimento de firma|autenticac\w+|procurac\w+ publica|testamento publico|e-?notariado|cartorio de notas
+Protesto de títulos: protest\w+|9\.492|apontamento|distribuic\w+ de titulos|central de protesto
+Registro civil das pessoas naturais: registro civil das pessoas naturais|registro civil de pessoas naturais|assento\w*|certidao de (?:nascimento|obito|casamento)|nubente\w*|habilitac\w+ para (?:o )?casamento|nome (?:social|registral)|prenome|naturalidade|nascid\w+|obito|filiacao socioafetiva|livro e
+Registro de imóveis: registro\w* de imove\w+|matricula\w*|prenotac\w+|duvida registral|suscita\w+ (?:de )?duvida|registrador\w* de imove\w+|georreferenc\w+|retificac\w+ (?:de|da) area|continuidade|especialidade objetiva
+Usucapião extrajudicial: usucapi\w+
+Incorporação, loteamento e condomínio: incorporac\w+ imobiliari\w+|incorporador\w*|4\.591|loteament\w+|loteador\w*|6\.766|patrimonio de afetac\w+|convenc\w+ de condominio|multipropriedade
+Regularização fundiária: regularizac\w+ fundiari\w+|reurb|13\.465|nucleo\w* urbano\w* informa\w+|legitimac\w+ (?:de posse|fundiaria)
+Garantias imobiliárias: alienac\w+ fiduciaria|hipotec\w+|9\.514|consolidac\w+ da propriedade|execuc\w+ extrajudicial
+Imóvel rural: imove\w* rura\w+|incra|ccir|estrangeir\w+ .{0,60}imove\w+ rura\w+|5\.709|faixa de fronteira
+Títulos e documentos e pessoas jurídicas: registro de titulos e documentos|titulos e documentos|registro civil das? pessoas juridicas|notificac\w+ extrajudicia\w+
+Apostilamento: apostil\w+|convencao da apostila
+Conciliação e mediação: mediac\w+|conciliac\w+
+Inventário e divórcio extrajudiciais: inventario\w*|divorci\w+|partilha\w*|adjudicac\w+ compulsoria
+Normas do CNJ: provimento\w* (?:n\S* )?(?:cnj )?\d*|codigo nacional de normas|corregedoria nacional
+''',
 'Direito Processual Civil':r'''
 Normas fundamentais e aplicação: normas fundamentais|principios? (?:do|da) (?:contraditorio|cooperacao|primazia|demanda|inercia|boa-?fe)|primazia (?:da resolucao|do julgamento) d[eo] merito|decisao surpresa|ordem cronologica|normas processuais|direito intertemporal|isolamento dos atos|lei processual
 Jurisdição e ação: jurisdic\w+|condic\w+ da acao|legitimidade (?:ativa|passiva|extraordinaria|ad causam)|interesse (?:de agir|processual)|substituicao processual|elementos da acao|arbitragem|cooperacao (?:internacional|nacional)|carta rogatoria|limites da jurisdicao

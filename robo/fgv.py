@@ -69,13 +69,13 @@ def lista():
             C[u]=tira(b);novo+=1
         if n>1 and not novo:break
     print(len(C),'concursos');L=[];S=[];ids=set()
-    fila=list(C.items())+[(B+u,'ENAM') for u in('/concursos/enam',*(f'/exames/enam/{n}exame' for n in range(2,13)))]
+    fila=list(C.items())+[(B+u,'ENAM') for u in('/concursos/enam',*(f'/exames/enam/{n}exame' for n in range(2,13)))]+[(B+u,'ENAC') for u in('/exames/enac/1',*(f'/exames/enac/{x}' for n in range(2,13) for x in(n,f'{n}exame')))]
     for u,nome in fila:
         try:t=pega(u).decode('utf8','ignore')
         except Exception as e:S.append(u+' '+repr(e)[:80]);continue
         ti=tira((re.search(r'<title>(.*?)</title>',t,re.S) or [0,nome])[1]);org=orgao(ti)
         for x in sorted(set(re.findall(r'href="(?:https://conhecimento\.fgv\.br)?('+re.escape(u.replace(B,''))+r'/\d+)"',t))):fila.append((B+x,ti))
-        enam=nome=='ENAM'
+        enam=nome in('ENAM','ENAC');enac=nome=='ENAC'
         if not enam and FORA.search(sem(ti)) or 'Diretores' in ti:S.append('pulado: '+u+' '+ti[:80]);continue
         data='';bloco='';cargo='';niv='';CD=[];GB=[];usa=1
         z=re.sub(r'<time[^>]*datetime="(\d{4}-\d\d-\d\d)[^>]*>.*?</time>',r'\n@@\1\n',t if '<time' in t else re.sub(r'<td[^>]*>\s*(?:<[^>]+>\s*)*(\d\d)/(\d\d)/(20\d\d)\s*(?:</[^>]+>\s*)*</td>',r'<time datetime="\3-\2-\1">x</time>',t),flags=re.S);z=re.sub(r'\s*\n\s*',' ',z).replace('@@','\n@@');z=re.sub(r'(@@\d{4}-\d\d-\d\d)',r'\1\n',z)
@@ -100,7 +100,7 @@ def lista():
                 tp=re.search(r'tipo\W*0?(\d)|\bt(\d)\b|cor\W+branca|branca',sb) or re.search(r'tipo *0?(\d)| t(\d)\b',sa);k=int(tp[1] or tp[2] or 1) if tp and tp.lastindex else 1
                 if not enam and(not usa or NAO.search(sb+' '+bloco if len(sb)<120 else sb) or NAO.search(sa)):continue
                 nome_c=cargo if re.fullmatch(r'(?:prova )?(?:tipo|cor|caderno)?\W*(?:\d|branca|verde|amarela|azul|unico)?(?:\W+(?:branca|verde|amarela|azul))?\W*',sb) else re.sub(r'\s*[-–(]?\s*tipo\W*\d.*$','',b,flags=re.I)
-                if enam:nome_c='Enam'+(', reaplicação' if 'reaplica' in sem(bloco+' '+b) else '')
+                if enam:nome_c=('Enac' if enac else 'Enam')+(', reaplicação' if 'reaplica' in sem(bloco+' '+b) else '')
                 if not (re.search(r'tipo|caderno|prova',sa+' '+sb+' '+sem(bloco)) and nome_c):continue
                 CD.append((k,re.sub(r'^\W*(?:\w?\d+\s*[-–.:]\s*)','',nome_c).strip(' :-–'),a,data,niv))
         df=[g for g in GB if g['df'] and not NAO.search(sem(g['t']))] or [g for g in GB if not g['pr'] and not NAO.search(sem(g['t'])) and re.match(r'gabarito oficial d',sem(g['t']))]
@@ -114,12 +114,12 @@ def lista():
                 if not gx:continue
             visto.add(a);cg=auto.nomeia(c);ano=int(d[:4] or 0)
             if enam:
-                k1=re.search(r'(\d+)[ºo°]? ?exame',sem(c)) or re.search(r'/(\d+)exame',u);org,uf='Enfam','Nacional';cg=f"{k1[1] if k1 else 1}º Exame Nacional da Magistratura (Enam)"+(', reaplicação' if 'reaplica' in sem(c+' '+a) else '')
+                k1=re.search(r'(\d+)[ºo°]? ?exame',sem(c)) or re.search(r'/(\d+)exame',u);org,uf=('Conselho Nacional de Justiça' if enac else 'Enfam'),'Nacional';k0=re.search(r'/enac/(\d+)',u);cg=(f"{k0[1] if k0 else 1}º Exame Nacional dos Cartórios (Enac)" if enac else f"{k1[1] if k1 else 1}º Exame Nacional da Magistratura (Enam)")+(', reaplicação' if 'reaplica' in sem(c+' '+a) else '')
             yy=re.search(r'(?:20)?([12]\d)$',re.sub(r'/\d+$','',u))
             if yy and ano>2001+int(yy[1]):          # caderno republicado anos depois: vale a data mais antiga da página
                 D0=[x for x in [y[3] for y in CD]+[g['d'] for g in GB] if x[:4]>='20'+yy[1]];d=min(D0) if D0 else d;ano=int(d[:4])
             if ano<2010:continue
-            car,at=('Enam','Judiciária') if enam else carreira(org,cg);b=f"f-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}"
+            car,at=(('Enac','Notarial e registral') if enac else ('Enam','Judiciária')) if enam else carreira(org,cg);b=f"f-{cod}-{hashlib.sha1(a.encode()).hexdigest()[:5]}"
             f=dict(arq=b,nome=f'FGV, {ano}, {org}, {cg}',banca='FGV',org=org,ano=ano,dt=d,cargo=cg,nivel='',at=at,pag=u,pdf=a,gab=gx[0]['u'],gabs=[g['u'] for g in gx][:6],car=car,uf=uf)
             if org=='Tribunal Regional do Trabalho' and re.search(r'trt(\d+)',u):org=f"Tribunal Regional do Trabalho da {re.search(r'trt(\d+)',u)[1]}ª Região";f['nome']=f'FGV, {ano}, {org}, {cg}';f['org']=org
             if re.fullmatch(r'Secretaria de Estado (?:de|da) \w+',org) and uf!='Nacional':org+=' de '+uf if uf not in('Rio de Janeiro','Amazonas') else ' do '+uf;f['nome']=f'FGV, {ano}, {org}, {cg}';f['org']=org
@@ -128,6 +128,7 @@ def lista():
             L.append(f)
     try:X,x=oab();L+=X;S+=x
     except Exception as e:S.append('OAB '+repr(e)[:200])
+    V0=set();L=[f for f in L if f['org']!='Conselho Nacional de Justiça' or not(f['pdf'] in V0 or V0.add(f['pdf']))]          # o mesmo Enac pode ter duas páginas
     L.sort(key=lambda f:hashlib.sha1(f['arq'].encode()).hexdigest());L=auto.guarda(LISTA,L);json.dump(L,open(LISTA,'w'),ensure_ascii=False,indent=0);open('robo/fgv_fora.txt','w').write('\n'.join(S));print(len(L),'provas;',len(S),'de fora')
 def oab():
     """Exame de Ordem: a página de cada exame abre pela seccional; os cadernos são os mesmos no país todo"""
@@ -157,6 +158,8 @@ def oab():
 MAT={'lingua portuguesa':'Língua Portuguesa','portugues':'Língua Portuguesa','lingua inglesa':'Língua Inglesa','ingles':'Língua Inglesa','lingua espanhola':'Língua Espanhola','raciocinio logico':'Raciocínio Lógico','raciocinio logico-matematico':'Raciocínio Lógico','raciocinio logico matematico':'Raciocínio Lógico','matematica':'Matemática','matematica e raciocinio logico':'Raciocínio Lógico','informatica':'Informática','nocoes de informatica':'Informática','informatica basica':'Informática','estatistica':'Estatística','tecnologia da informacao':'Tecnologia da Informação','administracao geral':'Administração Geral e Pública','administracao publica':'Administração Geral e Pública','administracao':'Administração Geral e Pública','administracao geral e publica':'Administração Geral e Pública','gestao publica':'Administração Geral e Pública','contabilidade':'Contabilidade','contabilidade geral':'Contabilidade','contabilidade publica':'Contabilidade','contabilidade avancada':'Contabilidade','contabilidade de custos':'Contabilidade','auditoria':'Auditoria e Controle','auditoria governamental':'Auditoria e Controle','controle externo':'Auditoria e Controle','economia':'Economia','administracao financeira e orcamentaria':'Administração Financeira e Orçamentária','orcamento publico':'Administração Financeira e Orçamentária','direitos humanos':'Direitos Humanos','criminologia':'Criminologia','medicina legal':'Medicina Legal','arquivologia':'Arquivologia','conhecimentos pedagogicos':'Conhecimentos Pedagógicos','legislacao tributaria':'Direito Tributário','direito trabalhista':'Direito do Trabalho','direito individual do trabalho':'Direito do Trabalho','direito coletivo do trabalho':'Direito do Trabalho','direito processual do trabalho':'Direito do Trabalho','direito comercial':'Direito Empresarial','direito da infancia e da juventude':'Direito da Criança e do Adolescente','direito da infancia e juventude':'Direito da Criança e do Adolescente','direito da crianca e do adolescente':'Direito da Criança e do Adolescente','direito processual civil':'Direito Processual Civil','legislacao penal especial':'Legislação Penal Especial','legislacao de transito':'Legislação de Trânsito','politicas publicas':'Políticas Públicas','comunicacao social':'Comunicação Social'}
 for n in('Administrativo','Constitucional','Civil','Penal','Processual Penal','Tributário','Previdenciário','Eleitoral','Ambiental','Empresarial','Financeiro','do Consumidor','Urbanístico','do Trabalho'):MAT[sem('direito '+n)]='Direito '+n
 MAT['direito do consumidor']='Direito do Consumidor'
+for n in('direito notarial e registral','direito registral e notarial','direito notarial','direito registral','registros publicos','direito notarial e de registro'):MAT[n]='Direito Notarial e Registral'
+for n in('nocoes gerais de direito e formacao humanistica','formacao humanistica','nocoes gerais de direito e de formacao humanistica','teoria geral do direito e formacao humanistica'):MAT[n]='Teoria do Direito e Formação Humanística'
 titulo=lambda t:MAT.get(re.sub(r'^(?:nocoes|legislacao|elementos) (?:de|do) (?=direito)|^(?:bloco|modulo|parte|prova) [ivx\d]+\W*','',re.sub(r'\s+',' ',sem(t))).strip(' :-–.'),'') or ('História' if re.match(r'historia\b',sem(t)) else 'Geografia' if re.match(r'geografia\b',sem(t)) else '')
 REC={}
 def itens(pdf,N,NA):

@@ -399,6 +399,33 @@ def revisa(diz=print):
                 for k in('s','sr','w'):q.pop(k,0)
             json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     random.shuffle(EX);open('robo/revisa_rel.txt','w').write(f'{modo}: {len(EX)} de {len(X)}\n'+'\n'.join(f'{n} {a} > {b}' for (a,b),n in T.most_common(120))+'\n\n'+'\n'.join(EX[:260]));diz('revisão da matéria:',modo,len(EX))
+ENAM_T=[(16,'Direito Constitucional'),(26,'Direito Administrativo'),(32,'Teoria do Direito e Formação Humanística'),(38,'Direitos Humanos'),(50,'Direito Processual Civil'),(62,'Direito Civil'),(68,'Direito Empresarial'),(80,'Direito Penal')]
+NOTF=re.compile(r'8\.935|6\.015|9\.492|Código Nacional de Normas|usucapi[ãa]o extrajudicial|d[úu]vida registral|suscit\w+ (?:de )?d[úu]vida|ata notarial|prenota[çc]|emolument',re.I)
+NOTV=re.compile(r'tabeli\w+|not[áa]ri\w+|registrador\w*|ofici(?:al|ais) (?:de|do) registro|registros? de im[óo]ve\w+|registro de t[íi]tulos|registro civil|matr[íi]cula|escritura p[úu]blica|protest\w+|serventia\w*|delegat[áa]ri\w+|averba\w+|registros? p[úu]blicos?|incorpora[çc][ãa]o imobili|loteament\w+|apostil\w+|cart[óo]rio|nubente\w*|circunscri[çc][ãa]o|assento de|Provimento n',re.I)
+def exames(diz=print):
+    """Enam e Enac: a matéria é a da ordem do edital, que o caderno segue. Provas de cartório: o que é de notas e registro sai de Civil e das que estavam sem matéria."""
+    from collections import Counter
+    L={f['arq']:f for a in('robo/provas_lista.json','robo/auto_lista.json','robo/fgv_lista.json') if os.path.exists(a) for f in json.load(open(a))};T=Counter();R=[]
+    for a,f in L.items():
+        s=f'questoes/{a}.json';enam=a.startswith('f-enam');enac=a.startswith('f-enac')
+        if not(enam or enac or f.get('car')=='Cartórios' or re.search('not[áa]rios',f.get('cargo',''),re.I)) or not os.path.exists(s):continue
+        J=json.load(open(s));I=J['itens'];mu=0
+        if enam:
+            certo=[(q.get('m'),next(m for k,m in ENAM_T if q['n']<=k)) for q in I if q['n']<=80];bate=sum(x==y for x,y in certo);sab=sum(x in {m for _,m in ENAM_T} for x,_ in certo);R.append(f'{a} {len(I)} questões, {bate} de {sab} já batiam')
+            if len(I)!=80 or bate<sab*.55:continue
+        for q in I:
+            m=q.get('m');n=m
+            if enam:n=next(x for k,x in ENAM_T if q['n']<=k)
+            elif enac and q['n']<=60:n='Direito Notarial e Registral'
+            elif enac and q['n']<=68:n='Direito Constitucional'
+            elif not enac and m in('Direito Civil','Direito Administrativo','Direito Empresarial','Direito Urbanístico','Conhecimentos específicos','Disciplina em conferência','Direito Processual Civil','Administração Geral e Pública'):
+                t=' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]);v={x.lower()[:9] for x in NOTV.findall(t)};k=len(v)+2*len({x.lower() for x in NOTF.findall(t)})
+                if k>=(4 if m in('Direito Administrativo','Direito Processual Civil') else 3 if m in('Direito Empresarial','Direito Civil') else 2):n='Direito Notarial e Registral'
+            if n!=m:
+                q['m']=n;mu=1;T[(m,n)]+=1;q.pop('w',0)
+                if q.pop('sr',0) or q.get('s'):q.pop('s',0)
+        if mu:json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    open('robo/exames_rel.txt','w').write('\n'.join(R)+'\n'+'\n'.join(f'{n} {x} > {y}' for (x,y),n in T.most_common()));diz('exames nacionais e cartórios:',sum(T.values()),'matérias acertadas')
 def matematica(diz=print):
     """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
     import random
@@ -596,6 +623,8 @@ def junta():
     except Exception as e:print('coerência: não rodou',repr(e)[:300])
     try:revisa()
     except Exception as e:print('revisão: não rodou',repr(e)[:300]);open('robo/revisa_rel.txt','w').write('ERRO '+repr(e))
+    try:exames()
+    except Exception as e:print('exames: não rodou',repr(e)[:300]);open('robo/exames_rel.txt','w').write('ERRO '+repr(e))
     try:assuntos_todos()
     except Exception as e:print('assuntos: não rodou',repr(e)[:300])
     provas.indice()
