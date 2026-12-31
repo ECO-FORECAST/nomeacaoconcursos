@@ -1,15 +1,16 @@
 faxina: {}
-7935 na lista, 7995 lidas, 6856 aprovadas, 389559 questões, 26866 com recorte do caderno, 44098 com a página do caderno, 7993 na leitura nova
+9328 na lista, 9385 lidas, 7770 aprovadas, 446489 questões, 32930 com recorte do caderno, 48954 com a página do caderno, 9383 na leitura nova
+477 sem o nome do cargo no caderno
 258 ERRO <HTTPError #: 'Not Found'>
-121 sem o nome do cargo no caderno
+62 # itens de #; último: ; colunas #; início: ', 'linhas: ', 't
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
 53 gabarito ilegível
-53 # itens de #; último: ; colunas #; início: ', 'linhas: ', 't
 45 # questões de #; última: de uma dessas expressões por lingua
 36  e incrementar[#] / a eficiência, a produtividade e a compet
 29 # questões de #; última: adjetivo sublinhado é classificado 
 21 # questões de #; última:  || Amazônia Azul Tecnologias de De
 17 cargo não achado no gabarito: Agente Administrativo – Tipo #
+16 não é caderno de prova
 15 # questões de #; última: -----------------------------------
 10 cargo não achado no gabarito: AUDITOR FEDERAL DE FINANÇAS E 
 9 dois gabaritos para o cargo: Especialista em Políticas Públi
@@ -39,6 +40,8 @@ faxina: {}
 3 cargo não achado no gabarito: Técnico do Ministério Público 
 3 # questões de #; última: ete de maneira mais adequada a abor
 3 os países desenvolvidos[#] / começou perigosamente a perder 
+3 : Texto para os itens de # a #[#] / # A inércia da vida real
+2 ['# itens de #; último: médiadoerroquadrático(meansquarederr
 2 a-agsus-#-cce-c# | aviso da banca: nenhum //    gabarito ile
 2 a-agsus-#-rd-#e | aviso da banca: nenhum //    gabarito ileg
 2 recriar de modo a agregar valor e incrementar[#] / a eficiên
@@ -58,9 +61,6 @@ Sobre essa distinção, assina
 2 cargo não achado no gabarito: Analista Judiciário - Tecnolog
 2 dois gabaritos para o cargo: Assistente de Saneamento e Gest
 2 cargo não achado no gabarito: Informação (CBO: #) - # - Turn
-2 dois gabaritos para o cargo: Professor Educação Básica II - 
-2 # questões de #; última: sposições do Código Penal, Matheus 
-2 dois gabaritos para o cargo: Médico - Cardiologista Infantil
 
 a-slu-df-19-c2 | e os itens a[28] / seguir.[28] / 51 Na etapa de estudo preliminar arquitetônico, são[28] / representadas as informações técnicas iniciais de[46] / detalhamento do projeto arquitetônico da edificação e de[46] / suas instalações.[46] / JUSTIFICATIVA - ERRADO. A descrição corresponde à etapa de[46]'] 1
 a-agsus-26-rd-c25 |                                                     GABARITO DEFINITIVO\n\n                                                       -- BLOCO II | C25 --\n                                         PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                      Curso: Agência Brasileira de Apo'
