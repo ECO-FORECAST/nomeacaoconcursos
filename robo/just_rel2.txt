@@ -1,0 +1,3 @@
+2 mexidas, 2 com defeito
+DEFEITO fórmula partida | f-smejaboatao23-05a1d #55 | c=3 | pg=1 | TX '' | 'Seja 𝑟 uma reta no espaço descrita pelas seguintes equações paramétricas:\n𝑥 =3−𝑘 { 𝑦 = 2𝑘 + 1 com 𝑘 ∈ ℝ. 𝑧 =𝑘+2 Assinale a opção que indica um plano p' | '2𝑥 − 𝑦 + 𝑧 = 5.'
+DEFEITO fórmula partida | f-smejaboatao23-05a1d #56 | c=None | pg=1 | TX '' | 'Seja 𝑄 = 101,111. .. uma dízima periódica e 𝑅 a centésima parte 𝑄−𝑅 de 𝑄. O valor de vale 99 999' | '. 99'

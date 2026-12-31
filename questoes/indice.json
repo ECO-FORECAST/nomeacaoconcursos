@@ -262,7 +262,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/AGU_15_ADV/arquivos/187AGU_001_01.pdf",
 "car": "Advocacia Pública Federal",
 "uf": "Nacional",
-"total": 194,
+"total": 200,
 "b": 100000
 },
 {
@@ -517,7 +517,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MP_SC_20_PROMOTOR/arquivos/530_MPSC_001_01.PDF",
 "car": "Ministério Público",
 "uf": "Santa Catarina",
-"total": 190,
+"total": 200,
 "b": 182800
 },
 {
@@ -908,7 +908,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PGE_RR_23_PROCURADOR/arquivos/831_PGE_RR_001_01.PDF",
 "car": "Procuradorias estaduais e municipais",
 "uf": "Roraima",
-"total": 147,
+"total": 150,
 "b": 250800
 },
 {
@@ -1584,7 +1584,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/814_CNMP_001_01.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "bas": [
 "a-cnmp-23-ae724"
 ],
@@ -1641,7 +1641,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_006_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 65,
+"total": 70,
 "b": 110000
 },
 {
@@ -2210,7 +2210,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_MOSSORO_RN_24/arquivos/967_PREF_MOSSORO_PROCURADOR_008_01.PDF",
 "car": "Procuradorias estaduais e municipais",
 "uf": "Rio Grande do Norte",
-"total": 119,
+"total": 120,
 "b": 312400
 },
 {
@@ -2312,7 +2312,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_MA_17_APC/arquivos/373_SSPMA_APC_001_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Maranhão",
-"total": 39,
+"total": 40,
 "b": 122400
 },
 {
@@ -2329,7 +2329,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SDS_PE_16_CIVIL/arquivos/258_SDS_PE_001_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Pernambuco",
-"total": 39,
+"total": 40,
 "bas": [
 "a-sds-pe-16-civil-f5a8e"
 ],
@@ -2555,7 +2555,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_017_01.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Acre",
-"total": 69,
+"total": 70,
 "bas": [
 "a-tce-ac-24-395e1"
 ],
@@ -2595,7 +2595,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SECONT_ES_22/arquivos/690_SECONT_ES_004_01.PDF",
 "car": "Controladorias",
 "uf": "Espírito Santo",
-"total": 45,
+"total": 50,
 "bas": [
 "a-secont-es-22-129f7",
 "a-secont-es-22-ea677"
@@ -2929,7 +2929,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/442A236808025240F295EA6A3BD3EA8E105DB491E401BAE12D60B6C7BCBF6A98.pdf",
 "car": "Controladorias",
 "uf": "Mato Grosso do Sul",
-"total": 69,
+"total": 70,
 "bas": [
 "a-camara-municipal-pontapora-ms-26-5c265"
 ],
@@ -2950,7 +2950,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CD_26_PL/arquivos/883961147167BD024D88844195C9BCEF43F921F5EA554762C4678B7FA172E509.pdf",
 "car": "Poder Legislativo",
 "uf": "Nacional",
-"total": 89,
+"total": 90,
 "bas": [
 "a-cd-26-pl-e3212"
 ],
@@ -3106,7 +3106,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TCE_MS_25_CONSELHEIRO/arquivos/288849B0809C8C86070794E694DC7FD230510A3C84A10D51584955755F01411C.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Mato Grosso do Sul",
-"total": 97,
+"total": 99,
 "b": 484800
 },
 {
@@ -3124,7 +3124,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TJ_RO_25_NOTARIOS/arquivos/40F91AB4B5FABABA0613CA15B904AD0E556A21ABA195AFFD71806E24AD43E7F5.pdf",
 "car": "Cartórios",
 "uf": "Rondônia",
-"total": 99,
+"total": 100,
 "b": 498000
 },
 {
@@ -3217,7 +3217,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SUSEP_25/arquivos/065_SUSEP_002_01.pdf",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 74,
+"total": 80,
 "bas": [
 "a-susep-25-a5c08"
 ],
@@ -3838,7 +3838,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_003_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 39,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -4023,7 +4023,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREVIC2010/arquivos/PREVIC10_CB_002_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 552600
 },
 {
@@ -4149,7 +4149,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_003_01_COM_JUSTIFICATIVA.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 63,
+"total": 65,
 "bas": [
 "a-tc-df-23-c3",
 "a-tc-df-23-c3-2"
@@ -4852,7 +4852,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_004_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 38,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -4871,7 +4871,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVACB1__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 986200
 },
 {
@@ -5065,7 +5065,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/trt21rn2010/arquivos/TRTRN10_011_25.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 119,
+"total": 120,
 "b": 985200
 },
 {
@@ -5260,7 +5260,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 985400
 },
 {
@@ -5615,7 +5615,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB1_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1084000
 },
 {
@@ -5708,7 +5708,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1034600
 },
 {
@@ -5810,7 +5810,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPU2010/arquivos/MPU10_047_116.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 149,
+"total": 150,
 "b": 1031400
 },
 {
@@ -6413,6 +6413,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 350400
 },
 {
@@ -6933,7 +6936,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TCE_RO_13/arquivos/TCERO13_CBNS02_01.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Rondônia",
-"total": 48,
+"total": 50,
 "b": 1042800
 },
 {
@@ -7492,7 +7495,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_007_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 34,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -8221,7 +8224,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_CG2_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 20,
+"total": 30,
 "b": 1207400
 },
 {
@@ -8861,7 +8864,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREVIC2010/arquivos/PREVIC10_CB_001_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1032200
 },
 {
@@ -8932,6 +8935,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 349000
 },
 {
@@ -8964,7 +8970,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/8F3FC277D897F2859B22865BED211221D16B57F4629E2C8C9D405ECFB584A646.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "bas": [
 "a-tj-pa-25-servidor-3d768"
 ],
@@ -9648,7 +9654,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1035600
 },
 {
@@ -9927,7 +9933,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 149,
+"total": 150,
 "b": 1031000
 },
 {
@@ -10016,7 +10022,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CBM_RO_22/arquivos/734_CBM_RO_OFICIAL_002_01.PDF",
 "car": "Polícia Militar e Bombeiros",
 "uf": "Rondônia",
-"total": 98,
+"total": 100,
 "b": 1127200
 },
 {
@@ -10997,7 +11003,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_019_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 39,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -11071,7 +11077,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/896_TCDF_002_01_COMJUSTIFICATIVA.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 58,
+"total": 65,
 "bas": [
 "a-tc-df-23-c2",
 "a-tc-df-23-c2-2"
@@ -11274,7 +11280,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB4__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1093400
 },
 {
@@ -11783,7 +11789,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/733_PCROAGENTE_002_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 69,
+"total": 70,
 "bas": [
 "a-pc-ro-22-c4"
 ],
@@ -12210,7 +12216,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MP_PI_18/arquivos/MATRIZ_413_MPPICB1__PAG_3.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
-"total": 49,
+"total": 50,
 "b": 1098000
 },
 {
@@ -13323,7 +13329,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IJSN2010/arquivos/IJSN_ES10_005_5.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Espírito Santo",
-"total": 119,
+"total": 120,
 "b": 1028200
 },
 {
@@ -13550,7 +13556,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_022_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 38,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -14706,7 +14712,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1035200
 },
 {
@@ -14820,7 +14826,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB2_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1084400
 },
 {
@@ -14873,7 +14879,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1035400
 },
 {
@@ -15042,7 +15048,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_005_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 39,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -15894,7 +15900,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEDUC_AL_26/arquivos/AEA319EB163AC816793443B0C4C5AF81713FA1F471C0C584458D2165CAA769E8.pdf",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 69,
+"total": 70,
 "bas": [
 "a-seduc-al-26-60bec"
 ],
@@ -16538,7 +16544,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPU_18/arquivos/MATRIZ_421_MPUCB2__PAG_4.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1099000
 },
 {
@@ -16752,7 +16758,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EMAP_18/arquivos/402_EMAPCB1.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1096800
 },
 {
@@ -17091,6 +17097,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 348600
 },
 {
@@ -17535,7 +17544,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/896_TCDF_CB1_01_COMJUSTIFICATIVA.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 23,
+"total": 35,
 "b": 1149600
 },
 {
@@ -17735,7 +17744,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1035800
 },
 {
@@ -18396,7 +18405,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_020_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 38,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -18452,7 +18461,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/732_PCRO_CG3_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 17,
+"total": 20,
 "b": 238600
 },
 {
@@ -19201,7 +19210,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IFB2010/arquivos/IFB10_BNM_001_01.pdf",
 "car": "Educação",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1027400
 },
 {
@@ -19667,7 +19676,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB1_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1083000
 },
 {
@@ -19700,7 +19709,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPFCB1__PAG_4.PDF",
 "car": "Polícia Federal",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1097600
 },
 {
@@ -19716,7 +19725,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPU2010/arquivos/MPU10_051_128.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 149,
+"total": 150,
 "b": 1031800
 },
 {
@@ -19770,7 +19779,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_012_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 29,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -19917,7 +19926,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_ANALISTA/arquivos/059_SEFAZRJANALISTA_003_01.pdf",
 "car": "Fiscal",
 "uf": "Rio de Janeiro",
-"total": 79,
+"total": 80,
 "b": 463200
 },
 {
@@ -20227,7 +20236,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/POLITEC_RO_22/arquivos/697_POLITEC_PERITO_007_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 69,
+"total": 70,
 "bas": [
 "a-politec-ro-22-c6"
 ],
@@ -20859,7 +20868,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVA/arquivos/393_EBSERHADMINISTRATIVACB1__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1084800
 },
 {
@@ -20933,7 +20942,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_002_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 38,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -21479,7 +21488,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRT8_13/arquivos/TRT8R13_002_08.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 59,
+"total": 60,
 "b": 1044600
 },
 {
@@ -22276,6 +22285,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 349200
 },
 {
@@ -23105,7 +23117,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1036400
 },
 {
@@ -23172,7 +23184,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAPES_23/arquivos/947_CAPES_004_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "bas": [
 "a-capes-23-a5c08"
 ],
@@ -23366,7 +23378,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_008_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 66,
+"total": 70,
 "b": 1181400
 },
 {
@@ -23634,6 +23646,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 1161800
 },
 {
@@ -24199,7 +24214,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_016_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 35,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -24501,7 +24516,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVO/arquivos/393_EBSERHADMINISTRATIVACB2__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1094000
 },
 {
@@ -24735,7 +24750,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_CG1_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 19,
+"total": 30,
 "b": 1206400
 },
 {
@@ -25786,7 +25801,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_009_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 25,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -25998,7 +26013,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 149,
+"total": 150,
 "b": 1030400
 },
 {
@@ -26031,7 +26046,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ADMINISTRATIVA/arquivos/393_EBSERHADMINISTRATIVACB2__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1085000
 },
 {
@@ -26183,7 +26198,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IJSN2010/arquivos/IJSN_ES10_004_4.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Espírito Santo",
-"total": 119,
+"total": 120,
 "b": 1028000
 },
 {
@@ -26312,7 +26327,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ASSISTENCIAL/arquivos/394_EBSERHASSISTENCIALCB2__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1094200
 },
 {
@@ -26456,7 +26471,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 67,
+"total": 70,
 "b": 1143800
 },
 {
@@ -27141,7 +27156,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CBM_TO_21/arquivos/MATRIZ_581_CBMTO_001_00.PDF",
 "car": "Polícia Militar e Bombeiros",
 "uf": "Tocantins",
-"total": 49,
+"total": 50,
 "b": 1107800
 },
 {
@@ -27259,7 +27274,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_CG3_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 20,
+"total": 30,
 "b": 469600
 },
 {
@@ -27672,7 +27687,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_006_01.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Rondônia",
-"total": 38,
+"total": 40,
 "b": 1142400
 },
 {
@@ -27905,7 +27920,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_MARINGA_22_NS/arquivos/743_PREF_DE_MARINGA_CG1_01.PDF",
 "car": "Prefeituras",
 "uf": "Nacional",
-"total": 14,
+"total": 15,
 "b": 1130200
 },
 {
@@ -28307,7 +28322,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IJSN2010/arquivos/IJSN_ES10_001_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Espírito Santo",
-"total": 119,
+"total": 120,
 "b": 1027800
 },
 {
@@ -29250,7 +29265,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PGE_PE_18_SERVIDOR/arquivos/MATRIZ_442_PGEPECB2.PDF",
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
-"total": 49,
+"total": 50,
 "b": 1100800
 },
 {
@@ -29299,7 +29314,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_CB5_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 389000
 },
 {
@@ -29581,7 +29596,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_021_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 37,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -29863,7 +29878,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB1_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1083800
 },
 {
@@ -29970,7 +29985,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/732_PCRO_CG1_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 27,
+"total": 30,
 "b": 238200
 },
 {
@@ -30754,7 +30769,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_023_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 68,
+"total": 70,
 "bas": [
 "a-petrobras-21-ns-0f5b8"
 ],
@@ -30932,7 +30947,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUB_18/arquivos/MATRIZ_433_FUBCB3__PAG_4.PDF",
 "car": "Educação",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1100400
 },
 {
@@ -31008,6 +31023,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 348200
 },
 {
@@ -31416,7 +31434,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB2_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1084200
 },
 {
@@ -31688,7 +31706,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUB_18/arquivos/MATRIZ_433_FUBCB2__PAG_3.PDF",
 "car": "Educação",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1100200
 },
 {
@@ -31969,7 +31987,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPU_18/arquivos/MATRIZ_421_MPUCB1.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1098800
 },
 {
@@ -32117,7 +32135,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_016_01.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Tocantins",
-"total": 69,
+"total": 70,
 "b": 343600
 },
 {
@@ -32260,7 +32278,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CE1_01_COM_JUSTIFICATIVA.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 53,
+"total": 60,
 "b": 1150400
 },
 {
@@ -33266,7 +33284,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB6__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1092400
 },
 {
@@ -34288,7 +34306,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_002_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "bas": [
 "a-finep-23-32531"
 ],
@@ -35283,6 +35301,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 349400
 },
 {
@@ -35643,7 +35664,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 149,
+"total": 150,
 "b": 1030800
 },
 {
@@ -37096,7 +37117,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Médio",
-"total": 149,
+"total": 150,
 "b": 1032000
 },
 {
@@ -37694,6 +37715,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 348800
 },
 {
@@ -38069,7 +38093,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1036200
 },
 {
@@ -38483,6 +38507,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 349600
 },
 {
@@ -38498,7 +38525,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_20_ACE/arquivos/525_TCDF_CB1_01.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 62,
+"total": 65,
 "b": 1106400
 },
 {
@@ -38632,7 +38659,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Médio",
-"total": 149,
+"total": 150,
 "b": 1031200
 },
 {
@@ -39529,7 +39556,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1034400
 },
 {
@@ -40528,7 +40555,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB2_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1084600
 },
 {
@@ -40600,7 +40627,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PGE_PE_18_SERVIDOR/arquivos/MATRIZ_442_PGEPECB1.PDF",
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
-"total": 49,
+"total": 50,
 "b": 1100600
 },
 {
@@ -40616,7 +40643,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CBM_TO_22/arquivos/795_CBM_TO_001_01.PDF",
 "car": "Polícia Militar e Bombeiros",
 "uf": "Tocantins",
-"total": 49,
+"total": 50,
 "b": 1134800
 },
 {
@@ -40666,7 +40693,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB5__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1092600
 },
 {
@@ -40856,7 +40883,10 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PE_23/arquivos/MATRIZ_954PC_PE002_00_COM_JUSTIFICATIVA.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Pernambuco",
-"total": 22,
+"total": 40,
+"bas": [
+"a-pc-pe-23-c3"
+],
 "b": 1160400
 },
 {
@@ -41057,7 +41087,10 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_006_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 28,
+"total": 40,
+"bas": [
+"a-caesb-24-6f551"
+],
 "b": 1207200
 },
 {
@@ -41675,7 +41708,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPS_SIMPLIFICADO2010/arquivos/MPS_10_008_10.pdf",
 "car": "Bancos e fundos",
 "uf": "Nacional",
-"total": 118,
+"total": 120,
 "b": 1029800
 },
 {
@@ -42143,7 +42176,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
 "car": "Agências reguladoras",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "bas": [
 "a-anp-22-pss-68925"
 ],
@@ -42180,6 +42213,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 347800
 },
 {
@@ -42342,7 +42378,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPF012__PAG_9.PDF",
 "car": "Polícia Federal",
 "uf": "Nacional",
-"total": 119,
+"total": 120,
 "b": 1097000
 },
 {
@@ -42902,6 +42938,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 347600
 },
 {
@@ -42954,6 +42993,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 349800
 },
 {
@@ -43151,7 +43193,7 @@
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 119,
+"total": 120,
 "b": 1036000
 },
 {
@@ -43186,7 +43228,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_024_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 68,
+"total": 70,
 "bas": [
 "a-petrobras-21-ns-0f5b8"
 ],
@@ -43206,7 +43248,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_017_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 20,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -43600,7 +43642,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB3__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1093000
 },
 {
@@ -43822,7 +43864,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_026_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 34,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -44074,7 +44116,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB1_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1083600
 },
 {
@@ -44214,7 +44256,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SESAU_AL_21/arquivos/603_SESAU_053_01.PDF",
 "car": "Poder Legislativo",
 "uf": "Alagoas",
-"total": 69,
+"total": 70,
 "b": 266200
 },
 {
@@ -44586,7 +44628,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_014_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 38,
+"total": 40,
 "bas": [
 "a-caesb-24-6f551"
 ],
@@ -44675,7 +44717,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TRF1_17_SERVIDOR/arquivos/355_TRF1_CB1_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1083200
 },
 {
@@ -44978,7 +45020,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PF_18/arquivos/MATRIZ_408_DGPPF013__PAG_8.PDF",
 "car": "Polícia Federal",
 "uf": "Nacional",
-"total": 119,
+"total": 120,
 "b": 1097200
 },
 {
@@ -45087,7 +45129,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_010_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 64,
+"total": 70,
 "b": 1180200
 },
 {
@@ -45286,6 +45328,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 350200
 },
 {
@@ -45526,7 +45571,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/IJSN2010/arquivos/IJSN_ES10_002_2.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Espírito Santo",
-"total": 119,
+"total": 120,
 "b": 1028400
 },
 {
@@ -45628,10 +45673,10 @@
 "cargo": "Conhecimentos básicos",
 "at": "Tribunal de Contas",
 "pag": "https://www.cebraspe.org.br/concursos/TC_DF_23",
-"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01_COM_JUSTIFICATIVA.PDF",
+"pdf": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Distrito Federal",
-"total": 23,
+"total": 35,
 "b": 1150200
 },
 {
@@ -45896,7 +45941,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPU2010/arquivos/MPU10_049_120.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 149,
+"total": 150,
 "b": 1031600
 },
 {
@@ -46141,7 +46186,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CAESB_24/arquivos/MATRIZ_039_CAESB_025_00_Com%20Justificativas_OK.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Distrito Federal",
-"total": 29,
+"total": 40,
 "bas": [
 "a-caesb-24-ed145"
 ],
@@ -46514,7 +46559,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PGE_PE_18_SERVIDOR/arquivos/MATRIZ_443_PGEPECB1_CARGO_6.PDF",
 "car": "Procuradorias: servidores",
 "uf": "Pernambuco",
-"total": 49,
+"total": 50,
 "b": 1101000
 },
 {
@@ -47503,7 +47548,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STM_25/arquivos/072_STM_003_01.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 68,
+"total": 70,
 "bas": [
 "a-stm-25-c1e10"
 ],
@@ -48156,6 +48201,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 350000
 },
 {
@@ -48738,7 +48786,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SUSEP_25/arquivos/065_SUSEP_003_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "bas": [
 "a-susep-25-a5c08"
 ],
@@ -49070,7 +49118,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB2__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1093200
 },
 {
@@ -49532,6 +49580,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 348400
 },
 {
@@ -49931,7 +49982,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEFA_PR_25/arquivos/8D38D9B4E6BDACCA8D659BC004169BF70CC3A1B32BBBA9FE95ABA1A84A0B6EE2.pdf",
 "car": "Fiscal",
 "uf": "Paraná",
-"total": 49,
+"total": 50,
 "b": 506200
 },
 {
@@ -50073,7 +50124,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PGM_RR_19_PROCURADOR/arquivos/MATRIZ_454_PGMRRCB1_PAG_3.PDF",
 "car": "Procuradorias: servidores",
 "uf": "Roraima",
-"total": 29,
+"total": 30,
 "b": 1101400
 },
 {
@@ -50336,7 +50387,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EMAP_18/arquivos/402_EMAPCB2.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1096600
 },
 {
@@ -50412,7 +50463,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUNPRESP_21/arquivos/648_FUNPRESP_EXE_007_01.PDF",
 "car": "Bancos e fundos",
 "uf": "Nacional",
-"total": 67,
+"total": 70,
 "bas": [
 "a-funpresp-21-129f7"
 ],
@@ -50557,7 +50608,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EMPREL_23/arquivos/863_EMPREL_004_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 24,
+"total": 25,
 "bas": [
 "a-emprel-23-c4"
 ],
@@ -51034,7 +51085,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_CB4_01.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1181200
 },
 {
@@ -51497,7 +51548,10 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PE_23/arquivos/MATRIZ_954PC_PE001_00_COM_JUSTIFICATIVA.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Pernambuco",
-"total": 22,
+"total": 40,
+"bas": [
+"a-pc-pe-23-c1"
+],
 "b": 1160000
 },
 {
@@ -51809,7 +51863,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_23_NTJ/arquivos/950_PETROBRAS_23_CB1_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 37,
+"total": 40,
 "b": 1162000
 },
 {
@@ -51949,7 +52003,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/STJ_18/arquivos/MATRIZ_385_STJCB1__PAG_3.PDF",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1092800
 },
 {
@@ -52234,7 +52288,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/106_PF_002_01.pdf",
 "car": "Polícia Federal",
 "uf": "Nacional",
-"total": 67,
+"total": 70,
 "bas": [
 "a-pf-25-48c5d"
 ],
@@ -52469,7 +52523,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MP_PI_18/arquivos/MATRIZ_413_MPPICB3__PAG_4.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
-"total": 49,
+"total": 50,
 "b": 1097800
 },
 {
@@ -53254,7 +53308,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PREF_CAMACARI_BA_23/arquivos/891_PREF_CAMACARI_043_01.PDF",
 "car": "Prefeituras",
 "uf": "Bahia",
-"total": 29,
+"total": 30,
 "bas": [
 "a-pref-camacari-ba-23-970d8"
 ],
@@ -54641,7 +54695,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_PE_23/arquivos/MATRIZ_954PC_PECB1_00_COM_JUSTIFICATIVA.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Pernambuco",
-"total": 19,
+"total": 20,
 "b": 342000
 },
 {
@@ -54800,7 +54854,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_ASSISTENCIAL/arquivos/394_EBSERHASSISTENCIALCB1__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 39,
+"total": 40,
 "b": 1094600
 },
 {
@@ -55282,7 +55336,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/TBG_23/arquivos/888_TBG_015_01.PDF",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 303600
 },
 {
@@ -55836,6 +55890,9 @@
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
 "total": 60,
+"bas": [
+"a-petrobras-23-ntj-d0c12"
+],
 "b": 348000
 },
 {
@@ -55962,7 +56019,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/SEE_PE_22_EDUCACAO_BASICA/arquivos/714_SEE_PE_011_01.PDF",
 "car": "Educação",
 "uf": "Pernambuco",
-"total": 69,
+"total": 70,
 "bas": [
 "a-see-pe-22-educacao-basica-68925"
 ],
@@ -56001,7 +56058,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/733_PCROAGENTE_CG1_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 28,
+"total": 30,
 "b": 238000
 },
 {
@@ -56473,7 +56530,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/EBSERH_18_MEDICA/arquivos/392_EBSERHM__DICACB1__PAG_3.PDF",
 "car": "Saúde",
 "uf": "Nacional",
-"total": 29,
+"total": 30,
 "b": 1095000
 },
 {
@@ -56576,7 +56633,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/PC_RO_22/arquivos/733_PCROAGENTE_001_01.PDF",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Rondônia",
-"total": 69,
+"total": 70,
 "bas": [
 "a-pc-ro-22-c1"
 ],
@@ -56826,7 +56883,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CNMP_23/arquivos/814_CNMP_006_01.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "bas": [
 "a-cnmp-23-ae724"
 ],
@@ -56878,7 +56935,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MP_PI_18/arquivos/MATRIZ_413_MPPICB2__PAG_3.PDF",
 "car": "Ministério Público: servidores",
 "uf": "Piauí",
-"total": 49,
+"total": 50,
 "b": 1098200
 },
 {
@@ -57044,7 +57101,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/MPS_SIMPLIFICADO2010/arquivos/MPS_10_007_9.pdf",
 "car": "Bancos e fundos",
 "uf": "Nacional",
-"total": 119,
+"total": 120,
 "b": 1029600
 },
 {
@@ -57587,7 +57644,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/FUB_18/arquivos/MATRIZ_433_FUBCB1__PAG_4.PDF",
 "car": "Educação",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1100000
 },
 {
@@ -57971,7 +58028,7 @@
 "car": "Ministério Público: servidores",
 "uf": "Nacional",
 "nivel": "Superior",
-"total": 149,
+"total": 150,
 "b": 1030600
 },
 {
@@ -58764,7 +58821,7 @@
 "pdf": "https://cdn.cebraspe.org.br/concursos/CORREIOS2011/arquivos/ECT11_CBNM04_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 49,
+"total": 50,
 "b": 1038000
 },
 {
@@ -58873,7 +58930,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/perito_criminal_engenheiro_eletronicocnsm013_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 56,
+"total": 60,
 "b": 659000
 },
 {
@@ -59026,7 +59083,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_em_tecnologia_da_informacao_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 633200
 },
 {
@@ -59466,7 +59523,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cgu_2021_tecnico_federal_de_financas_e_controletffc_tipo_1.pdf",
 "car": "Controladorias",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 624600
 },
 {
@@ -59653,7 +59710,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns105-professor-da-educacao-basica-professor-regente-fisicacns105-tipo-1.pdf",
 "car": "Educação",
 "uf": "Tocantins",
-"total": 57,
+"total": 60,
 "b": 678400
 },
 {
@@ -59873,7 +59930,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/52.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 819200
 },
 {
@@ -59957,7 +60014,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns308-atc-arquiteturacns308-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 745800
 },
 {
@@ -60125,7 +60182,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_em_engenharia_civil_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 634000
 },
 {
@@ -60175,7 +60232,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/50.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 821800
 },
 {
@@ -60361,7 +60418,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg03.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 43,
+"total": 45,
 "b": 804600
 },
 {
@@ -60750,7 +60807,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/gestor-de-seguranca-municipal-cns100-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "Rio de Janeiro",
-"total": 79,
+"total": 80,
 "b": 918600
 },
 {
@@ -60869,7 +60926,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns034-medico-emergencista-adultocns034-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 728000
 },
 {
@@ -61020,7 +61077,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/estatistico_-_tipo_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 558200
 },
 {
@@ -61173,7 +61230,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_planejamento_da_geracao_de_energians140_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 626200
 },
 {
@@ -61224,7 +61281,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_de_dados_e_pesquisas_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 634400
 },
 {
@@ -61509,7 +61566,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns107-tecnico-de-gestao-administrativa-antropologocns107-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Maranhão",
-"total": 59,
+"total": 60,
 "b": 687800
 },
 {
@@ -61762,7 +61819,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg23.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 800600
 },
 {
@@ -62219,7 +62276,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns024-medico-pediatracns024-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 727600
 },
 {
@@ -62677,7 +62734,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg24.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 803000
 },
 {
@@ -63419,7 +63476,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnf001e1-ajudante-de-mecanicocnf001e1-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 29,
+"total": 30,
 "b": 740600
 },
 {
@@ -63893,7 +63950,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_em_administracao_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 633800
 },
 {
@@ -63994,7 +64051,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns016-medico-endocrinologista-infantilcns016-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 725600
 },
 {
@@ -64266,7 +64323,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal13-analista-legislativo-engenharia-de-computacao-cnsal13-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 932800
 },
 {
@@ -64300,7 +64357,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns003-analista-em-saude-fisioterapiacns003-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 727200
 },
 {
@@ -64469,7 +64526,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns029-medico-psiquiatra-adultocns029-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 729200
 },
 {
@@ -65108,7 +65165,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/2o_tenente_bombeiro_militarns001_tipo_1.pdf",
 "car": "Polícia Militar e Bombeiros",
 "uf": "Amazonas",
-"total": 79,
+"total": 80,
 "b": 623200
 },
 {
@@ -65159,7 +65216,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-__Analista_de_Sistemas_-_Desenvolvimento_(AE-AND)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 607400
 },
 {
@@ -65176,7 +65233,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-atuarial-cns105-tipo-1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Espírito Santo",
-"total": 59,
+"total": 60,
 "b": 957200
 },
 {
@@ -66057,7 +66114,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns004-analista-em-saude-fonoaudiologiacns004-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 723200
 },
 {
@@ -66600,7 +66657,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns307-atc-engenharia-civilcns307-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 745200
 },
 {
@@ -66684,7 +66741,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cadete_bm_do_1o_ano_do_curso_de_formacao_de_oficiaiscnm001_tipo_1_8461654891.pdf",
 "car": "Polícia Militar e Bombeiros",
 "uf": "Rio de Janeiro",
-"total": 98,
+"total": 100,
 "b": 651200
 },
 {
@@ -66885,7 +66942,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg38.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 41,
+"total": 45,
 "b": 802000
 },
 {
@@ -66902,7 +66959,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/smf-cuiaba-area-tecnologia-da-informacao-prova-i-manha-tipo-1.pdf",
 "car": "Fiscal",
 "uf": "Mato Grosso",
-"total": 69,
+"total": 70,
 "b": 843600
 },
 {
@@ -67037,7 +67094,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg02.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 43,
+"total": 45,
 "b": 802800
 },
 {
@@ -67257,7 +67314,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar-tecnico-da-fiscalizacao-tiatf-001-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "São Paulo",
-"total": 79,
+"total": 80,
 "b": 730200
 },
 {
@@ -67393,7 +67450,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns023-medico-otorrinolaringologistacns023-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 727800
 },
 {
@@ -67427,7 +67484,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-engenheiro-controle-e-automacao-cnse218-tipo-1-2.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 59,
+"total": 60,
 "b": 923000
 },
 {
@@ -67478,7 +67535,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-__Nutricionista_(AE-NUT)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 607000
 },
 {
@@ -67528,7 +67585,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-apoio-especializado-edificacaotecapoespedificacao-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 684600
 },
 {
@@ -67578,7 +67635,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/56.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 820200
 },
 {
@@ -67713,7 +67770,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm201-tecnico-em-infraestrutura-e-manutencao-eletrotecnica-cnm201-tipo-1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 959200
 },
 {
@@ -67915,7 +67972,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns031-medico-reumatologistacns031-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 726000
 },
 {
@@ -67931,7 +67988,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/54.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 819400
 },
 {
@@ -68033,7 +68090,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-fisico-cnse232-tipo-1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 59,
+"total": 60,
 "b": 1021600
 },
 {
@@ -68067,7 +68124,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns301-agm-administracao-de-empresascns301-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 744400
 },
 {
@@ -68101,7 +68158,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-area-de-apoio-especializado-engenharia-eletricaanaapoespengeletrica-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 683600
 },
 {
@@ -68778,7 +68835,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-matematicacns113-tipo-1.pdf",
 "car": "Educação",
 "uf": "Rio Grande do Norte",
-"total": 63,
+"total": 65,
 "b": 850000
 },
 {
@@ -68879,7 +68936,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns002-analista-em-saude-farmaciacns002-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 723400
 },
 {
@@ -69742,7 +69799,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns007-analista-em-saude-terapia-ocupacionalcns007-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 727000
 },
 {
@@ -71130,7 +71187,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns033-medico-vascular-angiologistacns033-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 726600
 },
 {
@@ -71181,7 +71238,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_saude_bucalcnmt003_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 658600
 },
 {
@@ -71434,7 +71491,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns309-atc-engenharia-de-seguranca-do-trabalhocns309-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 744800
 },
 {
@@ -72163,7 +72220,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/agente-tecnico-economista-cns111-tipo-1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Espírito Santo",
-"total": 59,
+"total": 60,
 "b": 951600
 },
 {
@@ -72214,7 +72271,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_Judiciaria_-_Oficial_de_Justica_e_Avaliador_(JUD-OFJ)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 605400
 },
 {
@@ -72281,7 +72338,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-_Engenheiro_Eletricista_(AE-EEL)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 606200
 },
 {
@@ -73231,7 +73288,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Administrativa_-__Analista_Judicial_(AA-JUD)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 1001200
 },
 {
@@ -73448,7 +73505,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/40.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 821200
 },
 {
@@ -73871,7 +73928,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-ciencias-atuariaiscns304-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Roraima",
-"total": 99,
+"total": 100,
 "b": 853400
 },
 {
@@ -73989,7 +74046,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns017-medico-gastroenterologistacns017-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 728200
 },
 {
@@ -74090,7 +74147,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns201-professor-2-matematicacns201-tipo-1_1.pdf",
 "car": "Prefeituras",
 "uf": "Pernambuco",
-"total": 68,
+"total": 70,
 "b": 679800
 },
 {
@@ -74785,7 +74842,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns304-agm-ciencias-economicascns304-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 745000
 },
 {
@@ -74853,7 +74910,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsp0207-professor-ii-matematica-cnsp0207-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 67,
+"total": 70,
 "b": 941600
 },
 {
@@ -75325,7 +75382,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_enfermagem_tecnico_em_farmaciacnmt001_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 654600
 },
 {
@@ -76001,7 +76058,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnscl01-consultor-legislativo-assessoramento-em-orcamento-cnscl01-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 934000
 },
 {
@@ -76187,7 +76244,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-fisicacns107-tipo-1.pdf",
 "car": "Educação",
 "uf": "Rio Grande do Norte",
-"total": 63,
+"total": 65,
 "b": 847400
 },
 {
@@ -76374,7 +76431,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns350e3-peb-ii-matematicacns350e3-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 58,
+"total": 60,
 "b": 759400
 },
 {
@@ -76544,7 +76601,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns001-analista-em-saude-enfermeirocns001-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 724800
 },
 {
@@ -76765,7 +76822,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_agrimensuracnmt009_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 659200
 },
 {
@@ -77321,7 +77378,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns010-dentista-40hcns010-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 724600
 },
 {
@@ -77640,7 +77697,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-ace-ciencias-atuariaiscienciasatuariais-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
-"total": 79,
+"total": 80,
 "b": 667200
 },
 {
@@ -77776,7 +77833,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-geociencias-comunicacao-producao-e-divulgacao-de-conteudo-visual-grafico-cns02e10-tipo-1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 906400
 },
 {
@@ -77996,7 +78053,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns013-medico-clinico-geralcns013-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 726800
 },
 {
@@ -78046,7 +78103,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-apoio-especializado-seguranca-do-trabalhotecapoespsegtrabalho-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 684400
 },
 {
@@ -78181,7 +78238,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns305-agm-direitocns305-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 746200
 },
 {
@@ -78722,7 +78779,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal26-analista-legislativo-tecnologia-da-informacao-banco-de-dados-cnsal26-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 991200
 },
 {
@@ -79008,7 +79065,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_quimico.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 562800
 },
 {
@@ -79058,7 +79115,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-engenhariacns112-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Tocantins",
-"total": 69,
+"total": 70,
 "b": 784400
 },
 {
@@ -79633,7 +79690,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 43,
+"total": 45,
 "b": 801600
 },
 {
@@ -80021,7 +80078,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-_Psiquiatra_(AE-PSI)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 606000
 },
 {
@@ -80461,7 +80518,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnf003e1-auxiliar-de-servicos-geraiscnf003e1-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 29,
+"total": 30,
 "b": 740200
 },
 {
@@ -80766,7 +80823,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_estatistico.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 68,
+"total": 70,
 "b": 563200
 },
 {
@@ -80782,7 +80839,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-meteorologista-cnse233-tipo-1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 59,
+"total": 60,
 "b": 1022600
 },
 {
@@ -81036,7 +81093,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns027-medico-pneumologista-adultocns027-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 726200
 },
 {
@@ -81070,7 +81127,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-ace-ciencias-economicascienciaseconomicas-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
-"total": 79,
+"total": 80,
 "b": 665800
 },
 {
@@ -81121,7 +81178,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal17-analista-legislativo-estatistica-cnsal17-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 992000
 },
 {
@@ -81172,7 +81229,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente_de_controle_externoassistente_tipo_1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Tocantins",
-"total": 69,
+"total": 70,
 "b": 642200
 },
 {
@@ -81478,7 +81535,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/ok-engenheiro-producao-cnse221-tipo-1-2.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 59,
+"total": 60,
 "b": 922000
 },
 {
@@ -81697,7 +81754,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_sistemas_-_tipo_01.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 561400
 },
 {
@@ -81714,7 +81771,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor_fisicacns008_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 637800
 },
 {
@@ -82676,7 +82733,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_meio_ambientecnmt006_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 656600
 },
 {
@@ -83202,7 +83259,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns014-medico-dermatologistacns014-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 729000
 },
 {
@@ -83236,7 +83293,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns018-medico-geriatracns018-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 724400
 },
 {
@@ -83406,7 +83463,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns109-auditor-de-controle-externo-administrativa-engenharia-telecomunicacaocns109-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Pará",
-"total": 98,
+"total": 100,
 "b": 813600
 },
 {
@@ -83440,7 +83497,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-_Odontologo_(AE-ODO)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 605600
 },
 {
@@ -83474,7 +83531,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-area-administrativatecadministrativa-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 685200
 },
 {
@@ -83863,7 +83920,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/contadorcgm-cont-tipo-1.pdf",
 "car": "Controladorias",
 "uf": "Rio de Janeiro",
-"total": 99,
+"total": 100,
 "b": 672200
 },
 {
@@ -83914,7 +83971,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns202-professor-ii-matematicacns202-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 68,
+"total": 70,
 "b": 734200
 },
 {
@@ -84050,7 +84107,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns022-medico-ortopedistacns022-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 724200
 },
 {
@@ -84253,7 +84310,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns015-medico-endocrinologista-adultocns015-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 723000
 },
 {
@@ -84423,7 +84480,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_transmissao_de_energians130_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 625000
 },
 {
@@ -84473,7 +84530,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-apoio-especializado-suporte-de-titecapoespsuporteti-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 684800
 },
 {
@@ -84743,7 +84800,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-apoio-especializado-programadortecapoespprogramador-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 684200
 },
 {
@@ -85352,7 +85409,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-publica-estatisticoangp-04-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "Espírito Santo",
-"total": 58,
+"total": 60,
 "b": 835200
 },
 {
@@ -85435,7 +85492,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg05.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 805200
 },
 {
@@ -85991,7 +86048,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_em_contabilidade_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 633600
 },
 {
@@ -86092,7 +86149,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/engenheiro-eletricistaeg-elet-tipo-1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 806400
 },
 {
@@ -86479,7 +86536,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns009-dentista-20hcns009-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 723800
 },
 {
@@ -86530,7 +86587,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_quimica_tecnico_analises_clinicascnmt005_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 659600
 },
 {
@@ -86817,7 +86874,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns032-medico-urologistacns032-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 726400
 },
 {
@@ -86900,7 +86957,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-_Psicologo_(AE-PSC)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 607600
 },
 {
@@ -87473,7 +87530,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-ace-estatisticaestatistica-tipo-1.pdf",
 "car": "Tribunais de Contas: auditor e analista",
 "uf": "Espírito Santo",
-"total": 76,
+"total": 80,
 "b": 666400
 },
 {
@@ -87694,7 +87751,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/smf-cuiaba-area-gestao-tributaria-prova-i-manha-tipo-1.pdf",
 "car": "Fiscal",
 "uf": "Mato Grosso",
-"total": 69,
+"total": 70,
 "b": 843000
 },
 {
@@ -88286,7 +88343,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal25-analista-legislativo-tecnologia-da-informacao-analise-e-desenvolvimento-de-sistemas-cnsal25-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 991000
 },
 {
@@ -88692,7 +88749,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-c-matematicacns102-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "Rio de Janeiro",
-"total": 68,
+"total": 70,
 "b": 829400
 },
 {
@@ -88760,7 +88817,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor-de-ensino-fundamental-e-ensino-medio-matematica-cns106-tipo-1.pdf",
 "car": "Educação",
 "uf": "São Paulo",
-"total": 37,
+"total": 40,
 "b": 1023000
 },
 {
@@ -88879,7 +88936,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns008-analista-em-saude-veterinariacns008-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 729600
 },
 {
@@ -88947,7 +89004,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_raio_xcnmt004_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 656800
 },
 {
@@ -89049,7 +89106,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns303-agm-ciencias-contabeiscns303-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 745600
 },
 {
@@ -89252,7 +89309,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns302-agm-biblioteconomiacns302-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 744600
 },
 {
@@ -89505,7 +89562,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnf002e1-artifice-icnf002e1-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 29,
+"total": 30,
 "b": 741000
 },
 {
@@ -89590,7 +89647,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns020-medico-neurologista-adultocns020-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 728800
 },
 {
@@ -89892,7 +89949,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/smf-cuiaba-area-direito-processo-tributario-prova-i-manha-tipo-1.pdf",
 "car": "Fiscal",
 "uf": "Mato Grosso",
-"total": 69,
+"total": 70,
 "b": 842600
 },
 {
@@ -90144,7 +90201,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns035-medico-emergencista-adulto-sfxaviercns035-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 723600
 },
 {
@@ -90805,7 +90862,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns104-analista-economico-finenceiro-gestao-estatisticacns104-tipo-1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 668200
 },
 {
@@ -90839,7 +90896,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-__Contador_(AE-CTB)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 606800
 },
 {
@@ -90890,7 +90947,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns111-professor-de-educacao-basica-peb-matematicacns111-tipo-1.pdf",
 "car": "Educação",
 "uf": "Minas Gerais",
-"total": 48,
+"total": 50,
 "b": 719000
 },
 {
@@ -90975,7 +91032,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/peb-iii-matematicacns308-tipo-1.pdf",
 "car": "Educação",
 "uf": "Espírito Santo",
-"total": 58,
+"total": 60,
 "b": 789000
 },
 {
@@ -91094,7 +91151,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnsal27-analista-legislativo-tecnologia-da-informacao-infraestrutura-de-redes-e-comunicacao-cnsal27-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Rondônia",
-"total": 79,
+"total": 80,
 "b": 989800
 },
 {
@@ -91210,7 +91267,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg07.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 799400
 },
 {
@@ -91395,7 +91452,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tjpi/TJ_PI_Analista_Judiciario_-_Area_-_Apoio_Especializado_-_Medico_(AE-MED)_Tipo_1.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Piauí",
-"total": 99,
+"total": 100,
 "b": 606400
 },
 {
@@ -91531,7 +91588,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_mecanicacnmt008_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 655000
 },
 {
@@ -91630,7 +91687,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/professor_matematicacns015_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 1006600
 },
 {
@@ -91783,7 +91840,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/sudene_2013_ns_arquiteto.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 563600
 },
 {
@@ -91800,7 +91857,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns306-agm-educacao-fisicacns306-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 744000
 },
 {
@@ -91817,7 +91874,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns012-medico-cardiologista-infantilcns012-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 729400
 },
 {
@@ -91902,7 +91959,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns310-atc-engenharia-eletricacns310-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 745400
 },
 {
@@ -92053,7 +92110,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/48.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 818600
 },
 {
@@ -92138,7 +92195,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/perito-criminal-area-icns301-tipo-1.pdf",
 "car": "Polícia Civil: agente, escrivão e investigador",
 "uf": "Minas Gerais",
-"total": 79,
+"total": 80,
 "b": 851200
 },
 {
@@ -92223,7 +92280,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_informaticacnmt010_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 655600
 },
 {
@@ -92731,7 +92788,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura_paulinia2016/201602_Professor_III_(Matematica)_(NS01006)_Tipo_1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 57,
+"total": 60,
 "b": 609400
 },
 {
@@ -93205,7 +93262,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns203_-_professor_de_ensino_fundamental_ii_e_medio_matematicacns203_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "São Paulo",
-"total": 57,
+"total": 60,
 "b": 662800
 },
 {
@@ -93392,7 +93449,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico_de_nivel_superior_-_engenharia_eletrica_-_tipo01.pdf",
 "car": "Poder Legislativo",
 "uf": "Bahia",
-"total": 79,
+"total": 80,
 "b": 572800
 },
 {
@@ -93460,7 +93517,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns026-medico-proctologistacns026-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 724000
 },
 {
@@ -93596,7 +93653,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns025-medico-pediatra-emergencistacns025-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 722600
 },
 {
@@ -93612,7 +93669,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tecnico-apoio-especializado-logisticatecapoesplogistica-tipo-1.pdf",
 "car": "Defensoria Pública: servidores",
 "uf": "Rio Grande do Sul",
-"total": 69,
+"total": 70,
 "b": 685000
 },
 {
@@ -93952,7 +94009,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cnf006e3-auxiliar-de-topografocnf006e3-tipo-1_0.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 29,
+"total": 30,
 "b": 742400
 },
 {
@@ -94153,7 +94210,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-economista-cns309-tipo-1.pdf",
 "car": "Poder Legislativo",
 "uf": "Amazonas",
-"total": 79,
+"total": 80,
 "b": 915200
 },
 {
@@ -94272,7 +94329,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns005-analista-em-saude-nutricaocns005-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 728400
 },
 {
@@ -94390,7 +94447,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns006-analista-em-saude-psicologiacns006-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 306800
 },
 {
@@ -94574,7 +94631,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/44.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 817800
 },
 {
@@ -94625,7 +94682,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/mp_sc_2022_analista_em_servico_social_tipo_1.pdf",
 "car": "Ministério Público: servidores",
 "uf": "Santa Catarina",
-"total": 79,
+"total": 80,
 "b": 634200
 },
 {
@@ -94778,7 +94835,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/auxiliar_tecnico_pericial_tecnico_em_edificacoescnmt007_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Amapá",
-"total": 59,
+"total": 60,
 "b": 656200
 },
 {
@@ -95100,7 +95157,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns112-professor-da-educacao-basica-professor-regente-matematicacns112-tipo-1.pdf",
 "car": "Educação",
 "uf": "Tocantins",
-"total": 56,
+"total": 60,
 "b": 676000
 },
 {
@@ -95370,7 +95427,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg15.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 804400
 },
 {
@@ -95625,7 +95682,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns019-medico-ginecologistacns019-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 725200
 },
 {
@@ -95930,7 +95987,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns036-medico-saude-da-familiacns036-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 728600
 },
 {
@@ -95947,7 +96004,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns030-medico-psiquiatra-infantilcns030-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 727400
 },
 {
@@ -96214,7 +96271,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg06.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 803800
 },
 {
@@ -96299,7 +96356,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/cns011-medico-cardiologista-adultocns011-tipo-1.pdf",
 "car": "Prefeituras",
 "uf": "São Paulo",
-"total": 69,
+"total": 70,
 "b": 722800
 },
 {
@@ -96790,7 +96847,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 626000
 },
 {
@@ -97178,7 +97235,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/51.pdf",
 "car": "Tribunais: analista e técnico",
 "uf": "Nacional",
-"total": 79,
+"total": 80,
 "b": 823000
 },
 {
@@ -97821,7 +97878,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/tg04.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 44,
+"total": 45,
 "b": 801400
 },
 {
@@ -97889,7 +97946,7 @@
 "pdf": "https://conhecimento.fgv.br/sites/default/files/concursos/analista_de_pesquisa_energetica_petroleo_-_exploracao_e_producaons160_tipo_1.pdf",
 "car": "Empresas públicas e outros órgãos",
 "uf": "Nacional",
-"total": 69,
+"total": 70,
 "b": 625600
 },
 {

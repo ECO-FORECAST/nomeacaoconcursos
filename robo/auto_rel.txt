@@ -1,5 +1,5 @@
-faxina: {'tabela ou código colado': 4, 'tabela': 2, 'símbolo': 11, 'cortada': 2, 'código': 1, 'verso ou tabela': 3}
-7899 na lista, 7950 lidas, 6800 aprovadas, 385010 questões, 26609 com recorte do caderno, 43759 com a página do caderno, 7948 na leitura nova
+faxina: {}
+7899 na lista, 7950 lidas, 6800 aprovadas, 385557 questões, 26609 com recorte do caderno, 43759 com a página do caderno, 7948 na leitura nova
 258 ERRO <HTTPError #: 'Not Found'>
 112 sem o nome do cargo no caderno
 60 a-agsus-#-rd-c# | aviso da banca: nenhum //    gabarito ileg
@@ -95,7 +95,7 @@ a-agsus-26-rd-c28 |                                                GABARITO DEFI
 a-agsus-26-rd-c47 |                                                GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C47 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão '
 a-slu-df-19-c19 |  51 Na intervenção do assistente social, predominam as[28] / atribuições de natureza técnico-operativas, em detrimento[46] / das competências ético-políticas.[46] / JUSTIFICATIVA - ERRADO. Na intervenção do assistente social,[46] / as dimensões em que se articulam o trabalho do assistente so[46]'] 1
 a-agsus-26-rd-c39 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C39 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestã'
-a-caesb-24-c23 | sobrou pouco: 7
+a-caesb-24-c23 | sobrou pouco: 5
 a-agsus-26-rd-c56 |                                                 GABARITO DEFINITIVO\n\n                                                   -- BLOCO II | C56 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestã'
 a-agsus-26-rd-c58 |                                               GABARITO DEFINITIVO\n\n                                                  -- BLOCO II | C58 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gestão d'
 a-agsus-26-rd-c13 |                                                 GABARITO DEFINITIVO\n\n                                                    -- BLOCO II | C13 --\n                                        PROVA DE CONHECIMENTOS ESPECÍFICOS\n                                     Curso: Agência Brasileira de Apoio à Gest'

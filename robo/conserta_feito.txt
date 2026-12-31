@@ -1,0 +1,948 @@
+595 questões voltaram, 2156 trocadas por recorte, 2 voltaram em texto, 6 provas com erro de leitura, 1 cadernos limpos
+a-pc-df-24-adm-c17 #61 | AINDA FALTA (buraco na numeração) ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em base
+a-pc-df-24-adm-c17 #62 | AINDA FALTA (buraco na numeração) ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em base
+a-pc-df-24-adm-c17 #63 | AINDA FALTA (buraco na numeração) ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em base
+a-pc-df-24-adm-c17 #64 | AINDA FALTA (buraco na numeração) ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em base
+a-pc-df-24-adm-c17 #65 | AINDA FALTA (buraco na numeração) ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em base
+a-seduc-pi-25-professor-c4 #32 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+a-seduc-pi-25-professor-c4 #33 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+a-seduc-pi-25-professor-c4 #34 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+a-seduc-pi-25-professor-c4 #35 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+a-seduc-pi-25-professor-c4 #36 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+a-seduc-pi-25-professor-c4 #37 | AINDA FALTA (buraco na numeração) ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observa
+f-smejaboatao23-05a1d #55 | voltou em texto, falta o recorte (saiu: fórmula partida) ValueError('cargo não achado no gabarito: Professor II - Matemática - TIPO 1 0.70 // Professor II - Arte - TIPO 1 0.70 // Professor I - TIPO 1 0.67')
+f-smejaboatao23-05a1d #56 | voltou em texto, falta o recorte (saiu: fórmula partida) ValueError('cargo não achado no gabarito: Professor II - Matemática - TIPO 1 0.70 // Professor II - Arte - TIPO 1 0.70 // Professor I - TIPO 1 0.67')
+tc-df-26-analista #79 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+tc-df-26-analista #80 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+tc-df-26-analista #81 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+tc-df-26-analista #82 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+tc-df-26-analista #83 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+tc-df-26-analista #84 | AINDA FALTA (buraco na numeração) ValueError('prova em mais de um caderno')
+
+ERROS
+pc-pb-2021-delegado | ValueError("leitura:  criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] 
+f-smejaboatao23-05a1d | ValueError('cargo não achado no gabarito: Professor II - Matemática - TIPO 1 0.70 // Professor II - Arte - TIPO 1 0.70 // Professor I - TIPO 1 0.67')
+a-seduc-pi-25-professor-c4 | ValueError("leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observandolosbarcosqueentrabanenlabahía,unespectáculo[28] / que transmitía tranquilidad y una sensación de esperanza que[28]'] 
+f-smejaboatao23-37fa3 | ValueError('cargo não achado no gabarito: Professor I - Brailista - TIPO 1 0.70 // Professor II - História - TIPO 1 0.70 // Professor II - Geografia - TIPO 1 0.70')
+a-pc-df-24-adm-c17 | ValueError("leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 
+tc-df-26-analista | ValueError('prova em mais de um caderno')
+
+RELATO
+f-alba-b59f8 {"vazio": [67], "im": 1, "q": 2}
+f-banestes22-1-29f5a {"vazio": [76], "im": 0, "q": 1}
+f-concursocgu21-d4dce {"im": 1, "q": 1}
+f-cprm-6adae {"vazio": [64], "im": 0, "q": 1}
+f-dpe-rs2023-01-898da {"im": 1, "q": 1}
+f-dpe-rs2023-02-1fc8e {"im": 1, "q": 1}
+f-dpe-rs2023-02-443ea {"im": 1, "q": 1}
+f-dpe-rs2023-02-5920c {"im": 1, "q": 1}
+f-dpe-rs2023-02-73b04 {"im": 1, "q": 1}
+f-dpe-rs2023-02-99dea {"im": 1, "q": 1}
+f-dpe-rs2023-02-f3315 {"im": 1, "q": 1}
+f-gestorsegurancario-a573e {"im": 1, "q": 1}
+f-inea13-a5029 {"vazio": [62], "im": 30, "q": 31}
+f-inea13-dadd2 {"vazio": [48], "im": 8, "q": 9}
+f-navbrasil26-19f3f {"im": 1, "q": 1}
+f-prefsjc-administrativo23-085c9 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-18fac {"im": 1, "q": 1}
+f-prefsjc-administrativo23-197e9 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-1f995 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-244f2 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-466f8 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-4b0b4 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-6a708 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-815f1 {"im": 1, "q": 1}
+f-prefsjc-administrativo23-acc0f {"im": 1, "q": 1}
+f-seadap22-2ed89 {"im": 2, "q": 2}
+f-seadap22-928a9 {"vazio": [49], "im": 0, "q": 1}
+f-sme-sp-01-e825c {"im": 3, "q": 3}
+f-tcees22-1-2c32b {"im": 1, "q": 1}
+f-tcees22-1-77b96 {"im": 5, "q": 5}
+f-tcees22-1-f02be {"im": 1, "q": 1}
+f-tceto22-cf885 {"im": 1, "q": 1}
+f-tjscservidor24-c1ca7 {"im": 1, "q": 1}
+a-capes-23-c4 {"im": 1, "q": 1}
+cd-26-policial-legislativo {"im": 1, "q": 1}
+a-cnmp-23-c6 {"im": 1, "q": 1}
+cnmp-23-c1 {"im": 1, "q": 1}
+a-ebserh-18-administrativa-26369 {"im": 1, "q": 1}
+a-ebserh-18-administrativa-e2ab2 {"im": 1, "q": 1}
+a-emap-18-e54d0 {"im": 1, "q": 1}
+a-emap-18-e5ce9 {"im": 1, "q": 1}
+a-emprel-23-c4-2 {"vazio": [47], "im": 0, "q": 1}
+a-funpresp-21-c7 {"im": 3, "q": 3}
+a-ifb2010-4f4d6 {"im": 1, "q": 1}
+a-mps-simplificado2010-c6812 {"im": 1, "q": 1}
+a-mps-simplificado2010-cf374 {"im": 2, "q": 2}
+a-mpu-18-c1 {"im": 1, "q": 1}
+a-mpu-18-c2-2 {"im": 1, "q": 1}
+a-pf-18-c12 {"im": 1, "q": 1}
+a-pf-18-c13 {"im": 1, "q": 1}
+a-pf-18-f89b6 {"im": 1, "q": 1}
+a-pge-pe-18-servidor-52022 {"im": 1, "q": 1}
+a-pge-pe-18-servidor-c5 {"im": 1, "q": 1}
+a-pge-pe-18-servidor-c6 {"im": 1, "q": 1}
+sds-pe-16-civil-c1 {"im": 0, "q": 1}
+secont-es-22-c4 {"im": 5, "q": 5}
+a-see-pe-22-educacao-basica-c11 {"im": 1, "q": 1}
+a-sefaz-rj-25-analista-c3 {"im": 1, "q": 1}
+a-stj-18-223fc {"im": 1, "q": 1}
+a-stj-18-3ebac {"im": 1, "q": 1}
+a-stj-18-6a956 {"im": 1, "q": 1}
+a-stj-18-ab71a {"im": 1, "q": 1}
+a-stj-18-c1-2 {"im": 1, "q": 1}
+a-stj-18-c9-2 {"im": 1, "q": 1}
+a-stm-25-c3 {"im": 2, "q": 2}
+f-alba-38d0e {"im": 4, "q": 4}
+f-alba-4411c {"im": 4, "q": 4}
+f-alba-784d8 {"im": 5, "q": 5}
+f-alba-78ccf {"im": 4, "q": 4}
+f-alba-7d648 {"im": 4, "q": 4}
+f-alba-8ac17 {"im": 4, "q": 4}
+f-alba-94218 {"im": 4, "q": 4}
+f-alba-c276c {"im": 5, "q": 5}
+f-alba-e1d2c {"im": 4, "q": 4}
+f-cdeputados23-2-59580 {"im": 1, "q": 1}
+f-cdeputados23-2-783e5 {"im": 1, "q": 1}
+f-cdeputados23-2-d1148 {"im": 2, "q": 2}
+f-cdeputados23-4-79cd0 {"im": 1, "q": 1}
+f-cdeputados23-4-8b024 {"im": 1, "q": 1}
+f-cdeputados23-4-984e4 {"im": 1, "q": 1}
+f-cdeputados23-4-db3b1 {"im": 1, "q": 1}
+f-cmt22-01-2fc81 {"im": 1, "q": 1}
+f-cmt22-01-7a153 {"im": 1, "q": 1}
+f-cmt22-01-dd55f {"im": 1, "q": 1}
+f-cprm-2707f {"im": 1, "q": 1}
+f-cprm-41d06 {"im": 1, "q": 1}
+f-cprm-6970d {"im": 1, "q": 1}
+f-cprm-7942f {"im": 5, "q": 5}
+f-cprm-aa9a9 {"im": 1, "q": 1}
+f-cprm-db860 {"im": 1, "q": 1}
+f-cprm-dd22d {"im": 1, "q": 1}
+f-cprm-e4d22 {"im": 2, "q": 2}
+f-cprm-f9005 {"im": 1, "q": 1}
+f-dataprev24-a297d {"im": 1, "q": 1}
+f-dataprev24-e6d0e {"im": 1, "q": 1}
+f-inea13-00c44 {"im": 46, "q": 46}
+f-inea13-090f1 {"im": 8, "q": 8}
+f-inea13-1aa8e {"im": 11, "q": 11}
+f-inea13-289c0 {"im": 8, "q": 8}
+f-inea13-31070 {"im": 8, "q": 8}
+f-inea13-388fb {"im": 8, "q": 8}
+f-inea13-39c4b {"im": 1, "q": 1}
+f-inea13-5cc2d {"im": 8, "q": 8}
+f-inea13-5fbdd {"im": 8, "q": 8}
+f-inea13-6084c {"im": 44, "q": 44}
+f-inea13-6adfd {"im": 39, "q": 39}
+f-inea13-72352 {"im": 8, "q": 8}
+f-inea13-870e3 {"im": 1, "q": 1}
+f-inea13-98076 {"im": 2, "q": 2}
+f-inea13-a53f3 {"im": 10, "q": 10}
+f-inea13-aee80 {"im": 39, "q": 39}
+f-inea13-b3c5c {"im": 9, "q": 9}
+f-inea13-b4d0b {"im": 45, "q": 45}
+f-inea13-b8b07 {"im": 2, "q": 2}
+f-inea13-b8b54 {"im": 1, "q": 1}
+f-inea13-c079d {"im": 49, "q": 49}
+f-inea13-c201d {"im": 9, "q": 9}
+f-inea13-c54f7 {"im": 8, "q": 8}
+f-inea13-cc642 {"im": 8, "q": 8}
+f-inea13-ce2a6 {"im": 8, "q": 8}
+f-inea13-d43e4 {"im": 1, "q": 1}
+f-inea13-d5776 {"im": 2, "q": 2}
+f-inea13-d8fe2 {"im": 8, "q": 8}
+f-inea13-da8fd {"im": 8, "q": 8}
+f-inea13-e6efa {"im": 37, "q": 37}
+f-inea13-ed37a {"im": 10, "q": 10}
+f-inea13-fb079 {"im": 8, "q": 8}
+f-mpgo22-95ea4 {"im": 1, "q": 1}
+f-mprj2025-2d60b {"im": 1, "q": 1}
+f-pmn20-83b66 {"im": 1, "q": 1}
+f-prefsjc23-aad49 {"im": 1, "q": 1}
+f-procempa-79076 {"im": 2, "q": 2}
+f-sefazam22-c8a68 {"im": 1, "q": 1}
+f-sesto26-936a3 {"im": 1, "q": 1}
+f-sesto26-9e6dd {"im": 1, "q": 1}
+f-smacanaacarajas24-4d700 {"im": 2, "q": 2}
+f-smacanaacarajas24-e6372 {"im": 1, "q": 1}
+f-sme-sp-01-6d686 {"im": 1, "q": 1}
+f-tceto22-ba544 {"im": 1, "q": 1}
+f-tjgo14-2598b {"im": 1, "q": 1}
+f-tjgo14-944f5 {"im": 1, "q": 1}
+f-trt16-bb126 {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-3442a {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-49317 {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-7c4d1 {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-7c68d {"im": 2, "q": 2}
+u-22-concurso-tae-ufg-904d4 {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-db5b5 {"im": 1, "q": 1}
+u-22-concurso-tae-ufg-f9cca {"im": 1, "q": 1}
+u-23-concurso-camara-caldas-novas-772d9 {"im": 1, "q": 1}
+u-24-concurso-rio-quente-20a60 {"im": 1, "q": 1}
+u-24-concurso-rio-quente-42b3a {"im": 1, "q": 1}
+u-24-concurso-rio-quente-48c7d {"im": 1, "q": 1}
+u-24-concurso-rio-quente-49e9c {"im": 1, "q": 1}
+u-24-concurso-rio-quente-97b13 {"im": 1, "q": 1}
+u-24-concurso-rio-quente-ae9a1 {"im": 1, "q": 1}
+u-24-concurso-rio-quente-cb004 {"im": 1, "q": 1}
+u-25-prefeitura-gameleira-3beb8 {"im": 1, "q": 1}
+a-abin-17-c1-3 {"im": 0, "q": 5}
+a-abin-17-c1-5 {"im": 0, "q": 2}
+a-abin-17-c1 {"im": 0, "q": 3}
+a-abin-17-c2-11 {"im": 0, "q": 1}
+a-abin-17-c2-3 {"im": 0, "q": 4}
+a-abin-17-c2-4 {"im": 0, "q": 86}
+a-abin-17-c2-7 {"im": 0, "q": 2}
+a-abin-17-c3-2 {"im": 0, "q": 3}
+a-aeb-24-c4 {"im": 1, "q": 1}
+a-alprev-26-c3 {"im": 1, "q": 1}
+a-dpe-ro-21-servidor-c1 {"im": 1, "q": 1}
+a-funpresp-21-c2 {"im": 50, "q": 50}
+a-mj-13-32c8c {"im": 0, "q": 1}
+a-mj-13-c1 {"im": 0, "q": 1}
+a-pc-pb-21-30ade {"im": 1, "q": 1}
+a-pc-pb-21-c11 {"im": 1, "q": 1}
+pc-pb-2021-delegado {"e": "ValueError(\"leitura:  criminalmente e as respectivas sentenças tenham assim transi[28] / em julgado: Alan sentenciado a pena privativa de liberdade, [28] / Valério, a pena restritiva de direito. Nessa situação, em re[28] / aos direitos políticos,[28] / A Alan os perderá por cassação, e os de Valério serão suspen[28]'] "}
+a-pge-ba-13-procurador-05c39 {"im": 0, "q": 1}
+pge-pi-25 {"im": 1, "q": 1}
+a-pm-ma-17-c1-2 {"im": 0, "q": 1}
+a-pm-ma-17-c2-2 {"im": 0, "q": 1}
+a-pm-ma-17-c3-2 {"im": 0, "q": 1}
+a-pm-ma-17-c4-2 {"im": 0, "q": 1}
+a-pm-ma-17-c5-2 {"im": 0, "q": 1}
+a-sebrae-26-pse-2-d585e {"im": 1, "q": 1}
+a-seduc-am2011-4ee9e {"im": 0, "q": 1}
+a-see-pe-22-educacao-basica-c2 {"im": 1, "q": 1}
+a-see-pe-22-educacao-basica-c8 {"im": 2, "q": 2}
+a-sefaz-se-21-auditor-ae3d6 {"im": 1, "q": 1}
+a-sefin-fortaleza-ce-23-c2 {"im": 1, "q": 1}
+a-tce-pe-17-c1-2 {"im": 0, "q": 2}
+a-tce-pe-17-c2-2 {"im": 0, "q": 2}
+a-tce-pe-17-c3-2 {"im": 0, "q": 1}
+a-tce-pe-17-c3 {"im": 0, "q": 1}
+a-tce-pe-17-c4-2 {"im": 0, "q": 1}
+a-tce-pe-17-c5 {"im": 0, "q": 1}
+tj-mt-25-notarios-prov {"im": 1, "q": 1}
+tj-rr-25-notarios-prov {"im": 2, "q": 2}
+tj-rr-25-notarios-rem {"im": 1, "q": 1}
+a-trt7-17-analista-tecnico-c1-2 {"im": 1, "q": 1}
+a-trt7-17-analista-tecnico-c2-2 {"im": 1, "q": 1}
+a-trt7-17-analista-tecnico-c5 {"im": 0, "q": 1}
+a-trt7-17-analista-tecnico-c7-2 {"im": 1, "q": 1}
+a-trt7-17-analista-tecnico-c8-2 {"im": 1, "q": 1}
+a-trt8-15-c14 {"im": 0, "q": 1}
+a-trt8-15-c3 {"im": 0, "q": 1}
+a-trt8-15-c6 {"im": 0, "q": 2}
+a-udesc-26-c9 {"im": 1, "q": 1}
+a-trf1juiz2011-9b640 {"im": 0, "q": 1}
+f-alema23-12338 {"vazio": [52], "im": 0, "q": 1}
+f-alero25-4c654 {"im": 1, "q": 1}
+f-alero25-5ccfa {"im": 1, "q": 1}
+f-alero25-a1c74 {"im": 1, "q": 1}
+f-alero25-aad2b {"im": 2, "q": 2}
+f-alero25-b14ad {"im": 1, "q": 1}
+f-alero25-fbf2c {"vazio": [65], "im": 0, "q": 1}
+f-amazul-07d26 {"vazio": [56], "im": 0, "q": 1}
+f-amazul-a0631 {"im": 1, "q": 1}
+f-amazul-bea75 {"im": 1, "q": 1}
+f-amazul-db0ca {"im": 1, "q": 1}
+f-mpes26-06463 {"im": 1, "q": 1}
+f-mpes26-c5611 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-aace2 {"im": 2, "q": 2}
+f-prefeituradepaulinia2016-72fe6 {"vazio": [38, 41, 44], "im": 0, "q": 3}
+f-prefsjc-educacao23-24b89 {"vazio": [45], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-0e84a {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-146c8 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-14ac6 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-1b7cb {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-21fe1 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-22654 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-29486 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-2beaa {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-314f3 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-37364 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-39ba4 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-53998 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-5fd7d {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-7c25c {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-8b926 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-8c497 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-8c4ab {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-988ac {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-a1da5 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-a7d18 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-b3499 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-b36ae {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-b7a3e {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-be3dd {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-c03e2 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-c17f5 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-c6efd {"vazio": [22], "im": 2, "q": 3}
+f-prefsjc-sa-c3-bade23-c7ea6 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-c85f7 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-d23e3 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-ddc00 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-dfcfa {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-eec98 {"vazio": [22], "im": 1, "q": 2}
+f-prefsjc-sa-c3-bade23-fa638 {"vazio": [22], "im": 1, "q": 2}
+f-prefvitoria-3-6f92b {"vazio": [44, 47], "im": 0, "q": 2}
+f-seadap-peritos22-088c9 {"im": 1, "q": 1}
+f-seadap-peritos22-1aa71 {"im": 1, "q": 1}
+f-seadap-peritos22-42df8 {"im": 1, "q": 1}
+f-seadap-peritos22-4e186 {"im": 1, "q": 1}
+f-seadap-peritos22-7190e {"im": 1, "q": 1}
+f-seadap-peritos22-77ff0 {"im": 1, "q": 1}
+f-seadap-peritos22-c4a98 {"im": 1, "q": 1}
+f-seadap-peritos22-d9814 {"vazio": [32, 41, 47, 59], "im": 0, "q": 4}
+f-seadap-peritos22-d9de4 {"im": 1, "q": 1}
+f-seadap-peritos22-e1a5b {"im": 1, "q": 1}
+f-seec-rn24-24815 {"im": 2, "q": 2}
+f-seec-rn24-c176b {"im": 2, "q": 2}
+f-smejaboatao23-05a1d {"e": "ValueError('cargo não achado no gabarito: Professor II - Matemática - TIPO 1 0.70 // Professor II - Arte - TIPO 1 0.70 // Professor I - TIPO 1 0.67')"}
+f-tcerr24-f538b {"vazio": [69], "im": 1, "q": 2}
+f-trf1servidor24-086ff {"im": 1, "q": 1}
+f-trf1servidor24-40c81 {"im": 1, "q": 1}
+f-trf1servidor24-687a2 {"im": 1, "q": 1}
+f-trf1servidor24-6b4af {"im": 1, "q": 1}
+f-trf1servidor24-88554 {"im": 1, "q": 1}
+f-trf1servidor24-aaeb4 {"im": 1, "q": 1}
+f-trf1servidor24-c3faa {"im": 1, "q": 1}
+f-trf1servidor24-e500a {"im": 1, "q": 1}
+a-anp-22-pss-c7 {"im": 1, "q": 1}
+a-cpnuje-24-c10 {"im": 6, "q": 6}
+a-cpnuje-24-c8 {"im": 4, "q": 4}
+a-cpnuje-24-c19 {"im": 1, "q": 1}
+a-cpnuje-24-c2a5e {"vazio": [1], "im": 0, "q": 1}
+a-fub-18-b0167 {"im": 1, "q": 1}
+a-fub-18-c15-2 {"im": 1, "q": 1}
+a-fub-18-c15-3 {"im": 1, "q": 1}
+a-petrobras-21-ns-c23 {"im": 2, "q": 2}
+a-petrobras-21-ns-c24 {"im": 2, "q": 2}
+a-pgm-rr-19-procurador-427cf {"im": 1, "q": 1}
+a-politec-ro-22-c7 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c43 {"im": 1, "q": 1}
+a-seduc-al-26-c11 {"im": 1, "q": 1}
+a-seduc-pi-25-professor-c4 {"e": "ValueError(\"leitura: e su infancia, hace algunas décadas, muchos[57] / cubanossolíanacompañarasuspadresenpaseosencochehasta[28] / el malecón de La Habana. A orillas del mar, pasabanhoras[28] / observandolosbarcosqueentrabanenlabahía,unespectáculo[28] / que transmitía tranquilidad y una sensación de esperanza que[28]'] "}
+a-sesau-al-21-c53 {"im": 1, "q": 1}
+a-susep-25-c3 {"im": 1, "q": 1}
+susep-25-c2 {"im": 6, "q": 6}
+a-tbg-23-c15 {"im": 1, "q": 1}
+tce-ac-24-c17 {"im": 1, "q": 1}
+a-tc-df-20-ace-0f5b8 {"im": 0, "q": 4}
+a-tc-df-23-c2-3 {"im": 7, "q": 7}
+a-tc-df-23-c2 {"im": 12, "q": 12}
+a-tc-df-23-c3-2 {"im": 8, "q": 8}
+a-tc-df-23-c3-3 {"im": 2, "q": 2}
+a-tc-df-23-c3 {"limpo": "https://cdn.cebraspe.org.br/concursos/TC_DF_23/arquivos/897_TCDF_CB1_01.PDF", "im": 12, "q": 12}
+a-tj-pa-25-servidor-c15 {"im": 1, "q": 1}
+a-trf1-17-servidor-c1-2 {"im": 1, "q": 1}
+a-trf1-17-servidor-c2 {"im": 1, "q": 1}
+a-trf1-17-servidor-c3-2 {"im": 1, "q": 1}
+a-trf1-17-servidor-c4-2 {"im": 1, "q": 1}
+a-trf1-17-servidor-c5 {"im": 1, "q": 1}
+a-trf1-17-servidor-c6 {"im": 1, "q": 1}
+a-trf1-17-servidor-c7-2 {"im": 1, "q": 1}
+a-trf1-17-servidor-c8-2 {"im": 1, "q": 1}
+trf1-17-servidor-c6 {"im": 5, "q": 5}
+f-alema23-a5eaa {"im": 1, "q": 1}
+f-camaracaruaru-59bad {"im": 1, "q": 1}
+f-camaracaruaru-d1b51 {"im": 1, "q": 1}
+f-camaradorecife-173e8 {"im": 1, "q": 1}
+f-camaradorecife-aa9e9 {"im": 1, "q": 1}
+f-compesa2016-23f3f {"im": 1, "q": 1}
+f-compesa2016-4cbd4 {"im": 1, "q": 1}
+f-compesa2016-5a40b {"im": 2, "q": 2}
+f-compesa2016-7626d {"im": 1, "q": 1}
+f-compesa2016-7f9bf {"im": 1, "q": 1}
+f-compesa2016-8edec {"im": 1, "q": 1}
+f-compesa2016-a53ad {"im": 1, "q": 1}
+f-compesa2016-b4418 {"im": 1, "q": 1}
+f-compesa2016-cb114 {"im": 1, "q": 1}
+f-compesa2016-e74da {"im": 1, "q": 1}
+f-compesa2016-fd5ca {"im": 1, "q": 1}
+f-cvm24-7b481 {"im": 1, "q": 1}
+f-dpero25-5dec2 {"im": 1, "q": 1}
+f-dpmt-58f63 {"im": 1, "q": 1}
+f-dpmt-91d34 {"im": 1, "q": 1}
+f-dpmt-e66fd {"im": 1, "q": 1}
+f-pms2026-5986d {"im": 1, "q": 1}
+f-pms2026-c3349 {"im": 1, "q": 1}
+f-prefeiturademacae24-1-138ef {"im": 1, "q": 1}
+f-prefeituradepaulinia2016-487b8 {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-57ef3 {"im": 2, "q": 2}
+f-prefsjc-sa-c3-bade23-6fef1 {"im": 1, "q": 1}
+f-prefsjc-sa-c3-bade23-85282 {"im": 1, "q": 1}
+f-saebba22-d47dc {"im": 1, "q": 1}
+f-seadap-peritos22-cbfec {"im": 2, "q": 2}
+f-seec-rn24-d7959 {"im": 1, "q": 1}
+f-semefnovaiguacu-b7bd8 {"im": 1, "q": 1}
+f-smejaboatao23-37fa3 {"e": "ValueError('cargo não achado no gabarito: Professor I - Brailista - TIPO 1 0.70 // Professor II - História - TIPO 1 0.70 // Professor II - Geografia - TIPO 1 0.70')"}
+f-tcerr24-0a706 {"im": 1, "q": 1}
+f-tcerr24-ae588 {"im": 1, "q": 1}
+f-tjba-8b426 {"im": 1, "q": 1}
+f-tjba-ba255 {"im": 5, "q": 5}
+f-tjdft22-b1f9d {"im": 3, "q": 3}
+f-tjmtservidor-4fa61 {"im": 1, "q": 1}
+f-tjmtservidor-7890c {"im": 1, "q": 1}
+f-tjseservidor23-3cb2f {"im": 1, "q": 1}
+f-trf1servidor24-76772 {"im": 1, "q": 1}
+u-22-concurso-diorama-3a91c {"im": 1, "q": 1}
+u-22-concurso-diorama-b62d9 {"im": 1, "q": 1}
+u-22-concurso-diorama-c2e67 {"im": 1, "q": 1}
+u-22-concurso-diorama-e4709 {"im": 1, "q": 1}
+u-22-concurso-itiquira-1ca08 {"im": 1, "q": 1}
+u-22-concurso-itiquira-1f587 {"im": 1, "q": 1}
+u-22-concurso-itiquira-20b6d {"im": 1, "q": 1}
+u-22-concurso-itiquira-24d45 {"im": 1, "q": 1}
+u-22-concurso-itiquira-2c295 {"im": 1, "q": 1}
+u-22-concurso-itiquira-33bf6 {"im": 1, "q": 1}
+u-22-concurso-itiquira-40801 {"im": 1, "q": 1}
+u-22-concurso-itiquira-499cb {"im": 1, "q": 1}
+u-22-concurso-itiquira-502eb {"im": 1, "q": 1}
+u-22-concurso-itiquira-5e6cd {"im": 1, "q": 1}
+u-22-concurso-itiquira-5eebd {"im": 1, "q": 1}
+u-22-concurso-itiquira-9779d {"im": 1, "q": 1}
+u-22-concurso-itiquira-9a5a5 {"im": 1, "q": 1}
+u-22-concurso-itiquira-9c45d {"im": 1, "q": 1}
+u-22-concurso-itiquira-9fbfb {"im": 1, "q": 1}
+u-22-concurso-itiquira-a0bc4 {"im": 1, "q": 1}
+u-22-concurso-itiquira-a50b0 {"im": 1, "q": 1}
+u-22-concurso-itiquira-af4e1 {"im": 1, "q": 1}
+u-22-concurso-itiquira-c54e7 {"im": 1, "q": 1}
+u-22-concurso-itiquira-caf71 {"im": 1, "q": 1}
+u-22-concurso-itiquira-cf85b {"im": 1, "q": 1}
+u-22-concurso-itiquira-d4fe1 {"im": 1, "q": 1}
+u-22-concurso-itiquira-e25e8 {"im": 1, "q": 1}
+u-22-concurso-itiquira-e395a {"im": 1, "q": 1}
+u-22-concurso-itiquira-e56f1 {"im": 1, "q": 1}
+u-22-concurso-itiquira-ecfc1 {"im": 1, "q": 1}
+u-22-concurso-itiquira-f0b10 {"im": 1, "q": 1}
+u-22-concurso-itiquira-f682c {"im": 1, "q": 1}
+u-22-concurso-itiquira-f7e7a {"im": 1, "q": 1}
+u-22-concurso-itiquira-fae38 {"im": 1, "q": 1}
+u-22-concurso-itiquira-fb7ea {"im": 1, "q": 1}
+u-23-concurso-itumbiara-0955a {"im": 1, "q": 1}
+u-23-concurso-itumbiara-1aab1 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-1d3c4 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-27464 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-2cf98 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-4058c {"im": 1, "q": 1}
+u-23-concurso-itumbiara-74cd6 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-7d244 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-8081c {"im": 1, "q": 1}
+u-23-concurso-itumbiara-88372 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-8fcc0 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-90af0 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-cef59 {"im": 1, "q": 1}
+u-23-concurso-itumbiara-ea773 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-00c3a {"im": 1, "q": 1}
+u-23-concurso-morrinhos-0d7d7 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-0fcc5 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-27d26 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-4f0ca {"im": 1, "q": 1}
+u-23-concurso-morrinhos-63c11 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-69b47 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-6a253 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-755b1 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-97a7b {"im": 1, "q": 1}
+u-23-concurso-morrinhos-dd782 {"im": 1, "q": 1}
+u-25-concurso-camara-goiania-03caf {"im": 1, "q": 1}
+a-adapar-pr-20-c2 {"im": 1, "q": 1}
+a-cagepa-24-c14 {"im": 1, "q": 1}
+a-cagepa-24-c9 {"im": 1, "q": 1}
+a-coren-se-21-c2 {"im": 2, "q": 2}
+a-mc-13-25bf2 {"im": 0, "q": 2}
+a-mc-13-85d18 {"im": 0, "q": 2}
+a-mc-13-bcb1b {"im": 0, "q": 2}
+a-mpe-pi2011-1bf0c {"im": 0, "q": 1}
+a-mpe-pi2011-c10 {"im": 0, "q": 1}
+a-mpe-pi2011-c11 {"im": 0, "q": 4}
+a-mpe-pi2011-c6 {"im": 0, "q": 1}
+a-pc-al-12-8115d {"im": 0, "q": 4}
+a-petrobras-21-ns-c22 {"im": 23, "q": 23}
+a-politec-ro-22-c10 {"im": 1, "q": 1}
+a-politec-ro-22-c13 {"im": 1, "q": 1}
+a-politec-ro-22-c8 {"im": 1, "q": 1}
+a-pref-aracaju-se-20-auditor-c1 {"im": 1, "q": 1}
+a-pref-aracaju-se-20-auditor-c2 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c16 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c24 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c27 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c39 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c51 {"im": 1, "q": 1}
+a-pref-camacari-ba-23-c53 {"im": 1, "q": 1}
+a-pref-joinville-22-c7 {"im": 1, "q": 1}
+pgm-porto-velho-26 {"im": 1, "q": 1}
+a-pref-saoluis-16-c1 {"im": 0, "q": 1}
+a-pref-saoluis-16-c11 {"im": 0, "q": 4}
+a-pref-saoluis-16-c12 {"im": 0, "q": 1}
+a-pref-saoluis-16-c14 {"im": 0, "q": 1}
+a-pref-saoluis-16-c20 {"im": 0, "q": 1}
+a-sebrae-26-pse-1-3fc34 {"im": 1, "q": 1}
+a-sebrae-26-pse-1-b050f {"im": 1, "q": 1}
+a-seduc-pi-25-professor-c9 {"im": 1, "q": 1}
+sefaz-rj-25-auditor-p1 {"im": 2, "q": 2}
+sefaz-rj-25-auditor-p2 {"im": 4, "q": 4}
+a-sesau-al-21-c2 {"im": 1, "q": 1}
+a-sesau-al-21-c41 {"im": 1, "q": 1}
+a-sesau-al-21-c8 {"im": 6, "q": 6}
+a-tce-mg-18-c7 {"im": 0, "q": 1}
+a-tce-mg-25-c1 {"im": 2, "q": 2}
+a-tce-mg-25-c6 {"im": 1, "q": 1}
+tcu-15-procurador {"im": 0, "q": 1}
+a-tc-df-20-ace-c384c {"im": 0, "q": 2}
+a-tj-se-14-servidor-2c228 {"im": 0, "q": 2}
+a-tj-se-14-servidor-c1 {"im": 0, "q": 3}
+a-tj-se-14-servidor-c14 {"im": 0, "q": 5}
+a-tj-se-14-servidor-c20-2 {"im": 0, "q": 3}
+a-tj-se-14-servidor-c4 {"im": 0, "q": 3}
+a-tj-se-14-servidor-db2c6 {"im": 0, "q": 2}
+a-tre-rj-12-213bb {"im": 0, "q": 1}
+a-tre-rj-12-a1036 {"im": 0, "q": 2}
+a-tre-rj-12-c3 {"im": 0, "q": 2}
+a-trf1-17-servidor-c3 {"im": 0, "q": 2}
+a-trt10-24-c11 {"im": 3, "q": 3}
+f-cbmam21-cfb77 {"vazio": [44], "im": 1, "q": 2}
+f-cgmrj23-5f2c2 {"im": 1, "q": 1}
+f-mpsc22-12bf4 {"im": 1, "q": 1}
+f-mpsc22-565ee {"im": 1, "q": 1}
+f-mpsc22-57764 {"im": 1, "q": 1}
+f-mpsc22-a7d5e {"im": 1, "q": 1}
+f-mpsc22-e4ca1 {"im": 1, "q": 1}
+f-mpsc22-f3710 {"im": 1, "q": 1}
+f-prefcaraguatatuba-1-34563 {"vazio": [7], "im": 0, "q": 1}
+f-prefcaraguatatuba-1-79545 {"vazio": [7], "im": 0, "q": 1}
+f-prefcaraguatatuba-1-85588 {"vazio": [7], "im": 0, "q": 1}
+f-prefsjceducacao25-aef20 {"vazio": [49, 56], "im": 1, "q": 3}
+f-seemg23-c006e {"im": 2, "q": 2}
+f-semevitoria24-054c6 {"im": 3, "q": 3}
+f-smfcuiaba24-00ca2 {"im": 2, "q": 2}
+f-smfcuiaba24-56c96 {"im": 2, "q": 2}
+f-smfcuiaba24-d21cb {"im": 2, "q": 2}
+agu-15-adv {"im": 0, "q": 6}
+cm-ponta-pora-26-c5 {"im": 1, "q": 1}
+a-correios2011-fc8f1 {"im": 1, "q": 1}
+a-ebserh-18-assistencial-48885 {"im": 1, "q": 1}
+a-ebserh-18-assistencial-e5ce9 {"im": 1, "q": 1}
+a-finep-23-c2 {"im": 1, "q": 1}
+a-mpe-ro-23-c6 {"im": 2, "q": 2}
+mp-sc-20-promotor-p1 {"im": 10, "q": 10}
+a-pc-ro-22-c1-2 {"im": 1, "q": 1}
+a-pc-ro-22-c1 {"im": 2, "q": 2}
+a-pc-ro-22-c2 {"im": 3, "q": 3}
+a-pc-ro-22-c4-2 {"im": 1, "q": 1}
+a-pc-ro-22-c5 {"im": 3, "q": 3}
+a-petrobras-23-ntj-d0c12 {"im": 3, "q": 3}
+a-pf-25-c2 {"im": 3, "q": 3}
+a-pref-maringa-22-ns-bf803 {"im": 1, "q": 1}
+pref-mossoro-rn-24-c8 {"im": 1, "q": 1}
+a-tce-ro-13-c3 {"im": 0, "q": 4}
+tj-ro-25-notarios-prov {"im": 1, "q": 1}
+f-bancodonordeste-d1f33 {"im": 2, "q": 2}
+f-cdeputados23-1-c0a7e {"im": 1, "q": 1}
+f-conselhotutelardf-c4e8b {"im": 4, "q": 4}
+f-guardavitoria24-5db2f {"im": 1, "q": 1}
+f-iphan24-c7a0e {"im": 1, "q": 1}
+f-mpu2025-15117 {"im": 1, "q": 1}
+f-mpu2025-a0ee7 {"im": 1, "q": 1}
+f-pcr-aadee-85ae7 {"im": 1, "q": 1}
+f-prefeituradepaulinia-14fda {"im": 1, "q": 1}
+f-seappr25-cff2b {"im": 1, "q": 1}
+f-seasic25-0e868 {"im": 1, "q": 1}
+f-seasic25-25105 {"im": 1, "q": 1}
+f-seasic25-2dcff {"im": 1, "q": 1}
+f-seasic25-5ef86 {"im": 1, "q": 1}
+f-seasic25-e0984 {"im": 1, "q": 1}
+f-seasic25-ef97e {"im": 1, "q": 1}
+f-semevitoria24-13288 {"im": 1, "q": 1}
+f-semevitoria24-13e6a {"im": 2, "q": 2}
+f-semevitoria24-2290b {"im": 1, "q": 1}
+f-semevitoria24-3641a {"im": 1, "q": 1}
+f-semevitoria24-38c6d {"im": 1, "q": 1}
+f-semevitoria24-5ba80 {"im": 1, "q": 1}
+f-semevitoria24-8717d {"im": 1, "q": 1}
+f-semevitoria24-8be13 {"im": 1, "q": 1}
+f-semevitoria24-9c0f4 {"im": 1, "q": 1}
+f-semevitoria24-9ec7a {"im": 1, "q": 1}
+f-semevitoria24-af147 {"im": 1, "q": 1}
+f-semevitoria24-b65bb {"im": 1, "q": 1}
+f-semevitoria24-bb711 {"im": 1, "q": 1}
+f-semevitoria24-bdc18 {"im": 1, "q": 1}
+f-semevitoria24-c03d4 {"im": 1, "q": 1}
+f-semevitoria24-d549a {"im": 1, "q": 1}
+f-semevitoria24-e0918 {"im": 1, "q": 1}
+f-sme-sp16-1c268 {"im": 1, "q": 1}
+f-sme-sp16-45939 {"im": 1, "q": 1}
+f-sme-sp16-67d56 {"im": 1, "q": 1}
+f-sme-sp16-92596 {"im": 2, "q": 2}
+f-sme-sp16-9b295 {"im": 1, "q": 1}
+f-sme-sp16-a6b3a {"im": 1, "q": 1}
+f-sme-sp16-de271 {"im": 1, "q": 1}
+f-sme-sp16-e7125 {"im": 1, "q": 1}
+f-smfcuiaba24-c8538 {"im": 1, "q": 1}
+f-tcepe-403ad {"im": 1, "q": 1}
+f-tcepe-b8459 {"im": 1, "q": 1}
+u-22-concurso-ifg-tae-84b22 {"im": 1, "q": 1}
+u-23-concurso-morrinhos-04a64 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-0b11c {"im": 2, "q": 2}
+u-23-concurso-morrinhos-2c030 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-32608 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-35712 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-41114 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-487a7 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-5f1d2 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-6c580 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-79ca5 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-7e7a0 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-8dd17 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-91e47 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-a5aac {"im": 2, "q": 2}
+u-23-concurso-morrinhos-b7e57 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-c670d {"im": 2, "q": 2}
+u-23-concurso-morrinhos-ca790 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-d2acb {"im": 2, "q": 2}
+u-23-concurso-morrinhos-d6b16 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-e69c4 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-e9542 {"im": 2, "q": 2}
+u-23-concurso-morrinhos-ef72d {"im": 2, "q": 2}
+u-23-concurso-tae-ufcat-5492c {"im": 1, "q": 1}
+u-23-concurso-tae-ufg-1dc41 {"im": 2, "q": 2}
+u-23-concurso-tae-ufg-68b10 {"im": 2, "q": 2}
+u-23-concurso-tae-ufg-74d9a {"im": 2, "q": 2}
+u-23-concurso-tae-ufg-7d371 {"im": 2, "q": 2}
+u-23-concurso-tae-ufg-b56e1 {"im": 2, "q": 2}
+u-23-concurso-tae-ufg-f2174 {"im": 2, "q": 2}
+u-23-concurso-turvania-80fe1 {"im": 1, "q": 1}
+u-23-concurso-turvania-d8f7f {"im": 1, "q": 1}
+a-al-ce2011-c8 {"im": 0, "q": 2}
+a-al-ce2011-e5f2b {"im": 0, "q": 3}
+a-fub-22-c13 {"im": 4, "q": 4}
+a-iff-18-tecnico-3dfe4 {"im": 1, "q": 1}
+a-ipaam-25-c18 {"im": 1, "q": 1}
+a-ipaam-25-c2 {"im": 1, "q": 1}
+a-itaipu-23-c18 {"im": 1, "q": 1}
+a-itaipu-23-c20 {"im": 1, "q": 1}
+a-itaipu-23-c21 {"im": 1, "q": 1}
+mp-rr-17-promotor {"im": 0, "q": 1}
+pc-rj-2021-delegado {"im": 1, "q": 1}
+pc-ro-22-delegado {"im": 1, "q": 1}
+a-pref-jp-17-cgm-c1 {"im": 0, "q": 1}
+a-pref-jp-17-cgm-c4-2 {"im": 0, "q": 1}
+a-pref-maringa-22-ns-c15 {"im": 1, "q": 1}
+a-pref-maringa-22-ns-c2 {"im": 2, "q": 2}
+a-pref-maringa-22-ns-c27 {"im": 1, "q": 1}
+a-pref-maringa-22-ns-c29 {"im": 1, "q": 1}
+a-seed-se-25-professor-c4 {"im": 1, "q": 1}
+a-sefaz-al-19-auditor-c1 {"im": 0, "q": 1}
+a-sefaz-al-19-auditor-c2 {"im": 0, "q": 1}
+a-semed-aracaju-24-c9 {"im": 24, "q": 24}
+a-tce-ro-13-c1 {"im": 0, "q": 2}
+a-tce-ro-13-c7 {"im": 0, "q": 1}
+a-tce-ro-13-c8 {"im": 0, "q": 2}
+a-tce-ro-13-c9 {"im": 0, "q": 1}
+a-tce-ro-13-e1e1a {"im": 0, "q": 2}
+a-tcu2011-c2 {"im": 0, "q": 4}
+a-tjdft-15-servidor-42734 {"im": 0, "q": 2}
+a-tjdft-15-servidor-7a24e {"im": 0, "q": 2}
+a-tjdft-15-servidor-86f47 {"im": 0, "q": 1}
+a-tjdft-15-servidor-c15-2 {"im": 0, "q": 1}
+a-tjdft-15-servidor-c4 {"im": 0, "q": 4}
+tj-ma-22-juiz {"im": 1, "q": 1}
+a-tre-to-17-c5 {"im": 0, "q": 1}
+f-aleam25-879a9 {"im": 1, "q": 1}
+f-aleto-1-38b82 {"im": 1, "q": 1}
+f-cbmerj22-eab3f {"im": 2, "q": 2}
+f-epe22-31169 {"im": 2, "q": 2}
+f-epe22-a764b {"vazio": [37], "im": 0, "q": 1}
+f-epe22-e7301 {"vazio": [60], "im": 0, "q": 1}
+f-epe22-f410c {"vazio": [69], "im": 0, "q": 1}
+f-inpe23-1-22ded {"im": 1, "q": 1}
+f-inpe23-1-49d5f {"im": 1, "q": 1}
+f-inpe23-1-79501 {"im": 1, "q": 1}
+f-inpe23-1-7f321 {"im": 2, "q": 2}
+f-inpe23-1-86aa3 {"im": 4, "q": 4}
+f-inpe23-1-9e30c {"im": 2, "q": 2}
+f-inpe23-1-a507c {"im": 1, "q": 1}
+f-inpe23-1-b9a61 {"im": 1, "q": 1}
+f-inpe23-1-c597d {"vazio": [41], "im": 0, "q": 1}
+f-inpe23-1-c77ee {"im": 2, "q": 2}
+f-inpe23-1-e3e5c {"im": 1, "q": 1}
+f-pcmg24-03-956dd {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-5e447 {"vazio": [7], "im": 0, "q": 1}
+f-prefcaraguatatuba-3-e0748 {"im": 2, "q": 2}
+f-secad-to-01-1dc9e {"im": 4, "q": 4}
+f-secad-to-01-dcd7a {"im": 2, "q": 3, "vazio": [46]}
+f-seducsp26edbasica-08042 {"im": 4, "q": 4}
+f-sudene-35189 {"vazio": [51], "im": 28, "q": 29}
+f-sudene-b884d {"vazio": [63, 65], "im": 21, "q": 23}
+f-sudene-bef48 {"vazio": [22], "im": 42, "q": 43}
+f-tcepa24-24835 {"im": 2, "q": 2}
+f-tcesp23-2615b {"im": 1, "q": 1}
+f-tjpi-042aa {"vazio": [37], "im": 1, "q": 2}
+f-tjpi-1e1e1 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-32611 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-7ff67 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-807b8 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-81a4e {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-968a8 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-a876e {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-cf952 {"vazio": [37], "im": 0, "q": 1}
+f-tjpi-d4300 {"vazio": [37], "im": 0, "q": 1}
+a-caesb-24-6f551 {"im": 4, "q": 11}
+a-caesb-24-c12 {"im": 3, "q": 11, "vazio": [50], "just": [57]}
+a-caesb-24-c16 {"im": 3, "q": 5, "just": [35]}
+a-caesb-24-c17 {"im": 2, "q": 21, "just": [53]}
+a-caesb-24-c19 {"im": 1, "q": 4}
+a-caesb-24-c2 {"im": 1, "q": 3}
+a-caesb-24-c20 {"just": [46], "im": 1, "q": 2}
+a-caesb-24-c21 {"im": 1, "q": 6, "vazio": [35]}
+a-caesb-24-c22 {"im": 1, "q": 7}
+a-caesb-24-c23 {"im": 2, "q": 5, "vazio": [38]}
+a-caesb-24-c25 {"im": 6, "q": 15}
+a-caesb-24-c26 {"im": 2, "q": 10}
+a-caesb-24-c27 {"vazio": [1], "im": 2, "q": 10}
+a-caesb-24-c3 {"vazio": [67], "im": 0, "q": 4}
+a-caesb-24-c4 {"im": 0, "q": 2}
+a-caesb-24-c6 {"vazio": [31, 34, 35, 69], "im": 2, "q": 13, "just": [32]}
+a-caesb-24-c7 {"im": 5, "q": 7}
+a-caesb-24-c9 {"im": 5, "q": 17, "vazio": [50], "just": [51, 52]}
+a-caesb-24-ed145 {"im": 1, "q": 10}
+a-caesb-24-c14 {"im": 0, "q": 4}
+a-caesb-24-c5 {"im": 0, "q": 3}
+a-cbm-ro-22-c2 {"im": 2, "q": 2}
+a-cbm-to-21-c1 {"im": 1, "q": 1}
+a-cbm-to-22-c1 {"im": 1, "q": 1}
+a-dataprev-23-c17 {"im": 3, "q": 3}
+a-ebserh-18-administrativo-26369 {"im": 1, "q": 1}
+a-ebserh-18-administrativo-e2ab2 {"im": 1, "q": 1}
+a-ebserh-18-medica-b0167 {"im": 1, "q": 1}
+a-ijsn2010-7cf71 {"im": 1, "q": 1}
+a-ijsn2010-b7631 {"im": 1, "q": 1}
+a-ijsn2010-d9bc9 {"im": 1, "q": 1}
+a-ijsn2010-ebe5d {"im": 1, "q": 1}
+a-mpu2010-c24 {"im": 1, "q": 1}
+a-mpu2010-c25 {"im": 1, "q": 1}
+a-mpu2010-c27 {"im": 1, "q": 1}
+a-mpu2010-c45 {"im": 1, "q": 1}
+a-mpu2010-c46 {"im": 1, "q": 1}
+a-mpu2010-c47 {"im": 1, "q": 1}
+a-mpu2010-c49 {"im": 1, "q": 1}
+a-mpu2010-c51 {"im": 1, "q": 1}
+a-mpu2010-c53 {"im": 1, "q": 1}
+a-mp-pi-18-a7934 {"im": 1, "q": 1}
+a-mp-pi-18-c2-2 {"im": 1, "q": 1}
+a-mp-pi-18-c2 {"im": 1, "q": 1}
+a-mp-to-24-servidor-c16 {"im": 1, "q": 1}
+a-pc-df-24-adm-c17 {"e": "ValueError(\"leitura: ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] "}
+pc-ma-17-apc-c1 {"im": 0, "q": 1}
+a-pc-pe-23-c1-2 {"im": 10, "q": 19}
+a-pc-pe-23-c1 {"im": 0, "q": 1}
+a-pc-pe-23-c3-2 {"im": 4, "q": 18}
+pge-rr-23-procurador {"im": 3, "q": 3}
+a-previc2010-a824f {"im": 1, "q": 1}
+a-previc2010-c6 {"im": 1, "q": 1}
+a-sefa-pr-25-c5 {"im": 3, "q": 3}
+tce-ms-25-conselheiro {"im": 2, "q": 2}
+tc-df-26-analista {"e": "ValueError('prova em mais de um caderno')"}
+a-trt8-13-c2 {"im": 0, "q": 1}
+a-trt21rn2010-c1 {"im": 1, "q": 1}
+a-trt21rn2010-c10 {"im": 1, "q": 1}
+a-trt21rn2010-c11 {"im": 1, "q": 1}
+a-trt21rn2010-c2 {"im": 1, "q": 1}
+a-trt21rn2010-c3 {"im": 1, "q": 1}
+a-trt21rn2010-c4 {"im": 1, "q": 1}
+a-trt21rn2010-c5 {"im": 1, "q": 1}
+a-trt21rn2010-c6 {"im": 1, "q": 1}
+a-trt21rn2010-c7 {"im": 1, "q": 1}
+a-trt21rn2010-c8 {"im": 1, "q": 1}
+a-trt21rn2010-c9 {"im": 1, "q": 1}
+f-agesan25-eb49e {"im": 1, "q": 1}
+f-aleam25-52eb9 {"im": 2, "q": 2}
+f-aleam25-992f9 {"im": 1, "q": 1}
+f-aleam25-b81cc {"im": 2, "q": 2}
+f-aleto-1-8e24e {"im": 1, "q": 1}
+f-bbts23-37cf9 {"im": 1, "q": 1}
+f-bbts23-c6c40 {"im": 1, "q": 1}
+f-cgesc22-f1c11 {"im": 1, "q": 1}
+f-compesa-0214a {"im": 2, "q": 2}
+f-compesa-1c974 {"im": 1, "q": 1}
+f-compesa-4708f {"im": 1, "q": 1}
+f-compesa-76a83 {"im": 1, "q": 1}
+f-compesa-884c8 {"im": 1, "q": 1}
+f-compesa-9b223 {"im": 21, "q": 21}
+f-compesa-acee3 {"im": 25, "q": 25}
+f-compesa-db48f {"im": 1, "q": 1}
+f-compesa-de923 {"im": 22, "q": 22}
+f-conder-023ec {"im": 1, "q": 1}
+f-conder-070ce {"im": 3, "q": 3}
+f-conder-31409 {"im": 1, "q": 1}
+f-conder-4e3b0 {"im": 3, "q": 3}
+f-conder-56379 {"im": 1, "q": 1}
+f-conder-6ad62 {"im": 2, "q": 2}
+f-conder-72573 {"im": 28, "q": 28}
+f-conder-759a5 {"im": 1, "q": 1}
+f-conder-81890 {"im": 3, "q": 3}
+f-conder-8e8ee {"im": 1, "q": 1}
+f-conder-a2166 {"im": 1, "q": 1}
+f-conder-c2a03 {"im": 53, "q": 53}
+f-conder-d666c {"im": 2, "q": 2}
+f-conder-d947a {"im": 2, "q": 2}
+f-conder-df2b1 {"im": 1, "q": 1}
+f-conder-e6ec4 {"im": 1, "q": 1}
+f-conder-efb5f {"im": 2, "q": 2}
+f-conder-f45f6 {"im": 2, "q": 2}
+f-fhemig23-279c3 {"im": 1, "q": 1}
+f-fhemig23-8edcf {"im": 1, "q": 1}
+f-fhemig23-91d0b {"im": 1, "q": 1}
+f-fhemig23-93a5a {"im": 1, "q": 1}
+f-fhemig23-97f4c {"im": 1, "q": 1}
+f-fhemig23-a6f97 {"im": 1, "q": 1}
+f-fhemig23-cd89f {"im": 1, "q": 1}
+f-fhemig23-d1d44 {"im": 2, "q": 2}
+f-fhemig23-d9aaa {"im": 1, "q": 1}
+f-inpe23-1-4cf4d {"im": 1, "q": 1}
+f-inpe23-1-8249c {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-99200 {"im": 1, "q": 1}
+f-prefcaraguatatuba-3-c36ea {"im": 1, "q": 1}
+f-rfb22-aa911 {"im": 1, "q": 1}
+f-secad-to-01-55069 {"im": 2, "q": 2}
+f-senado22-4-0a7e7 {"im": 1, "q": 1}
+f-senado22-4-0c1e7 {"im": 1, "q": 1}
+f-senado22-4-0e8df {"im": 1, "q": 1}
+f-senado22-4-10e9b {"im": 1, "q": 1}
+f-senado22-4-12a4a {"im": 1, "q": 1}
+f-senado22-4-195df {"im": 1, "q": 1}
+f-senado22-4-1b19f {"im": 1, "q": 1}
+f-senado22-4-58656 {"im": 1, "q": 1}
+f-senado22-4-73bb9 {"im": 1, "q": 1}
+f-senado22-4-7c2a6 {"im": 1, "q": 1}
+f-senado22-4-a527b {"im": 2, "q": 2}
+f-senado22-4-a631c {"im": 1, "q": 1}
+f-senado22-4-e466b {"im": 1, "q": 1}
+f-senado22-4-f32ee {"im": 1, "q": 1}
+f-senado22-4-f485e {"im": 1, "q": 1}
+f-senado22-4-f4892 {"im": 1, "q": 1}
+f-sesmt23-17b8e {"im": 1, "q": 1}
+f-sesmt23-74359 {"im": 1, "q": 1}
+f-sesmt23-d5272 {"im": 1, "q": 1}
+f-sesmt23-f6534 {"im": 1, "q": 1}
+f-smsnovaiguacu-67087 {"im": 1, "q": 1}
+f-sudene-1a7d1 {"im": 26, "q": 26}
+f-sudene-28d82 {"im": 37, "q": 37}
+f-sudene-2dc8c {"im": 34, "q": 34}
+f-sudene-9c1ff {"im": 43, "q": 43}
+f-sudene-bd34b {"im": 39, "q": 39}
+f-sudene-d7be6 {"im": 37, "q": 37}
+f-tcepa24-c1092 {"im": 1, "q": 1}
+f-tcesc26-297b1 {"im": 1, "q": 1}
+f-tcesc26-46a26 {"im": 1, "q": 1}
+f-tcesc26-657d6 {"im": 1, "q": 1}
+f-tcesc26-66c3d {"im": 1, "q": 1}
+f-tcesc26-b3fd5 {"im": 1, "q": 1}
+f-tcesc26-dcfb6 {"im": 1, "q": 1}
+f-tcesc26-df652 {"im": 1, "q": 1}
+f-tcesc26-fd440 {"im": 1, "q": 1}
+f-tcm-sp-ee4dc {"im": 2, "q": 2}
+f-tjms24-bdd5a {"im": 1, "q": 1}
+f-tjro-b0a42 {"im": 3, "q": 3}
+u-23-concurso-mpac-2319b {"im": 3, "q": 3}
+u-23-concurso-mpac-811e0 {"im": 1, "q": 1}
+u-23-concurso-mpac-d9b12 {"im": 1, "q": 1}
+u-24-camara-palmeiras-de-goias-94fd1 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-01391 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-110b4 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-506d5 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-9b750 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-cb7a5 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-cd95b {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-d9429 {"im": 1, "q": 1}
+u-24-concurso-buriti-alegre-e546e {"im": 1, "q": 1}
+u-24-concurso-ifs-docente-0773b {"im": 1, "q": 1}
+u-24-concurso-ifs-docente-5a8a9 {"im": 1, "q": 1}
+u-24-tj-ac-12c96 {"im": 1, "q": 1}
+u-24-tj-ac-ef9b3 {"im": 1, "q": 1}
+u-25-concurso-tae-ufg-02d80 {"im": 1, "q": 1}
+a-ansa-26-cb6ff {"im": 4, "q": 4}
+a-brb2011-c8 {"im": 0, "q": 1}
+a-cd-14-at-d8005 {"im": 0, "q": 1}
+a-cd-14-at-f96a4 {"im": 0, "q": 1}
+a-cgm-porto-velho-ro-26-c1-2 {"im": 2, "q": 2}
+a-inoversasul-24-c15 {"im": 49, "q": 49}
+a-mp-to-24-servidor-c13 {"im": 1, "q": 1}
+a-pc-df-24-adm-c11 {"im": 1, "q": 1}
+a-pf-25-adm-c9 {"im": 1, "q": 1}
+a-pge-pe-18-procurador-38d5f {"im": 1, "q": 1}
+pge-ro-21 {"im": 4, "q": 4}
+a-pref-estancia-21-se-c19 {"im": 1, "q": 1}
+a-pref-sao-cristovao-se-19-prof-c7 {"im": 0, "q": 9}
+a-pref-sao-cristovao-se-19-prof-c8 {"im": 0, "q": 7}
+a-sds-pe-16-cientifica-c10 {"im": 0, "q": 1}
+a-sds-pe-16-cientifica-c11 {"im": 0, "q": 1}
+a-sds-pe-16-cientifica-c14 {"im": 0, "q": 3}
+a-sds-pe-16-cientifica-c6 {"im": 0, "q": 1}
+a-sds-pe-16-cientifica-c7 {"im": 0, "q": 4}
+a-sds-pe-16-cientifica-c8 {"im": 0, "q": 1}
+a-sebrae-24-psi-c2-2 {"im": 1, "q": 1}
+a-seduc-al-17-c10 {"im": 47, "q": 47}
+a-seduc-al-17-c3 {"im": 1, "q": 1}
+a-seduc-al-21-c5 {"im": 1, "q": 1}
+a-see-16-df-c1-2 {"im": 0, "q": 1}
+a-see-16-df-c10-2 {"im": 0, "q": 1}
+a-see-16-df-c11-2 {"im": 0, "q": 1}
+a-see-16-df-c12-2 {"im": 0, "q": 1}
+a-see-16-df-c13-2 {"im": 0, "q": 1}
+a-see-16-df-c14-2 {"im": 0, "q": 1}
+a-see-16-df-c15-2 {"im": 0, "q": 1}
+a-see-16-df-c16-2 {"im": 0, "q": 1}
+a-see-16-df-c17-2 {"im": 0, "q": 1}
+a-see-16-df-c18-2 {"im": 0, "q": 1}
+a-see-16-df-c19-2 {"im": 0, "q": 1}
+a-see-16-df-c2-2 {"im": 0, "q": 1}
+a-see-16-df-c20-2 {"im": 0, "q": 1}
+a-see-16-df-c21-2 {"im": 0, "q": 1}
+a-see-16-df-c22-2 {"im": 0, "q": 1}
+a-see-16-df-c23-2 {"im": 0, "q": 1}
+a-see-16-df-c24-2 {"im": 0, "q": 1}
+a-see-16-df-c25-2 {"im": 0, "q": 1}
+a-see-16-df-c26-2 {"im": 0, "q": 1}
+a-see-16-df-c27-2 {"im": 0, "q": 1}
+a-see-16-df-c28-2 {"im": 0, "q": 1}
+a-see-16-df-c29-2 {"im": 0, "q": 1}
+a-see-16-df-c3-2 {"im": 0, "q": 1}
+a-see-16-df-c30-2 {"im": 0, "q": 1}
+a-see-16-df-c31-2 {"im": 0, "q": 1}
+a-see-16-df-c32-2 {"im": 0, "q": 1}
+a-see-16-df-c33-2 {"im": 0, "q": 1}
+a-see-16-df-c34-2 {"im": 0, "q": 1}
+a-see-16-df-c35-2 {"im": 0, "q": 1}
+a-see-16-df-c36 {"im": 0, "q": 1}
+a-see-16-df-c37 {"im": 0, "q": 1}
+a-see-16-df-c38-2 {"im": 0, "q": 1}
+a-see-16-df-c4-2 {"im": 0, "q": 1}
+a-see-16-df-c5-2 {"im": 0, "q": 1}
+a-see-16-df-c6-2 {"im": 0, "q": 1}
+a-see-16-df-c7-2 {"im": 0, "q": 1}
+a-see-16-df-c8-2 {"im": 0, "q": 1}
+a-see-16-df-c9-2 {"im": 0, "q": 1}
+a-sefaz-rs-18-assistente-7a2dc {"im": 3, "q": 3}
+a-sefaz-rs-18-tecnico-a1d99 {"im": 1, "q": 1}
+a-sefa-pr-25-c6 {"im": 1, "q": 1}
+a-sema-am-25-19c76 {"im": 1, "q": 1}
+a-sema-am-25-c1 {"im": 1, "q": 1}
+a-sema-am-25-c6 {"im": 1, "q": 1}
+a-slu-df-19-c13 {"im": 1, "q": 1}
+a-stm-17-analista-tecnico-10056 {"im": 0, "q": 2}
+a-stm-17-analista-tecnico-c1-2 {"im": 0, "q": 3}
+a-stm-17-analista-tecnico-c10-2 {"im": 0, "q": 1}
+a-stm-17-analista-tecnico-c10 {"im": 0, "q": 6}
+a-stm-17-analista-tecnico-c2-2 {"im": 0, "q": 2}
+a-stm-17-analista-tecnico-c2 {"im": 0, "q": 3}
+a-stm-17-analista-tecnico-c5 {"im": 0, "q": 64}
+a-stm-17-analista-tecnico-c8-2 {"im": 0, "q": 3}
+a-stm-17-analista-tecnico-c9-2 {"im": 0, "q": 1}
+a-tce-ms-25-c1-2 {"im": 1, "q": 1}
+a-tjba-juiz2012-537d3 {"im": 1, "q": 1}
+tj-pa-19-juiz {"im": 0, "q": 1}
+a-tre-ba-17-c4 {"im": 0, "q": 1}
+a-trt8-13-c6 {"im": 0, "q": 1}
+a-trt8-13-c8 {"im": 0, "q": 1}

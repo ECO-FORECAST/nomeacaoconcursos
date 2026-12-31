@@ -1,4 +1,4 @@
-1350 provas completadas com o caderno básico; 994 sem par
+1369 provas completadas com o caderno básico; 949 sem par
 pc-pb-2021-delegado | Delegado de Polícia Civil | começa na 21 | a-pc-pb-21-500cd: ; a-pc-pb-21-5cbed: ; a-pc-pb-21-30ade: ; a-pc-pb-21-c0b79: ; a-pc-pb-21-99be0: 
 a-pc-pb-21-c13 | Perito Oficial Químico-legal, Química | começa na 51 | a-pc-pb-21-3df3e: ; a-pc-pb-21-8c7db: 
 a-pc-pb-21-c4 | Perito Oficial Criminal, Geral | começa na 51 | a-pc-pb-21-3df3e: ; a-pc-pb-21-8c7db: 
@@ -562,31 +562,6 @@ a-sesau-al-21-c41 | Médico, Otorrinolaringologia | começa na 51 | a-sesau-al-2
 a-sesau-al-21-c14 | Médico, Cirurgia-Geral | começa na 51 | a-sesau-al-21-c6ae7: ; a-sesau-al-21-281cb: 
 a-tce-es-12-auditorcontroleexterno-c4 | Auditor | começa na 91 | nenhum caderno básico no site
 a-tce-es-12-auditorcontroleexterno-c1 | Auditor | começa na 91 | nenhum caderno básico no site
-a-caesb-24-c3 | Analista de Sistemas de Saneamento, Engenheiro Agr | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c4 | Analista de Sistemas de Saneamento, Engenheiro Amb | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c7 | Analista de Sistemas de Saneamento, Engenheiro Ele | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c19 | Técnico de Sistemas de Saneamento, Técnico de Edif | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c18 | Analista de Suporte ao Negócio, Pedagogo | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c22 | Técnico de Sistemas de Saneamento, Técnico Eletric | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c5 | Analista de Sistemas de Saneamento, Engenheiro Civ | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c20 | Técnico de Sistemas de Saneamento, Técnico de Sane | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c12 | Analista de Sistemas de Saneamento, Químico | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c2 | Analista de Sistemas de Saneamento, Biólogo | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c28 | Agente de Suporte ao Negócio, Assistente Administr | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c16 | Analista de Suporte ao Negócio, Economista | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c11 | Analista de Sistemas de Saneamento, Geógrafo | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c9 | Analista de Sistemas de Saneamento, Engenheiro Mec | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c13 | Analista de Suporte ao Negócio, Administrador | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c21 | Técnico de Sistemas de Saneamento, Técnico de Tele | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c27-2 | Agente de Operações de Sistema de Saneamento, Oper | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c24 | Técnico de Sistemas de Saneamento, Técnico em Hidr | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c8 | Analista de Sistemas de Saneamento, Engenheiro Flo | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c6 | Analista de Sistemas de Saneamento, Engenheiro Ele | começa na 38 | nenhum caderno básico no site
-a-caesb-24-c1 | Advogado | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c17 | Analista de Suporte ao Negócio, Estatístico | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c26 | Técnico de Sistemas de Saneamento, Técnico Químico | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c14 | Analista de Suporte ao Negócio, Analista de Sistem | começa na 11 | nenhum caderno básico no site
-a-caesb-24-c25 | Técnico de Sistemas de Saneamento, Técnico Mecânic | começa na 11 | nenhum caderno básico no site
 a-trt8-22-c12 | Analista Judiciário, Apoio Especializado, Odontolo | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
 a-trt8-22-c16 | Analista Judiciário, Judiciária | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
 a-trt8-22-c11 | Analista Judiciário, Apoio Especializado, Medicina | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
@@ -606,8 +581,6 @@ a-trt8-22-c4 | Analista Judiciário, Apoio Especializado, Arquivol | começa na 
 a-trt8-22-c5 | Analista Judiciário, Apoio Especializado, Bibliote | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
 a-trt8-22-c13 | Analista Judiciário, Apoio Especializado, Psicolog | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
 a-trt8-22-c7 | Analista Judiciário, Apoio Especializado, Engenhar | começa na 21 | a-trt8-22-ade06: ; a-trt8-22-686c3: ; a-trt8-22-c18: 
-a-tc-df-23-c3-3 | Auditor de Controle Externo, Área Especializada, E | começa na 9 | nenhum caderno básico no site
-a-tc-df-23-c2-3 | Auditor de Controle Externo, Área Auditoria | começa na 4 | nenhum caderno básico no site
 a-pref-maringa-22-ns-c17 | Médico Auditor | começa na 16 | a-pref-maringa-22-ns-bf803: 
 a-pref-maringa-22-ns-c34 | Profissional de Educação Física | começa na 16 | a-pref-maringa-22-ns-bf803: 
 a-pref-maringa-22-ns-c13 | Enfermeiro | começa na 16 | a-pref-maringa-22-ns-bf803: 
@@ -852,22 +825,6 @@ a-ibama-21-c2 | Analista Ambiental, Tema 1: Licenciamento Ambienta | começa na 
 a-ibama-21-c4 | Analista Ambiental, Tema 3: Gestão, Proteção e Con | começa na 51 | a-ibama-21-e5ce9: ; a-ibama-21-e54d0: 
 a-ibama-21-c3 | Analista Ambiental, Tema 2: Recuperação Ambiental, | começa na 51 | a-ibama-21-e5ce9: ; a-ibama-21-e54d0: 
 a-ibama-21-c1 | Analista Administrativo | começa na 51 | a-ibama-21-e5ce9: ; a-ibama-21-e54d0: 
-a-petrobras-23-ntj-c9 | Operação de Lastro | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c16 | Suprimento de Bens e Serviços - Administração | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c14 | Química de Petróleo | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c3 | Logística de Transportes - Controle | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c2 | Inspeção de Equipamentos e Instalações | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c12 | Projetos, Construção e Montagem - Instrumentação | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c4 | Manutenção - Calderaria | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c15 | Segurança do Trabalho | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c5 | Manutenção - Elétrica | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c10 | Projetos, Construção e Montagem - Edificações | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c1 | Enfermagem do Trabalho | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c6 | Manutenção - Instrumentação | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c8 | Operação | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c7 | Manutenção - Mecânica | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c13 | Projetos, Construção e Montagem - Mecânica | começa na 41 | nenhum caderno básico no site
-a-petrobras-23-ntj-c11 | Projetos, Construção e Montagem - Elétrica | começa na 41 | nenhum caderno básico no site
 a-sesi-sp-23-8dcb9 | Grupo II, Filosofia | começa na 16 | a-sesi-sp-23-0e933: ; a-sesi-sp-23-de255: 
 a-sesi-sp-23-ada74 | Grupo II, Geografia | começa na 16 | a-sesi-sp-23-0e933: ; a-sesi-sp-23-de255: 
 a-sesi-sp-23-381fe | Grupo I, Pedagogia | começa na 16 | a-sesi-sp-23-0e933: ; a-sesi-sp-23-de255: 
@@ -986,8 +943,6 @@ a-pref-sao-cristovao-se-19-prof-c8 | Professor de Educação Básica, Disciplina
 a-pref-sao-cristovao-se-19-prof-c7 | Professor de Educação Básica, Disciplina: Inglês | começa na 51 | nenhum caderno básico no site
 a-pref-sao-cristovao-se-19-prof-c6 | Professor de Educação Básica, Disciplina: História | começa na 51 | nenhum caderno básico no site
 a-pref-sao-cristovao-se-19-prof-c3 | Professor de Educação Básica, Disciplina: Ciências | começa na 51 | nenhum caderno básico no site
-a-pc-pe-23-c3-2 | Escrivão de Polícia | começa na 32 | nenhum caderno básico no site
-a-pc-pe-23-c1-2 | Agente de Polícia | começa na 29 | nenhum caderno básico no site
 a-mpc-pa-19-servidor-c4-3 | Analista Ministerial, Controle Externo | começa na 21 | a-mpc-pa-19-servidor-c4-2: ; a-mpc-pa-19-servidor-7256d: ; a-mpc-pa-19-servidor-c4: 
 a-sebrae-26-pse-2-4b916 | Perfil de Assistente PCD, tipo 3 | começa na 16 | a-sebrae-26-pse-2-79727: ; a-sebrae-26-pse-2-5f997: ; a-sebrae-26-pse-2-d6444: ; a-sebrae-26-pse-2-d585e: 
 a-sebrae-26-pse-2-7027e | Perfil de Assistente PCD, tipo 4 | começa na 16 | a-sebrae-26-pse-2-79727: ; a-sebrae-26-pse-2-5f997: ; a-sebrae-26-pse-2-d6444: ; a-sebrae-26-pse-2-d585e: 
