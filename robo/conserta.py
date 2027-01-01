@@ -56,6 +56,14 @@ def vao2(RC,x,PG,meia=False):
         for _,l in provas.linhas([w for w in PG[pg-1][1] if x0-1<=(w[0]+w[2])/2<=x1+1 and y0<=(w[1]+w[3])/2<=y1]):
             if re.match(r'(?:Texto|FIGURA|Figura|Tabela|Quadro|TEXTO)\b',l[0][4]) and len(l)<8:p.append((pg,x0,min(w[1] for w in l)-4,x1,y1));break
     return p+o
+def colado(q):
+    """palavras que o caderno gravou sem espaço (com maiúscula ou pontuação no meio)"""
+    k=0
+    for w in LS(q).split():
+        w=re.sub(r'^\W+|\W+$','',w)
+        if len(w)<24 or re.search(r'https?|www|\.(?:com|gov|org|net|br|txt)\b|[@/\\_=<>{}\[\]%]|[a-z]\(|^[a-z]+:',w):continue
+        if re.search(r'[a-zà-ú][A-ZÀ-Ú“(‐]|[a-zà-ú][,;:.–][A-Za-zà-ú]{3}',w) and not re.fullmatch(r'[A-Za-z]+(?:\.[A-Za-z]+)+',w) or re.fullmatch(r'[a-zà-ú]{27,}',w) or len(w)>33 and re.search(r'[à-ú]',w):k+=2 if len(w)>33 or re.search(r'[à-ú“]',w) else 1
+    return k>1
 def denso(q):
     """caderno que perdeu os espaços: palavras compridas demais em média"""
     w=re.sub(r'\S*(?:www|http|@|/|\\|_)\S*','',LS(q)).split()
@@ -155,10 +163,11 @@ def pede():
                 if q.get('pg') and not q.get('im') and q.get('o') and not all(x.strip() for x in q['o']) and q.get('m') not in LING and f"{a}#{q['n']}@v" not in MF:poe(a,q['n'],'à mão')
         for n in SA_.get(a,[]):
             if f'{a}#{n}' not in OKMAO:poe(a,n,'alternativas do recorte')
-        cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
+        cola=sum(bool(denso(q) or COLADAS.search(LS(q)) or a[:2] in('a-','f-') and colado(q)) for q in I if not q.get('im'))>max(3,len(I)*.13)
         for q in I:
-            if cola and not q.get('im') and a[:2]=='a-':poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
+            if cola and not q.get('im') and a[:2] in('a-','f-') and (a[:2]=='a-' or colado(q) or denso(q) or COLADAS.search(LS(q))):poe(a,q['n'],'caderno sem espaço entre as palavras',LS(q)[-220:]);continue
             r=suspeita(q,a[0] if a[:2] in('a-','f-','u-','i-') else '')
+            if not r and a[:2] in('a-','f-','u-') and not q.get('im') and q.get('m')!='Tecnologia da Informação' and colado(q):r='palavras coladas'
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
     P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<4} for a,d in P.items()};P={a:d for a,d in P.items() if d}
