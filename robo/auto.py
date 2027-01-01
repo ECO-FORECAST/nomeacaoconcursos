@@ -406,6 +406,66 @@ def revisa(diz=print):
                 for k in('s','sr','w'):q.pop(k,0)
             json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     random.shuffle(EX);open('robo/revisa_rel.txt','w').write(f'{modo}: {len(EX)} de {len(X)}\n'+'\n'.join(f'{n} {a} > {b}' for (a,b),n in T.most_common(120))+'\n\n'+'\n'.join(EX[:260]));diz('revisão da matéria:',modo,len(EX))
+def blocos(diz=print):
+    """matéria pela ordem do caderno: as questões vêm em blocos, então a vizinha e o texto decidem juntos. robo/blocos.txt: teste (só relatório) ou vale"""
+    modo=open('robo/blocos.txt').read().split()[0] if os.path.exists('robo/blocos.txt') else ''
+    if not modo:return
+    import numpy as np,materia,random,time
+    from collections import Counter
+    from sklearn.feature_extraction.text import HashingVectorizer,TfidfTransformer
+    from sklearn.linear_model import SGDClassifier
+    t0=time.time();CE='Conhecimentos específicos';X=[];Y=[];K=[];GR=[];PR=[]
+    for f in sorted(glob.glob('questoes/*.json')):
+        J=json.load(open(f))
+        if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
+        g=int(hashlib.sha1(re.sub(r'-[0-9a-z]+$','',re.sub(r'-c\d+(?:-\d+)?$','-c',f[9:-5])).encode()).hexdigest(),16)%3;PR.append((f,len(X),len(J['itens'])))
+        for i,q in enumerate(J['itens']):X.append(materia.txt(q));Y.append(q.get('m') or materia.DUV);K.append((f,i,q['n'],bool(q.get('com'))));GR.append(g)
+    V=HashingVectorizer(ngram_range=(1,2),n_features=2**20,alternate_sign=False,strip_accents='unicode',norm=None,binary=True);M=TfidfTransformer(sublinear_tf=True).fit_transform(V.transform(X));Y=np.array(Y);GR=np.array(GR)
+    C=Counter(Y);cl=sorted(y for y in C if C[y]>=150 and y not in(CE,materia.DUV));ix={y:j for j,y in enumerate(cl)};bom=np.array([y in ix for y in Y]);S=np.full((len(X),len(cl)),-3.,np.float32)
+    rng=np.random.RandomState(3)
+    for g in range(3):
+        tr=np.where((GR!=g)&bom)[0];tr=rng.permutation(tr)[:220000];c=SGDClassifier(loss='modified_huber',alpha=3e-5,max_iter=8,class_weight='balanced',random_state=1,n_jobs=-1).fit(M[tr],Y[tr]);te=np.where(GR==g)[0];S[np.ix_(te,[ix[y] for y in c.classes_])]=c.decision_function(M[te]);diz('blocos: parte',g,round(time.time()-t0),'s')
+    lse=lambda A:(lambda m:m[...,0]+np.log(np.exp(A-m).sum(-1)))(A.max(-1,keepdims=True))
+    yi=np.array([ix.get(y,-1) for y in Y]);am=rng.choice(np.where(bom)[0],min(40000,int(bom.sum())),False);NL=[]
+    for t in(1.5,2,3,4,5,6,8):
+        E=S[am]*t;NL.append((float(-(E[np.arange(len(am)),yi[am]]-lse(E)).mean()),t))
+    T=min(NL)[1];E=S*T;E=(E-lse(E)[:,None]).astype(np.float32);diz('   nitidez',T,NL)
+    k=len(cl);ep=.06;a0=np.log(1-ep);a1=np.log(ep/k)
+    def passa(E):          # ida e volta: ficar na mesma matéria é o comum; mudar custa
+        n=len(E);f=np.empty((n,k));b=np.zeros((n,k));f[0]=E[0]
+        for i in range(1,n):
+            p=f[i-1];m=p.max();f[i]=E[i]+np.logaddexp(p+a0,m+np.log(np.exp(p-m).sum())+a1);f[i]-=f[i].max()
+        for i in range(n-2,-1,-1):
+            p=E[i+1]+b[i+1];m=p.max();b[i]=np.logaddexp(p+a0,m+np.log(np.exp(p-m).sum())+a1);b[i]-=b[i].max()
+        g=f+b;g-=g.max(1,keepdims=True);g=np.exp(g);return g/g.sum(1,keepdims=True)
+    TR=Counter();EX=[];MU={};AC=[];R0=np.exp(E)
+    for f,i0,n in PR:
+        e=E[i0:i0+n].astype(float);y=yi[i0:i0+n];com=[K[i0+i][3] for i in range(n)];o=np.zeros((n,k))
+        for i in range(n):
+            if y[i]>=0:o[i,y[i]]=1.6
+        G=passa(e+o)
+        if any(com):          # prova com matéria conferida à mão: mede o acerto sem olhar a resposta
+            H=passa(e)
+            for i in range(n):
+                if com[i] and y[i]>=0:AC.append((float(H[i].max()),int(H[i].argmax())==y[i]))
+        for i in range(n):
+            if com[i]:continue
+            z=i0+i;j=int(G[i].argmax());p=float(G[i,j]);r=float(R0[z,j]);m=Y[z]
+            if cl[j]==m or len(X[z])<50:continue
+            if m==CE:ok=p>=.93 and r>=.55
+            elif m==materia.DUV:ok=p>=.8 and r>=.2
+            else:ok=p>=.95 and G[i,y[i]]<.03 if y[i]>=0 else p>=.95;ok=ok and (int(R0[z].argmax())==j or y[i]<0 or r>=3*float(R0[z,y[i]]))
+            if ok:TR[(m,cl[j])]+=1;MU.setdefault(f,{})[i]=cl[j];EX.append(f"{f[9:-5]} #{K[z][2]} | {m} > {cl[j]} {p:.2f} {r:.2f} | {X[z][:330]!r}")
+    if modo=='vale':
+        for f,d in MU.items():
+            J=json.load(open(f))
+            for i,m in d.items():
+                q=J['itens'][i];q['m']=m
+                for x in('s','sr','w'):q.pop(x,0)
+            json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
+    mede=' | '.join(f'certeza>={c}: {sum(o for p,o in AC if p>=c)/max(1,sum(p>=c for p,_ in AC)):.1%} de {sum(p>=c for p,_ in AC)}' for c in(0,.8,.9,.95))
+    random.shuffle(EX);A1=[x for x in EX if '| '+CE+' >' in x];A2=[x for x in EX if '| '+materia.DUV+' >' in x];A3=[x for x in EX if x not in set(A1)|set(A2)]
+    open('robo/blocos_rel.txt','w').write(f'{modo}: {len(EX)} de {len(X)} | específicos {len(A1)} | em conferência {len(A2)} | trocadas {len(A3)}\nconferidas à mão: {mede}\n'+'; '.join(f'{n} {a} > {b}' for (a,b),n in TR.most_common(90))+'\n\n'+'\n'.join(A3[:110])+'\n\n'+'\n'.join(A1[:60])+'\n\n'+'\n'.join(A2[:60]));diz('blocos:',modo,len(EX),mede,round(time.time()-t0),'s')
 CARTM=set(JUR)-{'Conhecimentos específicos','Disciplina em conferência'}|{'Direito Notarial e Registral','Atualidades e Conhecimentos Gerais','Teoria do Direito e Formação Humanística'}
 ENAM_T=[(16,'Direito Constitucional'),(26,'Direito Administrativo'),(32,'Teoria do Direito e Formação Humanística'),(38,'Direitos Humanos'),(50,'Direito Processual Civil'),(62,'Direito Civil'),(68,'Direito Empresarial'),(80,'Direito Penal')]
 NOTF=re.compile(r'Lei de Registros P[úu]blicos|registro civil das pessoas|8\.935|6\.015|9\.492|Código Nacional de Normas|usucapi[ãa]o extrajudicial|d[úu]vida registral|suscit\w+ (?:de )?d[úu]vida|ata notarial|prenota[çc]|emolument',re.I)
@@ -648,6 +708,8 @@ def junta():
     except Exception as e:print('coerência: não rodou',repr(e)[:300])
     try:revisa()
     except Exception as e:print('revisão: não rodou',repr(e)[:300]);open('robo/revisa_rel.txt','w').write('ERRO '+repr(e))
+    try:blocos()
+    except Exception as e:print('blocos: não rodou',repr(e)[:400]);open('robo/blocos_rel.txt','w').write('ERRO '+repr(e))
     try:exames()
     except Exception as e:print('exames: não rodou',repr(e)[:300]);open('robo/exames_rel.txt','w').write('ERRO '+repr(e))
     try:assuntos_todos()
