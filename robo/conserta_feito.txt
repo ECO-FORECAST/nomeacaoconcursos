@@ -1,9 +1,8 @@
-0 questões voltaram, 5 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+0 questões voltaram, 1 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
 
 
 ERROS
 
 
 RELATO
-f-prefcaraguatatuba-3-b41f8 {"im": 1, "q": 1}
-a-trt8-13-c5 {"olho": [13, 21, 30, 43], "alt": [13, 21, 30, 43], "im": 4, "q": 4}
+a-trt8-13-c5 {"novo": [13], "im": 1, "q": 1}

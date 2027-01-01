@@ -1,46 +1,31 @@
-vale: 24 de 447514
+vale: 16 de 447514
 2 Disciplina em conferência > Tecnologia da Informação
-2 Estatística > Tecnologia da Informação
 2 Engenharia Mecânica > Engenharia Elétrica
 2 Conhecimentos específicos > Engenharia Elétrica
 1 Engenharia Civil > Direito Administrativo
-1 Estatística > Administração Geral e Pública
 1 Engenharia Civil > Administração Financeira e Orçamentária
 1 Conhecimentos específicos > Contabilidade
 1 Engenharia Civil > Contabilidade
 1 Tecnologia da Informação > Contabilidade
-1 Enfermagem > Saúde Pública
-1 Tecnologia da Informação > Informática
-1 Disciplina em conferência > Enfermagem
-1 Engenharia Mecânica > Engenharia Civil
 1 Engenharia Elétrica > Tecnologia da Informação
-1 Engenharia Civil > Direito Ambiental
-1 Medicina > Engenharia Elétrica
+1 Disciplina em conferência > Enfermagem
+1 Conhecimentos específicos > Direito Administrativo
+1 Engenharia Mecânica > Engenharia Civil
 1 Conhecimentos específicos > Tecnologia da Informação
-1 Matemática > Conhecimentos Pedagógicos
-1 Tecnologia da Informação > Administração Geral e Pública
 
-a-petrobras-23-nm-c10 #90 | Conhecimentos específicos > Engenharia Elétrica 0.92 | 'Julgue os próximos itens, no que se referem a eletrotécnica. O fator de potência é a relação entre a potência ativa e a potência aparente em um circuito elétrico.'
-a-dpdf-20-analista-c8 #70 | Engenharia Civil > Direito Administrativo 0.99 | 'A respeito da contratação integrada, prevista no Regime Diferenciado de Contratações Públicas (Lei n.º 12.462/2011 e suas alterações), julgue os itens a seguir. É permitida a celebração de termos aditivos a contrato firmado se hou'
-f-mpu2025-e54d9 #67 | Engenharia Mecânica > Engenharia Elétrica 0.96 | ' Um circuito RLC em série apresenta os seguintes componentes:\n• resistor, R = 30 Ω;\n• indutor, L = 0,3 H;\n• capacitor, C = 11,1 μF.\nAdotando π = 3, se a fonte de tensão alternada tem uma frequência f = 60 Hz, a reatância indutiva '
-f-cgesc22-53e41 #47 | Engenharia Civil > Contabilidade 0.99 | ' Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados no Ativo circulante. no Passivo circulante. no Ativo não circulante. na Variação patrimonial. no Passivo não circulante.'
-a-stf-13-c5 #105 | Estatística > Administração Geral e Pública 0.91 | 'Com relação às recentes iniciativas para melhoria na qualidade dos serviços públicos ofertados pelo Estado a seus cidadãos, julgue os itens que se seguem. Tradicionalmente, o propósito dos gestores públicos resumia-se ao cumprimen'
-f-tcepi-8c6f8 #100 | Tecnologia da Informação > Administração Geral e Pública 0.91 | ' Em relação ao gerenciamento de processos de negócios, analise as afirmativas a seguir.\nI. A automação dos processos implica eliminação de gargalos e fluxos de trabalho ineficientes.\nII. Estabelecer indicadores de desempenho basea'
-f-inea13-e6efa #56 | Engenharia Civil > Direito Ambiental 0.91 | ' A Lei n. 3.239/99, do Estado do Rio de Janeiro, institui a política estadual de Recursos Hídricos, cria o sistema estadual de gerenciamento de recursos hídricos e dá outras providências.\nAs alternativas a seguir apresentam instru'
-a-mps-simplificado2010-d09b9 #56 | Tecnologia da Informação > Informática 0.95 | 'Julgue os itens que se seguem, acerca de conceitos, instalação configuração dos sistemas operacionais Windows e Linux. Opera, Mozilla e Lynx são exemplos de programas que podem ser usados no sistema operacional Linux, para substit'
-a-abin-17-c2-4 #133 | Estatística > Tecnologia da Informação 0.91 | 'A respeito de criptografia, julgue os itens a seguir. No modelo de criptografia simétrica, o texto encriptado poderá ser lido sem que se tenha a chave de encriptação utilizada.'
-a-abin-17-c2-4 #134 | Estatística > Tecnologia da Informação 0.93 | 'A respeito de criptografia, julgue os itens a seguir. A criptografia caracteriza-se pelo procedimento que utiliza algoritmos matemáticos para transformar dados em formato ininteligível, de modo que não sejam imediatamente lidos.'
-f-seadap22-2ed89 #49 | Matemática > Conhecimentos Pedagógicos 0.91 | ' O Referencial Curricular Amapaense (RCA) é um documento elaborado com base na BNCC, mas com modificações para adequar as diretrizes nacionais do ensino à realidade e às necessidades do Estado do Amapá. Após os Fundamentos pedagóg'
-a-correios2011-3d2e0 #89 | Engenharia Elétrica > Tecnologia da Informação 0.91 | 'Os protocolos de comunicação desempenham um papel importante nas redes de comunicação. A crescente variedade e a complexidade de tais protocolos exigem técnicas robustas e eficientes para o desenvolvimento de sistemas bem sucedido'
-f-inpe23-1-b2132 #39 | Medicina > Engenharia Elétrica 0.90 | ' Foi utilizado um amperímetro RMS de resposta média em um sistema automatizado de medição de um circuito com elevado grau de distorção harmônica total de corrente.\nNesse caso, a leitura indicada no amperímetro será maior do que a '
-a-pref-estancia-21-se-c27 #26 | Disciplina em conferência > Enfermagem 0.93 | ' Cabe ao enfermeiro, privativamente, executar ações assistenciais de enfermagem. participar da programação da assistência de enfermagem. oferecer cuidados de enfermagem que exijam conhecimentos de base científica. realizar prevenç'
-a-stj-18-c13 #80 | Disciplina em conferência > Tecnologia da Informação 0.94 | 'Julgue os seguintes itens, a respeito dos requisitos e das ações para assegurar qualidade de serviço (QoS) em redes de comunicações. A latência de pacotes de dados pode ser reduzida pelo uso de buffers na recepção.'
-f-cgesc22-9db07 #47 | Tecnologia da Informação > Contabilidade 0.99 | ' Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados no Ativo circulante. no Passivo circulante. no Ativo não circulante. na Variação patrimonial. no Passivo não circulante.'
-a-itaipu-23-c16 #37 | Engenharia Mecânica > Engenharia Elétrica 0.91 | ' Acerca de circuitos de corrente alternada, assinale a opção correta. Se o fator de potência de um sistema elétrico for igual a 0,5, então a potência aparente consumida por esse sistema será metade da potência ativa consumida por '
+a-itaipu-23-c12 #27 | Engenharia Elétrica > Tecnologia da Informação 0.91 | ' Conforme o PMBOK 7.ª edição, assinale a opção correspondente ao princípio de gerenciamento de projetos que implica satisfazer as expectativas das partes interessadas, cumprir os requisitos do projeto e do produto e garantir que o'
 f-cgesc22-32398 #47 | Conhecimentos específicos > Contabilidade 0.99 | ' Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados no Ativo circulante. no Passivo circulante. no Ativo não circulante. na Variação patrimonial. no Passivo não circulante.'
-u-23-concurso-itumbiara-7d244 #39 | Enfermagem > Saúde Pública 0.98 | ' A Política Nacional de Humanização (PNH) foi publicada em 2003 e estimula a comunicação entre gestores, trabalhadores e usuários para construir processos coletivos em prol do fortalecimento do Sistema Único de Saúde (SUS). É prop'
-a-seed-se-25-professor-c9 #49 | Disciplina em conferência > Tecnologia da Informação 0.94 | ' Em um sistema de banco de dados relacional, o conjunto de regras que descreve a estrutura lógica do banco — incluindo tabelas, atributos, tipos de dados e relacionamentos — e que funciona como o projeto que define como os dados s'
-a-tce-ro-19-c6 #55 | Engenharia Civil > Administração Financeira e Orçamentária 0.95 | ' Haverá respeito às exigências do princípio orçamentário da unidade caso o orçamento contenha, em um único documento, todas as receitas e despesas de um mesmo poder republicano. ente da Federação. plano orçamentário. ordenador de '
-f-compesa2016-7f9bf #33 | Engenharia Mecânica > Engenharia Civil 0.90 | ' A figura a seguir mostra uma rede PERT-CPM associada a uma obra de engenharia que envolve as atividades A a F. As setas indicam atividades a serem realizadas, com a duração em semanas.\nC 1 1\n3 B E 3 1 2 2 4 F G A 6\n2 D\nA obra, co'
-f-procempa-af658 #50 | Conhecimentos específicos > Tecnologia da Informação 0.93 | ' No modelo OSI, a troca de dados entre duas extremidades de uma rede pode ser dividida em camadas. A camada que gerencia a comunicação entre as aplicações, após o estabelecimento de uma conexão, é a camada de enlace de dados. de r'
+f-cgesc22-9db07 #47 | Tecnologia da Informação > Contabilidade 0.99 | ' Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados no Ativo circulante. no Passivo circulante. no Ativo não circulante. na Variação patrimonial. no Passivo não circulante.'
+a-itaipu-23-c16 #37 | Engenharia Mecânica > Engenharia Elétrica 0.93 | ' Acerca de circuitos de corrente alternada, assinale a opção correta. Se o fator de potência de um sistema elétrico for igual a 0,5, então a potência aparente consumida por esse sistema será metade da potência ativa consumida por '
+a-sefaz-ce-21-c1 #129 | Conhecimentos específicos > Direito Administrativo 0.91 | 'Relativamente à mediação, julgue os itens a seguir. Em decorrência da aplicação do princípio da indisponibilidade do interesse público, as câmaras de prevenção e resolução administrativas de conflitos não têm competência para deci'
+a-pref-estancia-21-se-c27 #26 | Disciplina em conferência > Enfermagem 0.93 | ' Cabe ao enfermeiro, privativamente, executar ações assistenciais de enfermagem. participar da programação da assistência de enfermagem. oferecer cuidados de enfermagem que exijam conhecimentos de base científica. realizar prevenç'
+f-cgesc22-53e41 #47 | Engenharia Civil > Contabilidade 0.99 | ' Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados no Ativo circulante. no Passivo circulante. no Ativo não circulante. na Variação patrimonial. no Passivo não circulante.'
+a-petrobras-23-nm-c10 #90 | Conhecimentos específicos > Engenharia Elétrica 0.92 | 'Julgue os próximos itens, no que se referem a eletrotécnica. O fator de potência é a relação entre a potência ativa e a potência aparente em um circuito elétrico.'
+a-stj-18-c13 #80 | Disciplina em conferência > Tecnologia da Informação 0.92 | 'Julgue os seguintes itens, a respeito dos requisitos e das ações para assegurar qualidade de serviço (QoS) em redes de comunicações. A latência de pacotes de dados pode ser reduzida pelo uso de buffers na recepção.'
+f-procempa-af658 #50 | Conhecimentos específicos > Tecnologia da Informação 0.94 | ' No modelo OSI, a troca de dados entre duas extremidades de uma rede pode ser dividida em camadas. A camada que gerencia a comunicação entre as aplicações, após o estabelecimento de uma conexão, é a camada de enlace de dados. de r'
+a-dpdf-20-analista-c8 #70 | Engenharia Civil > Direito Administrativo 1.00 | 'A respeito da contratação integrada, prevista no Regime Diferenciado de Contratações Públicas (Lei n.º 12.462/2011 e suas alterações), julgue os itens a seguir. É permitida a celebração de termos aditivos a contrato firmado se hou'
+a-tce-ro-19-c6 #55 | Engenharia Civil > Administração Financeira e Orçamentária 0.94 | ' Haverá respeito às exigências do princípio orçamentário da unidade caso o orçamento contenha, em um único documento, todas as receitas e despesas de um mesmo poder republicano. ente da Federação. plano orçamentário. ordenador de '
+a-seed-se-25-professor-c9 #49 | Disciplina em conferência > Tecnologia da Informação 0.96 | ' Em um sistema de banco de dados relacional, o conjunto de regras que descreve a estrutura lógica do banco — incluindo tabelas, atributos, tipos de dados e relacionamentos — e que funciona como o projeto que define como os dados s'
+f-mpu2025-e54d9 #67 | Engenharia Mecânica > Engenharia Elétrica 0.96 | ' Um circuito RLC em série apresenta os seguintes componentes:\n• resistor, R = 30 Ω;\n• indutor, L = 0,3 H;\n• capacitor, C = 11,1 μF.\nAdotando π = 3, se a fonte de tensão alternada tem uma frequência f = 60 Hz, a reatância indutiva '
 f-inpe23-1-c77ee #45 | Conhecimentos específicos > Engenharia Elétrica 0.91 | ' Um motor trifásico possui corrente de partida, utilizando a chave estrela-triângulo, de 189 ⁄ √3 A. A corrente de partida desse motor é igual a 9 vezes a corrente nominal.\nSabendo-se que a tensão de alimentação do motor é de 220 '
+f-compesa2016-7f9bf #33 | Engenharia Mecânica > Engenharia Civil 0.90 | ' A figura a seguir mostra uma rede PERT-CPM associada a uma obra de engenharia que envolve as atividades A a F. As setas indicam atividades a serem realizadas, com a duração em semanas.\nC 1 1\n3 B E 3 1 2 2 4 F G A 6\n2 D\nA obra, co'

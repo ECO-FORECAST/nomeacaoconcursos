@@ -1,14 +1,6 @@
-13 viraram Matemática, 18 deixaram de ser
-f-compesa-de923 #42 | Conhecimentos específicos | 'A velocidade econômica para uma longa linha de recalque é de 3,0m/s.Sabendoqueavazãonecessáriafornecidapelasbombas é de 900 m³ /hora e admitindo queπ=' '20cm.'
-f-sudene-1a7d1 #17 | Conhecimentos específicos | 'Em uma cidade as ruas são retas e estão ou na direção Leste‐ OesteounadireçãoNorte‐Sulformandoumquadriculado.Háum lagonomeiocomomostraafiguraaseguir,e' 'NNEEEE'
-f-cgesc22-002cf #52 | Conhecimentos específicos | 'Considere o seguinte fluxo de caixa de um projeto de investimento.\nAnos 0 1 2 R$ (400.000) 214.000 228.980\nUtilize a tabela abaixo para responder ao q' '6,75% a.a.'
-f-tjap23-12c24 #44 | Informática | 'Considerando as tabelas Competidor e Disputa, descritas anteriormente, analise o comando SQL a seguir.\ndelete from Competidor where (select sum(1)\nfro' '6;'
+5 viraram Matemática, 18 deixaram de ser
 u-22-concurso-tae-ufg-f9cca #56 | Biologia | 'Com o intuito de avaliar a viabilidade polínica de uma determinada espécie de Angiosperma, grãos de pólen foram submetidos à quatro meios de cultura p' '3000,0.'
-f-sudene-1a7d1 #19 | Conhecimentos específicos | 'O time de João jogou 22 vezes no primeiro semestre deste ano.\nO time de João ganhou 2 jogos a mais que perdeu e empatou 3 jogos a menos que ganhou.\nO ' '7.'
-f-cgesc22-fc631 #52 | Conhecimentos específicos | 'Considere o seguinte fluxo de caixa de um projeto de investimento.\nAnos 0 1 2 R$ (400.000) 214.000 228.980\nUtilize a tabela abaixo para responder ao q' '6,75% a.a.'
-f-secad-to-02-9b70a #41 | Conhecimentos Pedagógicos | 'Está correto o que se afirma em' 'I, apenas.'
+f-tjap23-12c24 #44 | Informática | 'Considerando as tabelas Competidor e Disputa, descritas anteriormente, analise o comando SQL a seguir.\ndelete from Competidor where (select sum(1)\nfro' '6;'
 f-tjap23-12c24 #43 | Informática | 'Considerando as tabelas Competidor e Disputa, descritas anteriormente, analise o comando SQL a seguir.\nselect nome from Competidor C where not exists ' 'participaram em disputas com camisas das duas cores;'
 f-smfniteroi-cda51 #32 | Informática | 'Considere um documento MS Word que contém o texto a seguir.\nVi uma estrela tão alta, Vi uma estrela tão fria!\nVi uma estrela luzindo Na minha vida vaz' '1;'
-a-sefaz-rs-18-assistente-7a2dc #74 | Conhecimentos específicos | 'Oito pilotos que disputavam uma corrida de carte ocupavam, na 12.ª volta, as posições mostradas na tabela a seguir.\nA tabela mostra também quantas pos' 'Aldo.'
-u-22-concurso-tae-ufg-f9cca #58 | Biologia | 'Uma espécie vegetal arbustiva muito comum em um Cerrado típico é altamente infestada por galhas. Em um dia de campo, o pesquisador coletou aleatoriame' '321 / 236 / 361,1.'
 f-seappr25-6bbd3 #32 | Direito Tributário | 'A sociedade industrial Alfa vendeu mercadorias à sociedade empresária Beta Ltda no valor de R$ 10.000,00. A legislação do ICMS do estado em que as soc' 'R$ 14.000,00.'
