@@ -18,4 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Inteiro teor do STJ de 2025: 37 edições, 641 julgados, 1574398 letras; faltaram []
+OK Inteiro teor do STJ de 2024: 38 edições, 614 julgados, 1397099 letras; faltaram []
