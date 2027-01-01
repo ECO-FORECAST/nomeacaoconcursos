@@ -4199,10 +4199,12 @@
 },
 "a-pc-df-24-adm-c17": {
 "v": "6",
-"fora": 0,
-"q": 65,
-"aviso": "ionais ligadas à soberania[57] / venham atuando nas últimas décadas em suporte às políticas[28] / ambientais brasileiras, a relação entre as duas esferas nem [28] / se deu em bases cooperativas. Partindo-se de uma compreensão[28] / estreita da segurança, a preservação do meio ambiente foi vi[28]'] 1",
-"s": 2
+"s": 2,
+"rl": 1,
+"n": 50,
+"im": 1,
+"pg": 22,
+"q": 50
 },
 "a-embrapa-24-o40000373": {
 "v": "6",
@@ -54584,8 +54586,9 @@
 "a-sesa-es-13-c70": {
 "v": "6",
 "s": 2,
+"rl": 1,
 "n": 50,
-"im": 10,
+"im": 7,
 "pg": 0,
 "q": 50
 },
@@ -57179,6 +57182,7 @@
 "a-tj-ro-2012-c14": {
 "v": "6",
 "s": 2,
+"rl": 1,
 "n": 40,
 "im": 23,
 "pg": 0,
@@ -58648,9 +58652,10 @@
 "a-tj-ro-2012-c15": {
 "v": "6",
 "s": 2,
+"rl": 1,
 "n": 40,
-"im": 10,
-"pg": 2,
+"im": 5,
+"pg": 1,
 "q": 40
 },
 "a-tj-al-12-servidor-c3": {
@@ -63561,7 +63566,9 @@
 "n": 40,
 "im": 7,
 "pg": 0,
-"q": 40
+"q": 40,
+"rl": 1,
+"aviso": "ERRO ValueError(\"Coordinate 'lower' is less than 'upper'\")"
 },
 "a-anp-12-c4": {
 "v": "6",
