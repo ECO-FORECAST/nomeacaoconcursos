@@ -376,10 +376,6 @@
 "tx": "No que se refere às tecnologias utilizadas na fabricação de circuitos integrados digitais, julgue itens subsecutivos.",
 "q": "Os elementos básicos dos circuitos integrados TTL são os transistores de efeito de campo MOS tipo N."
 },
-"80": {
-"tx": "Julgue os itens que se seguem, relacionados à interface RS-232.",
-"q": "No padrão RS-232, ! 5V e +5V são níveis de tensão válidos em uma linha de dados."
-},
 "81": {
 "tx": "Julgue os itens que se seguem, relacionados à interface RS-232.",
 "q": "A RS-232 é um padrão de comunicação de dados paralela que utiliza um conector de 25 pinos, no qual 8 desses pinos são usados para a transmissão em paralelo de 8 bits de dados, com o controle sendo feito por meio de outros pinos da interface."
@@ -746,33 +742,40 @@
 "a-ifb2010-cb1b7": {
 "16": {
 "tx": "Julgue os itens de 16 a 20, relativos aos elementos linguísticos apresentados no texto.",
-"q": "O autor usou o hífen com efeitos distintos nos seguintes casos: em “conhecimentos-conteúdos-acumulados” ( R .5-6), foi criado um vocábulo composto por três palavras, o que conota amontoado, acúmulo; já em “re-forma” ( R .12), o hífen atribui ênfase ao sentido do prefixo “re-” aposto à forma verbal “forma”."
+"q": "O autor usou o hífen com efeitos distintos nos seguintes casos: em “conhecimentos-conteúdos-acumulados” ( R .5-6), foi criado um vocábulo composto por três palavras, o que conota amontoado, acúmulo; já em “re-forma” ( R .12), o hífen atribui ênfase ao sentido do prefixo “re-” aposto à forma verbal “forma”.",
+"pg": 3
 }
 },
 "a-inoversasul-24-c15": {
 "61": {
 "tx": "Análisis de materiales de enseñanza. FAHCE. UNLP, Argentina. A partir del texto 15A4-I, juzgue los siguientes ítems.",
-"q": "Se puede inferir que los materiales didácticos analizados y discutidos en el texto presentan una tipología textual variada."
+"q": "Se puede inferir que los materiales didácticos analizados y discutidos en el texto presentan una tipología textual variada.",
+"pg": 1
 },
 "62": {
 "tx": "Análisis de materiales de enseñanza. FAHCE. UNLP, Argentina. A partir del texto 15A4-I, juzgue los siguientes ítems.",
-"q": "Una de las preocupaciones de quienes se dedican a la formación de profesores de español como lengua extranjera es trabajar con textos lo más auténticos posibles."
+"q": "Una de las preocupaciones de quienes se dedican a la formación de profesores de español como lengua extranjera es trabajar con textos lo más auténticos posibles.",
+"pg": 1
 },
 "63": {
 "tx": "Universidad de Oriente, Cuba. A partir del texto 15A4-II, juzgue los siguientes ítems.",
-"q": "Dentro de un enfoque histórico-cultural, se recomienda que, en un proyecto pedagógico, la producción textual se plantee a partir del estudiante."
+"q": "Dentro de un enfoque histórico-cultural, se recomienda que, en un proyecto pedagógico, la producción textual se plantee a partir del estudiante.",
+"pg": 3
 },
 "64": {
 "tx": "Universidad de Oriente, Cuba. A partir del texto 15A4-II, juzgue los siguientes ítems.",
-"q": "En la enseñanza de español como lengua extranjera, la producción de textos escritos siempre se caracterizó por estar presente y ser objeto de interés."
+"q": "En la enseñanza de español como lengua extranjera, la producción de textos escritos siempre se caracterizó por estar presente y ser objeto de interés.",
+"pg": 3
 },
 "77": {
 "tx": "Según un informe de The Wall Street Journal, TikTok solo necesita dos horas para que su algoritmo capte perfectamente los intereses del usuario, dirigiéndolo a vídeos que probablemente le interesen. Esta capacidad para recopilar información sobre nosotros plantea interrogantes sobre la magnitud de la vigilancia que ejerce la plataforma y cómo utiliza estos datos para manipularnos.",
-"q": "Es posible sustituir «Sin embargo» (último párrafo) por Por supuesto sin que ello provoque ninguna alteración semántica en el texto."
+"q": "Es posible sustituir «Sin embargo» (último párrafo) por Por supuesto sin que ello provoque ninguna alteración semántica en el texto.",
+"pg": 3
 },
 "79": {
 "tx": "Según un informe de The Wall Street Journal, TikTok solo necesita dos horas para que su algoritmo capte perfectamente los intereses del usuario, dirigiéndolo a vídeos que probablemente le interesen. Esta capacidad para recopilar información sobre nosotros plantea interrogantes sobre la magnitud de la vigilancia que ejerce la plataforma y cómo utiliza estos datos para manipularnos.",
-"q": "En «aumentando su predisposición» (cuarto párrafo), el posesivo marcado se refiere a usuario."
+"q": "En «aumentando su predisposición» (cuarto párrafo), el posesivo marcado se refiere a usuario.",
+"pg": 3
 },
 "86": {
 "tx": "A respeito da relação entre língua, cultura e sociedade, julgue os seguintes itens.",
@@ -1008,7 +1011,8 @@
 },
 "67": {
 "tx": "A respeito de aspectos linguísticos desse texto, julgue os próximos itens.",
-"q": "O verbo “dimensionar” (R.32) é empregado, no texto, como transitivo direto e indireto, identificando-se, respectivamente, como seus complementos: “todos os seus potenciais de impacto” — objeto direto — e “no funcionamento futuro da região metropolitana” — objeto indireto."
+"q": "O verbo “dimensionar” (R.32) é empregado, no texto, como transitivo direto e indireto, identificando-se, respectivamente, como seus complementos: “todos os seus potenciais de impacto” — objeto direto — e “no funcionamento futuro da região metropolitana” — objeto indireto.",
+"pg": 1
 },
 "68": {
 "tx": "A respeito de aspectos linguísticos desse texto, julgue os próximos itens.",
@@ -1024,19 +1028,23 @@
 },
 "71": {
 "tx": "A respeito de aspectos linguísticos desse texto, julgue os próximos itens.",
-"q": "O primeiro período do texto poderia ser reescrito, com correção gramatical e de acordo com as ideias do parágrafo, da seguinte forma: Passados aproximadamente sete anos, ainda que conversássemos em mesa de bar sobre o futuro de Vitória, eu e alguns amigos decidimos solicitar audiência ao secretário responsável pelo desenvolvimento municipal."
+"q": "O primeiro período do texto poderia ser reescrito, com correção gramatical e de acordo com as ideias do parágrafo, da seguinte forma: Passados aproximadamente sete anos, ainda que conversássemos em mesa de bar sobre o futuro de Vitória, eu e alguns amigos decidimos solicitar audiência ao secretário responsável pelo desenvolvimento municipal.",
+"pg": 1
 },
 "80": {
 "tx": "Considerando aspectos gramaticais do texto, julgue os itens a seguir, conforme o que prescreve a gramática normativa.",
-"q": "O emprego da próclise em “que se traduz” (R.25) justifica-se pela presença do pronome relativo."
+"q": "O emprego da próclise em “que se traduz” (R.25) justifica-se pela presença do pronome relativo.",
+"pg": 2
 },
 "81": {
 "tx": "Considerando aspectos gramaticais do texto, julgue os itens a seguir, conforme o que prescreve a gramática normativa.",
-"q": "O segmento “na seleção de um dos modos de falar entre os vários existentes na comunidade” (R.25-26) exerce, na oração, a função de adjunto adverbial de causa."
+"q": "O segmento “na seleção de um dos modos de falar entre os vários existentes na comunidade” (R.25-26) exerce, na oração, a função de adjunto adverbial de causa.",
+"pg": 2
 },
 "82": {
 "tx": "Considerando aspectos gramaticais do texto, julgue os itens a seguir, conforme o que prescreve a gramática normativa.",
-"q": "Sem prejuízo da correção gramatical do texto, a forma verbal “coexiste” (R.1) poderia estar flexionada no plural, dada a possibilidade de concordância com “variedades linguísticas” (R.2)."
+"q": "Sem prejuízo da correção gramatical do texto, a forma verbal “coexiste” (R.1) poderia estar flexionada no plural, dada a possibilidade de concordância com “variedades linguísticas” (R.2).",
+"pg": 2
 },
 "96": {
 "tx": "Julgue os itens de 96 a 100, adaptados de texto publicado no caderno Opinião do jornal Correio Braziliense, em 16/11/2012, de acordo com a prescrição gramatical, ortografia, acentuação gráfica e com os princípios de coesão e coerência textuais.",
@@ -1056,23 +1064,28 @@
 },
 "106": {
 "tx": "Rio de Janeiro: José Olympio, 1995, p. 25. Com base nos fragmentos de texto acima, julgue os itens de 106 a 110, referentes ao regionalismo brasileiro.",
-"q": "Os protagonistas das obras citadas lutam pela melhoria das condições de vida de seus conterrâneos."
+"q": "Os protagonistas das obras citadas lutam pela melhoria das condições de vida de seus conterrâneos.",
+"pg": 5
 },
 "107": {
 "tx": "Rio de Janeiro: José Olympio, 1995, p. 25. Com base nos fragmentos de texto acima, julgue os itens de 106 a 110, referentes ao regionalismo brasileiro.",
-"q": "Em O Quinze, a narrativa centra-se em uma personagem feminina que luta por um espaço na sociedade e que rejeita o ideal de casamento da época."
+"q": "Em O Quinze, a narrativa centra-se em uma personagem feminina que luta por um espaço na sociedade e que rejeita o ideal de casamento da época.",
+"pg": 5
 },
 "108": {
 "tx": "Rio de Janeiro: José Olympio, 1995, p. 25. Com base nos fragmentos de texto acima, julgue os itens de 106 a 110, referentes ao regionalismo brasileiro.",
-"q": "O romance O Quinze é construído por duas narrativas paralelas: a história da protagonista Conceição e a história da família de Chico Bento."
+"q": "O romance O Quinze é construído por duas narrativas paralelas: a história da protagonista Conceição e a história da família de Chico Bento.",
+"pg": 5
 },
 "109": {
 "tx": "Rio de Janeiro: José Olympio, 1995, p. 25. Com base nos fragmentos de texto acima, julgue os itens de 106 a 110, referentes ao regionalismo brasileiro.",
-"q": "A narrativa de Menino de Engenho é marcada pelo engajamento, sendo o fio narrativo do texto a denúncia dos maus-tratos do coronel Paulino em seus trabalhadores."
+"q": "A narrativa de Menino de Engenho é marcada pelo engajamento, sendo o fio narrativo do texto a denúncia dos maus-tratos do coronel Paulino em seus trabalhadores.",
+"pg": 5
 },
 "110": {
 "tx": "Rio de Janeiro: José Olympio, 1995, p. 25. Com base nos fragmentos de texto acima, julgue os itens de 106 a 110, referentes ao regionalismo brasileiro.",
-"q": "As dificuldades encontradas pelos retirantes no Brasil são descritas em Vidas Secas, de Graciliano Ramos, obra que pertence à tradição do romance nordestino de 30."
+"q": "As dificuldades encontradas pelos retirantes no Brasil são descritas em Vidas Secas, de Graciliano Ramos, obra que pertence à tradição do romance nordestino de 30.",
+"pg": 5
 }
 },
 "a-sedu-es-12-professor-df4b7": {
@@ -1156,7 +1169,8 @@
 "a-seduc-am2011-357dd": {
 "91": {
 "tx": "Com relação a geometria plana, espacial e analítica, julgue os próximos itens.",
-"q": "A única possibilidade de que três números inteiros positivos e consecutivos sejam os comprimentos dos lados de um triângulo retângulo é a de que esses números sejam 3, 4 e 5."
+"q": "A única possibilidade de que três números inteiros positivos e consecutivos sejam os comprimentos dos lados de um triângulo retângulo é a de que esses números sejam 3, 4 e 5.",
+"pg": 1
 },
 "101": {
 "tx": "Um indivíduo conseguiu investir, nos meses de março, abril, maio e junho, a taxas de juros de 1%, 1%, 3%, e 4%, respectivamente. No mês de julho, esse indivíduo investiu a uma taxa de juros que lhe conferiu, nesses cinco meses, uma taxa de juros média de 2,4%. Com base nessas informações, julgue os itens que se seguem, relativos às taxas de juros correspondentes aos meses de março a julho.",
@@ -1232,11 +1246,13 @@
 },
 "111": {
 "tx": "Idem, ibidem. Juzgue los ítems de 111 a 115 de acuerdo con el texto de arriba.",
-"q": "Las ideas que los estudiantes tienen sobre el aprendizaje centraliza la importancia más en ellos mismos que en el profesor."
+"q": "Las ideas que los estudiantes tienen sobre el aprendizaje centraliza la importancia más en ellos mismos que en el profesor.",
+"pg": 3
 },
 "112": {
 "tx": "Idem, ibidem. Juzgue los ítems de 111 a 115 de acuerdo con el texto de arriba.",
-"q": "Un convencimiento que tiene la mayoría de los profesores es que el libro de texto es el medio más importante en la clase para que el alumno tenga contacto con la lengua."
+"q": "Un convencimiento que tiene la mayoría de los profesores es que el libro de texto es el medio más importante en la clase para que el alumno tenga contacto con la lengua.",
+"pg": 3
 }
 },
 "a-seduc-am2011-faca3": {
@@ -1287,16 +1303,6 @@
 "não inferiores à mediana estão em progressão aritmética."
 ]
 },
-"38": {
-"q": "Se σ é o desvio padrão das notas dos 7 alunos, então a quantidade de notas superiores ao número 8 ! σ é igual a",
-"o": [
-"1.",
-"2.",
-"3.",
-"4.",
-"5."
-]
-},
 "47": {
 "q": "Considere que, na pintura da parte lateral externa da caixa de água, seja empregada uma tinta especial à razão de 1 L de tinta para cada 2 m2. Nessa situação, considerando 3,14 como valor aproximado para π, se a tinta é vendida em latas de 5 L e se a sobra de tinta deve ser mínima, a quantidade de latas que deverão ser compradas para completar o serviço é igual a",
 "o": [
@@ -1305,7 +1311,8 @@
 "22.",
 "23.",
 "24."
-]
+],
+"pg": 5
 },
 "52": {
 "q": "Suponha que, em razão da retirada dos cabos de aço que estabilizavam a caixa de água, o cilindro tenha se inclinado, até o final do primeiro mês, 2° em relação à vertical, e, até o final de cada mês seguinte, 50% da inclinação ocorrida no mês anterior, sempre na mesma direção. Nessa situação, a inclinação havida até o final do 8.º mês foi",
@@ -1365,7 +1372,8 @@
 "32%.",
 "36%.",
 "48%."
-]
+],
+"pg": 10
 },
 "68": {
 "q": "A probabilidade de que um estudante que ingressou no curso de Biologia concluiu a opção bacharelado é igual a",
@@ -1477,7 +1485,8 @@
 "R$ 27.750,00",
 "R$ 27.756,98",
 "R$ 27.906,98"
-]
+],
+"pg": 3
 },
 "37": {
 "q": "Ainda com base no texto 11A3-I, assinale a opção que apresenta corretamente a taxa trimestral efetiva cobrada pelo banco.",
@@ -1487,7 +1496,8 @@
 "8,7%.",
 "9,0%.",
 "9,3%."
-]
+],
+"pg": 3
 },
 "38": {
 "tx": "Texto 11A3-II\nEm um grupo de 200 alunos, foi realizada uma pesquisa sobre o ensino de matemática. Desses alunos, 60% declararam gostar de matemática. No mesmo grupo de alunos, foi aplicado um teste de letramento matemático. No grupo que declarou gostar de matemática, 25% não atingiram o nível mínimo de conhecimento e, no grupo que declarou não gostar de matemática, esse índice foi de 60%.",
@@ -1508,7 +1518,8 @@
 "24%.",
 "25%.",
 "40%."
-]
+],
+"pg": 3
 },
 "41": {
 "q": "Com relação ao conjunto de dados de temperatura apresentado no texto 11A3-III, é correto afirmar que os dados",
@@ -1518,7 +1529,8 @@
 "de temperatura mínima apresenta como moda o valor de 24,5 °C.",
 "da variação entre a temperatura máxima e mínima em cada dia tem como mediana 15,5 °C.",
 "de temperatura máxima apresenta como moda o valor de 39,0 °C."
-]
+],
+"pg": 3
 },
 "44": {
 "q": "Na história da matemática, a criação ou descoberta dos números complexos ocorreu como resultado de uma tentativa de resolver equações",
@@ -1560,7 +1572,8 @@
 "es muy parecido a la forma de ser de los brasileños.",
 "en toda Europa es igual.",
 "es muy normal para los turistas."
-]
+],
+"pg": 4
 },
 "29": {
 "q": "Según las ideas contenidas en el texto 4A2-I, es correcto afirmar que saber una lengua extranjera conlleva a",
@@ -1570,7 +1583,8 @@
 "saber toda la gramática y sus usos.",
 "copiar la forma de vida.",
 "entender las costumbres y la forma de ser."
-]
+],
+"pg": 4
 },
 "30": {
 "q": "Se entiende del texto 4A2-II que la letra de la canción de cumpleaños",
@@ -1580,7 +1594,8 @@
 "es exactamente igual en todos los países.",
 "tiene su origen en el siglo diecinueve.",
 "se canta en inglés en todos los países."
-]
+],
+"pg": 4
 },
 "32": {
 "q": "Se entiende del segundo párrafo del texto 4A2-III que la relación entre España e Hispanoamérica",
@@ -1588,9 +1603,10 @@
 "proviene de un pasado que hasta ahora no tiene mucho en común.",
 "permite el surgimiento de las naciones americanas que sucede después de la desintegración de la Monarquía Católica en el siglo dieciséis.",
 "muestra que la forma de pensar y de sentir son diferentes entre ambos lados del Atlántico.",
-"es una construcción continua de 5 siglos donde existe una identidad com partida.",
+"es una construcción continua de 5 siglos donde existe una identidad compartida.",
 "es un proceso de conquista desarrollado a partir del siglo quince y sus múltiples consecuencias."
-]
+],
+"pg": 5
 },
 "33": {
 "q": "Es correcto inferir de las ideas del texto 4A2-III que entender el pasado es",
@@ -1600,7 +1616,8 @@
 "fundamental porque es una teoría.",
 "necesario para poder cambiar el futuro.",
 "importante para glorificar las conquistas anteriores."
-]
+],
+"pg": 5
 },
 "34": {
 "q": "Manteniendo la corrección gramatical del texto 4A2-III, es posible cambiar el trecho «lo que cambia» (tercer período del primer párrafo) por",
@@ -1610,7 +1627,8 @@
 "eso que es inestable en su forma y uso.",
 "lo que es estable.",
 "eso que sufre poquísimas variaciones."
-]
+],
+"pg": 5
 },
 "38": {
 "q": "No contexto do ensino globalizado, o professor de língua espanhola deve",
@@ -1761,19 +1779,19 @@
 "q": "O número 0,1010010001... é um número racional."
 },
 "80": {
-"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de briga de ir o — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
+"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de brigadeiro — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
 "q": "Considere que Maria tenha 820 brigadeiros e queira fazer um arranjo de doces sobre a mesa, na forma de um trapézio, colocando 3 brigadeiros na primeira fileira, 7 na segunda, 11 na terceira, 15 na quarta, e assim sucessivamente. Nesse caso, o arranjo de Maria terá 20 fileiras."
 },
 "81": {
-"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de briga de ir o — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
+"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de brigadeiro — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
 "q": "Maria preparou ingredientes suficientes para enrolar mais de 250 brigadeiros."
 },
 "82": {
-"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de briga de ir o — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
+"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de brigadeiro — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
 "q": "Se os brigadeiros e os docinhos de coco forem enrolados para formarem esferas de 2 cm de raio, os ingredientes serão suficientes para produzir metade da quantidade que seria produzida se fossem esferas de 1 cm de raio."
 },
 "83": {
-"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de briga de ir o — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
+"tx": "Para confeccionar os brigadeiros e os doces de coco para a festa de seu filho, Maria preparou uma lata de brigadeiro — cilíndrica, com medidas internas iguais a 12 cm de diâmetro e 10 cm de altura — e uma lata de docinho de coco — cilíndrica, com medidas internas iguais a 8 cm de diâmetro e 10 cm de altura. Considerando que os brigadeiros e os docinhos de coco tenham sido enrolados sob a forma de uma pequena esfera de 1 cm de raio, julgue os itens a seguir.",
 "q": "A área lateral externa da lata de docinho de coco é inferior a 70π cm2."
 },
 "114": {
@@ -1911,7 +1929,8 @@
 "El vocablo «enseñanza» (segundo período del primer párrafo) es una palabra heterosemántica en relación al portugués.",
 "La expresión «ha sucedido» (tercer período del primer párrafo) está conjugada en pretérito pluscuamperfecto.",
 "El vocablo «La», del trecho «La pandemia de covid-19» (primer período del texto), es un pronombre demostrativo."
-]
+],
+"pg": 1
 },
 "46": {
 "q": "De acuerdo con el texto 10A5-I, es correcto afirmar que",
@@ -1920,8 +1939,9 @@
 "los estudiantes no tienen acceso fácil a las informaciones enseñadas en la clase hoy en día.",
 "si un profesor realmente quiere hacer una transformación en clase, debe insistir en la reproducción por parte del aprendiz, en lugar de la producción.",
 "el conocimiento se limita a lo que sucede en el aula.",
-"hoy en día el maestro as um e una postura de facilitador, para que los estudiantes se desarrollen de forma crítica y autónoma."
-]
+"hoy en día el maestro asume una postura de facilitador, para que los estudiantes se desarrollen de forma crítica y autónoma."
+],
+"pg": 2
 },
 "52": {
 "q": "La oración «que la enseñanza bilingüe es valiosa» (último período del sexto párrafo del texto 10A06) es clasificada como",
@@ -1931,7 +1951,8 @@
 "compuesta coordinada copulativa.",
 "subordinada sustantiva, con función de complemento directo.",
 "subordinada adjetiva, con función de sujeto."
-]
+],
+"pg": 4
 },
 "56": {
 "q": "En el contexto brasileño, la metodología comunicativa en la enseñanza del español tiene como objetivo principal",
@@ -1988,14 +2009,6 @@
 "55": {
 "tx": "Considerando que a, b e c sejam números reais, julgue os próximos itens, relativos a números reais e seus subconjuntos.",
 "q": "O quociente de dois números irracionais pode ser um número natural."
-},
-"65": {
-"tx": "-- CONHECIMENTOS ESPECÍFICOS --",
-"q": "Considere que um professor possui 72 questões de geometria, 108 questões de aritmética e 144 questões de estatística e queira dividir essas questões em listas de exercícios de modo que cada lista contenha a mesma quantidade de questões de cada uma das três áreas. Nessa situação, a quantidade mínima de possibilidades de se organizar a lista de exercícios será superior a 30."
-},
-"66": {
-"tx": "-- CONHECIMENTOS ESPECÍFICOS --",
-"q": "Se dois cometas que passam pelo Sistema Solar a cada 18 e 24 anos passaram pelo Sistema Solar em 1980, então o próximo ano em que a passagem dos dois coincidirá novamente ocorrerá apenas após 2050."
 },
 "90": {
 "tx": "Julgue os próximos itens, considerando que dois triângulos, um deles retângulo e o outro acutângulo, têm em comum as circunferências que os circunscrevem e o lado BC.",
@@ -2278,7 +2291,7 @@
 },
 "f-alba-94218": {
 "64": {
-"q": "No dia 02/08/2013, o Ministério da Fazenda divulgou a seguinte notícia:\n“As tarifas de importação de 14 setores voltarão ao patamar médio de 8% e 12%, a partir de 1º de outubro. A decisão, apresentada pelo ministro da Fazenda, tem a pretensão de gerar maior competitividade no mercado dos insumos básicos e permitir que a indústria de importação tenha custo mais baixo.Entre os setores abrangidos pela medida estão o de produtos siderúrgicos, químicos e têxteis, derivados de petróleo, material de transporte, vidros e artigos de borracha e plástico. O nível atual dessas tarifas está em torno de 25%, desde a sua elevação em setembro de 2012.”\n(http://www.brasil.gov.br/economia‐e‐emprego/2013/08/tarifa‐de‐importacao‐ sera‐reduzida‐para‐aumentar‐a‐competitividade, acessado em 22/03/2014.)\nEm termos de bem‐estar essa medida tende a",
+"q": "No dia 02/08/2013, o Ministério da Fazenda divulgou a seguinte notícia:\n“As tarifas de importação de 14 setores voltarão ao patamar médio de 8% e 12%, a partir de 1º de outubro. A decisão, apresentada pelo ministro da Fazenda, tem a pretensão de gerar maior competitividade no mercado dos insumos básicos e permitir que a indústria de importação tenha custo mais baixo.Entre os setores abrangidos pela medida estão o de produtos siderúrgicos, químicos e têxteis, derivados de petróleo, material de transporte, vidros e artigos de borracha e plástico. O nível atual dessas tarifas está em torno de 25%, desde a sua elevação em setembro de 2012.”\n(http://www.brasil.gov.br/economia‐e‐emprego/2013/08/tarifa‐de‐importacao‐sera‐reduzida‐para‐aumentar‐a‐competitividade, acessado em 22/03/2014.)\nEm termos de bem‐estar essa medida tende a",
 "o": [
 "elevar o excedente do produtor interno devido ao peso morto causado pela superprodução provocada pela redução da tarifa.",
 "elevar a receita do governo, pois as importações crescerão o que compensará a redução da tarifa.",
@@ -2288,7 +2301,7 @@
 ]
 },
 "75": {
-"q": "Leia a seguinte notícia divulgada, no dia 28.03.2014, pela Agência Brasil:\n“O setor público consolidado – governos federal, estaduais e municipais e empresas estatais – registrou superávit primário de R$ 2,130 bilhões, em fevereiro, de acordo com dados divulgados hoje (28) pelo Banco Central (BC). (...)\nO esforço fiscal do setor público não foi suficiente para cobrir os gastos com os juros que incidem sobre a dívida. Esses juros chegaram a R$ 11,646 bilhões, em fevereiro (...) Com isso, o déficit _____, formado pelo resultado primário e as despesas com juros, ficou em R$ 9,516 bilhões.”\n(http://agenciabrasil.ebc.com.br/economia/noticia/2014‐03/setor‐publico‐registra‐ superavit‐primario‐de‐r‐213‐bilhoes, acessado em 29.03.2014.)\nConsiderando que os juros citados sejam nominais, assinale a alternativa cujo item completa, corretamente, a lacuna do fragmento acima.",
+"q": "Leia a seguinte notícia divulgada, no dia 28.03.2014, pela Agência Brasil:\n“O setor público consolidado – governos federal, estaduais e municipais e empresas estatais – registrou superávit primário de R$ 2,130 bilhões, em fevereiro, de acordo com dados divulgados hoje (28) pelo Banco Central (BC). (...)\nO esforço fiscal do setor público não foi suficiente para cobrir os gastos com os juros que incidem sobre a dívida. Esses juros chegaram a R$ 11,646 bilhões, em fevereiro (...) Com isso, o déficit _____, formado pelo resultado primário e as despesas com juros, ficou em R$ 9,516 bilhões.”\n(http://agenciabrasil.ebc.com.br/economia/noticia/2014‐03/setor‐publico‐registra‐superavit‐primario‐de‐r‐213‐bilhoes, acessado em 29.03.2014.)\nConsiderando que os juros citados sejam nominais, assinale a alternativa cujo item completa, corretamente, a lacuna do fragmento acima.",
 "o": [
 "real",
 "nominal",
@@ -2343,7 +2356,8 @@
 "a remuneração do trabalho deve crescer continuamente.",
 "o trabalhador necessita de tempo livre para si mesmo.",
 "a atividade de trabalho não deve ocupar a maior parte do dia."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Seguiu-se um tiroteio, no qual vários manifestantes foram mortos”.\nA estruturação sintática dessa frase provoca o seguinte resultado:",
@@ -2363,7 +2377,8 @@
 "que tinham a intenção de promover confusão ou desordem.",
 "que tencionavam resistir à ordem estabelecida pela resistência pacífica.",
 "que se filiavam à teoria política do anarquismo."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Nesse momento uma bomba foi atirada na direção dos policiais, matando um deles e ferindo vários outros”.\nSobre os componentes desse segmento do texto, assinale a afirmativa correta.",
@@ -2373,7 +2388,8 @@
 "“na direção dos policiais” indica uma ação involuntária.",
 "“matando” e “ferindo” são ações praticadas pelo mesmo agente.",
 "“um deles” indica um policial qualquer, não uma quantidade."
-]
+],
+"pg": 3
 },
 "6": {
 "q": "Assinale a opção que indica a finalidade do texto “Dia do Trabalho”.",
@@ -2383,7 +2399,8 @@
 "Informar sobre a razão de o dia 1º de maio ser o “dia do trabalho”.",
 "Criticar a violência gratuita de manifestantes.",
 "Registrar datas simbólicas como obra do acaso."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "Em todos os segmentos a seguir há a presença de formas do infinitivo.\nAssinale a opção em que a substituição nominal dessas formas ocorre de maneira inadequada.",
@@ -2413,7 +2430,8 @@
 "As duas últimas ocorrências mostram o mesmo valor semântico.",
 "A última ocorrência tem valor de “causa”.",
 "A primeira ocorrência tem valor de explicação."
-]
+],
+"pg": 4
 },
 "11": {
 "q": "Os advérbios terminados pelo sufixo –mente são criados pela junção desse sufixo à forma feminina do adjetivo. O exemplo a seguir que não mostra essa formação em sua estrutura é:",
@@ -2443,7 +2461,8 @@
 "e organizações sindicais / assim como organizações sindicais",
 "passaram a comemorar / decidiram comemorar",
 "em 1º de maio / no dia 1º de maio"
-]
+],
+"pg": 4
 },
 "19": {
 "q": "Em um determinado mês, a diferença entre o maior e o menor consumo residencial de água, em uma determinada cidade, foi de 40.000 litros. Além disso, nesse mês, a média entre o maior e o menor consumo de água residencial, nessa cidade, foi de 25.000 litros. Nesse mês, o menor consumo residencial de água, nessa cidade, foi",
@@ -2545,7 +2564,8 @@
 "uma ordem e uma ironia.",
 "uma ironia e um alerta.",
 "um alerta e uma crítica."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "Ao começar o texto por “Mais uma vez”, o autor quer dizer que o fato citado",
@@ -2555,7 +2575,8 @@
 "acontece sempre com mortes de inocentes.",
 "se dá com frequência em favelas abandonadas pelo poder público.",
 "mostra constantemente a deficiência da Polícia."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "“Conflito armado entre traficante e polícia, com vítima, ocorre há muito tempo em grandes cidades brasileiras e, pela recorrência, já é pouco divulgado”.\nOs fatos citados são pouco divulgados porque",
@@ -2575,7 +2596,8 @@
 "As favelas estão sempre nos jornais, mas não são vistas como problemas.",
 "Os confrontos só ocorrem onde a segurança é maior.",
 "O Estado brasileiro incentiva e condena a construção de favelas."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“A favela típica não é um fenômeno restrito a poucas cidades”. Essa frase significa que a favela",
@@ -2700,7 +2722,7 @@
 },
 "f-compesa-d6a42": {
 "41": {
-"q": "No dia 03/02/2014, o portal de notícias G1, publicou a notícia intitulada “Balança inicia 2014 no vermelho e registra o pior mês da história”. Um trecho afirmava que:\n“Após atingir em 2013 o menor superávit comercial em 13 anos, a balança comercial brasileira iniciou este ano no vermelho, com mais importações do que exportações, e registrou um saldo negativo de US$ 4,06 bilhões em janeiro ‐ o pior resultado já apurado em todos os meses, segundo informações divulgadas nesta segunda‐feira (3) pelo Ministério do Desenvolvimento, Indústria e Comércio Exterior (MDIC).”\n(http://g1.globo.com/economia/noticia/2014/02/balanca‐inicia‐2014‐no‐vermelho‐ e‐tem‐pior‐mes‐da‐historia‐em‐janeiro.html, acessado em 05/04/2014.)\nA partir desse trecho, é correto afirmar que o déficit comercial, no início de 2014, contribuiu para",
+"q": "No dia 03/02/2014, o portal de notícias G1, publicou a notícia intitulada “Balança inicia 2014 no vermelho e registra o pior mês da história”. Um trecho afirmava que:\n“Após atingir em 2013 o menor superávit comercial em 13 anos, a balança comercial brasileira iniciou este ano no vermelho, com mais importações do que exportações, e registrou um saldo negativo de US$ 4,06 bilhões em janeiro ‐ o pior resultado já apurado em todos os meses, segundo informações divulgadas nesta segunda‐feira (3) pelo Ministério do Desenvolvimento, Indústria e Comércio Exterior (MDIC).”\n(http://g1.globo.com/economia/noticia/2014/02/balanca‐inicia‐2014‐no‐vermelho‐e‐tem‐pior‐mes‐da‐historia‐em‐janeiro.html, acessado em 05/04/2014.)\nA partir desse trecho, é correto afirmar que o déficit comercial, no início de 2014, contribuiu para",
 "o": [
 "reduzir o saldo em transações correntes.",
 "reduzir o saldo da conta de serviços.",
@@ -2719,7 +2741,8 @@
 "a remuneração do trabalho deve crescer continuamente.",
 "o trabalhador necessita de tempo livre para si mesmo.",
 "a atividade de trabalho não deve ocupar a maior parte do dia."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Seguiu-se um tiroteio, no qual vários manifestantes foram mortos”.\nA estruturação sintática dessa frase provoca o seguinte resultado:",
@@ -2739,7 +2762,8 @@
 "que tinham a intenção de promover confusão ou desordem.",
 "que tencionavam resistir à ordem estabelecida pela resistência pacífica.",
 "que se filiavam à teoria política do anarquismo."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Nesse momento uma bomba foi atirada na direção dos policiais, matando um deles e ferindo vários outros”.\nSobre os componentes desse segmento do texto, assinale a afirmativa correta.",
@@ -2749,7 +2773,8 @@
 "“na direção dos policiais” indica uma ação involuntária.",
 "“matando” e “ferindo” são ações praticadas pelo mesmo agente.",
 "“um deles” indica um policial qualquer, não uma quantidade."
-]
+],
+"pg": 3
 },
 "6": {
 "q": "Assinale a opção que indica a finalidade do texto “Dia do Trabalho”.",
@@ -2759,7 +2784,8 @@
 "Informar sobre a razão de o dia 1º de maio ser o “dia do trabalho”.",
 "Criticar a violência gratuita de manifestantes.",
 "Registrar datas simbólicas como obra do acaso."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "Em todos os segmentos a seguir há a presença de formas do infinitivo.\nAssinale a opção em que a substituição nominal dessas formas ocorre de maneira inadequada.",
@@ -2789,7 +2815,8 @@
 "As duas últimas ocorrências mostram o mesmo valor semântico.",
 "A última ocorrência tem valor de “causa”.",
 "A primeira ocorrência tem valor de explicação."
-]
+],
+"pg": 4
 },
 "11": {
 "q": "Os advérbios terminados pelo sufixo –mente são criados pela junção desse sufixo à forma feminina do adjetivo. O exemplo a seguir que não mostra essa formação em sua estrutura é:",
@@ -2819,7 +2846,8 @@
 "e organizações sindicais / assim como organizações sindicais",
 "passaram a comemorar / decidiram comemorar",
 "em 1º de maio / no dia 1º de maio"
-]
+],
+"pg": 4
 },
 "30": {
 "q": "Sobre os objetivos da regulação, segundo a Lei nº 11.445/07, assinale a afirmativa correta.",
@@ -2951,7 +2979,8 @@
 "explicar uma ideia anteriormente expressa.",
 "acrescentar novas informações.",
 "ironizar a finalidade da vida humana."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "“Tudo o mais que fazemos, tudo a mais que nos acontece, ou é decorrência ou é passatempo”.\nAssinale a alternativa que apresenta um comentário adequado sobre os componentes desse período do texto.",
@@ -2961,7 +2990,8 @@
 "A forma verbal “fazemos” se refere a ações passadas e presentes.",
 "A forma verbal “acontece” se refere a fatos futuros.",
 "O termo “passatempo” se refere a ações não reprodutivas."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "O segmento do primeiro parágrafo do texto sem qualquer traço de coloquialismo ou oralidade é",
@@ -2971,7 +3001,8 @@
 "“Daria, no total, aí uns 35, 40 anos de vida, e adeus”.",
 "“O que resolveria a questão demográfica do planeta e, claro, os problemas da Previdência”.",
 "“Como um chaveiro, um agradecimento pela nossa colaboração”."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Se a natureza quisesse otimizar seus métodos já nasceríamos púberes e morreríamos assim que nossos filhos, que também nasceriam púberes, pudessem criar seus filhos (púberes) sem a ajuda dos avós”.\nSegundo o autor do texto, para otimizar seus métodos, a natureza deveria",
@@ -2981,7 +3012,8 @@
 "economizar tempo de vida.",
 "estender nossa puberdade.",
 "ampliar nossa energia vital."
-]
+],
+"pg": 3
 },
 "6": {
 "q": "O autor do texto utiliza várias vezes o termo “púbere”.\nNo contexto, esse termo significa a possibilidade de",
@@ -2991,7 +3023,8 @@
 "sobrevivência econômica.",
 "raciocínio lógico.",
 "comunicação eficiente."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“A laranjeira não existe para dar laranja, existe para produzir e espalhar sua própria semente. a fruta não é o objetivo da planta frutífera, é o que ela usa para carregar suas sementes, é o seu estratagema”.\nO paralelismo traçado com a vida humana nesse segmento é evidente; nessa correspondência, o único elemento mal identificado é",
@@ -3001,7 +3034,8 @@
 "semente / espermatozoide e óvulo.",
 "produzir / reprodução.",
 "estratagema / beleza física."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "Assinale a frase em que a substituição da forma verbal por uma nominal foi feita de forma inadequada.",
@@ -3021,7 +3055,8 @@
 "“Você e eu ficamos aí especulando sobre o que a vida quer de nós, e só o que a vida quer é continuar”.",
 "“Nossa missão, nossa explicação, é a mesma do rinoceronte e da anêmona”.",
 "“E os que passam pelo mundo sem se reproduzir? São caronas. Mas ganham o brinde da vida assim mesmo”."
-]
+],
+"pg": 4
 },
 "13": {
 "q": "“Agradecer à laranjeira pela laranja é não entendê‐la”.\nAs alternativas a seguir apresentam formas corretas de unir a forma verbal de presente do indicativo ao pronome “o” enclítico, à exceção de uma. Assinale‐a.",
@@ -3041,7 +3076,8 @@
 "achar que o amor salvará a espécie humana.",
 "desconhecer o real significado da vida.",
 "ignorar o valor das pequenas coisas em nossa existência."
-]
+],
+"pg": 4
 },
 "17": {
 "q": "Tiago começou a trabalhar em uma oficina de manutenção de ônibus urbanos. Pelo contrato de trabalho, ele deve trabalhar três dias e ter o dia seguinte de folga, trabalhar mais três dias e ter o dia seguinte de folga, e assim por diante, não importando fins de semana ou feriados.\nO primeiro dia de trabalho de Tiago foi uma segunda‐feira.\nA 10ª folga de Tiago caiu em",
@@ -3213,7 +3249,8 @@
 "critica a pressa na adoção de novos aparelhos, sem sempre benéficos.",
 "considera a velha tecnologia como superior à nova.",
 "trata o tema como uma grande contribuição da ciência para o homem."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "Nas alternativas a seguir, à exceção de uma, o autor humaniza o computador. Assinale‐a.",
@@ -3233,7 +3270,8 @@
 "da semelhança entre a máquina e a mulher.",
 "do emprego do possessivo “minha” em relação à máquina.",
 "do fato de haver uma reação inesperada do cronista."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "A norma culta é respeitada nas frases a seguir, à exceção de uma. Assinale‐a.",
@@ -3250,7 +3288,7 @@
 "o": [
 "“Para começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade”.",
 "“Com ele é olho no olho ou tela no olho. Ele nos desafia”.",
-"“Parece estar dizendo: vamos lá, seu desprezível pré‐ eletrônico, mostre o que você sabe fazer”.",
+"“Parece estar dizendo: vamos lá, seu desprezível pré‐eletrônico, mostre o que você sabe fazer”.",
 "“Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita”.",
 "“Às vezes, quando a gente erra, ele faz ‘bip’”."
 ]
@@ -3263,7 +3301,8 @@
 "“Mercedes” e “carroça” funcionam como antônimos no segmento do texto.",
 "“Está certo” mostra uma concordância do cronista.",
 "“Teremos” e “tínhamos” mostram dois tempos diferentes."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo”.\nCom esse segmento o autor mostra que ele",
@@ -3273,7 +3312,8 @@
 "está reconhecendo as vantagens oferecidas pelo computador.",
 "reconhece na máquina de escrever algumas vantagens técnicas.",
 "desistiu há muito tempo de escrever na máquina."
-]
+],
+"pg": 3
 },
 "13": {
 "q": "As alternativas a seguir servem de exemplos da intromissão da língua falada na língua escrita, à exceção de uma. Assinale‐a.",
@@ -3293,7 +3333,8 @@
 "consertar os erros cometidos discretamente.",
 "reproduzir exatamente erros e acertos do usuário.",
 "demonstrar absoluta calma em seu trabalho."
-]
+],
+"pg": 3
 },
 "22": {
 "q": "Solange afirmou: “Se é domingo e faz sol então eu vou à praia”.\nO cenário para o qual a afirmativa de Solange é falsa é",
@@ -3611,7 +3652,8 @@
 "cefazolina.",
 "amoxicilina-clavulanato.",
 "ampicilina-sulbactam."
-]
+],
+"pg": 12
 }
 },
 "f-ebserh24-2-64f43": {
@@ -3635,7 +3677,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -3645,7 +3688,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -3655,7 +3699,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -3665,7 +3710,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -3675,7 +3721,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 3
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -3685,7 +3732,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 4
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -3695,7 +3743,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -3715,7 +3764,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 4
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -3765,7 +3815,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 8
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -3798,7 +3849,7 @@
 ]
 },
 "44": {
-"q": "Antes da formulação técnica de um programa de qualidade e produtividade as pessoas precisam compartilhar princípios ou fundamentos que orientam e estimulam a participação de todos.\nCom relação ao pensamento sistêmico de uma organização, analise as afirmativas a seguir.\nI. É a forma de entender a organização como sendo um sistema integrado à sociedade, em que o desempenho de um componente pode afetar não apenas a própria organização, mas todas as partes interessadas.\nII. É a forma de perceber a instituição como um sistema inter‐ relacionado de partes buscando um interesse comum.\nIII. É a filosofia que estuda e considera, em suas ações, a atitude das pessoas nas relações, a forma de trabalho das pessoas e os resultados.\nAssinale:",
+"q": "Antes da formulação técnica de um programa de qualidade e produtividade as pessoas precisam compartilhar princípios ou fundamentos que orientam e estimulam a participação de todos.\nCom relação ao pensamento sistêmico de uma organização, analise as afirmativas a seguir.\nI. É a forma de entender a organização como sendo um sistema integrado à sociedade, em que o desempenho de um componente pode afetar não apenas a própria organização, mas todas as partes interessadas.\nII. É a forma de perceber a instituição como um sistema inter‐relacionado de partes buscando um interesse comum.\nIII. É a filosofia que estuda e considera, em suas ações, a atitude das pessoas nas relações, a forma de trabalho das pessoas e os resultados.\nAssinale:",
 "o": [
 "se todas as afirmativas estiverem corretas.",
 "se somente as afirmativas I e II estiverem corretas.",
@@ -4007,7 +4058,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -4017,7 +4069,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -4027,7 +4080,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -4037,7 +4091,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -4047,7 +4102,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 3
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -4057,7 +4113,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 4
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -4067,7 +4124,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -4087,7 +4145,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 4
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -4137,7 +4196,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 8
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -4249,7 +4309,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -4259,7 +4320,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -4269,7 +4331,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -4279,7 +4342,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -4289,7 +4353,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 3
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -4299,7 +4364,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 4
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -4309,7 +4375,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -4329,7 +4396,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 4
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -4379,7 +4447,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 8
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -4581,7 +4650,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -4591,7 +4661,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -4601,7 +4672,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -4611,7 +4683,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -4621,7 +4694,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 3
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -4631,7 +4705,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 4
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -4641,7 +4716,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -4661,7 +4737,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 4
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -4711,7 +4788,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 8
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -4809,7 +4887,7 @@
 "se apenas a afirmativa I estiver correta.",
 "se apenas as afirmativas I e II estiverem corretas.",
 "se apenas as afirmativas I e III estiverem corretas.",
-"se a pensa as afirmativas II e III estiverem corretas.",
+"se apensa as afirmativas II e III estiverem corretas.",
 "se todas as afirmativas estiverem corretas."
 ]
 }
@@ -4823,7 +4901,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -4833,7 +4912,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -4843,7 +4923,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -4853,7 +4934,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -4863,7 +4945,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 3
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -4873,7 +4956,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 4
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -4883,7 +4967,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 3
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -4903,7 +4988,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 4
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -4953,7 +5039,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 8
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -5086,7 +5173,7 @@
 ]
 },
 "68": {
-"q": "Uma grande rodovia (empreendimento sujeito ao licenciamento ambiental) recebeu uma LP do órgão ambiental competente e considerou desnecessária a elaboração de EIA/RIMA, baseando‐ se apenas em um Estudo Prévio de Viabilidade Ambiental.\nO Ministério Público, ao questionar a LP emitida nessas condições, irá alegar que o empreendedor descumpriu os procedimentos a seguir:\nI. A não realização de estudo de alternativa locacional.\nII. A não realização de Audiência Pública.\nIII. A indefinição da Área de Influência Direta e Indireta.\nAssinale:",
+"q": "Uma grande rodovia (empreendimento sujeito ao licenciamento ambiental) recebeu uma LP do órgão ambiental competente e considerou desnecessária a elaboração de EIA/RIMA, baseando‐se apenas em um Estudo Prévio de Viabilidade Ambiental.\nO Ministério Público, ao questionar a LP emitida nessas condições, irá alegar que o empreendedor descumpriu os procedimentos a seguir:\nI. A não realização de estudo de alternativa locacional.\nII. A não realização de Audiência Pública.\nIII. A indefinição da Área de Influência Direta e Indireta.\nAssinale:",
 "o": [
 "se somente I estiver correto.",
 "se somente II estiver correto.",
@@ -5125,7 +5212,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -5135,7 +5223,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -5145,7 +5234,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -5155,7 +5245,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -5165,7 +5256,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 2
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -5175,7 +5267,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -5185,7 +5278,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 2
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -5205,7 +5299,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 3
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -5255,7 +5350,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 7
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -5298,7 +5394,7 @@
 ]
 },
 "41": {
-"q": "Leia o fragmento a seguir:\n“Nos estudos com pastas celulósicas, o número Kappa relaciona‐ se à _____ residual, o Grau de Schopper Riegler ao _____ e a peroxidação ao _____.”\nAssinale a alternativa cujos itens completam corretamente as lacunas do fragmento acima.",
+"q": "Leia o fragmento a seguir:\n“Nos estudos com pastas celulósicas, o número Kappa relaciona‐se à _____ residual, o Grau de Schopper Riegler ao _____ e a peroxidação ao _____.”\nAssinale a alternativa cujos itens completam corretamente as lacunas do fragmento acima.",
 "o": [
 "lignina – branqueamento – refino.",
 "pentose – branqueamento – refino.",
@@ -5507,7 +5603,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -5517,7 +5614,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -5527,7 +5625,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -5537,7 +5636,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -5547,7 +5647,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 2
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -5557,7 +5658,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -5567,7 +5669,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 2
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -5587,7 +5690,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 3
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -5637,7 +5741,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 7
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -5682,7 +5787,7 @@
 "41": {
 "q": "O estado trófico de um manancial refere‐se ao estado nutricional de um lago ou reservatório, sempre descrito em termos de atividade biológica que ocorre como resultado dos níveis nutricionais.\nCom relação a um ambiente oligotrófico, assinale a afirmativa correta.",
 "o": [
-"Águas claras, baixo índice de nutrientes, baixo desenvol‐ vimento planctônico, baixa produtividade, poucas plantas aquáticas, areia ou rochas ao longo da maior parte da costa, peixes de água fria e elevado teor de oxigênio dissolvido.",
+"Águas claras, baixo índice de nutrientes, baixo desenvol‐vimento planctônico, baixa produtividade, poucas plantas aquáticas, areia ou rochas ao longo da maior parte da costa, peixes de água fria e elevado teor de oxigênio dissolvido.",
 "Moderado enriquecimento em nutrientes, moderado crescimento planctônico, alguma acumulação de sedimentos na maior parte do fundo e, em geral, suporta espécies de peixes de águas mais quentes.",
 "Elevada concentração de nutrientes, atividade planctônica elevada (alta produtividade), extensa área coberta com plantas aquáticas, grande acumulação de sedimentos no fundo, baixos níveis de oxigênio dissolvido no fundo e contém apenas espécies de peixes de águas quentes.",
 "Enriquecimento máximo de nutrientes, número excessivo de algas e plantas aquáticas (ao ponto de impedir ou dificultar a navegação), baixos índices de oxigênio dissolvido na água e frequente intervenção do homem.",
@@ -5740,10 +5845,10 @@
 ]
 },
 "50": {
-"q": "Os fundos oceânicos são regiões cobertas por sedimentos cuja espessura varia de alguns milímetros a centenas de metros, à exceção feita nas áreas próximas às cristas de cadeias meio‐ oceânicas.\nQuanto à origem desses sedimentos, assinale a afirmativa correta.",
+"q": "Os fundos oceânicos são regiões cobertas por sedimentos cuja espessura varia de alguns milímetros a centenas de metros, à exceção feita nas áreas próximas às cristas de cadeias meio‐oceânicas.\nQuanto à origem desses sedimentos, assinale a afirmativa correta.",
 "o": [
 "Terrígenos, biogênicos, autigênicos e vulcanogênicos",
-"Terrígenos, biogênicos, autigênicos, cosmogênicos e vulcano‐ gênicos.",
+"Terrígenos, biogênicos, autigênicos, cosmogênicos e vulcano‐gênicos.",
 "Terrígenos, biogênicos, cosmogênicos e vulcanogênicos",
 "Terrígenos, biogênicos, autigênicos e cosmogênicos",
 "Terrígenos, autigênicos, cosmogênicos e vulcanogênicos."
@@ -5881,7 +5986,8 @@
 "Destacar a magnitude do problema por meio da indicação de números alarmantes.",
 "Prender a atenção dos leitores, despertando seu interesse pelo lado afetivo do problema citado.",
 "Indicar implicitamente a corrupção como fonte auxiliadora dos desastres ocorridos nessas duas últimas décadas."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "O segundo período do segmento do texto funciona como",
@@ -5891,7 +5997,8 @@
 "detalhamento da informação citada no primeiro período, com esclarecimento de casos diversos de prejuízos.",
 "consequência dos desastres naturais aludidos no Atlas dos Desastres Naturais do Brasil.",
 "exemplificação de alguns tipos de desastres, mostrando que tais problemas afetam igualmente todas as classes."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "Nesse segmento do texto, as palavras ou expressões que estabelecem coesão referencial com termos anteriores são",
@@ -5901,7 +6008,8 @@
 "mais de 6 milhões – cerca de 480 mil – quase 3,5 mil.",
 "por – como – mais de – após.",
 "destas – os mesmos."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "Sobre as expressões que envolvem numerais nesse segmento do texto, assinale a afirmativa incorreta.",
@@ -5911,7 +6019,8 @@
 "Mais de 6 milhões – quantidade pouco ou muito superior a 6 milhões, mas inferior a 7 milhões.",
 "Cerca de 480 mil – quantidade superior ou inferior a 480 mil, tomada de forma aproximada.",
 "Quase 3,5 mil – quantidade pouco inferior ou superior a 3,5 mil."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "“Desastres como o de Petrópolis, que resultaram em dezenas de óbitos, não existem em um vácuo”.\nCom esse período o autor do texto quer antecipar que",
@@ -5921,7 +6030,8 @@
 "as ocorrências de Petrópolis só alcançaram gravidade em função de terem atingido pessoas de classes mais abastadas.",
 "os desastres da cidade de Petrópolis envolvem fatores diversos, pertinentes a espaços naturais e sociais.",
 "as responsabilidades pelos desastres de Petrópolis devem ser"
-]
+],
+"pg": 2
 },
 "6": {
 "q": "“A redução de riscos de desastres deve hoje constituir o cerne da política brasileira para os desastres. Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”.\nCom relação aos componentes desse segmento do texto é correto afirmar que",
@@ -5931,7 +6041,8 @@
 "a combinação “não só” / “mas também” tem valor adversativo.",
 "“o durante” e “os riscos” não são da mesma classe gramatical.",
 "“o antes” e “o depois” exemplificam advérbios transformados em adjetivos."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No segmento “Isto significa combinar um conjunto de políticas não só para o durante os riscos e situações de desastres, o que avançamos bem, mas também e principalmente para o antes e o depois dos mesmos”, há um erro de construção, por omissão da preposição EM antes de “o que avançamos bem” (no que avançamos bem).\nAssinale a alternativa que apresenta um erro no emprego da preposição antes de pronome relativo.",
@@ -5941,7 +6052,8 @@
 "Os problemas de que se ocuparam, dizem respeito aos reparos.",
 "Os perigos com que se depararam, são variados.",
 "As soluções por que lutaram, demoraram a chegar."
-]
+],
+"pg": 2
 },
 "11": {
 "q": "“Particularmente, após o desastre da Região Serrana (RJ) em 2011, uma série de iniciativas importantes ocorreu”. Nesse período, a forma verbal “ocorreu” concorda com o núcleo do sujeito “série”.\nAssinale a alternativa em que há dupla possibilidade de concordância verbal.",
@@ -5961,7 +6073,8 @@
 "uma consequência.",
 "uma conclusão.",
 "uma concessão."
-]
+],
+"pg": 3
 },
 "31": {
 "q": "Nos termos do Decreto n. 2.479/79, (Regulamento do Estatuto dos Funcionários Públicos Civis do Poder Executivo do Estado do Rio de Janeiro), a investidura do servidor em cargo em comissão ocorrerá com a posse.\nSe a posse do respectivo servidor não se verificar no prazo de 30 (trinta) dias, contados da publicação do ato de provimento, o referido diploma legal prevê, para a hipótese, a seguinte consequência jurídica:",
@@ -6011,7 +6124,8 @@
 "Taxatividade.",
 "Tipicidade aberta.",
 "Discricionariedade."
-]
+],
+"pg": 7
 },
 "36": {
 "q": "Sobre a estrutura do Instituto Estadual do Ambiente – INEA, instituído pela Lei Estadual n. 5.101/07, que dispõe sobre sua criação e dá outras providências, assinale a afirmativa incorreta.",
@@ -6362,7 +6476,8 @@
 "Os problemas com que nos deparamos, são os de sempre.",
 "Os argumentos a que nos opomos, são falsos.",
 "As soluções com que sugerimos, não foram aceitas."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "Ao dizer que a crise que o país atravessa tem três componentes “articulados”, o autor do texto quer dizer que tais componentes",
@@ -6372,7 +6487,8 @@
 "se originaram de um plano subversivo.",
 "foram criados pelas autoridades.",
 "se formaram lenta e progressivamente."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“A sociedade quer transporte, saúde e educação de qualidade”\nAssinale a alternativa que indica o comentário correto sobre os componentes dessa frase.",
@@ -6392,7 +6508,8 @@
 "Nas ruas, a sociedade não pediu reforma política.",
 "A sociedade não pediu reforma política nas ruas.",
 "Nas ruas, a reforma política não foi pedida pela sociedade."
-]
+],
+"pg": 3
 },
 "10": {
 "q": "Assinale a alternativa que apresenta o segmento que pode ser considerado, implicitamente, como um elogio ao governo atual.",
@@ -6402,7 +6519,8 @@
 "“A sociedade quer estabilidade econômica: para a percepção do cidadão comum, os 20 centavos pesaram como mais um sinal de que a economia está saindo do controle”.",
 "“A percepção do aumento da inflação é crescente em todas as classes sociais”.",
 "“...já que não há discurso ou propaganda que camufle a corrosão do poder de compra das pessoas, sobretudo daquelas recentemente incorporadas à economia formal”."
-]
+],
+"pg": 3
 },
 "16": {
 "q": "Em certo ano, não bissexto, a terça‐feira de carnaval caiu no dia 1º de março.\nNesse ano, o dia 1º de janeiro caiu em",
@@ -6599,7 +6717,7 @@
 "o": [
 "A classificação da despesa pública deixou de ser institucional funcional programática e passou a ser funcional e por programas.",
 "A Lei de Diretrizes Orçamentárias passou a apresentar os anexos de riscos fiscais e de metas fiscais.",
-"A elaboração de plano plurianual, abrangendo as despesas de capital e demais programas de duração continuada, tornou‐ se obrigatória.",
+"A elaboração de plano plurianual, abrangendo as despesas de capital e demais programas de duração continuada, tornou‐se obrigatória.",
 "Os gastos com pessoal e o endividamento público ao cálculo da receita corrente líquida nos últimos 12 (doze) meses são limitados.",
 "A inscrição de restos a pagar, determinando o cancelamento dos não processados em razão de não representarem fato gerador por competência do período, é limitada."
 ]
@@ -6624,7 +6742,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -6634,17 +6753,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -6654,7 +6775,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -6674,7 +6796,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -6684,7 +6807,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -6694,7 +6818,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 4
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -6704,7 +6829,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 4
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -6714,7 +6840,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 3
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -6886,7 +7013,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -6896,17 +7024,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -6916,7 +7046,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -6936,7 +7067,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 2
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -6946,7 +7078,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 2
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -6956,7 +7089,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 3
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -6966,7 +7100,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 3
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -6976,7 +7111,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 2
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -7113,9 +7249,9 @@
 "o": [
 "o superávit financeiro do ano anterior.",
 "o excesso de arrecadação corrente.",
-"o remanejamento de créditos orçamentários e extra‐ orçamentários.",
+"o remanejamento de créditos orçamentários e extra‐orçamentários.",
 "a anulação total ou parcial de créditos aprovados na LOA.",
-"a taxa de incremento calculada a para projeção de excesso de arrecadação."
+"a taxa de incremento calculada apara projeção de excesso de arrecadação."
 ]
 },
 "54": {
@@ -7228,7 +7364,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -7238,17 +7375,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -7258,7 +7397,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -7278,7 +7418,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -7288,7 +7429,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -7298,7 +7440,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 4
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -7308,7 +7451,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 4
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -7318,7 +7462,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 3
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -7440,7 +7585,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -7450,17 +7596,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -7470,7 +7618,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -7490,7 +7639,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 2
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -7500,7 +7650,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 2
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -7510,7 +7661,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 3
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -7520,7 +7672,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 3
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -7530,7 +7683,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 2
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -7703,7 +7857,7 @@
 ]
 },
 "53": {
-"q": "A maioria dos países desenvolve ações para que as energias alternativas e renováveis tenham participação significativa em suas matrizes energéticas.\nA esse respeito, analise as afirmativas a seguir.\nI. A biomassa é qualquer matéria orgânica que pode ser transformada em energia mecânica, térmica ou elétrica.\nII. A energia da biomassa é obtida pela transformação de produtos de origem animal e vegetal para a produção de energia calorífica e elétrica.\nIII. Os biocombustíveis derivados de matéria‐prima biológica incluem o bioetanol e o biodiesel. O etanol é produzido a partir de insumos economicamente viáveis como a cana‐de‐ açúcar e o milho.\nAssinale:",
+"q": "A maioria dos países desenvolve ações para que as energias alternativas e renováveis tenham participação significativa em suas matrizes energéticas.\nA esse respeito, analise as afirmativas a seguir.\nI. A biomassa é qualquer matéria orgânica que pode ser transformada em energia mecânica, térmica ou elétrica.\nII. A energia da biomassa é obtida pela transformação de produtos de origem animal e vegetal para a produção de energia calorífica e elétrica.\nIII. Os biocombustíveis derivados de matéria‐prima biológica incluem o bioetanol e o biodiesel. O etanol é produzido a partir de insumos economicamente viáveis como a cana‐de‐açúcar e o milho.\nAssinale:",
 "o": [
 "se somente a afirmativa III estiver correta.",
 "se somente as afirmativas I e II estiverem correta.",
@@ -7832,7 +7986,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 7
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -7842,17 +7997,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 7
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 7
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -7862,7 +8019,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 7
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -7882,7 +8040,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 7
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -7892,7 +8051,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 7
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -7902,7 +8062,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 8
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -7912,7 +8073,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 8
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -7922,7 +8084,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 7
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -8084,7 +8247,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 2
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -8094,17 +8258,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 2
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 2
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -8114,7 +8280,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 2
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -8134,7 +8301,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 2
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -8144,7 +8312,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 2
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -8154,7 +8323,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 3
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -8164,7 +8334,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 3
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -8174,7 +8345,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 2
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -8381,7 +8553,7 @@
 "o": [
 "As rochas semipermeáveis e porosas, como os siltitos e arenitos muito argilosos, comportam‐se como aquicludes.",
 "O aquiclude pode conter água em quantidade significativa, mas não consegue transmiti‐la em condições naturais.",
-"Argilitos e folhelhos, por serem praticamente impermeáveis, funcionam com a quitar dos.",
+"Argilitos e folhelhos, por serem praticamente impermeáveis, funcionam com aquitardos.",
 "A presença de folhelhos e margas em calcários e dolomitos pode ser condição favorável para sua classificação como aquífero em profundidade.",
 "O aquitardo não permite a ocorrência de drenança."
 ]
@@ -8396,7 +8568,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -8406,17 +8579,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -8426,7 +8601,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -8446,7 +8622,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -8456,7 +8633,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -8466,7 +8644,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 4
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -8476,7 +8655,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 4
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -8486,7 +8666,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 3
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -8739,7 +8920,8 @@
 "valorizar a vida.",
 "acreditar na vida após a morte.",
 "envelhecer com dignidade."
-]
+],
+"pg": 3
 },
 "2": {
 "q": "“Há dúvidas, claro.”\nA presença da expressão “claro” indica que",
@@ -8749,17 +8931,19 @@
 "as verdades humanas são sempre passíveis de incertezas.",
 "o conhecimento humano é sempre verdadeiro.",
 "a opinião do autor do texto contraria a opinião geral."
-]
+],
+"pg": 3
 },
 "3": {
 "q": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\nNesse segmento há um reparo quanto à construção do texto, que é",
 "o": [
 "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
-"O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+"O emprego de dois pontos após a forma verbal “consolemo‐nos” é inadequado, já que não há qualquer enumeração a seguir.",
 "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
 "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
 "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
-]
+],
+"pg": 3
 },
 "4": {
 "q": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\nInfere‐se desse segmento do primeiro parágrafo que",
@@ -8769,7 +8953,8 @@
 "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
 "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
 "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
-]
+],
+"pg": 3
 },
 "5": {
 "q": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
@@ -8789,7 +8974,8 @@
 "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
 "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
 "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
-]
+],
+"pg": 3
 },
 "7": {
 "q": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
@@ -8799,7 +8985,8 @@
 "o fato de já ter experimentado a velhice, dada sua idade avançada.",
 "os problemas de vandalismo, presentes nas recentes passeatas.",
 "a insegurança da saúde por que passam todas as pessoas idosas."
-]
+],
+"pg": 3
 },
 "8": {
 "q": "No texto, o fato de o vocábulo milagre aparecer entre aspas significa que o termo está empregado em sentido",
@@ -8809,7 +8996,8 @@
 "regional.",
 "religioso.",
 "irônico."
-]
+],
+"pg": 4
 },
 "9": {
 "q": "Assinale a frase do texto que não apresenta um marcador que denota a participação opinativa do autor.",
@@ -8819,7 +9007,8 @@
 "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
 "“Havia, sim, não havia era investigação pra valer”.",
 "“Ao contrário da morte, de uma ditadura se volta,...”."
-]
+],
+"pg": 4
 },
 "12": {
 "q": "Assinale a alternativa que indica o segmento que não mostra nenhuma ideia comparativa.",
@@ -8829,7 +9018,8 @@
 "“...e sabemos muito bem como ela é”.",
 "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
 "“...o país estaria melhor sem esses dirigentes...”."
-]
+],
+"pg": 3
 },
 "13": {
 "q": "Assinale a alternativa que indica a palavra que não apresenta qualquer prefixo ou sufixo.",
@@ -9011,7 +9201,8 @@
 "felodipina;",
 "propranolol;",
 "telmisartan."
-]
+],
+"pg": 8
 }
 },
 "f-tjscservidor24-922e7": {
