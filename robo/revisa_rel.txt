@@ -1,47 +1,45 @@
-vale: 25 de 447329
+vale: 24 de 447529
+3 Conhecimentos específicos > Língua Portuguesa
 3 Arquitetura e Urbanismo > Tecnologia da Informação
-2 Engenharia Mecânica > Engenharia Elétrica
-2 Conhecimentos específicos > Engenharia Elétrica
 2 Engenharia Civil > Engenharia Elétrica
-1 Direito Constitucional > Direito Administrativo
+1 Letras > Língua Portuguesa
+1 Informática > Odontologia
+1 Contabilidade > Direito Administrativo
 1 Medicina > Direito Administrativo
 1 Disciplina em conferência > Enfermagem
 1 Disciplina em conferência > Contabilidade
 1 Comunicação Social > Direito Administrativo
 1 Pedagogia > Direito Administrativo
-1 Terapia Ocupacional > Contabilidade
-1 Fisioterapia > Contabilidade
-1 Odontologia > Contabilidade
-1 Pedagogia > Contabilidade
-1 Nutrição > Contabilidade
-1 Fonoaudiologia > Contabilidade
-1 Psicologia > Contabilidade
-1 Medicina > Contabilidade
+1 Engenharia Mecânica > Engenharia Elétrica
+1 Farmácia > Língua Portuguesa
+1 Enfermagem > Língua Portuguesa
+1 Medicina > Língua Portuguesa
+1 Engenharia de Segurança do Trabalho > Língua Portuguesa
 1 Conhecimentos específicos > Tecnologia da Informação
 1 Língua Portuguesa > Engenharia Elétrica
+1 Informática > Tecnologia da Informação
 
-a-pc-ro-22-c5-2 #73 | Medicina > Direito Administrativo 0.91 | ' Quando a administração, após o devido processo administrativo, aplica penalidade a um servidor, ela o faz em razão do poder hierárquico. regulamentar. disciplinar. vinculado. discricionário.'
-a-cprm-13-c16 #108 | Conhecimentos específicos > Tecnologia da Informação 1.00 | 'Em relação à NBR ISO/IEC n.º 27.002/2005, julgue os itens subsequentes. A proteção de dados e a privacidade de informações pessoais, a proteção de registros organizacionais e a definição e a implementação de uma política de segura'
-f-ebserh24-3-60362 #15 | Pedagogia > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-f-ebserh24-3-09723 #15 | Terapia Ocupacional > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-f-ebserh24-3-dc7f6 #15 | Psicologia > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-f-mpu2025-e54d9 #67 | Engenharia Mecânica > Engenharia Elétrica 0.91 | ' Um circuito RLC em série apresenta os seguintes componentes:\n• resistor, R = 30 Ω;\n• indutor, L = 0,3 H;\n• capacitor, C = 11,1 μF.\nAdotando π = 3, se a fonte de tensão alternada tem uma frequência f = 60 Hz, a reatância indutiva '
+i-0024-2052 #10 | Enfermagem > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Indicar a elipse do verbo anteriormente mencionado. Isolar o sujeit'
+a-fub-22-c17 #111 | Contabilidade > Direito Administrativo 0.94 | 'Julgue os seguintes itens, com base no Decreto n.º 7.892/2013. Desde que devidamente justificada a vantagem, a ata de registro de preços, durante sua vigência, poderá ser utilizada por qualquer órgão ou entidade da administração p'
+i-0024-2049 #10 | Conhecimentos específicos > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Indicar a elipse do verbo anteriormente mencionado. Separar element'
+i-0024-2070 #10 | Engenharia de Segurança do Trabalho > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Isolar o sujeito da oração principal. Indicar a elipse do verbo ant'
+i-0024-2035 #10 | Conhecimentos específicos > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Separar elementos de uma enumeração. Marcar a intercalação de uma o'
+f-smacanaacarajas24-ff784 #43 | Informática > Odontologia 0.90 | ' O Cirurgião-Dentista deve saber interpretar corretamente os exames radiográficos para identificar possíveis alterações da normalidade. Em uma radiografia periapical, a fina cortical óssea que aparece como uma linha radiopaca cont'
+i-0024-2018 #10 | Conhecimentos específicos > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Separar elementos de uma enumeração. Indicar a elipse do verbo ante'
 a-cnpq-23-c2 #83 | Arquitetura e Urbanismo > Tecnologia da Informação 0.94 | 'Julgue os itens subsecutivos, com relação a requisitos e componentes de software. No desenvolvimento de um sistema, arquitetura e design são considerados como sinônimos, possuindo os mesmos objetivos de qualidade e comportamento.'
-a-petrobras-23-ntj-c13 #98 | Conhecimentos específicos > Engenharia Elétrica 0.91 | 'Com relação a eletrotécnica, julgue os itens subsequentes. O fator de potência é a relação entre a potência ativa e a potência aparente em um circuito elétrico.'
-a-pref-cachoeiro-24-guarda-5f33a #33 | Direito Constitucional > Direito Administrativo 0.98 | 'Julgue os itens seguintes, relacionados à administração pública direta e indireta, às disposições constitucionais aplicáveis aos agentes públicos e à responsabilidade civil do Estado. Servidor público comissionado é aquele que se '
+a-cprm-13-c16 #108 | Conhecimentos específicos > Tecnologia da Informação 1.00 | 'Em relação à NBR ISO/IEC n.º 27.002/2005, julgue os itens subsequentes. A proteção de dados e a privacidade de informações pessoais, a proteção de registros organizacionais e a definição e a implementação de uma política de segura'
+f-smacanaacarajas24-09aa0 #49 | Letras > Língua Portuguesa 0.94 | ' Assinale a opção que apresenta a frase em que o adjetivo sublinhado mostra uma função sintática diferente das demais. Um rosto bonito altera-se depressa. Um homem belo é um homem insignificante. Por fora bela viola, por dentro pã'
+a-unipampa-13-edcc3 #77 | Engenharia Civil > Engenharia Elétrica 0.99 | 'Ao dimensionar os condutores e os dispositivos de proteção de um circuito trifásico que alimenta motor de indução trifásico, o técnico, para a proteção do circuito, optou por fusíveis e relés térmicos. A respeito dessa situação, j'
+i-0024-2021 #10 | Farmácia > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Marcar a intercalação de uma oração explicativa. Indicar a elipse d'
+a-unipampa-13-edcc3 #79 | Engenharia Civil > Engenharia Elétrica 0.93 | 'Ao dimensionar os condutores e os dispositivos de proteção de um circuito trifásico que alimenta motor de indução trifásico, o técnico, para a proteção do circuito, optou por fusíveis e relés térmicos. A respeito dessa situação, j'
+a-telebras-13-c9 #56 | Informática > Tecnologia da Informação 0.91 | 'Com relação à arquitetura e protocolos para redes de transmissão de dados, julgue os itens subsequentes. Se em uma comunicação entre dois computadores que utilizam o protocolo TCP for identificado que a flag FIN foi enviada, haver'
+a-cnpq-23-c2 #115 | Arquitetura e Urbanismo > Tecnologia da Informação 0.98 | 'Em relação ao desenvolvimento guiado por teste (TDD), julgue os itens que se seguem. O TDD é uma tendência que enfatiza o projeto de casos de teste antes da criação do código fonte e se caracteriza como parte do modelo ágil de des'
+a-pc-ro-22-c5-2 #73 | Medicina > Direito Administrativo 0.92 | ' Quando a administração, após o devido processo administrativo, aplica penalidade a um servidor, ela o faz em razão do poder hierárquico. regulamentar. disciplinar. vinculado. discricionário.'
 f-aleto-1-115b0 #68 | Comunicação Social > Direito Administrativo 0.91 | ' Aline, servidora pública estadual, revelou segredo do qual se apropriou em razão do cargo que ocupa. A Administração Pública, ao tomar conhecimento do fato, instaurou procedimento administrativo disciplinar a fim de apurar a cond'
-f-ebserh24-3-f9ae4 #15 | Medicina > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-f-ebserh24-3-a33c3 #15 | Nutrição > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-f-cmsp23-1-83fdb #56 | Conhecimentos específicos > Engenharia Elétrica 0.90 | ' Um circuito elétrico alimenta uma carga pontual de 6,6kVA com uma tensão de 220V. O circuito possui uma queda de tensão de 10V/(A.km).\nPara que a queda de tensão seja de no máximo 3%, o comprimento do circuito não deve exceder a '
-a-tj-al-12-servidor-c7 #31 | Disciplina em conferência > Contabilidade 0.96 | ' Considerando os pronunciamentos do Comitê de Pronunciamentos Contábeis (CPC), a Lei n.º 6.404/1976, alterações posteriores dessa lei, a legislação complementar e os princípios fundamentais de contabilidade, assinale a opção corre'
-f-ebserh24-3-300f6 #15 | Fisioterapia > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-a-unipampa-13-edcc3 #77 | Engenharia Civil > Engenharia Elétrica 1.00 | 'Ao dimensionar os condutores e os dispositivos de proteção de um circuito trifásico que alimenta motor de indução trifásico, o técnico, para a proteção do circuito, optou por fusíveis e relés térmicos. A respeito dessa situação, j'
+a-tj-al-12-servidor-c7 #31 | Disciplina em conferência > Contabilidade 0.97 | ' Considerando os pronunciamentos do Comitê de Pronunciamentos Contábeis (CPC), a Lei n.º 6.404/1976, alterações posteriores dessa lei, a legislação complementar e os princípios fundamentais de contabilidade, assinale a opção corre'
 a-pref-estancia-21-se-c27 #26 | Disciplina em conferência > Enfermagem 0.92 | ' Cabe ao enfermeiro, privativamente, executar ações assistenciais de enfermagem. participar da programação da assistência de enfermagem. oferecer cuidados de enfermagem que exijam conhecimentos de base científica. realizar prevenç'
-f-ebserh24-3-58881 #15 | Odontologia > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-a-itaipu-23-c16 #37 | Engenharia Mecânica > Engenharia Elétrica 0.91 | ' Acerca de circuitos de corrente alternada, assinale a opção correta. Se o fator de potência de um sistema elétrico for igual a 0,5, então a potência aparente consumida por esse sistema será metade da potência ativa consumida por '
-a-dpf-13-administrativo-c6 #54 | Língua Portuguesa > Engenharia Elétrica 0.97 | 'Considerando o circuito acima, julgue os itens a seguir. No domínio da frequência, no regime permanente senoidal, ao se substituir a parte do circuito à esquerda de B por um modelo equivalente de Thévenin, a tensão equivalente de '
-f-aleto-1-7e9dd #68 | Pedagogia > Direito Administrativo 0.91 | ' Aline, servidora pública estadual, revelou segredo do qual se apropriou em razão do cargo que ocupa. A Administração Pública, ao tomar conhecimento do fato, instaurou procedimento administrativo disciplinar a fim de apurar a cond'
-f-ebserh24-3-c6f9e #15 | Fonoaudiologia > Contabilidade 0.92 | ' A Comissão de Ética da Ebserh (CEE) está encarregada de orientar e aconselhar sobre as questões éticas dos colaboradores da instituição, no tratamento com as pessoas e com o patrimônio público.\nA CEE é um órgão autônomo, de carát'
-a-unipampa-13-edcc3 #79 | Engenharia Civil > Engenharia Elétrica 0.94 | 'Ao dimensionar os condutores e os dispositivos de proteção de um circuito trifásico que alimenta motor de indução trifásico, o técnico, para a proteção do circuito, optou por fusíveis e relés térmicos. A respeito dessa situação, j'
+a-dpf-13-administrativo-c6 #54 | Língua Portuguesa > Engenharia Elétrica 0.98 | 'Considerando o circuito acima, julgue os itens a seguir. No domínio da frequência, no regime permanente senoidal, ao se substituir a parte do circuito à esquerda de B por um modelo equivalente de Thévenin, a tensão equivalente de '
 a-mcti-lna-23-tecnologista-c1 #3 | Arquitetura e Urbanismo > Tecnologia da Informação 0.93 | ' public class Main { public static void main(String[] args) { int x = 0;\nSystem.out.println("Resultado");\nwhile (x < 7) { if (x%2 != 1) { ++x;\ncontinue;\n} System.out.println(x);\n++x;\n} } } Considerando que o código precedente tenh'
-a-cnpq-23-c2 #115 | Arquitetura e Urbanismo > Tecnologia da Informação 0.97 | 'Em relação ao desenvolvimento guiado por teste (TDD), julgue os itens que se seguem. O TDD é uma tendência que enfatiza o projeto de casos de teste antes da criação do código fonte e se caracteriza como parte do modelo ágil de des'
+i-0024-2066 #10 | Medicina > Língua Portuguesa 0.92 | ' No trecho foram responsáveis por destruir mais do que indústrias, prédios públicos e produções agrícolas, a vírgula empregada após indústrias exerce a função de: Marcar a intercalação de uma oração explicativa. Isolar o sujeito d'
+f-aleto-1-7e9dd #68 | Pedagogia > Direito Administrativo 0.91 | ' Aline, servidora pública estadual, revelou segredo do qual se apropriou em razão do cargo que ocupa. A Administração Pública, ao tomar conhecimento do fato, instaurou procedimento administrativo disciplinar a fim de apurar a cond'
+f-mpu2025-e54d9 #67 | Engenharia Mecânica > Engenharia Elétrica 0.91 | ' Um circuito RLC em série apresenta os seguintes componentes:\n• resistor, R = 30 Ω;\n• indutor, L = 0,3 H;\n• capacitor, C = 11,1 μF.\nAdotando π = 3, se a fonte de tensão alternada tem uma frequência f = 60 Hz, a reatância indutiva '
