@@ -5,4 +5,4 @@ ERROS
 
 
 RELATO
-a-tre-ms-12-c2-2 {"im": 1, "q": 1}
+a-tre-ms-12-c2-2 {"novo": [70], "im": 1, "q": 1}

@@ -6,7 +6,7 @@
 9 saiu: alternativa
 4 saiu: fórmula partida
 1 saiu: enunciado cortado
-1 fórmula perdida
+1 à mão
 
 == palavras coladas
 f-pms2026-5986d #6 'o o vento, portanto sempre terei lugar para mais um. Segredos contados são leves como o vento, entretanto sempre terei lugar para mais um. Segredos contados são leves como o vento, já que sempre terei lugar para mais um.'
@@ -23,5 +23,3 @@ f-sesto26-29e28 #50 'lvendo mecanismos de compulsão e perda de controle. Padrã
 f-pms2026-6b596 #6 'o o vento, portanto sempre terei lugar para mais um. Segredos contados são leves como o vento, entretanto sempre terei lugar para mais um. Segredos contados são leves como o vento, já que sempre terei lugar para mais um.'
 f-inea13-cc642 #57 'ntar a temperabilidade do aço retardando a transformação da austenita. com a inclusão de não dissolvidas. com a utilização do elemento cobalto. com a granulação grosseira da austenita. com a heterogeneidade da austenita.'
 a-embrapa-24-o40000632 #81 's agrícolas, julgue os itens subsequentes. A integração-lavoura-pecuária-floresta (ILPF) e o manejo integrado de pragas e doenças são exemplos de tecnologias para obtenção de sistemas agrícolas intensivos e sustentáveis.'
-== fórmula perdida
-a-tre-ms-12-c2-2 #69 '8!) × (7!) / 2! × 2! × 3! 24 8 7 3 ⎛ ⎞ ⎛ ⎞ ⎛ ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 8 ⎠ ⎝ 7 ⎠ ⎝ 3 ⎠ ⎛ 8 ⎞ ⎛ 7 ⎞ ⎛ 3 ⎞ ⎛ 3 ⎞ ⎛ 3 ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 2 ⎠ ⎝ 2 ⎠ ⎝ 1 ⎠ ⎝ 1 ⎠ ⎝ 1 ⎠ ⎛ 9 ⎞ ⎛ 8 ⎞ ⎛ 7 ⎞ ⎜ ⎟ × ⎜ ⎟ × ⎜ ⎟ ⎝ 3 ⎠ ⎝ 2 ⎠ ⎝ 2 ⎠'
