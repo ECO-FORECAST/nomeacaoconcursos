@@ -1,34 +1,7 @@
 {
- "atualizado": "2026-12-31",
- "hora": "22:16",
+ "atualizado": "2027-01-01",
+ "hora": "06:58",
  "itens": [
-  {
-   "esf": "mun",
-   "uf": "SC",
-   "org": "Prefeitura de Ponte Serrada",
-   "de": "2026-11-30",
-   "ate": "2026-12-31",
-   "banca": "Instituto DOM",
-   "pag": "https://institutodom.com/informacoes/120/",
-   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf",
-   "tipo": "s",
-   "desde": "2026-12-27",
-   "id": "sc-prefeitura-de-ponte-serrada"
-  },
-  {
-   "esf": "mun",
-   "uf": "RS",
-   "org": "Prefeitura de Tapes",
-   "cargos": "Contador, professor, psicólogo, assistente social",
-   "de": "2026-12-02",
-   "ate": "2026-12-31",
-   "banca": "Legalle",
-   "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2580",
-   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2580/c607b8200801326bed14727b4b601764.pdf",
-   "tipo": "c",
-   "id": "rs-prefeitura-de-tapes",
-   "np": 39
-  },
   {
    "esf": "mun",
    "uf": "RS",
@@ -3654,6 +3627,18 @@
   },
   {
    "esf": "mun",
+   "uf": "SC",
+   "org": "Prefeitura de Ponte Serrada",
+   "de": "2026-11-30",
+   "ate": "2026-12-31",
+   "banca": "Instituto DOM",
+   "pag": "https://institutodom.com/informacoes/120/",
+   "ed": "https://anexos-r2.selecao.net.br/uploads/828/concursos/120/anexos/1adfcb76-d407-481b-9bcf-0580da965dce.pdf",
+   "tipo": "s",
+   "id": "sc-prefeitura-de-ponte-serrada"
+  },
+  {
+   "esf": "mun",
    "uf": "SP",
    "org": "Prefeitura de Santana de Parnaíba",
    "de": "2026-09-16",
@@ -3662,6 +3647,20 @@
    "pag": "https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp",
    "tipo": "s",
    "id": "sp-prefeitura-de-santana-de-parnaiba"
+  },
+  {
+   "esf": "mun",
+   "uf": "RS",
+   "org": "Prefeitura de Tapes",
+   "cargos": "Contador, professor, psicólogo, assistente social",
+   "de": "2026-12-02",
+   "ate": "2026-12-31",
+   "banca": "Legalle",
+   "pag": "https://portal.editais.legalleconcursos.com.br/edital/ver/2580",
+   "ed": "https://editais.legalleconcursos.com.br/arquivo.php?file=edital/1/2580/c607b8200801326bed14727b4b601764.pdf",
+   "tipo": "c",
+   "id": "rs-prefeitura-de-tapes",
+   "np": 39
   }
  ],
  "suspensos": [

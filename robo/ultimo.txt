@@ -1,5 +1,5 @@
-Rodou em 31/12/2026 22:16
-191 editais, 0 novos, 109 com link direto
+Rodou em 01/01/2027 06:58
+189 editais, 0 novos, 107 com link direto
 
 == Bancas
 CEPASF: 2
@@ -8,21 +8,16 @@ Cebraspe: 16 páginas
 Cebraspe: 36 páginas
 Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
-DOU: 4 dias, 0 editais abertos para leitura
+DOU: 5 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 1 edições com concurso, 0 para ler
+Diários municipais: 11 edições com concurso, 0 para ler
 Diários municipais: 3
-Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
-Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
 FUNVAPI: 7 endereços, 7 lidos, 7 aproveitados
 FURB: 6
 Facet: 2
-Fadesp: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Fundação de Amparo e Desenvolvimento da Pesquisa 2026 - FADESP FADESP - Fundação de Amparo e Desenvolvimento da Pesquisa Acessar o conteúdo 
 Fepese: 4 endereços, 2 lidos, 0 aproveitados
 Funcern: 26 endereços, 26 lidos, 1 aproveitados
 Fundep: 15 endereços, 14 lidos, 0 aproveitados
@@ -35,8 +30,8 @@ Império: 4
 Instituto AOCP: 0 endereços, 0 lidos, 0 aproveitados | a página mostrou: Instituto AOCP - Concursos Públicos Início Quem Somos Concursos Novos Concursos Inscrições Abertas Concursos em Andamento Resultado Disponív
 Instituto Avalia: 1 páginas
 Instituto Avalia: 2 páginas
-Instituto DOM: 7
-Instituto Mais: 46 endereços, 35 lidos, 27 aproveitados
+Instituto DOM: 6
+Instituto Mais: 45 endereços, 35 lidos, 28 aproveitados
 Instituto Unicampo: 58 endereços, 35 lidos, 0 aproveitados
 Legalle: 7
 MB Gestão Pública: 0
@@ -48,13 +43,13 @@ Versátil: 1
 página Comperve: 1
 página FAPERP: 10
 página FUNVAPI: 7
-página Fadesp: 0
+página Fadesp: FALHOU 500 Server Error: Internal Server Error for url: https://portalfadesp.org.br/
 página Fepese: 0
 página Funcern: 1
 página Fundep: 0
 página IESES: 0
 página Instituto AOCP: 0
-página Instituto Mais: 27
+página Instituto Mais: 28
 página Instituto Unicampo: 0
 página MS Concursos: 14
 página RBO: 0
@@ -67,7 +62,6 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 == Faltando (pista sem confirmação oficial)
 
 == Para conferir (não foram para o site por este dado)
-Câmara de Maxaranguape | no site: 2027-01-15, lido agora: 2026-12-26 | https://concursos.facetconcursos.com.br/informacoes/55/
 FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
@@ -155,6 +149,7 @@ FUNVAPI | Prefeitura de Caraubas | sem nível superior confirmado | https://funv
 FURB | Prefeitura de Porto Belo | sem nível superior confirmado | https://concursos.furb.br/concurso/590-prefeitura-municipal-de-porto-belo-processo-seletivo-edital
 Funcern | Prefeitura de Equador | encerrado | https://funcern.br/concursos/concurso-equador-2026/
 GL Consultoria | Câmara de Carmo da Cachoeira | sem nível superior confirmado | https://portal.glconsultoria.com.br/edital/ver/336
+Instituto Mais | Câmara de Boituva | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10651
 Instituto Mais | Prefeitura de Itapeva | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10657
 Instituto Mais | Prefeitura de Itapira | encerrado | https://www.institutomais.org.br/Concursos/Detalhe/10649
 Instituto Mais | Prefeitura de Itapira | sem nível superior confirmado | https://imais.org.br/concursos/detalhesconcurso/88
