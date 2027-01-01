@@ -58,6 +58,33 @@ CAB=re.compile(r'^\W*(CEBRASPE|CESPE)\b.*(Aplica|Edital)',re.I)
 TIT=re.compile(r'^\W*(PROVAS?( ESCRITAS?)?(\W+(OBJETIVAS?|PREAMBULAR(ES)?|SELETIVAS?|PRELIMINAR(ES)?|DE SELEÇÃO|P ?\d?))+|FASE (MATUTINA|VESPERTINA) OBJETIVA( P ?\d)?|CONHECIMENTOS (ESPEC[ÍI]FICOS|ESPECIALIZADOS|GERAIS|B[ÁA]SICOS|COMPLEMENTARES|I{1,3}))\W*$')
 COD=re.compile(r'^(?=(?:.*\d){7})[A-Z0-9_]{9,22}$')
 MEIO=set();EV=[];COLM=[]   # onde começa cada comando e cada item, e a caixa de cada coluna: servem para recortar a questão do caderno
+def meio(P,W):
+    """x que separa as duas colunas; quase sempre o meio da página, mas há caderno com a divisa deslocada"""
+    c=lambda x:sum(w[0]<x-1 and w[2]>x+1 for w in P);n=c(W/2)
+    if n<4:
+        d=sum(W/2-40<w[0]<W/2-6 and (w[0]+w[2])/2<W/2 for w in P)
+        if d<6:return W/2
+    X=[W/2+k for k in range(-45,46)];Q=[c(x) for x in X];b=(0,0);i=0
+    while i<len(Q):
+        k=i
+        while k<len(Q) and Q[k]==0:k+=1
+        if k-i>b[1]-b[0]:b=(i,k)
+        i=k+1
+    if b[1]-b[0]<5:return W/2
+    g=(X[b[0]]+X[b[1]-1])/2;L=linhas(P);dir=[min([w[0] for w in l if w[0]>g] or [0]) for _,l in L]
+    al=max((sum(abs(x-y)<2.5 for x in dir) for y in dir if y),default=0)          # a coluna da direita começa alinhada
+    dois=sum(any(w[2]<=g for w in l) and any(w[0]>=g for w in l) for _,l in L)
+    return g if al>=6 and dois>=12 and abs(g-W/2)>4 else W/2
+def mista(P,W):
+    """y onde a página deixa de ter duas colunas e passa a uma só; 0 quando não é o caso"""
+    F=[]
+    for y,l in linhas(P):
+        a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2];u=any(w[0]<W/2-3 and w[2]>W/2+3 for w in l)
+        F.append((min(w[1] for w in l),'u' if u or a and b and min(b)-max(a)<7 else 'd' if a and b else '.'))
+    d=[i for i,(y,k) in enumerate(F) if k=='d'];u=[i for i,(y,k) in enumerate(F) if k=='u']
+    if len(d)<8 or len(u)<6 or sum(i<max(d) for i in u)>1:return 0
+    i=next((i for i in u if i>max(d)),0)
+    return F[i][0]-1 if i and sum(j>=i for j in u)>=6 else 0
 def colunas(pdf):
     """Colunas do caderno, em ordem de leitura, a partir do título da prova. Primeiro procura o título entre traços; se não houver, aceita sem traços."""
     PE={}
@@ -83,14 +110,22 @@ def colunas(pdf):
             if not ok:continue
             P=[w for w in P if (w[1]+w[3])/2>y0]
             if P:cx=lambda C,a,b:COLM.append((C[0][5],max(a,min(w[0] for w in C)-7),b,max(yc,y0,0) or max(0,min(w[1] for w in C)-60),PE.get(C[0][5],99999)))
+            H=meio(P,W)
             V=[]
             for _,l in linhas(P):
-                a=[w[2] for w in l if (w[0]+w[2])/2<W/2];b=[w[0] for w in l if (w[0]+w[2])/2>=W/2]
+                a=[w[2] for w in l if (w[0]+w[2])/2<H];b=[w[0] for w in l if (w[0]+w[2])/2>=H]
                 if a and b:V.append(min(b)-max(a))
+            s=mista(P,2*H)          # duas colunas em cima e uma só embaixo: lê as de cima e depois a de baixo
+            if s:
+                A=[w for w in P if (w[1]+w[3])/2<s];B=[w for w in P if (w[1]+w[3])/2>=s]
+                for c in(0,1):
+                    C=[w for w in A if ((w[0]+w[2])/2>=H)==bool(c)]
+                    if C:o.append(linhas(C));cx(C,H+2 if c else 0,W if c else H-2);COLM[-1]=(*COLM[-1][:4],s-2)
+                o.append(linhas(B));cx(B,0,W);COLM[-1]=(*COLM[-1][:3],s-3,COLM[-1][4]);continue
             if V and sorted(V)[len(V)//2]<7:o.append(linhas(P));cx(P,0,W);continue   # página de uma coluna só
             for c in(0,1):
-                C=[w for w in P if ((w[0]+w[2])/2>=W/2)==bool(c)]
-                if C:o.append(linhas(C));cx(C,W/2+2 if c else 0,W if c else W/2-2)
+                C=[w for w in P if ((w[0]+w[2])/2>=H)==bool(c)]
+                if C:o.append(linhas(C));cx(C,H+2 if c else 0,W if c else H-2)
         if o:return o
     return []
 def seq(col,ci,fim):

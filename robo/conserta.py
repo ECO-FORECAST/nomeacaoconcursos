@@ -150,6 +150,9 @@ def pede():
                 if q.get('im') and q.get('o'):poe(a,q['n'],'alternativas do recorte')
         for n in MAO_.get(a,{}):
             if f'{a}#{n}@{MAO_[a][n]}' not in MF:poe(a,int(n),'à mão')
+        if L[a]['_k'] in 'amf':          # só tem o botão do caderno porque as alternativas são figura ou fórmula: agora dá para recortar
+            for q in I:
+                if q.get('pg') and not q.get('im') and q.get('o') and not all(x.strip() for x in q['o']) and q.get('m') not in LING and f"{a}#{q['n']}@v" not in MF:poe(a,q['n'],'à mão')
         for n in SA_.get(a,[]):
             if f'{a}#{n}' not in OKMAO:poe(a,n,'alternativas do recorte')
         cola=sum(bool(denso(q) or COLADAS.search(LS(q))) for q in I if not q.get('im'))>max(3,len(I)*.15)
@@ -329,7 +332,7 @@ def le(i,n):
                             if v:r.setdefault('olho',[]).append(x)
                         if v:tr=v;r.setdefault('alt',[]).append(x)
                         else:r.setdefault('semalt',[]).append(x)
-                        if m=='alternativas do recorte' and not v:continue
+                        if (m=='alternativas do recorte' or m=='à mão') and not v:continue
                     elif m=='alternativas do recorte' and x not in SA.get(a,[]):r['ok']=r.get('ok',0)+1;continue
                     if tr:
                         try:d=provas.imagem('/tmp/pdf.pdf',tr,f'{pasta}/{x}.webp')
@@ -359,7 +362,7 @@ def aplica():
     for f in glob.glob('saida/**/cons-*.txt',recursive=True):R.update(json.load(open(f)))
     N={os.path.basename(f)[5:-5]:{q['n']:q for q in json.load(open(f))['itens']} for f in glob.glob('saida/**/cons_*.json',recursive=True)}
     if not R and not N:return
-    MF=json.load(open('robo/conserta_mao.json')) if os.path.exists('robo/conserta_mao.json') else [];MO=json.load(open('robo/recorte_mao.json')) if os.path.exists('robo/recorte_mao.json') else {};MF=sorted({*MF,*(f"{a}#{n}@{MO.get(a,{}).get(n)}" for a in R if not R[a].get('e') for n,m in P.get(a,{}).items() if m=='à mão')});json.dump(MF,open('robo/conserta_mao.json','w'),indent=0)
+    MF=json.load(open('robo/conserta_mao.json')) if os.path.exists('robo/conserta_mao.json') else [];MO=json.load(open('robo/recorte_mao.json')) if os.path.exists('robo/recorte_mao.json') else {};MF=sorted({*MF,*(f"{a}#{n}@{MO.get(a,{}).get(n,'v')}" for a in R if not R[a].get('e') for n,m in P.get(a,{}).items() if m=='à mão')});json.dump(MF,open('robo/conserta_mao.json','w'),indent=0)
     LF=set(json.load(open('robo/conserta_linha.json'))) if os.path.exists('robo/conserta_linha.json') else set();LF|={a for a in R if 'fim da linha' in P.get(a,{}).values() and not R[a].get('e')};json.dump(sorted(LF),open('robo/conserta_linha.json','w'),indent=0)
     AP=set(json.load(open('robo/conserta_apara.json'))) if os.path.exists('robo/conserta_apara.json') else set();AP|={a for a in R if 'aparar o recorte' in P.get(a,{}).values() and not R[a].get('e')};json.dump(sorted(AP),open('robo/conserta_apara.json','w'),indent=0)
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {};LI=json.load(open('robo/pdf_limpo.json')) if os.path.exists('robo/pdf_limpo.json') else {};O=[];nv=tr=vt=0
