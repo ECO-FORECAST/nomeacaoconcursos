@@ -202,3 +202,5 @@ if __name__ == '__main__':
     gera()
 # inclui as provas do Verbena (30/12)
 # 31/12: refeito depois da limpeza das justificativas
+# 31/12 (tarde): símbolos soltos e cadernos sem espaço corrigidos
+# 01/01/2027: matérias revistas em bloco, recortes refeitos

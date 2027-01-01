@@ -219,7 +219,9 @@ def imagem(pdf,trechos,sai,cache={}):
     for pg,x0,y0,x1,y1 in trechos:
         if cache.get('de')!=pdf+str(os.path.getmtime(pdf)):cache.clear();cache['de']=pdf+str(os.path.getmtime(pdf))
         if pg not in cache:cache[pg]=Image.open(io.BytesIO(subprocess.run(['pdftoppm','-r',str(D),'-gray','-f',str(pg),'-l',str(pg),pdf],capture_output=True).stdout)).convert('L')
-        im=cache[pg];im=im.crop((int(x0*z),int(max(0,y0)*z),int(min(x1*z,im.width)),int(min(y1*z,im.height-24*z))))
+        im=cache[pg]
+        if x1-x0<8 or y1-y0<4 or y0*z>=im.height-24*z:continue
+        im=im.crop((int(x0*z),int(max(0,y0)*z),int(min(x1*z,im.width)),int(min(y1*z,im.height-24*z))))
         if im.width<20 or im.height<8:continue
         bb=ImageOps.invert(im).point(lambda v:255 if v>60 else 0).getbbox()
         if bb:L.append(im.crop((0,max(0,bb[1]-3),im.width,min(im.height,bb[3]+4))))

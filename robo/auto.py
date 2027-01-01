@@ -90,7 +90,7 @@ def antigos(ja):
             while v and re.fullmatch(r'[-–A-Z]{1,2}',v[-1]) and v[-1] not in('II',):v=v[:-1]
             J[h]=dict(eventoNomeCompleto=' '.join(v).strip(' –-'),eventoNomeAbreviado=h,eventoAno=a,arquivosGabarito=A,eventoCargos=[],antigo=1)
     return J
-RELE={'a-pc-df-24-adm-c17':1,'a-sesa-es-13-c70':1,'a-tj-ro-2012-c15':1,'a-tj-ro-2012-c14':1,'a-tre-ms-12-c2-2':1}          # provas a ler de novo com o leitor de colunas corrigido (subir o número repete)
+RELE={'a-pc-df-24-adm-c17':1,'a-sesa-es-13-c70':1,'a-tj-ro-2012-c15':1,'a-tj-ro-2012-c14':1,'a-tre-ms-12-c2-2':2}          # provas a ler de novo com o leitor de colunas corrigido (subir o número repete)
 def refaz(FE):
     """leitura que falhou com a regra antiga: tenta outra vez com a segunda leitura"""
     for a in RELE:
