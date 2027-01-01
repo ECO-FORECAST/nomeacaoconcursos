@@ -42,7 +42,7 @@ def camadas(pdf,rel):
     C=[];G=[]
     with pdfplumber.open(pdf) as d:
         for p in d.pages:
-            G+=[(p.page_number,g['x0'],g['top'],g['x1'],g['bottom'],k) for k,L in(('im',p.images),('cv',p.curves),('li',p.lines+p.rects)) for g in L if g['x1']-g['x0']<p.width*.8 or k=='im']
+            G+=[(p.page_number,g['x0'],g['top'],g['x1'],g['bottom'],k) for k,L in(('im',p.images),('cv',p.curves),('li',p.lines+p.rects)) for g in L if (g['x1']-g['x0']<p.width*.8 or k=='im') and (k=='li' or g['x1']-g['x0']>14 and g['bottom']-g['top']>6)]
             C+=[(c['text'],c['x0'],c['x1'],c['top'],c['size'] or 1,c['fontname'],p.page_number) for c in p.chars];p.close()
     it=[];e=False
     for i,c in enumerate(C):
@@ -63,6 +63,31 @@ def camadas(pdf,rel):
                 if w<9 and (c[1]-b[1])/b[4]-w>lim:e=True
             it.append((c[0],e));e=False
         poe(nome,it)
+    PG_=defaultdict(list)
+    for c in C:PG_[c[6]].append(c)
+    it=[];CO=[]
+    for pg in sorted(PG_):
+        LN=[]
+        for c in sorted(PG_[pg],key=lambda c:c[3]+c[4]):
+            b=c[3]+c[4]
+            if LN and abs(LN[-1][0]-b)<2.2:LN[-1][1].append(c)
+            else:LN.append([b,[c]])
+        SG=[]
+        for b,l in LN:
+            l.sort(key=lambda c:c[1]);a=[l[0]]
+            for c in l[1:]:
+                if c[1]-a[-1][2]>14:SG.append((a[0][1]>290,b,a));a=[c]
+                else:a.append(c)
+            SG.append((a[0][1]>290,b,a))
+        for _,_,l in sorted(SG,key=lambda x:x[:2]):
+            e=False;ult=None
+            for c in l:
+                if c[0].isspace():e=True;continue
+                if ult and not e:
+                    w=min(AD.get((ult[5],ult[0]),9),(ult[2]-ult[1])/ult[4] if ult[2]>ult[1] else 9)
+                    if w<9 and (c[1]-ult[1])/ult[4]-w>.14:e=True
+                it.append((c[0],e));CO.append(c);e=False;ult=c
+    poe('geo',it);O['_co']=CO
     return O,C,G
 def casa(T,S,F):
     """põe em T os espaços que a página mostra; devolve (texto, quantas letras não achou)"""
@@ -138,7 +163,7 @@ def prova(x):
     try:
         if f['_k']=='f':import fgv;b=fgv.pega(f['pdf'])
         else:b=auto.pega(f['pdf'],90)
-        open(pdf,'wb').write(b);O,C,G=camadas(pdf,rel);SP=ig(''.join(c[0] if len(c[0])==1 else c[0][:1] for c in C if not c[0].isspace()));CC=[c for c in C if not c[0].isspace()]
+        open(pdf,'wb').write(b);O,C,G=camadas(pdf,rel);SP=ig(''.join(c[0] if len(c[0])==1 else c[0][:1] for c in C if not c[0].isspace()));CC=[c for c in C if not c[0].isspace()];CO=O.pop('_co');SO=ig(''.join(c[0][:1] for c in CO))
     except Exception as e:return a,{},[f'{a}: {len(Q)} questões, erro {e!r}'[:300]],MT
     for q in Q:
         try:
@@ -184,20 +209,20 @@ def prova(x):
             if nao:p.append(f'não achou {nao}')
             u={**{k:v for k,v in q.items() if k not in('im','k','gj','tv')},**z};y=conserta.suspeita(u,a[0])
             if y:p.append('suspeita: '+y)
-            cx=caixa(q,SP,CC,G);ex=bool(EXATA.search(q.get('m') or ''))
+            cx=caixa(q,SP,CC,G) or caixa(q,SO,CO,G);ex=bool(EXATA.search(q.get('m') or ''))
             if cx is None:p.append('sem posição')
             else:
                 if cx[0]&({'im','cv','li'} if ex else {'im','cv'}):p.append('desenho')
                 if cx[1]>28:p.append(f'sobra {cx[1]}')
             if ex:p.append('exata')
-            w1=[w for w in PAL.findall(re.sub(r'\([A-Za-z]\)','',conserta.LS(z))) if len(w)==1 and w in 'bcdfghjklmnpqrstuvwxyz']
+            w1=[w for w in PAL.findall(re.sub(r'\([A-Za-z]\)|\d\s*[a-zA-Z°]{1,3}\b'+(r'|\by\b' if len(re.findall(r'\b(?:el|los|las|del|una|en)\b',conserta.LS(z)))>2 else ''),'',conserta.LS(z))) if len(w)==1 and w in 'bcdfghjklmnpqrstuvwxyz']
             if len(w1)>2:p.append('soltas')
             zz=conserta.LS(z)
             if re.search(r"[=<>×÷√∑∫≤≥≠±∈∀∃$^_{}\[\]|\\∧∨→↔¬#*]|(?<![\wà-ÿ”\x22’)])!\s*[\w(]|\b10[-–]\d|\b[fgFP]\s?\(|\d[a-z]\d",re.sub(r'R\$|US\$|_{3,}|\[\.\.\.\]|\(\.\.\.\)','',zz)):p.append('conta')
             if re.search(r'\(\s{1,4}\)',zz) or re.search(r'\b(?:Relacione|Associe|Correlacione|Numere|coluna)\b',zz,re.I):p.append('colunas')
             if re.search(r'(?<!\w)(?:eo|oe|ea|ae|aa|oo|eos|eas|edo|eda|doe|dae|dea|deo|ede|eem|ese|oque|eque)(?!\w)',zz):p.append('resto grudado')
             if a[0]=='a' and not q.get('o') and len(re.sub(r'CONHECIMENTOS|[A-ZÀ-Ý]{4,}|\W','',q.get('tx') or ''))<12:p.append('sem comando')
-            if re.search(r'figura|imagem|gr[áa]fico|charge|tirinha|quadrinho|mapa\b|tabela|quadro (?:a|ab|ac|s)|fluxograma|diagrama|código|foto\b|fotografia|desenho',zz,re.I):p.append('figura')
+            if re.search(r'figura|imagem|gr[áa]fico|charge|tirinha|quadrinho|mapa\b|tabela|quadro (?:a|ab|ac|s)|fluxograma|diagrama|código|foto\b|fotografia|desenho',re.sub(r'figuras? de linguagem|c[óo]digos? (?:de|penal|civil|tribut|florestal|do)|c[óo]digo de [ée]tica|desenhou?\b','',zz,flags=re.I),re.I):p.append('figura')
             lx=[w for w in r if not re.fullmatch(r"[a-zà-ÿ]{5,18}(?:-[a-zà-ÿ]+)*",w.lower())]
             if lx:p.append('palavra estranha')
             M={kp(y) for y in p};RUIM={'LETRA MUDOU','alternativa vazia','destaque','figura','fórmula','desenho','sobra','sem posição','soltas','conta','colunas','resto grudado','sem comando','palavra estranha'}
@@ -207,8 +232,10 @@ def prova(x):
                 m=re.search(r'\btexto (\d+[A-Z]\d*(?:-[IVX]+)?)',zz);h=SP.find('Texto'+ig(m[1])) if m else -1
                 if h<0 and q['n']<=20 and a[0]=='f':
                     g=re.search(r'Atenção:?|Texto(?:I|1)?(?=[A-Z“"])|L[ÍI]NGUAPORTUGUESA|CONHECIMENTOSB[ÁA]SICOS',SP[2500:]);h=g.start()+2500 if g else -1
-                if h<0:h=SP.find(ig(NU(q['q']))[:14])
                 if h>=0:pg=CC[h][6]
+                else:
+                    h=SO.find(ig(NU(q['q']))[:14])
+                    if h>=0:pg=CO[h][6]
             R[q['n']]={**z,'ok':int(okk),'pgn':pg,'p':p,'dv':dv,'nq':len(Q),'m':q.get('m'),'pg':pg,'pg0':q.get('pg')};rr+=bool(p);MT.update({re.sub(r':.*|\d+','',y) for y in p})
         except Exception as e:rel.append(f'{a}#{q["n"]} {e!r}'[:200])
     rel.append(f'{a}: {len(Q)} questões, {rr} a olhar, {dict(mc)}, {len(C)} letras, {time.time()-t0:.0f} s');print(rel[-1],flush=True)
@@ -224,6 +251,10 @@ def main():
             if r:R[a]=r
             rel+=l;MT.update(m)
     rel.insert(1,str(dict(MT))+f' em {sum(map(len,R.values()))} questões, {time.time()-T0:.0f} s')
-    OK={a:{n:{k:z[k] for k in('tx','q','o','pg') if z.get(k)} for n,z in D.items() if z['ok']} for a,D in sorted(R.items())};OK={a:D for a,D in OK.items() if D};rel.insert(1,f'{sum(map(len,OK.values()))} aprovadas em {len(OK)} provas')
+    OK={a:{n:{k:z[k] for k in('tx','q','o','pg') if z.get(k)} for n,z in D.items() if z['ok']} for a,D in sorted(R.items())};OK={a:D for a,D in OK.items() if D};VE=json.load(open('robo/espaco_ok.json')) if os.path.exists('robo/espaco_ok.json') else {};NO=sum(map(len,OK.values()))
+    json.dump({a:sorted(D) for a,D in OK.items()},open('robo/espaco_novas.json','w'))
+    for a,D in VE.items():OK[a]={**{int(n):z for n,z in D.items() if int(n) not in R.get(a,{})},**OK.get(a,{})}
+    OK={a:D for a,D in OK.items() if D};rel.insert(1,f'{NO} novas nesta passada')
+    rel.insert(1,f'{sum(map(len,OK.values()))} aprovadas em {len(OK)} provas')
     json.dump(OK,open('robo/espaco_ok.json','w'),ensure_ascii=False,indent=0);json.dump(R,open('robo/espaco.json','w'),ensure_ascii=False,indent=0);open('robo/espaco_rel.txt','w').write('\n'.join(rel));print('\n'.join(rel)[:3000])
 if __name__=='__main__':main()
