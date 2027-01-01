@@ -1,6 +1,7 @@
-7 provas do site com algo a olhar
+8 provas do site com algo a olhar
 8 imagem sem todas as alternativas
 3 sem o recorte
+1 fórmula perdida
 
 a-caesb-24-c23 | 1 | #68 imagem sem todas as alternativas
 a-caesb-24-c22 | 1 | #68 imagem sem todas as alternativas
@@ -9,3 +10,4 @@ a-caesb-24-c21 | 1 | #34 imagem sem todas as alternativas
 a-pc-pe-23-c3-2 | 1 | #39 imagem sem todas as alternativas
 a-caesb-24-c6 | 3 | #36 sem o recorte; #37 sem o recorte; #39 sem o recorte
 a-caesb-24-c17 | 3 | #34 imagem sem todas as alternativas; #37 imagem sem todas as alternativas; #38 imagem sem todas as alternativas
+a-tre-ms-12-c2-2 | 1 | #69 fórmula perdida

@@ -1,5 +1,5 @@
 faxina: {}
-9400 na lista, 9457 lidas, 7796 aprovadas, 447514 questões, 32952 com recorte do caderno, 49152 com a página do caderno, 9382 na leitura nova
+9400 na lista, 9457 lidas, 7796 aprovadas, 447514 questões, 32952 com recorte do caderno, 49152 com a página do caderno, 9383 na leitura nova
 477 sem o nome do cargo no caderno
 258 ERRO <HTTPError #: 'Not Found'>
 62 # itens de #; último: ; colunas #; início: ', 'linhas: ', 't

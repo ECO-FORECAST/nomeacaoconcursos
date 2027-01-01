@@ -63561,14 +63561,13 @@
 "q": 50
 },
 "a-tre-ms-12-c2-2": {
-"v": "0",
+"v": "6",
 "s": 2,
+"rl": 2,
 "n": 40,
 "im": 7,
 "pg": 0,
-"q": 40,
-"rl": 1,
-"aviso": "ERRO ValueError(\"Coordinate 'lower' is less than 'upper'\")"
+"q": 40
 },
 "a-anp-12-c4": {
 "v": "6",
