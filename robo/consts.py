@@ -137,6 +137,14 @@ def obs(l):
     if l.startswith('inconstitu@ '):return '('+re.sub(r'\s*\.$','',l[12:])+')'
     if re.search(r'(?i)inconstitu|restaurad|suspens|liminar|\bADIN?\b|repristin',l):return '('+l.strip('() .')+')'
     return notas2(l)
+def prazo(w):
+    """nota com data marcada: depois do dia, diz o que passou a valer"""
+    import datetime as D
+    h=(D.datetime.utcnow()-D.timedelta(hours=3)).date();ja=lambda d:D.date(*map(int,d.split('/')[::-1]))<=h
+    w=re.sub(r'\(Dispositivo vigente até \d\d/\d\d/\d{4}: revogado a partir de (\d\d/\d\d/\d{4}) (pel[ao] [^()]+)\)',lambda m:f'(Revogado desde {m[1]} {m[2]})' if ja(m[1]) else m[0],w)
+    w=re.sub(r'\(Vale até \d\d/\d\d/\d{4}: a (Emenda Constitucional[^()]+?),? revoga este dispositivo a partir de (\d\d/\d\d/\d{4})\)',lambda m:f'(Revogado desde {m[2]} pela {m[1]})' if ja(m[2]) else m[0],w)
+    w=re.sub(r'\(Efeitos a partir de (\d\d/\d\d/\d{4})\)',lambda m:f'(Em vigor desde {m[1]})' if ja(m[1]) else m[0],w)
+    return re.sub(r'OBS: Vigência em (\d\d/\d\d/\d{4})\.?',lambda m:f'(Em vigor desde {m[1]})' if ja(m[1]) else m[0],w)
 def acerta(w):
     w=re.sub(r'(?<=[.;]) \)\s*(?=\()',' ',w);w=re.sub(r'(?<=[;.]) (Redação dada pela Emenda Constitucional [^()]*\))$',r' (\1',w)
     w=re.sub(r'(?<=;)\s*\d{4}\)$','',re.sub(r'^(Art\. \d+\.)(?:\s*nº \d+\))+',r'\1',w));w=re.sub(r'^(\S+ -) ?[;.,](?= ?\()',r'\1',w);w=re.sub(r'(?<=[a-zà-ú\d])\.\.(?= \(|$)','.',w);w=re.sub(r'(?<=[.;])\s+[A-ZÀ-Ú][\wÀ-ú ]{3,28}(?:\s?\([A-Z]{2}\))?,\s*\d\d/(?:09|10|12)/(?:1989|1991)\s*[-–—.].*?(?=\((?:Reda|Renum|Inclu|Revog)|$)',' ',w).strip();w=re.sub(r'\(VIDE ADI \((Revogad)',r'(\1',w);return re.sub(r';\.(?= \()',';',w)
@@ -1143,6 +1151,7 @@ def consts(g,S,rel,dia,publica=True):
         open(f'robo/bruto/v_{n}.txt','w').write(t)
     if os.path.exists('robo/ver.txt'):os.remove('robo/ver.txt')
     so=open('robo/uf.txt').read().split() if os.path.exists('robo/uf.txt') else []
+    if os.path.exists('robo/uf.txt'):os.remove('robo/uf.txt')      # vale só para a rodada pedida; sem ele, todos os estados
     for uf,f in PRONTOS.items():
         if so and uf not in so:continue
         R=[];L=[]
@@ -1157,7 +1166,7 @@ def consts(g,S,rel,dia,publica=True):
             open(f'robo/bruto/c_{uf}0.txt','w').write(T);A,B,pre=f(L);pre=descola0(pre) if isinstance(pre,str) else pre;nm=NOMES.get(uf,'Distrito Federal');d=DE.get(uf,'do');E=sorted({int(x) for x in re.findall(r'(?i)Emenda (?:Constitucional|à Constituição)(?: Estadual)?\s*(?:n[º°.o]*\s*)?0*(\d{1,3})\b(?!\d*\.\d)',T)});R.append(f'emendas citadas: {E[-8:]}')
             PUB=[]
             for lid,sg,no,P in((f'c{uf.lower()}',f'Constituição {d} {nm}' if uf!='DF' else 'Lei Orgânica do DF',f'Constituição do Estado {d} {nm}' if uf!='DF' else 'Lei Orgânica do Distrito Federal',A),(f'c{uf.lower()}dt',f'ADCT {d} {nm}',f'Disposições Transitórias da Constituição {d} {nm}',B)):
-                V,rep=junta(P);V=[descola(acerta(w),S,f) for w in V];open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
+                V,rep=junta(P);V=[prazo(descola(acerta(w),S,f)) for w in V];open(f'robo/bruto/{lid}.txt','w').write('\n'.join(V));it,pr,q,av=leis.processa('\n'.join(V),nome=no,lid=lid);pr=[z for z in pr if z!='sem assinatura no fim']
                 if not lid.endswith('dt') and it and pre.strip():it=[dict(n='preambulo',r='Preâmbulo',t=[pre])]+[z for z in it if z.get('n')!='preambulo']
                 na=[z['n'] for z in it or [] if 'n' in z];nu={int(re.match(r'\d+',n)[0]) for n in na if n[:1].isdigit()};fal=sorted(set(range(1,max(nu or {0})+1))-nu)
                 txt=sum(len(x) for z in it or [] for x in z.get('t',[]));ori=sum(len(x) for x in V if not CB.match(x))

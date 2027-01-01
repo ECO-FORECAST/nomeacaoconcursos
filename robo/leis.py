@@ -478,3 +478,4 @@ if __name__=='__main__':
 # emendas constitucionais e normas do Rideel (29/12/2026)
 # rodada: IN TST 39 (29/12) 2
 # rodada 115
+# rodada pedida em 01/01/2027: constituições de MS, PR e ES (dispositivos com data marcada)
