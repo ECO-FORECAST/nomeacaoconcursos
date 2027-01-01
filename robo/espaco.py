@@ -69,8 +69,10 @@ def casa(T,S,F):
     t=''.join(L);p=0;ult=0;nao=0;K=[None]*len(t)
     while p<len(t):
         lo,hi=0,len(t)-p
-        if S.find(t[p:p+6])<0:nao+=1;p+=1;continue
-        lo=6
+        mn=min(6,hi)
+        if mn<6 and p and S[ult:ult+mn]!=t[p:]:nao+=mn;break
+        if S.find(t[p:p+mn])<0:nao+=1;p+=1;continue
+        lo=mn
         while lo<hi:
             m=(lo+hi+1)//2
             if S.find(t[p:p+m])>=0:lo=m
@@ -87,19 +89,17 @@ def casa(T,S,F):
     return ''.join(o).strip(),nao
 def ruins(t,V):return [w for w in PAL.findall(t) if len(w)>1 and V[w.lower()]<3 and not (w[0].isupper() and len(w)<14) and not all(V[x.lower()]>=3 for x in w.split('-'))]
 FICA=re.compile(r'sublinhad|destacad|grifad|negrito|it[áa]lico|tachad|\[…\]|veja a imagem',re.I)
-def main():
-    V,A,n=carrega();rel=[f'{n} questões no vocabulário, {len(V)} palavras; {sum(map(len,A.values()))} em imagem com texto grudado, {len(A)} provas'];print(rel[0],flush=True)
-    L=conserta.fichas();R={};TX=[];MT=Counter()
-    for a,Q in A.items():
-        f=L.get(a)
-        if not f:rel.append(f'{a}: fora da lista');continue
+VO=None;FI=None
+def prova(x):
+    a,Q=x;f=FI.get(a);rel=[];R={};mc=Counter();MT=Counter();rr=0;V=VO;t0=time.time();pdf=f'/tmp/p{os.getpid()}.pdf'
+    if not f:return a,{},[f'{a}: fora da lista'],MT
+    try:
+        if f['_k']=='f':import fgv;b=fgv.pega(f['pdf'])
+        else:b=auto.pega(f['pdf'],90)
+        open(pdf,'wb').write(b);O,C=camadas(pdf,rel)
+    except Exception as e:return a,{},[f'{a}: {len(Q)} questões, erro {e!r}'[:300]],MT
+    for q in Q:
         try:
-            if f['_k']=='f':import fgv;b=fgv.pega(f['pdf'])
-            else:b=auto.pega(f['pdf'],90)
-            open('/tmp/pdf.pdf','wb').write(b);O,C=camadas('/tmp/pdf.pdf',rel)
-        except Exception as e:rel.append(f'{a}: {len(Q)} questões, erro {e!r}'[:300]);continue
-        mc=Counter();rr=0
-        for q in Q:
             B=None
             for nome,(S,F) in O.items():
                 z={};nao=0
@@ -113,20 +113,28 @@ def main():
                     for l in q['o']:x,y=casa(l or '',S,F);nao+=y;z['o'].append(x)
                 t=conserta.LS(z);r=ruins(t,V);s=len(r)*3+nao*.2+sum(len(w)==1 and w.lower() not in 'aeoàéóiv' for w in PAL.findall(t))*.5
                 if B is None or s<B[0]:B=(s,nome,z,r,nao)
-            s,nome,z,r,nao=B;mc[nome]+=1
-            iguais=NU(conserta.LS(z))==NU(conserta.LS(q));p=[]
-            if not iguais:p.append('LETRA MUDOU')
-            if q.get('o') and not all((x or '').strip() for x in q['o']):p.append('alternativa vazia')
-            x=conserta.LS(q)
-            if FICA.search(x):p.append('destaque')
-            if auto.FIG.search(x):p.append('figura')
+            s,nome,z,r,nao=B;mc[nome]+=1;p=[];x=conserta.LS(q)
+            if NU(conserta.LS(z))!=NU(x):p.append('LETRA MUDOU')
+            if q.get('o') and not all((y or '').strip() for y in q['o']):p.append('alternativa vazia')
+            if FICA.search(conserta.LS(z)):p.append('destaque')
+            if auto.FIG.search(conserta.LS(z)):p.append('figura')
             if auto.RUIMT.search(x) or auto.MATI.search(x) or any(auto.PARTI.search(y) for y in(q.get('o') or [])):p.append('fórmula')
             if r:p.append('palavras: '+' '.join(r[:12]))
             if nao:p.append(f'não achou {nao}')
-            R.setdefault(a,{})[q['n']]={**z,'p':p,'m':q.get('m'),'pg':q.get('pg')};rr+=bool(p);MT.update(re.sub(r':.*|\d+','',y) for y in p)
-        rel.append(f'{a}: {len(Q)} questões, {rr} a olhar, {dict(mc)}, {len(C)} letras, {time.time()-T0:.0f} s');print(rel[-1],flush=True)
-        if a in('f-compesa-9b223',) or len(mc)>1 and len(rel)<30:
-            q=Q[0];x=NU(q['q'])[:40];S=''.join(c[0] for c in C);k=S.find(x[-12:]);rel.append('   '+' '.join(f'{c[0]}{c[1]:.1f}-{c[2]:.1f}' for c in C[max(0,k-30):k+14]))
-    rel.insert(1,str(dict(MT)))
+            R[q['n']]={**z,'p':p,'m':q.get('m'),'pg':q.get('pg')};rr+=bool(p);MT.update({re.sub(r':.*|\d+','',y) for y in p})
+        except Exception as e:rel.append(f'{a}#{q["n"]} {e!r}'[:200])
+    rel.append(f'{a}: {len(Q)} questões, {rr} a olhar, {dict(mc)}, {len(C)} letras, {time.time()-t0:.0f} s');print(rel[-1],flush=True)
+    if a=='f-compesa-9b223' or sum(map(ord,a))%40==0:
+        S=''.join(c[0] for c in C);k=S.find(NU(Q[0]['q'])[20:30]);rel.append('   '+' '.join(f'{c[0]}{c[1]:.1f}-{c[2]:.1f}' for c in C[max(0,k-20):k+30]))
+    return a,R,rel,MT
+def main():
+    global VO,FI
+    from multiprocessing import get_context
+    V,A,n=carrega();VO=V;FI=conserta.fichas();rel=[f'{n} questões no vocabulário, {len(V)} palavras; {sum(map(len,A.values()))} em imagem com texto grudado, {len(A)} provas'];print(rel[0],flush=True);R={};MT=Counter()
+    with get_context('fork').Pool(4) as P:
+        for a,r,l,m in P.imap_unordered(prova,sorted(A.items()),chunksize=1):
+            if r:R[a]=r
+            rel+=l;MT.update(m)
+    rel.insert(1,str(dict(MT))+f' em {sum(map(len,R.values()))} questões, {time.time()-T0:.0f} s')
     json.dump(R,open('robo/espaco.json','w'),ensure_ascii=False,indent=0);open('robo/espaco_rel.txt','w').write('\n'.join(rel));print('\n'.join(rel)[:3000])
 if __name__=='__main__':main()
