@@ -246,10 +246,10 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     rel.append(f'OK Informativos do STJ: {len(A)} edições guardadas, até a {max(A)}')
 
 
-def teor(g, S, rel, dia):
+def teor(g, S, rel, dia, ano=None):
     """texto do inteiro teor das edições do STJ de um ano, só para estudo na hora de escrever os comentários"""
     import glob, os
-    ano = time.strftime('%Y', time.gmtime(time.time() - 10800 - 86400 * 60))
+    ano = ano or time.strftime('%Y', time.gmtime(time.time() - 10800 - 86400 * 60))
     N = sorted(json.load(open(f'julgados/stj-{ano}.json'))['edicoes'], key=int, reverse=True)
     F = f'robo/teor-stj-{ano}.json'
     T = json.load(open(F)) if os.path.exists(F) else {}
