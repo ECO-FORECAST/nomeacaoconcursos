@@ -1,4 +1,4 @@
-Rodou em 01/01/2027 06:58
+Rodou em 01/01/2027 10:00
 189 editais, 0 novos, 107 com link direto
 
 == Bancas
@@ -12,6 +12,7 @@ DOU: 5 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
 Diários municipais: 11 edições com concurso, 0 para ler
 Diários municipais: 3
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
