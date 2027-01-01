@@ -1306,20 +1306,49 @@
    "tit": "Propaganda de comida voltada para criança é abusiva",
    "tese": "A publicidade de alimentos dirigida, de forma explícita ou implícita, ao público infantil, aproveitando-se do desenvolvimento incompleto e da falta de senso crítico das crianças para induzi-las ao consumo, configura publicidade abusiva, nos termos do art. 37, § 2º, do Código de Defesa do Consumidor.",
    "oficial": true,
-   "caso": "O Procon multou uma empresa por campanhas de alimentos com personagens, bonecos e atores mirins, ligando o produto a diversão e amizade. O STJ manteve a multa.",
+   "caso": "O Procon autuou e multou uma empresa por campanhas de alimentos dirigidas a crianças. Os anúncios usavam personagens, bonecos e atores mirins e ligavam o produto a diversão, felicidade e inserção social. A Quarta Turma do STJ, por maioria, reconheceu a publicidade abusiva e manteve o auto de infração e a multa.",
    "porque": [
-    "O CDC proíbe a publicidade que se aproveita da falta de julgamento e de experiência da criança.",
-    "Quem decide a compra de alimentos são os pais. Falar direto com a criança passa por cima deles.",
-    "Usar o universo lúdico infantil para vender é o que torna a propaganda abusiva, mesmo que de forma disfarçada."
+    [
+     "A lei protege a criança de forma expressa.",
+     "O art. 37, § 2º, do CDC considera abusiva a publicidade que se aproveita da deficiência de julgamento e de experiência da criança. A lista do parágrafo é aberta, pois a lei diz “dentre outras”."
+    ],
+    [
+     "Quem decide a compra são os pais.",
+     "Comprar alimento é decisão dos pais. O anúncio que fala direto com a criança usa o mundo das brincadeiras para vender e, por isso, é proibido. Vale para a mensagem clara e para a disfarçada."
+    ],
+    [
+     "Publicidade é oferta, e a criança não contrata.",
+     "No CDC, a publicidade prepara o contrato de consumo. A criança não tem capacidade civil, requisito de validade do negócio jurídico (Código Civil, art. 104, I). Se não pode contratar, também não pode ser o alvo de uma mensagem que a estimula a agir como se pudesse."
+    ],
+    [
+     "O modo de convencer mostrou o abuso.",
+     "Ao ligar o produto a diversão, felicidade e inserção social, a campanha trocou os desejos espontâneos da criança pelos desejos criados pelo anúncio."
+    ],
+    [
+     "O prejuízo vai além da compra.",
+     "O estímulo era ao consumo de alimentos de baixo valor nutricional e à formação de maus hábitos alimentares."
+    ]
    ],
    "doutrina": [
     [
-     "Publicidade abusiva e enganosa",
-     "A enganosa leva a erro sobre o produto. A abusiva fere valores que a lei protege, como a condição da criança."
+     "Publicidade abusiva",
+     "Não depende de mentira. O anúncio pode dizer só verdades e ainda assim ser abusivo, porque o que a lei reprova é a ofensa a valores protegidos, como a infância, a saúde, a segurança e a igualdade."
     ],
     [
-     "Publicidade como oferta",
-     "Na relação de consumo, a propaganda prepara o contrato. A criança não contrata sozinha e, por isso, não deve ser o alvo."
+     "Hipervulnerabilidade",
+     "Todo consumidor é vulnerável (CDC, art. 4º, I). Alguns são ainda mais, pela idade, pela saúde ou pela condição social. A criança está nesse grupo. O art. 39, IV, segue a mesma ideia: proíbe o fornecedor de se aproveitar da fraqueza ou da ignorância do consumidor, tendo em vista sua idade."
+    ],
+    [
+     "Identificação da publicidade",
+     "O consumidor tem de perceber, fácil e imediatamente, que está diante de um anúncio (CDC, art. 36). A criança tem dificuldade de separar o anúncio da brincadeira ou do desenho, o que agrava o problema."
+    ],
+    [
+     "Ônus da prova",
+     "Quem patrocina a publicidade deve provar que ela é verdadeira e correta (CDC, art. 38). Essa inversão vem da própria lei e não depende de decisão do juiz. É diferente da inversão do art. 6º, VIII, que o juiz analisa em cada caso."
+    ],
+    [
+     "Consequências",
+     "Há três esferas, e elas podem se somar. Na administrativa, multa e contrapropaganda (arts. 56, I e XII, 57 e 60). Na civil, reparação dos danos, inclusive coletivos (art. 6º, VI). Na penal, o crime do art. 67, para quem faz ou promove publicidade que sabe ou deveria saber ser enganosa ou abusiva."
     ]
    ],
    "lei": [
@@ -1339,7 +1368,98 @@
    ],
    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/",
    "purl": "",
-   "rev": false
+   "rev": false,
+   "ponto": "Se a campanha de alimentos dirigida ao público infantil é publicidade abusiva, nos termos do art. 37, § 2º, do CDC.",
+   "nota": "A decisão foi por maioria. O informativo não traz os votos vencidos. Em 2017, a Segunda Turma, que julga direito público, já havia decidido no mesmo sentido. Agora a tese vem também da Quarta Turma, que julga direito privado.",
+   "nc": [
+    [
+     "Publicidade abusiva",
+     [
+      [
+       "Onde está",
+       "CDC, art. 37, § 2º"
+      ],
+      [
+       "O que faz",
+       "Fere valores protegidos pela lei"
+      ],
+      [
+       "Precisa de informação falsa?",
+       "Não"
+      ],
+      [
+       "Exemplo",
+       "Anúncio de alimento feito para convencer a criança"
+      ]
+     ]
+    ],
+    [
+     "Publicidade enganosa",
+     [
+      [
+       "Onde está",
+       "CDC, art. 37, §§ 1º e 3º"
+      ],
+      [
+       "O que faz",
+       "Leva o consumidor a erro sobre o produto, por ação ou por omissão de dado essencial"
+      ],
+      [
+       "Precisa de informação falsa?",
+       "Não sempre: omitir dado essencial já engana"
+      ],
+      [
+       "Exemplo",
+       "Anúncio que esconde uma característica essencial do produto"
+      ]
+     ]
+    ]
+   ],
+   "lig": [
+    [
+     "stj-017804",
+     "REsp 1.613.561-SP, Segunda Turma, Informativo 679",
+     "Mesma tese: é abusiva a publicidade de alimentos direcionada, de forma explícita ou implícita, a crianças."
+    ],
+    [
+     "stf-1011-3",
+     "ADI 5.631/BA, Plenário do STF, Informativo 1011",
+     "O estado pode proibir, por lei, a comunicação comercial dirigida a crianças nas escolas de educação básica."
+    ],
+    [
+     "stj-017806",
+     "REsp 1.802.787-SP, Segunda Turma, Informativo 679",
+     "Explicação dada depois, separada do anúncio principal, não corrige a publicidade enganosa ou abusiva."
+    ],
+    [
+     "stj-019780",
+     "REsp 1.759.745-SP, Quarta Turma, Informativo 765",
+     "Exagero tolerável é lícito: o fornecedor pode dizer que é o melhor no que faz (puffing)."
+    ]
+   ],
+   "prova": [
+    [
+     "A publicidade de alimentos dirigida ao público infantil só é abusiva quando traz informação falsa sobre o produto.",
+     false,
+     "Informação falsa é caso de publicidade enganosa (art. 37, § 1º). A abusiva se aproveita da deficiência de julgamento da criança, ainda que tudo o que diga seja verdade (art. 37, § 2º)."
+    ],
+    [
+     "Para o STJ, a publicidade de alimentos dirigida à criança de forma apenas implícita também pode ser abusiva.",
+     true,
+     "A tese fala em publicidade dirigida “de forma explícita ou implícita” ao público infantil."
+    ],
+    [
+     "Em ação sobre publicidade, o ônus de provar que a informação publicitária é verdadeira e correta só passa ao fornecedor se o juiz decidir pela inversão.",
+     false,
+     "O art. 38 do CDC já atribui esse ônus a quem patrocina a publicidade. A inversão vem da lei. A que depende do juiz é a do art. 6º, VIII."
+    ],
+    [
+     "É inconstitucional a lei estadual que proíbe a comunicação comercial dirigida a crianças nas escolas de educação básica.",
+     false,
+     "O STF declarou constitucional a lei da Bahia que trazia essa proibição (ADI 5.631, Informativo 1011), por proteger a saúde da criança, prioridade absoluta na Constituição."
+    ]
+   ],
+   "guarde": "Publicidade de alimento que fala direto com a criança é abusiva, mesmo sem mentir e mesmo que a mensagem venha disfarçada."
   },
   {
    "id": "stj-913-aresp-3293625",
