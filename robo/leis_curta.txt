@@ -18,4 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Inteiro teor do STJ de 2026: 40 edições, 624 julgados, 1835287 letras; faltaram []
+OK Informativos: 31504 julgados em 2144 edições; STF 10718 em 1230, com artigo ligado 7435; matérias Direito Constitucional 4812, Direito Processual Civil 3437, Direito Processual Penal 3175, Direito Administrativo 2975, Direito Penal 2171, Direito Civil 1767, Direito Tributário 1702, Direito Previdenciário 514, Direito Empresarial 461, Direito do Consumidor 448, Direito do Trabalho 252, Direito Militar 231
