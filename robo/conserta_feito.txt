@@ -1,17 +1,9 @@
-0 questões voltaram, 12 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+0 questões voltaram, 2 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
 
 
 ERROS
 
 
 RELATO
-f-tcu21-3800e {"novo": [59], "im": 1, "q": 1}
-i-0020-2018 {"ok": 3}
-f-semevitoria24-8717d {"novo": [57], "im": 1, "q": 1}
-f-sme-sp16-92596 {"novo": [53], "im": 1, "q": 1}
-f-tcepe-aa59f {"novo": [80], "im": 1, "q": 1}
-a-tj-ro-2012-c15 {"novo": [56, 57, 58, 59, 60], "im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-i-0023-1016 {"ok": 1}
-i-0023-1020 {"ok": 1}
-a-sesa-es-13-c70 {"novo": [71, 70, 72, 73, 78], "im": 4, "q": 5, "ie": "ValueError(\"Coordinate 'lower' is less than 'upper'\")"}
-i-0010-1016 {"ok": 1}
+a-tj-ro-2012-c15 {"novo": [60], "im": 1, "q": 1}
+a-sesa-es-13-c70 {"novo": [73], "im": 1, "q": 1}
