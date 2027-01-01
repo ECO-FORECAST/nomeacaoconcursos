@@ -1,4 +1,4 @@
-Rodou em 31/12/2026 18:45
+Rodou em 31/12/2026 22:16
 191 editais, 0 novos, 109 com link direto
 
 == Bancas
@@ -10,8 +10,12 @@ Comperve: 4 endereços, 4 lidos, 1 aproveitados
 Cotec: 3
 DOU: 4 dias, 0 editais abertos para leitura
 Diário Oficial da União: 0
-Diários municipais: 17 edições com concurso, 0 para ler
+Diários municipais: 1 edições com concurso, 0 para ler
 Diários municipais: 3
+Diários municipais: 520 Server Error: <none> for url: https://api.queridodiario.org.br/gazettes?querystring=%22concurso+p%C3%BAblico%22+%2B+
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
+Diários municipais: HTTPSConnectionPool(host='api.queridodiario.org.br', port=443): Read timed out. (read timeout=60)
 FAPERP: 11 endereços, 11 lidos, 10 aproveitados
 FCC: 24
 FGV: 9
@@ -63,6 +67,7 @@ PI mun | Prefeitura de Novo Santo Antônio |  | FUNVAPI | 2027-01-04 a 2027-01-1
 == Faltando (pista sem confirmação oficial)
 
 == Para conferir (não foram para o site por este dado)
+Câmara de Maxaranguape | no site: 2027-01-15, lido agora: 2026-12-26 | https://concursos.facetconcursos.com.br/informacoes/55/
 FCC | PLANEJAR - Associação Brasileira de Planejamento Financeiro | sem prazo | https://www.concursosfcc.com.br/concursos/plane326/index.html
 FUNVAPI | Câmara de Afonso Bezerra | sem prazo | https://funvapi.com.br/index.php/2026/12/16/camara-municipal-de-afonso-bezerra-rn/
 FUNVAPI | Prefeitura de Natuba | sem prazo | https://funvapi.com.br/index.php/2026/11/10/prefeitura-municipal-de-natuba-pb/
