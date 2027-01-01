@@ -481,3 +481,4 @@ if __name__=='__main__':
 # rodada pedida em 01/01/2027: constituições de MS, PR e ES (dispositivos com data marcada)
 # rodada pedida em 01/01/2027: remontar os informativos (matérias por edição, espaços e nomes de matéria)
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2026, para os comentários
+# rodada pedida em 01/01/2027: remontar os informativos (letra a mais em um julgado)

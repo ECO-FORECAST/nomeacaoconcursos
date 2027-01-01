@@ -25,6 +25,7 @@ def limpo(s):
         s = re.sub(r'(?<=/[A-Z]{2})\.(?=[A-Z][a-zà-ú])', '. ', s)
         s = re.sub(r'(?<=[a-zà-ú]{3}),(?=[a-zà-ú]{2})', ', ', s)
     s = re.sub(r'(?i)\b(auxílio|seguro|salário|licença|conta|pós|pré|não|suceder)- (?!e |ou )(?=[a-zà-ú]{2})', r'\1-', s)
+    s = s.replace('transmissão ade energia', 'transmissão de energia')      # letra a mais no arquivo do STJ
     return re.sub(r'\bResp(?= (?:n\. )?\d)', 'REsp', s)
 
 
