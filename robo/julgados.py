@@ -10,8 +10,22 @@ sem = lambda s: unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', sem(s).lower()).strip('-')
 
 # nomes de matéria que o tribunal usa de mais de um jeito
-JUNTA = {'direito administrativo militar': 'Direito Administrativo', 'direito registral': 'Direito Notarial e Registral', 'direito notarial': 'Direito Notarial e Registral', 'direito registral e notarial': 'Direito Notarial e Registral', 'direito falimentar': 'Direito Empresarial', 'direito marcario': 'Direito da Propriedade Intelectual', 'direito autoral': 'Direito da Propriedade Intelectual', 'propriedade industrial': 'Direito da Propriedade Intelectual', 'direito da propriedade industrial': 'Direito da Propriedade Intelectual', 'direito processual do trabalho': 'Direito do Trabalho', 'execucao penal': 'Execução Penal', 'direito processual trabalhista': 'Direito do Trabalho', 'direito penal militar': 'Direito Militar', 'direito processual penal militar': 'Direito Militar', 'direito militar': 'Direito Militar', 'direito do idoso': 'Direito dos Grupos Vulneráveis', 'direito da pessoa idosa': 'Direito dos Grupos Vulneráveis', 'direito da pessoa com deficiencia': 'Direito dos Grupos Vulneráveis', 'direito dos povos originarios': 'Direito dos Grupos Vulneráveis', 'direito de familia': 'Direito Civil', 'direito das sucessoes': 'Direito Civil', 'direito comercial': 'Direito Empresarial', 'direito bancario': 'Direito Empresarial', 'direito financeiro': 'Direito Financeiro', 'recuperacao judicial': 'Direito Empresarial', 'direito internacional privado': 'Direito Internacional', 'direito internacional publico': 'Direito Internacional'}
+JUNTA = {'direito consumidor': 'Direito do Consumidor', 'direito processsual civil': 'Direito Processual Civil', 'direito processo civil': 'Direito Processual Civil', 'direito processo penal': 'Direito Processual Penal', 'direito adminstrativo': 'Direito Administrativo', 'direitos autorais': 'Direito da Propriedade Intelectual', 'direito da saude': 'Direito da Saúde', 'direito administrativo militar': 'Direito Administrativo', 'direito registral': 'Direito Notarial e Registral', 'direito notarial': 'Direito Notarial e Registral', 'direito registral e notarial': 'Direito Notarial e Registral', 'direito falimentar': 'Direito Empresarial', 'direito marcario': 'Direito da Propriedade Intelectual', 'direito autoral': 'Direito da Propriedade Intelectual', 'propriedade industrial': 'Direito da Propriedade Intelectual', 'direito da propriedade industrial': 'Direito da Propriedade Intelectual', 'direito processual do trabalho': 'Direito do Trabalho', 'execucao penal': 'Execução Penal', 'direito processual trabalhista': 'Direito do Trabalho', 'direito penal militar': 'Direito Militar', 'direito processual penal militar': 'Direito Militar', 'direito militar': 'Direito Militar', 'direito do idoso': 'Direito dos Grupos Vulneráveis', 'direito da pessoa idosa': 'Direito dos Grupos Vulneráveis', 'direito da pessoa com deficiencia': 'Direito dos Grupos Vulneráveis', 'direito dos povos originarios': 'Direito dos Grupos Vulneráveis', 'direito de familia': 'Direito Civil', 'direito das sucessoes': 'Direito Civil', 'direito comercial': 'Direito Empresarial', 'direito bancario': 'Direito Empresarial', 'direito financeiro': 'Direito Financeiro', 'recuperacao judicial': 'Direito Empresarial', 'direito internacional privado': 'Direito Internacional', 'direito internacional publico': 'Direito Internacional'}
 MIN = {'da', 'de', 'do', 'das', 'dos', 'e'}
+# começo de título antigo que parece matéria, mas é o assunto do julgado
+ASSUNTO = re.compile(r'DIREITOS? (?:PATRIMONIA|DE PREFER|INTERTEMPORA|SUCESS|ADQUIRIDO|HEREDIT|ESTRANGEIRO|SUBJETIVO|DE PROPRIEDADE|AUTORAIS:|A SAUDE)')
+
+
+def limpo(s):
+    """conserta só espaço e pontuação que o arquivo do tribunal trouxe quebrados; nenhuma palavra muda"""
+    s = re.sub(r'(?<=[\wº°ª)\]”"’%]) +(?=[,;](?:\s|$)|\.(?! ?\.)(?:\s|$))', '', s)
+    s = re.sub(r'(?<!\.)\.\.(?!\.)', '.', s)
+    if not re.search(r'www|https?:', s):
+        s = re.sub(r'(?<=[a-zà-ú]{3})([.;])(?=[A-ZÀ-Ú][a-zà-ú])', r'\1 ', s)
+        s = re.sub(r'(?<=/[A-Z]{2})\.(?=[A-Z][a-zà-ú])', '. ', s)
+        s = re.sub(r'(?<=[a-zà-ú]{3}),(?=[a-zà-ú]{2})', ', ', s)
+    s = re.sub(r'(?i)\b(auxílio|seguro|salário|licença|conta|pós|pré|não|suceder)- (?!e |ou )(?=[a-zà-ú]{2})', r'\1-', s)
+    return re.sub(r'\bResp(?= (?:n\. )?\d)', 'REsp', s)
 
 
 def materia(r):
@@ -120,7 +134,7 @@ def compacta(T, e, d, k, i, L):
         o['P'] = P
     o['r'] = list(dict.fromkeys(materia(y) for r in i.get('r', []) for y in separa(r)))
     o['t'] = i.get('t', '')
-    o['d'] = i.get('d', [])
+    o['d'] = [x for x in i.get('d', []) if x.strip().lower() != 'vazio']
     b = i.get('o', '').upper()
     if 'CANCELAMENTO' in b:
         o['s'] = 'Afetação cancelada'
@@ -146,8 +160,9 @@ def compacta(T, e, d, k, i, L):
 
 # --------------------------------------------- edições antigas (1998 a novembro de 2016)
 # Não têm campos separados: título em maiúsculas, um texto corrido e, no fim, o processo.
-SIGLA = set('CDC CPC CPP CPPM CPM CP CC CTN CTB CF CLT CLPS ECA ADCT MP MPF MPE MPT MS HC RHC RMS MC AR AG AI RESP CR ICMS ICM IPI ISS ISSQN IPTU IPVA ITR ITBI ITCMD ITCD IR IRPJ IRPF IRRF CSLL CSSL PIS PASEP COFINS CPMF IOF IPMF FINSOCIAL FGTS INSS INPS OAB STJ STF TST TSE TCU TFR TRF TJ TRT SUS SFH SFI SAT DPVAT CADE ANS ANP ANATEL ANEEL ANVISA IBAMA INPI INCRA INMETRO CNJ LEP LEF LINDB LICC LOMAN LOAS LC EC DL UTI AIDS HIV ECAD CEF BNDES BNH FCVS PES SINASE JEF JECRIM ACP APP CDA CND CNH CVM BACEN SERASA SPC PROCON REFIS PAES TR TRD UFIR IPC INPC IGPM TDA CTPS PM RJU RISTJ PAD EUA CADIN DNER DNIT FUNRURAL SENAI SESI SESC SENAC SEBRAE SIMPLES LTDA CNPJ CPF GATT FIES ENEM MEC UF CDB LRP LPI LRF LGPD TAC FUNAI CREA CRM CRF CFM ICMBIO ZFM RPV TEC DJ URV PSS'.split())
-NOMES = [(r'ministério público', 'Ministério Público'), (r'fazenda (pública|nacional|estadual|municipal)', lambda m: 'Fazenda ' + m[1].capitalize()), (r'justiça (federal|estadual|militar|do trabalho|eleitoral|comum)', lambda m: 'Justiça ' + (m[1] if m[1].startswith('do ') else m[1].capitalize()).replace('trabalho', 'Trabalho')), (r'defensoria pública', 'Defensoria Pública'), (r'tribunal do júri', 'Tribunal do Júri'), (r'receita federal', 'Receita Federal'), (r'código (penal|civil|florestal|eleitoral)\b', lambda m: 'Código ' + m[1].capitalize()), (r'constituição federal', 'Constituição Federal'), (r'lei maria da penha', 'Lei Maria da Penha'), (r'\blei (n\.|complementar|\d)', lambda m: 'Lei ' + m[1].replace('comp', 'Comp')), (r'(\d[º°]?-)([a-z])\b', lambda m: m[1] + m[2].upper()), (r'\bconstituição(?= (?:de 19|federal|da república)|[.,;)]|$)', 'Constituição'), (r'\bdecreto(-lei)? n\.', lambda m: 'Decreto' + (m[1] or '').replace('lei', 'Lei') + ' n.'), (r'\b[Ss]úm(ula)?\.? (n\. )?(\d+)([-/]st[fj])?', lambda m: f"Súmula {m[2] or ''}{m[3]}{(m[4] or '').upper()}"), (r'\bdistrito federal', 'Distrito Federal'), (r'ordem dos advogados', 'Ordem dos Advogados')]
+SIGLA = set('CDC CPC CPP CPPM CPM CP CC CTN CTB CF CLT CLPS ECA ADCT MP MPF MPE MPT MS HC RHC RMS MC AR AG AI RESP CR ICMS ICM IPI ISS ISSQN IPTU IPVA ITR ITBI ITCMD ITCD IR IRPJ IRPF IRRF CSLL CSSL PIS PASEP COFINS CPMF IOF IPMF FINSOCIAL FGTS INSS INPS OAB STJ STF TST TSE TCU TFR TRF TJ TRT SUS SFH SFI SAT DPVAT CADE ANS ANP ANATEL ANEEL ANVISA IBAMA INPI INCRA INMETRO CNJ LEP LEF LINDB LICC LOMAN LOAS LC EC DL UTI AIDS HIV ECAD CEF BNDES BNH FCVS PES SINASE JEF JECRIM ACP APP CDA CND CNH CVM BACEN SERASA SPC PROCON REFIS PAES TR TRD UFIR IPC INPC IGPM TDA CTPS PM RJU RISTJ PAD EUA CADIN DNER DNIT FUNRURAL SENAI SESI SESC SENAC SEBRAE LTDA QO CNPJ CPF GATT FIES ENEM MEC UF CDB LRP LPI LRF LGPD TAC FUNAI CREA CRM CRF CFM ICMBIO ZFM RPV TEC DJ URV PSS'.split())
+MISTA = {'EDCL': 'EDcl', 'EDCLS': 'EDcls', 'ERESP': 'EREsp', 'ERESPS': 'EREsps', 'RESPS': 'REsps', 'ARESP': 'AREsp', 'AGRG': 'AgRg', 'AGINT': 'AgInt'}
+NOMES = [(r'\bsimples nacional\b', 'Simples Nacional'), (r'\b(pelo|ao|no|do) simples(?! (?!e |para |com |por )[a-zà-ú])', r'\1 Simples'), (r'ministério público', 'Ministério Público'), (r'fazenda (pública|nacional|estadual|municipal)', lambda m: 'Fazenda ' + m[1].capitalize()), (r'justiça (federal|estadual|militar|do trabalho|eleitoral|comum)', lambda m: 'Justiça ' + (m[1] if m[1].startswith('do ') else m[1].capitalize()).replace('trabalho', 'Trabalho')), (r'defensoria pública', 'Defensoria Pública'), (r'tribunal do júri', 'Tribunal do Júri'), (r'receita federal', 'Receita Federal'), (r'código (penal|civil|florestal|eleitoral)\b', lambda m: 'Código ' + m[1].capitalize()), (r'constituição federal', 'Constituição Federal'), (r'lei maria da penha', 'Lei Maria da Penha'), (r'\blei (n\.|complementar|\d)', lambda m: 'Lei ' + m[1].replace('comp', 'Comp')), (r'(\d[º°]?-)([a-z])\b', lambda m: m[1] + m[2].upper()), (r'\bconstituição(?= (?:de 19|federal|da república)|[.,;)]|$)', 'Constituição'), (r'\bdecreto(-lei)? n\.', lambda m: 'Decreto' + (m[1] or '').replace('lei', 'Lei') + ' n.'), (r'\b[Ss]úm(ula)?\.? (n\. )?(\d+)([-/]st[fj])?', lambda m: f"Súmula {m[2] or ''}{m[3]}{(m[4] or '').upper()}"), (r'\bdistrito federal', 'Distrito Federal'), (r'ordem dos advogados', 'Ordem dos Advogados')]
 
 
 def frase(t):
@@ -157,6 +172,8 @@ def frase(t):
         k = sem(w)
         if k in SIGLA or k in 'IVX' or re.fullmatch(r'(?=[IVXLC]{2})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})', k) or (2 <= len(k) <= 5 and not re.search('[AEIOU]', k)):
             return 'REsp' if k == 'RESP' else w
+        if k in MISTA:
+            return MISTA[k]
         return w.lower()
     t = re.sub(r'[A-ZÀ-Ú]+', p, t)
     for a, b in NOMES:
@@ -222,7 +239,7 @@ def velha(T, e, d, k, i, L):
     # matéria: só a que o próprio tribunal escreveu no começo do título
     R = []
     m = re.match(r'((?:DIREITOS? |EXECUÇÃO PENAL)[^.]{0,80})\. ', t + ' ')
-    if m:
+    if m and not ASSUNTO.match(sem(m[1])):
         t = t[m.end():].strip()
         for y in re.split(r',| E (?!DO ADOLESCENTE|DO COMPROMISSO)', m[1]):
             y = y.strip()
@@ -303,18 +320,25 @@ def monta():
                 INT[f"i-{A['tribunal'].lower()}-{n}"] = F
             if not X:
                 continue
-            ED.append([A['tribunal'], int(n), e['d'], len(X), sum('s' in x for x in X)])
+            ED.append([A['tribunal'], int(n), e['d'], len(X), sum('s' in x for x in X), X])
             I += X
     import supremo
     for n, e in supremo.itens().items():
         X = [supremo.julgado(L, int(n), e['d'], k, x) for k, x in enumerate(e['itens'])]
         INT[f'i-stf-{n}'] = {o['k']: F for o, F in X if F}
-        ED.append(['STF', int(n), e['d'], len(X), sum('s' in o for o, _ in X)])
+        ED.append(['STF', int(n), e['d'], len(X), sum('s' in o for o, _ in X), [o for o, _ in X]])
         I += [o for o, _ in X]
     vis = Counter(x['k'] for x in I)
     for x in I:
         if vis[x['k']] > 1:
             x['k'] += f"-{x['e']}"
+    for x in I:
+        x['t'], x['d'] = limpo(x['t']), [limpo(y) for y in x['d']]
+        if x.get('b'):
+            x['b'] = limpo(x['b'])
+    for F in INT.values():
+        for k in F:
+            F[k] = [limpo(y) for y in F[k]]
     I.sort(key=lambda x: (x['D'], x['e']), reverse=True)
     ED.sort(key=lambda x: (x[2], x[1]), reverse=True)
     for f in glob.glob('julgados/[mlai]-*.json') + glob.glob('julgados/recentes.json'):
@@ -325,6 +349,15 @@ def monta():
     for a in sorted({x['D'][:4] for x in I}):
         g('a-' + a, [x for x in I if x['D'][:4] == a])
     M = Counter(r for x in I for r in x['r'])
+    # para a lista de informativos: destaques, matérias de cada edição e quantos julgados vieram sem matéria
+    N = {r: n for n, (r, _) in enumerate(M.most_common())}
+    AN = {}
+    for e in ED:
+        J = [x for x in e.pop() if 's' not in x]
+        e += [sum(1 for x in J if x.get('R') or x.get('m') or x.get('G')), [N[r] for r in dict.fromkeys(r for x in J for r in x['r'])], sum(not x['r'] for x in J)]
+        C, _ = A = AN.setdefault(e[2][:4], [Counter(), 0])
+        C.update(N[r] for x in J for r in x['r'])
+        A[1] += e[7]
     for r in M:
         g('m-' + slug(r), [curto(x) for x in I if r in x['r']])
     LE = {}
@@ -334,7 +367,7 @@ def monta():
     for l in LE:
         g('l-' + l, [curto(x, l) for x in I if any(y[0] == l for y in x.get('l', []))])
     g('recentes', I[:80])
-    g('indice', dict(atualizado=max(e[2] for e in ED), total=len(I), edicoes=ED, materias=[[slug(r), r, n] for r, n in M.most_common()], leis={l: dict(c) for l, c in LE.items()}))
+    g('indice', dict(atualizado=max(e[2] for e in ED), total=len(I), edicoes=ED, anos={a: [C.most_common(), n] for a, (C, n) in AN.items()}, materias=[[slug(r), r, n] for r, n in M.most_common()], leis={l: dict(c) for l, c in LE.items()}))
     return I, ED, M, LE
 
 
