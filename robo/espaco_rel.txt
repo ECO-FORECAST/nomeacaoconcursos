@@ -1,0 +1,12 @@
+425426 questões no vocabulário, 180207 palavras; 3667 em imagem com texto grudado, 298 provas
+Traceback (most recent call last):
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/espaco.py", line 132, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/espaco.py", line 109, in main
+    for l in q[k].split('\n'):x,y=casa(l,S,F);nao+=y;ls.append(x)
+                                  ^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/espaco.py", line 79, in casa
+    for j in range(1,lo):K[p+j]=F[k+j]
+                         ~^^^^^
+IndexError: list assignment index out of range
