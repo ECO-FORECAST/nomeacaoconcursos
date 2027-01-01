@@ -1,41 +1,13 @@
-668 questões em 178 provas
-468 caderno sem espaço entre as palavras
-137 palavras coladas
+5 questões em 2 provas
 122 saiu: texto só no caderno que traz a resposta
-63 à mão
 39 saiu: depende da figura
 20 saiu: fórmula perdida
 9 saiu: alternativa
+5 aparar o recorte
 4 saiu: fórmula partida
 1 saiu: enunciado cortado
+1 fim da linha
+1 palavras coladas
 
 == palavras coladas
-f-prefcaraguatatuba-3-22a45 #27 'a a Mata Atlântica, sendo o Núcleo Caraguatatuba (NC) um dos oito núcleos que o compõe, cobrindo 82% da área total do município.\nAs afirmativas são, respectivamente, V – V – F. F – V – F. V – V – V. F – V – V. V – F – V.'
-f-prefcaraguatatuba-3-99200 #27 'a a Mata Atlântica, sendo o Núcleo Caraguatatuba (NC) um dos oito núcleos que o compõe, cobrindo 82% da área total do município.\nAs afirmativas são, respectivamente, V – V – F. F – V – F. V – V – V. F – V – V. V – F – V.'
-f-dpmt-e2008 #66 ' Desconsidere transferências ou repasses de recursos entre as esferas. A esfera federal, apenas. A esfera estadual, apenas. As esferas federal e estadual, apenas. As esferas federal e municipal, apenas. Todas as esferas.'
-f-prefsjc-educacao23-f6c77 #58 'as medidas padronizadas. medidas não padronizadas. medidas do Sistema Internacional de Unidades. medida padronizada e medida não padronizada, respectivamente. medida não padronizada e medida padronizada, respectivamente.'
-f-sesto26-29e28 #50 'lvendo mecanismos de compulsão e perda de controle. Padrão de conduta determinado pela exposição às redes sociais, de modo que a regulação desse tipo de propaganda constitui medida suficiente para a interrupção do vício.'
-f-pgero-405cb #34 'flagrante de desrespeito ao equilíbrio orçamentário; compromete o princípio orçamentário da legalidade; afronta o princípio orçamentário da universalidade; está em consonância com o princípio orçamentário da publicidade.'
-f-camaradorecife-aa9e9 #62 'por baixo” suas produções, contribui para a narcotização da consciência; uma operação de alienação, na medida em que desvia a atenção do público para questões mais fundamentais da existência, como a exploração econômica.'
-a-stm-17-analista-tecnico-c5 #52 ' OcoeficientedevariaçãodeXéiguala1.'
-a-pref-estancia-21-se-c15 #30 'icais diferentes. separar uma sequência de palavras de mesmo valor semântico. salientar a informação de que o isqueiro é feito de plástico. marcar estilisticamente uma sequência de palavras ditas por uma terceira pessoa.'
-f-prefsjceducacao25-21c18 #11 'tulo). “onde” (subtítulo) = “em uma viatura” (subtítulo). “O crime” (1 o parágrafo) = “prendeu na tarde desta segunda- feira” (1 o parágrafo). “O suspeito” (2 o parágrafo) = René da Silva Nogueira Junior (1 o parágrafo).'
-f-prefcaraguatatuba-3-76223 #27 'a a Mata Atlântica, sendo o Núcleo Caraguatatuba (NC) um dos oito núcleos que o compõe, cobrindo 82% da área total do município.\nAs afirmativas são, respectivamente, V – V – F. F – V – F. V – V – V. F – V – V. V – F – V.'
-a-semed-aracaju-24-c9 #78 'Considerando que o gráfico da função polinomial do segundo grauf:ℝ→ℝcortaoeixoverticalnopontodeordenada−6e temvérticeem(4,2),julgueositensseguintes. Ovalorabsolutodocoeficientedomonômiox2emfémaior que1.'
-f-prefcaraguatatuba-3-156ca #27 'a a Mata Atlântica, sendo o Núcleo Caraguatatuba (NC) um dos oito núcleos que o compõe, cobrindo 82% da área total do município.\nAs afirmativas são, respectivamente, V – V – F. F – V – F. V – V – V. F – V – V. V – F – V.'
-u-23-concurso-tae-ufnt-a08d4 #44 'ar cada área de atuação governamental. o dispositivo especial para identificar a localização físico-contábil da atuação governamental. o grau de integração do acompanhamento financeiro-orçamentário da ação governamental.'
-== caderno sem espaço entre as palavras
-f-sudene-1a7d1 #7 'respectivamente,àsesferas serviçospúblicos–justiça–economia. justiçasocial–ordempolítica–transporte. transportepúblico–economia–justiçasocial. justiçasocial–corrupção–ascensãosocial. ordempolítica–justiçasocial–inflação.'
-f-inea13-a5029 #29 '. Criação de represas em Botsuana e perfuração de poços de petróleonoCongo,pelaOdebrecht. Construção de habitações, estradas e linhas de transmissão de energia, além de uma hidrelétrica em Moçambique, pela CamargoCorrêa.'
-f-inea13-6084c #7 'eduçãoderiscosdedesastresdevehojeconstituir o cerne da política brasileira para os desastres”, a palavra sublinhadasignifica opontoproblemático. apartedesprezível. oitemessencial. osegmentodispensável. aseçãodispendiosa.'
-f-sudene-b884d #41 ' Asidadesdeumgrupodeindivíduosestãodadasaseguir:\n20,24,32,17,45,28,31,36,40.\nAmedianadessasidadesé 30. 31. 32. 33. 34.'
-f-conder-72573 #5 'beres) sem a ajudadosavós”.\nSegundo o autor do texto, para otimizar seus métodos, a naturezadeveria provocaradesuniãofamiliar. produzirmenosgastos. economizartempodevida. estendernossapuberdade. ampliarnossaenergiavital.'
-f-sudene-bd34b #40 ' Segundo a Lei Complementar n. 125/07, a Superintendência do DesenvolvimentodoNordeste(SUDENE)temnatureza fundacional. deempresapública. desociedadedeeconomiamista. deautarquiaespecial. deconsórciopúblico.'
-f-compesa-acee3 #23 ' Em certa loja, um forno elétrico custa R$ 300,00 e está sendo anunciado,comdesconto,pelopreçodeR$255,00.\nOpercentualdedescontoéde 12%. 15%. 18%. 20%. 25%.'
-f-inea13-00c44 #55 'letam, corretamente,aslacunasdofragmento. revogar–processuais–cinco–idoneidade revogar–processuais–cinco–má‐fé revogar–administrativos–três–idoneidade anular–administrativos–cinco–má‐fé anular–processuais–três–idoneidade'
-f-conder-c2a03 #22 'uàpraia”.\nOcenárioparaoqualaafirmativadeSolangeéfalsaé sábado,choveeSolangefoiàpraia. domingo,choveeSolangefoiàpraia. sábado,fazsoleSolangefoiàpraia. domingo,fazsoleSolangenãofoiàpraia. sábado,fazsoleSolangenãofoiàpraia.'
-a-tj-ro-2012-c14 #26 'empresimétrica. Avariânciadessavariávelaleatóriaéigualàsuamédia. Avariávelaleatóriaécontínua. Avariânciadessavariávelaleatóriaémaiorqueasuamédia. A função geradora de momentos da soma dessas variáveis aleatóriasédatapor.'
-f-sudene-bd34b #41 ' ambientes fluviais, os corpos lamosos que ocorrem como barrancos marginais na forma de canais sinuosos, constituem depósitosde barradecanais. barrademeandros. diquesnaturais. preenchimentodecanais. planíciesdeinundação.'
-f-sudene-2dc8c #20 'rigatoriamenteverdadeira. sesomenteaafirmativaIIIforobrigatoriamenteverdadeira. se somente as afirmativas I e III forem obrigatoriamente verdadeiras. se somente as afirmativas II e III forem obrigatoriamente verdadeiras.'
-f-sudene-bd34b #17 'adosPaisécomemoradonosegundodomingodo mês de agosto. Em um determinado ano bissexto, o dia 1º de janeirofoiumsábado.\nNessemesmoano,oDiadosPaisfoicomemoradonodia 10deagosto. 11deagosto. 12deagosto. 13deagosto. 14deagosto.'
-f-inea13-00c44 #52 'orretamente as lacunasdofragmentoacima. privado–criminalmente–agentes–dolo público–criminalmente–colaboradores–dano público–civilmente–agentes–dano privado–criminalmente–colaboradores–dolo privado–civilmente–agentes–dano'
+f-prefcaraguatatuba-3-b41f8 #27 'a a Mata Atlântica, sendo o Núcleo Caraguatatuba (NC) um dos oito núcleos que o compõe, cobrindo 82% da área total do município.\nAs afirmativas são, respectivamente, V – V – F. F – V – F. V – V – V. F – V – V. V – F – V.'
