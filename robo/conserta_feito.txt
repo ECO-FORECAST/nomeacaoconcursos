@@ -1,29 +1,13 @@
-0 questões voltaram, 27 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
+0 questões voltaram, 8 trocadas por recorte, 0 voltaram em texto, 0 provas com erro de leitura, 1 cadernos limpos
 
 
 ERROS
 
 
 RELATO
-f-cmfor-66361 {"semalt": [66]}
-f-tcu21-3800e {"semalt": [59]}
-a-semec-porto-velho-ro-26-c1 {"novo": [23], "im": 1, "q": 1}
-f-mpu2025-eaf90 {"novo": [73, 74, 75], "im": 3, "q": 3}
-f-prefeiturademacae26-ddaa7 {"novo": [77, 78, 79], "im": 3, "q": 3}
-f-semevitoria24-8717d {"semalt": [57]}
+f-tcu21-3800e {"novo": [59], "im": 1, "q": 1}
+f-semevitoria24-8717d {"novo": [57], "im": 1, "q": 1}
 f-sme-sp16-92596 {"novo": [53], "im": 1, "q": 1}
-f-tcepe-aa59f {"semalt": [80]}
-a-ipaam-25-c11 {"novo": [32], "im": 1, "q": 1}
-a-mpe-ro-23-c8 {"novo": [42], "im": 1, "q": 1}
-a-pc-ro-22-c2 {"novo": [19], "im": 1, "q": 1}
-a-pc-ro-22-c4-2 {"novo": [33], "im": 1, "q": 1}
-a-pc-ro-22-c5 {"novo": [14], "im": 1, "q": 1}
+f-tcepe-aa59f {"novo": [80], "im": 1, "q": 1}
 a-tj-ro-2012-c15 {"novo": [56, 57, 58], "im": 3, "q": 3}
-a-trt8-22-ade06 {"novo": [7], "im": 1, "q": 1}
-a-pc-pb-21-c6 {"novo": [57], "im": 1, "q": 1}
 a-sesa-es-13-c70 {"novo": [71], "im": 1, "q": 1}
-f-alema23-12338 {"novo": [34, 53], "im": 2, "q": 2}
-a-banrisul-25-c1 {"novo": [58, 59], "im": 2, "q": 2}
-a-cagepa-24-c12 {"novo": [46], "im": 1, "q": 1}
-a-politec-ro-22-c7 {"novo": [98, 99], "im": 2, "q": 2}
-a-politec-ro-22-c8 {"novo": [78], "im": 1, "q": 1}
