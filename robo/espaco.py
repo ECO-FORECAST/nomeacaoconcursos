@@ -96,7 +96,7 @@ kp=lambda y:y if y.startswith('suspeita') else re.sub(r':.*|\d+','',y).strip()
 EXATA=re.compile(r'Matem|F[íi]sica$|Qu[íi]mica|Estat[íi]stica|Engenharia|Tecnologia|Inform[áa]tica|Racioc|Econom|Contab|Arquitet|Geolog')
 NT={};CURTA=set('a o e é à as os ao da do de em no na um se ou eu ir só já há às foi que não por nos nas aos das dos uma com mas seu sua são sem ser'.split())
 import math,functools
-TORTO=re.compile(r"(?:^|\s)(?:mente|ncias?|idades?|dor(?:es|a)?|riam?|ando|endo|iros?|iras?|ados?|ante|ana|rio|mos|ter|fica|tese)(?:\s|$)|^(?:contra|micro|anti|semi|auto|autor|inter|meta|macro|mega|super|supra|pseudo|trans|tras|mono|tetra|astro|dual|linear|basic|ecos|entre|sub|pré|pós|sobre|multi|geo|bio|cost|sem) |(?:ar|er|ir) (?:em|os|se|nos|as|a)(?: a| os)?$|[aiu] d[oa]s?$|[a-zà-ú] [A-Z][a-z]+ [A-Z]|\b(?:os|as|a|o|e) (?:os|as|a|e|o)\b")
+TORTO=re.compile(r"briga de|a pensa|quitar d|as um|com partida|a para|(?:^|\s)(?:mente|ncias?|idades?|dor(?:es|a)?|riam?|ando|endo|iros?|iras?|ados?|ante|ana|rio|mos|ter|fica|tese)(?:\s|$)|^(?:contra|micro|anti|semi|auto|autor|inter|meta|macro|mega|super|supra|pseudo|trans|tras|mono|tetra|astro|dual|linear|basic|ecos|entre|sub|pré|pós|sobre|multi|geo|bio|cost|sem) |(?:ar|er|ir) (?:em|os|se|nos|as|a)(?: a| os)?$|[aiu] d[oa]s?$|[a-zà-ú] [A-Z][a-z]+ [A-Z]|\b(?:os|as|a|o|e) (?:os|as|a|e|o)\b")
 def formas(l,V,ma,mc,lim=60):
     """todas as divisões possíveis em palavras conhecidas"""
     n=len(l);M={n:[()]}
@@ -156,7 +156,8 @@ def prova(x):
                 t=conserta.LS(z);r=ruins(t,V);s=len(r)*3+nao*.2+sum(len(w)==1 and w.lower() not in 'aeoàéóiv' for w in PAL.findall(t))*.5
                 if B is None or s<B[0]:B=(s,nome,z,r,nao)
             s,nome,z,r,nao=B;mc[nome]+=1;p=[];x=conserta.LS(q);dv=[]
-            arr=lambda t:re.sub(r'([a-zà-ÿ]{2}\.)(?=[A-ZÀ-Ý][a-zà-ÿ]+ )',r'\1 ',re.sub(r'([a-zà-ÿ][,;])(?=[a-zà-ÿ])',r'\1 ',t)) if not re.search(r'www|http|@',t) else t
+            arr=lambda t:re.sub(r'(?<=[a-zà-ÿ])‐ (?=[a-zà-ÿ])','‐',ar0(t))
+            ar0=lambda t:re.sub(r'([a-zà-ÿ]{2}\.)(?=[A-ZÀ-Ý][a-zà-ÿ]+ )',r'\1 ',re.sub(r'([a-zà-ÿ][,;])(?=[a-zà-ÿ])',r'\1 ',t)) if not re.search(r'www|http|@',t) else t
             for k in('tx','q'):
                 if z.get(k):z[k]=arr(z[k])
             if z.get('o'):z['o']=[arr(y) for y in z['o']]
@@ -192,16 +193,23 @@ def prova(x):
             w1=[w for w in PAL.findall(re.sub(r'\([A-Za-z]\)','',conserta.LS(z))) if len(w)==1 and w in 'bcdfghjklmnpqrstuvwxyz']
             if len(w1)>2:p.append('soltas')
             zz=conserta.LS(z)
-            if re.search(r"[=<>×÷√∑∫≤≥≠±∈∀∃$^_{}\[\]|\\∧∨→↔¬#*]|![A-Za-z\d(]|\b10[-–]\d|\b[fgFP]\s?\(|\d[a-z]\d",re.sub(r'R\$|US\$|_{3,}|\[\.\.\.\]|\(\.\.\.\)','',zz)):p.append('conta')
+            if re.search(r"[=<>×÷√∑∫≤≥≠±∈∀∃$^_{}\[\]|\\∧∨→↔¬#*]|(?<![\wà-ÿ”\x22’)])!\s*[\w(]|\b10[-–]\d|\b[fgFP]\s?\(|\d[a-z]\d",re.sub(r'R\$|US\$|_{3,}|\[\.\.\.\]|\(\.\.\.\)','',zz)):p.append('conta')
             if re.search(r'\(\s{1,4}\)',zz) or re.search(r'\b(?:Relacione|Associe|Correlacione|Numere|coluna)\b',zz,re.I):p.append('colunas')
             if re.search(r'(?<!\w)(?:eo|oe|ea|ae|aa|oo|eos|eas|edo|eda|doe|dae|dea|deo|ede|eem|ese|oque|eque)(?!\w)',zz):p.append('resto grudado')
-            if a[0]=='a' and not q.get('o') and not q.get('tx'):p.append('sem comando')
+            if a[0]=='a' and not q.get('o') and len(re.sub(r'CONHECIMENTOS|[A-ZÀ-Ý]{4,}|\W','',q.get('tx') or ''))<12:p.append('sem comando')
             if re.search(r'figura|imagem|gr[áa]fico|charge|tirinha|quadrinho|mapa\b|tabela|quadro (?:a|ab|ac|s)|fluxograma|diagrama|código|foto\b|fotografia|desenho',zz,re.I):p.append('figura')
             lx=[w for w in r if not re.fullmatch(r"[a-zà-ÿ]{5,18}(?:-[a-zà-ÿ]+)*",w.lower())]
             if lx:p.append('palavra estranha')
             M={kp(y) for y in p};RUIM={'LETRA MUDOU','alternativa vazia','destaque','figura','fórmula','desenho','sobra','sem posição','soltas','conta','colunas','resto grudado','sem comando','palavra estranha'}
             okk=not M&RUIM and not any(y.startswith('suspeita') for y in M)
-            R[q['n']]={**z,'ok':int(okk),'p':p,'dv':dv,'nq':len(Q),'m':q.get('m'),'pg':q.get('pg')};rr+=bool(p);MT.update({re.sub(r':.*|\d+','',y) for y in p})
+            pg=q.get('pg')
+            if not pg and not q.get('tx') and re.search(r'\b(?:[dn]?[oa]|ao|pelo|d?[ne]?esse|d?[ne]?este|segundo o|segmento d[eo]) (?:primeir\w |segund\w |terceir\w |quart\w |[úu]ltim\w )?(?:texto|segmento|par[áa]grafo)\b|\btexto \d|ess[ea] paciente|del? texto\b|al texto\b|los textos\b',zz,re.I):
+                m=re.search(r'\btexto (\d+[A-Z]\d*(?:-[IVX]+)?)',zz);h=SP.find('Texto'+ig(m[1])) if m else -1
+                if h<0 and q['n']<=20 and a[0]=='f':
+                    g=re.search(r'Atenção:?|Texto(?:I|1)?(?=[A-Z“"])|L[ÍI]NGUAPORTUGUESA|CONHECIMENTOSB[ÁA]SICOS',SP[2500:]);h=g.start()+2500 if g else -1
+                if h<0:h=SP.find(ig(NU(q['q']))[:14])
+                if h>=0:pg=CC[h][6]
+            R[q['n']]={**z,'ok':int(okk),'pgn':pg,'p':p,'dv':dv,'nq':len(Q),'m':q.get('m'),'pg':pg,'pg0':q.get('pg')};rr+=bool(p);MT.update({re.sub(r':.*|\d+','',y) for y in p})
         except Exception as e:rel.append(f'{a}#{q["n"]} {e!r}'[:200])
     rel.append(f'{a}: {len(Q)} questões, {rr} a olhar, {dict(mc)}, {len(C)} letras, {time.time()-t0:.0f} s');print(rel[-1],flush=True)
     if a=='f-compesa-9b223' or sum(map(ord,a))%40==0:
@@ -216,6 +224,6 @@ def main():
             if r:R[a]=r
             rel+=l;MT.update(m)
     rel.insert(1,str(dict(MT))+f' em {sum(map(len,R.values()))} questões, {time.time()-T0:.0f} s')
-    OK={a:{n:{k:z[k] for k in('tx','q','o') if z.get(k)} for n,z in D.items() if z['ok']} for a,D in sorted(R.items())};OK={a:D for a,D in OK.items() if D};rel.insert(1,f'{sum(map(len,OK.values()))} aprovadas em {len(OK)} provas')
+    OK={a:{n:{k:z[k] for k in('tx','q','o','pg') if z.get(k)} for n,z in D.items() if z['ok']} for a,D in sorted(R.items())};OK={a:D for a,D in OK.items() if D};rel.insert(1,f'{sum(map(len,OK.values()))} aprovadas em {len(OK)} provas')
     json.dump(OK,open('robo/espaco_ok.json','w'),ensure_ascii=False,indent=0);json.dump(R,open('robo/espaco.json','w'),ensure_ascii=False,indent=0);open('robo/espaco_rel.txt','w').write('\n'.join(rel));print('\n'.join(rel)[:3000])
 if __name__=='__main__':main()

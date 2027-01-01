@@ -170,7 +170,8 @@ def pede():
             if not r and a[:2] in('a-','f-','u-') and not q.get('im') and q.get('m')!='Tecnologia da Informação' and colado(q):r='palavras coladas'
             if r:poe(a,q['n'],r,LS(q)[-220:])
     FT=json.load(open('robo/conserta_feitas.json')) if os.path.exists('robo/conserta_feitas.json') else {}
-    P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<4} for a,d in P.items()};P={a:d for a,d in P.items() if d}
+    EO={a:set(d) for a,d in json.load(open('robo/espaco_ok.json')).items()} if os.path.exists('robo/espaco_ok.json') else {}
+    P={a:{n:m for n,m in d.items() if FT.get(f'{a}#{n}',0)<4 and n not in EO.get(a,())} for a,d in P.items()};P={a:d for a,d in P.items() if d}
     json.dump(P,open('robo/conserta_pede.json','w'),ensure_ascii=False,indent=0);import random;random.seed(4)
     open('robo/conserta_rel.txt','w').write(f'{sum(map(len,P.values()))} questões em {len(P)} provas\n'+'\n'.join(f'{n} {m}' for m,n in C.most_common())+'\n\n'+'\n'.join(f'== {m}\n'+'\n'.join(random.sample(x,min(14,len(x)))) for m,x in EX.items()))
     print(open('robo/conserta_rel.txt').read()[:6000])
@@ -414,6 +415,25 @@ def aplica():
     json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
     er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
     open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))
+def espacos():
+    """texto com os espaços achados na página da banca (robo/espaco_ok.json): entra no lugar da imagem só se nenhuma letra mudou"""
+    if not os.path.exists('robo/espaco_ok.json'):return
+    nu=lambda q:re.sub(r'\s+','',LS(q));R=[];k=0
+    for a,D in json.load(open('robo/espaco_ok.json')).items():
+        s=f'questoes/{a}.json'
+        if not os.path.exists(s):continue
+        J=json.load(open(s));Q={q['n']:q for q in J['itens']};mu=0
+        for n,d in D.items():
+            q=Q.get(int(n))
+            if not q or not q.get('im'):continue
+            z={**q,**{c:d[c] for c in('tx','q','o','pg') if d.get(c)}}
+            if nu(z)!=nu(q):R.append(f'{a}#{n} letra diferente');continue
+            for c in('im','k','gj','tv'):z.pop(c,None)
+            q.clear();q.update(z);mu+=1
+            if os.path.exists(f'questoes/img/{a}/{n}.webp'):os.remove(f'questoes/img/{a}/{n}.webp')
+        k+=mu
+        if mu:json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    print('espaços:',k,'questões voltaram para texto;',R[:20]);open('robo/espaco_feito.txt','w').write(f'{k} voltaram para texto\n'+'\n'.join(R))
 def acertos():
     """correções conferidas à mão no caderno oficial: robo/acerta.json {prova:{n:{campo:valor ou null}}}; "+o4" completa a alternativa, "=tx78" copia o comando do item 78"""
     if not os.path.exists('robo/acerta.json'):return
