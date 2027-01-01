@@ -415,7 +415,7 @@ def aplica():
     json.dump(FT,open('robo/conserta_feitas.json','w'),indent=0);json.dump(LI,open('robo/pdf_limpo.json','w'),indent=0)
     er=[f'{a} | {r["e"]}' for a,r in R.items() if r.get('e')];x=f'{nv} questões voltaram, {tr} trocadas por recorte, {vt} voltaram em texto, {len(er)} provas com erro de leitura, {len(LI)} cadernos limpos';print('conserto:',x)
     open('robo/conserta_feito.txt','w').write(x+'\n'+'\n'.join(O)+'\n\nERROS\n'+'\n'.join(er)+'\n\nRELATO\n'+'\n'.join(f'{a} '+json.dumps({k:v for k,v in r.items() if k!='pgs'},ensure_ascii=False) for a,r in R.items()))
-ESPFORA={'a-abin-17-c2-4#87','a-abin-17-c2-4#88','a-abin-17-c2-4#90','a-abin-17-c2-4#91','a-antt-13-c15#116','a-cbmdfcomplementar-saude2011-c14#119','a-cbmdfcomplementar-saude2011-c14#120','a-seduc-am2011-16516#118','a-funpresp-21-c2#69'}          # fórmula que o texto perde: ficam em imagem
+ESPFORA={'f-compesa-acee3#23','f-compesa-acee3#40','f-inea13-e6efa#45','f-inea13-e6efa#51','f-inea13-b4d0b#56','a-correios2011-3d2e0#53','a-abin-17-c2-4#87','a-abin-17-c2-4#88','a-abin-17-c2-4#90','a-abin-17-c2-4#91','a-antt-13-c15#116','a-cbmdfcomplementar-saude2011-c14#119','a-cbmdfcomplementar-saude2011-c14#120','a-seduc-am2011-16516#118','a-funpresp-21-c2#69'}          # fórmula que o texto perde: ficam em imagem
 def espacos():
     """texto com os espaços achados na página da banca (robo/espaco_ok.json): entra no lugar da imagem só se nenhuma letra mudou"""
     if not os.path.exists('robo/espaco_ok.json'):return
