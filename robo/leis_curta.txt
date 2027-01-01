@@ -18,4 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Inteiro teor do STJ de 2023: 38 edições, 596 julgados, 1306320 letras; faltaram []
+OK Inteiro teor do STJ de 2022: 40 edições, 724 julgados, 1864622 letras; faltaram []
