@@ -419,7 +419,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20270101-1400';let verT=0;
+const VER='20270101-1430';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
@@ -961,7 +961,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-ir]');if(b
 /* 7 dias grátis */
 const SETE=1,stL=()=>{try{return Date.now()-(+localStorage.getItem('nomeacao-sete')||0)<864e5}catch(e){return false}},stG=v=>{try{v?localStorage.setItem('nomeacao-sete',Date.now()):localStorage.removeItem('nomeacao-sete')}catch(e){}},stV=()=>SETE&&PAG&&!cheio()&&(dono||!(EU&&(EU.ate||EU.equipe))),
  stB=()=>stV()?`<div class="pvc stb"><h3>7 dias grátis com tudo liberado</h3><p>Sem cartão. No fim, nada é cobrado, e o que você salvou continua na sua conta.</p><button class="go" type="button" data-sete style="margin-top:14px">Começar meus 7 dias</button><p class="cte" role="alert"></p></div>`:'';
-const stH=()=>{$('hsa').textContent=stV()?'Começar com 7 dias grátis':'Conhecer o plano';let es=0;try{es=!EU&&localStorage.getItem('nomeacao-conta')==='1'}catch(e){}$('h7').hidden=!stV()||es};addEventListener('hashchange',stH);setTimeout(stH,1500);
+const stH=()=>{$('hsa').textContent=stV()?'Começar com 7 dias grátis':'Conhecer o plano';let es=0;try{es=!EU&&localStorage.getItem('nomeacao-conta')==='1'}catch(e){}$('h7').hidden=!stV()||es};addEventListener('hashchange',stH);setTimeout(stH,0);
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-sete]');if(!b)return;if(!EU){stG(1);location.hash='conta-criar';return}if(!EU.conf){stG(1);location.hash='conta';return}const x=b.parentNode.querySelector('.cte');if(!x){location.hash='plano';return}x.textContent='';b.disabled=true;try{const a=+new Date((await pag('/sete',{})).ate);stG(0);location.hash='plano';if(a)location.reload();return}catch(q){x.textContent=q.name==='Error'?q.message:'Não deu certo agora. Confira a internet e tente de novo.'}b.disabled=false});
 /* vouchers e bolsas */
 /* quem clica em assinar sem ter entrado volta direto para o pagamento depois do login; o pedido vale por 1 hora */
