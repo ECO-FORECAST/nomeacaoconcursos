@@ -244,3 +244,27 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
     subprocess.run(['git', 'add', '-A', '--', 'julgados'])
     open('robo/rel_infstj.txt', 'w').write('\n'.join(R))
     rel.append(f'OK Informativos do STJ: {len(A)} edições guardadas, até a {max(A)}')
+
+
+def teor(g, S, rel, dia):
+    """texto do inteiro teor das edições do STJ de um ano, só para estudo na hora de escrever os comentários"""
+    import glob, os
+    ano = time.strftime('%Y', time.gmtime(time.time() - 10800 - 86400 * 60))
+    N = sorted(json.load(open(f'julgados/stj-{ano}.json'))['edicoes'], key=int, reverse=True)
+    F = f'robo/teor-stj-{ano}.json'
+    T = json.load(open(F)) if os.path.exists(F) else {}
+    fal = []
+    for n in N:
+        if n in T:
+            continue
+        s, c, b = pega(ED.format(f'{int(n):04d}'))
+        O = le_stj(b) if s == 200 else None
+        if O and O.get('n') == int(n) and O['itens']:
+            T[n] = {i.get('c', str(k)): i.get('informações do inteiro teor', []) for k, i in enumerate(O['itens'])}
+        else:
+            fal.append((n, s))
+            if len(fal) > 4:
+                break
+        time.sleep(4)
+    json.dump(T, open(F, 'w'), ensure_ascii=False, indent=0)
+    rel.append(f'OK Inteiro teor do STJ de {ano}: {len(T)} edições, {sum(len(x) for x in T.values())} julgados, {sum(len(y) for x in T.values() for z in x.values() for y in z)} letras; faltaram {fal}')
