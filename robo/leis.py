@@ -484,3 +484,4 @@ if __name__=='__main__':
 # rodada pedida em 01/01/2027: remontar os informativos (letra a mais em um julgado)
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2025, para os comentários
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2024, para os comentários
+# rodada pedida em 01/01/2027: inteiro teor do STJ de 2023, para os comentários
