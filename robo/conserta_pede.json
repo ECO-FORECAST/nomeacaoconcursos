@@ -1,11 +1,17 @@
 {
 "a-sesa-es-13-c70": {
-"71": "à mão"
+"71": "à mão",
+"70": "à mão",
+"72": "à mão",
+"73": "à mão",
+"78": "à mão"
 },
 "a-tj-ro-2012-c15": {
 "56": "à mão",
 "57": "à mão",
-"58": "à mão"
+"58": "à mão",
+"59": "à mão",
+"60": "à mão"
 },
 "f-semevitoria24-8717d": {
 "57": "à mão"
@@ -18,5 +24,19 @@
 },
 "f-tcu21-3800e": {
 "59": "à mão"
+},
+"i-0010-1016": {
+"17": "alternativas do recorte"
+},
+"i-0020-2018": {
+"17": "alternativas do recorte",
+"39": "alternativas do recorte",
+"50": "alternativas do recorte"
+},
+"i-0023-1016": {
+"10": "alternativas do recorte"
+},
+"i-0023-1020": {
+"10": "alternativas do recorte"
 }
 }
