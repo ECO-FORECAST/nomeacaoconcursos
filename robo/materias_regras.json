@@ -1,0 +1,346 @@
+{
+"texto": [
+[
+"Raciocínio Lógico",
+"disser que|disse que .{0,60}(mentiu|verdade)|mentiu|falou a verdade|tabela[- ]verdade|proposic(ao|oes) (p|q|logic)|sequencia logica"
+],
+[
+"Direito Digital",
+"\\blgpd\\b|protecao de dados pessoais|13\\.709|dados pessoais|marco civil da internet|12\\.965|titular (dos|de) dados"
+],
+[
+"Legislação Institucional",
+"regimento (interno|geral)|lei organica|regulamento de pessoal|estatuto (social )?d[ao]s? (embrapa|ebserh|ebc|codevasf|conab|caixa|empresa|companhia|funda|universidade|ordem|advocacia)|ouvidoria judicial|escola judiciaria|corregedoria[- ]geral|codigo de normas|(organizacao|divisao) (e divisao )?judiciari|entrancia|elevacao de comarca|comarca integrada|tribunal pleno|orgao especial d|estrutura organizacional d|lei complementar (estadual|municipal|distrital)|lei (estadual|municipal|distrital)|lei complementar n[^ ]* ?\\d+/\\d+,? d[oe] estado|8\\.906|exame de ordem|advogad[oa] (gestante|associad|licenciad|empregad)|sociedade de advogad|honorarios advocaticios contratuais|conselho seccional|empresa brasil de comunicacao|\\bebc\\b|promot(or|ores) de justica|procurador-geral de justica|(membros?|principios institucionais|funcoes institucionais|conselho (superior|nacional)|autonomia) d[oa] (ministerio publico|defensoria)|8\\.625|lei complementar n?[^ ]* ?75/|80/1994|prerrogativas? d[oa]s? (defensor|membro|advogad)|defensor(ia)? public[oa].{0,90}(objetiv|atribui|prerrogativ|compete|funcao|veda)|assistencia juridica integral"
+],
+[
+"Auditoria e Controle",
+"auditor(ia)? (independente|interna|externa|operacional|governamental|de conformidade)|normas de auditoria|tribuna(l|is) de contas|controle externo|tomada de contas|gestao de riscos|risco de controle|intosai|controle(s)? intern"
+],
+[
+"Direito Ambiental",
+"ctnbio|biosseguranca|transgenic|5\\.197|fauna silvestre|9\\.605|codigo florestal|12\\.651|unidades? de conservac|9\\.985|licenciamento ambiental|area de preservac|area de protecao|nascentes?\\b|crimes? ambienta|infrac(ao|oes) ambienta|politica nacional (do meio ambiente|de recursos|de residuos)|6\\.938|9\\.433|12\\.305|direito ambiental|poluidor"
+],
+[
+"Biologia",
+"sucessao ecologica|ecossistem|cadeia alimentar|fotossint|celula|genotip|\\bdna\\b|microrganism|bacteri|fungo"
+],
+[
+"Direito Financeiro",
+"precatorio|pagamentos devidos em (decorrencia|virtude) de sentenca|responsabilidade fiscal|101/2000|4\\.320|lei de diretrizes orcament|lei orcamentaria|creditos? adiciona|operac(ao|oes) de credito|restos a pagar|despesas? (publica|com pessoal|corrente|de capital)|receitas? (publica|corrente|de capital)|depositos (judiciais|decorrentes)|orcamento publico|plano plurianual"
+],
+[
+"Direito do Consumidor",
+"consumidor|8\\.078|superendivid"
+],
+[
+"Direito da Criança e do Adolescente",
+"estatuto da crianca|8\\.069|conselho tutelar|socioeducativ|ato infracional|adocao|poder familiar|acolhimento (institucional|familiar)"
+],
+[
+"Direitos Humanos",
+"corte interamericana|convencao (americana|interamericana|internacional|sobre os direitos)|pacto (de sao|internacional)|declaracao universal|direitos humanos|pessoas? com deficiencia|13\\.146|3\\.298|indigen|quilombol|igualdade racial|12\\.288|racism|pessoa idosa|idosos?\\b|10\\.741|lgbt|refugiad|identidade de genero|maria da penha|violencia (domestica|contra a mulher)|trabalho escravo|marraqueche"
+],
+[
+"Direito Internacional",
+"mercosul|\\bgatt\\b|organizacao mundial do comercio|\\bomc\\b|direito internacional|tratados? internaciona|convencao de viena|tribunal penal internacional|estatuto de roma|corte internacional|extradic|imunidade de jurisdic|carta das nacoes"
+],
+[
+"Direito Notarial e Registral",
+"registro de imoveis|registrador|tabeli|notari|cindibilidade|6\\.015|8\\.935|matricula do imovel|registro (civil|publico)|escritura publica|serventia|emolument"
+],
+[
+"Direito Eleitoral",
+"direito eleitoral|justica eleitoral|codigo eleitoral|propaganda eleitoral|inelegib|9\\.504|partidos? politicos?|\\btse\\b"
+],
+[
+"Legislação de Trânsito",
+"codigo de transito|\\bctb\\b|contran|\\bcnh\\b"
+],
+[
+"Segurança Institucional",
+"seguranca contra incendio|combate a incendio|evacuac|extintor|acoes adversas|contrainteligencia|inteligencia de estado|seguranca (organica|patrimonial|de dignitar)"
+],
+[
+"Criminalística",
+"vestigi|local (de|do) (crime|furto|morte|delito|homicidio)|em um local de|pericia criminal|criminalistic|balistic|papilosc|datilosc|impress(ao|oes) digita|exame perinecrosc"
+],
+[
+"Medicina Legal",
+"cadaver|necrops|lesao corporal.{0,60}(medic|laudo)|odontolegis|tanatolog|traumatolog"
+],
+[
+"Legislação Penal Especial",
+"lei de drogas|11\\.343|10\\.826|arma de fogo|organizac(ao|oes) criminosa|12\\.850|lavagem de (dinheiro|capitais)|abuso de autoridade|13\\.869|9\\.455|tortura|hediond|execucao penal|7\\.210|9\\.296|juizados? especia(l|is) crimina"
+],
+[
+"Direito Processual Penal",
+"inquerito policial|prisao (em flagrante|preventiva|temporaria|domiciliar)|flagrante|cadeia de custodia|repressao uniforme|policia judiciaria|acao penal|denuncia oferecida|processo penal|codigo de processo penal|12\\.037|identificacao criminal|acusado|interrogatorio|habeas corpus|tribunal do juri|persecucao penal"
+],
+[
+"Direito Penal",
+"\\bcrimes?\\b|delito|codigo penal|prescricao (penal|da pretensao punitiva|retroativa)|prazo prescricional.{0,80}|sentenca penal|pena (privativa|de reclusao|de detencao|base)|principio da (alteridade|insignific|lesividad|legalidade penal)|culpabilidade|ilicitude|tipicidade|\\bdolos|homicid|\\bfurto|\\broubo"
+],
+[
+"Direito Urbanístico",
+"estatuto da cidade|10\\.257|area publica urbana|regularizacao fundiaria|13\\.465|parcelamento do solo|6\\.766|plano diretor|concessao de uso especial|para fins de moradia"
+],
+[
+"Direito Agrário",
+"lei de terras|601/1850|reforma agraria|imovel rural|8\\.629|estatuto da terra|4\\.504|terras devolutas|arrendamento rural|titulacao de terras"
+],
+[
+"Direito Previdenciário",
+"previdenci|seguridade social|8\\.213|8\\.212|aposentadoria|\\befpc\\b|entidades? fechadas? de|\\bcnpc\\b|salario-maternidade|auxilio-doenca"
+],
+[
+"Direito do Trabalho",
+"\\bclt\\b|contrato (individual )?de trabalho|relacao de emprego|vinculo empregat|\\bempregador|direito de greve|sindicat|justica do trabalho|\\bfgts\\b|jornada de trabalho|aviso previo|\\btst\\b|convencao coletiva"
+],
+[
+"Direito Tributário",
+"tribut|impost[oa]s?\\b|\\bicms\\b|\\biss\\b|\\biptu\\b|\\bitbi\\b|contribuinte|fato gerador|credito fiscal|execucao fiscal|renuncia fiscal|zona franca"
+],
+[
+"Direito Empresarial",
+"sociedade (anonima|limitada|empres|por acoes)|sociedades por acoes|6\\.404|falencia|recuperacao judicial|titulos? de credito|cheque|duplicata|debentur|acionist|empresario|propriedade industrial|marca registrada|patente|valores mobiliarios|\\bcvm\\b"
+],
+[
+"Direito Processual Civil",
+"acao (popular|civil publica|rescisoria|indenizatoria|monitoria|de dano|de despejo|possessoria|de alimentos)|4\\.717|7\\.347|direitos? difusos|individuais homogeneos|inquerito civil|ajustamento de conduta|incidente de resolucao|\\bagravo|apelacao|recurso (especial|extraordinario|ordinario)|embargos de declaracao|tutela (de urgencia|provisoria|antecipada)|competencia (absoluta|relativa|territorial)|\\bforo\\b|peticao inicial|contestacao|coisa julgada|\\bcpc\\b|codigo de processo civil|ajuizou|litisconsor|mandado de seguranca|relacao processual|cumprimento de sentenca|honorarios (advocat|de sucumb)|acao ajuizada|\\breu\\b"
+],
+[
+"Direito Civil",
+"codigo civil|\\blindb\\b|4\\.657|introducao (ao codigo|as normas)|usucap|\\bposse\\b|direitos? rea(l|is)|negocio juridico|obrigac(ao|oes) (de|solidari)|heran|sucessao (legit|testament)|testamento|casament|uniao estavel|capacidade civil|incapaz|responsabilidade civil|condomin|locac|personalidade juridica|dano moral|contrato de (compra|doac|mutuo|locac|seguro|prestac)"
+],
+[
+"Teoria do Direito e Formação Humanística",
+"kelsen|bobbio|dworkin|\\balexy|habermas|\\bhart\\b|hermeneutic|positivismo|jusnatural|teoria (geral )?(do direito|da norma|do ordenamento|da justica)|ordenamento juridico|sociologia (juridica|do direito)|filosofia do direito|papel dos juristas|\\brawls|norma juridica|realismo juridico|direito natural"
+],
+[
+"Ética no Serviço Público",
+"\\betic|moral(idade)? (e|no)|decoro|urbanidade|tratamento cortes|cortesia|1\\.171|conflito de interesses|dilema moral|conduta (do|dos) (servidor|agente)"
+],
+[
+"Saúde Pública",
+"\\bsus\\b|8\\.080|8\\.142|141/2012|11\\.350|10\\.216|agente comunitario|vigilancia (em saude|sanit|epidem)|epidemi|risco sanitario|sanitari|\\braiva humana|dengue|aedes|vacina|servicos? publicos? de saude|acoes e servicos|atencao (basica|primaria)|transtornos mentais"
+],
+[
+"Enfermagem",
+"higienizacao das maos|citolog|seguranca do paciente|dose duplicada|enfermag|curativo|cateter"
+],
+[
+"Medicina",
+"prontuario|paciente|hospital|diagnostic|tratamento (clinico|cirurg)|sindrome|doenca"
+],
+[
+"Conhecimentos Pedagógicos",
+"\\bbncc\\b|diretrizes e bases|9\\.394|\\bldb\\b|gestao democratica|\\bescola|\\balun[oa]s?\\b|\\bdocentes?\\b|aprendizag|pedagog|curricul|ensino (fundamental|medio|infantil|superior)|educac(ao|ional)|professor"
+],
+[
+"Serviço Social",
+"assistencia social|servico social|assistentes? socia|8\\.742|\\bloas\\b|\\bsuas\\b|politica social|politicas sociais|vulnerabilidade social|constituicao familiar|bolsa familia|beneficio de prestacao"
+],
+[
+"Tecnologia da Informação",
+"\\blora\\b|wi-?fi|bluetooth|\\biot\\b|dominio na internet|nic\\.br|cgi\\.br|software|criptograf|banco de dados|inteligencia artificial|algoritmo|nuvem|programac|servidor web|ciberseg"
+],
+[
+"Informática",
+"redes sociais virtuais|internet|windows|\\bexcel\\b|\\bword\\b|navegador|e-mail|correio eletronico|planilha"
+],
+[
+"Direito Administrativo",
+"acumulac(ao|oes) (de|remunerada)|servidor(es|a)?s? public|\\bservidor(a|es)?\\b|cargos? public|licitac|14\\.133|8\\.666|8\\.112|9\\.784|improbidade|8\\.429|processo administrativo|administracao publica|agentes? public|concurso public|lei de cotas|poder de policia|atos? administrativ|servicos? public|saneamento|abastecimento de agua|14\\.026|concess(ao|oes)|permissao de|autarqui|empresas? publica|sociedade de economia mista|desapropri|bens public|bens moveis|tomba|patrimonio (historico|cultural)|acesso a informacao|12\\.527|impacto regulatorio|agencia reguladora|13\\.874|10\\.411|13\\.243|10\\.973|convenio|parceria|enquadramento|promov|estagio probatorio|audiencia publica|ordenador"
+],
+[
+"Direito Constitucional",
+"constituic|constitucional|\\bstf\\b|supremo tribunal|direitos? (e garantias )?fundamenta|competencia (privativa|concorrente|comum|legislativa|exclusiva)|assembleia legislativa|camara (municipal|dos deputados|dos vereadores)|senado|poder (legislativo|executivo|judiciario)|deputad|governador|prefeito|liberdade (religiosa|de)|tecnica legislativa|proposic(ao|oes) legislativa|processo legislativo|95/1998|medida provisoria|emenda|federac"
+],
+[
+"Economia",
+"\\bgini\\b|renda (domiciliar )?per capita|inflac|\\bpib\\b|zona do euro|macroeconom|microeconom|politica (monetaria|fiscal|cambial)|oferta e demanda|taxa de juros|balanca comercial|desemprego"
+],
+[
+"Administração Geral e Pública",
+"swot|\\bforca\\)|oportunidade\\)|marketing|fidelidade do cliente|planejamento (estrateg|tatic)|\\bgestao\\b|lideranc|\\bgerenc|clima organiz|cultura organiz|ferramenta|governo eletronico|organizacional|burocra|\\besg\\b|controle social|trabalho em equipe|indicador"
+],
+[
+"Filosofia",
+"filosof|platao|platonic|aristotel|\\bkant\\b|hobbes|rousseau|\\blocke\\b|contratualis|nietzsche|descartes|socrates|epistemolog|metafisic"
+],
+[
+"Sociologia e Antropologia",
+"sociolog|durkheim|\\bmarx|\\bweber\\b|bourdieu|antropolog|etnic|etnograf|identidade cultural|cultura (popular|brasileira|de massa)|movimentos? socia|estratificac|pos-modern|globalizac"
+],
+[
+"Atualidades e Conhecimentos Gerais",
+"estados unidos|elizabeth ii|guerra|\\bel nino|\\bpnud\\b|\\bonu\\b|unesco|agenda 2030|objetivos de desenvolvimento sustentavel|mudancas? climatic|aquecimento global|pandemia|covid|eleic|amazonia|\\bseca\\b|premio nobel|seguranca humana|organizac(ao|oes) internaciona"
+],
+[
+"História",
+"historia d[eoa]|seculo x|imperio|periodo colonial|republica velha|ditadura|escravid|independencia d|revoluc|povoament|fundac(ao|ada) (da|do|em)|bandeirant"
+],
+[
+"Geografia",
+"\\brelevo|\\bclima\\b|hidrograf|vegetac|populac(ao|ional)|densidade demogr|urbanizac|migrac|territori|regiao (norte|sul|nordeste|sudeste|centro)|latitude|\\bbioma"
+],
+[
+"Matemática",
+"porcent|razao entre|equac|\\bfuncao\\b|curva|triangul|\\barea d|probabilidade|media aritmet|juros|metros? quadrad|\\bsoma\\b|quantos|quantas"
+],
+[
+"Contabilidade",
+"contab|\\bativo\\b|\\bpassivo\\b|balanco|patrimonio liquid|\\bnbc\\b|demonstrac"
+],
+[
+"Engenharia Civil",
+"\\bbim\\b|concreto|edificac|fundac(ao|oes) (profund|ras)|obra(s)? de|pavimen|alvenaria|construcao civil"
+],
+[
+"Comunicação Social",
+"jornalis|assessoria de imprensa|publicid|telejornal|reportagem|comunicacao social|telenovela|radiodifus"
+],
+[
+"Língua Portuguesa",
+"gramatic|lingua portuguesa|concordancia|ortograf|sintaxe|uso da lingua|o texto|no texto|do texto|sentido (original|figurado)|pronome|verbo"
+]
+],
+"cargo": [
+[
+"Sociologia e Antropologia",
+"sociolog|ciencias sociais|antropolog"
+],
+[
+"Filosofia",
+"filosof"
+],
+[
+"Música",
+"music"
+],
+[
+"Artes",
+"\\bartes?\\b|arte-educ|cenic|danca"
+],
+[
+"Educação Física",
+"educacao fisica|desporto|esporte"
+],
+[
+"Ensino Religioso",
+"ensino religioso"
+],
+[
+"Língua Espanhola",
+"espanhol"
+],
+[
+"Língua Inglesa",
+"\\bingles|lingua inglesa"
+],
+[
+"Língua Brasileira de Sinais (Libras)",
+"\\blibras\\b"
+],
+[
+"Conhecimentos Pedagógicos",
+"educacao especial|assuntos educacionais|educacao infantil|creche|anos iniciais|primeiro ciclo|pedagog|orientador educ|supervisor (escolar|educ)"
+],
+[
+"Engenharia de Produção",
+"engenharia de producao|engenheiro de producao"
+],
+[
+"Engenharia Naval",
+"engenharia naval|engenheiro naval|operacao de lastro"
+],
+[
+"Engenharia de Petróleo",
+"engenh\\w+ de petroleo|gasoduto|petroleo e gas"
+],
+[
+"Engenharia de Pesca",
+"engenh\\w+ de pesca"
+],
+[
+"Engenharia Florestal",
+"engenh\\w+ florestal"
+],
+[
+"Engenharia Química",
+"engenh\\w+ quimic"
+],
+[
+"Engenharia de Telecomunicações",
+"telecomunica"
+],
+[
+"Engenharia de Alimentos",
+"tecnologia de alimentos|engenh\\w+ de alimentos"
+],
+[
+"Comércio Exterior",
+"comercio exterior|negocios internacionais|cooperacao internacional"
+],
+[
+"Design",
+"design"
+],
+[
+"Atuária",
+"atuari"
+],
+[
+"Arqueologia",
+"arqueolog"
+],
+[
+"Ciência Política",
+"ciencia politica|cientista politic"
+],
+[
+"Saúde Pública",
+"combate as endemias|comunitario de saude|vigilancia (sanit|epidem|em saude)"
+],
+[
+"Biologia",
+"genetica|biomedic|biolog|bioquimic|citopatolog|patologia"
+],
+[
+"Cerimonial e Eventos",
+"cerimonial|eventos"
+],
+[
+"Recursos Hídricos",
+"recursos hidricos|hidrolog"
+],
+[
+"Meteorologia",
+"meteorolog"
+],
+[
+"Museologia",
+"museolog"
+],
+[
+"Turismo",
+"turism"
+],
+[
+"Secretariado",
+"secretari(ado|o execut)"
+],
+[
+"Propriedade Industrial",
+"propriedade industrial"
+],
+[
+"Gastronomia",
+"gastronom|cozinh|merend"
+],
+[
+"Órteses e Próteses",
+"ortese"
+]
+]
+}
