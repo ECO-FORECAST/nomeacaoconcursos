@@ -433,7 +433,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20270102-1330';let verT=0;
+const VER='20270102-1355';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('/versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
@@ -660,7 +660,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest?.('[data-cz
   c.insertAdjacentHTML('beforeend',`<div class="cmo">${L.length?`<label for="cm-${esc(i)}">O que compartilhar</label><select id="cm-${esc(i)}"><option value="">O artigo inteiro</option>${L.map(z=>`<option value="${z[0]}">${esc(z[1][0].toUpperCase()+z[1].slice(1))}: ${esc(cortaT(z[2].replace(/^(§\s*\d+\s*[ºo°]?(-[A-Z])?|Par[áa]grafo [úu]nico|[IVXLCDM]+(-[A-Z])?\s*[-–—]|[a-z]\))[.\s-]*/i,''),60))}</option>`).join('')}</select>`:''}<div>${botZ('z','WhatsApp','WhatsApp')}${botZ('l','Copiar link','link')}${botZ('t','Copiar texto','texto')}${navigator.share?botZ('n','Outros aplicativos','Outros aplicativos'):''}</div></div>`);return}
  let w;if(k==='z'){w=window.open('','_blank');try{if(w)w.opener=null}catch(x){}}
  let o;try{o=await cmpD(t,i,d)}catch(x){w?.close();diz('Não deu agora');return}const u=SITE0+o.u,id=o.i||i;
- if(k==='z'){const h='https://wa.me/?text='+encodeURIComponent(o.m.replace('{u}',u+'?c=z'));medZ('zap',t,id);w?w.location.href=h:location.href=h;return}
+ if(k==='z'){const h='https://api.whatsapp.com/send?text='+encodeURIComponent(o.m.replace('{u}',u+'?c=z'));medZ('zap',t,id);w?w.location.href=h:location.href=h;return}
  if(k==='n'){try{await navigator.share({title:o.n,text:o.n,url:u+'?c=n'});medZ('nativo',t,id)}catch(x){}return}
  const x=k==='l'?u+'?c=l':`${o.x}\n\n${u}`;try{await navigator.clipboard.writeText(x);diz('Copiado');medZ(k==='l'?'copia':'texto',t,id)}catch(r){prompt('Copie aqui:',x)}});
 
