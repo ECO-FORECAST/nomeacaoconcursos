@@ -5,7 +5,7 @@ com | Código Comercial | Código Comercial | 340 art. | começa no 457, faltam 
 cpc | CPC | Código de Processo Civil | 1074 art. | não consta/riscado ['809']
 cp | CP | Código Penal | 434 art. | rubrica longa ['218-B', '266', '306']
 cpp | CPP | Código de Processo Penal | 853 art. | termina aberto ['632', '633', '634', '635', '636']
-ctb | CTB | Código de Trânsito Brasileiro | 391 art. | aviso: O Anexo II, sobre sinalização, é tratado em resoluções do Contran e não está aqui.
+ctb | CTB | Código de Trânsito Brasileiro | 392 art. | aviso: O Anexo II, sobre sinalização, é tratado em resoluções do Contran e não está aqui.
 l8069 | Lei 8.069 | Estatuto da Criança e do Adolescente | 329 art. | termina aberto ['233']
 l10257 | Lei 10.257 | Estatuto da Cidade | 62 art. | não consta/riscado ['53']
 l8137 | Lei 8.137 | Crimes contra a Ordem Tributária | 23 art. | não consta/riscado ['18']
@@ -14,6 +14,10 @@ l15190 | Lei 15.190 | Licenciamento Ambiental | 67 art. | termina aberto ['25']
 l8745 | Lei 8.745 | Contratação Temporária | 19 art. | não consta/riscado ['15']
 d9203 | Decreto 9.203 | Governança Pública | 32 art. | não consta/riscado ['9']
 d8945 | Decreto 8.945 | Regulamento da Lei das Estatais | 79 art. | não consta/riscado ['75']
+d8726 | Decreto 8.726 | Regulamento das Parcerias com a Sociedade Civil | 102 art. | não consta/riscado ['92']
+d9492 | Decreto 9.492 | Regulamento da Lei dos Usuários de Serviços Públicos | 39 art. | não consta/riscado ['27']
+d9508 | Decreto 9.508 | Vagas para Pessoas com Deficiência em Concursos | 11 art. | aviso: Os anexos desta norma ainda não estão aqui.
+l9472 | Lei 9.472 | Telecomunicações e Anatel | 221 art. | não consta/riscado ['90']
 l6015 | Lei 6.015 | Registros Públicos | 321 art. | não consta/riscado ['70-A']
 l5478 | Lei 5.478 | Ação de Alimentos | 29 art. | não consta/riscado ['19']
 l13465 | Lei 13.465 | Regularização Fundiária | 111 art. | aviso: Trechos vetados e depois promulgados pelo Congresso, que o Planalto traz no fim da página: (art. 3) I - o limite de crédito será de até R$ 140.000,00 (cento e quarenta mil reais) por beneficiário, podendo abranger até 100% (cem por cento) do valor dos itens objeto do financiamento, na forma do regulamento; (art. 3) IV - os valores limites estabelecidos nos incisos I e III deste artigo serão atualizados anualmente na mesma proporção da inflação apurada pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) da Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) ou índice que venha a substituí-lo.”
@@ -24,32 +28,28 @@ dl413 | Decreto-lei 413 | Crédito Industrial | 66 art. | não consta/riscado ['
 l14195 | Lei 14.195 | Ambiente de Negócios | 58 art. | não consta/riscado ['43']
 l11977 | Lei 11.977 | Minha Casa, Minha Vida | 106 art. | termina aberto ['12']
 d57663 | Decreto 57.663 | Lei Uniforme de Genebra | 78 art. | aviso: Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.
+l13165 | Lei 13.165 | Reforma Eleitoral de 2015 | 15 art. | não consta/riscado ['2']
+l13506 | Lei 13.506 | Processo Sancionador do Banco Central e da CVM | 72 art. | não consta/riscado ['42', '44', '59', '61']
+l13986 | Lei 13.986 | Lei do Agro | 62 art. | não consta/riscado ['43']
+l14112 | Lei 14.112 | Reforma da Lei de Falências | 7 art. | não consta/riscado ['2', '4']
+l14430 | Lei 14.430 | Securitização e Risco de Seguro | 39 art. | não consta/riscado ['36']
 l12815 | Lei 12.815 | Portos | 81 art. | não consta/riscado ['72']
 l4878 | Lei 4.878 | Policiais Federais e Civis do DF | 74 art. | não consta/riscado ['55']
 l4729 | Lei 4.729 | Sonegação Fiscal | 12 art. | não consta/riscado ['2']
 l10684 | Lei 10.684 | Parcelamento Especial | 29 art. | não consta/riscado ['20', '21']
 l11941 | Lei 11.941 | Parcelamento de Débitos Federais | 80 art. | não consta/riscado ['74']
 dl1455 | Decreto-lei 1.455 | Bagagem e Perdimento | 49 art. | não consta/riscado ['13']
-d3298 | Decreto 3.298 | Política da Pessoa com Deficiência | 60 art. | termina aberto ['59']
-sstf | Súmula STF | Súmulas do STF | 736 art. | aviso: O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.
-to3461 | Lei 3.461/2019 (TO) | Estatuto dos Servidores da Polícia Civil do Tocantins | 263 art. | termina aberto ['15']
-cam | Constituição do Amazonas | Constituição do Estado do Amazonas | 306 art. | termina aberto ['69']
-d8726 | Decreto 8.726 | Regulamento das Parcerias com a Sociedade Civil | 102 art. | não consta/riscado ['92']
-d9492 | Decreto 9.492 | Regulamento da Lei dos Usuários de Serviços Públicos | 39 art. | não consta/riscado ['27']
-d9508 | Decreto 9.508 | Vagas para Pessoas com Deficiência em Concursos | 11 art. | aviso: Os anexos desta norma ainda não estão aqui.
-l9472 | Lei 9.472 | Telecomunicações e Anatel | 221 art. | não consta/riscado ['90']
-l13165 | Lei 13.165 | Reforma Eleitoral de 2015 | 15 art. | não consta/riscado ['2']
-l13506 | Lei 13.506 | Processo Sancionador do Banco Central e da CVM | 72 art. | não consta/riscado ['42', '44', '59', '61']
-l13986 | Lei 13.986 | Lei do Agro | 62 art. | não consta/riscado ['43']
-l14112 | Lei 14.112 | Reforma da Lei de Falências | 7 art. | não consta/riscado ['2', '4']
-l14430 | Lei 14.430 | Securitização e Risco de Seguro | 39 art. | não consta/riscado ['36']
 l11482 | Lei 11.482 | Tabela do Imposto de Renda | 25 art. | não consta/riscado ['8']
-l7797 | Lei 7.797 | Fundo Nacional do Meio Ambiente | 10 art. | termina aberto ['3']
-l4375 | Lei 4.375 | Serviço Militar | 85 art. | termina aberto ['48']
 l12810 | Lei 12.810 | Parcelamento de Contribuições de Estados e Municípios | 39 art. | não consta/riscado ['19', '31', '32']
+d3298 | Decreto 3.298 | Política da Pessoa com Deficiência | 60 art. | termina aberto ['59']
+l7797 | Lei 7.797 | Fundo Nacional do Meio Ambiente | 10 art. | termina aberto ['3']
 d1355 | Decreto 1.355 | Organização Mundial do Comércio | 2 art. | aviso: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
 d1979 | Decreto 1.979 | Convenção Interamericana de Direito Internacional Privado | 2 art. | aviso: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
 d2626 | Decreto 2.626 | Protocolo de Medidas Cautelares (Mercosul) | 2 art. | aviso: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
 d12953 | Decreto 12.953 | Acordo Provisório Mercosul e União Europeia | 3 art. | aviso: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
+l4375 | Lei 4.375 | Serviço Militar | 85 art. | termina aberto ['48']
 ec19 | EC 19 | Reforma Administrativa | 34 art. | termina aberto ['4']
+to3461 | Lei 3.461/2019 (TO) | Estatuto dos Servidores da Polícia Civil do Tocantins | 263 art. | termina aberto ['15']
+cam | Constituição do Amazonas | Constituição do Estado do Amazonas | 306 art. | termina aberto ['69']
+sstf | Súmula STF | Súmulas do STF | 736 art. | aviso: O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.
 rcnj125 | Resolução CNJ 125 | Conciliação e Mediação no Judiciário | 32 art. | aviso: Os anexos desta norma ainda não estão aqui.

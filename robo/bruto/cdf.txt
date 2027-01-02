@@ -354,8 +354,8 @@ V - efetuar a cobrança judicial das dívidas para com a Câmara Legislativa. (I
 § 2º O ingresso na carreira de Procurador da Câmara Legislativa far-se-á mediante Concurso público de provas e títulos. (Incluído pela Emenda à Lei Orgânica nº 9/1996)
 § 3º A Câmara Legislativa do Distrito Federal regulamentará a organização e o funcionamento da sua Procuradoria-Geral e da respectiva carreira de Procurador da Câmara Legislativa. (Redação dada pela Emenda à Lei Orgânica nº 14/1997)
 § 4º A Câmara Legislativa disporá, ainda, sobre o funcionamento da sua Procuradoria-Geral até que sejam providos por concurso público os respectivos cargos daquele órgão. (Incluído pela Emenda à Lei Orgânica nº 14/1997)
-Seção II
 Art. 57-A. A carreira Legislativa da Câmara Legislativa do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das atividades institucionais do Poder Legislativo." (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+Seção II
 Das Atribuições da Câmara Legislativa.
 Art. 58. Cabe à Câmara Legislativa, com a sanção do Governador, não exigida esta para o especificado no art. 60 desta Lei Orgânica, dispor sobre todas as matérias de competência do Distrito Federal, especialmente sobre:
 I - matéria tributária, observado o disposto nos arts. 145, 147, 150, 152, 155, 156 e 162 da Constituição Federal;
@@ -392,7 +392,7 @@ X - promover, periodicamente, a consolidação dos textos legislativos com a fin
 XI - dar posse ao Governador e Vice-Governador e conhecer da renúncia de qualquer deles; declarar vacância e promover as respectivas substituições ou sucessões, nos termos desta Lei Orgânica;
 XII - autorizar o Governador e o Vice-Governador a se ausentarem do Distrito Federal por mais de quinze dias;
 XIII - proceder à tomada de contas do Governador, quando não apresentadas nos prazos estabelecidos;
-XIV - convocar Secretários de Governo, dirigentes e servidores da administração direta e indireta do Distrito Federal a prestar pessoalmente informações sobre assuntos previamente determinados, importando crime de responsabilidade a ausência sem justificativa adequada ou o não atendimento no prazo de trinta dias, bem como a prestação de informações falsas, nos termos da legislação pertinente;. (Redação dada pela Emenda à Lei Orgânica nº 10/1996)
+XIV - convocar Secretários de Governo, dirigentes e servidores da administração direta e indireta do Distrito Federal a prestar pessoalmente informações sobre assuntos previamente determinados, importando crime de responsabilidade a ausência sem justificativa adequada ou o não atendimento no prazo de trinta dias, bem como a prestação de informações falsas, nos termos da legislação pertinente; (Redação dada pela Emenda à Lei Orgânica nº 10/1996)
 XV - julgar anualmente as contas prestadas pelo Governador e apreciar os relatórios sobre a execução dos planos do governo;
 XVI - fiscalizar e controlar os atos do Poder Executivo, incluídos os da administração indireta;
 XVII - escolher quatro entre os sete membros do Tribunal de Contas do Distrito Federal; (Redação dada pela Emenda à Lei Orgânica nº 80/2014)
@@ -478,8 +478,8 @@ I - na primeira sessão legislativa, para a posse dos Deputados Distritais, elei
 a) posse dos deputados distritais, eleição e posse dos membros da Mesa Diretora; (Incluído pela Emenda à Lei Orgânica nº 131/2024)
 b) posse do governador e vice-governador; (Incluído pela Emenda à Lei Orgânica nº 131/2024)
 II - (Revogado pela Emenda à Lei Orgânica nº 133/2024)
-§ 1º Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de bloco parlamentar com participação na Câmara Legislativa. (Redação dada pela Emenda à Lei Orgânica nº 131/2024)
 § 2º O mandato dos membros da Mesa Diretora é de 2 anos. (Redação dada pela Emenda à Lei Orgânica nº 135/2026)
+§ 1º Na composição da Mesa Diretora é assegurada, tanto quanto possível, a proporcionalidade da representação partidária ou de bloco parlamentar com participação na Câmara Legislativa. (Redação dada pela Emenda à Lei Orgânica nº 131/2024)
 Art. 67. A convocação extraordinária da Câmara Legislativa far-se-á:
 I - pelo Presidente, nos casos de:
 a) decretação de estado de sítio ou estado de defesa que atinja o território do Distrito Federal;
@@ -650,8 +650,8 @@ II - quatro pela Câmara Legislativa. (Redação dada pela Emenda à Lei Orgâni
 § 5º Os Conselheiros, nas suas faltas e impedimentos, serão substituídos por Auditores, na forma da lei.
 § 6º O Auditor, quando em substituição a Conselheiro, terá as mesmas garantias, prerrogativas e impedimentos do titular e, no exercício das demais atribuições da judicatura, as de Juiz de Direito da Justiça do Distrito Federal e Territórios.
 § 7º Os Conselheiros do Tribunal de Contas do Distrito Federal farão declaração pública de bens, no ato da posse e no término dó exercício do cargo.
-§ 8º Os Conselheiros do Tribunal de Contas do Distrito Federal, nos casos de crime comum e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
 § 10. A carreira de Controle Externo do Distrito Federal, em razão de suas especificidades, é reconhecida como carreira típica de Estado e essencial ao exercício das competências constitucionais do Tribunal de Contas do Distrito Federal. (Incluído pela Emenda à Lei Orgânica nº 134/2026)
+§ 8º Os Conselheiros do Tribunal de Contas do Distrito Federal, nos casos de crime comum e nos de responsabilidade, serão processados e julgados, originariamente, pelo Superior Tribunal de Justiça.
 Art. 83. Os Conselheiros do Tribunal de Contas do Distrito Federal, ainda que em disponibilidade, não poderão exercer outra função pública, nem qualquer profissão remunerada, salvo uma de magistério, nem receber, a qualquer título ou pretexto, participação nos processos, bem como dedicar-se à atividade político-partidária, sob pena de perda do cargo.
 Art. 84. É da competência exclusiva do Tribunal de Contas do Distrito Federal:
 I - elaborar, aprovar e alterar seu regimento interno;
@@ -1375,7 +1375,7 @@ II - 15% do produto da arrecadação dos impostos a que se refere o art. 156 e d
 Art. 206. A assistência à saúde é livre à iniciativa privada.
 § 1º As instituições privadas poderão participar, de forma complementar, do Sistema Único de Saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, concedida preferência às entidades filantrópicas e às sem fins lucrativos.
 § 2º É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde do Distrito Federal, salvo nos casos previstos em lei federal.
-§ 3º É vedada a destinação de recursos públicos do Distrito Federal para auxílio, subvenções, juros e prazos privilegiados a instituições privadas com fins lucrativos.. (Redação dada pela Emenda à Lei Orgânica nº 2)
+§ 3º É vedada a destinação de recursos públicos do Distrito Federal para auxílio, subvenções, juros e prazos privilegiados a instituições privadas com fins lucrativos. (Redação dada pela Emenda à Lei Orgânica nº 2)
 § 4º É vedada, nos serviços públicos de saúde, a contratação de prestadores de serviço de empresas de caráter privado, salvo nos casos previstos em lei.
 § 5º É vedada a designação ou nomeação de proprietários, administradores e dirigentes de entidades ou serviços privados de saúde para exercer cargo de chefia ou função de confiança no Sistema Único de Saúde do Distrito Federal.
 Art. 207. Compete ao Sistema Único de Saúde do Distrito Federal, além de outras atribuições estabelecidas em lei:
@@ -1403,8 +1403,8 @@ XXI - executar a vigilância alimentar e nutricional, mediante ações destinada
 XXII - promover a educação alimentar e nutricional;
 XXIII - prestar assistência à saúde comunitária mediante acompanhamento do doente em sua realidade familiar, comunitária e social;
 XXIV - prestar assistência farmacêutica e garantir o acesso da população aos medicamentos necessários à recuperação de sua saúde;
-XXV - executar o controle sanitário-fármaco-epidemiológico sobre estabelecimentos de dispensação e manipulação de medicamentos, drogas e insumos farmacêuticos destinados ao uso e consumo humano.
 XXVI - organizar atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras na forma da lei. (Incluído pela Emenda à Lei Orgânica nº 130/2024)
+XXV - executar o controle sanitário-fármaco-epidemiológico sobre estabelecimentos de dispensação e manipulação de medicamentos, drogas e insumos farmacêuticos destinados ao uso e consumo humano.
 Art. 208. É dever do Poder Público garantir ao portador de deficiência os serviços de reabilitação nos hospitais, centros de saúde e centros de atendimento.
 Art. 209. Ao Poder Público, na forma da lei e no limite das disponibilidades orçamentárias, compete:
 I - criar banco de órgãos e tecidos;

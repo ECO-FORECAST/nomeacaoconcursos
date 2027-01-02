@@ -1,28 +1,210 @@
-2026-12-27: 487 aprovadas, 2 reprovadas, 4 não abriram
+2027-01-02: 890 aprovadas, 5 reprovadas, 2 não abriram
 
-NÃO ABRIU  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória: ['outra norma', 404, 404, 404, 404, 404]
-NÃO ABRIU  Decreto-lei 58/1937 Venda de Terrenos em Prestações: [404, 404, 404, 'outra norma']
-REPROVADA  Decreto 57.663/1966 Lei Uniforme de Genebra [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/antigos/d57663.htm
-    não achei o art. 1º
-NÃO ABRIU  Decreto 65.810/1969 Convenção contra a Discriminação Racial: [404, 404, 404, 404, 404, 404, 300]
-NÃO ABRIU  Decreto 30.822/1952 Convenção contra o Genocídio: [404, 404, 404, 404, 404, 404, 404]
-REPROVADA  Decreto 50.215/1961 Estatuto dos Refugiados (ONU) [0 art.] https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d50215.htm
-    não achei o art. 1º
-PROVA ctn: 245 artigos guardados, 245 relidos, diferentes [] []
-PROVA cdc: 130 artigos guardados, 130 relidos, diferentes [] []
-PROVA contrib: 58 artigos guardados, 58 relidos, diferentes [] []
-PROVA cfl: 91 artigos guardados, 91 relidos, diferentes [] []
-PROVA ctb: 392 artigos guardados, 391 relidos, diferentes [] []
-PROVA cpc: 1074 artigos guardados, 1074 relidos, diferentes [] []
-RETIRADA  d8793
+REPROVADA  Lei 10.303/2001 Reforma da Lei das S.A. [10 art.] https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10303.htm
+    artigo dentro do art. 6: Art. 5o A Lei no 6.385, de 7 de dezembro de 1976, 
+REPROVADA  Decreto 10.088/2019 Convenções da OIT [15 art.] https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10088.htm
+    anexo com artigos: Adota, em 24 de outubro de 1936, o projeto da convenção abai / Artigo 1º / 1. A presente convenção aplica-se a todos os navios matricul / a) dos navios de guerra;
+REPROVADA  Lei Complementar 214/2025 Reforma Tributária: IBS, CBS e Imposto Seletivo [581 art.] https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm
+    28 linhas de fora: Art. 10. Considera-se ocorrido o fato gerador do IBS e da CB / § 1º Para fins do disposto no caput deste artigo, considera- / I - do início do transporte, na prestação de serviço de tran / II - do término do transporte, na prestação de serviço de tr
+NÃO ABRIU  Decreto 18.871/1929 Código de Bustamante: Direito Internacional Privado: [404, 404, 404, 404, 404, 404, 404]
+NÃO ABRIU  Decreto 18.956/1929 Convenção de Havana sobre Tratados: [404, 404, 404, 404, 404, 404, 404]
+REPROVADA  Decreto 21.713/1946 Convenção de Aviação Civil Internacional [96 art.] https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d21713.htm
+    art. 2 vazio
+    rubrica longa no art. 3: Para os fins da presente Convenção, considera-se como territ
+    art. 5 vazio
+    rubrica longa no art. 6: Os Estados contratantes concordam em que, tôdas as aeronaves
+    art. 61 vazio
+    rubrica longa no art. 62: Orçamento e repartição de gastos O Conselho submeterá à Asse
+REPROVADA  Decreto 350/1991 Tratado de Assunção (Mercosul) [24 art.] https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0350.htm
+    105 linhas de fora: Regime Geral de Qualificação de Origem / Serão considerados originários dos Estados Partes: / a) Os produtos elaborados integralmente no território de qua / b) Os produtos compreendidos nos capítulos ou posições da No
+    art. 23 vazio
+    sobras ced: []
+    sobras rgoab: ['ro de 2000 (DJ, 1.2000, S.1', 'Justiça, Seção I do dia 1.94', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'ro de 1997 (DJ, 2.1997, S.1', 'ento Geral (DJ, 1.1998, S.1', 'ento Geral (DJ, 1.1998, S.1', 'ro de 2000 (DJ, 1.2000, S.1', 'solução 0 (DOU, 1.2012, S.1']
+temasstj: s.py", line 57, in ramo_de
+    return next((r for c, r in RAMO if c in n), None) if n.startswith('DIREITO') or n.startswith('REGISTROS') else None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nomeacaoconcursos/nomeacaoconcursos/robo/teses.py", line 57, in <genexpr>
+    return next((r for c, r in RAMO if c in n), None) if n.startswith('DIREITO') or n.startswith('REGISTROS') else None
+                       ^^^^
+ValueError: too many values to unpack (expected 2)
+
+Vinculantes: 63 do STF, 57 idênticas a uma cópia; números acima de 63 nas cópias: []
+=== OK Súmulas do TST: 463 de 463; sem texto e em vigor []; sem texto e canceladas 0; canceladas 165; parágrafos 632, diferentes no TRT-2 31; estranhas 0
+=== OK OJs da SDI-1 do TST: 421 de 421; sem texto e em vigor []; sem texto e canceladas 64; canceladas 224; parágrafos 381, diferentes no TRT-2 74; estranhas 0
+=== OK OJs transitórias da SDI-1 do TST: 79 de 79; sem texto e em vigor []; sem texto e canceladas 1; canceladas 4; parágrafos 79, diferentes no TRT-2 10; estranhas 0
+=== OK OJs da SDI-2 do TST: 158 de 158; sem texto e em vigor []; sem texto e canceladas 2; canceladas 76; parágrafos 170, diferentes no TRT-2 16; estranhas 0
+=== OK OJs da SDC do TST: 38 de 38; sem texto e em vigor []; sem texto e canceladas 2; canceladas 11; parágrafos 36, diferentes no TRT-2 2; estranhas 0
+=== OK OJs do Tribunal Pleno do TST: 13 de 13; sem texto e em vigor []; sem texto e canceladas 0; canceladas 1; parágrafos 17, diferentes no TRT-2 2; estranhas 0
+=== OK Precedentes Normativos do TST: 120 de 120; sem texto e em vigor []; sem texto e canceladas 0; canceladas 46; parágrafos 120, diferentes no TRT-2 8; estranhas 0
+=== OK Lei 3.461/2019 (TO): 263 partes, último art. ['263'], no PDF e não na lei [], [] ['96 XIX', '96 XXV', '96 XXIX', '99 XXVII', '187 XXIV', '187 XXVI'] ; tirei 10 trechos de redação antiga
+=== OK Lei 2.314/2010 (TO): 12 partes, último art. ['11'], no PDF e não na lei [], [] [] ; tirei 54 trechos de redação antiga
+=== OK Lei 4.948/2025 (TO): 8 partes, último art. ['7'], no PDF e não na lei [], [] [] ; tirei 0 trechos de redação antiga
+=== OK Lei 1.818/2007 (TO): 227 partes, último art. ['226'], no PDF e não na lei [], [] ['157 XIV'] ; tirei 61 trechos de redação antiga
+=== OK Constituição do Tocantins: 174 partes, até 162, faltam [], [] ['7 XV', '26 IV', '58 XVI'] 
+=== OK ADCT do Tocantins: 26 partes, até 26, faltam [], [] [] 
+=== prova: 61 emendas
+=== OK Constituição de São Paulo: 308 partes, até 297, faltam [], [] []; letras 235249 -> 236221; repetidos 0
+=== OK ADCT de São Paulo: 65 partes, até 62, faltam [], [] []; letras 30402 -> 30354; repetidos 0
+=== OK Constituição do Paraná: 274 partes, até 259, faltam [], [] ['13 XVII', '46 IV', '60 III']; letras 245876 -> 246860; repetidos 0
+=== OK ADCT do Paraná: 63 partes, até 61, faltam [], [] []; letras 25542 -> 25494; repetidos 0
+=== OK Constituição da Bahia: 295 partes, até 291, faltam [], [] ['14 VIII']; letras 214719 -> 216333; repetidos 1
+=== OK ADCT da Bahia: 66 partes, até 66, faltam [], [] []; letras 24130 -> 24095; repetidos 0
+=== OK Lei Orgânica do DF: 381 partes, até 366, faltam [], [] ['19 XXIV', '22 VI', '22 V', '60 XLII', '66 §2', '66 §1', '82 §10', '82 §8', '84-A II', '165 VIII', '207 XXVI', '207 XXV']; letras 309348 -> 310835; repetidos 1
+=== OK ADCT do Distrito Federal: 61 partes, até 60, faltam [], [] ['46 §2']; letras 26256 -> 26224; repetidos 0
+=== OK Constituição de Pernambuco: 270 partes, até 254, faltam [], [] []; letras 259786 -> 261187; repetidos 0
+=== OK ADCT de Pernambuco: 68 partes, até 68, faltam [], [] []; letras 11613 -> 11565; repetidos 0
+=== OK Constituição de Mato Grosso do Sul: 273 partes, até 254, faltam [], [] ['63 XVI']; letras 216928 -> 218397; repetidos 3
+=== OK ADCT de Mato Grosso do Sul: 61 partes, até 59, faltam [], [] []; letras 26678 -> 26620; repetidos 0
+=== OK Constituição do Amazonas: 307 partes, até 289, faltam [], [] ['54 XXV', '137 VII', '230 XIII']; letras 387830 -> 388860; repetidos 0
+=== OK ADCT do Amazonas: 63 partes, até 63, faltam [], [] []; letras 29283 -> 29235; repetidos 0
+=== OK Constituição do Piauí: 283 partes, até 266, faltam [], [] []; letras 287048 -> 288469; repetidos 5
+=== OK ADCT do Piauí: 55 partes, até 53, faltam [], [] ['38 III', '38 §6']; letras 69507 -> 69459; repetidos 1
+=== OK Constituição do Acre: 229 partes, até 223, faltam [], [] ['137 III']; letras 181727 -> 182481; repetidos 1
+=== OK ADCT do Acre: 44 partes, até 43, faltam [], [] []; letras 19578 -> 19530; repetidos 0
+=== OK Constituição de Roraima: 224 partes, até 184, faltam [], [] ['27 §5', '33 XXXII', '33 XXXIV', '159 III']; letras 189046 -> 190242; repetidos 0
+=== OK ADCT de Roraima: 29 partes, até 20, faltam [], [] ['10-C §2']; letras 13778 -> 13730; repetidos 0
+=== OK Constituição do Espírito Santo: 300 partes, até 283, faltam [], [] ['91 XVIX', '91 XX', '100-A VII', '146 §2', '186 §3', '32 com 18477 letras']; letras 296243 -> 297384; repetidos 1
+=== OK ADCT do Espírito Santo: 65 partes, até 65, faltam [], [] []; letras 26129 -> 26081; repetidos 0
+=== OK Constituição de Sergipe: 285 partes, até 281, faltam [], [] []; letras 230428 -> 231801; repetidos 0
+=== OK ADCT de Sergipe: 46 partes, até 46, faltam [], [] []; letras 28743 -> 28695; repetidos 0
+=== OK Constituição do Pará: 351 partes, até 341, faltam [], [] ['92 XXXVII', '138 II', '270 XV', '285 VII']; letras 317912 -> 320210; repetidos 2
+=== OK ADCT do Pará: 47 partes, até 47, faltam [], [] []; letras 20031 -> 19983; repetidos 0
+=== OK Constituição do Amapá: 371 partes, até 357, faltam [], [] ['5 XV', '26 VIII', '67 §3', '67 §1']; letras 304445 -> 305894; repetidos 0
+=== OK ADCT do Amapá: 65 partes, até 65, faltam [], [] []; letras 24115 -> 24067; repetidos 0
+=== OK Constituição do Maranhão: 294 partes, até 276, faltam [], [] ['22 §4']; letras 229338 -> 230433; repetidos 0
+=== OK ADCT do Maranhão: 73 partes, até 71, faltam [], [] []; letras 31817 -> 31769; repetidos 0
+=== OK Constituição de Mato Grosso: 383 partes, até 357, faltam [], [] ['153 VIII']; letras 285034 -> 286453; repetidos 0
+=== OK ADCT de Mato Grosso: 66 partes, até 65, faltam [], [] []; letras 39989 -> 39941; repetidos 0
+=== OK Constituição da Paraíba: 302 partes, até 286, faltam [], [] ['87 IV', '89 §2', '201 VI']; letras 271410 -> 272533; repetidos 0
+=== OK ADCT da Paraíba: 85 partes, até 85, faltam [], [] []; letras 33381 -> 33333; repetidos 0
+=== OK Constituição do Rio Grande do Sul: 275 partes, até 268, faltam [], [] []; letras 213404 -> 214748; repetidos 0
+=== OK ADCT do Rio Grande do Sul: 69 partes, até 68, faltam [], [] []; letras 26454 -> 26406; repetidos 0
+=== OK Constituição de Rondônia: 299 partes, até 273, faltam [], [] ['29 XXXVI', '195 §3', '219 §2']; letras 286709 -> 288138; repetidos 0
+=== OK ADCT de Rondônia: 51 partes, até 51, faltam [], [] []; letras 38211 -> 38163; repetidos 0
+=== OK Constituição do Rio Grande do Norte: 175 partes, até 162, faltam [], [] ['19 VIII', '135 IV']; letras 235580 -> 236598; repetidos 0
+=== OK ADCT do Rio Grande do Norte: 36 partes, até 36, faltam [], [] []; letras 18198 -> 18150; repetidos 0
+=== OK Constituição do Ceará: 366 partes, até 336, faltam [], [] ['256 §2']; letras 355815 -> 356839; repetidos 0
+=== OK ADCT do Ceará: 54 partes, até 52, faltam [], [] []; letras 40783 -> 40735; repetidos 0
+=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §14', '177 §20']; letras 220508 -> 221441; repetidos 2
+=== OK ADCT de Alagoas: 46 partes, até 46, faltam [], [] []; letras 27442 -> 27394; repetidos 0
+=== OK Constituição do Rio de Janeiro: 381 partes, até 369, faltam [], [] ['145 XVI', '166 §2']; letras 336638 -> 338526; repetidos 3
+=== OK ADCT do Rio de Janeiro: 104 partes, até 101, faltam [], [] []; letras 41623 -> 41575; repetidos 0
+=== OK Constituição de Minas Gerais: 312 partes, até 299, faltam [], [] []; letras 327763 -> 329398; repetidos 2
+=== OK ADCT de Minas Gerais: 164 partes, até 163, faltam [], [] []; letras 120712 -> 120664; repetidos 0
+=== OK Constituição de Santa Catarina: 214 partes, até 196, faltam [], [] ['120 IV', '120 §13', '155 VI']; letras 244357 -> 245465; repetidos 0
+=== OK ADCT de Santa Catarina: 62 partes, até 61, faltam [], [] []; letras 21876 -> 21828; repetidos 0
+diarios 0
+=== OK Constituição de Goiás: 205 partes, vai até 181, faltam [], [] ['124 V', '124 IV'] ; riscado sem substituto: 1
+=== OK ADCT de Goiás: 50 partes, vai até 48, faltam [], [] [] ; riscado sem substituto: 1
+=== OK Lei 20.756/2020 (GO): 307 partes, vai até 297, faltam [], [] ['202 com 17100 letras'] ; riscado sem substituto: 1
+=== OK Lei 16.901/2010 (GO): 115 partes, vai até 107, faltam [], [] [] ; riscado sem substituto: 0
+=== OK Lei 8.033/1975 (GO): 140 partes, vai até 139, faltam [], [] ['40 §2', '49 §2'] ; riscado sem substituto: 2
+    preambulo: Considerando que o reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e inalienáveis é o fundamento da liberdade, da justiça e da paz no mundo, | Considerando que o desprezo e o desrespeito pelos direitos humanos resultaram em atos bárbaros que ultrajaram a consciência da humanidade e que o advento de um mundo em que mulheres e homens gozem de liberdade de palavra, de crença e da liberdade de viverem a salvo do temor e da necessidade foi proclamado como a mais alta aspiração do ser humano comum, | Considerando ser essencial que os direitos humanos sejam protegidos pelo império da lei, para que o ser humano não seja compelido, como último recurso, à rebelião contra a tirania e a opressão, | Considerando ser essencial promover o desenvolvimento de relações amistosas entre as nações, | Considerando que os povos das Nações Unidas reafirmaram, 
+    1: Artigo 1. Todos os seres humanos nascem livres e iguais em dignidade e direitos. São dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade.
+    2: Artigo 2. 1. Todo ser humano tem capacidade para gozar os direitos e as liberdades estabelecidos nesta Declaração, sem distinção de qualquer espécie, seja de raça, cor, sexo, língua, religião, opinião política ou de outra natureza, origem nacional ou social, riqueza, nascimento, ou qualquer outra condição. | 2. Não será também feita nenhuma distinção fundada na condição política, jurídica ou internacional do país ou território a que pertença uma pessoa, quer se trate de um território independente, sob tutela, sem governo próprio, quer sujeito a qualquer outra limitação de soberania.
+    3: Artigo 3. Todo ser humano tem direito à vida, à liberdade e à segurança pessoal.
+    4: Artigo 4. Ninguém será mantido em escravidão ou servidão; a escravidão e o tráfico de escravos serão proibidos em todas as suas formas.
+    5: Artigo 5. Ninguém será submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante.
+    6: Artigo 6. Todo ser humano tem o direito de ser, em todos os lugares, reconhecido como pessoa perante a lei.
+    7: Artigo 7. Todos são iguais perante a lei e têm direito, sem qualquer distinção, a igual proteção da lei. Todos têm direito a igual proteção contra qualquer discriminação que viole a presente Declaração e contra qualquer incitamento a tal discriminação.
+    8: Artigo 8. Todo ser humano tem direito a receber dos tribunais nacionais competentes remédio efetivo para os atos que violem os direitos fundamentais que lhe sejam reconhecidos pela constituição ou pela lei.
+    9: Artigo 9. Ninguém será arbitrariamente preso, detido ou exilado.
+    10: Artigo 10. Todo ser humano tem direito, em plena igualdade, a uma justa e pública audiência por parte de um tribunal independente e imparcial, para decidir seus direitos e deveres ou fundamento de qualquer acusação criminal contra ele.
+    11: Artigo 11. 1.Todo ser humano acusado de um ato delituoso tem o direito de ser presumido inocente até que a sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público no qual lhe tenham sido asseguradas todas as garantias necessárias à sua defesa. | 2. Ninguém poderá ser culpado por qualquer ação ou omissão que, no momento, não constituíam delito perante o direito nacional ou internacional. Também não será imposta pena mais forte de que aquela que, no momento da prática, era aplicável ao ato delituoso.
+    12: Artigo 12. Ninguém será sujeito à interferência na sua vida privada, na sua família, no seu lar ou na sua correspondência, nem a ataque à sua honra e reputação. Todo ser humano tem direito à proteção da lei contra tais interferências ou ataques.
+    13: Artigo 13. 1. Todo ser humano tem direito à liberdade de locomoção e residência dentro das fronteiras de cada Estado. | 2. Todo ser humano tem o direito de deixar qualquer país, inclusive o próprio e a esse regressar.
+    14: Artigo 14. 1. Todo ser humano, vítima de perseguição, tem o direito de procurar e de gozar asilo em outros países. | 2. Esse direito não pode ser invocado em caso de perseguição legitimamente motivada por crimes de direito comum ou por atos contrários aos objetivos e princípios das Nações Unidas.
+    15: Artigo 15. 1. Todo ser humano tem direito a uma nacionalidade. | 2. Ninguém será arbitrariamente privado de sua nacionalidade, nem do direito de mudar de nacionalidade.
+    16: Artigo 16. 1. Os homens e mulheres de maior idade, sem qualquer restrição de raça, nacionalidade ou religião, têm o direito de contrair matrimônio e fundar uma família. Gozam de iguais direitos em relação ao casamento, sua duração e sua dissolução. | 2. O casamento não será válido senão com o livre e pleno consentimento dos nubentes. | 3. A família é o núcleo natural e fundamental da sociedade e tem direito à proteção da sociedade e do Estado.
+    17: Artigo 17. 1. Todo ser humano tem direito à propriedade, só ou em sociedade com outros. | 2. Ninguém será arbitrariamente privado de sua propriedade.
+    18: Artigo 18. Todo ser humano tem direito à liberdade de pensamento, consciência e religião; esse direito inclui a liberdade de mudar de religião ou crença e a liberdade de manifestar essa religião ou crença pelo ensino, pela prática, pelo culto em público ou em particular.
+    19: Artigo 19. Todo ser humano tem direito à liberdade de opinião e expressão; esse direito inclui a liberdade de, sem interferência, ter opiniões e de procurar, receber e transmitir informações e idéias por quaisquer meios e independentemente de fronteiras.
+    20: Artigo 20. 1. Todo ser humano tem direito à liberdade de reunião e associação pacífica. | 2. Ninguém pode ser obrigado a fazer parte de uma associação.
+    21: Artigo 21. 1. Todo ser humano tem o direito de tomar parte no governo de seu país diretamente ou por intermédio de representantes livremente escolhidos. | 2. Todo ser humano tem igual direito de acesso ao serviço público do seu país. | 3. A vontade do povo será a base da autoridade do governo; essa vontade será expressa em eleições periódicas e legítimas, por sufrágio universal, por voto secreto ou processo equivalente que assegure a liberdade de voto.
+    22: Artigo 22. Todo ser humano, como membro da sociedade, tem direito à segurança social, à realização pelo esforço nacional, pela cooperação internacional e de acordo com a organização e recursos de cada Estado, dos direitos econômicos, sociais e culturais indispensáveis à sua dignidade e ao livre desenvolvimento da sua personalidade.
+    23: Artigo 23. 1. Todo ser humano tem direito ao trabalho, à livre escolha de emprego, a condições justas e favoráveis de trabalho e à proteção contra o desemprego. | 2. Todo ser humano, sem qualquer distinção, tem direito a igual remuneração por igual trabalho. | 3. Todo ser humano que trabalha tem direito a uma remuneração justa e satisfatória que lhe assegure, assim como à sua família, uma existência compatível com a dignidade humana e a que se acrescentarão, se necessário, outros meios de proteção social. | 4. Todo ser humano tem direito a organizar sindicatos e a neles ingressar para proteção de seus interesses.
+    24: Artigo 24. Todo ser humano tem direito a repouso e lazer, inclusive a limitação razoável das horas de trabalho e a férias remuneradas periódicas.
+    25: Artigo 25. 1. Todo ser humano tem direito a um padrão de vida capaz de assegurar a si e à sua família saúde, bem-estar, inclusive alimentação, vestuário, habitação, cuidados médicos e os serviços sociais indispensáveis e direito à segurança em caso de desemprego, doença invalidez, viuvez, velhice ou outros casos de perda dos meios de subsistência em circunstâncias fora de seu controle. | 2. A maternidade e a infância têm direito a cuidados e assistência especiais. Todas as crianças, nascidas dentro ou fora do matrimônio, gozarão da mesma proteção social.
+    26: Artigo 26. 1. Todo ser humano tem direito à instrução. A instrução será gratuita, pelo menos nos graus elementares e fundamentais. A instrução elementar será obrigatória. A instrução técnico-profissional será acessível a todos, bem como a instrução superior, esta baseada no mérito. | 2. A instrução será orientada no sentido do pleno desenvolvimento da personalidade humana e do fortalecimento do respeito pelos direitos do ser humano e pelas liberdades fundamentais. A instrução promoverá a compreensão, a tolerância e a amizade entre todas as nações e grupos raciais ou religiosos e coadjuvará as atividades das Nações Unidas em prol da manutenção da paz. | 3. Os pais têm prioridade de direito na escolha do gênero de instrução que será ministrada a seus filhos.
+    27: Artigo 27. 1. Todo ser humano tem o direito de participar livremente da vida cultural da comunidade, de fruir as artes e de participar do progresso científico e de seus benefícios. | 2. Todo ser humano tem direito à proteção dos interesses morais e materiais decorrentes de qualquer produção científica literária ou artística da qual seja autor.
+    28: Artigo 28. Todo ser humano tem direito a uma ordem social e internacional em que os direitos e liberdades estabelecidos na presente Declaração possam ser plenamente realizados.
+    29: Artigo 29. 1. Todo ser humano tem deveres para com a comunidade, na qual o livre e pleno desenvolvimento de sua personalidade é possível. | 2. No exercício de seus direitos e liberdades, todo ser humano estará sujeito apenas às limitações determinadas pela lei, exclusivamente com o fim de assegurar o devido reconhecimento e respeito dos direitos e liberdades de outrem e de satisfazer as justas exigências da moral, da ordem pública e do bem-estar de uma sociedade democrática. | 3. Esses direitos e liberdades não podem, em hipótese alguma, ser exercidos contrariamente aos objetivos e princípios das Nações Unidas.
+    30: Artigo 30. Nenhuma disposição da presente Declaração pode ser interpretada como o reconhecimento a qualquer Estado, grupo ou pessoa, do direito de exercer qualquer atividade ou praticar qualquer ato destinado à destruição de quaisquer dos direitos e liberdades aqui estabelecidos.
+    maiúsculas no meio: Federal77 Lei69 Tribunal53 Constituição43 Justiça38 Trabalho36 Supremo30 Código22 Estado18 NÃO18 União16 Decreto15 Decreto-lei14 Civil13 Processo13 Público12 Ministério11 Poder10 III10 Estados10 Presidente9 Nacional9 Constitucional8 Contas7 Superior7 República7 Brasil7 Estadual7 Fazenda7 Emenda6 Município6 Penal6 Ministro5 Judiciário5 Turma5 Executivo4 Instituto4 País4 Municípios4 Incluem-se4 II4 Distrito4 Pública4 Provimento4 Plenário4 Constitucionais4 Transitórias4 Júri4 São3 Paulo3 Magistratura3 Geral3 Aduaneiras3 Paraná3 Brasileiro3 Pernambuco3 Minas3 Gerais3 IV3 Guanabara3 Capital3 Pleno3 Conselho3 Aduaneira3 Orgânica3 Complementar3 VI3 ICMS3 Disposições3 Deputados2 Congresso2 Catedrático2 Tribunais2 Tesouro2 Procurador2 Ferroviária2 Argentina2 Legislativo2 Prefeito2 Consolidação2 Banco2 Bombeiros2 Previdência2 Alçada2 Institucional2 Estado-Membro2 ICM2 Procurador-Geral2 Recursal2 Provisória2 FINSOCIAL2 IPTU2 Juizados2 Especiais2 Estaduais1 Protege1 Coletorias1 Petrobras1 Vereador1 Ministros1 Espanha1 Portugal1 Seguro1 Espírito1 Santo1 Bahia1 Viação1 Falências1 Natal1 Andamento1 Juntas1 Fundos1 Turmas1 Municipal1 Federação1 Convenção1 Auditoria1 Forças1 Armadas1 Câmara1 Senado1 Deputado1 Senador1 Regional1 Santa1 Catarina1 Corpo1 Decretos-Leis1 Presidentes1 Segunda1 Caixa1 Econômica1 Circulação1 Alegre1 Frete1 Marinha1 Mercante1 Tributário1 IBC1 Fundo1 Territorial1 Financeiro1 REVOGARAM1 Juizado1 Especial1 Cível1 Poderes1 XI1 Conselheiros1 Assembléia1 Legislativa1 XXXVI1 COFINS1 PIS1 URP1 XIV1 XXX1 Varas1 Criminais1 Prefeitos1 Contravenções1 BTN1 Collor1
+    observações: 2: - Verifica-se na leitura do acórdão do HC 47663 (DJ de 27/11/1970), do Plenário, que a aplicação da Súmula 2 está obstada pelo art. 95, § 1º, do Decreto-Lei 941/1969. Em decisão monocrática exarada na Ext 890 (DJ de 29/8/2003), o  | 3: O Tribunal Pleno declarou superada a Súmula 3 no julgamento do RE 456679. | 4: A Súmula 4 foi cancelada no julgamento do Inq 104 (RTJ 99/477). | 5: - Verifica-se na leitura da ementa do acórdão da ADI 1381 MC (RTJ 187/97), do Supremo Tribunal Federal, em Sessão Plenária, a insubsistência da Súmula 5, motivada pela superveniente promulgação da Constituição Federal de 1988. - V | 14: - No julgamento do RE 74355 (RTJ 70/147), em sessão plenária, foi proposta a revisão da Súmula 14 no voto-vista do senhor Ministro Thompson Flores. - Constata-se na leitura dos acórdãos do RE 74486 (RTJ 68/463) e do RE 88968 (RTJ  | 58: A Súmula 58 foi superada com a vigência da Lei 5540/1968 e do Decreto-Lei 464/1969. | 74: - Verifica-se na leitura da ementa do acórdão do RE 69781 (RTJ 56/462), do Tribunal Pleno, que "não mais vigora a Súmula 74". - Veja Súmula 73 e Súmula 583. | 118: - Verifica-se na leitura do acórdão do RE 70138 (RTJ 55/590), da Primeira Turma, que a Súmula 118 está superada com a vigência da Lei 4425/1964. - Código Tributário Nacional de 1966, arts. 74 e 75. | 130: - Veja Súmula 131 e Súmula 308. - No julgamento do RE 69234 (DJ de 5/3/1971) foi proposta, pelo Senhor Ministro Aliomar Baleeiro, em sessão plenária, a revisão da Súmula 130 e da Súmula 131. - Lei 3244/1957, art. 66. - Decreto Leg | 131: - Veja Súmula 130 e Súmula 308. - No julgamento do RE 69234 (DJ de 5/3/1971) foi proposta, pelo Senhor Ministro Aliomar Baleeiro, em sessão plenária, a revisão da Súmula 130 e da Súmula 131. - Lei 3244/1957, art. 66. - Decreto Leg | 152: A Súmula 152 foi revogada pela Súmula 494. | 163: Verifica-se na leitura do acórdão do RE 109156 (DJ de 7/8/1987), da Segunda Turma, que a primeira parte da Súmula 163 está superada com a vigência da Lei 4414/1964. | 228: - No julgamento do RE 84334 (RTJ 78/638), em sessão plenária, o Senhor Ministro Relator entendeu que, em face do Código de Processo Civil de 1973, é provisória a execução de sentença enquanto pende o julgamento do recurso extraord | 235: - No julgamento do CC 7204 o Tribunal, em sessão plenária, definiu a competência da justiça trabalhista, a partir da Emenda Constitucional nº. 45/2004, para julgamento das ações de indenização por danos morais e patrimoniais decor | 255: No julgamento do RE 74244 embargos (DJ de 12/1/1974), em sessão plenária, o Senhor Ministro Relator não conheceu do recurso e propôs o cancelamento da Súmula 255, tendo em vista a promulgação da Lei 4414/1964. Sobre o cancelamento | 274: - A Súmula 274 foi revogada pela Súmula 549. - Lei do Estado de Pernambuco 2617/1956, art. 786, art. 790. | 297: - No julgamento do RHC 56049 (RTJ 87/47), em sessão plenária, considerando a vigência da Emenda Constitucional 7/1977, foi acolhida a proposta de reformulação da Súmula 297, encaminhando-se a decisão à Comissão de Revisão da Súmul | 301: A Súmula 301 foi cancelada pelo Tribunal Pleno no julgamento do RHC 49038 (RTJ 61/619). | 321: Verifica-se na leitura da ementa do acórdão da Rp 1428 (RTJ 128/565) que o Tribunal Pleno considerou revogada a Súmula 321. | 345: - Verifica-se na leitura do acórdão do RE 74803 (RTJ 80/525), da Primeira Turma, que não mais prevalece a Súmula 345. Nesse sentido veja RE 47934 embargos (DJ de 30/5/1969), RE 48540 (RTJ 54/349), e RE 52441 embargos (RTJ 53/295), | 359: No julgamento dos RE 72509 embargos (RTJ 64/408) o Tribunal Pleno, resolvendo questão de ordem, alterou a Súmula 359 "RESSALVADA A REVISÃO PREVISTA EM LEI, OS PROVENTOS DA INATIVIDADE REGULAM-SE PELA LEI VIGENTE AO TEMPO EM QUE O  | 370: - Verifica-se na leitura do acórdão do RE 65137 (RTJ 51/511), da Segunda Turma, que a Súmula 370 não é mais aplicada, desde que revogada a Lei 1300/1950 pela Lei 4494/1964. - Lei 6649/1979. - Lei 8245/1991. | 388: A Súmula 388 foi revogada pelo Tribunal Pleno no julgamento do HC 53777 (RTJ 83/735). | 394: - Na sessão plenária de 25/8/1999 a Súmula 394 foi cancelada, com efeito "ex nunc", nos seguintes julgamentos: Inq 687 QO (RTJ 179/912), AP 315 QO (RTJ 180/11), AP 319 QO (DJ de 31/10/2001), Inq 656 QO (DJ de 31/10/2001), Inq 881  | 398: - Verifica-se na leitura do acórdão do Inq 2245 QO-QO (DJE-139/2007 e DJ de 09/11/2007), do Tribunal Pleno, que, após a edição da Emenda Constitucional nº 1/1969 seguida da Constituição Federal de 1988, deixou de subsistir a Súmul | 418: Verifica-se no acórdão do RE 111954 (RTJ 126/330), cujo julgamento ocorreu em sessão plenária realizada em 1º/6/1988, que a Súmula 418 perdeu a validade em face dos arts. 18, § 3º e 21, § 2º, II da Constituição Federal de 1967 (re | 424: - No acórdão do RE 104469 (RTJ 113/1377), da Primeira Turma, verifica-se que a Súmula 424 não é aplicável às hipóteses previstas no art. 267, § 3 º do Código de Processo Civil de 1973. - Código de Processo Civil de 1973, arts. 267 | 427: - No julgamento do RE 66447 (DJ de 20/2/1970), em sessão plenária, o Senhor Ministro Relator conheceu do recurso para cancelar a Súmula 427. - Veja Súmula 426. | 448: No julgamento do HC 50417 (RTJ 68/604), o Tribunal Pleno, por maioria de votos, resolvendo questão de ordem, decidiu pela revisão preliminar da redação da Súmula 448. | 467: - Decreto-Lei 72/1966. - Decreto 77077/1976, arts. 128 a 162. | 506: Na leitura do acórdão da SS 1945 AgR-AgR-AgR-QO (RTJ 186/112), do Tribunal Pleno, especialmente na ementa, verifica-se que a Súmula 506 foi considerada revogada. | 552: No julgamento do RE 91742 (RTJ 93/911) a Primeira Turma, conhecendo e dando provimento ao recurso, entendeu que a Súmula 552 está superada com o advento da Lei 6367/1976. Nesse sentido veja RE 87160 (RTJ 98/1107). | 555: - No julgamento do CJ 6155 (RTJ 90/20), em sessão plenária, o Senhor Ministro Relator propôs revisão da Súmula 555. Da leitura do acórdão referente ao CJ 6195 (RTJ 94/1034), proferido em sessão plenária, verifica-se que, em face d | 563: Decreto-Lei 858/1969. | 568: A Súmula 568 está superada, considerando que a Constituição Federal de 1988, em seu art. 5º, LVIII, determina que o civilmente identificado não será submetido à identificação criminal, salvo nas hipóteses previstas em lei. Nesse s | 585: No julgamento do RE 101066 (DJ de 19/10/1965) o Tribunal Pleno, por unanimidade, não conheceu do recurso, entendendo inaplicável a Súmula 585 após a vigência do Decreto-Lei 1418/1975. Nesse sentido veja RE 104225 (DJ de 22/11/1985 | 599: A Súmula 599 foi cancelada pelo Tribunal Pleno nos seguintes julgamentos: RE 283240 AgR- ED-EDv-AgR (DJE-047/2008), RE 285093 AgR-ED-EDv-AgR (DJE-055/2008) e RE 356069 AgR-EDv-AgR (DJE-055/2008). | 619: No julgamento do HC 92566 (DJe nº 104/2009), o Tribunal Federal revogou expressamente a Súmula 619. Nesse sentido, veja também os seguintes acórdãos: RE 349703 (DJe nº 104/2009), RE 466343 (DJe nº 104/2009) e HC 87585 (DJe nº 118/ | 672: Conforme republicação da Súmula 672, onde se lê: "... PELAS LEIS 8662/1993 E 8627/1993 ..." leia-se: "... PELAS LEIS 8622/1993 E 8627/1993 ...". | 690: - Embora na publicação da Súmula 690 conste como precedente o HC 79570, trata-se do HC 79570 QO (DJ de 1º/8/2003). - Verifica-se na leitura do acórdão do HC 86834 (DJ de 9/3/2007), do Tribunal Pleno, que não mais prevalece a Súmul | 698: - No julgamento do HC 82959 (DJ de 1º/9/2006) o Plenário do Tribunal declarou, "incidenter tantum", a inconstitucionalidade do § 1º do artigo 2º da Lei 8072/1990. Nova inteligência do princípio da individualização da pena em evolu | 726: No julgamento da ADI 3772 (DJe nº 59/2009), o Supremo Tribunal Federal, em Sessão Plenária, por maioria, decidiu que as funções de direção, coordenação e assessoramento pedagógico integram a carreira do magistério, desde que exerc
+    palavras sem apoio nas leis: ADMÍSSIVEL ADULTERINO AGUARDENTE ALALC AMIANTO AMÁSIO ARGÜÍDO CHILE CIBRAZEM COBAL COBRAM COMPELIR-SE CONGRESSISTA CREDIÁRIOS Catedrático Coletorias CÁTEDRA CÁUSTICA DEMONSTRÁ-LA DERROGOU DESAPROPRIANTE DESCONTÁVEIS DESEMBARCADO DESPACHE DESTINASSE DISSENTINDO EQUIPAROU ESCUDA Espanha GRANEL HABILITA-SE HIDRATADA IAPETC IAPFESP IAPM IBC IMPEACHMENT INCLUIR-SE-Á INQUILINATO INVERNISTA INVOCÁVEL ISENTÁ-LOS LEGITIMOU-SE LEVAM-SE MANDAREM NEGA-SE OBLÍQUA ONERA ORIGINAM PARAFISCAL PATRÃO PEDREIRA PERMISSIVOS PROPÔ-LA Petrobras Portugal RECUPEROU REFORMATÓRIA RELAXAMENTO REPELIDOS RESUMA REUNIU REVOGARAM SALVAGUARDADOS SALÁRIO-PRODUÇÃO SALÁRIO-PRÊMIO SERVISSE SEVERO SODA SOMA-SE SUBLOCAR SUCUMBIDO TARDIAMENTE TARIFADA TIJOLOS TOMA-SE TRANSFORMA-SE TRANSLÚCIDO TRIGÉSIMAS VIDEOCASSETE VIRGEM VISAVA WHISKY ajustar-se-á amadores benigna calcular-se-á calçamento concede-se concubina concubinos contrariam denega descaracterizam desfeita distingue eirado expurgo fotográficos industriários infringe inseticidas interina latrocínio lavor majoraram more pleiteados possibilitam pracista pressuponha renovatória restaurante retomante satisfazem sinceridade suprindo tolerante típico uxorio varanda ventilada ágios
+    1: É vedada a expulsão de estrangeiro casado com brasileira, ou que tenha filho brasileiro, dependente da economia paterna.
+    4: Não perde a imunidade parlamentar o congressista nomeado Ministro de Estado.
+    14: Não é admissível, por ato administrativo, restringir, em razão da idade, inscrição em concurso para cargo público.
+    18: Pela falta residual, não compreendida na absolvição pelo juízo criminal, é admissível a punição administrativa do servidor público.
+    145: Não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação.
+    231: O revel, em processo cível, pode produzir provas, desde que compareça em tempo oportuno.
+    266: Não cabe mandado de segurança contra lei em tese.
+    279: Para simples reexame de prova não cabe recurso extraordinário.
+    346: A administração pública pode declarar a nulidade dos seus próprios atos.
+    359: Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela lei vigente ao tempo em que o militar, ou o servidor civil, reuniu os requisitos necessários.
+    394: Cometido o crime durante o exercício funcional, prevalece a competência especial por prerrogativa de função, ainda que o inquérito ou a ação penal sejam iniciados após a cessação daquele exercício.
+    473: A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.
+    523: No processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o anulará se houver prova de prejuízo para o réu.
+    619: A prisão do depositário judicial pode ser decretada no próprio processo em que se constituiu o encargo, independentemente da propositura de ação de depósito.
+    621: Não enseja embargos de terceiro à penhora a promessa de compra e venda não inscrita no registro de imóveis.
+    690: Compete originariamente ao Supremo Tribunal Federal o julgamento de "habeas corpus" contra decisão de Turma Recursal de Juizados Especiais Criminais.
+    711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.
+    718: A opinião do julgador sobre a gravidade em abstrato do crime não constitui motivação idônea para a imposição de regime mais severo do que o permitido segundo a pena aplicada.
+    736: Compete à Justiça do Trabalho julgar as ações que tenham como causa de pedir o descumprimento de normas trabalhistas relativas à segurança, higiene e saúde dos trabalhadores.
+    situação: 61 cancelada, 68 cancelada, 91 cancelada, 94 cancelada, 142 cancelada, 152 cancelada, 157 cancelada, 174 cancelada, 183 cancelada, 203 alterada, 212 cancelada, 217 cancelada, 222 cancelada, 230 cancelada, 256 cancelada, 263 cancelada, 276 cancelada, 309 alterada, 321 cancelada, 323 alterada, 343 cancelada, 348 cancelada, 357 revogada, 366 cancelada, 408 cancelada, 418 cancelada, 421 cancelada, 469 cancelada, 470 cancelada, 497 cancelada, 512 cancelada, 528 cancelada, 545 alterada, 603 cancelada, 630 alterada
+    676: Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter prisão em flagrante em prisão preventiva. | (TERCEIRA SEÇÃO, julgado em 11/12/2024, DJe de 17/12/2024)
+    630: A incidência da atenuante da confissão espontânea no crime de tráfico ilícito de entorpecentes quando o acusado admitir a posse ou a propriedade para uso próprio, negando a prática do tráfico de drogas, deve ocorrer em proporção inferior à que seria devida no caso de confissão plena. | (TERCEIRA SEÇÃO, julgado em 10/9/2025, DJEN de 2/12/2025) | SÚMULA REVISADA: A Terceira Seção, na sessão ordinária de 10/09/2025, ao 
+    545: A confissão do autor possibilita a atenuação da pena prevista no art. 65, III, d, do Código Penal, independentemente de ser utilizada na formação do convencimento do julgador. | (TERCEIRA SEÇÃO, julgado em 10/9/2025, DJEN de 2/12/2025) | SÚMULA REVISADA: A Terceira Seção, na sessão ordinária de 10/09/2025, ao julgar o REsp 2.001.973/RS (tema repetitivo 1194), deliberou pela REVISÃO do enunciado da Súmula 545. | REDAÇ
+    470: O Ministério Público não tem legitimidade para pleitear, em ação civil pública, a indenização decorrente do DPVAT em benefício do segurado. | (SÚMULA 470, SEGUNDA SEÇÃO, julgado em 24/11/2010, DJe 06/12/2010) | SÚMULA CANCELADA: A Segunda Seção, na sessão de 27/05/2015, ao julgar o REsp 858.056/GO, determinou o CANCELAMENTO da Súmula 470 do STJ (DJe 15/06/2015).
+    366: Compete à Justiça estadual processar e julgar ação indenizatória proposta por viúva e filhos de empregado falecido em acidente de trabalho. | (SÚMULA 366, CORTE ESPECIAL, julgado em 19/11/2008, DJe 26/11/2008) | SÚMULA CANCELADA: A Corte Especial, na sessão de 16/09/2009, ao julgar o CC 101.977/SP, determinou o CANCELAMENTO da Súmula 366 do STJ (DJe 22/09/2009).
+    348: Compete ao Superior Tribunal de Justiça decidir os conflitos de competência entre juizado especial federal e juízo federal, ainda que da mesma seção judiciária. | (SÚMULA 348, CORTE ESPECIAL, julgado em 04/06/2008, DJe 09/06/2008) | SÚMULA CANCELADA: A Corte Especial, na sessão de 17/03/2010, ao julgar o CC 107.635/PR, determinou o CANCELAMENTO da Súmula 348 do STJ (DJe 23/03/2010).
+    174: No crime de roubo, a intimidação feita com arma de brinquedo autoriza o aumento da pena. | (SÚMULA 174, TERCEIRA SEÇÃO, julgado em 23/10/1996, DJ 31/10/1996, p. 42124) | SÚMULA CANCELADA: A Terceira Seção, na sessão de 24/10/2002, ao julgar o REsp 213.054/SP, determinou o CANCELAMENTO da Súmula 174 do STJ (DJ 11/11/2002, p. 148).
+    152: Na venda pelo segurador, de bens salvados de sinistros, incide o ICMS. | (SÚMULA 152, PRIMEIRA SEÇÃO, DJ 14/03/1996, p. 7115, REPDJ 29/03/1996, p. 9543) | SÚMULA CANCELADA: A Primeira Seção, na sessão de 13/06/2007, ao julgar a a Questão de Ordem nos REsp 73.552/RJ, determinou o CANCELAMENTO da Súmula 152 do STJ (DJ 25/06/2007, p. 413).
+    91: Compete à Justiça Federal processar e julgar os crimes praticados contra a fauna. | (SÚMULA 91, TERCEIRA SEÇÃO, julgado em 21/10/1993, DJ 26/10/1993, p. 22629) | SÚMULA CANCELADA: A Terceira Seção, na sessão de 08/11/2000, determinou o CANCELAMENTO da Súmula 91 do STJ (DJ 23/11/2000, p. 101).
+    1: O foro do domicílio ou da residência do alimentando é o competente para a ação de investigação de paternidade, quando cumulada com a de alimentos. | (SÚMULA 1, SEGUNDA SEÇÃO, julgado em 25/04/1990, DJ 02/05/1990, p. 3619)
+PROVA cf: 283 artigos no site, 284 relidos, diferentes 7 ['37', '146', '153', '156-A', '195', '225', '239'], só no Planalto [] ['promulgado que não está no texto: 270: § 1º - Será assegurada gratuidade na livre divulgação dessas formas e  / § 2º - O Tribunal Superior Eleitoral, promulgada']
+    37 site: …da Constitucional nº 109, de 2021) / § 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Fed
+    37 plan: …da Constitucional nº 109, de 2021) / § 17. Lei complementar estabelecerá normas gerais aplicáveis às administrações tributárias da União, dos Estados, do Distrito Federal
+    146 site: …tos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. (Redação dada pela 
+    146 plan: …tos previstos nos arts. 155, II, e 156-A e das contribuições previstas no art. 195, I e V. (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vigência) / § 1º A l
+    153 site: …strializados; / V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários; / VI - propriedade territorial rural; / VII - grandes fortunas, 
+    153 plan: …strializados; / V - operações de crédito e câmbio ou relativas a títulos ou valores mobiliários; (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vigência) / VI
+    156-A site: …s previstos nos arts. 153, VIII, e 195, I, "b", IV e V, e da contribuição para o Programa de Integração Social de que trata o art. 239; (Incluído pela Emenda Constitucion
+    156-A plan: …s previstos nos arts. 153, VIII, e 195, V; (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vigência) / X - não será objeto de concessão de incentivos e benefíc
+    195 site: … cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019) / § 10. A lei definirá os crit
+    195 plan: … cálculo diferenciadas apenas no caso da alínea "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 132, de 2023) (Vigência) / § 10. A lei definirá os c
+    225 site: …ação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A. 
+    225 plan: …ação a estes, especialmente em relação à contribuição de que trata o art. 195, V, e aos impostos a que se referem os arts. 155, II, e 156-A. (Redação dada pela Emenda Con
+    239 site: …Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e 
+    239 plan: …Art. 239. A arrecadação correspondente a 18% (dezoito por cento) da contribuição prevista no art. 195, V, e a decorrente da contribuição para o Programa d
+    ATUALIZADA cf: ['37', '146', '153', '156-A', '195', '225', '239']
+PROVA adct: 151 artigos no site, 152 relidos, diferentes 0 [], só no Planalto [] ['sinal estranho em preambulo']
+PROVA cc: 2092 artigos no site, 2093 relidos, diferentes 0 [], só no Planalto [] []
+PROVA com: 340 artigos no site, 339 relidos, diferentes 2 ['518', '732'], só no Planalto [] []
+PROVA cpc: 1074 artigos no site, 1074 relidos, diferentes 0 [], só no Planalto [] []
+PROVA cp: 434 artigos no site, 434 relidos, diferentes 0 [], só no Planalto [] ['2 linhas de fora: Homicídio contra menor de 14 (quatorze) anos (Incluído pela  / Falsificação de cartão (Incluído pela Lei nº 12.737, de 2012']
+PROVA cpp: 853 artigos no site, 851 relidos, diferentes 2 ['194', '611'], só no Planalto [] ['faltam artigos [194, 611]']
+PROVA cpm: 411 artigos no site, 410 relidos, diferentes 1 ['65'], só no Planalto [] ['faltam artigos [65]']
+PROVA cppm: 719 artigos no site, 719 relidos, diferentes 2 ['457', '459'], só no Planalto [] []
+PROVA ctn: 245 artigos no site, 245 relidos, diferentes 0 [], só no Planalto [] []
+PROVA contrib: 58 artigos no site, 58 relidos, diferentes 0 [], só no Planalto [] []
+PROVA ce: 389 artigos no site, 389 relidos, diferentes 0 [], só no Planalto [] []
+PROVA cdc: 130 artigos no site, 130 relidos, diferentes 0 [], só no Planalto [] []
+PROVA ctb: 392 artigos no site, 393 relidos, diferentes 0 [], só no Planalto ['67-F'] []
+    67-F site: …(não havia)
+    67-F plan: …Art. 67-F. Os padrões de segurança e de saúde dos motoristas profissionais, em relação às características construtivas e técnicas 
+    ATUALIZADA ctb: ['67-F']
+PROVA cfl: 91 artigos no site, 91 relidos, diferentes 0 [], só no Planalto [] []
+PROVA clt: 1041 artigos no site, 1041 relidos, diferentes 1 ['922'], só no Planalto [] ['2 linhas de fora: (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977 / (Incluída pelo Decreto-lei nº 1.535, de 13.4.1977']
 
 == APROVADAS ==
 OK  Lei 8.906/1994 Estatuto da Advocacia e da OAB [96 art., até o 87]
 OK  Lei 8.069/1990 Estatuto da Criança e do Adolescente [329 art., até o 267]
     ver: 263 §4; 263 §7; 263 §3
 OK  Lei 15.211/2025 Estatuto Digital da Criança e do Adolescente [43 art., até o 41-A]
-OK  Lei 10.741/2003 Estatuto da Pessoa Idosa [118 art., até o 118]
-OK  Lei 13.146/2015 Estatuto da Pessoa com Deficiência [130 art., até o 127]
+OK  Lei 10.741/2003 Estatuto da Pessoa Idosa [119 art., até o 118]
+OK  Lei 13.146/2015 Estatuto da Pessoa com Deficiência [131 art., até o 127]
 OK  Lei 12.288/2010 Estatuto da Igualdade Racial [65 art., até o 65]
 OK  Lei 12.852/2013 Estatuto da Juventude [48 art., até o 48]
 OK  Lei 10.257/2001 Estatuto da Cidade [62 art., até o 58]
@@ -30,11 +212,13 @@ OK  Lei 13.089/2015 Estatuto da Metrópole [27 art., até o 25]
 OK  Lei 4.504/1964 Estatuto da Terra [129 art., até o 128]
     ver: 48 IV; 96 VIII
 OK  Lei 6.001/1973 Estatuto do Índio [68 art., até o 68]
-OK  Lei 6.880/1980 Estatuto dos Militares [166 art., até o 160] ANEXO
+OK  Lei 6.880/1980 Estatuto dos Militares [166 art., até o 160] +anexo(2640)
 OK  Lei 13.022/2014 Estatuto das Guardas Municipais [23 art., até o 23]
-OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] ANEXO
-    ver: 18 com 26506 letras
+OK  Lei Complementar 123/2006 Estatuto da Microempresa [134 art., até o 89] AVISO: Os anexos desta norma ainda não estão aqui.
+    ver: 18 com 27220 letras
 OK  Lei 13.303/2016 Estatuto das Empresas Públicas [98 art., até o 97]
+OK  Lei 10.826/2003 Estatuto do Desarmamento [41 art., até o 37] +anexo(998)
+OK  Lei 15.378/2026 Estatuto dos Direitos do Paciente [25 art., até o 25]
 OK  Decreto-lei 3.688/1941 Contravenções Penais [72 art., até o 72]
 OK  Lei 7.210/1984 Execução Penal [219 art., até o 204]
 OK  Lei 11.343/2006 Lei de Drogas [100 art., até o 75]
@@ -96,7 +280,7 @@ OK  Lei 14.022/2020 Violência Doméstica na Pandemia [9 art., até o 9]
 OK  Lei 14.132/2021 Crime de Perseguição [4 art., até o 4]
 OK  Lei 7.437/1985 Lei Caó [12 art., até o 12]
 OK  Lei 9.459/1997 Injúria e Discriminação Racial [4 art., até o 4]
-OK  Decreto 5.948/2006 Política contra o Tráfico de Pessoas [8 art., até o 8] ANEXO
+OK  Decreto 5.948/2006 Política contra o Tráfico de Pessoas [8 art., até o 8] +decreto(1364)
     ver: 4 VII
 OK  Decreto 7.626/2011 Educação nas Prisões [12 art., até o 12]
 OK  Lei 14.550/2023 Medidas Protetivas de Urgência [3 art., até o 3]
@@ -106,7 +290,30 @@ OK  Lei 12.737/2012 Crimes Informáticos [4 art., até o 4]
 OK  Lei 12.403/2011 Medidas Cautelares e Fiança [4 art., até o 4]
 OK  Lei 13.491/2017 Competência da Justiça Militar [3 art., até o 3]
 OK  Lei 14.365/2022 Prerrogativas da Advocacia [5 art., até o 5]
-    ver: 2 com 20802 letras
+    ver: 2 com 20800 letras
+OK  Decreto 5.912/2006 Regulamento da Lei de Drogas [22 art., até o 22]
+OK  Decreto 6.488/2008 Regulamento da Lei Seca [3 art., até o 3]
+OK  Decreto 6.489/2008 Venda de Bebidas Alcoólicas em Rodovias [10 art., até o 10]
+OK  Decreto 7.627/2011 Monitoração Eletrônica [8 art., até o 8]
+OK  Decreto 8.858/2016 Uso de Algemas [4 art., até o 4]
+OK  Decreto 9.847/2019 Regulamento de Armas (2019) [69 art., até o 61]
+OK  Decreto 12.966/2026 Programa Brasil contra o Crime Organizado [17 art., até o 17]
+OK  Decreto 12.976/2026 Violência contra Mulheres no Ambiente Digital [15 art., até o 15]
+OK  Decreto 13.034/2026 Banco Nacional de Celulares com Restrição [15 art., até o 15]
+OK  Decreto-lei 3.931/1941 Lei de Introdução ao Código de Processo Penal [16 art., até o 16]
+OK  Lei 5.256/1967 Prisão Especial [6 art., até o 6]
+OK  Lei 7.106/1983 Crimes de Responsabilidade no DF [8 art., até o 8]
+OK  Lei 7.209/1984 Reforma da Parte Geral do Código Penal [5 art., até o 5]
+    ver: 1 com 47755 letras
+OK  Lei 8.658/1993 Ações Penais Originárias nos TJs e TRFs [3 art., até o 3]
+OK  Lei 10.792/2003 Regime Disciplinar Diferenciado [10 art., até o 10]
+OK  Lei 11.577/2007 Divulgação contra a Exploração Sexual de Crianças [5 art., até o 5]
+OK  Lei 11.705/2008 Lei Seca [9 art., até o 9]
+OK  Lei 12.714/2012 Acompanhamento da Execução da Pena [6 art., até o 6]
+OK  Lei 13.239/2015 Cirurgia Reparadora para Vítimas de Violência [6 art., até o 6]
+OK  Lei 13.271/2016 Proibição de Revista Íntima [4 art., até o 4]
+OK  Lei 13.810/2019 Bloqueio de Bens por Terrorismo [36 art., até o 36]
+OK  Lei 15.409/2026 Cadastro de Condenados por Violência contra a Mulher [6 art., até o 6]
 OK  Lei 12.016/2009 Mandado de Segurança [29 art., até o 29]
 OK  Lei 4.717/1965 Ação Popular [22 art., até o 22]
     ver: 7 II
@@ -120,7 +327,7 @@ OK  Lei 12.562/2011 Representação Interventiva [13 art., até o 13]
 OK  Lei 9.709/1998 Plebiscito, Referendo e Iniciativa Popular [15 art., até o 15]
 OK  Lei 1.579/1952 Comissões Parlamentares de Inquérito [9 art., até o 7]
 OK  Lei Complementar 95/1998 Elaboração das Leis [20 art., até o 19]
-OK  Lei 9.504/1997 Lei das Eleições [152 art., até o 107]
+OK  Lei 9.504/1997 Lei das Eleições [152 art., até o 107] +anexo(17303)
     ver: 15 §2; 3 rubricas (57-A: Propaganda na Internet | 79: Disposições Transitórias | 90: Disposições Finais)
 OK  Lei Complementar 64/1990 Inelegibilidade [33 art., até o 28]
     ver: 1 com 19346 letras
@@ -143,24 +350,23 @@ OK  Lei 11.079/2004 Parcerias Público-Privadas [32 art., até o 30]
 OK  Lei 13.675/2018 Sistema Único de Segurança Pública [56 art., até o 50]
 OK  Lei Complementar 101/2000 Responsabilidade Fiscal [83 art., até o 75]
 OK  Lei 4.320/1964 Direito Financeiro [116 art., até o 115]
-    ver: 108 II; 2 rubricas (14: Despesas de Custeio Pessoa Civil Pessoal Militar Material de | 16: I) Das Subvenções Sociais)
+    ver: 108 II; 1 rubricas (16: I) Das Subvenções Sociais)
 OK  Lei Complementar 227/2026 Comitê Gestor do IBS [182 art., até o 182]
-    ver: 174 com 146645 letras
-OK  Lei 15.190/2025 Licenciamento Ambiental [67 art., até o 67] ANEXO
+    ver: 174 com 146785 letras
+OK  Lei 15.190/2025 Licenciamento Ambiental [67 art., até o 67] +anexo(1187)
     ver: 61 §3
 OK  Lei 11.107/2005 Consórcios Públicos [22 art., até o 21]
 OK  Decreto-lei 25/1937 Tombamento [30 art., até o 30]
-OK  Lei 9.637/1998 Organizações Sociais [26 art., até o 25] ANEXO
+OK  Lei 9.637/1998 Organizações Sociais [26 art., até o 25] +anexo(928)
 OK  Lei 9.790/1999 OSCIP [22 art., até o 20]
 OK  Lei 13.019/2014 Organizações da Sociedade Civil [100 art., até o 88]
-OK  Decreto 1.171/1994 Código de Ética do Servidor Federal [4 art., até o anexo]
-    ver: 1 rubricas (anexo: Anexo)
+OK  Decreto 1.171/1994 Código de Ética do Servidor Federal [3 art., até o 3] +anexo(11930)
 OK  Lei 13.460/2017 Usuários de Serviços Públicos [26 art., até o 25]
 OK  Lei 14.129/2021 Governo Digital [55 art., até o 55]
 OK  Lei 12.813/2013 Conflito de Interesses [15 art., até o 15]
 OK  Decreto-lei 200/1967 Organização da Administração Federal [215 art., até o 215]
     ver: 4 §2
-OK  Decreto 7.724/2012 Regulamento da Lei de Acesso à Informação [80 art., até o 76] ANEXO
+OK  Decreto 7.724/2012 Regulamento da Lei de Acesso à Informação [80 art., até o 76] +anexo(1655)
 OK  Lei 8.159/1991 Arquivos Públicos [28 art., até o 28]
 OK  Lei 4.132/1962 Desapropriação por Interesse Social [6 art., até o 6]
 OK  Decreto-lei 3.365/1941 Desapropriação por Utilidade Pública [49 art., até o 43]
@@ -171,7 +377,7 @@ OK  Decreto 20.910/1932 Prescrição contra a Fazenda Pública [11 art., até o 
 OK  Decreto-lei 4.597/1942 Prescrição contra a Fazenda: complemento [5 art., até o 5]
 OK  Lei 8.745/1993 Contratação Temporária [19 art., até o 18]
 OK  Lei 9.962/2000 Emprego Público [5 art., até o 5]
-OK  Lei 9.986/2000 Pessoal das Agências Reguladoras [41 art., até o 39] ANEXO
+OK  Lei 9.986/2000 Pessoal das Agências Reguladoras [41 art., até o 39] +anexo(2296)
     ver: 12 §3
 OK  Lei 13.848/2019 Agências Reguladoras [53 art., até o 53]
 OK  Decreto 7.203/2010 Nepotismo [9 art., até o 9]
@@ -195,9 +401,9 @@ OK  Decreto 8.945/2016 Regulamento da Lei das Estatais [79 art., até o 79]
 OK  Decreto 10.024/2019 Pregão Eletrônico [61 art., até o 61]
     ver: 27 rubricas (2: Princípios | 3: Definições | 4: Vedações)
 OK  Decreto 11.531/2023 Convênios e Repasses [31 art., até o 31]
-OK  Decreto 3.100/1999 Regulamento das OSCIP [36 art., até o 33] ANEXO
+OK  Decreto 3.100/1999 Regulamento das OSCIP [36 art., até o 33] +anexo(2762)
 OK  Decreto 10.411/2020 Análise de Impacto Regulatório [25 art., até o 24]
-OK  Decreto 7.845/2012 Informação Classificada [60 art., até o 60] ANEXO
+OK  Decreto 7.845/2012 Informação Classificada [60 art., até o 60] +anexo(2533)
 OK  Decreto 9.991/2019 Desenvolvimento de Pessoas [40 art., até o 36]
     ver: 10 rubricas (2: Instrumentos | 3: Plano de Desenvolvimento de Pessoas - PDP | 8: Órgão central do SIPEC)
 OK  Decreto 12.374/2025 Estágio Probatório [25 art., até o 25]
@@ -218,10 +424,56 @@ OK  Decreto 93.872/1986 Execução Financeira [161 art., até o 158]
 OK  Decreto 6.976/2009 Contabilidade Federal [13 art., até o 13]
 OK  Lei 8.027/1990 Conduta dos Servidores Federais [11 art., até o 11]
 OK  Lei 8.730/1993 Declaração de Bens [9 art., até o 9]
+OK  Decreto 983/1993 Colaboração com o MP na Improbidade [3 art., até o 3]
+OK  Decreto 8.726/2016 Regulamento das Parcerias com a Sociedade Civil [102 art., até o 95]
+    ver: 5 §1
+OK  Decreto 8.737/2016 Licença-Paternidade do Servidor [6 art., até o 6]
+OK  Decreto 9.492/2018 Regulamento da Lei dos Usuários de Serviços Públicos [39 art., até o 28]
+OK  Decreto 9.508/2018 Vagas para Pessoas com Deficiência em Concursos [11 art., até o 11] AVISO: Os anexos desta norma ainda não estão aqui.
+OK  Decreto 9.764/2019 Doações à Administração Federal [39 art., até o 33]
+    ver: 7 rubricas (5: Definições | 8: Fases | 9: Edital)
+OK  Decreto 10.201/2020 Acordos em Ações da União [9 art., até o 9]
+OK  Decreto 11.129/2022 Regulamento da Lei Anticorrupção [71 art., até o 71]
+OK  Decreto-lei 9.760/1946 Bens Imóveis da União: terrenos de marinha [229 art., até o 218]
+OK  Lei 662/1949 Feriados Nacionais [4 art., até o 4]
+OK  Lei 6.683/1979 Anistia [15 art., até o 15]
+OK  Lei 9.051/1995 Certidões para Defesa de Direitos [5 art., até o 5]
+OK  Lei 9.265/1996 Gratuidade de Atos da Cidadania [3 art., até o 3]
+OK  Lei 9.472/1997 Telecomunicações e Anatel [221 art., até o 216]
+    ver: 13 §3
+OK  Lei 9.801/1999 Exoneração por Excesso de Despesa [5 art., até o 5]
+OK  Lei 10.001/2000 Prioridade às Conclusões das CPIs [5 art., até o 5]
+OK  Lei 11.770/2008 Empresa Cidadã: licença-maternidade ampliada [9 art., até o 8]
+OK  Lei 12.462/2011 Regime Diferenciado de Contratações [74 art., até o 70]
+OK  Lei 12.353/2010 Empregados nos Conselhos das Estatais [9 art., até o 9]
+OK  Lei 12.528/2011 Comissão Nacional da Verdade [13 art., até o 13]
+OK  Lei 13.240/2015 Imóveis da União: administração e alienação [35 art., até o 29]
+OK  Lei 13.311/2016 Quiosques e Bancas em Áreas Públicas [5 art., até o 5]
+OK  Lei 13.334/2016 Programa de Parcerias de Investimentos [27 art., até o 22]
+OK  Lei 13.444/2017 Identificação Civil Nacional [13 art., até o 13]
+OK  Lei 13.529/2017 Fundo de Apoio a Concessões e PPPs [10 art., até o 10]
+OK  Lei 13.979/2020 Medidas contra a Covid-19 [25 art., até o 9]
+    ver: 3-B §1
+OK  Lei 14.230/2021 Reforma da Lei de Improbidade [5 art., até o 5]
+    ver: 2 com 38876 letras
+OK  Lei 14.965/2024 Normas Gerais de Concursos Públicos [13 art., até o 13]
+OK  Lei 15.177/2025 Mulheres nos Conselhos das Estatais [10 art., até o 10]
+OK  Lei Complementar 152/2015 Aposentadoria Compulsória aos 75 anos [4 art., até o 4]
+OK  Lei Complementar 151/2015 Depósitos Judiciais e Administrativos [13 art., até o 13]
+OK  Lei Complementar 159/2017 Recuperação Fiscal dos Estados [29 art., até o 18]
+    ver: 12 §1
+OK  Lei Complementar 178/2021 Transparência Fiscal [32 art., até o 32]
+    ver: 13 com 29978 letras
+OK  Lei Complementar 206/2024 Dívida de Estados em Calamidade [7 art., até o 7]
+OK  Lei Complementar 211/2024 Pacote de Corte de Gastos [5 art., até o 5]
+OK  Lei Complementar 220/2025 Sistema Nacional de Educação [64 art., até o 64]
+OK  Lei 13.656/2018 Isenção de Taxa em Concursos Federais [5 art., até o 5]
+OK  Decreto 10.818/2021 Bens de Luxo nas Compras Públicas [8 art., até o 8]
+    ver: 5 rubricas (2: Definições | 3: Classificação de bens | 5: Vedação à aquisição de bens de luxo)
 OK  Decreto-lei 4.657/1942 Introdução às Normas do Direito Brasileiro (LINDB) [30 art., até o 30]
 OK  Lei 8.245/1991 Lei do Inquilinato [91 art., até o 90]
     ver: 85 II
-OK  Lei 6.015/1973 Registros Públicos [321 art., até o 299]
+OK  Lei 6.015/1973 Registros Públicos [321 art., até o 299] +anexo(1663)
 OK  Lei 9.099/1995 Juizados Especiais [99 art., até o 97]
 OK  Lei 10.259/2001 Juizados Especiais Federais [27 art., até o 27]
 OK  Lei 12.153/2009 Juizados da Fazenda Pública [28 art., até o 28]
@@ -251,7 +503,7 @@ OK  Lei 9.514/1997 Alienação Fiduciária de Imóveis [53 art., até o 42]
 OK  Decreto-lei 911/1969 Alienação Fiduciária de Bens Móveis [16 art., até o 9]
 OK  Lei 4.591/1964 Condomínios e Incorporações [86 art., até o 70]
 OK  Lei 6.766/1979 Parcelamento do Solo Urbano [66 art., até o 55]
-OK  Lei 13.465/2017 Regularização Fundiária [111 art., até o 109] ANEXO
+OK  Lei 13.465/2017 Regularização Fundiária [111 art., até o 109] AVISO: Trechos vetados e depois promulgados pelo Congresso, que o Planalto traz no fim da página: (art. 3) I - o limite de crédito será de até R$ 140.000,00 (cento e quarenta mil reais) por beneficiário, podendo abranger até 100% (cem por cento) do valor dos itens objeto do financiamento, na forma do regulamento; (art. 3) IV - os valores limites estabelecidos nos incisos I e III deste artigo serão atualizados anualmente na mesma proporção da inflação apurada pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) da Fundação Instituto Brasileiro de Geografia e Estatística (IBGE) ou índice que venha a substituí-lo.”
     ver: 93 com 16489 letras
 OK  Lei 13.188/2015 Direito de Resposta [14 art., até o 14]
 OK  Lei 15.040/2024 Contrato de Seguro [134 art., até o 134]
@@ -265,9 +517,10 @@ OK  Lei 11.419/2006 Processo Eletrônico [22 art., até o 22]
 OK  Lei 13.140/2015 Mediação [48 art., até o 48]
 OK  Lei 1.060/1950 Assistência Judiciária [19 art., até o 19]
 OK  Lei 12.414/2011 Cadastro Positivo [20 art., até o 18]
-OK  Lei 14.597/2023 Lei Geral do Esporte [220 art., até o 218] ANEXO
+OK  Lei 14.597/2023 Lei Geral do Esporte [220 art., até o 218] +anexo(3109)
     ver: 97 V; 2 rubricas (170: Marketing de Emboscada por Associação | 171: Marketing de Emboscada por Intrusão)
 OK  Lei 7.357/1985 Cheque [71 art., até o 71]
+OK  Decreto 2.044/1908 Letra de Câmbio e Nota Promissória [57 art., até o 57]
 OK  Lei 5.474/1968 Duplicatas [28 art., até o 28]
     ver: 15 II; 18 III
 OK  Lei 13.775/2018 Duplicata Eletrônica [13 art., até o 13]
@@ -287,6 +540,16 @@ OK  Lei 8.935/1994 Cartórios [58 art., até o 55]
 OK  Lei 9.492/1997 Protesto de Títulos [46 art., até o 43]
 OK  Lei 10.169/2000 Emolumentos [10 art., até o 10]
 OK  Lei 7.433/1985 Escrituras Públicas [5 art., até o 5]
+OK  Lei 5.868/1972 Cadastro Rural [12 art., até o 12]
+OK  Decreto 4.449/2002 Regulamento do Cadastro Rural [17 art., até o 17]
+OK  Lei 10.267/2001 Georreferenciamento de Imóveis Rurais [6 art., até o 6]
+OK  Lei 6.739/1979 Cancelamento de Registro de Imóvel Rural [12 art., até o 9]
+OK  Lei 6.634/1979 Faixa de Fronteira [13 art., até o 12]
+OK  Lei 5.972/1973 Registro de Imóveis da União [7 art., até o 7]
+OK  Decreto 93.240/1986 Requisitos das Escrituras Públicas [6 art., até o 6]
+OK  Lei 11.441/2007 Inventário e Divórcio em Cartório [5 art., até o 5]
+OK  Lei 13.484/2017 Ofícios da Cidadania [2 art., até o 2]
+OK  Lei 5.433/1968 Microfilmagem de Documentos [6 art., até o 6]
 OK  Lei 14.382/2022 Registros Públicos Eletrônicos [21 art., até o 21]
     ver: 11 com 44283 letras
 OK  Lei 14.063/2020 Assinaturas Eletrônicas [21 art., até o 20]
@@ -299,17 +562,19 @@ OK  Lei 14.286/2021 Mercado de Câmbio [29 art., até o 29]
 OK  Lei 6.024/1974 Liquidação de Instituições Financeiras [57 art., até o 57]
 OK  Lei 4.728/1965 Mercado de Capitais [87 art., até o 84]
     ver: 29 VI
-OK  Lei 11.076/2004 Títulos do Agronegócio [63 art., até o 55] ANEXO
+OK  Lei 11.076/2004 Títulos do Agronegócio [63 art., até o 55] +anexo(1239)
 OK  Lei 8.929/1994 Cédula de Produto Rural [28 art., até o 20]
-OK  Decreto-lei 167/1967 Crédito Rural [84 art., até o 80]
-OK  Decreto-lei 413/1969 Crédito Industrial [66 art., até o 66]
+OK  Decreto-lei 167/1967 Crédito Rural [84 art., até o 80] +anexo(19951)
+OK  Decreto-lei 413/1969 Crédito Industrial [66 art., até o 66] +anexo(3861)
 OK  Lei 6.313/1975 Crédito à Exportação [6 art., até o 6]
 OK  Lei 6.840/1980 Crédito Comercial [6 art., até o 6]
 OK  Lei 6.729/1979 Concessionárias de Veículos [33 art., até o 33]
 OK  Lei 14.195/2021 Ambiente de Negócios [58 art., até o 58]
 OK  Lei 7.913/1989 Danos aos Investidores [5 art., até o 5]
 OK  Lei 9.469/1997 Intervenção da União em Processos [19 art., até o 13]
-OK  Lei 13.097/2015 Concentração de Atos na Matrícula [169 art., até o 169] ANEXO
+OK  Lei 13.097/2015 Concentração de Atos na Matrícula [169 art., até o 169] +anexo(2543)
+OK  Decreto-lei 58/1937 Venda de Terrenos em Prestações [26 art., até o 26] +dt(1322)
+    ver: 1 rubricas (22: Disposições gerais)
 OK  Decreto-lei 271/1967 Loteamento e Concessão de Uso [10 art., até o 10]
 OK  Lei 12.587/2012 Mobilidade Urbana [32 art., até o 28]
 OK  Lei 11.977/2009 Minha Casa, Minha Vida [106 art., até o 83]
@@ -321,21 +586,100 @@ OK  Decreto 2.181/1997 Sistema de Defesa do Consumidor [79 art., até o 67]
 OK  Decreto 7.962/2013 Comércio Eletrônico [9 art., até o 9]
     ver: 4 III
 OK  Decreto 11.150/2022 Mínimo Existencial [8 art., até o 8]
-OK  Decreto 9.936/2019 Regulamento do Cadastro Positivo [23 art., até o 23] ANEXO
+OK  Decreto 9.936/2019 Regulamento do Cadastro Positivo [23 art., até o 23] +anexo(1114)
 OK  Lei 14.460/2022 Autoridade de Proteção de Dados [10 art., até o 10]
+OK  Decreto 57.663/1966 Lei Uniforme de Genebra [78 art., até o 78] AVISO: Texto da Lei Uniforme (Anexo I) como publicado pelo Banco Central, porque a página do Planalto não traz o anexo. O Brasil adotou a lei com reservas previstas no Anexo II, que não está aqui.
+    ver: 2 rubricas (55: 1 - Disposições Gerais | 64: 1 - Pluralidade de exemplares)
 OK  Lei 6.858/1980 Valores Não Recebidos em Vida [4 art., até o 4]
 OK  Lei 13.777/2018 Multipropriedade [3 art., até o 3]
     ver: 1 com 17417 letras
+OK  Lei 9.507/1997 Habeas Data [23 art., até o 23]
+OK  Lei 8.009/1990 Bem de Família [8 art., até o 8]
+OK  Decreto 4.250/2002 Representação nos Juizados Especiais Federais [10 art., até o 10]
+OK  Decreto 8.264/2014 Tributos na Nota Fiscal [11 art., até o 11]
+OK  Decreto 9.574/2018 Gestão Coletiva de Direitos Autorais [45 art., até o 45]
+OK  Decreto 9.830/2019 Regulamento da LINDB [25 art., até o 25]
+    ver: 16 rubricas (3: Motivação e decisão baseadas em valores jurídicos abstratos | 4: Motivação e decisão na invalidação | 5: Revisão quanto à validade por mudança de orientação geral)
+OK  Decreto 10.271/2020 Consumidor no Comércio Eletrônico do Mercosul [11 art., até o 11] +preambulo(750) +decreto(230)
+OK  Decreto 57.595/1966 Lei Uniforme do Cheque [11 art., até o 11]
+OK  Decreto 12.876/2026 Consumidor no Mercado de Combustíveis [6 art., até o 6]
+OK  Decreto-lei 1.027/1939 Contratos com Reserva de Domínio [2 art., até o 2]
+OK  Decreto-lei 70/1966 Cédula Hipotecária [46 art., até o 46]
+OK  Decreto-lei 2.321/1987 Regime de Administração Especial Temporária [21 art., até o 21]
+OK  Lei 810/1949 Ano Civil [4 art., até o 4]
+OK  Lei 1.408/1951 Prazos Judiciais [6 art., até o 6]
+OK  Lei 5.010/1966 Organização da Justiça Federal [96 art., até o 96]
+OK  Lei 5.741/1971 Execução de Créditos da Habitação [14 art., até o 14]
+    ver: 1 rubricas (5: III)
+OK  Lei 6.099/1974 Arrendamento Mercantil (Leasing) [25 art., até o 25]
+OK  Lei 6.899/1981 Correção Monetária em Débitos Judiciais [5 art., até o 5]
+OK  Lei 6.996/1982 Processamento Eletrônico nas Eleições [20 art., até o 20]
+OK  Lei 8.971/1994 Alimentos e Sucessão dos Companheiros [5 art., até o 5]
+OK  Lei 9.289/1996 Custas na Justiça Federal [21 art., até o 18] +anexo(3087)
+OK  Lei 9.447/1997 Responsabilidade nas Liquidações de Bancos [16 art., até o 16]
+OK  Lei 9.608/1998 Serviço Voluntário [6 art., até o 5]
+OK  Lei 9.800/1999 Petição por Fax [6 art., até o 6]
+OK  Lei 10.188/2001 Arrendamento Residencial [16 art., até o 12]
+OK  Lei 10.192/2001 Medidas Complementares ao Plano Real [18 art., até o 18]
+OK  Lei 10.962/2004 Afixação de Preços [9 art., até o 7]
+OK  Lei 11.598/2007 Redesim: registro de empresas [24 art., até o 19]
+OK  Lei 11.636/2007 Custas no STJ [15 art., até o 15] +anexo(1240)
+OK  Lei 11.638/2007 Demonstrações Financeiras [10 art., até o 10]
+    ver: 1 rubricas (3: Demonstrações Financeiras de Sociedades de Grande Porte)
+OK  Lei 11.649/2008 Leasing de Veículos [3 art., até o 3]
+OK  Lei 11.795/2008 Consórcio [49 art., até o 49]
+OK  Lei 12.007/2009 Quitação Anual de Débitos [6 art., até o 6]
+OK  Lei 12.010/2009 Lei Nacional da Adoção [8 art., até o 8]
+    ver: 2 com 53747 letras
+OK  Lei 12.034/2009 Minirreforma Eleitoral de 2009 [9 art., até o 9]
+    ver: 3 com 28524 letras
+OK  Lei 12.291/2010 CDC nos Estabelecimentos [3 art., até o 3]
+OK  Lei 12.662/2012 Declaração de Nascido Vivo [7 art., até o 7]
+OK  Lei 12.741/2012 Imposto na Nota [6 art., até o 6]
+OK  Lei 12.853/2013 Gestão Coletiva de Direitos Autorais: lei [10 art., até o 10]
+OK  Lei 12.879/2013 Registro Gratuito de Associações de Moradores [2 art., até o 2]
+OK  Lei 12.977/2014 Desmontagem de Veículos [20 art., até o 20]
+OK  Lei 13.111/2015 Informações na Venda de Veículos [4 art., até o 4]
+OK  Lei 13.155/2015 Responsabilidade Fiscal do Esporte [53 art., até o 53]
+OK  Lei 13.165/2015 Reforma Eleitoral de 2015 [15 art., até o 15]
+    ver: 2 com 28612 letras
+OK  Lei 13.294/2016 Recibo de Quitação Bancária [3 art., até o 3]
+OK  Lei 13.425/2017 Prevenção de Incêndios (Boate Kiss) [23 art., até o 23]
+OK  Lei 13.455/2017 Preço Diferenciado por Forma de Pagamento [3 art., até o 3]
+OK  Lei 13.506/2017 Processo Sancionador do Banco Central e da CVM [72 art., até o 72]
+OK  Lei 13.986/2020 Lei do Agro [62 art., até o 62]
+    ver: 55 §3; 55 §14; 56 VI; 1 rubricas (1: Parágrafo único.)
+OK  Lei 13.999/2020 Pronampe [28 art., até o 15]
+OK  Lei 14.043/2020 Suporte a Empregos na Pandemia [21 art., até o 21]
+OK  Lei 14.046/2020 Cancelamento de Eventos na Pandemia [6 art., até o 6]
+OK  Lei 14.112/2020 Reforma da Lei de Falências [7 art., até o 7]
+    ver: 1 com 49015 letras; 2 com 51267 letras
+OK  Lei 14.148/2021 Setor de Eventos (Perse) [24 art., até o 22]
+OK  Lei 14.157/2021 Cobrança Proporcional de Pedágio [5 art., até o 5]
+OK  Lei 14.192/2021 Violência Política contra a Mulher [8 art., até o 8]
+OK  Lei 14.216/2021 Suspensão de Despejos na Pandemia [8 art., até o 8]
+OK  Lei 14.430/2022 Securitização e Risco de Seguro [39 art., até o 39]
+OK  Lei 14.478/2022 Criptoativos [14 art., até o 14]
+OK  Lei 14.754/2023 Fundos de Investimento e Aplicações no Exterior [48 art., até o 47]
+OK  Lei 14.852/2024 Marco dos Jogos Eletrônicos [21 art., até o 21]
+OK  Lei 14.905/2024 Juros Legais e Correção Monetária [5 art., até o 5]
+OK  Lei 14.937/2024 Letra de Crédito do Desenvolvimento [12 art., até o 12]
+OK  Lei Complementar 167/2019 Empresa Simples de Crédito [14 art., até o 14]
+OK  Medida Provisória 2.172/2001 Usura e Inversão do Ônus da Prova [7 art., até o 7]
+OK  Medida Provisória 2.220/2001 Concessão de Uso Especial para Moradia [16 art., até o 16]
+OK  Lei 9.615/1998 Lei Pelé: normas do desporto [135 art., até o 96]
+    ver: 29 §2
+OK  Decreto 13.135/2026 Atendimento ao Consumidor (SAC) [25 art., até o 25]
 OK  Lei 8.213/1991 Benefícios da Previdência Social [180 art., até o 156]
     ver: 71 §2; 1 rubricas (143: 180 meses)
-OK  Lei 8.212/1991 Custeio da Seguridade Social [115 art., até o 105]
+OK  Lei 8.212/1991 Custeio da Seguridade Social [116 art., até o 105]
 OK  Lei 7.783/1989 Direito de Greve [19 art., até o 19]
     ver: 10 XII
 OK  Lei 11.788/2008 Estágio [22 art., até o 22]
 OK  Lei 6.019/1974 Trabalho Temporário e Terceirização [30 art., até o 20]
 OK  Lei 7.418/1985 Vale-Transporte [12 art., até o 12]
-OK  Lei 8.036/1990 FGTS [49 art., até o 32] ANEXO
-    ver: 20 com 16086 letras
+OK  Lei 8.036/1990 FGTS [49 art., até o 32] +anexo(376)
+    ver: 20 com 16084 letras
 OK  Lei Complementar 150/2015 Trabalho Doméstico [48 art., até o 47]
 OK  Lei 9.029/1995 Discriminação no Trabalho [6 art., até o 6]
 OK  Lei 14.611/2023 Igualdade Salarial [7 art., até o 7]
@@ -348,8 +692,8 @@ OK  Lei 605/1949 Repouso Semanal e Feriados [16 art., até o 16]
 OK  Lei 5.584/1970 Processo do Trabalho e Assistência Sindical [20 art., até o 20]
 OK  Lei 12.815/2013 Portos [81 art., até o 76]
 OK  Lei 8.742/1993 Assistência Social (LOAS) [71 art., até o 42]
-OK  Decreto 3.048/1999 Regulamento da Previdência Social [470 art., até o 382] ANEXO
-    ver: 22 §9; 94 §3; 101 §3; 201 §15; 9 com 33334 letras; 216 com 22299 letras
+OK  Decreto 3.048/1999 Regulamento da Previdência Social [470 art., até o 382] +decreto(2047)
+    ver: 22 §9; 94 §3; 101 §3; 201 §15; 9 com 33332 letras; 216 com 22299 letras
 OK  Lei 9.717/1998 Regimes Próprios de Previdência [15 art., até o 11]
 OK  Lei Complementar 108/2001 Previdência Complementar Pública [32 art., até o 32]
 OK  Lei Complementar 109/2001 Previdência Complementar [79 art., até o 79]
@@ -365,7 +709,7 @@ OK  Lei 14.442/2022 Auxílio-Alimentação e Teletrabalho [8 art., até o 8]
 OK  Lei 7.701/1988 Turmas dos Tribunais do Trabalho [16 art., até o 16]
 OK  Decreto-lei 779/1969 Fazenda Pública na Justiça do Trabalho [3 art., até o 3]
 OK  Decreto 10.854/2021 Regulamento Trabalhista [197 art., até o 188]
-OK  Decreto 6.214/2007 Regulamento do BPC [60 art., até o 50] ANEXO
+OK  Decreto 6.214/2007 Regulamento do BPC [60 art., até o 50] +decreto(403)
     ver: 4 IV; 4 III; 4 VI; 48 III
 OK  Lei 9.796/1999 Compensação entre Regimes [12 art., até o 10]
 OK  Lei Complementar 187/2021 Entidades Beneficentes [48 art., até o 48]
@@ -375,38 +719,82 @@ OK  Lei 7.998/1990 Seguro-Desemprego [45 art., até o 32]
 OK  Lei 10.559/2002 Anistiado Político [22 art., até o 22]
 OK  Lei 9.425/1996 Pensão às Vítimas do Césio 137 [7 art., até o 7]
 OK  Lei 8.059/1990 Pensão dos Ex-Combatentes [25 art., até o 25]
+OK  Decreto 9.579/2018 Criança, Adolescente e Aprendiz: regulamento [165 art., até o 127]
+    ver: 35 IV; 35 VII; 53-B III; 64-A III; 72 II; 3 rubricas (48: Parágrafo único. | 67: Parágrafo único. | 71: Parágrafo único.)
+OK  Decreto 11.795/2023 Regulamento da Igualdade Salarial [6 art., até o 6]
+OK  Decreto 12.009/2024 Convenção sobre Trabalho Doméstico (OIT 189) [27 art., até o 27] +preambulo(3997) +decreto(665)
+    ver: 27 com 22051 letras
+OK  Decreto 12.564/2025 Biometria na Identificação do Trabalhador [6 art., até o 6]
+OK  Decreto 12.857/2026 Protocolo sobre Trabalho Forçado (OIT 29) [12 art., até o 12] +preambulo(5332) +decreto(539)
+OK  Decreto 12.936/2026 Norma Mínima de Previdência (OIT 102) [87 art., até o 87] +preambulo(708) +decreto(521)
+    ver: 1 rubricas (59: O BENEFÍCIO DE SOBREVIVENTES)
+OK  Lei 5.889/1973 Trabalho Rural [22 art., até o 21]
+OK  Lei 8.542/1992 Política Nacional de Salários [12 art., até o 12]
+OK  Lei 8.984/1995 Competência da Justiça do Trabalho em Convenções [3 art., até o 3]
+OK  Lei 9.601/1998 Contrato por Prazo Determinado [10 art., até o 10]
+OK  Lei 10.101/2000 Participação nos Lucros [10 art., até o 8] +anexo(382)
+    ver: 1 rubricas (2: Participação nos lucros e prêmios)
+OK  Lei 10.820/2003 Empréstimo Consignado [23 art., até o 9]
+OK  Lei 11.648/2008 Centrais Sindicais [8 art., até o 8]
+OK  Lei 12.009/2009 Mototaxista e Motoboy [9 art., até o 9]
+OK  Lei 12.690/2012 Cooperativas de Trabalho [30 art., até o 30]
+OK  Lei 12.761/2012 Vale-Cultura [17 art., até o 17]
+OK  Lei 13.103/2015 Motorista Profissional [22 art., até o 22]
+OK  Lei 13.152/2015 Valorização do Salário Mínimo [4 art., até o 4]
+OK  Lei 14.058/2020 Pagamento do Benefício Emergencial [4 art., até o 4]
+OK  Lei 14.151/2021 Gestantes na Pandemia [2 art., até o 2]
+OK  Lei 14.297/2022 Proteção ao Entregador de Aplicativo [11 art., até o 11]
+OK  Lei 14.437/2022 Medidas Trabalhistas em Calamidade [47 art., até o 47]
+OK  Lei 14.717/2023 Pensão aos Órfãos do Feminicídio [4 art., até o 4]
+OK  Lei 14.824/2024 Conselho Superior da Justiça do Trabalho [26 art., até o 26]
+OK  Lei 15.156/2025 Pensão por Síndrome do Zika [7 art., até o 7]
+OK  Lei 15.179/2025 Crédito Consignado Digital [10 art., até o 10]
+OK  Lei 15.327/2026 Descontos em Benefícios do INSS [14 art., até o 14]
+OK  Lei 15.371/2026 Licença e Salário-Paternidade [14 art., até o 14]
+OK  Lei 15.455/2026 Domésticos Resgatados de Trabalho Escravo [10 art., até o 10]
+OK  Lei 15.250/2025 Condutor de Ambulância [7 art., até o 7]
+OK  Lei 15.325/2026 Profissional de Multimídia [6 art., até o 6]
+OK  Lei 14.725/2023 Sanitarista [8 art., até o 8]
+OK  Decreto 12.921/2026 Regulamento do Sanitarista [11 art., até o 11]
+OK  Lei 15.381/2026 Doula [7 art., até o 7]
+OK  Lei 15.396/2026 Profissional da Dança [14 art., até o 14]
+OK  Lei 15.435/2026 Arteterapeuta [7 art., até o 7]
+OK  Lei Complementar 146/2014 Estabilidade de quem fica com o bebê da gestante falecida [2 art., até o 2]
+OK  Lei 8.620/1993 Mudanças no Custeio e nos Benefícios [20 art., até o 20]
+OK  Lei 8.870/1994 Contribuições à Seguridade Social [30 art., até o 29]
+OK  Lei 9.676/1998 Recolhimento Trimestral ao INSS [2 art., até o 2]
+OK  Lei 13.189/2015 Seguro-Emprego [14 art., até o 12]
 OK  Lei 14.735/2023 Lei Orgânica das Polícias Civis [50 art., até o 50]
 OK  Lei 14.751/2023 Lei Orgânica das Polícias e dos Bombeiros Militares [44 art., até o 44]
 OK  Decreto-lei 667/1969 Reorganização das Polícias Militares [40 art., até o 30]
-OK  Decreto 88.777/1983 Regulamento das Polícias Militares [48 art., até o 48] ANEXO
+OK  Decreto 88.777/1983 Regulamento das Polícias Militares [48 art., até o 48] +decreto(322)
 OK  Lei 4.878/1965 Policiais Federais e Civis do DF [74 art., até o 74]
 OK  Decreto 59.310/1966 Regulamento dos Policiais Federais e Civis do DF [456 art., até o 456]
     ver: 163 §2; 258 §2
 OK  Lei 15.047/2024 Regime Disciplinar da PF e da PCDF [130 art., até o 130]
 OK  Lei 10.446/2002 Infrações Investigadas pela Polícia Federal [2 art., até o 2]
-OK  Lei 9.654/1998 Carreira da Polícia Rodoviária Federal [14 art., até o 13] ANEXO
+OK  Lei 9.654/1998 Carreira da Polícia Rodoviária Federal [14 art., até o 13] +anexo(1667)
 OK  Decreto 1.655/1995 Competência da Polícia Rodoviária Federal [2 art., até o 2]
-OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] ANEXO
+OK  Lei 13.712/2018 Indenização ao Policial Rodoviário Federal [6 art., até o 6] +anexo(136)
 OK  Lei 10.357/2001 Controle de Produtos Químicos [23 art., até o 23]
 OK  Lei 13.060/2014 Instrumentos de Menor Potencial Ofensivo [8 art., até o 8]
 OK  Decreto 12.341/2024 Uso da Força [11 art., até o 11]
-OK  Lei 14.967/2024 Segurança Privada [72 art., até o 72] ANEXO
+OK  Lei 14.967/2024 Segurança Privada [72 art., até o 72] +anexo(1727)
 OK  Lei 13.812/2019 Busca de Pessoas Desaparecidas [19 art., até o 19]
 OK  Lei 11.473/2007 Força Nacional e Cooperação Federativa [11 art., até o 11]
 OK  Decreto 9.489/2018 Regulamento do SUSP [48 art., até o 43]
-OK  Lei 9.883/1999 ABIN e Sistema de Inteligência [16 art., até o 15] ANEXO
+OK  Lei 9.883/1999 ABIN e Sistema de Inteligência [16 art., até o 15] +anexo(457)
 OK  Decreto 11.693/2023 Organização do Sistema de Inteligência [22 art., até o 22]
     ver: 1 rubricas (20: Disposições finais)
 OK  Lei 12.608/2012 Proteção e Defesa Civil [38 art., até o 31]
-OK  Decreto 8.282/2014 Promoção na Polícia Rodoviária Federal [15 art., até o 15]
+OK  Decreto 8.282/2014 Promoção na Polícia Rodoviária Federal [15 art., até o 15] +anexo(580)
 OK  Lei 12.855/2013 Indenização de Fronteira [6 art., até o 5]
     ver: 1 VII
 OK  Lei 12.731/2012 Proteção ao Programa Nuclear [6 art., até o 6]
-OK  Lei Complementar 214/2025 Reforma Tributária: IBS, CBS e Imposto Seletivo [580 art., até o 544] ANEXO
-    ver: 517 com 19083 letras
-OK  Lei Complementar 87/1996 ICMS (Lei Kandir) [40 art., até o 36]
+OK  Decreto 8.793/2016 Política Nacional de Inteligência [4 art., até o 4] +anexo(30639)
+OK  Lei Complementar 87/1996 ICMS (Lei Kandir) [40 art., até o 36] +anexo(6359)
     ver: 13 §3
-OK  Lei Complementar 116/2003 ISS [12 art., até o 10]
+OK  Lei Complementar 116/2003 ISS [12 art., até o 10] +anexo(27703)
 OK  Lei Complementar 24/1975 Convênios de ICMS [16 art., até o 16]
 OK  Lei Complementar 160/2017 Benefícios Fiscais de ICMS [11 art., até o 11]
 OK  Lei Complementar 105/2001 Sigilo Bancário [13 art., até o 13]
@@ -424,35 +812,67 @@ OK  Lei 9.249/1995 IRPJ e CSLL [37 art., até o 36]
     ver: 21 §3; 2 rubricas (20: Base de cálculo da CSLL - Estimativa e Presumido | 21: Incorporação, Fusão e Cisão)
 OK  Lei 9.250/1995 Imposto de Renda da Pessoa Física [47 art., até o 42]
 OK  Lei 7.713/1988 Imposto de Renda: Isenções [60 art., até o 58]
-OK  Lei 9.393/1996 ITR [25 art., até o 24]
+OK  Lei 9.393/1996 ITR [25 art., até o 24] +anexo(444)
     ver: 11 rubricas (2: Imunidade | 5: Responsável | 7: Entrega do DIAC Fora do Prazo)
 OK  Lei 9.718/1998 PIS e Cofins [20 art., até o 18]
 OK  Lei 10.637/2002 PIS Não Cumulativo [69 art., até o 68]
     ver: 2 X; 3 §12
-OK  Lei 10.833/2003 Cofins Não Cumulativa [95 art., até o 94] ANEXO
+OK  Lei 10.833/2003 Cofins Não Cumulativa [95 art., até o 94]
 OK  Lei 7.689/1988 CSLL [13 art., até o 13]
     ver: 3 V
-OK  Lei 10.336/2001 Cide-Combustíveis [19 art., até o 16] ANEXO
+OK  Lei 10.336/2001 Cide-Combustíveis [19 art., até o 16] +anexo(656)
     ver: 1 rubricas (10: Sem eficácia)
 OK  Lei 10.684/2003 Parcelamento Especial [29 art., até o 29]
 OK  Lei 11.941/2009 Parcelamento de Débitos Federais [80 art., até o 80]
     ver: 57 II; 79 II
+OK  Lei 12.382/2011 Salário mínimo e representação fiscal nos crimes tributários [8 art., até o 8]
 OK  Decreto 7.574/2011 Processo Fiscal na Receita Federal [154 art., até o 149]
 OK  Decreto-lei 37/1966 Imposto de Importação [178 art., até o 178]
 OK  Decreto-lei 1.578/1977 Imposto de Exportação [11 art., até o 11]
 OK  Decreto-lei 1.455/1976 Bagagem e Perdimento [49 art., até o 42]
     ver: 2 §3
 OK  Decreto-lei 288/1967 Zona Franca de Manaus [50 art., até o 50]
-OK  Decreto 6.306/2007 Regulamento do IOF [75 art., até o 68] ANEXO
+OK  Decreto 6.306/2007 Regulamento do IOF [75 art., até o 68] +anexo(281)
     ver: 11 rubricas (43: Registro Contábil do Imposto | 45: Obrigações do Responsável | 46: Ouro - Documentário Fiscal)
 OK  Decreto 4.382/2002 Regulamento do ITR [82 art., até o 82]
     ver: 14 rubricas (17: Benfeitorias Úteis e Necessárias | 30: Cálculo da Área Não Utilizada pela Atividade Rural | 33: Valor da Terra Nua Tributável)
+OK  Decreto 12.808/2025 Redução de Incentivos Tributários: regulamento [18 art., até o 18]
+OK  Decreto 12.861/2026 Incentivo Fiscal ao Esporte: regulamento [42 art., até o 42]
+OK  Decreto 12.955/2026 Regulamento da CBS [633 art., até o 620] +anexo(124400)
+OK  Decreto-lei 195/1967 Contribuição de Melhoria [20 art., até o 20]
+OK  Decreto-lei 406/1968 ICMS e ISS: normas gerais [14 art., até o 14] +anexo(11751)
+OK  Decreto-lei 1.804/1980 Tributação de Remessas Postais [9 art., até o 4]
+OK  Lei 8.021/1990 Identificação dos Contribuintes [13 art., até o 13]
+OK  Lei 10.865/2004 PIS e Cofins na Importação [55 art., até o 53]
+    ver: 8 XVIII; 8 XXIII; 8 com 25822 letras; 21 com 17397 letras
+OK  Lei 10.996/2004 PIS e Cofins: Zona Franca [6 art., até o 6]
+OK  Lei 11.457/2007 Super-Receita [55 art., até o 52] +anexo(1062)
+    ver: 1 rubricas (14: sória nº 870, de 2019))
+OK  Lei 11.482/2007 Tabela do Imposto de Renda [25 art., até o 25]
+    ver: 1 II; 1 III; 1 IV; 1 V; 1 VI; 1 VII; 1 VIII; 1 IX
+OK  Lei 13.254/2016 Regularização de Recursos no Exterior [12 art., até o 12]
+OK  Lei 13.428/2017 Regularização de Recursos: novos prazos [6 art., até o 6]
+OK  Lei 14.596/2023 Preços de Transferência [47 art., até o 47]
+OK  Lei 14.689/2023 Voto de Qualidade no Carf [18 art., até o 18]
+    ver: 5 §7; 13 §3
+OK  Lei 14.973/2024 Regularização de Bens e Desoneração [50 art., até o 50]
+OK  Lei 15.265/2025 Atualização e Regularização Patrimonial [41 art., até o 41]
+OK  Lei Complementar 63/1990 Repasse de Impostos aos Municípios [12 art., até o 12]
+OK  Lei Complementar 70/1991 Cofins [14 art., até o 14]
+OK  Lei Complementar 162/2018 Parcelamento do Simples Nacional [3 art., até o 3]
+OK  Lei Complementar 174/2020 Transação no Simples Nacional [5 art., até o 5]
+OK  Lei Complementar 175/2020 ISS Eletrônico [17 art., até o 17]
+OK  Lei Complementar 199/2023 Simplificação das Obrigações Tributárias [11 art., até o 11]
+OK  Lei Complementar 222/2025 Incentivo Fiscal ao Esporte [26 art., até o 26]
+OK  Lei Complementar 224/2025 Redução de Incentivos Tributários [14 art., até o 14]
+OK  Lei Complementar 118/2005 Prazo para pedir tributo de volta [4 art., até o 4]
+OK  Lei 12.810/2013 Parcelamento de Contribuições de Estados e Municípios [39 art., até o 38]
 OK  Lei 12.594/2012 Sinase: Medidas Socioeducativas [90 art., até o 90]
 OK  Lei 13.431/2017 Escuta Protegida [29 art., até o 29]
 OK  Lei 13.257/2016 Primeira Infância [43 art., até o 43]
 OK  Lei 13.185/2015 Combate ao Bullying [8 art., até o 8]
 OK  Lei 14.811/2024 Violência nas Escolas [10 art., até o 10]
-OK  Lei 13.445/2017 Migração [125 art., até o 125] ANEXO
+OK  Lei 13.445/2017 Migração [125 art., até o 125] +anexo(23237)
 OK  Lei 9.474/1997 Refugiados [49 art., até o 49]
 OK  Lei 10.098/2000 Acessibilidade [30 art., até o 27]
 OK  Lei 10.048/2000 Atendimento Prioritário [8 art., até o 8]
@@ -478,7 +898,7 @@ OK  Decreto 5.296/2004 Regulamento da Acessibilidade [74 art., até o 72]
 OK  Decreto 1.775/1996 Demarcação de Terras Indígenas [11 art., até o 11]
 OK  Decreto 4.887/2003 Terras Quilombolas [25 art., até o 25]
 OK  Lei 10.678/2003 Promoção da Igualdade Racial [6 art., até o 5]
-OK  Decreto 6.040/2007 Povos e Comunidades Tradicionais [6 art., até o 6] ANEXO
+OK  Decreto 6.040/2007 Povos e Comunidades Tradicionais [6 art., até o 6] +decreto(1545)
 OK  Lei 15.434/2026 Direitos Humanos no CNJ [4 art., até o 4]
 OK  Lei 15.398/2026 Programa Antes que Aconteça [18 art., até o 18]
 OK  Lei 15.466/2026 Boas Práticas de Proteção à Mulher [3 art., até o 3]
@@ -486,7 +906,18 @@ OK  Lei 11.346/2006 Segurança Alimentar [13 art., até o 13]
 OK  Lei 14.601/2023 Bolsa Família [35 art., até o 34]
 OK  Decreto 7.053/2009 População em Situação de Rua [16 art., até o 16]
 OK  Lei 14.821/2024 Trabalho para a População de Rua [37 art., até o 37]
-OK  Lei 6.938/1981 Política Nacional do Meio Ambiente [40 art., até o 21] ANEXO
+OK  Decreto 12.456/2025 Educação a Distância na Graduação [45 art., até o 45]
+OK  Decreto 12.622/2025 Autoridade do ECA Digital [4 art., até o 4]
+OK  Decreto 12.784/2025 Economia Solidária: regulamento [29 art., até o 29]
+    ver: 9 rubricas (5: Empreendimentos econômicos solidários | 10: Conferência Nacional de Economia Solidária | 13: Adesão dos entes federativos)
+OK  Lei 7.797/1989 Fundo Nacional do Meio Ambiente [10 art., até o 8]
+OK  Lei 13.819/2019 Prevenção da Automutilação e do Suicídio [11 art., até o 11]
+OK  Lei 14.238/2021 Estatuto da Pessoa com Câncer [15 art., até o 15]
+OK  Lei 14.826/2024 Parentalidade Positiva [11 art., até o 11]
+OK  Lei 15.068/2024 Economia Solidária [16 art., até o 16]
+OK  Lei 15.139/2025 Luto Materno e Parental [14 art., até o 14]
+OK  Lei 15.391/2026 Calamidade Pública: enfrentamento [21 art., até o 21]
+OK  Lei 6.938/1981 Política Nacional do Meio Ambiente [40 art., até o 21] +anexo(20744)
     ver: 17-G §2
 OK  Lei 9.985/2000 Unidades de Conservação [62 art., até o 60]
 OK  Lei Complementar 140/2011 Competência Ambiental [22 art., até o 22]
@@ -496,7 +927,7 @@ OK  Lei 11.445/2007 Saneamento Básico [83 art., até o 60]
 OK  Lei 11.428/2006 Mata Atlântica [51 art., até o 51]
 OK  Lei 5.197/1967 Proteção à Fauna [38 art., até o 38]
 OK  Lei 11.105/2005 Biossegurança [42 art., até o 42]
-    ver: 1 rubricas (38: Uso de Recursos Naturais Silvicultura; exploração econômica )
+    ver: 1 rubricas (38: Médio)
 OK  Decreto 6.514/2008 Infrações Administrativas Ambientais [183 art., até o 154]
 OK  Lei 8.629/1993 Reforma Agrária [36 art., até o 28]
 OK  Lei Complementar 76/1993 Desapropriação para Reforma Agrária [25 art., até o 25]
@@ -532,23 +963,32 @@ OK  Lei 8.171/1991 Política Agrícola [117 art., até o 108]
 OK  Lei 6.383/1976 Terras Devolutas [34 art., até o 34]
 OK  Lei Complementar 141/2012 Recursos da Saúde [48 art., até o 48]
 OK  Decreto 7.508/2011 Regulamento do SUS [45 art., até o 45]
-OK  Lei 11.350/2006 Agentes Comunitários de Saúde [32 art., até o 21] ANEXO
-OK  Lei 13.005/2014 Plano Nacional de Educação (2014) [14 art., até o 14] ANEXO
-OK  Lei 15.388/2026 Plano Nacional de Educação (2026) [37 art., até o 37] ANEXO
-OK  Lei 11.892/2008 Institutos Federais [23 art., até o 20] ANEXO
+OK  Lei 11.350/2006 Agentes Comunitários de Saúde [32 art., até o 21] +anexo(924)
+OK  Lei 13.005/2014 Plano Nacional de Educação (2014) [14 art., até o 14] +anexo(82997)
+OK  Lei 15.388/2026 Plano Nacional de Educação (2026) [37 art., até o 37] +anexo(161325)
+OK  Lei 11.892/2008 Institutos Federais [23 art., até o 20] +anexo(5006)
 OK  Lei 11.947/2009 Alimentação Escolar [37 art., até o 35]
 OK  Lei 14.254/2021 Dislexia e TDAH [6 art., até o 6]
 OK  Lei 5.970/1973 Acidentes de Trânsito [2 art., até o 2]
+OK  Decreto 12.705/2025 Taxonomia Sustentável Brasileira [9 art., até o 9]
+OK  Decreto-lei 1.413/1975 Controle da Poluição Industrial [6 art., até o 6]
+OK  Lei 6.902/1981 Estações Ecológicas e Áreas de Proteção [11 art., até o 11]
+OK  Lei 10.831/2003 Agricultura Orgânica [13 art., até o 13]
+OK  Lei 11.794/2008 Uso Científico de Animais [27 art., até o 27]
+OK  Lei 15.224/2025 Combate ao Desperdício de Alimentos [20 art., até o 20]
+OK  Lei 15.355/2026 Acolhimento de Animais Resgatados [21 art., até o 21]
+OK  Lei 14.026/2020 Novo Marco do Saneamento [24 art., até o 24]
+    ver: 7 com 56810 letras
 OK  Lei Complementar 35/1979 Magistratura Nacional (LOMAN) [147 art., até o 147]
 OK  Lei 8.625/1993 Ministério Público dos Estados [84 art., até o 84]
 OK  Lei Complementar 75/1993 Ministério Público da União [295 art., até o 295]
 OK  Lei Complementar 80/1994 Defensoria Pública [163 art., até o 149]
     ver: 54 §2
 OK  Lei Complementar 73/1993 Advocacia-Geral da União [73 art., até o 73]
-OK  Lei 11.416/2006 Servidores do Judiciário da União [33 art., até o 33] ANEXO
-OK  Lei 11.697/2008 Justiça do Distrito Federal [92 art., até o 91] ANEXO
-OK  Lei 10.480/2002 Quadro da AGU [24 art., até o 19] ANEXO
-OK  Lei 14.687/2023 Cargos no CNJ [5 art., até o 5] ANEXO
+OK  Lei 11.416/2006 Servidores do Judiciário da União [33 art., até o 33] +anexo(6596)
+OK  Lei 11.697/2008 Justiça do Distrito Federal [92 art., até o 91] +anexo(6904)
+OK  Lei 10.480/2002 Quadro da AGU [24 art., até o 19] +anexo(9346)
+OK  Lei 14.687/2023 Cargos no CNJ [5 art., até o 5] +anexo(331)
     ver: 4 §5; 4 §3
 OK  Lei 5.905/1973 Conselhos de Enfermagem [23 art., até o 23]
 OK  Lei 7.498/1986 Profissão de Enfermagem [32 art., até o 27]
@@ -559,28 +999,230 @@ OK  Lei 8.662/1993 Profissão de Assistente Social [25 art., até o 24]
 OK  Lei 12.378/2010 Profissão de Arquiteto e Urbanista [68 art., até o 68]
     ver: 11 rubricas (2: Atribuições de Arquitetos e Urbanistas | 5: Registro do arquiteto e urbanista no Conselho | 10: Sociedade de arquitetos e urbanistas)
 OK  Lei 13.935/2019 Psicologia e Serviço Social nas Escolas [3 art., até o 3]
-OK  Decreto 678/1992 Pacto de São José da Costa Rica [82 art., até o 82] ANEXO
-OK  Decreto 592/1992 Pacto dos Direitos Civis e Políticos [53 art., até o 53] ANEXO
-OK  Decreto 591/1992 Pacto dos Direitos Econômicos, Sociais e Culturais [31 art., até o 31] ANEXO
-OK  Decreto 40/1991 Convenção contra a Tortura (ONU) [33 art., até o 33] ANEXO
-OK  Decreto 98.386/1989 Convenção Interamericana contra a Tortura [24 art., até o 24] ANEXO
-OK  Decreto 4.377/2002 Discriminação contra a Mulher (CEDAW) [30 art., até o 30] ANEXO
-OK  Decreto 1.973/1996 Convenção de Belém do Pará [25 art., até o 25] ANEXO
-OK  Decreto 10.932/2022 Convenção Interamericana contra o Racismo [22 art., até o 22] ANEXO
-OK  Decreto 6.949/2009 Direitos das Pessoas com Deficiência [50 art., até o 50] ANEXO
-OK  Decreto 99.710/1990 Convenção sobre os Direitos da Criança [54 art., até o 54] ANEXO
-OK  Decreto 3.413/2000 Sequestro Internacional de Crianças [45 art., até o 45] ANEXO
-OK  Decreto 3.321/1999 Protocolo de São Salvador [22 art., até o 22] ANEXO
-OK  Decreto 8.767/2016 Desaparecimento Forçado [45 art., até o 45] ANEXO
-OK  Decreto 4.388/2002 Estatuto de Roma [128 art., até o 128] ANEXO
-OK  Decreto 19.841/1945 Carta das Nações Unidas [111 art., até o 111] ANEXO
+OK  Decreto 678/1992 Pacto de São José da Costa Rica [82 art., até o 82] +preambulo(1647) +decreto(701)
+OK  Decreto 592/1992 Pacto dos Direitos Civis e Políticos [53 art., até o 53] +preambulo(1151) +decreto(228)
+OK  Decreto 591/1992 Pacto dos Direitos Econômicos, Sociais e Culturais [31 art., até o 31] +preambulo(1106) +decreto(242)
+OK  Decreto 40/1991 Convenção contra a Tortura (ONU) [33 art., até o 33] +preambulo(1227) +decreto(265)
+OK  Decreto 98.386/1989 Convenção Interamericana contra a Tortura [24 art., até o 24] +preambulo(1077) +decreto(286)
+OK  Decreto 4.377/2002 Discriminação contra a Mulher (CEDAW) [30 art., até o 30] +preambulo(4306) +decreto(692)
+OK  Decreto 1.973/1996 Convenção de Belém do Pará [25 art., até o 25] +preambulo(1673) +decreto(324)
+OK  Decreto 65.810/1969 Convenção contra a Discriminação Racial [25 art., até o 25]
+OK  Decreto 10.932/2022 Convenção Interamericana contra o Racismo [22 art., até o 22] +preambulo(4246) +decreto(602)
+OK  Decreto 6.949/2009 Direitos das Pessoas com Deficiência [50 art., até o 50] +preambulo(6986) +decreto(528)
+OK  Decreto 99.710/1990 Convenção sobre os Direitos da Criança [54 art., até o 54] +preambulo(3727) +decreto(262)
+OK  Decreto 3.413/2000 Sequestro Internacional de Crianças [45 art., até o 45] +preambulo(562) +decreto(534)
+OK  Decreto 3.321/1999 Protocolo de São Salvador [22 art., até o 22] +preambulo(2683) +decreto(392)
+OK  Decreto 8.767/2016 Desaparecimento Forçado [45 art., até o 45] +preambulo(1435) +decreto(552)
+OK  Decreto 4.388/2002 Estatuto de Roma [128 art., até o 128] +preambulo(2168) +decreto(512)
+OK  Decreto 30.822/1952 Convenção contra o Genocídio [19 art., até o 19]
+OK  Decreto 19.841/1945 Carta das Nações Unidas [111 art., até o 111] +anexo2(29259) +decreto(282)
     ver: 10 rubricas (10: Funções e atribuições | 18: Votação | 20: Processo)
-OK  Decreto 7.030/2009 Convenção de Viena sobre Tratados [85 art., até o 85] ANEXO
-OK  Decreto 5.015/2004 Crime Organizado Transnacional (Palermo) [41 art., até o 41] ANEXO
-OK  Decreto 5.017/2004 Protocolo contra o Tráfico de Pessoas [20 art., até o 20] ANEXO
-    ver: 5 II; 8 III; 13 IV; 1 rubricas (1: I. Disposições Gerais)
-OK  Decreto 5.687/2006 Convenção contra a Corrupção (Mérida) [71 art., até o 71] ANEXO
-    ver: 46 com 16752 letras; 1 rubricas (15: Penalização e aplicação da lei)
-OK  Decreto 154/1991 Tráfico de Drogas (Viena, 1988) [34 art., até o 34] ANEXO
-OK  Decreto 11.491/2023 Crime Cibernético (Budapeste) [48 art., até o 48] ANEXO
-OK  Decreto 8.660/2016 Apostila da Haia [15 art., até o 15] ANEXO
+OK  Decreto 7.030/2009 Convenção de Viena sobre Tratados [85 art., até o 85] +preambulo(1798) +decreto(537)
+OK  Decreto 5.015/2004 Crime Organizado Transnacional (Palermo) [41 art., até o 41] +decreto(539)
+OK  Decreto 5.017/2004 Protocolo contra o Tráfico de Pessoas [20 art., até o 20] +preambulo(1615) +decreto(658)
+    ver: 5 II; 8 III; 13 IV
+OK  Decreto 5.687/2006 Convenção contra a Corrupção (Mérida) [71 art., até o 71] +preambulo(4245) +decreto(592)
+    ver: 46 com 16753 letras; 1 rubricas (15: Penalização e aplicação da lei)
+OK  Decreto 154/1991 Tráfico de Drogas (Viena, 1988) [34 art., até o 34] +preambulo(3831) +decreto(283)
+OK  Decreto 11.491/2023 Crime Cibernético (Budapeste) [48 art., até o 48] +preambulo(5797) +decreto(457)
+OK  Decreto 50.215/1961 Estatuto dos Refugiados (ONU) [46 art., até o 46]
+    ver: 1 C
+OK  Decreto 8.660/2016 Apostila da Haia [15 art., até o 15] +preambulo(285) +decreto(504)
+OK  Decreto 4.410/2002 Convenção Interamericana contra a Corrupção [28 art., até o 28] +preambulo(2367) +decreto(658)
+OK  Decreto 3.956/2001 Convenção da Guatemala: Pessoas com Deficiência [14 art., até o 14] +preambulo(2382) +decreto(589)
+OK  Decreto 42.628/1957 Convenção sobre Asilo Diplomático [24 art., até o 24]
+OK  Decreto 55.929/1965 Convenção sobre Asilo Territorial [15 art., até o 15]
+OK  Decreto 56.435/1965 Convenção de Viena sobre Relações Diplomáticas [53 art., até o 53]
+OK  Decreto 61.078/1967 Convenção de Viena sobre Relações Consulares [79 art., até o 79]
+OK  Decreto 64.362/1969 Tratado sobre o Espaço Cósmico [17 art., até o 17]
+OK  Decreto 70.946/1972 Protocolo sobre o Estatuto dos Refugiados [11 art., até o 11]
+OK  Decreto 1.355/1994 Organização Mundial do Comércio [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
+OK  Decreto 1.901/1996 Protocolo de Ouro Preto (Mercosul) [53 art., até o 53] +preambulo(946) +anexo2(3397) +decreto(325)
+OK  Decreto 1.979/1996 Convenção Interamericana de Direito Internacional Privado [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
+OK  Decreto 2.626/1998 Protocolo de Medidas Cautelares (Mercosul) [2 art., até o 2] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
+OK  Decreto 2.742/1998 Proteção ao Meio Ambiente da Antártida [27 art., até o 27] +preambulo(1499) +decreto(283)
+    ver: 27 com 72303 letras
+OK  Decreto 4.311/2002 Sentenças Arbitrais Estrangeiras (Convenção de Nova York) [3 art., até o 3] +anexo(11838)
+OK  Decreto 4.982/2004 Protocolo de Olivos (Mercosul) [56 art., até o 56] +preambulo(797) +decreto(544)
+OK  Decreto 5.639/2005 Convenção Interamericana contra o Terrorismo [23 art., até o 23] +preambulo(1072) +decreto(521)
+OK  Decreto 7.156/2010 Conferência da Haia de Direito Internacional Privado [16 art., até o 16] +preambulo(524) +decreto(505)
+OK  Decreto 8.501/2015 Redução dos Casos de Apatridia [21 art., até o 21] +preambulo(303) +decreto(549)
+OK  Decreto 9.039/2017 Provas no Estrangeiro em Matéria Civil ou Comercial [42 art., até o 42] +preambulo(438) +decreto(629)
+OK  Decreto 9.522/2018 Tratado de Marraqueche [22 art., até o 22] +preambulo(4364) +decreto(586)
+OK  Decreto 12.953/2026 Acordo Provisório Mercosul e União Europeia [3 art., até o 3] AVISO: Aqui está só o decreto que promulgou o acordo. O texto do acordo, que é um anexo, ainda não está no site.
+OK  Decreto 12.958/2026 Facilitação do Comércio no Mercosul [21 art., até o 21] +preambulo(845) +decreto(597)
+OK  Decreto-lei 1.075/1970 Imissão de Posse em Imóveis Residenciais [8 art., até o 8]
+OK  Lei 5.836/1972 Conselho de Justificação [19 art., até o 19]
+OK  Lei 8.239/1991 Serviço Alternativo ao Serviço Militar [8 art., até o 8]
+OK  Lei 8.457/1992 Organização da Justiça Militar da União [106 art., até o 104]
+    ver: 1 II; 1 IV; 6 XVI; 6 XIX; 6 XXIV; 9 XXXVI; 14 VII; 79 IX
+OK  Lei 4.375/1964 Serviço Militar [85 art., até o 81]
+    ver: 60 §2
+OK  Emenda Constitucional 1/1992 Remuneração dos vereadores [3 art., até o 3]
+    ver: 1 §2; 2 VI
+OK  Emenda Constitucional 2/1992 Plebiscito [1 art., até o 1]
+OK  Emenda Constitucional 3/1993 Impostos [6 art., até o 6]
+OK  Emenda Constitucional 4/1993 Anterioridade eleitoral [1 art., até o 1]
+OK  Emenda Constitucional 5/1995 Gás canalizado nos estados [1 art., até o 1]
+OK  Emenda Constitucional 6/1995 Ordem econômica e empresa brasileira [3 art., até o 3]
+OK  Emenda Constitucional 7/1995 Transportes [2 art., até o 2]
+OK  Emenda Constitucional 8/1995 Telecomunicações [2 art., até o 2]
+OK  Emenda Constitucional 9/1995 Monopólio do petróleo [3 art., até o 3]
+OK  Emenda Constitucional 10/1996 Fundo Social de Emergência: prorrogação [3 art., até o 3]
+OK  Emenda Constitucional 11/1996 Professores e cientistas estrangeiros [2 art., até o 2]
+OK  Emenda Constitucional 12/1996 CPMF [1 art., até o 1]
+OK  Emenda Constitucional 13/1996 Sistema Financeiro Nacional [1 art., até o 1]
+OK  Emenda Constitucional 14/1996 Educação [6 art., até o 6]
+OK  Emenda Constitucional 15/1996 Criação de municípios [1 art., até o 1]
+OK  Emenda Constitucional 16/1997 Reeleição [2 art., até o 2]
+OK  Emenda Constitucional 17/1997 Fundo de Estabilização Fiscal [6 art., até o 6]
+OK  Emenda Constitucional 18/1998 Regime constitucional dos militares [5 art., até o 5]
+OK  Emenda Constitucional 19/1998 Reforma Administrativa [34 art., até o 34]
+OK  Emenda Constitucional 20/1998 Reforma da Previdência de 1998 [17 art., até o 17]
+    ver: 1 com 16030 letras
+OK  Emenda Constitucional 21/1999 CPMF: prorrogação [2 art., até o 2]
+OK  Emenda Constitucional 22/1999 Juizados Especiais Federais [4 art., até o 4]
+OK  Emenda Constitucional 23/1999 Ministério da Defesa [2 art., até o 2]
+OK  Emenda Constitucional 24/1999 Fim dos juízes classistas [4 art., até o 4]
+OK  Emenda Constitucional 25/2000 Despesas das câmaras municipais [3 art., até o 3]
+OK  Emenda Constitucional 26/2000 Moradia como direito social [2 art., até o 2]
+OK  Emenda Constitucional 27/2000 Desvinculação de receitas da União [2 art., até o 2]
+OK  Emenda Constitucional 28/2000 Prescrição trabalhista [3 art., até o 3]
+OK  Emenda Constitucional 29/2000 Recursos mínimos da saúde [8 art., até o 8]
+OK  Emenda Constitucional 30/2000 Precatórios [3 art., até o 3]
+OK  Emenda Constitucional 31/2000 Fundo de Combate à Pobreza [2 art., até o 2]
+OK  Emenda Constitucional 32/2001 Medidas provisórias [3 art., até o 3]
+OK  Emenda Constitucional 33/2001 Contribuições e monopólio da União [5 art., até o 5]
+OK  Emenda Constitucional 34/2001 Acumulação de cargos na saúde [2 art., até o 2]
+OK  Emenda Constitucional 35/2001 Imunidade parlamentar [2 art., até o 2]
+OK  Emenda Constitucional 36/2002 Empresas jornalísticas e de radiodifusão [2 art., até o 2]
+OK  Emenda Constitucional 37/2002 CPMF, ISS e precatórios [4 art., até o 4]
+OK  Emenda Constitucional 38/2002 Policiais militares de Rondônia [2 art., até o 2]
+OK  Emenda Constitucional 39/2002 Contribuição de iluminação pública [2 art., até o 2]
+OK  Emenda Constitucional 40/2003 Sistema financeiro e finanças públicas [4 art., até o 4]
+OK  Emenda Constitucional 41/2003 Reforma da Previdência de 2003 [12 art., até o 11]
+OK  Emenda Constitucional 42/2003 Sistema Tributário Nacional [6 art., até o 6]
+OK  Emenda Constitucional 43/2004 Irrigação no Centro-Oeste e no Nordeste [2 art., até o 2]
+OK  Emenda Constitucional 44/2004 Repartição da Cide [2 art., até o 2]
+OK  Emenda Constitucional 45/2004 Reforma do Judiciário [10 art., até o 10]
+    ver: 1 com 18822 letras
+OK  Emenda Constitucional 46/2005 Bens da União: ilhas [2 art., até o 2]
+OK  Emenda Constitucional 47/2005 Previdência: transição [6 art., até o 6]
+OK  Emenda Constitucional 48/2005 Plano Nacional de Cultura [2 art., até o 2]
+OK  Emenda Constitucional 49/2006 Radioisótopos de meia-vida curta [3 art., até o 3]
+OK  Emenda Constitucional 50/2006 Reuniões do Congresso Nacional [2 art., até o 2]
+OK  Emenda Constitucional 51/2006 Agentes comunitários de saúde [3 art., até o 3]
+OK  Emenda Constitucional 52/2006 Coligações eleitorais [2 art., até o 2]
+OK  Emenda Constitucional 53/2006 Fundeb e educação infantil [3 art., até o 3]
+OK  Emenda Constitucional 54/2007 Brasileiros nascidos no exterior [3 art., até o 3]
+OK  Emenda Constitucional 55/2007 Fundo de Participação dos Municípios [3 art., até o 3]
+OK  Emenda Constitucional 56/2007 Desvinculação de receitas: prorrogação [2 art., até o 2]
+OK  Emenda Constitucional 57/2008 Convalidação de municípios [2 art., até o 2]
+OK  Emenda Constitucional 58/2009 Número de vereadores [3 art., até o 3]
+OK  Emenda Constitucional 59/2009 Educação obrigatória dos 4 aos 17 anos [7 art., até o 7]
+OK  Emenda Constitucional 60/2009 Servidores de Rondônia [2 art., até o 2]
+OK  Emenda Constitucional 61/2009 Composição do CNJ [2 art., até o 2]
+OK  Emenda Constitucional 62/2009 Regime especial de precatórios [7 art., até o 7]
+OK  Emenda Constitucional 63/2010 Piso dos agentes de saúde [2 art., até o 2]
+OK  Emenda Constitucional 64/2010 Alimentação como direito social [2 art., até o 2]
+OK  Emenda Constitucional 65/2010 Juventude [3 art., até o 3]
+OK  Emenda Constitucional 66/2010 Divórcio direto [2 art., até o 2]
+OK  Emenda Constitucional 67/2010 Fundo de Combate à Pobreza: prorrogação [2 art., até o 2]
+OK  Emenda Constitucional 68/2011 Desvinculação de receitas até 2015 [2 art., até o 2]
+OK  Emenda Constitucional 69/2012 Defensoria Pública do Distrito Federal [4 art., até o 4]
+OK  Emenda Constitucional 70/2012 Aposentadoria por invalidez do servidor [3 art., até o 3]
+OK  Emenda Constitucional 71/2012 Sistema Nacional de Cultura [2 art., até o 2]
+OK  Emenda Constitucional 72/2013 Trabalhadores domésticos [1 art., até o 1]
+OK  Emenda Constitucional 73/2013 Novos Tribunais Regionais Federais [3 art., até o 3]
+OK  Emenda Constitucional 74/2013 Autonomia das Defensorias Públicas [2 art., até o 2]
+OK  Emenda Constitucional 75/2013 Imunidade da música brasileira [2 art., até o 2]
+OK  Emenda Constitucional 76/2013 Voto aberto na perda de mandato e no veto [2 art., até o 2]
+OK  Emenda Constitucional 77/2014 Profissionais de saúde das Forças Armadas [1 art., até o 1]
+OK  Emenda Constitucional 78/2014 Indenização aos seringueiros [3 art., até o 3]
+OK  Emenda Constitucional 79/2014 Servidores do Amapá e de Roraima [10 art., até o 10]
+OK  Emenda Constitucional 80/2014 Defensoria Pública [3 art., até o 3]
+OK  Emenda Constitucional 81/2014 Expropriação por trabalho escravo [2 art., até o 2]
+OK  Emenda Constitucional 82/2014 Segurança viária [2 art., até o 2]
+OK  Emenda Constitucional 83/2014 Zona Franca de Manaus até 2073 [2 art., até o 2]
+OK  Emenda Constitucional 84/2014 Repasse ao Fundo dos Municípios [3 art., até o 3]
+OK  Emenda Constitucional 85/2015 Ciência, tecnologia e inovação [3 art., até o 3]
+OK  Emenda Constitucional 86/2015 Orçamento impositivo [5 art., até o 5]
+OK  Emenda Constitucional 87/2015 ICMS nas vendas interestaduais [3 art., até o 3]
+OK  Emenda Constitucional 88/2015 Aposentadoria compulsória aos 75 anos [3 art., até o 3]
+OK  Emenda Constitucional 89/2015 Irrigação: prazo ampliado [2 art., até o 2]
+OK  Emenda Constitucional 90/2015 Transporte como direito social [1 art., até o 1]
+OK  Emenda Constitucional 91/2016 Janela para troca de partido [2 art., até o 2]
+OK  Emenda Constitucional 92/2016 Tribunal Superior do Trabalho [2 art., até o 2]
+OK  Emenda Constitucional 93/2016 Desvinculação de receitas até 2023 [3 art., até o 3]
+OK  Emenda Constitucional 94/2016 Precatórios em atraso [3 art., até o 3]
+OK  Emenda Constitucional 95/2016 Teto de gastos públicos [3 art., até o 3]
+OK  Emenda Constitucional 96/2017 Vaquejada [2 art., até o 2]
+OK  Emenda Constitucional 97/2017 Fim das coligações proporcionais e cláusula de desempenho [4 art., até o 4]
+OK  Emenda Constitucional 98/2017 Servidores dos ex-Territórios [8 art., até o 8]
+    ver: 3 §2
+OK  Emenda Constitucional 99/2017 Precatórios: novo prazo [5 art., até o 5]
+OK  Emenda Constitucional 100/2019 Emendas de bancada impositivas [4 art., até o 4]
+OK  Emenda Constitucional 101/2019 Acumulação de cargos por militares [2 art., até o 2]
+OK  Emenda Constitucional 102/2019 Cessão onerosa do pré-sal [4 art., até o 4]
+OK  Emenda Constitucional 103/2019 Reforma da Previdência de 2019 [36 art., até o 36]
+    ver: 21 §3; 1 com 22177 letras
+OK  Emenda Constitucional 104/2019 Polícias penais [5 art., até o 5]
+OK  Emenda Constitucional 105/2019 Transferências por emendas parlamentares [3 art., até o 3]
+OK  Emenda Constitucional 106/2020 Orçamento de guerra na pandemia [11 art., até o 11]
+OK  Emenda Constitucional 107/2020 Adiamento das eleições de 2020 [3 art., até o 3]
+OK  Emenda Constitucional 108/2020 Fundeb permanente [4 art., até o 4]
+OK  Emenda Constitucional 109/2021 Auxílio emergencial e ajuste fiscal [7 art., até o 7]
+OK  Emenda Constitucional 110/2021 Convalidação de atos no Tocantins [2 art., até o 2]
+OK  Emenda Constitucional 111/2021 Eleições e fidelidade partidária [6 art., até o 6]
+OK  Emenda Constitucional 112/2021 Repasse adicional aos municípios [3 art., até o 3]
+OK  Emenda Constitucional 113/2021 Precatórios e novo teto [7 art., até o 7]
+OK  Emenda Constitucional 114/2021 Precatórios: limite de pagamento [8 art., até o 8]
+OK  Emenda Constitucional 115/2022 Proteção de dados como direito fundamental [4 art., até o 4]
+OK  Emenda Constitucional 116/2022 IPTU de templos alugados [2 art., até o 2]
+OK  Emenda Constitucional 117/2022 Candidaturas femininas [4 art., até o 4]
+OK  Emenda Constitucional 118/2022 Radioisótopos médicos [2 art., até o 2]
+OK  Emenda Constitucional 119/2022 Gastos com educação na pandemia [3 art., até o 3]
+OK  Emenda Constitucional 120/2022 Piso dos agentes comunitários de saúde [2 art., até o 2]
+OK  Emenda Constitucional 121/2022 Benefícios fiscais de tecnologia [2 art., até o 2]
+OK  Emenda Constitucional 122/2022 Idade máxima para nomeação em tribunais [2 art., até o 2]
+OK  Emenda Constitucional 123/2022 Estado de emergência e biocombustíveis [7 art., até o 7]
+OK  Emenda Constitucional 124/2022 Piso da enfermagem [2 art., até o 2]
+OK  Emenda Constitucional 125/2022 Relevância no recurso especial [3 art., até o 3]
+OK  Emenda Constitucional 126/2022 PEC da Transição [10 art., até o 10]
+OK  Emenda Constitucional 127/2022 Custeio do piso da enfermagem [5 art., até o 5]
+OK  Emenda Constitucional 128/2022 Encargos sem fonte de custeio [2 art., até o 2]
+OK  Emenda Constitucional 129/2023 Permissões lotéricas [2 art., até o 2]
+OK  Emenda Constitucional 130/2023 Permuta entre juízes [2 art., até o 2]
+OK  Emenda Constitucional 131/2023 Perda da nacionalidade brasileira [2 art., até o 2]
+OK  Emenda Constitucional 132/2023 Reforma Tributária [23 art., até o 23]
+    ver: 1 com 33767 letras; 2 com 24989 letras
+OK  Emenda Constitucional 133/2024 Recursos para candidaturas de pessoas pretas e pardas [9 art., até o 9]
+OK  Emenda Constitucional 134/2024 Eleição nos Tribunais de Justiça [2 art., até o 2]
+OK  Emenda Constitucional 135/2024 Corte de gastos [4 art., até o 4]
+OK  Emenda Constitucional 136/2025 Limite de precatórios de estados e municípios [9 art., até o 9]
+OK  Emenda Constitucional 137/2025 IPVA de veículos antigos [2 art., até o 2]
+OK  Emenda Constitucional 138/2025 Acumulação do cargo de professor [2 art., até o 2]
+OK  Emenda Constitucional 139/2026 Tribunais de Contas permanentes [2 art., até o 2]
+OK  Emenda Constitucional 140/2026 Aposentadoria dos agentes de saúde [14 art., até o 14]
+OK  Emenda Constitucional 141/2026 Jornada de trabalho e dois dias de repouso [10 art., até o 10]
+OK  Emenda Constitucional 142/2026 Segurança pública [6 art., até o 6]
+OK  Emenda Constitucional 143/2026 Transparência remuneratória e governança fiscal [9 art., até o 9]
+    ver: 1 com 20412 letras
+OK  Código de Ética e Disciplina da OAB [86 partes, até ['decreto']] notas 35, sem lugar [] [] [] 
+OK  Regulamento Geral do Estatuto da Advocacia [182 partes, até ['158']] notas 458, sem lugar [247, 267, 299, 300, 301, 302, 303, 440] [] ['104 §2'] 
+OK Informativos do STJ: 914 edições guardadas, até a 914
+OK Teses do STF: 1477 temas, até 1477; [('com tese', 819), ('sem repercussão geral', 473), ('ainda sem tese', 164), ('cancelado', 21)]; Direito Administrativo 292, Direito Ambiental 3, Direito Civil 30, Direito Eleitoral 17, Direito Internacional 3, Direito Penal 29, Direito Penal Militar 1, Direito Previdenciário e assistencial 35, Direito Processual Civil e do Trabalho 94, Direito Processual Penal 37, Direito Tributário 242, Direito do Consumidor 11, Direito do Trabalho 25, Temas ainda sem tese 164, Temas sem repercussão geral 473, Temas cancelados 21
+OK  Súmulas do TSE: 73
+OK  Súmulas do STM: 18
+OK  Anexos da LC 123: anexos [5, 12], linhas de tabela [79, 342]
+OK  Declaração Universal: resposta 200, 30 artigos, preâmbulo 2124 letras
+OK  Súmulas do STF: 736, curtas ou vazias []
+OK  Súmulas do STJ: 676, até a 676, faltam [], estranhas 0 []
+OK  Resolução CNJ 60/2008 Código de Ética da Magistratura Nacional [42 partes, até ['42']] [] ver: [] letras 9830 de 9824 fora da conta []
+OK  Resolução CNJ 35/2007 Inventário, Partilha e Divórcio em Cartório [63 partes, até ['54']] [] ver: [] letras 24689 de 26058 fora da conta []
+OK  Resolução CNJ 125/2010 Conciliação e Mediação no Judiciário [32 partes, até ['19']] [] ver: [] letras 26849 de 54663 fora da conta []
+OK  Resolução CNJ 175/2013 Casamento entre Pessoas do Mesmo Sexo [3 partes, até ['3']] [] ver: [] letras 369 de 400 fora da conta []
+OK  Resolução CNJ 615/2025 Inteligência Artificial no Judiciário [48 partes, até ['anexo']] [] ver: [] letras 75714 de 75699 fora da conta ['anexo']
+OK  Provimento CNJ 149/2023 Código Nacional de Normas: Cartórios [928 partes, até ['anexo']] [] ver: ['68 III', '145 IV', '176 §2', '183 II', '208 V', '212 III', '256-Y II', '293 XIII'] letras 843316 de 870386 fora da conta ['anexo']
+OK  Resolução CNJ 696/2026 Concursos de Cartório (Outorga de Delegações) [118 partes, até ['118']] [] ver: [] letras 124945 de 134470 fora da conta []
+OK  Instrução Normativa TST 39/2016 CPC no Processo do Trabalho [18 partes, até ['18']] [] ver: [] letras 12656 de 12687 fora da conta []

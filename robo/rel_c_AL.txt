@@ -1,5 +1,5 @@
 emendas citadas: [47, 48, 49, 50, 51, 52, 53, 95]
-=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §14', '177 §20']; letras 220507 -> 221440; repetidos 2
+=== OK Constituição de Alagoas: 293 partes, até 288, faltam [], [] ['97 IX', '177 §14', '177 §20']; letras 220508 -> 221441; repetidos 2
   REP 138.II: II - ser graduado em direito; ... II - ser graduado em direito; || II - ter, no máximo, quarenta e cinco anos de idade, salvo se já for ocupante de cargo efetivo no se ...  se apresenta incompatível com a atual ordem constitucional)
   REP 177.§14: § 14. É obrigatória a execução orçamentária e financeira das programações a que se refere o § 12 des ... 76. (Redação dada pela Emenda Constitucional nº 52, de 2024) || § 14. deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o con ... nárias. (Incluído pela Emenda Constitucional nº 42, de 2019)
   notas 172; exemplos: gas no exercício seguinte, sem que haja suficiente disponibilidade de caixa para este efeito. (Redação dada pela Emenda Constitucional nº 36, de 2010) ## § 5º A sustação do processo suspende a prescrição, enquanto durar o mandato. (Redação dada pela Emenda Constitucional nº 26, de 2002)
@@ -19,9 +19,11 @@ emendas citadas: [47, 48, 49, 50, 51, 52, 53, 95]
   DUAS REDACOES ('138', None, 'II', None, None) EC 0 0
   DUAS REDACOES ('177', '§14', None, None, None) EC 52 42
   textos antigos tirados: 109
+  HÍFEN darse -> dar-se
   INI EMENDA CONSTITUCIONAL N° 24, de 2002.......................................................205 / EMENDA CONSTITUCIONAL N° 25, de 2002.......................................................207 / EMENDA CONSTITUCIONAL N° 26, de 2002.......................................................209 / EMENDA CONSTITUCIONAL N° 27, de 2002.......................................................211 / EMENDA CONSTITUCIONAL N° 28, de 2003.......................................................213 / EMENDA CONSTITUCIONAL N° 29, de 2003.......................................................216 / EMENDA CONSTITUCIONAL N° 30, de 2003.......................................................217 / EMENDA CONSTITUCIONAL N° 31, de 2004.......................................................219 / EMENDA CONSTITUCIONAL N° 32, de 2007.......................................................220 / @@14 / EMENDA CONSTITUCIONA
   BLOCO 6: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL Nº 42/2019: “§ 8º-D. C ...  deste percentual será destinada a ações e serviços públicos de saúde. >> § 13. A execução do montante destinado a ações e s
   BLOCO 5: REDAÇÃO ACRESCENTADA PELA EMENDA CONSTITUCIONAL Nº 42/2019: “§ 14. É o ... rogramação definidos na Lei Complementar prevista no § 9º do art. 176. >> § 15. As programações orçamentárias previstas no §
+  HÍFEN darse -> dar-se
   FORA Houve um erro material, porquanto o último inciso deve ser terminado por ponto final, e nã
   NOTA Em virtude da nova redação dada ao art. 18, § 4º da Constitu => (Nota da Assembleia Legislativa: Em virtude da nova redação dada ao art. 18, § 4º da Constituição Federal, pela Emenda Constitucional nº 15/96, publicada no dia 
   FORA Houve um erro material, pois a palavra que inicia o inciso, ressalvados nomes próprios e n

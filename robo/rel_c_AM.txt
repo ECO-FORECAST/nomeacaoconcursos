@@ -1,12 +1,11 @@
 emendas citadas: [127, 128, 129, 130, 131, 132, 139, 142]
-=== OK Constituição do Amazonas: 307 partes, até 289, faltam [], [] ['54 XXV', '137 VII', '230 XIII']; letras 387852 -> 388882; repetidos 0
+=== OK Constituição do Amazonas: 307 partes, até 289, faltam [], [] ['54 XXV', '137 VII', '230 XIII']; letras 387830 -> 388860; repetidos 0
   notas 787; exemplos: água, distribuição de justiça, assistência e previdência social e defesa do consumidor. (Redação dada pela Emenda Constitucional nº 76, de 10/07/2013) ## soas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei; (Redação dada pela Emenda Constitucional nº 77, de 10/07/2013)
   FORMA 1x (Redação dada pela Emenda Constitucional nº 47)
   FORMA 1x (Reintroduzido pelo art. 2º da Emenda Constitucional nº 48, de 03/06/2004)
   FORMA 1x (Reintroduzido pelo art. 23 da Emenda Constitucional nº 36, de 13/12/1999)
-=== OK ADCT do Amazonas: 63 partes, até 63, faltam [], [] []; letras 29306 -> 29258; repetidos 0
+=== OK ADCT do Amazonas: 63 partes, até 63, faltam [], [] []; letras 29283 -> 29235; repetidos 0
   notas 39; exemplos: a e juros constitucionais sobre o valor a ser recolhido até a data da respectiva opção. (Redação dada pela Emenda Constitucional nº 21, de 22/12/1995) ## Art. 38. (Revogado pela Emenda Constitucional nº 14, de 20/04/1994)
-  PARTE (Acrescido pelo art. 1º da Emenda Constitucional nº 20, de 22/12/1995) || § 6º Constituirão crime de responsabilidade, imputado ao autor da ocorrência, a destinação
   PAR UNICO VIROU § 1º Parágrafo único. (Suprimido pela Emenda Constitucional nº 38
   SUMIU 70.§2 § 2º Recebidas as indicações, o Tribunal de Justiça formará lista tríp
   PAR UNICO VIROU § 1º Parágrafo único. (Suprimido pela Emenda Constitucional nº 77
@@ -14,7 +13,7 @@ emendas citadas: [127, 128, 129, 130, 131, 132, 139, 142]
   PAR UNICO VIROU § 1º Parágrafo único. (Suprimido pela Emenda Constitucional nº 10
   PAR UNICO VIROU § 1º Parágrafo único. (Suprimido pela Emenda Constitucional nº 40
   REDACAO ANTIGA SAIU ('16', None, None, None, None) EC 0 < 139: Art. 16. O Estado exercerá, em seu território, todas as comp
-  REDACAO ANTIGA SAIU ('28', None, 'XVIII', None, None) EC 45 < 76: XVIII - aprovar, previamente, por voto secreto, a escolha de / ('obs', '(Redação dada pelo art. 1º da Emenda Constitucional / a) (Suprimido pela Emenda Constitucional nº 76, de 10/07/201 / b) (Suprimido pela Emenda Constitucional nº 76, de 10/07/201
+  REDACAO ANTIGA SAIU ('28', None, 'XVIII', None, None) EC 45 < 76: XVIII - aprovar, previamente, por voto secreto, a escolha de / ('obs', '(Redação dada pelo art. 1º da Emenda Constitucional / a) (Suprimido pela Emenda Constitucional nº 76, 
   REDACAO ANTIGA SAIU ('68', '§5', None, None, None) EC 77 < 131: § 5º É obrigatória a inclusão, no orçamento das entidades de / ('obs', '(Acrescido pelo art. 3º da Emenda Constitucional nº
   REDACAO ANTIGA SAIU ('115', None, None, None, None) EC 90 < 131: Art. 115. À Polícia Civil, instituída por Lei como órgão per / ('obs', '(Redação dada pelo art. 1º da Emenda Constitucional
   REDACAO ANTIGA SAIU ('238', None, None, None, None) EC 0 < 131: Art. 238. Serão destinados à formação de um fundo a ser geri
