@@ -142,7 +142,14 @@ def diag(nome,L,it,pr,txt):
     if 'sem assinatura' in ' '.join(pr):I|=set(range(len(L)-6,len(L)))
     DIAG.append(f'## {nome}: {pr}');DIAG.extend(f'  {i}: {L[i][:150]}' for i in sorted(I) if 0<=i<len(L))
 # falhas da própria página do Planalto, conferidas uma a uma
-FIX={'Decreto-lei 1.027/1939':[(r'(?s)Este texto não substitui.*','Este texto não substitui o publicado no DOU')],'Lei 5.010/1966':[(r'(?m)^\W*Art\. 75\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 75\.)','')],
+# Lei 11.196: os arts. 84 a 87, revogados, aparecem na página oficial só como "Art. (Revogado...)", sem o número
+def n84(m):
+    P=r'(?m)^([^\w\n]*)Art\.\W*?(\(Revogad)';b=m[0]
+    if len(re.findall(P,b))!=4:return b
+    c=iter(range(84,88));return re.sub(P,lambda x:f'{x[1]}Art. {next(c)}. {x[2]}',b)
+FIX={'Lei 11.196/2005':[(r'(?s)Art\. 83\..*?(?=\n[^\w\n]*Art\. 88\.)',n84)],'Lei 4.506/1964':[(r'A\s*⟦\s*rt\. 11\.','⟦Art. 11.')],
+     'Decreto 9.580/2018':[(r'(?m)^[^\w\n]*rt\. 758\.','Art. 758.')],'Lei 9.294/1996':[(r'Art\. 3oC\b','Art. 3o-C')],
+     'Decreto-lei 1.027/1939':[(r'(?s)Este texto não substitui.*','Este texto não substitui o publicado no DOU')],'Lei 5.010/1966':[(r'(?m)^\W*Art\. 75\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 75\.)','')],
      'Decreto 9.579/2018':[(r'(?m)^\W*Art\. 89\.[^\n]*\n(?=\s*(?:\n\s*)*\W*Art\. 89\.)','')],
      'Lei 6.739/1979':[(r'Art\. 8oA\s+A União','Art. 8º-A. A União'),(r'Art\. 8o([A-Z])\b\.?',r'Art. 8º-\1.')],
      'Lei 9.615/1998':[(r'Arts\. 60 a arts\. 81','Arts. 60 a 81')],
