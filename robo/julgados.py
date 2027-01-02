@@ -347,6 +347,11 @@ def monta():
     g = lambda n, o: json.dump(o, open(f'julgados/{n}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     for n, F in INT.items():      # texto inteiro das antigas, uma edição por arquivo
         g(n, F)
+    # o texto do STJ do informativo 592 em diante vem de robo/teor-stj-AAAA.json (não apagar essas fontes)
+    import informativos
+    informativos.textos([])
+    n592 = sum(int(f.rsplit('-', 1)[1][:-5]) > 591 for f in glob.glob('julgados/i-stj-*.json'))
+    assert n592 > 300, f'faltam textos do STJ: só {n592} edições do 592 em diante'
     for a in sorted({x['D'][:4] for x in I}):
         g('a-' + a, [x for x in I if x['D'][:4] == a])
     M = Counter(r for x in I for r in x['r'])
