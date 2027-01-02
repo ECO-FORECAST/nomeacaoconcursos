@@ -38,13 +38,14 @@ main p:has(>.go){margin-bottom:24px}.mi{font-size:14px;color:var(--mut)}.mi a{di
 .li{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.li li{margin:0;border-bottom:1px solid var(--line)}.li a{display:block;padding:11px 0;min-height:44px;text-decoration:none}.li b{display:block}.li a:hover b{text-decoration:underline}.li span{font-size:14px;color:var(--mut)}
 details{margin:18px 0;border:1px solid var(--line);border-radius:4px;padding:4px 16px}summary{cursor:pointer;font-weight:700;padding:10px 0;color:var(--link)}
 .ed{padding:16px 0;border-top:1px solid var(--line)}.ed p{margin-top:5px}
+.cta{background:var(--rub);color:#fff;border-radius:6px;padding:24px;margin:30px 0;max-width:76ch}.cta h2{color:#fff;margin:0 0 8px;font-size:25px}.cta p{margin:0 0 16px}.cta .go{background:var(--gold);color:#2a1016}.cta[hidden]{display:none}
 '''
 
 
 NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('questoes-de-concurso/', 'Questões'), ('jurisprudencia', 'Jurisprudência')]
 
 
-def pagina(cam, tit, desc, corpo, trilha, aqui=''):
+def pagina(cam, tit, desc, corpo, trilha, aqui='', img='og/site.png'):
     url = SITE + cam
     nav = ''.join(f'<a href="/{u}"{" aria-current=page" if u == aqui else ""}>{E(t)}</a>' for u, t in NAV)
     mi = [('Início', '')] + trilha
@@ -55,7 +56,7 @@ def pagina(cam, tit, desc, corpo, trilha, aqui=''):
 <title>{E(tit)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
-<meta property="og:title" content="{E(tit)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Nomeação Concursos">
+<meta property="og:title" content="{E(tit)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Nomeação Concursos"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:image" content="{SITE}{img}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(tit)}"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
 <link rel="icon" href="/icone.svg"><link rel="apple-touch-icon" href="/icone-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
@@ -147,7 +148,7 @@ def lei(l, num, sl, itens, dia):
             continue
         a = x['n'].lower()
         c.append(f'<div class="art" id="a-{E(a)}"><h3><a href="/#v-{l["id"]}-{E(a)}">{E(rotulo(l, x))}</a></h3>' + (f'<p class="mi">{E(x["parte"])}</p>' if x.get('parte') else '') + linhas(x['t']) + (f'<p class="aviso">{E(x["novo"])}</p>' if x.get('novo') else '') + (f'<p class="mi">{E(x["nota"])}</p>' if x.get('nota') else '') + '</div>')
-    return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)])
+    return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)], img=f"previa/l/{l['id']}.png")
 
 
 def teses(l, sl, itens, dia):
@@ -205,7 +206,7 @@ def informativos(feitas):
             for j in L:
                 P = j.get('P') or [j['p']]
                 corpo += f'<div class="art"><h3 style="font-size:21px;margin:0"><a href="/#j-{E(j["k"])}" style="color:inherit;text-decoration:none">{E(titulo(j))}</a></h3>' + (f'<p><b>{E(j["s"])}</b></p>' if j.get('s') else '') + ''.join(f'<p>{E(x)}</p>' for x in (j['d'] or [j.get('b') or j['t']])) + f'<p class="mi">{E(P[0])}' + (f' E mais {len(P) - 1} {"processo" if len(P) == 2 else "processos"}.' if len(P) > 1 else '') + '</p></div>'
-        feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia'))
+        feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia', f'previa/i/{T.lower()}-{n}.png'))
     co = f'<h1>Informativos do STF e do STJ</h1><p class="lead">{mil(X["total"])} julgados em {mil(len(X["edicoes"]))} informativos, separados por ano. Texto dos tribunais, grátis e sem cadastro.</p><p><a class="go" href="/#juris">Pesquisar nos julgados</a></p><h2>Por matéria</h2><ul class="li">' + ''.join(f'<li><a href="/#m-{s}"><b>{E(n)}</b><span>{mil(q)} julgados</span></a></li>' for s, n, q in X['materias']) + '</ul>'
     for T in sorted(por, reverse=True):
         for a in sorted(por[T], reverse=True):
@@ -214,6 +215,8 @@ def informativos(feitas):
     return X
 
 
+CTA = '''<aside class="cta" id="cta"><h2>Continue estudando gratuitamente no Nomeação Concursos.</h2><p>Vade-mécum completo, editais, jurisprudência e 10 questões por dia, sem pagar nada.</p><a class="go" href="/#conta-criar">CRIAR CONTA GRÁTIS</a></aside>
+<script>try{const q=new URLSearchParams(location.search).get('c'),i=location.pathname.split('/').pop();if(q){navigator.sendBeacon('/m/e',JSON.stringify({e:'acesso',t:'e',i:i.slice(0,60)}));localStorage.setItem('nomeacao-origem',JSON.stringify({t:'e',i:i.slice(0,60),d:Date.now()}));history.replaceState(null,'',location.pathname)}if(localStorage.getItem('nomeacao-conta')==='1')document.getElementById('cta').hidden=true;document.querySelector('a[href*="wa.me"]')?.addEventListener('click',()=>navigator.sendBeacon('/m/e',JSON.stringify({e:'zap',t:'e',i:i.slice(0,60)})))}catch(e){}</script>'''
 GEN = re.compile(r'(?i)(relev[âa]ncia da quest[ãa]o|t[ée]cnica de forma|revis[ãa]o d[eao] tese|acr[ée]scimo redacional|reafirma[çc][ãa]o de jurisp|recursos? (especial )?repetitivos?|tema (repetitivo )?(n\.? ?)?[\d.]+|art\. 1\.0\d\d)')
 
 
@@ -242,6 +245,17 @@ def edital(e):
     return f'<div class="ed"><h3>{cab}</h3>' + (f'<p><b>{ins}</b></p>' if ins else '') + ''.join(f'<p>{x}</p>' for x in p) + f'<p><a href="/edital/{E(e["id"])}">Ver o concurso</a></p></div>'
 
 
+def mensagem(e, L, url):
+    """o que vai pronto para o WhatsApp: só o que está conferido no edital (igual ao msgE do index.html)"""
+    D = dict(L)
+    v, c = e.get('vagas'), e.get('cr')
+    li = [f'📢 *Concurso {e["org"]}*'] + ([str(e['cargos'])] if e.get('cargos') else []) + ['']
+    li += [f'• Vagas imediatas: {v}'] if v else []
+    li += [f'• Cadastro de reserva: {c if c not in (1, "1", True) else "sim"}'] if c else []
+    li += [f'• {a}: {D[b]}' for a, b in (('Salário', 'Salário'), ('Banca', 'Banca'), ('Inscrição', 'Inscrição'), ('Prova prevista', 'Prova')) if D.get(b)]
+    return '\n'.join(li + ['', '📚 Veja o edital e estude as leis que ele cobra.', '', f'🔗 {url}?c=z', '', 'Nomeação Concursos', 'Do primeiro artigo até a nomeação.'])
+
+
 def do_edital(e, hoje, at, P, feitas):
     """uma página para cada concurso, para compartilhar e para as pesquisas do Google"""
     i = e['id']
@@ -257,11 +271,11 @@ def do_edital(e, hoje, at, P, feitas):
     nor = [x for x in P.get(i, {}).get('leis', []) if x in NOMES]
     ln = f'<h2>Normas que o edital cobra</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{NOMES[x][0]}"><b>{E(NOMES[x][1])}</b><span>Ler no vade-mécum</span></a></li>' for x in nor) + '</ul>' if nor else ''
     url = SITE + 'edital/' + i
-    zap = 'https://wa.me/?text=' + urllib.parse.quote(f'{nome}\n{"Inscrição " + ins if ins else ""}\n{url}')
+    zap = 'https://wa.me/?text=' + urllib.parse.quote(mensagem(e, L, url))
     sit = 'Inscrições encerradas' if enc else f"Inscrição de {ins}" if e.get('de') else f'Inscrição {ins}' if ins else ''
-    corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'<a href="{E(zap)}" rel="noopener">Compartilhar no WhatsApp</a></p>{ln}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
+    corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'<a href="{E(zap)}" rel="noopener">Compartilhar no WhatsApp</a></p>{ln}{CTA}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
     uf = [(n, 'concursos/' + slug(n))] if e.get('uf') in UFS else []
-    feitas['edital/' + i] = (at, pagina('edital/' + i, f'Concurso {nome} {(e.get("ate") or hoje)[:4]} | Nomeação'[:140], f'Concurso {nome}: {", ".join(f"{a.lower()} {b}" for a, b in L[1:5])}. Edital e normas para estudar.'[:300], corpo, [('Concursos abertos', 'concursos/')] + uf + [(e['org'], 'edital/' + i)], 'concursos/'))
+    feitas['edital/' + i] = (at, pagina('edital/' + i, f'Concurso {nome} {(e.get("ate") or hoje)[:4]} | Nomeação'[:140], f'Concurso {nome}: {", ".join(f"{a.lower()} {b}" for a, b in L[1:5])}. Edital e normas para estudar.'[:300], corpo, [('Concursos abertos', 'concursos/')] + uf + [(e['org'], 'edital/' + i)], 'concursos/', f'og/e/{i}.png'))
 
 
 NOMES = {}
