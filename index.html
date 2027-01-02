@@ -429,7 +429,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20270101-2350';let verT=0;
+const VER='20270102-0010';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
@@ -1159,7 +1159,8 @@ function ovDes(){const o=$('ov');if(!o||o.hidden)return;const F=OV.F;$('ovp').in
  $('ovr').value=ovC().r;const V=vozes(),d=!!(V.f&&V.m);$('ovv').hidden=!d;if(d)$('ovv').value=ovC().v;ovAlt()}
 function ovAbre(F){OV.F=F;OV.b=F.ini;OV.p=OV.c=0;OV.re=0;OV.ult=null;OV.novo=true;$('ovc').hidden=true;$('ovq').hidden=false;$('ovm').textContent='';$('ov').hidden=false;document.body.classList.add('cov');ovVai()}
 function ovPulo(d){const F=OV.F;if(!F)return;let b=OV.b;if(d<0&&(OV.p>1||OV.p===1&&F.tipo==='j')){}else{do b+=d;while(b>0&&b<F.n&&!F.pula(b));if(b<0||b<F.ini&&F.tipo==='j')b=0;if(b>=F.n)return}OV.b=b;OV.p=OV.c=0;OV.novo=true;ovVai()}
-async function ouvir(x){if(!cheio()){ovPara(false);$('ov').hidden=false;document.body.classList.add('cov');$('ovq').hidden=true;$('ovc').hidden=false;ovAlt();return}
+async function ouvir(x){if(!cheio()&&CONTA&&conta==='abrindo'){if(SX){SX.cancel();const z=new SpeechSynthesisUtterance(' ');z.volume=0;SX.speak(z)}diz('Abrindo sua conta…',1);for(let i=0;i<24&&!cheio()&&conta==='abrindo';i++)await new Promise(k=>setTimeout(k,250));diz('')}
+ if(!cheio()){ovPara(false);$('ov').hidden=false;document.body.classList.add('cov');$('ovq').hidden=true;$('ovc').hidden=false;ovAlt();return}
  if(!SX){diz('Este navegador não tem voz. Abra o site no Safari ou no Chrome.');return}
  SX.cancel();const z=new SpeechSynthesisUtterance(' ');z.volume=0;SX.speak(z);/* no iPhone a primeira fala tem de sair do próprio toque */
  const vez=++OV.vez;if(x.j){let g=await achaJ(x.j).catch(()=>null),F;if(!g){diz('O julgado não abriu. Tente de novo.');return}try{if(g.v)F=(await inteiro(g.T,g.e))[g.k]}catch(e){}try{g=await comJ(g)}catch(e){}if(vez===OV.vez)ovAbre(ouveJ(g,F));return}
