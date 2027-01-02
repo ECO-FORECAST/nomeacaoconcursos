@@ -1,5 +1,7 @@
-2027-01-02: 0 aprovadas, 0 reprovadas, 0 não abriram
+2027-01-02: 0 aprovadas, 1 reprovadas, 0 não abriram
 
+REPROVADA  Lei 12.965/2014 Marco Civil da Internet [32 art.] https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
+    70 linhas de fora: (Rejeitada) / (Rejeitada) / (Rejeitada) / (Rejeitada)
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -18,4 +20,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK Informativos: 31504 julgados em 2144 edições; STF 10718 em 1230, com artigo ligado 7475; matérias Direito Constitucional 4812, Direito Processual Civil 3437, Direito Processual Penal 3175, Direito Administrativo 2975, Direito Penal 2171, Direito Civil 1767, Direito Tributário 1702, Direito Previdenciário 514, Direito Empresarial 461, Direito do Consumidor 448, Direito do Trabalho 252, Direito Militar 231
+
