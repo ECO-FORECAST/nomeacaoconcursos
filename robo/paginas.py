@@ -33,6 +33,7 @@ main{padding-block:28px 60px}h1{font-size:clamp(32px,5vw,46px);margin:10px 0 12p
 main p:has(>.go){margin-bottom:24px}.mi{font-size:14px;color:var(--mut)}.mi a{display:inline-block;padding:8px 0}.lead{margin-bottom:18px}
 .art{padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:80px}.art h3 a{color:inherit;text-decoration:none}.art h3 a:hover{text-decoration:underline}
 .art p{margin:7px 0;overflow-wrap:anywhere}.nt{color:var(--mut);font-size:.88em}.sub{font-weight:700}
+.cz{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin:4px 0}.cz b{font-size:15px;color:var(--mut)}.cz button{display:inline-flex;align-items:center;gap:7px;min-height:44px;border:0;background:none;padding:0;font:600 15px/1.2 "Public Sans",Arial,sans-serif;color:var(--link);cursor:pointer}.cz button:hover span{text-decoration:underline}.cz svg,.czb svg{flex:none}.art .cz{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:2px 14px;margin:8px 0}.czh{display:flex;justify-content:space-between;align-items:center;gap:12px}.czb{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1.5px solid var(--line);border-radius:4px;background:none;color:var(--link);cursor:pointer}.czb[aria-expanded=true]{background:var(--soft)}
 .tb{overflow-x:auto}.tb table{border-collapse:collapse;font-size:.92em}.tb td{border-bottom:1px solid var(--line);padding:7px 10px 7px 0;vertical-align:top}
 .aviso{border-left:4px solid var(--gold);padding:8px 14px;background:var(--soft)}
 .li{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:36px}.li li{margin:0;border-bottom:1px solid var(--line)}.li a{display:block;padding:11px 0;min-height:44px;text-decoration:none}.li b{display:block}.li a:hover b{text-decoration:underline}.li span{font-size:14px;color:var(--mut)}
@@ -45,7 +46,40 @@ details{margin:18px 0;border:1px solid var(--line);border-radius:4px;padding:4px
 NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('questoes-de-concurso/', 'Questões'), ('jurisprudencia', 'Jurisprudência')]
 
 
-def pagina(cam, tit, desc, corpo, trilha, aqui='', img='og/site.png'):
+# compartilhar nas páginas de leitura: a linha no alto da página e um botão no alto de cada artigo, tese ou julgado (pedido do Cristiano em 02/01/2027)
+VCMP = '<script src="/vade-mecum/cmp.js?v=1" defer></script>'
+CMP = r'''(()=>{const M=document.querySelector('main'),D=M&&M.dataset;if(!D||!D.t)return;
+const P={z:'M4 20l1.2-4.1A8 8 0 1 1 8.3 19zM9 8.6c0 3.4 3 6.4 6.4 6.4l.9-1.8-2.2-1.1-.9.9c-1-.4-1.9-1.3-2.3-2.3l.9-.9L10.7 7.7z',l:'M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7L12 7M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7L12 17',t:'M8 8h11v12H8zM5 16V4h11',n:'M12 15V4M8 7l4-4 4 4M6 11H5v9h14v-9h-1'},
+S='https://nomeacaoconcursos.com.br',F='\n\n\u{1F517} {u}\n\nNomeação Concursos\nDo primeiro artigo até a nomeação.',
+ic=k=>'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+P[k]+'"/></svg>',
+bt=(k,n)=>'<button type="button" data-z="'+k+'">'+ic(k)+'<span>'+n+'</span></button>',
+med=(e,t,i)=>{try{if(location.origin===S)navigator.sendBeacon('/m/e',JSON.stringify({e,t,i:String(i).toLowerCase().slice(0,60)}))}catch(x){}},
+corta=(s,n)=>{s=s.replace(/\s+/g,' ').trim();return s.length<=n?s:s.slice(0,n).replace(/\s\S*$/,'')+'…'},
+h1=M.querySelector('h1').textContent.trim(),canon=location.pathname.replace(/\.html$/,'');
+try{const q=new URLSearchParams(location.search).get('c');if(q){med('acesso',D.t,D.i);localStorage.setItem('nomeacao-origem',JSON.stringify({t:D.t,i:D.i,d:Date.now()}));history.replaceState(null,'',location.pathname+location.hash)}}catch(x){}
+const barra=a=>{const d=document.createElement('div');d.className='cz';d.setAttribute('role','group');d.setAttribute('aria-label','Compartilhar');d.innerHTML=(a?'':'<b>Compartilhar:</b>')+bt('z','WhatsApp')+bt('l','Copiar link')+(a?bt('t','Copiar texto'):'')+(navigator.share?bt('n','Mais opções'):'');return d},
+dado=a=>{if(!a)return{t:D.t,i:D.i,u:canon,n:h1,m:D.m||(D.t==='i'?'\u{1F3DB}\uFE0F *'+h1+'*\n\nTodos os julgados da edição, com a tese de cada um.':'\u2696\uFE0F *'+h1+'*\n\nTexto atualizado, para ler, pesquisar e grifar de graça.')+F};
+ const k=a.querySelector('h2,h3'),T=k.querySelector('a').textContent.trim(),L=[...a.querySelectorAll('p:not(.mi):not(.aviso)')].map(p=>p.textContent.trim()).filter(Boolean);
+ if(D.t==='i'){const j=k.querySelector('a').getAttribute('href').slice(4),f=(a.querySelector('.mi')||{}).textContent||'';return{t:'j',i:j,u:'/julgado/'+j,n:corta(T,110),m:'\u{1F3DB}\uFE0F *'+corta(T,140)+'*\n'+h1+'\n\n“'+corta((L[0]||'').replace(/^“|”(\.?)$/g,'$1'),260)+'”\n\n\u{1F4DA} Leia o julgado, a lei e as questões sobre o tema.'+F,x:L.join('\n')+'\n\n('+f.trim().replace(/[.]$/,'')+', '+h1+')'}}
+ const n=a.id.slice(2),s=/^\d/.test(n)?D.p+'-'+n:n,c=D.p==='artigo',R=c?T.replace(/:.*$/,''):T,lei=D.n||h1;
+ return{t:'v',i:D.i+'-'+n,u:D.b+'/'+s,n:R+(c?' — '+lei:''),m:'\u2696\uFE0F *'+R+(c?' — '+lei:'')+'*\n\n“'+corta(L[0]||'',220)+'”\n\n\u{1F4DA} Leia o '+(c?'artigo':'texto')+' completo, consulte a jurisprudência e resolva questões relacionadas.'+F,x:L.join('\n')+'\n\n('+(c?lei+', '+R.replace(/^Art\./,'art.'):R)+')'}};
+const lead=M.querySelector('.go');(lead?lead.closest('p'):M.querySelector('h1')).insertAdjacentElement('afterend',barra());
+for(const a of M.querySelectorAll('.art')){const h=a.querySelector('h2,h3');if(!h||!h.querySelector('a')||D.t==='i'&&!/^\/#j-(stj-\d{6}|stf-\d+-\d+)$/.test(h.querySelector('a').getAttribute('href')))continue;h.classList.add('czh');h.insertAdjacentHTML('beforeend','<button type="button" class="czb" data-zb aria-expanded="false" aria-label="Compartilhar" title="Compartilhar">'+ic('n')+'</button>')}
+document.addEventListener('click',async e=>{const g=e.target.closest('[data-zb]');
+ if(g){const a=g.closest('.art'),v=a.querySelector('.cz');if(v)v.remove();else g.closest('h2,h3').insertAdjacentElement('afterend',barra(a));g.setAttribute('aria-expanded',String(!v));return}
+ const b=e.target.closest('[data-z]');if(!b)return;const d=dado(b.closest('.art')),k=b.dataset.z,u=S+d.u,diz=x=>{const s=b.querySelector('span'),o=s.textContent;s.textContent=x;setTimeout(()=>{s.textContent=o},2200)};
+ if(k==='z'){med('zap',d.t,d.i);open('https://api.whatsapp.com/send?text='+encodeURIComponent(d.m.replace('{u}',u+'?c=z')),'_blank','noopener');return}
+ if(k==='n'){try{await navigator.share({title:d.n,text:d.n,url:u+'?c=n'});med('nativo',d.t,d.i)}catch(x){}return}
+ const x=k==='l'?u+'?c=l':d.x+'\n\n'+u;try{await navigator.clipboard.writeText(x);diz('Copiado');med(k==='l'?'copia':'texto',d.t,d.i)}catch(r){prompt('Copie aqui:',x)}})})();
+'''.replace('\\\\', '\\')
+
+
+def attr(l, n=''):
+    import compartilha as C
+    return f' data-t="v" data-i="{E(l["id"])}" data-b="/legislacao/{C.sl(l["id"])}" data-p="{C.tipo(l)}" data-n="{E(C.nomeL(l))}"'
+
+
+def pagina(cam, tit, desc, corpo, trilha, aqui='', img='og/site.png', z=''):
     url = SITE + cam
     nav = ''.join(f'<a href="/{u}"{" aria-current=page" if u == aqui else ""}>{E(t)}</a>' for u, t in NAV)
     mi = [('Início', '')] + trilha
@@ -60,9 +94,9 @@ def pagina(cam, tit, desc, corpo, trilha, aqui='', img='og/site.png'):
 <script type="application/ld+json">{ld}</script>
 <link rel="icon" href="/icone.svg"><link rel="apple-touch-icon" href="/icone-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/vade-mecum/estilo.css"></head><body>
+<link rel="stylesheet" href="/vade-mecum/estilo.css">{VCMP if z else ""}</head><body>
 <header><div class="w"><a class="logo" href="/">Nomeação<small>Concursos</small></a><nav aria-label="Principal">{nav}</nav></div></header>
-<main><div class="w"><p class="mi">{migalha}</p>
+<main{z}><div class="w"><p class="mi">{migalha}</p>
 {corpo}
 </div></main>
 <footer><div class="w"><div><a class="logo" href="/">Nomeação<small>Concursos</small></a></div><div><h3>Consultar</h3><a href="/vade-mecum/">Vade-mécum</a><a href="/vade-mecum/constituicao-federal">Constituição Federal</a><a href="/vade-mecum/codigo-penal">Código Penal</a><a href="/vade-mecum/codigo-civil">Código Civil</a></div><div><h3>Concursos</h3><a href="/concursos/">Editais abertos</a><a href="/questoes-de-concurso/">Questões de concurso</a><a href="/jurisprudencia">Jurisprudência</a><a href="/vade-mecum/sumulas-do-stf">Súmulas do STF</a><a href="/vade-mecum/sumulas-do-stj">Súmulas do STJ</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a></div></div></footer>
@@ -140,15 +174,15 @@ def lei(l, num, sl, itens, dia):
     if l.get('aviso'):
         c.append(f'<p class="aviso" style="margin-top:18px">{E(l["aviso"])}</p>')
     if len(tits) > 4:
-        c.append('<details><summary>Sumário</summary><ul>' + ''.join(f'<li><a href="#t{i}">{E(x["t"])}</a></li>' for i, x in tits if x['h'] <= 5) + '</ul></details>')
+        c.append('<details><summary>Sumário</summary><ul>' + ''.join(f'<li><a href="#t{i}">{E(x["t"] if len(x["t"]) <= 260 else x["t"].split(" – ")[0][:60])}</a></li>' for i, x in tits if x['h'] <= 5) + '</ul></details>')
     for i, x in enumerate(itens):
         if x.get('h'):
             h = 2 if x['h'] < 5 else 3
-            c.append(f'<h{h} id="t{i}">{E(x["t"])}</h{h}>')
+            c.append(f'<p id="t{i}">{E(x["t"])}</p>' if len(x['t']) > 260 else f'<h{h} id="t{i}">{E(x["t"])}</h{h}>')      # o preâmbulo é texto, não título
             continue
         a = x['n'].lower()
         c.append(f'<div class="art" id="a-{E(a)}"><h3><a href="/#v-{l["id"]}-{E(a)}">{E(rotulo(l, x))}</a></h3>' + (f'<p class="mi">{E(x["parte"])}</p>' if x.get('parte') else '') + linhas(x['t']) + (f'<p class="aviso">{E(x["novo"])}</p>' if x.get('novo') else '') + (f'<p class="mi">{E(x["nota"])}</p>' if x.get('nota') else '') + '</div>')
-    return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)], img=f"previa/l/{l['id']}.png")
+    return cam, pagina(cam, tit, desc, '\n'.join(c), [('Vade-mécum', 'vade-mecum/'), (l['nome'], cam)], img=f"previa/l/{l['id']}.png", z=attr(l))
 
 
 def teses(l, sl, itens, dia):
@@ -171,9 +205,9 @@ def teses(l, sl, itens, dia):
         for x in I:
             a = x['n'].lower()
             corpo += f'<div class="art" id="a-{E(a)}"><h2 style="font-size:20px;margin:0"><a href="/#v-{l["id"]}-{E(a)}" style="color:inherit;text-decoration:none">{E(rotulo(l, x))}</a></h2>' + linhas(x['t']) + '</div>'
-        feitas[c] = (None, pagina(c, f'Teses do {trib} em {t} {ano}: {"repercussão geral" if trib == "STF" else "recursos repetitivos"}', f'{t} no {trib}: {q} de {"repercussão geral" if trib == "STF" else "recursos repetitivos"} com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base), (t, c)], 'jurisprudencia'))
+        feitas[c] = (None, pagina(c, f'Teses do {trib} em {t} {ano}: {"repercussão geral" if trib == "STF" else "recursos repetitivos"}', f'{t} no {trib}: {q} de {"repercussão geral" if trib == "STF" else "recursos repetitivos"} com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base), (t, c)], 'jurisprudencia', z=attr(l)))
     corpo = f'<h1>{E(l["nome"])}</h1><p class="lead">{mil(l["n"])} temas separados por matéria, com a tese firmada, a questão julgada e a situação de cada um. Conferido em {data(l.get("conf") or dia)}.</p><p><a class="go" href="/#v-{l["id"]}">Pesquisar, grifar e anotar</a></p><h2>Por matéria</h2><ul class="li">{lk}</ul>'
-    feitas[base] = (None, pagina(base, f'{l["nome"]} {ano}: lista por matéria', f'{l["nome"]}: {mil(l["n"])} temas separados por matéria, com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base)], 'jurisprudencia'))
+    feitas[base] = (None, pagina(base, f'{l["nome"]} {ano}: lista por matéria', f'{l["nome"]}: {mil(l["n"])} temas separados por matéria, com a tese firmada, a questão julgada e a situação. Grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), (l['nome'], base)], 'jurisprudencia', z=attr(l)))
     return feitas
 
 
@@ -206,7 +240,7 @@ def informativos(feitas):
             for j in L:
                 P = j.get('P') or [j['p']]
                 corpo += f'<div class="art"><h3 style="font-size:21px;margin:0"><a href="/#j-{E(j["k"])}" style="color:inherit;text-decoration:none">{E(titulo(j))}</a></h3>' + (f'<p><b>{E(j["s"])}</b></p>' if j.get('s') else '') + ''.join(f'<p>{E(x)}</p>' for x in (j['d'] or [j.get('b') or j['t']])) + f'<p class="mi">{E(P[0])}' + (f' E mais {len(P) - 1} {"processo" if len(P) == 2 else "processos"}.' if len(P) > 1 else '') + '</p></div>'
-        feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia', f'previa/i/{T.lower()}-{n}.png'))
+        feitas[c] = (None, pagina(c, f'Informativo {n} do {T}: julgados de {data(d)}', f'Informativo {n} do {T}, de {data(d)}: {q} julgados' + (f' em {", ".join(mats[:4])}' if mats else '') + '. Texto do tribunal, grátis e sem cadastro.', corpo, [('Jurisprudência', 'jurisprudencia'), ('Informativos', 'informativos/'), (f'{T} {n}', c)], 'jurisprudencia', f'previa/i/{T.lower()}-{n}.png', f' data-t="i" data-i="{T.lower()}-{n}"'))
     co = f'<h1>Informativos do STF e do STJ</h1><p class="lead">{mil(X["total"])} julgados em {mil(len(X["edicoes"]))} informativos, separados por ano. Texto dos tribunais, grátis e sem cadastro.</p><p><a class="go" href="/#juris">Pesquisar nos julgados</a></p><h2>Por matéria</h2><ul class="li">' + ''.join(f'<li><a href="/#m-{s}"><b>{E(n)}</b><span>{mil(q)} julgados</span></a></li>' for s, n, q in X['materias']) + '</ul>'
     for T in sorted(por, reverse=True):
         for a in sorted(por[T], reverse=True):
@@ -271,11 +305,11 @@ def do_edital(e, hoje, at, P, feitas):
     nor = [x for x in P.get(i, {}).get('leis', []) if x in NOMES]
     ln = f'<h2>Normas que o edital cobra</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{NOMES[x][0]}"><b>{E(NOMES[x][1])}</b><span>Ler no vade-mécum</span></a></li>' for x in nor) + '</ul>' if nor else ''
     url = SITE + 'edital/' + i
-    zap = 'https://api.whatsapp.com/send?text=' + urllib.parse.quote(mensagem(e, L, url))
+    z = f' data-t="e" data-i="{E(i)[:60]}" data-m="{E(mensagem(e, L, url).replace(url + "?c=z", "{u}"))}"'
     sit = 'Inscrições encerradas' if enc else f"Inscrição de {ins}" if e.get('de') else f'Inscrição {ins}' if ins else ''
-    corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'<a href="{E(zap)}" rel="noopener">Compartilhar no WhatsApp</a></p>{ln}{CTA}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
+    corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'</p>{ln}{CTA}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
     uf = [(n, 'concursos/' + slug(n))] if e.get('uf') in UFS else []
-    feitas['edital/' + i] = (at, pagina('edital/' + i, f'Concurso {nome} {(e.get("ate") or hoje)[:4]} | Nomeação'[:140], f'Concurso {nome}: {", ".join(f"{a.lower()} {b}" for a, b in L[1:5])}. Edital e normas para estudar.'[:300], corpo, [('Concursos abertos', 'concursos/')] + uf + [(e['org'], 'edital/' + i)], 'concursos/', f'og/e/{i}.png'))
+    feitas['edital/' + i] = (at, pagina('edital/' + i, f'Concurso {nome} {(e.get("ate") or hoje)[:4]} | Nomeação'[:140], f'Concurso {nome}: {", ".join(f"{a.lower()} {b}" for a, b in L[1:5])}. Edital e normas para estudar.'[:300], corpo, [('Concursos abertos', 'concursos/')] + uf + [(e['org'], 'edital/' + i)], 'concursos/', f'og/e/{i}.png', z))
 
 
 NOMES = {}
@@ -416,6 +450,7 @@ def gera(so_concursos=False):
                     x.unlink()
                     D.pop(f'{p}/{x.stem}', None)
         (RAIZ / 'vade-mecum' / 'estilo.css').write_text(estilo(), encoding='utf-8')
+        (RAIZ / 'vade-mecum' / 'cmp.js').write_text(CMP, encoding='utf-8')
     (RAIZ / 'edital').mkdir(exist_ok=True)
     for x in (RAIZ / 'edital').glob('*.html'):      # concurso que já passou sai do site e do mapa
         if f'edital/{x.stem}' not in feitas:
