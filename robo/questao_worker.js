@@ -111,9 +111,10 @@ const FIXO={sstf:'sumulas-stf',sv:'sumulas-vinculantes',sstj:'sumulas-stj',stst:
  idL=s=>{for(const k in FIXO)if(FIXO[k]===s)return k;for(const[a,b]of TIPO)if(s.startsWith(b)&&/^\d+$/.test(s.slice(b.length)))return a+s.slice(b.length);return s},
  seg=(l,n)=>/^\d/.test(n)?l.tipo+'-'+n.toLowerCase():n.toLowerCase(),chv=n=>/^\d/.test(n)?Math.floor(parseInt(n)/20):'x',
  ord1=n=>n.replace(/^(\d+)(\d{3})/,'$1.$2'),ordi=n=>ord1(n).replace(/^(\d)(?=-|$)/,'$1º'),dt=d=>String(d||'').slice(0,10).split('-').reverse().join('/'),mil=n=>String(n).replace(/\B(?=(\d{3})+$)/g,'.'),
- DOL=n=>(/^(Súmulas|Orientações|Teses|Leis|Emendas|Disposições|Normas)/.test(n)?'das ':/^(Temas|Precedentes|Princípios)/.test(n)?'dos ':/^(Código|Estatuto|Decreto|Regimento|Ato|Regulamento|Pacto|Tratado|Protocolo|Programa|Plano)/.test(n)?'do ':'da ')+n,
+ DOL=n=>(/^(Súmulas|Orientações|Teses|Leis|Emendas|Disposições|Normas|Regras)/.test(n)?'das ':/^(Temas|Precedentes|Princípios)/.test(n)?'dos ':/^(Código|Estatuto|Decreto|Regimento|Ato|Regulamento|Pacto|Tratado|Protocolo|Programa|Plano|Marco|Provimento)/.test(n)?'do ':'da ')+n,
  rotN=(l,a)=>{const n=String(a.n);return /^\D/.test(n)?a.r||n:l.tipo==='artigo'?'Art. '+ordi(n):{sumula:/Vinculante/.test(l.sigla)?'Súmula Vinculante':'Súmula',tema:'Tema',iac:'IAC',puil:'PUIL',precedente:'Precedente Normativo',orientacao:'OJ'}[l.tipo]+' '+ord1(n)},
- deL=l=>l.tipo==='artigo'?DOL(l.nome):(x=>x?'do '+x[0]:DOL(l.nome))(/(STF|STJ|TST|TSE|STM)$/.exec(l.nome)),
+ nomL=l=>l.tipo==='sum'||l.tipo&&l.tipo!=='artigo'||/^(Código|Estatuto|Constituição|Consolidação|Disposições|Lei |Regulamento|Regimento|Marco|Pacto|Protocolo|Convenção|Tratado|Carta das Nações|Declaração Universal|Provimento)/.test(l.nome)||!/^(Lei|LC|EC|Decreto|Decreto-lei|Medida Provisória|Resolução CNJ|Provimento CNJ|Instrução Normativa TST) \d/.test(l.sigla)?l.nome:`${l.sigla}${/\)$/.test(l.sigla)?', '+l.nome:` (${l.nome})`}`,
+ deL=l=>l.tipo==='artigo'?DOL(nomL(l)):(x=>x?'do '+x[0]:DOL(l.nome))(/(STF|STJ|TST|TSE|STM)$/.exec(l.nome)),
  /* cada linha do artigo tem o seu lugar: § 2º, inciso I, alínea b */
  lugar=T=>{let p='',i='',P='',I='';return T.map(x=>{let m;if(m=/^§\s*(\d+)\s*[ºo°]?(-[A-Z])?/.exec(x)){p='paragrafo-'+m[1]+(m[2]||'').toLowerCase();P='§ '+m[1]+(+m[1]<10?'º':'')+(m[2]||'');i=I='';return[p,P]}if(/^Par[áa]grafo [úu]nico/i.test(x)){p='paragrafo-unico';P='parágrafo único';i=I='';return[p,P]}
   if(m=/^([IVXLCDM]+(?:-[A-Z])?)\s*[-–—]\s/.exec(x)){i='inciso-'+m[1].toLowerCase();I='inciso '+m[1];return[[p,i].filter(Boolean).join('-'),[P,I].filter(Boolean).join(', ')]}if((p||i)&&(m=/^([a-z])\)\s/.exec(x))||(m=/^([a-z])\)\s/.exec(x)))return[[p,i,'alinea-'+m[1]].filter(Boolean).join('-'),[P,I,`alínea ${m[1]}`].filter(Boolean).join(', ')];return null})},
@@ -135,8 +136,8 @@ ${j?`<h2>Jurisprudência</h2><ul class="li qp">${j[1].map(([c,t,o])=>`<li><a hre
 ${q?`<h2>Questões</h2><ul class="li qp">${q[1].map(([c,o])=>`<li><a href="/questao/NQ${c}"><b>Questão NQ${c}</b><span>${E(o)}</span></a></li>`).join('')}</ul><p><a href="/#qa-${id}-${n}">${q[0]>1?`Resolver as ${mil(q[0])} questões`:'Resolver a questão'} ${art?'deste artigo':'deste enunciado'}</a></p>`:''}
 ${CTA}<p class="bt">${x.a?`<a class="alt" href="${lk(x.a)}">Anterior: ${E(rotN(l,{n:x.a}))}</a>`:''}${x.p?`<a class="alt" href="${lk(x.p)}">Próximo: ${E(rotN(l,{n:x.p}))}</a>`:''}</p>
 <p><a href="/vade-mecum/${E(l.pag)}">${art?'Ler a norma inteira':'Ver a lista inteira'}: ${E(l.nome)}</a></p>`;
-  const m=`⚖️ *${rt}${k>=0?', '+LG[k][1]:''} — ${art?l.nome:(deL(l).replace(/^d[oae]s? /,''))}*\n\n“${corta(tr,220)}”\n\n📚 Leia ${art?'o artigo completo':'o texto completo'}, consulte a jurisprudência e resolva questões relacionadas.\n\n🔗 {u}\n\n${SLG}`;
-  return resp(pagina({url:SITE+certo,can:SITE+base,img:`/previa/a/${id}/${n}.png`,tit:corta(no,70)+(no.length<46?': texto atualizado':'')+' | Nomeação',desc:corta(tr||todo,155),base:['Vade-mécum','/vade-mecum/'],trilha:[[l.nome,'/vade-mecum/'+l.pag],[rt+(k>=0?', '+LG[k][1]:''),certo]],corpo,cmp:{t:'v',i:`${id}-${n}`,u:SITE+certo,n:no,m,x:`${tx}\n\n(${art?l.nome+', '+rt.replace('Art.','art.')+(k>=0?', '+LG[k][1]:''):no})`}}))}
+  const m=`⚖️ *${rt}${k>=0?', '+LG[k][1]:''} — ${art?nomL(l):(deL(l).replace(/^d[oae]s? /,''))}*\n\n“${corta(tr,220)}”\n\n📚 Leia ${art?'o artigo completo':'o texto completo'}, consulte a jurisprudência e resolva questões relacionadas.\n\n🔗 {u}\n\n${SLG}`;
+  return resp(pagina({url:SITE+certo,can:SITE+base,img:`/previa/a/${id}/${n}.png`,tit:corta(no,70)+(no.length<46?': texto atualizado':'')+' | Nomeação',desc:corta(tr||todo,155),base:['Vade-mécum','/vade-mecum/'],trilha:[[l.nome,'/vade-mecum/'+l.pag],[rt+(k>=0?', '+LG[k][1]:''),certo]],corpo,cmp:{t:'v',i:`${id}-${n}`,u:SITE+certo,n:no,m,x:`${tx}\n\n(${art?nomL(l)+', '+rt.replace('Art.','art.')+(k>=0?', '+LG[k][1]:''):no})`}}))}
 /* ---------- julgado: a parte pública ---------- */
 const onde=k=>k.startsWith('stj')?k.replace(/\d\d$/,''):k.split('-').slice(0,2).join('-');
 async function julgado(k){
@@ -181,7 +182,7 @@ async function conta(req,env,u){if(req.method!=='POST')return jso({erro:'não en
 export default{async fetch(req,env,ctx){
   const u=new URL(req.url);if(req.method!=='GET'&&req.method!=='HEAD'&&!u.pathname.startsWith('/m/'))return new Response('',{status:405,headers:{Allow:'GET, HEAD'}});
   if(u.pathname.startsWith('/m/'))return conta(req,env,u);
-  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=4');
+  const casa=globalThis.caches?.default,chave=new Request(SITE+u.pathname+'?v=5');
   try{
     let x=u.pathname.match(/^\/questao\/mapa-(\d{4})-(\d{1,3})\.xml$/),r=casa&&await casa.match(chave);if(r)return r;
     if(x)r=await mapa(x[1],+x[2]);

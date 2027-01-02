@@ -40,6 +40,13 @@ def seg(l, n):
     return n if not n[:1].isdigit() else f'{tipo(l)}-{n}'
 
 
+def nomeL(l):
+    """o nome que vai na página e na imagem: lei sem nome próprio leva o número na frente."""
+    if tipo(l) != 'artigo' or re.match(r"^(Código|Estatuto|Constituição|Consolidação|Disposições|Lei |Regulamento|Regimento|Marco|Pacto|Protocolo|Convenção|Tratado|Carta das Nações|Declaração Universal|Provimento)", l['nome']) or not re.match(r"^(Lei|LC|EC|Decreto|Decreto-lei|Medida Provisória|Resolução CNJ|Provimento CNJ|Instrução Normativa TST) \d", l['sigla']):
+        return l['nome']
+    return l['sigla'] + (', ' + l['nome'] if l['sigla'].endswith(')') else f" ({l['nome']})")
+
+
 chave = lambda n: 'x' if not str(n)[:1].isdigit() else str(int(re.match(r'\d+', str(n))[0]) // POR)
 
 # ------------------------------------------------ imagens
@@ -283,7 +290,7 @@ def leis(A, Q):
             c = f"legislacao/d/{l['id']}/{k}.json"
             gj(c, dict(l=ficha, i=v))
             vivos.add(c)
-        grava(f"og/c/l-{l['id']}.bin", nome2(l['nome']))
+        grava(f"og/c/l-{l['id']}.bin", nome2(nomeL(l)))
     for f in (R / 'legislacao/d').rglob('*.json'):
         if str(f.relative_to(R)) not in vivos:
             f.unlink()
