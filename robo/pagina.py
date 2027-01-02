@@ -41,6 +41,7 @@ def casos():
         I=[q for q in J['itens'] if isinstance(q,dict) and q.get('q')];a=os.path.basename(f)[:-5];C=[]
         for i,q in enumerate(I):
             w=precisa(q,[x.get('m') for x in I[max(0,i-3):i+4] if x is not q])
+            if not w and not q.get('o') and not q.get('me') and not q.get('tx') and not q.get('im') and not q.get('pg') and '\n' not in q['q'] and not re.search('julgue',q['q'],re.I):w='jul'          # certo ou errado sem o comando: a página em que o 'julgue os itens' está
             if w:C.append((q['n'],w))
         if C:A[a]=(C,[(q['n'],q.get('tx') or '',q['q'],q.get('m')) for q in I])
     return A
@@ -70,6 +71,12 @@ def prova(x):
     for n,w in C:
         if n not in POS:MT['questão não achada']+=1;continue
         p,h=POS[n];c=' '.join(T[n][:2]);pg=-1;como=''
+        if w=='jul':
+            Z=[(y,N[y].rfind('julgue',0,h if y==p else None)) for y in(p,p-1) if y>=0];Z=[y for y,z in Z if z>=0]
+            if not Z:MT['comando não achado']+=1;continue
+            R[n]=Z[0]+1;MT['comando / julgue']+=1
+            if sum(map(ord,a+str(n)))%7==0:X.append(f'{a} #{n} jul pág. {Z[0]+1} (questão na {p+1}) | {T[n][1][:130]!r}')
+            continue
         if w in('cod','num'):
             k=(COD if w=='cod' else NUM).search(c)[1];Z=[(y,z) for y,z,t in H if re.fullmatch(r'(?:texto|text)\s*'+re.escape(k.lower())+r'\s*(?:[.:–-].*)?',t.lower()) and (y,z)<(p,h)]
             if Z:pg=Z[-1][0];como='título do texto'

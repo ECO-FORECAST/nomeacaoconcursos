@@ -499,5 +499,54 @@
 "pg": 1,
 "m": "Língua Portuguesa"
 }
+},
+"a-abin-17-c2-4": {
+"62": {
+"tx": "Considerando a função f: D → R, em que f(x) = x³ − 3x² + 10 para x ∈ D = {x ∈ R | −2 ≤ x ≤ 3}, julgue os itens a seguir.",
+"q": "Para a função f, x = 0 é um ponto de máximo local que também é de máximo absoluto."
+},
+"63": {
+"tx": "Considerando a função f: D → R, em que f(x) = x³ − 3x² + 10 para x ∈ D = {x ∈ R | −2 ≤ x ≤ 3}, julgue os itens a seguir.",
+"q": "Para a função f, x = 2 é um ponto de mínimo local que também é de mínimo global."
+}
+},
+"a-stm-17-analista-tecnico-c5": {
+"68": {
+"tx": "A respeito do total amostral Tₙ = X₁ + X₂ + ... + Xₙ, em que X₁, X₂, ..., Xₙ é uma amostra aleatória simples retirada de uma distribuição gama com média µ e desvio padrão σ, julgue os próximos itens.",
+"q": "O valor esperado do total amostral Tₙ é igual a µ."
+},
+"53": {
+"q": "A variável aleatória Y = e⁻ˣ segue a distribuição Beta.",
+"tx": "Supondo que o custo unitário X de um processo de execução fiscal na justiça federal seja descrito por uma distribuição exponencial com média igual a R$ 5.000, julgue os próximos itens."
+},
+"54": {
+"tx": "Supondo que o custo unitário X de um processo de execução fiscal na justiça federal seja descrito por uma distribuição exponencial com média igual a R$ 5.000, julgue os próximos itens.",
+"q": "P(X > 5.000 | X > 1.000) < P(X > 5.000)."
+},
+"55": {
+"tx": "Supondo que o custo unitário X de um processo de execução fiscal na justiça federal seja descrito por uma distribuição exponencial com média igual a R$ 5.000, julgue os próximos itens."
+}
+},
+"f-conder-72573": {
+"55": {
+"q": "Leia o fragmento a seguir.\n“O corpo de aterro é a parte do aterro situada sobre o terreno natural até _____ abaixo da cota correspondente à(ao) _____ de terraplenagem.”\nAssinale a alternativa cujo item completa corretamente as lacunas do fragmento acima.",
+"o": [
+"10 cm – greide",
+"15 cm – greide",
+"20 cm – superfície",
+"30 cm – superfície",
+"60 cm – greide"
+]
+}
+},
+"f-sesmt23-8f179": {
+"61": {
+"o": [
+"Bosentana.",
+"Sildenafila.",
+"Embolectomia.",
+"Tromboendarterectomia pulmonar."
+]
+}
 }
 }
