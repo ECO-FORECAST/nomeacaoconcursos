@@ -489,3 +489,4 @@ if __name__=='__main__':
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2021, para os comentários
 # rodada pedida em 01/01/2027: texto do tribunal nos julgados do STJ, de 2017 a 2026
 # rodada pedida em 02/01/2027: volta do texto do tribunal nos julgados do STJ
+# rodada pedida em 02/01/2027: remonta os informativos, para conferir a trava e o texto do STJ
