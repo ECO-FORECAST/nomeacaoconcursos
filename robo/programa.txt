@@ -1,4 +1,4 @@
-189 no prazo (83 com programa, 113 com data da prova); 41 encerrados com prova por vir (32 com programa)
+189 no prazo (83 com programa, 113 com data da prova); 40 encerrados com prova por vir (32 com programa)
 MANUAL Prefeitura de Santana do Acaraú prova 2027-01-31 edital ? CONFERIR
 MANUAL UNIFAP prova 2027-02-27 edital ? CONFERIR
 MANUAL Prefeitura de Terra Nova do Norte prova 2027-01-17 edital ? CONFERIR
@@ -58,6 +58,7 @@ MANUAL Prefeitura de São Luís de Montes Belos prova 2027-01-24 edital ? CONFER
 MANUAL Prefeitura de Aparecida de Goiânia (Educação) prova 2027-01-31 edital ? CONFERIR
 MANUAL IFG: técnico-administrativos prova 2027-02-14 edital ? CONFERIR
 MANUAL Prefeitura de Uirapuru prova 2027-02-28 edital ? CONFERIR
+ENC fora: SP Prefeitura de Santana de Parnaíba inscr. até 2026-11-02 prova ?
 ENC fora: BR ABGF - Agência Brasileira Gestora de Fundos Garantidores e Garantias inscr. até 2026-08-06 prova 2026-09-27
 ENC fora: SP Fundação para Conservação e a Produção Florestal de São Paulo inscr. até 2026-07-19 prova 2026-08-30
 ENC fora: SP Irmandade da Santa Casa de Misericórdia de São Paulo inscr. até 2026-11-04 prova 2026-12-05
@@ -138,7 +139,6 @@ ENC MS | Prefeitura de Costa Rica |  | MS Concursos | até 2026-11-10 | prova ? 
 ENC SP | Prefeitura de Engenheiro Coelho |  | Avança SP | até 2026-12-28 | prova ? | 0 normas | https://www.avancasp.org.br/informacoes/295/
 ENC MT | Prefeitura de Guarantã do Norte | Nutricionista | Império | até 2026-12-29 | prova ? | 6 normas | https://portal.imperioconcursos.com.br/edital/ver/183
 ENC SC | Prefeitura de Ponte Serrada |  | Instituto DOM | até 2026-12-31 | prova ? | 0 normas | https://institutodom.com/informacoes/120/
-ENC SP | Prefeitura de Santana de Parnaíba |  | MS Concursos | até 2026-11-02 | prova ? | 0 normas | https://msconcursos.com.br/concurso/58/processo-seletivo-diversos-prefeitura-de-santana-de-parnaiba-sp
 ENC RS | Prefeitura de Tapes | Contador, professor, psicólogo, assistente social | Legalle | até 2026-12-31 | prova ? | 39 normas | https://portal.editais.legalleconcursos.com.br/edital/ver/2580
 ABE RS | Prefeitura de Vila Flores | Legalle | até 2027-01-02 | prova ? | 15 normas cf l8429 ctb l12527 lc101 l14133 l9784 l9394 l8069 l13146 l8080 d7508 l10741 l11340 | falta 8 | 118754 | CARGOS Motorista [] 1n 2d; Operador de Máquinas [] 1n 2d; Pedreiro [] 0n 2d; Auxiliar Administrativo [] 5n 5d; Psicólogo e Turismólogo [f] 5n 4d; Bibliotecário [f] 0n 3d; Fonoaudiólogo [f] 3n 3d; Médico Cardiologista [f] 3n 2d; Médico Pediatra [f] 3n 3d; Pedagogo [f] 0n 4d; Professor de Artes (Anos Iniciais e Finais do Ensino Fundamental) [f] 0n 2d; Professor de Educação Especial [f] 0n 2d; Psicólogo [f] 7n 6d; Professor [f] 0n 0d
 ABE SP | Prefeitura de Cedral | FAPERP | até 2027-01-03 | prova 2027-01-24 | 4 normas l8069 cc l8742 l11947 | falta 6 | 27869 | CARGOS não separou
