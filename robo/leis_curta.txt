@@ -1,15 +1,5 @@
-2027-01-02: 91 aprovadas, 5 reprovadas, 0 não abriram
+2027-01-02: 4 aprovadas, 0 reprovadas, 0 não abriram
 
-REPROVADA  Lei 6.194/1974 Seguro DPVAT [0 art.] https://www.planalto.gov.br/ccivil_03/leis/l6194.htm
-    norma revogada: (Revogado pela Lei Complementar nº 207, de 2024)
-REPROVADA  Lei 11.196/2005 Lei do Bem [147 art.] https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/L11196compilado.htm
-    faltam artigos [84, 85, 86, 87]
-REPROVADA  Lei 4.506/1964 Imposto de Renda: rendimentos e deduções [33 art.] https://www.planalto.gov.br/ccivil_03/leis/l4506.htm
-    faltam artigos [11]
-REPROVADA  Decreto 9.580/2018 Regulamento do Imposto de Renda [1049 art.] https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9580.htm
-    faltam artigos [758]
-REPROVADA  Lei 9.294/1996 Propaganda de Cigarro, Bebidas e Medicamentos [15 art.] https://www.planalto.gov.br/ccivil_03/leis/l9294.htm
-    artigo dentro do art. 3-B: Art. 3oC A aplicação do disposto no § 1o do art. 3
 PROVA cf: não abriu
 PROVA adct: não abriu
 PROVA cc: não abriu
@@ -28,111 +18,10 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 14.994/2024 Pacote Antifeminicídio [10 art., até o 10]
-OK  Lei 15.397/2026 Penas Maiores para Furto, Roubo e Estelionato [4 art., até o 4]
-OK  Lei 6.538/1978 Serviços Postais [49 art., até o 49]
-    ver: 12 §2
-OK  Lei 9.491/1997 Programa Nacional de Desestatização [36 art., até o 35]
-OK  Lei 9.427/1996 Energia Elétrica e Aneel [38 art., até o 35]
-OK  Lei 10.848/2004 Comercialização de Energia Elétrica [52 art., até o 33]
-    ver: 2 II
-OK  Lei 12.783/2013 Concessões de Energia Elétrica [43 art., até o 33]
-    ver: 8 §11
-OK  Lei 9.478/1997 Petróleo e ANP [109 art., até o 83]
-OK  Lei 9.847/1999 Fiscalização de Combustíveis [22 art., até o 22]
-OK  Lei 10.233/2001 Transportes: ANTT e Antaq [156 art., até o 124] +anexo(2589)
-    ver: 70 III; 85 §2; 94 §3
-OK  Lei 9.933/1999 Inmetro e Avaliação da Conformidade [18 art., até o 14] AVISO: Os anexos desta norma ainda não estão aqui.
-OK  Lei 9.612/1998 Radiodifusão Comunitária [29 art., até o 27]
-    ver: 6-A §1; 9 II
-OK  Lei 12.485/2011 TV por Assinatura [43 art., até o 43] AVISO: Os anexos desta norma ainda não estão aqui.
-OK  Lei 13.448/2017 Prorrogação e Relicitação de Concessões [37 art., até o 37]
-OK  Lei 13.872/2019 Amamentação em Concursos Públicos [6 art., até o 6]
-OK  Lei 14.015/2020 Aviso de Corte de Serviços Públicos [4 art., até o 4]
-OK  Lei 14.341/2022 Associação de Representação de Municípios [15 art., até o 15]
-OK  Lei 14.509/2022 Consignado dos Servidores Federais [8 art., até o 8]
-OK  Lei 11.440/2006 Serviço Exterior Brasileiro [72 art., até o 72] +anexo(524)
-OK  Lei 10.593/2002 Auditoria da Receita e do Trabalho [27 art., até o 25]
-    ver: 2 rubricas (20-A: Remuneração das Carreiras Vigente a Partir de 1º de Junho de | 23: Disposições Finais)
-OK  Lei 13.463/2017 Precatórios e RPVs Federais [5 art., até o 5]
-OK  Lei Complementar 173/2020 Enfrentamento à Covid-19 nos Estados e Municípios [12 art., até o 11] +anexo(814)
-OK  Lei Complementar 210/2024 Emendas Parlamentares [16 art., até o 16]
-OK  Lei Complementar 91/1997 Fundo de Participação dos Municípios [8 art., até o 7]
-OK  Lei 11.771/2008 Política Nacional de Turismo [61 art., até o 49]
-OK  Lei 14.181/2021 Superendividamento [5 art., até o 5]
-    ver: 1 com 16216 letras
-OK  Lei 12.933/2013 Meia-Entrada [6 art., até o 6]
-OK  Lei 13.786/2018 Distrato Imobiliário [4 art., até o 4]
-OK  Lei 14.620/2023 Minha Casa, Minha Vida (2023) [44 art., até o 44]
-OK  Lei 14.713/2023 Guarda e Risco de Violência Doméstica [3 art., até o 3]
-OK  Lei 15.240/2025 Abandono Afetivo [2 art., até o 2]
-OK  Lei 9.870/1999 Mensalidades Escolares [12 art., até o 12]
-OK  Lei 6.530/1978 Corretor de Imóveis [26 art., até o 26]
-OK  Decreto-lei 73/1966 Seguros Privados [181 art., até o 153]
-OK  Lei 12.865/2013 Arranjos e Instituições de Pagamento [46 art., até o 43]
-OK  Lei 8.668/1993 Fundos de Investimento Imobiliário [29 art., até o 22]
-OK  Lei 11.442/2007 Transporte Rodoviário de Cargas [31 art., até o 24]
-OK  Lei 10.209/2001 Vale-Pedágio [12 art., até o 11]
-OK  Lei 9.456/1997 Proteção de Cultivares [57 art., até o 56]
-OK  Lei 8.177/1991 Desindexação da Economia [45 art., até o 44]
-    ver: 1 rubricas (39: Juros em débitos trabalhistas)
-OK  Lei 8.880/1994 URV e Plano Real [44 art., até o 44]
-OK  Decreto 21.981/1932 Leiloeiros [50 art., até o 50]
-OK  Decreto 59.566/1966 Arrendamento e Parceria Rural [89 art., até o 89]
-OK  Lei 13.876/2019 Honorários Periciais na Justiça Federal [5 art., até o 5]
-OK  Lei 9.876/1999 Fator Previdenciário [9 art., até o 9] +anexo(279)
-OK  Lei 10.666/2003 Aposentadoria Especial do Cooperado [16 art., até o 15]
-OK  Lei 11.718/2008 Trabalho Rural por Pequeno Prazo [13 art., até o 13]
-OK  Lei 10.835/2004 Renda Básica de Cidadania [5 art., até o 5]
-OK  Lei 7.064/1982 Trabalhadores no Exterior [24 art., até o 24]
-OK  Lei 11.738/2008 Piso do Magistério [10 art., até o 8]
-    ver: 3 §1
-OK  Lei 11.901/2009 Bombeiro Civil [11 art., até o 11]
-OK  Lei 12.592/2012 Cabeleireiro, Barbeiro e Esteticista [10 art., até o 6]
-OK  Lei Complementar 103/2000 Piso Salarial Estadual [2 art., até o 2]
-OK  Lei Complementar 110/2001 Contribuições sobre o FGTS [14 art., até o 14]
-OK  Lei 9.696/1998 Profissão de Educação Física [18 art., até o 6]
-OK  Decreto-lei 9.295/1946 Profissão Contábil [42 art., até o 41]
-OK  Lei 4.860/1965 Trabalho nos Portos Organizados [22 art., até o 22]
-OK  Lei 10.029/2000 Serviço Voluntário nas Polícias Militares [7 art., até o 7]
-OK  Lei 9.532/1997 Imunidades e Medida Cautelar Fiscal [83 art., até o 82]
-OK  Lei 9.779/1999 Imposto de Renda e IPI: ajustes [22 art., até o 22]
-OK  Lei 10.925/2004 PIS e Cofins: alíquota zero [19 art., até o 18]
-OK  Lei 8.981/1995 Imposto de Renda das Empresas [117 art., até o 117]
-    ver: 9 V; 11 §2; 18 IV; 36 X; 47 §2; 47 VIII; 47 §1
-OK  Lei 9.065/1995 Imposto de Renda: compensação de prejuízos [19 art., até o 19]
-OK  Lei 12.973/2014 IRPJ e CSLL: novas regras contábeis [120 art., até o 119]
-    ver: 81 II; 91 II; 2 com 23648 letras; 1 rubricas (23: S ubseção IV Ganho por Compra Vantajosa)
-OK  Lei 12.546/2011 Desoneração da Folha de Pagamento [59 art., até o 52]
-    ver: 9 V
-OK  Lei 11.033/2004 Tributação do Mercado Financeiro [24 art., até o 24]
-OK  Lei 14.789/2023 Subvenção para Investimento [22 art., até o 22]
-OK  Lei 15.270/2025 Isenção de IR até R$ 5 mil [8 art., até o 8]
-    ver: 2 com 16957 letras
-OK  Lei 10.168/2000 Cide-Tecnologia [10 art., até o 8]
-OK  Lei 9.964/2000 Refis [18 art., até o 18]
-OK  Lei 8.989/1995 Isenção de IPI na Compra de Veículos [10 art., até o 10]
-OK  Lei Complementar 190/2022 Diferencial de Alíquota do ICMS (Difal) [3 art., até o 3]
-OK  Lei Complementar 194/2022 ICMS sobre Bens Essenciais [15 art., até o 15]
-OK  Lei 15.108/2025 Criança sob Guarda Equiparada a Filho [2 art., até o 2]
-OK  Lei 13.021/2014 Farmácias e Assistência Farmacêutica [18 art., até o 18]
-OK  Lei 5.991/1973 Comércio de Medicamentos [61 art., até o 59]
-OK  Lei 6.360/1976 Vigilância Sanitária de Medicamentos [92 art., até o 88]
-    ver: 17-A §1
-OK  Lei 9.782/1999 Vigilância Sanitária e Anvisa [50 art., até o 46] +anexo(31511)
-OK  Lei 9.961/2000 Saúde Suplementar e ANS [41 art., até o 41] +anexo(722)
-OK  Lei 14.454/2022 Rol de Procedimentos dos Planos de Saúde [3 art., até o 3]
-OK  Lei 12.871/2013 Programa Mais Médicos [53 art., até o 36]
-    ver: 2 VII
-OK  Lei 13.301/2016 Combate ao Mosquito da Dengue [19 art., até o 19]
-OK  Lei 10.205/2001 Sangue e Hemoderivados [28 art., até o 28]
-OK  Lei 14.285/2021 Áreas de Preservação em Zona Urbana [5 art., até o 5]
-OK  Lei 10.260/2001 Fundo de Financiamento Estudantil (Fies) [57 art., até o 22] +anexo(923)
-OK  Lei 12.772/2012 Magistério Federal [53 art., até o 50] +anexo(45026)
-    ver: 12 IV; 14 IV
-OK  Lei 3.765/1960 Pensões Militares [42 art., até o 37]
-OK  Lei 9.786/1999 Ensino no Exército [24 art., até o 24]
-OK  Lei 7.565/1986 Código Brasileiro de Aeronáutica [350 art., até o 324]
-OK  Decreto-lei 227/1967 Código de Mineração [102 art., até o 98]
-OK  Lei 4.117/1962 Código Brasileiro de Telecomunicações [132 art., até o 129] AVISO: Os anexos desta norma ainda não estão aqui.
-    ver: 38 §2
+OK  Lei 11.196/2005 Lei do Bem [151 art., até o 133]
+    ver: 11-B §2; 11-B §6
+OK  Lei 4.506/1964 Imposto de Renda: rendimentos e deduções [90 art., até o 90]
+    ver: 9 §4; 11 II; 72 III; 78 §17
+OK  Decreto 9.580/2018 Regulamento do Imposto de Renda [1050 art., até o 1050] +decreto(567)
+    ver: 35 com 28759 letras; 275 rubricas (164: Incorporação ou loteamento sem registro | 165: Desmembramento de imóvel rural | 166: Aquisição e alienação)
+OK  Lei 9.294/1996 Propaganda de Cigarro, Bebidas e Medicamentos [16 art., até o 12]
