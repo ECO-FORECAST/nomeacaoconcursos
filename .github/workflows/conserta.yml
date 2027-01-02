@@ -62,7 +62,7 @@ jobs:
   junta:
     concurrency: provas
     needs: [pede, le]
-    if: always() && needs.pede.result == 'success' && needs.le.result != 'skipped'
+    if: always() && needs.pede.result == 'success' && (needs.le.result != 'skipped' || github.event_name != 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -78,6 +78,7 @@ jobs:
           name: pede
           path: robo
       - uses: actions/download-artifact@v4
+        if: needs.le.result != 'skipped'
         with:
           pattern: saida-*
           path: saida
