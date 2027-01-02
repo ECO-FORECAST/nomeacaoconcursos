@@ -19,3 +19,9 @@ PROVA clt: não abriu
 
 == APROVADAS ==
 OK Inteiro teor do STJ de 2021: 38 edições, 493 julgados, 1247447 letras; faltaram []
+OK Inteiro teor do STJ de 2020: 22 edições, 429 julgados, 842765 letras; faltaram []
+OK Inteiro teor do STJ de 2019: 24 edições, 429 julgados, 711052 letras; faltaram []
+OK Inteiro teor do STJ de 2018: 23 edições, 360 julgados, 605334 letras; faltaram []
+OK Inteiro teor do STJ de 2017: 21 edições, 360 julgados, 741800 letras; faltaram []
+OK Inteiro teor do STJ de 2016: 18 edições, 380 julgados, 69756 letras; faltaram []
+OK Texto do STJ nos julgados: 323 edições, 4706 julgados
