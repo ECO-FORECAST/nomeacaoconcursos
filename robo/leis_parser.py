@@ -195,6 +195,9 @@ def ler(txt,ini=None,fim=None,gap=12,log=print,nome='',rubricas=False,extra={}):
     # subtítulos dentro do artigo
     for a in it:
         if 'n' in a and rubricas:a['t']=[a['t'][0]]+[('#'+(so(x) or x) if not MK.match(x) and not AR.match(x) and len(so(x))<130 and not re.search(r'[.;:,]$',so(x)) else x) for x in a['t'][1:]]
+    # sobra de medida provisória que perdeu a validade: linha só com "(Rejeitada)"
+    for a in it:
+        if 'n' in a:a['t']=[x for i,x in enumerate(a['t']) if not i or not re.match(r'^\s*(?:\([^()]*(?:\([^()]*\))?[^()]*\)\s*)*\(Rejeitad[ao]s?\)\.?\s*$',x)]
     # cabeças vazias consecutivas ficam; revogados
     for a in it:
         if 'n' in a:
