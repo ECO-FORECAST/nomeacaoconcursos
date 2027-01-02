@@ -368,7 +368,7 @@ def materias(diz=print):
         json.dump(J,open(f,'w'),ensure_ascii=False,separators=(',',':'))
     diz('matérias completadas:',n,'de',len(R))
 SAUDE={'Medicina','Enfermagem','Odontologia','Farmácia','Fisioterapia','Fonoaudiologia','Nutrição','Medicina Veterinária','Terapia Ocupacional','Educação Física','Psicologia'}
-JUR={'Direito Administrativo','Direito Constitucional','Direito Civil','Direito Empresarial','Direito Processual Civil','Direito Penal','Direito Processual Penal','Legislação Penal Especial','Direito Tributário','Direito Financeiro','Direito do Trabalho','Direito Previdenciário','Direito Ambiental','Direito Urbanístico','Direito do Consumidor','Direito Eleitoral','Direito da Criança e do Adolescente','Direitos Humanos','Direito Internacional e Cooperação Penal','Legislação de Trânsito'}
+JUR={'Direito Administrativo','Direito Constitucional','Direito Civil','Direito Empresarial','Direito Processual Civil','Direito Penal','Direito Processual Penal','Legislação Penal Especial','Direito Tributário','Direito Financeiro','Direito do Trabalho','Direito Previdenciário','Direito Ambiental','Direito Urbanístico','Direito do Consumidor','Direito Eleitoral','Direito da Criança e do Adolescente','Direitos Humanos','Direito Internacional','Legislação de Trânsito'}
 GERAIS={'Língua Portuguesa','Raciocínio Lógico','Informática','Matemática','Atualidades e Conhecimentos Gerais','Saúde Pública','Conhecimentos Pedagógicos','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos','Disciplina em conferência','Ética no Serviço Público','História','Geografia','Pedagogia','Políticas Públicas','Administração Geral e Pública'}
 PERTO={'Engenharia Civil':{'Engenharia Cartográfica e Geoprocessamento','Arquitetura e Urbanismo','Engenharia de Segurança do Trabalho','Engenharia Ambiental'},'Arquitetura e Urbanismo':{'Engenharia Civil','Direito Urbanístico','Engenharia Cartográfica e Geoprocessamento'},'Contabilidade':{'Auditoria e Controle','Administração Financeira e Orçamentária'},'Economia':{'Estatística','Contabilidade','Administração Financeira e Orçamentária'},'Engenharia Elétrica':{'Física','Tecnologia da Informação'},'Engenharia Mecânica':{'Física'},'Engenharia Química':{'Química','Física'},'Agronomia':{'Biologia'},'Medicina Veterinária':{'Biologia'},'Farmácia':{'Química'},'Arquivologia':{'Biblioteconomia'},'Biblioteconomia':{'Arquivologia'}}
 NUMO=re.compile(r'^\W*(?:R\$ ?|US\$ ?)?-?\d[\d.,/\s]*(?:%|mil|milh[õo]es|reais|centavos|anos?|meses|dias?|horas?|minutos?|min|h|segundos|pessoas|alunos|metros|cm|m|km|kg|g|litros|L|m²|cm²|m³|km/h|vezes|unidades|e \d+)?(?: e \d+ ?(?:min|minutos|centavos)?)?\W*$',re.I)
@@ -503,6 +503,38 @@ def exames(diz=print):
                 if q.pop('sr',0) or q.get('s'):q.pop('s',0)
         if mu:json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
     open('robo/exames_rel.txt','w').write('\n'.join(R)+'\n'+'\n'.join(f'{n} {x} > {y}' for (x,y),n in T.most_common()));diz('exames nacionais e cartórios:',sum(T.values()),'matérias acertadas')
+OAB_T=[(8,'Estatuto da OAB e Ética Profissional'),(10,'Teoria do Direito e Formação Humanística'),(16,'Direito Constitucional'),(18,'Direitos Humanos'),(20,'Direito Eleitoral'),(22,'Direito Internacional'),(24,'Direito Financeiro'),(29,'Direito Tributário'),(34,'Direito Administrativo'),(36,'Direito Ambiental'),(42,'Direito Civil'),(44,'Direito da Criança e do Adolescente'),(46,'Direito do Consumidor'),(50,'Direito Empresarial'),(56,'Direito Processual Civil'),(62,'Direito Penal'),(68,'Direito Processual Penal'),(70,'Direito Previdenciário'),(80,'Direito do Trabalho')]
+def materia_final(diz=print):
+    """a última palavra na matéria: 1) o que foi lido à mão (materias_final.json); 2) Exame de Ordem, pela ordem do edital; 3) o que sobrou sem matéria, pelas regras de texto e de cargo, pelos vizinhos, e no fim 'Conhecimentos específicos'."""
+    import materia,unicodedata
+    from collections import Counter
+    sa=lambda s:''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
+    M=json.load(open('robo/materias_final.json'));G=json.load(open('robo/materias_regras.json'));FE=json.load(open('robo/auto_feitas.json'));REN={'Direito Internacional e Cooperação Penal':'Direito Internacional','Legislação Institucional':'Legislação Específica','Propriedade Industrial':'Propriedade Intelectual','Atuária':'Ciências Atuariais'}
+    L={f['arq']:f for a in('robo/provas_lista.json','robo/auto_lista.json','robo/fgv_lista.json','robo/verbena_lista.json','robo/ieses_lista.json') if os.path.exists(a) for f in json.load(open(a))}
+    RT=[(REN.get(m,m),re.compile(r)) for m,r in G['texto']];RC=[(REN.get(m,m),re.compile(r)) for m,r in G['cargo']];T=Counter();R=[];EX=[]
+    for s in sorted(glob.glob('questoes/*.json')):
+        J=json.load(open(s))
+        if not isinstance(J,dict) or not isinstance(J.get('itens'),list) or not J['itens'] or 'q' not in J['itens'][0]:continue
+        a=os.path.basename(s)[:-5];I=J['itens'];H=M.get(a,{});mu=0;oab=False;cg=sa(FE.get(a,{}).get('cg') or L.get(a,{}).get('cargo') or '')
+        if a.startswith('f-oab'):
+            c=[(q.get('m'),next((m for k,m in OAB_T if q['n']<=k),'')) for q in I if q['n']>10];b=sum(x==y for x,y in c);oab=len(I)<=80 and max(q['n'] for q in I)<=80 and b>=len(c)*.6;R.append(f'{a}: {b} de {len(c)} já batiam com a ordem do edital, aplicada: {oab}')
+        for i,q in enumerate(I):
+            m=q.get('m') or materia.DUV;n=REN.get(m,m)
+            if oab:n=next(x for k,x in OAB_T if q['n']<=k);o='oab'
+            elif str(q['n']) in H:n=H[str(q['n'])];o='mão'
+            else:o='nome'
+            if n in('',materia.DUV):
+                t=sa(' '.join([q.get('tx') or '',q['q'],*(q.get('o') or [])]));o='texto';n=next((x for x,r in RT if r.search(t)),'')
+                if not n:o='cargo';n=next((x for x,r in RC if r.search(cg)),'')
+                if not n:
+                    v=Counter(x.get('m') for x in I[max(0,i-4):i+5] if x is not q and x.get('m') not in('',None,materia.DUV)).most_common(1);o='vizinhos';n=v[0][0] if v and v[0][1]>=4 else ''
+                if not n:o='sobra';n='Conhecimentos específicos'
+                if len(EX)<200:EX.append(f"{a} #{q['n']} {o}: {n} | {q['q'][:140]!r}")
+            if n!=m:
+                q['m']=n;mu=1;T[o]+=1
+                for x in('s','sr','w'):q.pop(x,0)
+        if mu:json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    open('robo/materia_final_rel.txt','w').write(f'{dict(T)}\n'+'\n'.join(R+EX));diz('matéria final:',dict(T))
 def matematica(diz=print):
     """conta de porcentagem, área ou probabilidade no caderno do psicólogo é Matemática, não Psicologia"""
     import random
@@ -715,6 +747,8 @@ def junta():
     except Exception as e:print('blocos: não rodou',repr(e)[:400]);open('robo/blocos_rel.txt','w').write('ERRO '+repr(e))
     try:exames()
     except Exception as e:print('exames: não rodou',repr(e)[:300]);open('robo/exames_rel.txt','w').write('ERRO '+repr(e))
+    try:materia_final()
+    except Exception as e:print('matéria final: não rodou',repr(e)[:300]);open('robo/materia_final_rel.txt','w').write('ERRO '+repr(e))
     try:assuntos_todos()
     except Exception as e:print('assuntos: não rodou',repr(e)[:300])
     provas.indice()

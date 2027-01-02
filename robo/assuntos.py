@@ -861,7 +861,7 @@ Crimes de trânsito: crime\w*|homicidio|lesao corporal|embriaguez|alcool\w*|rach
 Processo administrativo: recurso\w*|notificac\w+|defesa|processo administrativo|prazo\w*
 Educação e primeiros socorros: educac\w+|primeiros socorros|direcao defensiva|acidente\w*
 ''',
-'Direito Internacional e Cooperação Penal':r'''
+'Direito Internacional':r'''
 Tratados internacionais: tratado\w*|convencao de viena|ratificac\w+|reserva\w*|denuncia do tratado
 Extradição, expulsão e deportação: extradi\w+|expuls\w+|deportac\w+|entrega|repatriac\w+
 Migração, asilo e refúgio: migra\w+|asilo|refugi\w+|13\.445|visto\w*|estrangeir\w+|nacionalidade

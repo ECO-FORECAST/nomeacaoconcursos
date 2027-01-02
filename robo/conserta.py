@@ -438,6 +438,18 @@ def espacos():
         k+=mu
         if mu:json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
     print('espaços:',k,'questões voltaram para texto;',R[:20]);open('robo/espaco_feito.txt','w').write(f'{k} voltaram para texto\n'+'\n'.join(R))
+def paginas_texto():
+    """questão que cita um texto da prova e não traz o texto: leva o número da página do caderno (robo/pagina_ok.json, feito por robo/pagina.py)"""
+    if not os.path.exists('robo/pagina_ok.json'):return
+    k=0
+    for a,D in json.load(open('robo/pagina_ok.json')).items():
+        s=f'questoes/{a}.json'
+        if not os.path.exists(s):continue
+        J=json.load(open(s));mu=0
+        for q in J['itens']:
+            if str(q['n']) in D and not q.get('pg') and len(q.get('tx') or '')<=420:q['pg']=D[str(q['n'])];mu+=1
+        if mu:k+=mu;json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    print('página do texto:',k,'questões')
 def acertos():
     """correções conferidas à mão no caderno oficial: robo/acerta.json {prova:{n:{campo:valor ou null}}}; "+o4" completa a alternativa, "=tx78" copia o comando do item 78"""
     if not os.path.exists('robo/acerta.json'):return
@@ -458,5 +470,6 @@ def acertos():
                 elif isinstance(v,str) and v[:3]=='=tx':q['tx']=Q[int(v[3:])]['tx']
                 else:q[k]=v
         json.dump(J,open(s,'w'),ensure_ascii=False,separators=(',',':'))
+    paginas_texto()
 if __name__=='__main__':
     c=sys.argv[1];pede() if c=='pede' else le(int(sys.argv[2]),int(sys.argv[3]))
