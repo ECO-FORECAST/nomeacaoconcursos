@@ -124,9 +124,34 @@ def guarda(ED, base='robo/stf-dados', parte=3500000):
     return len(b)
 
 
+# erros da planilha do tribunal, conferidos no texto do próprio julgado e no processo (02/01/2027)
+ACERTO = {
+    ('1030', 'HC 162.553 AgR/CE'): [('Plenário', 'Segunda Turma')],
+    ('1030', 'RE 1.313.494/MG'): [('Plenário', 'Primeira Turma')],
+    ('999', 'HC 181.978 AgR/RJ'): [('Plenário', 'Segunda Turma')],
+    ('894', 'HC 136.720 QO/PB'): [('Primeira Turma', 'Segunda Turma')],
+    ('894', 'HC 141.949/DF'): [('Primeira Turma', 'Segunda Turma')],
+    ('961', 'Rcl 15.551 AgR/GO'): [('Primeira Turma', 'Segunda Turma')],
+    ('924', 'Inq 4.244/DF'): [('Primeira Turma', 'Segunda Turma')],
+    ('927', 'ADI 3.510/DF'): [('ADI 3.510/DF', 'ADI 3.150/DF'), ('Rel. Min. Marco Aurélio,', 'Rel. Min. Marco Aurélio, redator do acórdão Min. Luís Roberto Barroso,')],
+    ('954', 'ADI 1.151.237/SP'): [('ADI 1.151.237/SP', 'RE 1.151.237/SP')],
+    ('919', 'RE 514 MC-Ref/SP'): [('RE 514 MC-Ref/SP', 'ADPF 514 MC-Ref/SP'), ('Min. Marco Aurélio', 'Min. Edson Fachin')],
+}
+
+
 def itens():
     F = sorted(glob.glob('robo/stf-dados-*.xz'))
-    return json.loads(lzma.decompress(b''.join(open(f, 'rb').read() for f in F))) if F else {}
+    E = json.loads(lzma.decompress(b''.join(open(f, 'rb').read() for f in F))) if F else {}
+    for (e, p), T in ACERTO.items():
+        for x in E.get(e, {}).get('itens', []):
+            for i, P in enumerate(x['P']):
+                if P.startswith(p + ','):
+                    for a, b in T:
+                        P = P.replace(a, b)
+                    x['P'][i] = P
+                    if x['p'] == p:
+                        x['p'] = P.split(', Rel.')[0]
+    return E
 
 
 # ------------------------------------------- legislação citada, campo próprio da planilha
