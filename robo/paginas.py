@@ -295,10 +295,33 @@ def concursos(dia, feitas):
         feitas[c] = (J['atualizado'], pagina(c, f'Concursos {n} {ano}: editais abertos | Nomeação', f'Concursos públicos abertos {em} {n} em {ano}: inscrição, vagas, salário, banca e link do edital. Consulta grátis, atualizada todos os dias.', co, [('Concursos abertos', 'concursos/'), (n, c)]))
 
 
+MUDAG = {'Códigos e CLT': 'clt', 'Estatutos': 'l14238', 'Leis especiais: constitucional e eleitoral': 'l12034 l13165 l6996 l14192', 'Leis especiais: civil, empresarial e processo': 'dl1075', 'Leis especiais: ambiental, agrário, saúde e educação': 'l7797 d12456 l9434 l11976 l9263 l15190 lc220', 'Leis especiais: trabalho e previdência': 'd12784 l15068', 'Leis especiais: administrativo e financeiro': 'l15391', 'Leis especiais: tributário': 'lc227', 'Polícias e segurança pública': 'l13675', 'Leis militares': 'lc97'}
+NOMEG = {'Códigos': 'Códigos e CLT', 'Leis especiais: constitucional': 'Leis especiais: constitucional e eleitoral'}
+
+
+def alfa(x):
+    """chave da ordem alfabética: sem acento, sem da/de/do/e, e com os números pelo valor"""
+    x = re.sub(r'\b(d[aeo]s?|e|a|o|as|os|em|na|no|nas|nos|para|por|ao|aos)\b', ' ', sem(x.replace('º', '')).lower())
+    return [re.sub(r'\d+', lambda m: m[0].zfill(8), w) for w in re.sub(r'[^a-z0-9]+', ' ', x).split()]
+
+
+def ordem(G):
+    """grupos e normas em ordem alfabética, com a Constituição em primeiro (igual ao ordG do index.html)"""
+    D = {i: g for g, x in MUDAG.items() for i in x.split()}
+    R = [dict(nome=NOMEG.get(g['nome'], g['nome']), itens=[]) for g in G]
+    for g, r in zip(G, R):
+        for i in g['itens']:
+            (next((x for x in R if x['nome'] == D.get(i[3])), None) or r)['itens'].append(i)
+    for r in R:
+        if r['nome'] not in ('Constituição', 'Emendas Constitucionais', 'Constituições estaduais'):
+            r['itens'].sort(key=lambda i: alfa(i[0]))
+    return [r for r in R if r['itens']]
+
+
 def grupos_uf(G, L):
     """leis e constituições dos estados e do DF num grupo só, separadas por estado (igual ao ufg do index.html)"""
     R, U, pos = [], {}, None
-    for g in G:
+    for g in ordem(G):
         it = [i for i in g['itens'] if i[3] in L]
         c = g['nome'] == 'Constituições estaduais'
         m = re.match(r'Leis d[eoa]s? (.+)', g['nome'])
@@ -314,8 +337,8 @@ def grupos_uf(G, L):
             r = ('Disposições transitórias' if t else 'Lei Orgânica' if u == 'Distrito Federal' else 'Constituição') if c else None
             U.setdefault(u, []).append(((1 if t else 0) if c else 2, i, r))
     if U:
-        R.insert(pos, ('Leis e constituições estaduais', [1], [(u, [(i, r) for _, i, r in sorted(U[u], key=lambda x: x[0])]) for u in sorted(U, key=slug)]))
-    return R
+        R.insert(pos, ('Leis e constituições estaduais', [1], [(u, [(i, r) for _, i, r in sorted(U[u], key=lambda x: (x[0], alfa(x[1][0])))]) for u in sorted(U, key=slug)]))
+    return sorted(R, key=lambda g: (g[0] != 'Constituição', alfa(g[0])))
 
 
 def gera(so_concursos=False):
