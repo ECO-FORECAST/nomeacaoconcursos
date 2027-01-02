@@ -134,7 +134,7 @@ def gera():
     for c in Q: D[c] = D0.get(c, dia)
     (R / 'questoes-de-concurso/estilo.css').write_text(CSS, encoding='utf-8')
     for c, h in T.items():
-        h = h.replace('<link rel="stylesheet" href="/vade-mecum/estilo.css">', '<link rel="stylesheet" href="/vade-mecum/estilo.css"><link rel="stylesheet" href="/questoes-de-concurso/estilo.css">')
+        h = h.replace(f'<link rel="stylesheet" href="/vade-mecum/estilo.css?v={P.versao()}">', f'<link rel="stylesheet" href="/vade-mecum/estilo.css?v={P.versao()}"><link rel="stylesheet" href="/questoes-de-concurso/estilo.css">')
         f = R / (c + 'index.html' if c.endswith('/') else c + '.html')
         D[c] = D0.get(c, dia) if f.exists() and f.read_text(encoding='utf-8') == h else dia
         f.write_text(h, encoding='utf-8')

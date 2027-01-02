@@ -47,7 +47,6 @@ NAV = [('vade-mecum/', 'Vade-mécum'), ('concursos/', 'Concursos'), ('questoes-d
 
 
 # compartilhar nas páginas de leitura: a linha no alto da página e um botão no alto de cada artigo, tese ou julgado (pedido do Cristiano em 02/01/2027)
-VCMP = '<script src="/vade-mecum/cmp.js?v=1" defer></script>'
 CMP = r'''(()=>{const M=document.querySelector('main'),D=M&&M.dataset;if(!D||!D.t)return;
 const P={z:'M4 20l1.2-4.1A8 8 0 1 1 8.3 19zM9 8.6c0 3.4 3 6.4 6.4 6.4l.9-1.8-2.2-1.1-.9.9c-1-.4-1.9-1.3-2.3-2.3l.9-.9L10.7 7.7z',l:'M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7L12 7M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7L12 17',t:'M8 8h11v12H8zM5 16V4h11',n:'M12 15V4M8 7l4-4 4 4M6 11H5v9h14v-9h-1'},
 S='https://nomeacaoconcursos.com.br',F='\n\n\u{1F517} {u}\n\nNomeação Concursos\nDo primeiro artigo até a nomeação.',
@@ -74,6 +73,14 @@ document.addEventListener('click',async e=>{const g=e.target.closest('[data-zb]'
 '''.replace('\\\\', '\\')
 
 
+def versao(G=[]):
+    """muda sozinha quando o visual muda, para o navegador de quem já visitou não usar o antigo"""
+    if not G:
+        import hashlib
+        G.append(hashlib.sha256((estilo() + CMP).encode()).hexdigest()[:6])
+    return G[0]
+
+
 def attr(l, n=''):
     import compartilha as C
     return f' data-t="v" data-i="{E(l["id"])}" data-b="/legislacao/{C.sl(l["id"])}" data-p="{C.tipo(l)}" data-n="{E(C.nomeL(l))}"'
@@ -94,7 +101,7 @@ def pagina(cam, tit, desc, corpo, trilha, aqui='', img='og/site.png', z=''):
 <script type="application/ld+json">{ld}</script>
 <link rel="icon" href="/icone.svg"><link rel="apple-touch-icon" href="/icone-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=Public+Sans:wght@400;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/vade-mecum/estilo.css">{VCMP if z else ""}</head><body>
+<link rel="stylesheet" href="/vade-mecum/estilo.css?v={versao()}">{f'<script src="/vade-mecum/cmp.js?v={versao()}" defer></script>' if z else ""}</head><body>
 <header><div class="w"><a class="logo" href="/">Nomeação<small>Concursos</small></a><nav aria-label="Principal">{nav}</nav></div></header>
 <main{z}><div class="w"><p class="mi">{migalha}</p>
 {corpo}
