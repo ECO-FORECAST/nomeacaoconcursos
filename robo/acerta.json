@@ -1,157 +1,503 @@
 {
- "pc-pb-2021-delegado": {
-  "46": {
-   "+o4": " MP."
-  }
- },
- "tc-df-26-analista": {
-  "79": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "tx": "=tx78",
-   "m": "Estatística"
-  },
-  "80": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "tx": "=tx78",
-   "m": "Estatística"
-  },
-  "81": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "m": "Direito Administrativo"
-  },
-  "82": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "m": "Direito Administrativo"
-  },
-  "83": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "m": "Direito Administrativo"
-  },
-  "84": {
-   "im": null,
-   "k": null,
-   "pg": null,
-   "gj": null,
-   "tv": null,
-   "m": "Direito Administrativo"
-  }
- },
- "f-cprm-6adae": {
-  "42": {
-   "im": null,
-   "k": null,
-   "gj": null,
-   "tv": null,
-   "pg": 11,
-   "tx": "O texto desta questão é a letra da canção “Trem das Cores”, de Caetano Veloso (1982).",
-   "q": "Com base na letra da canção, analise as afirmações abaixo à luz da psicologia das cores e do conceito de acorde cromático.\nI. “Oliva/chumbo” tende a formar um acorde mais tenso, frio e pesado do que “laranja/rosa-chá”, frequentemente associado a energia, calor e alegria.\nII. A menção ao par “verde e rosa” pode ser interpretada como exemplo de leitura cromática contextual e cultural, uma vez que evoca significados além do aspecto físico da cor.\nIII. O texto sugere que o efeito das cores é universal e imutável, e independe de cultura ou contexto, o que corresponde ao conceito de acorde cromático.\nIV. Ao transformar cores em imagens poéticas, a canção reforça a ideia de que a percepção cromática envolve tanto dimensões emocionais quanto culturais.\nEstá correto o que se afirma em:"
-  }
- },
- "f-sme-sp16-92596": {
-  "53": {
-   "tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
-   "pg": 17
-  },
-  "54": {
-   "tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda."
-  },
-  "55": {
-   "tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
-   "pg": 17
-  },
-  "56": {
-   "tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
-   "pg": 17
-  }
- },
- "a-tj-ro-2012-c15": {
-  "53": {
-   "tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
-  },
-  "54": {
-   "tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
-  },
-  "55": {
-   "tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
-  },
-  "56": {
-   "tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L.\nConsidere que, doze horas depois do atendimento, o estado de saúde do paciente tenha piorado, um novo exame de raio-X tenha revelado pneumonia bilateral e tenha sido diagnosticada síndrome do desconforto respiratório agudo (SDRA) em razão de infecção respiratória. Considere, ainda, que o paciente tenha sido sedado e intubado para receber suporte ventilatório mecânico segundo os seguintes parâmetros: FiO₂ = 100%; modo ventilatório: assisto-controlado a volume; volume corrente: 10 mL/kg; onda de fluxo: descendente; pico inspiratório de pressão = 40 cmH₂O; pressão de platô = 36 cmH₂O, relação I:E = 1:2 e PEEP = 5 cmH₂O; e que, após trinta minutos de ventilação mecânica, os resultados da gasometria tenham sido: pH: 7,40; PaCO₂: 25 mmHg; PaO₂: 60 mmHg; SaO₂: 85%; HCO₃: 15 mmol/L; Hb: 14 g/dL."
-  },
-  "57": {
-   "tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L.\nConsidere que, doze horas depois do atendimento, o estado de saúde do paciente tenha piorado, um novo exame de raio-X tenha revelado pneumonia bilateral e tenha sido diagnosticada síndrome do desconforto respiratório agudo (SDRA) em razão de infecção respiratória. Considere, ainda, que o paciente tenha sido sedado e intubado para receber suporte ventilatório mecânico segundo os seguintes parâmetros: FiO₂ = 100%; modo ventilatório: assisto-controlado a volume; volume corrente: 10 mL/kg; onda de fluxo: descendente; pico inspiratório de pressão = 40 cmH₂O; pressão de platô = 36 cmH₂O, relação I:E = 1:2 e PEEP = 5 cmH₂O; e que, após trinta minutos de ventilação mecânica, os resultados da gasometria tenham sido: pH: 7,40; PaCO₂: 25 mmHg; PaO₂: 60 mmHg; SaO₂: 85%; HCO₃: 15 mmol/L; Hb: 14 g/dL."
-  },
-  "58": {
-   "tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
-  },
-  "59": {
-   "tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
-  },
-  "60": {
-   "tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
-  }
- },
- "a-al-es2011-c1": {
-  "2": {
-   "tx": null
-  },
-  "9": {
-   "tx": null
-  }
- },
- "a-sesi-sp-23-09fb1": {
-  "40": {
-   "tx": null
-  },
-  "42": {
-   "tx": null
-  },
-  "45": {
-   "tx": null
-  }
- },
- "a-tce-es-13-analista-c7": {
-  "48": {
-   "tx": null
-  }
- },
- "a-tj-ro-2012-c14": {
-  "30": {
-   "tx": null
-  }
- },
- "a-trt7-17-analista-tecnico-c3": {
-  "59": {
-   "tx": null
-  }
- },
- "a-emprel-23-c4-2": {
-  "48": {
-   "tx": null
-  }
- },
- "a-sesa-es-13-c70": {
-  "71": {
-   "tx": null
-  }
- }
+"pc-pb-2021-delegado": {
+"46": {
+"+o4": " MP."
+}
+},
+"tc-df-26-analista": {
+"79": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"tx": "=tx78",
+"m": "Estatística"
+},
+"80": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"tx": "=tx78",
+"m": "Estatística"
+},
+"81": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"m": "Direito Administrativo"
+},
+"82": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"m": "Direito Administrativo"
+},
+"83": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"m": "Direito Administrativo"
+},
+"84": {
+"im": null,
+"k": null,
+"pg": null,
+"gj": null,
+"tv": null,
+"m": "Direito Administrativo"
+}
+},
+"f-cprm-6adae": {
+"42": {
+"im": null,
+"k": null,
+"gj": null,
+"tv": null,
+"pg": 11,
+"tx": "O texto desta questão é a letra da canção “Trem das Cores”, de Caetano Veloso (1982).",
+"q": "Com base na letra da canção, analise as afirmações abaixo à luz da psicologia das cores e do conceito de acorde cromático.\nI. “Oliva/chumbo” tende a formar um acorde mais tenso, frio e pesado do que “laranja/rosa-chá”, frequentemente associado a energia, calor e alegria.\nII. A menção ao par “verde e rosa” pode ser interpretada como exemplo de leitura cromática contextual e cultural, uma vez que evoca significados além do aspecto físico da cor.\nIII. O texto sugere que o efeito das cores é universal e imutável, e independe de cultura ou contexto, o que corresponde ao conceito de acorde cromático.\nIV. Ao transformar cores em imagens poéticas, a canção reforça a ideia de que a percepção cromática envolve tanto dimensões emocionais quanto culturais.\nEstá correto o que se afirma em:"
+}
+},
+"f-sme-sp16-92596": {
+"53": {
+"tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
+"pg": 17
+},
+"54": {
+"tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda."
+},
+"55": {
+"tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
+"pg": 17
+},
+"56": {
+"tx": "Esta questão se refere ao “Poema 15”, de Pablo Neruda.",
+"pg": 17
+}
+},
+"a-tj-ro-2012-c15": {
+"53": {
+"tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
+},
+"54": {
+"tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
+},
+"55": {
+"tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L."
+},
+"56": {
+"tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L.\nConsidere que, doze horas depois do atendimento, o estado de saúde do paciente tenha piorado, um novo exame de raio-X tenha revelado pneumonia bilateral e tenha sido diagnosticada síndrome do desconforto respiratório agudo (SDRA) em razão de infecção respiratória. Considere, ainda, que o paciente tenha sido sedado e intubado para receber suporte ventilatório mecânico segundo os seguintes parâmetros: FiO₂ = 100%; modo ventilatório: assisto-controlado a volume; volume corrente: 10 mL/kg; onda de fluxo: descendente; pico inspiratório de pressão = 40 cmH₂O; pressão de platô = 36 cmH₂O, relação I:E = 1:2 e PEEP = 5 cmH₂O; e que, após trinta minutos de ventilação mecânica, os resultados da gasometria tenham sido: pH: 7,40; PaCO₂: 25 mmHg; PaO₂: 60 mmHg; SaO₂: 85%; HCO₃: 15 mmol/L; Hb: 14 g/dL."
+},
+"57": {
+"tx": "Um paciente de vinte e cinco anos de idade procurou atendimento no pronto-socorro devido a desconforto respiratório. Durante o atendimento, relatou que, havia três dias, apresentava sintomas respiratórios como tosse, dispneia e febre. Ao exame clínico, apresentou cianose e taquipneia, e frequência respiratória de 40 irpm; a ausculta pulmonar revelou crepitação na região inferior do pulmão esquerdo. O resultado do exame de raio-X revelou pneumonia no lobo inferior esquerdo, a contagem do número de leucócitos foi igual a 17.000/mm³ e o resultado do ecocardiograma não revelou alterações cardíacas. A gasometria arterial (FiO₂ = 21% e pressão barométrica (Pb) = 760 mmHg) mostrou os seguintes resultados:\npH: 7,55; PaCO₂: 25 mmHg; PaO₂: 38 mmHg; SaO₂: 78%; HCO₃: 21 mmol/L; COHb = 1,5%; Hb: 14 g/dL; Na⁺: 140 mEq/L; K⁺: 4,2 mEq/L; Cl⁻: 106 mEq/L; CO₂ = 20 mEq/L.\nConsidere que, doze horas depois do atendimento, o estado de saúde do paciente tenha piorado, um novo exame de raio-X tenha revelado pneumonia bilateral e tenha sido diagnosticada síndrome do desconforto respiratório agudo (SDRA) em razão de infecção respiratória. Considere, ainda, que o paciente tenha sido sedado e intubado para receber suporte ventilatório mecânico segundo os seguintes parâmetros: FiO₂ = 100%; modo ventilatório: assisto-controlado a volume; volume corrente: 10 mL/kg; onda de fluxo: descendente; pico inspiratório de pressão = 40 cmH₂O; pressão de platô = 36 cmH₂O, relação I:E = 1:2 e PEEP = 5 cmH₂O; e que, após trinta minutos de ventilação mecânica, os resultados da gasometria tenham sido: pH: 7,40; PaCO₂: 25 mmHg; PaO₂: 60 mmHg; SaO₂: 85%; HCO₃: 15 mmol/L; Hb: 14 g/dL."
+},
+"58": {
+"tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
+},
+"59": {
+"tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
+},
+"60": {
+"tx": "Um paciente de quarenta e cinco anos de idade, cujo índice de massa corporal é igual a 49 kg/m², apresenta obesidade grave. Durante o sono, ele ronca alto e engasga frequentemente, principalmente depois de ingerir bebidas alcoólicas. Ele relatou ter insuficiência cardíaca congestiva de grau leve e dificuldade para respirar durante o sono. Após a realização dos exames polissonografia e gasometrial arterial (cujos resultados são apresentados abaixo), foram diagnosticados síndrome da apneia obstrutiva do sono (SAOS) e hipoventilação relacionada à obesidade, respectivamente. O paciente apresentou índice de apneia de 67 eventos/hora e foi sugerido a ele a utilização da BIPAP com pressão expiratória (EPAP) de 10 cmH₂O e pressão inspiratória (IPAP) de 17 cmH₂O com frequência respiratória de 14 ciclos/minuto.\nResultado da gasometrial arterial (ar ambiente e pressão barométrica de 760 mmHg): pH: 7,36; PaCO₂: 52 mmHg; PaO₂: 69 mmHg; SaO₂: 89%; HCO₃: 35 mmol/L."
+}
+},
+"a-al-es2011-c1": {
+"2": {
+"tx": null
+},
+"9": {
+"tx": null
+}
+},
+"a-sesi-sp-23-09fb1": {
+"40": {
+"tx": null
+},
+"42": {
+"tx": null
+},
+"45": {
+"tx": null
+}
+},
+"a-tce-es-13-analista-c7": {
+"48": {
+"tx": null
+}
+},
+"a-tj-ro-2012-c14": {
+"30": {
+"tx": null
+}
+},
+"a-trt7-17-analista-tecnico-c3": {
+"59": {
+"tx": null
+}
+},
+"a-emprel-23-c4-2": {
+"48": {
+"tx": null
+}
+},
+"a-sesa-es-13-c70": {
+"71": {
+"tx": null
+}
+},
+"u-22-concurso-goiania-61368": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-0074e": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-b5e23": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-8f448": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-cfe85": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-03794": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-4ba68": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-ffb63": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-4d6b3": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-4c895": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-a09f8": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-bf698": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-b36fb": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-44ce8": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-a6c7a": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-3f726": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-0a927": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-844fa": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-2da71": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"u-22-concurso-goiania-0b04e": {
+"20": {
+"q": "Na tirinha apresentada, as frações 17/51, 109/327 e 86499328/259497984 representam, cada uma, a parte da pizza destinada ao sabor queijo, linguiça e cogumelo, nessa ordem. Nomeando essas frações da pizza, representadas por essas partes, pelas letras Q, L e C, respectivamente, a relação que se pode estabelecer entre elas é dada por:",
+"o": [
+"Q = L/6 = C/5088195",
+"Q = L/4 = 3C/4",
+"Q = L/3 = C/3",
+"Q = L = C"
+],
+"pg": 7,
+"tx": "Leia a tirinha a seguir."
+}
+},
+"a-caesb-24-c6": {
+"36": {
+"o": [
+"k = V_M/√(R² − ω²L²) e θ = tan⁻¹(ωL/R).",
+"k = V_M/√(R² − ω²L²) e θ = tan⁻¹(R/(ωL)).",
+"k = V_M/√(R² + ω²L²) e θ = −tan⁻¹(R/(ωL)).",
+"k = V_M/√(R² + ω²L²) e θ = tan⁻¹(ωL/R).",
+"k = V_M/√(R² + ω²L²) e θ = −tan⁻¹(ωL/R)."
+]
+},
+"37": {
+"o": [
+"L/(s + L/R)",
+"L/(s + R/L)",
+"(1/L)/(s + R/L)",
+"R/(s + L/R)",
+"R/(s + R/L)"
+]
+},
+"39": {
+"q": "A função de transferência do sistema mencionado no texto 6A1-IV é igual a",
+"o": [
+"1/(s + 2).",
+"1/(s − 1).",
+"1/(s² + s − 2).",
+"(s − 1)/(s + 2).",
+"(s − 2)/(s² + s − 2)."
+]
+}
+},
+"u-23-ps-saude-anapolis-7cfe7": {
+"43": {
+"o": [
+"sublingual e ocular.",
+"SC e vaginal.",
+"IV e IM.",
+"oral e retal."
+]
+}
+},
+"u-23-ps-saude-anapolis-8395f": {
+"48": {
+"o": [
+"superam as dificuldades estruturais e de planejamento para realizar as especificidades da profissão educação física e aplica conhecimentos e conteúdos específicos da profissão independente do tempo de serviço.",
+"executam o trabalho sem planejar junto com os outros profissionais dos serviços de saúde mental em virtude de as demandas de trabalho multiprofissional serem exacerbadas e impedirem o planejamento de atividades especificas.",
+"determinam as condições estruturais e quais atividades específicas da educação física serão executadas, independentemente do planejamento; o “tempo de casa” torna o trabalho nos CAPS uniprofissional.",
+"alteram, com o passar dos anos de trabalho no serviço dos CAPS, suas atividades específicas, fortalecem o cuidado em saúde dos usuários do serviço e as relações no trabalho multiprofissional."
+]
+}
+},
+"u-25-prefeitura-senador-canedo-2c511": {
+"47": {
+"o": [
+"a institucional.",
+"a pedagógica.",
+"a organizacional.",
+"a sociocultural."
+]
+}
+},
+"a-semed-aracaju-24-c9": {
+"74": {
+"tx": "Considerando que o gráfico da função polinomial do segundo grau f: ℝ → ℝ corta o eixo vertical no ponto de ordenada −6 e tem vértice em (4, 2), julgue os itens seguintes.",
+"q": "A função f é decrescente no intervalo ]10, ∞[."
+}
+},
+"f-sudene-1a7d1": {
+"39": {
+"q": "A respeito das faltas administrativas previstas na Lei n. 8.027/90, o servidor que cometer insubordinação grave em serviço será punido com"
+}
+},
+"f-sudene-bef48": {
+"70": {
+"q": "No programa AutoCAD, o paperspace é o espaço de trabalho relativo ao desenho e à formatação das pranchas, enquanto o modelspace constitui o espaço de trabalho destinado aos desenhos de projeto em si.\nAssinale a alternativa que indica a escala em que os desenhos do projeto são representados."
+}
+},
+"a-cpnuje-24-c2a5e": {
+"1": {
+"tx": "Julgue os itens que se seguem, de acordo com as ideias veiculadas no texto CB4A1.",
+"q": "De acordo com a fala de Luiz Vianna Filho apresentada no texto, as cartas e os documentos reunidos pelo Sr. Homero Pires deixam clara a inexistência de consenso sobre a candidatura de Rui Barbosa ao cargo de deputado na Província da Bahia no ano de 1878.",
+"im": null,
+"k": null,
+"pg": 1,
+"m": "Língua Portuguesa"
+}
+}
 }
