@@ -4,6 +4,7 @@ import sys,re,os,json,glob,time
 from collections import Counter
 sys.path.insert(0,'robo');import auto,conserta
 NU=lambda s:re.sub(r'\W+','',s or '').lower()
+VP='2'          # muda quando a regra muda: a lista antiga é refeita
 LING={'Língua Portuguesa','Língua Inglesa','Língua Espanhola','Letras','Conhecimentos específicos'}
 COD=re.compile(r'\b[Tt]extos? ((?:[A-Z]{1,4})?\d+[A-Z]+\d*[A-Z]*(?:-[IVX]+)?)\b')
 NUM=re.compile(r'\b(?:[Tt]extos?|TEXTOS?|[Tt]ext) (?:de )?(\d{1,2}|[IVX]{1,4})\b(?! de )')
@@ -11,7 +12,8 @@ LIN=re.compile(r'\b(?:linhas?|lines?|l\.|ℓ\.?|R\.) ?\(?\d{1,3}\b|\((?:l|L|R|li
 PAR=re.compile(r'\b(?:primeiro|segundo|terceiro|quarto|quinto|sexto|s[ée]timo|[úu]ltimo|pen[úu]ltimo|\d{1,2}[º°o]) par[áa]grafo|\bpar[áa]grafos? (?:\d|do texto)|(?:first|second|third|last) paragraph',re.I)
 GEN=re.compile(r'\b(?:[dn]?[oa]|ao|pelo|d?[ne]?est[ea]|d?[ne]?ess[ea]|segundo [oa]|conforme [oa]) (?:(?:primeir|segund|terceir|[úu]ltim)[oa] )?(?:texto|cr[ôo]nica|poema|reportagem|f[áa]bula|conto|artigo de opini[ãa]o)(?= ?(?:[,.;:)]|é\b|acima|anterior|apresentad|lido|em (?:an[áa]lise|tela|quest)|tem\b|trata|aborda|permite|afirma|informa|defende|,|$))|\b(?:ideias|sentidos?|aspectos) (?:\w+ )?(?:e \w+ )?do texto\b|\bdo texto\b[,.]|\b(?:the|this) (?:text|passage|article)\b|\bel texto\b|\b(?:o|do) (?:autor|narrador|cronista|eu l[íi]rico)\b',re.I)
 PROP=re.compile(r'texto (?:a seguir|abaixo|seguinte|que segue)|(?:leia|observe|considere|analise|atente para) (?:o|a|os|as) (?:seguintes? )?(?:texto|frase|per[íi]odo|trecho|fragmento|tirinha|charge|excerto|senten|verso)|texto argumentativo|textos? (?:narrativ|dissertativ|descritiv|injuntiv|oficia)|editor de texto|processador(?:es)? de texto|caixa de texto|mensagens? de texto|arquivos? de texto|formata',re.I)
-CAB=re.compile(r'(?m)^\s*(?:(?:TEXTO|Texto|TEXT|Text)\b(?:\s+(?:\d{1,2}|[IVX]{1,4}|[A-Z]{0,4}\d+[A-Z]+\d*[A-Z]*(?:-[IVX]+)?))?\s*[.:–-]?\s*$|(?:Leia|Considere|Aten[çc][ãa]o).{0,120}?(?:texto|cr[ôo]nica|poema|quest[õo]es|itens)|.{0,40}(?:quest[õo]es|itens).{0,14}\d{1,3}\s*(?:a|e|à)\s*\d{1,3}.{0,120}|Read (?:the|TEXT|Text).{0,80}|Para responder.{0,120})')
+FACE=re.compile(r'fiscal de sala|INFORMA[ÇC][ÕO]ES GERAIS|Boa prova|caderno de (?:prova|quest)|N[ÃA]O SER[ÁA] PERMITIDO',re.I)
+CAB=re.compile(r'(?m)^\s*(?:(?:TEXTO|Texto|TEXT|Text)\s+(?:\d{1,2}|[IVX]{1,4})\s*[–:.-].{0,140}|(?:TEXTO|Texto|TEXT|Text)\b(?:\s+(?:\d{1,2}|[IVX]{1,4}|[A-Z]{0,4}\d+[A-Z]+\d*[A-Z]*(?:-[IVX]+)?))?\s*[.:–-]?\s*$|(?:Leia|Considere|Aten[çc][ãa]o).{0,120}?(?:texto|cr[ôo]nica|poema|quest[õo]es|itens)|.{0,40}(?:quest[õo]es|itens).{0,14}\d{1,3}\s*(?:a|e|à)\s*\d{1,3}.{0,120}|Read (?:the|TEXT|Text).{0,80}|Para responder.{0,120})')
 def precisa(q,viz):
     """por que a questão pede o texto: cod, num, lin, par, gen; '' quando não pede ou já traz"""
     if q.get('pg') or len(q.get('tx') or '')>420:return ''
@@ -24,6 +26,12 @@ def precisa(q,viz):
     if LIN.search(t):return 'lin'
     if PAR.search(t):return 'par'
     return 'gen' if GEN.search(c) else ''
+def cobre(t,n):
+    """título que diz para quais questões serve só vale para elas; 'Leia o texto' de outra questão não vale"""
+    if re.search(r'quest|itens',t,re.I):
+        N=[int(x) for x in re.findall(r'(?<![\d.])\d{1,3}(?![\d.]*\d)',re.sub(r'\d{4}','',t))]
+        return len(N)<2 or min(N)<=n<=max(N)
+    return bool(re.match(r'(?:texto|text)\b',t,re.I)) or bool(re.match(r'aten[çc][ãa]o|para responder',t,re.I))
 def casos():
     A={}
     for f in sorted(glob.glob('questoes/*.json')):
@@ -63,27 +71,33 @@ def prova(x):
         if n not in POS:MT['questão não achada']+=1;continue
         p,h=POS[n];c=' '.join(T[n][:2]);pg=-1;como=''
         if w in('cod','num'):
-            k=(COD if w=='cod' else NUM).search(c)[1];Z=[(y,z) for y,z,t in H if re.fullmatch(r'(?:texto|text)\s*'+re.escape(k.lower())+r'\s*[.:–-]?',t.lower()) and (y,z)<(p,h)]
+            k=(COD if w=='cod' else NUM).search(c)[1];Z=[(y,z) for y,z,t in H if re.fullmatch(r'(?:texto|text)\s*'+re.escape(k.lower())+r'\s*(?:[.:–-].*)?',t.lower()) and (y,z)<(p,h)]
             if Z:pg=Z[-1][0];como='título do texto'
             elif w=='cod':
                 Z=[y for y in range(p+1) if 'texto'+NU(k) in N[y]]
                 if Z:pg=Z[0];como='código'
+        if pg<0 and w=='num' and k not in('1','I'):MT['texto de outro número não achado']+=1;continue
         if pg<0 and w!='cod':
-            Z=[(y,z,t) for y,z,t in H if (y,z)<(p,h) and p-y<=4 and re.search(r'text|cr[ôo]n|poem|read|quest|itens',t,re.I)]
+            Z=[(y,z,t) for y,z,t in H if (y,z)<(p,h) and p-y<=4 and cobre(t,n)]
             i=O.index(n)
             while i and T[O[i-1]][2]==T[n][2]:i-=1          # a primeira do bloco da matéria: o texto vem antes dela
             b=POS.get(O[i])
             if Z and (not b or (Z[-1][0],Z[-1][1])>=(max(0,b[0]-2),0)):pg=Z[-1][0];como='título: '+Z[-1][2][:50]
-            elif b and b<=(p,h):pg=b[0]-1 if b[1]<700 and b[0]>1 else b[0];como='começo da matéria'
+            elif b and b<=(p,h):
+                if a[0]=='a':pg=b[0]-1 if b[1]<700 and b[0]>1 else b[0]
+                elif b[1]>=800:pg=b[0]
+                elif b[0]>1 and len(N[b[0]-1])>900 and not FACE.search(PG[b[0]-1]):pg=b[0]-1
+                else:MT['prova sem texto antes da questão']+=1;continue
+                como='começo da matéria'
         if pg<0:MT['texto não achado']+=1;continue
         if pg<1 and len(PG)>3 and len(N[0])<2500:MT['capa']+=1;continue
         R[n]=pg+1;MT[w+' / '+como.split(':')[0]]+=1
-        if sum(map(ord,a+str(n)))%23==0:X.append(f'{a} #{n} {w} pág. {pg+1} (questão na {p+1}) {como} | {T[n][1][:130]!r} | página: {" ".join(PG[pg].split())[:260]!r}')
+        if sum(map(ord,a+str(n)))%29==0:X.append(f'{a} #{n} {w} pág. {pg+1} (questão na {p+1}) {como} | {T[n][1][:130]!r} | página: {" ".join(PG[pg].split())[:260]!r}')
     return a,R,X,MT
 def main():
     global FI
     from multiprocessing import get_context
-    FI=conserta.fichas();A=casos();T=Counter();R={};X=[];ER=[];V=json.load(open('robo/pagina_ok.json')) if os.path.exists('robo/pagina_ok.json') else {}
+    FI=conserta.fichas();A=casos();T=Counter();R={};X=[];ER=[];V=json.load(open('robo/pagina_ok.json')) if os.path.exists('robo/pagina_ok.json') and os.path.exists('robo/pagina_rel.txt') and open('robo/pagina_rel.txt').read().startswith('regra '+VP+'\n') else {}
     print(sum(len(c) for c,_ in A.values()),'questões em',len(A),'provas',flush=True);T0=time.time()
     with get_context('fork').Pool(6) as P:
         for a,r,x,m in P.imap_unordered(prova,sorted(A.items()),chunksize=1):
@@ -92,5 +106,5 @@ def main():
     for a,d in V.items():R[a]={**{int(k):v for k,v in d.items()},**R.get(a,{})}
     json.dump({a:dict(sorted(d.items())) for a,d in sorted(R.items())},open('robo/pagina_ok.json','w'),ensure_ascii=False,indent=0)
     ct=Counter(w for c,_ in A.values() for _,w in c)
-    open('robo/pagina_rel.txt','w').write(f'{sum(ct.values())} questões pedem o texto ({dict(ct)}), {sum(map(len,R.values()))} com a página achada em {len(R)} provas, {time.time()-T0:.0f} s\n{T.most_common()}\n\n'+'\n'.join(sorted(X)[:260])+'\n\n'+'\n'.join(ER[:150]));print(open('robo/pagina_rel.txt').read()[:2500])
+    open('robo/pagina_rel.txt','w').write(f'regra {VP}\n{sum(ct.values())} questões pedem o texto ({dict(ct)}), {sum(map(len,R.values()))} com a página achada em {len(R)} provas, {time.time()-T0:.0f} s\n{T.most_common()}\n\n'+'\n'.join(sorted(X)[:260])+'\n\n'+'\n'.join(ER[:150]));print(open('robo/pagina_rel.txt').read()[:2500])
 if __name__=='__main__':main()
