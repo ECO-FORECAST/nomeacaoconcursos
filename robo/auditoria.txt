@@ -1,5 +1,5 @@
-995 leis no site, 0 sem texto []
-Constituição 2; Códigos 13; Emendas Constitucionais 143; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 12; Leis do Tocantins 4; Leis de Goiás 3; Constituições estaduais 54; Teses do STF e do STJ 4; Tribunais e CNJ: resoluções e regimentos 8; Leis especiais: penal e processo penal 88; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 112; Leis especiais: civil, empresarial e processo 171; Leis especiais: trabalho e previdência 81; Polícias e segurança pública 25; Leis especiais: tributário 59; Criança, grupos protegidos e direitos humanos 47; Leis especiais: ambiental, agrário, saúde e educação 59; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 48; Leis militares 5
+1086 leis no site, 0 sem texto []
+Constituição 2; Códigos 16; Emendas Constitucionais 143; Legislação trabalhista 1; Estatutos 17; Normas da OAB 2; Súmulas 12; Leis do Tocantins 4; Leis de Goiás 3; Constituições estaduais 54; Teses do STF e do STJ 4; Tribunais e CNJ: resoluções e regimentos 8; Leis especiais: penal e processo penal 91; Leis especiais: constitucional 20; Leis especiais: administrativo e financeiro 134; Leis especiais: civil, empresarial e processo 190; Leis especiais: trabalho e previdência 94; Polícias e segurança pública 26; Leis especiais: tributário 74; Criança, grupos protegidos e direitos humanos 48; Leis especiais: ambiental, agrário, saúde e educação 71; Leis orgânicas das carreiras 17; Tratados de direitos humanos e cooperação penal 48; Leis militares 7
 
 com | Código Comercial | Código Comercial | 340 art. | começa no 457, faltam [] | não consta/riscado ['543', '702'] | aviso: Só a Parte Segunda (arts. 457 a 796), sobre o comércio marítimo, continua em vigor. A Parte Primeira foi revogada pelo Código Civil de 2002, e a Parte Terceira, sobre quebras, deu lugar à legislação de falências.
 cpc | CPC | Código de Processo Civil | 1074 art. | não consta/riscado ['809']
@@ -53,3 +53,14 @@ to3461 | Lei 3.461/2019 (TO) | Estatuto dos Servidores da Polícia Civil do Toca
 cam | Constituição do Amazonas | Constituição do Estado do Amazonas | 306 art. | termina aberto ['69']
 sstf | Súmula STF | Súmulas do STF | 736 art. | aviso: O STF publicou estes enunciados em letras maiúsculas. Aqui estão em minúsculas, para facilitar a leitura. As palavras são as mesmas.
 rcnj125 | Resolução CNJ 125 | Conciliação e Mediação no Judiciário | 32 art. | aviso: Os anexos desta norma ainda não estão aqui.
+l9478 | Lei 9.478 | Petróleo e ANP | 109 art. | termina aberto ['68-B']
+l9933 | Lei 9.933 | Inmetro e Avaliação da Conformidade | 18 art. | aviso: Os anexos desta norma ainda não estão aqui.
+l12485 | Lei 12.485 | TV por Assinatura | 43 art. | não consta/riscado ['25'] | aviso: Os anexos desta norma ainda não estão aqui.
+l11440 | Lei 11.440 | Serviço Exterior Brasileiro | 72 art. | não consta/riscado ['69']
+l10593 | Lei 10.593 | Auditoria da Receita e do Trabalho | 27 art. | não consta/riscado ['22']
+l12865 | Lei 12.865 | Arranjos e Instituições de Pagamento | 46 art. | não consta/riscado ['25']
+d59566 | Decreto 59.566 | Arrendamento e Parceria Rural | 89 art. | não consta/riscado ['43']
+l11718 | Lei 11.718 | Trabalho Rural por Pequeno Prazo | 13 art. | não consta/riscado ['7']
+l8981 | Lei 8.981 | Imposto de Renda das Empresas | 117 art. | não consta/riscado ['9', '11', '12', '13', '16', '17', '18', '90', '91', '93', '104', '112']
+l6360 | Lei 6.360 | Vigilância Sanitária de Medicamentos | 92 art. | não consta/riscado ['23']
+l4117 | Lei 4.117 | Código Brasileiro de Telecomunicações | 132 art. | aviso: Os anexos desta norma ainda não estão aqui.
