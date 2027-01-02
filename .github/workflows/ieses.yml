@@ -100,6 +100,7 @@ jobs:
           git config user.name robo-provas
           git config user.email robo@users.noreply.github.com
           git add -A questoes robo
+          python3 robo/guarda.py
           git diff --cached --quiet || (git commit -q -m "Provas em série" && for i in 1 2 3 4 5 6; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 10; done; exit 1)
       - if: steps.t.outputs.teste != '1'
         env:
