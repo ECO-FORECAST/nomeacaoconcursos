@@ -1,0 +1,32 @@
+name: Paginas de compartilhamento
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10 9,21 * * *'
+  push:
+    paths: ['robo/compartilha.py', '.github/workflows/compartilha.yml']
+permissions:
+  contents: write
+concurrency: compartilha
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow numpy
+      - run: python robo/paginas.py
+      - run: python robo/compartilha.py
+      - run: |
+          git config user.name robo-compartilha
+          git config user.email robo@users.noreply.github.com
+          git add -A vade-mecum teses concursos edital informativos jurisprudencia.html sitemap.xml legislacao julgado og sitemap-leg-*.xml sitemap-legislacao.xml robo/compartilha_rel.txt robo/enderecos.json robo/enderecos_dia.json
+          python3 robo/guarda.py
+          git diff --cached --quiet || (git commit -q -m "Paginas de compartilhamento" && for i in 1 2 3 4 5 6; do git pull -q --rebase -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep 10; done; exit 1)
