@@ -247,7 +247,34 @@ def stj(g, S, rel, dia, desde=1, minutos=62):
 
 
 def teor(g, S, rel, dia, ano=None):
-    """texto do inteiro teor das edições do STJ de um ano, só para estudo na hora de escrever os comentários"""
+    """texto do inteiro teor das edições do STJ de um ano (ou de vários: 2018+2017) e as páginas julgados/i-stj-N.json com esse texto"""
+    for a in str(ano).split('+') if ano else [None]:
+        teor1(g, S, rel, dia, a)
+    textos(rel)
+
+
+def textos(rel):
+    """grava o texto do tribunal de cada julgado do STJ, do informativo 592 em diante, para a página do julgado"""
+    import glob, os
+    ne = nj = 0
+    for f in sorted(glob.glob('robo/teor-stj-*.json')):
+        for n, I in json.load(open(f)).items():
+            if int(n) < 592:
+                continue
+            p = f'julgados/i-stj-{n}.json'
+            O = json.load(open(p)) if os.path.exists(p) else {}
+            for c, t in I.items():
+                t = [' '.join(x.split()) for x in t if x.strip()]
+                if t:
+                    O['stj-' + c] = t
+            if O:
+                json.dump(O, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
+                ne += 1
+                nj += len(O)
+    rel.append(f'OK Texto do STJ nos julgados: {ne} edições, {nj} julgados')
+
+
+def teor1(g, S, rel, dia, ano=None):
     import glob, os
     ano = ano or time.strftime('%Y', time.gmtime(time.time() - 10800 - 86400 * 60))
     N = sorted(json.load(open(f'julgados/stj-{ano}.json'))['edicoes'], key=int, reverse=True)

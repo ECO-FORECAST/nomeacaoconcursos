@@ -487,3 +487,4 @@ if __name__=='__main__':
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2023, para os comentários
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2022, para os comentários
 # rodada pedida em 01/01/2027: inteiro teor do STJ de 2021, para os comentários
+# rodada pedida em 01/01/2027: texto do tribunal nos julgados do STJ, de 2017 a 2026
