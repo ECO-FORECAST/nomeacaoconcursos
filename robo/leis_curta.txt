@@ -1,4 +1,4 @@
-2027-01-02: 4 aprovadas, 0 reprovadas, 0 não abriram
+2027-01-02: 0 aprovadas, 0 reprovadas, 0 não abriram
 
 PROVA cf: não abriu
 PROVA adct: não abriu
@@ -18,10 +18,4 @@ PROVA cfl: não abriu
 PROVA clt: não abriu
 
 == APROVADAS ==
-OK  Lei 11.196/2005 Lei do Bem [151 art., até o 133]
-    ver: 11-B §2; 11-B §6
-OK  Lei 4.506/1964 Imposto de Renda: rendimentos e deduções [90 art., até o 90]
-    ver: 9 §4; 11 II; 72 III; 78 §17
-OK  Decreto 9.580/2018 Regulamento do Imposto de Renda [1050 art., até o 1050] +decreto(567)
-    ver: 35 com 28759 letras; 275 rubricas (164: Incorporação ou loteamento sem registro | 165: Desmembramento de imóvel rural | 166: Aquisição e alienação)
-OK  Lei 9.294/1996 Propaganda de Cigarro, Bebidas e Medicamentos [16 art., até o 12]
+OK Informativos: 31504 julgados em 2144 edições; STF 10718 em 1230, com artigo ligado 7475; matérias Direito Constitucional 4812, Direito Processual Civil 3437, Direito Processual Penal 3175, Direito Administrativo 2975, Direito Penal 2171, Direito Civil 1767, Direito Tributário 1702, Direito Previdenciário 514, Direito Empresarial 461, Direito do Consumidor 448, Direito do Trabalho 252, Direito Militar 231
