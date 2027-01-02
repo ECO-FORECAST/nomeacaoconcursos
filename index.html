@@ -429,7 +429,7 @@ function svb(){const b=$('sv');b.hidden=!nR()||!semPlano()||!$('fm').hidden||!!e
 function irSalvar(){const c=$('cxn');if(c){const k=c.dataset.k;escreve(c);edita='';redesenha(k)}$('svcp').textContent='Copiar minhas anotações';$('svd').showModal()}
 const txNotas=()=>Object.keys(rasc).map(k=>{const d=N[k];if(!d)return'';const n=k[1]==='~'?'':(()=>{const a=achar(k);return a?`${a[0].sigla||a[0].nome}, ${na(a[1],a[0])}`:k})();return[n,d.nota,...(d.m||[]).filter(m=>m.q||m.n).map(m=>(m.q?`“${m.q}”`:'')+(m.n?`\n  ${m.n}`:''))].filter(Boolean).join('\n')}).filter(Boolean).join('\n\n')
 /* versão nova: a página que ficou aberta no celular se atualiza ao voltar para ela; com texto por salvar, só avisa */
-const VER='20270102-0010';let verT=0;
+const VER='20270102-0120';let verT=0;
 const ocupado=()=>!!$('cxn')||PN.on||nR()>0||Object.values(rasA).some(x=>x?.trim())||[...document.querySelectorAll('textarea,.nvc input')].some(x=>x.offsetParent&&x.value.trim())||!!document.querySelector('dialog[open]');
 async function novaV(){if(document.hidden||Date.now()-verT<60000)return;verT=Date.now();try{const v=(await(await fetch('versao.txt?'+verT,{cache:'no-store'})).text()).trim();if(!/^\d{8}-\d{4}$/.test(v)||v<=VER)return;let ja='';try{ja=sessionStorage.getItem('ver')}catch(e){}if(ja!==v&&!ocupado()){try{sessionStorage.setItem('ver',v)}catch(e){}location.reload();return}$('nvv').hidden=false}catch(e){}}
 for(const e of['visibilitychange','pageshow','hashchange','online'])(e==='visibilitychange'?document:window).addEventListener(e,novaV);setInterval(novaV,600000);
@@ -1121,6 +1121,7 @@ function fala(s){s=txt(String(s??'')).replace(NT,' ').replace(/^¦|¦$/g,'').rep
 const baixaT=s=>s===s.toUpperCase()?s.toLowerCase().replace(/^./,c=>c.toUpperCase()):s;
 /* frases curtas: voz de aparelho costuma parar no meio de texto comprido */
 const pedacos=s=>{const R=[];for(let f of s.match(/[^.;:!?]+(?:[.;:!?]+(?=\s|$)|[.;:!?]+(?=\S)[^\s]*)*[.;:!?]*\s*/g)||[s]){while(f.length>190){let i=f.lastIndexOf(', ',190);if(i<60)i=f.lastIndexOf(' ',190);if(i<1)i=190;R.push(f.slice(0,i+1));f=f.slice(i+1)}if(f.trim())R.push(f)}const J=[];for(const f of R)J.length&&J.at(-1).length+f.length<150?J[J.length-1]+=f:J.push(f);return J.map(x=>x.trim()).filter(x=>/[\wÀ-ú]/.test(x))};
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.userAgent)&&navigator.maxTouchPoints>1;
 const OV={vez:0,F:null,b:0,p:0,c:0,on:false,ult:null};
 const SX=window.speechSynthesis,VEL=[1,1.25,1.5,1.75,2],ovC=()=>S.ov??={r:1,v:'f'};
 const FEM=/francisca|thalita|luciana|fernanda|google|vit[oó]ria|camila|maria|helo[ií]sa|joana|catarina|raquel|flo\b|sandy|shelley|grandma|female|feminin/i,MAS=/antonio|ant[oô]nio|felipe|ricardo|daniel|thiago|reed|eddy|rocko|grandpa|\bmale|masculin/i;
@@ -1147,24 +1148,28 @@ function ovMarca(l){const a=OV.ult,vi=a?.isConnected?(r=>r.bottom>60&&r.top<inne
  if(e){e.classList.add('ouv');const r=e.getBoundingClientRect();if(vi&&(r.top<80||r.bottom>innerHeight-190))e.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});OV.ult=e}OV.novo=false}
 let ovL=null,ovT=0;
 async function ovTela(x){try{if(x&&!ovL){ovL=await navigator.wakeLock?.request('screen')||null;ovL?.addEventListener('release',()=>ovL=null);if(!OV.on)ovTela(0)}else if(!x&&ovL){const a=ovL;ovL=null;await a.release()}}catch(e){ovL=null}}
-function ovPara(fica){OV.vez++;OV.on=false;clearTimeout(ovT);SX?.cancel();ovTela(0);if(!fica){OV.F=null;ovLimpa();$('ov').hidden=true;document.body.classList.remove('cov')}ovDes()}
+function ovPara(fica){OV.vez++;OV.on=false;clearTimeout(ovT);if(SX?.speaking||SX?.pending)SX.cancel();ovTela(0);if(!fica){OV.F=null;ovLimpa();$('ov').hidden=true;document.body.classList.remove('cov')}ovDes()}
 function ovVai(){const F=OV.F;if(!F)return;clearTimeout(ovT);const vez=++OV.vez;let L;for(;;){if(OV.b>=F.n){OV.b=F.ini;OV.p=OV.c=0;ovPara(true);ovLimpa();$('ovm').textContent='Terminou.';return}L=F.linhas(OV.b);if(L.length&&OV.p<L.length)break;OV.b++;OV.p=OV.c=0}
  const l=L[OV.p],P=pedacos(l.x);if(!P.length||OV.c>=P.length){OV.p++;OV.c=0;return ovVai()}
- if(OV.c===0||OV.novo)ovMarca(l);OV.on=true;ovDes();ovTela(1);SX.cancel();const u=OV.u=new SpeechSynthesisUtterance(P[OV.c]),v=ovVoz();u.lang=v?.lang||'pt-BR';if(v)u.voice=v;u.rate=ovC().r;let foi=false;
+ if(OV.c===0||OV.novo)ovMarca(l);OV.on=true;ovDes();ovTela(1);const u=OV.u=new SpeechSynthesisUtterance(P[OV.c]),v=OV.re?null:ovVoz();u.lang=v?.lang||'pt-BR';if(v)u.voice=v;u.rate=ovC().r;let foi=false;
  const seg=()=>{if(vez!==OV.vez)return;const g=OV.c===P.length-1?(l.gap||(OV.p===L.length-1?450:160)):0;OV.c++;if(g)ovT=setTimeout(()=>{if(vez===OV.vez)ovVai()},g/Math.min(ovC().r,1.5));else ovVai()};
- u.onstart=()=>{foi=true;if(vez===OV.vez)$('ovm').textContent=''};u.onend=seg;u.onerror=e=>{if(vez!==OV.vez||e.error==='interrupted'||e.error==='canceled')return;ovPara(true);$('ovm').textContent=e.error==='not-allowed'?'Toque no play para começar.':'A voz do aparelho não respondeu. Toque no play para tentar de novo.'};
- SX.speak(u);if(SX.paused)SX.resume();ovT=setTimeout(()=>{if(vez===OV.vez&&!foi){if(!OV.re){OV.re=1;ovVai()}else{OV.re=0;ovPara(true);$('ovm').textContent='A voz não começou. Veja se o celular está no silencioso e toque no play.'}}},4000)}
+ u.onstart=()=>{foi=true;OV.re=0;if(vez===OV.vez)$('ovm').textContent=OV.b===OV.b0&&IOS?'Não ouviu? Tire o iPhone do silencioso e aumente o volume.':''};u.onend=seg;u.onerror=e=>{if(vez!==OV.vez||e.error==='interrupted'||e.error==='canceled')return;ovPara(true);$('ovm').textContent=e.error==='not-allowed'?'Toque no play para começar.':'A voz do aparelho não respondeu. Toque no play para tentar de novo.'};
+ const diga=()=>{if(vez!==OV.vez)return;SX.speak(u);if(SX.paused)SX.resume()};/* no iPhone, cancelar e falar no mesmo instante engole a fala */if(SX.speaking||SX.pending){SX.cancel();setTimeout(diga,140)}else diga();
+ ovT=setTimeout(()=>{if(vez===OV.vez&&!foi){if(!OV.re){OV.re=1;ovVai()}else{OV.re=0;ovPara(true);$('ovm').textContent=`A voz não começou. Tire o celular do silencioso e toque no play. (${SX.getVoices().length} vozes, ${ovVoz()?.name||'nenhuma'})`}}},4000)}
 const ovAlt=()=>document.body.style.setProperty('--ovh',$('ov').offsetHeight+'px');
 function ovDes(){const o=$('ov');if(!o||o.hidden)return;const F=OV.F;$('ovp').innerHTML=OV.on?icS:icP;$('ovp').setAttribute('aria-label',OV.on?'Pausar':'Continuar');if(F){$('ovt').textContent=F.tit(Math.min(OV.b,F.n-1));$('ovt').href=F.link(Math.min(OV.b,F.n-1));$('ova').setAttribute('aria-label',F.tipo==='lei'?'Artigo anterior':'Parte anterior');$('ovn').setAttribute('aria-label',F.tipo==='lei'?'Próximo artigo':'Próxima parte')}
  $('ovr').value=ovC().r;const V=vozes(),d=!!(V.f&&V.m);$('ovv').hidden=!d;if(d)$('ovv').value=ovC().v;ovAlt()}
-function ovAbre(F){OV.F=F;OV.b=F.ini;OV.p=OV.c=0;OV.re=0;OV.ult=null;OV.novo=true;$('ovc').hidden=true;$('ovq').hidden=false;$('ovm').textContent='';$('ov').hidden=false;document.body.classList.add('cov');ovVai()}
+function ovAbre(F){OV.F=F;OV.b=F.ini;OV.p=OV.c=0;OV.re=0;OV.ult=null;OV.novo=true;$('ovc').hidden=true;$('ovq').hidden=false;$('ovm').textContent='';OV.b0=F.ini;$('ov').hidden=false;document.body.classList.add('cov');ovVai()}
 function ovPulo(d){const F=OV.F;if(!F)return;let b=OV.b;if(d<0&&(OV.p>1||OV.p===1&&F.tipo==='j')){}else{do b+=d;while(b>0&&b<F.n&&!F.pula(b));if(b<0||b<F.ini&&F.tipo==='j')b=0;if(b>=F.n)return}OV.b=b;OV.p=OV.c=0;OV.novo=true;ovVai()}
-async function ouvir(x){if(!cheio()&&CONTA&&conta==='abrindo'){if(SX){SX.cancel();const z=new SpeechSynthesisUtterance(' ');z.volume=0;SX.speak(z)}diz('Abrindo sua conta…',1);for(let i=0;i<24&&!cheio()&&conta==='abrindo';i++)await new Promise(k=>setTimeout(k,250));diz('')}
+/* no iPhone a primeira fala tem de sair do próprio toque: a lei já está aberta e começa na hora; o julgado avisa que está abrindo */
+const avisaV=t=>{if(SX.speaking||SX.pending)SX.cancel();const z=OV.z=new SpeechSynthesisUtterance(t),v=ovVoz();z.lang=v?.lang||'pt-BR';if(v)z.voice=v;SX.speak(z);if(SX.paused)SX.resume()};
+async function ouvir(x){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+ if(!cheio()&&CONTA&&conta==='abrindo'){if(SX)avisaV('Um instante.');diz('Abrindo sua conta…',1);for(let i=0;i<24&&!cheio()&&conta==='abrindo';i++)await new Promise(k=>setTimeout(k,250));diz('')}
  if(!cheio()){ovPara(false);$('ov').hidden=false;document.body.classList.add('cov');$('ovq').hidden=true;$('ovc').hidden=false;ovAlt();return}
  if(!SX){diz('Este navegador não tem voz. Abra o site no Safari ou no Chrome.');return}
- SX.cancel();const z=new SpeechSynthesisUtterance(' ');z.volume=0;SX.speak(z);/* no iPhone a primeira fala tem de sair do próprio toque */
- const vez=++OV.vez;if(x.j){let g=await achaJ(x.j).catch(()=>null),F;if(!g){diz('O julgado não abriu. Tente de novo.');return}try{if(g.v)F=(await inteiro(g.T,g.e))[g.k]}catch(e){}try{g=await comJ(g)}catch(e){}if(vez===OV.vez)ovAbre(ouveJ(g,F));return}
- const a=achar(x.a),l=a?.[0];if(!l)return;try{await carrega(l.id)}catch(e){diz('A lei não abriu. Verifique a internet.');return}if(vez===OV.vez)ovAbre(ouveLei(l,Math.max(0,l.itens.findIndex(i=>i.n?.toLowerCase()===a[1]))))}
+ if(x.j){avisaV('Abrindo o julgado.');const vez=++OV.vez;let g=await achaJ(x.j).catch(()=>null),F;if(!g){diz('O julgado não abriu. Tente de novo.');return}try{if(g.v)F=(await inteiro(g.T,g.e))[g.k]}catch(e){}try{g=await comJ(g)}catch(e){}for(let i=0;i<20&&SX.speaking&&vez===OV.vez;i++)await new Promise(k=>setTimeout(k,100));if(vez===OV.vez)ovAbre(ouveJ(g,F));return}
+ const a=achar(x.a),l=a?.[0];if(!l)return;const vai=()=>ovAbre(ouveLei(l,Math.max(0,l.itens.findIndex(i=>i.n?.toLowerCase()===a[1]))));if(l.arts){vai();return}
+ avisaV('Abrindo a lei.');const vez=++OV.vez;try{await carrega(l.id)}catch(e){diz('A lei não abriu. Verifique a internet.');return}if(vez===OV.vez)vai()}
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-ov]');if(!b)return;const v=b.dataset.ov;ouvir(v[0]==='~'?{j:v.slice(1)}:{a:v})});
 $('ovp').onclick=()=>{if(!OV.F)return;OV.re=0;if(OV.on)ovPara(true);else{OV.novo=true;ovVai()}};$('ova').onclick=()=>ovPulo(-1);$('ovn').onclick=()=>ovPulo(1);$('ovx').onclick=()=>ovPara(false);
 $('ovr').onchange=e=>{ovC().r=+e.target.value;save();if(OV.on)ovVai()};$('ovv').onchange=e=>{ovC().v=e.target.value;save();if(OV.on)ovVai()};$('ovt').onclick=()=>{OV.novo=true};
