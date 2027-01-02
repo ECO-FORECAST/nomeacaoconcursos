@@ -77,7 +77,10 @@ def fontes():
         if (nome, tam) not in FT:
             try:
                 f = ImageFont.truetype(str(d / (nome + '.ttf')), tam)
-                f.set_variation_by_axes([min(72, tam), 700] if nome == 'news' else [700])
+                ex = f.get_variation_axes()          # a ordem dos eixos muda de fonte para fonte
+                nm = lambda e: (e['name'].decode() if isinstance(e['name'], bytes) else str(e['name'])).lower()
+                f.set_variation_by_axes([700 if nm(e).startswith('weight') else max(e['minimum'], min(e['maximum'], tam)) for e in ex])
+                assert any(nm(e).startswith('weight') for e in ex), [nm(e) for e in ex]
             except Exception:
                 if os.environ.get('GITHUB_ACTIONS'):
                     raise
@@ -144,9 +147,8 @@ def topo():
     a = np.zeros((150, L_), np.uint16)
     for pts, b in ((((0, 32), (46, 32), (46, 178), (0, 178)), 0), (((126, 109), (171, 49), (171, 178), (127, 178)), 0), (((46, 32), (102, 84), (126, 109), (127, 178), (46, 87)), 48), (((102, 84), (178, 0), (206, 0), (126, 109)), 16)):
         a = soma(a, poli(pts, b), b)
-    f = PEGA('news', 46)
-    a = soma(a, texto('Nomeação', 150, 'news', [46], 0, x=176, y=53), 0)
-    a = soma(a, texto('Concursos', 150, 'sans', [24], 16, x=int(176 + f.getlength('Nomeação') + 16), y=69), 16)
+    a = soma(a, texto('Nomeação', 150, 'sans', [46], 0, x=172, y=38), 0)
+    a = soma(a, texto('Concursos', 150, 'sans', [24], 16, x=173, y=87), 16)
     a[140:143, 80:1120] = 48 + 15
     return a
 
@@ -318,7 +320,7 @@ def rotulos(RO, X):
             gj(f'og/n/{t}-{k}.json', dict(v=VERS, t=v, b={n: base64.b64encode(rot(x)).decode() for n, x in v.items()}))
 
 
-VERS = 1
+VERS = 2
 
 
 def edital(e):
