@@ -216,7 +216,7 @@ def informativos(feitas):
 
 
 CTA = '''<aside class="cta" id="cta"><h2>Continue estudando gratuitamente no Nomeação Concursos.</h2><p>Vade-mécum completo, editais, jurisprudência e 10 questões por dia, sem pagar nada.</p><a class="go" href="/#conta-criar">CRIAR CONTA GRÁTIS</a></aside>
-<script>try{const q=new URLSearchParams(location.search).get('c'),i=location.pathname.split('/').pop();if(q){navigator.sendBeacon('/m/e',JSON.stringify({e:'acesso',t:'e',i:i.slice(0,60)}));localStorage.setItem('nomeacao-origem',JSON.stringify({t:'e',i:i.slice(0,60),d:Date.now()}));history.replaceState(null,'',location.pathname)}if(localStorage.getItem('nomeacao-conta')==='1')document.getElementById('cta').hidden=true;document.querySelector('a[href*="wa.me"]')?.addEventListener('click',()=>navigator.sendBeacon('/m/e',JSON.stringify({e:'zap',t:'e',i:i.slice(0,60)})))}catch(e){}</script>'''
+<script>try{const q=new URLSearchParams(location.search).get('c'),i=location.pathname.split('/').pop();if(q){navigator.sendBeacon('/m/e',JSON.stringify({e:'acesso',t:'e',i:i.slice(0,60)}));localStorage.setItem('nomeacao-origem',JSON.stringify({t:'e',i:i.slice(0,60),d:Date.now()}));history.replaceState(null,'',location.pathname)}if(localStorage.getItem('nomeacao-conta')==='1')document.getElementById('cta').hidden=true;document.querySelector('a[href*="api.whatsapp.com"]')?.addEventListener('click',()=>navigator.sendBeacon('/m/e',JSON.stringify({e:'zap',t:'e',i:i.slice(0,60)})))}catch(e){}</script>'''
 GEN = re.compile(r'(?i)(relev[âa]ncia da quest[ãa]o|t[ée]cnica de forma|revis[ãa]o d[eao] tese|acr[ée]scimo redacional|reafirma[çc][ãa]o de jurisp|recursos? (especial )?repetitivos?|tema (repetitivo )?(n\.? ?)?[\d.]+|art\. 1\.0\d\d)')
 
 
@@ -271,7 +271,7 @@ def do_edital(e, hoje, at, P, feitas):
     nor = [x for x in P.get(i, {}).get('leis', []) if x in NOMES]
     ln = f'<h2>Normas que o edital cobra</h2><ul class="li">' + ''.join(f'<li><a href="/vade-mecum/{NOMES[x][0]}"><b>{E(NOMES[x][1])}</b><span>Ler no vade-mécum</span></a></li>' for x in nor) + '</ul>' if nor else ''
     url = SITE + 'edital/' + i
-    zap = 'https://wa.me/?text=' + urllib.parse.quote(mensagem(e, L, url))
+    zap = 'https://api.whatsapp.com/send?text=' + urllib.parse.quote(mensagem(e, L, url))
     sit = 'Inscrições encerradas' if enc else f"Inscrição de {ins}" if e.get('de') else f'Inscrição {ins}' if ins else ''
     corpo = f'<h1>Concurso {E(nome)}</h1><p class="lead"><b>{E(sit)}</b></p>' + (f'<p class="aviso">{E(e["obs"])}</p>' if e.get('obs') else '') + '<div class="tb"><table>' + ''.join(f'<tr><td><b>{a}</b></td><td>{E(str(b))}</td></tr>' for a, b in L) + f'</table></div><p style="margin-top:22px"><a class="go" href="/#meu-{E(i)}">Quero passar neste concurso</a></p><p>' + (f'<a href="{http(e["ed"])}" rel="noopener">Abrir o edital</a> &nbsp; ' if http(e.get('ed')) else '') + (f'<a href="{http(e["pag"])}" rel="noopener">Página da banca</a> &nbsp; ' if http(e.get('pag')) else '') + f'<a href="{E(zap)}" rel="noopener">Compartilhar no WhatsApp</a></p>{ln}{CTA}<p class="mi">Atualizado em {at}. Confira sempre o prazo no edital.</p>'
     uf = [(n, 'concursos/' + slug(n))] if e.get('uf') in UFS else []

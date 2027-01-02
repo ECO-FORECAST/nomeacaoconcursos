@@ -320,7 +320,7 @@ def rotulos(RO, X):
             gj(f'og/n/{t}-{k}.json', dict(v=VERS, t=v, b={n: base64.b64encode(rot(x)).decode() for n, x in v.items()}))
 
 
-VERS = 2
+VERS = 2  # muda quando o desenho da imagem muda
 
 
 def edital(e):
