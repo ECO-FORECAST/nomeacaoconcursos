@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Página não encontrada | Nomeação Concursos</title><link rel="icon" href="/icone.svg">
+<script>
+/* se o servidor das páginas estiver fora, o link compartilhado abre o mesmo conteúdo dentro do site */
+(function(){var p=location.pathname,m,h='',F={'sumulas-stf':'sstf','sumulas-vinculantes':'sv','sumulas-stj':'sstj','sumulas-tst':'stst','sumulas-tse':'stse','sumulas-stm':'sstm','temas-stf':'tstf','temas-stj':'tstj','iac-stj':'iacstj','puil-stj':'puilstj'},T=[['rcnj','resolucao-cnj-'],['pcnj','provimento-cnj-'],['lc','lei-complementar-'],['dl','decreto-lei-'],['ec','emenda-constitucional-'],['mp','medida-provisoria-'],['l','lei-'],['d','decreto-']];
+if(m=p.match(/^\/legislacao\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?/)){var i=F[m[1]]||m[1];if(i===m[1])for(var k=0;k<T.length;k++)if(i.indexOf(T[k][1])===0&&/^\d+$/.test(i.slice(T[k][1].length))){i=T[k][0]+i.slice(T[k][1].length);break}
+h='v-'+i+(m[2]?'-'+m[2].replace(/^(artigo|sumula|tema|iac|puil|precedente|orientacao)-(?=\d)/,''):'')}
+else if(m=p.match(/^\/julgado\/(st[fj]-[0-9a-z-]+)/))h='j-'+m[1];else if(m=p.match(/^\/questao\/(NQ\d+)/i))h='q-'+m[1].toUpperCase();
+if(h)location.replace('/#'+h)})();
+</script>
+<style>body{margin:0;background:#FDF8F2;color:#241015;font:18px/1.55 'Public Sans',system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:72px 24px}h1{font:600 36px/1.15 Newsreader,Georgia,serif;margin:0 0 14px;color:#5F0522}a{color:#5F0522}li{margin:12px 0}ul{padding-left:20px}</style></head>
+<body><main><h1>Página não encontrada</h1><p>O endereço pode ter mudado. Procure por aqui:</p><ul><li><a href="/#vade">Vade-mécum</a></li><li><a href="/#questoes">Questões de concurso</a></li><li><a href="/#juris">Jurisprudência</a></li><li><a href="/#editais">Editais abertos</a></li></ul><p><a href="/">Ir para o início</a></p></main></body></html>
