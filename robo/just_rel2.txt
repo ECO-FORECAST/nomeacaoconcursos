@@ -1,4 +1,4 @@
-26 mexidas, 3 com defeito
+27 mexidas, 3 com defeito
 LIMPA | a-pc-df-24-adm-c17 #1 | c=1 | pg=None | TX '' | 'De acordo com o texto, a participação da delegação brasileira na CNUMAH realizada em Estocolmo, em 1972, comprometeu a eficácia dos acordos de preserv' | ''
 DEFEITO texto só no caderno que traz a resposta | a-pc-df-24-adm-c17 #2 | c=0 | pg=1 | TX '' | 'Conclui-se das ideias veiculadas no texto que a preservação do meio ambiente deixou de ser considerada uma ameaça à integridade territorial e aos inte' | ''
 DEFEITO texto só no caderno que traz a resposta | a-pc-df-24-adm-c17 #3 | c=0 | pg=1 | TX '' | 'Depreende-se do texto que, nas últimas décadas, órgãos nacionais de segurança têm cooperado para a preservação do meio ambiente no Brasil.' | ''
@@ -25,3 +25,4 @@ LIMPA | a-tc-df-23-c2 #4 | c=0 | pg=None | TX 'Considerando os aspectos linguís
 LIMPA | a-tc-df-23-c2 #5 | c=1 | pg=None | TX 'Considerando os aspectos linguísticos do texto CB1A1-I, julgue os itens que se seguem.' | 'No primeiro período do segundo parágrafo, a forma verbal “mudou” estabelece concordância com o termo “sociedade”, haja vista ser este o elemento mais ' | ''
 LIMPA | a-tc-df-23-c2 #6 | c=None | pg=None | TX 'Considerando os aspectos linguísticos do texto CB1A1-I, julgue os itens que se seguem.' | 'No último período do primeiro parágrafo, a expressão “de maneira menos desenfreada” poderia ser substituída, sem prejuízo da correção gramatical e dos' | ''
 LIMPA | a-tc-df-23-c2 #7 | c=1 | pg=None | TX 'Considerando os aspectos linguísticos do texto CB1A1-I, julgue os itens que se seguem.' | 'No primeiro período do último parágrafo, o vocábulo “se” está empregado como índice de indeterminação do sujeito, isto é, serve para indeterminar o su' | ''
+LIMPA | a-tc-df-23-c3 #33 | c=0 | pg=None | TX '' | 'O texto a seguir apresenta um argumento válido. “Se o auditor gosta de poesia francesa do século XIX, então o procurador geral aprecia os quadros de V' | ''
